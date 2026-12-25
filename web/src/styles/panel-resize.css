@@ -1,0 +1,158 @@
+/* ===== 通用面板拖拽调整高度 =====
+   所有接入 usePanelResize 的面板共用：把手视觉 + 尺寸分档的文字/内容适配。
+   未拖动时各面板沿用既有 CSS，不产生布局变化。 */
+
+.panel-resizer {
+  flex: none;
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  height: 12px;
+  margin: -4px 0 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: ns-resize;
+  touch-action: none;
+  user-select: none;
+  border-radius: 999px;
+}
+
+.panel-resizer-bar {
+  width: 52px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(146, 168, 206, 0.42);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  transition: width 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+}
+
+.panel-resizer:hover .panel-resizer-bar {
+  width: 74px;
+  background: #e9b44c;
+  box-shadow: 0 0 10px rgba(233, 180, 76, 0.4);
+}
+
+/* 拖拽中：关过渡保证跟手，给面板一圈柔和金色描边，明确的"正在调整"反馈 */
+[data-panel-dragging='1'] {
+  transition: none !important;
+  user-select: none;
+  box-shadow: 0 8px 34px rgba(0, 0, 0, 0.46), 0 0 0 1px rgba(233, 180, 76, 0.34) !important;
+}
+[data-panel-dragging='1'] .panel-resizer-bar {
+  width: 92px;
+  background: #e9b44c;
+  box-shadow: 0 0 12px rgba(233, 180, 76, 0.55);
+}
+
+/* 拖动结束后高度平滑落定（拖拽中已被 !important 关掉） */
+[data-panel-size] {
+  transition: height 0.2s ease, font-size 0.18s ease, line-height 0.18s ease;
+}
+
+/* ---------- 紧凑档：信息密度高，弱化次要文字 ---------- */
+[data-panel-size='compact'] {
+  line-height: 1.5;
+}
+[data-panel-size='compact'] .panel-title,
+[data-panel-size='compact'] .detail-title,
+[data-panel-size='compact'] .culture-route-head h3,
+[data-panel-size='compact'] .union-title {
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+[data-panel-size='compact'] .detail-section-body p,
+[data-panel-size='compact'] .cip-change,
+[data-panel-size='compact'] .folklore-text,
+[data-panel-size='compact'] .node-change,
+[data-panel-size='compact'] .union-body p,
+[data-panel-size='compact'] .culture-summary {
+  font-size: 12px;
+  line-height: 1.6;
+}
+[data-panel-size='compact'] .culture-block,
+[data-panel-size='compact'] .detail-section,
+[data-panel-size='compact'] .culture-timeline li,
+[data-panel-size='compact'] .culture-nodes > li {
+  margin-bottom: 6px;
+}
+[data-panel-size='compact'] .culture-timeline,
+[data-panel-size='compact'] .culture-nodes,
+[data-panel-size='compact'] .culture-block > p {
+  gap: 8px;
+}
+[data-panel-size='compact'] .culture-card {
+  padding: 9px 11px;
+}
+[data-panel-size='compact'] .culture-all-grid {
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 4px;
+}
+[data-panel-size='compact'] .culture-card-sub,
+[data-panel-size='compact'] .discover-season,
+[data-panel-size='compact'] .folklore-region,
+[data-panel-size='compact'] .union-subtitle,
+[data-panel-size='compact'] .cip-adjacent {
+  display: none;
+}
+[data-panel-size='compact'] .culture-head,
+[data-panel-size='compact'] .culture-route-bar {
+  min-height: 24px;
+}
+[data-panel-size='compact'] .panel-resizer {
+  height: 9px;
+}
+
+/* ---------- 宽松档：放大后放大字号与留白，让内容读起来舒展 ---------- */
+[data-panel-size='roomy'] {
+  line-height: 1.85;
+}
+[data-panel-size='roomy'] .detail-section-body p,
+[data-panel-size='roomy'] .folklore-text,
+[data-panel-size='roomy'] .cip-change,
+[data-panel-size='roomy'] .node-change,
+[data-panel-size='roomy'] .union-body p,
+[data-panel-size='roomy'] .culture-summary {
+  font-size: 13.6px;
+  line-height: 1.95;
+}
+[data-panel-size='roomy'] .culture-block {
+  margin-bottom: 14px;
+}
+[data-panel-size='roomy'] .culture-card {
+  padding: 14px 16px;
+}
+[data-panel-size='roomy'] .culture-all-grid {
+  grid-template-columns: repeat(auto-fill, minmax(196px, 1fr));
+  gap: 8px;
+}
+[data-panel-size='roomy'] .culture-timeline,
+[data-panel-size='roomy'] .culture-nodes {
+  gap: 16px;
+}
+[data-panel-size='roomy'] .culture-card-sub,
+[data-panel-size='roomy'] .discover-sub {
+  font-size: 12.5px;
+}
+[data-panel-size='roomy'] .panel-resizer {
+  height: 14px;
+}
+
+/* 标准档保持各面板原有排版，只做轻微的平滑过渡 */
+[data-panel-size='normal'] .culture-all-grid {
+  grid-template-columns: repeat(auto-fill, minmax(228px, 1fr));
+}
+
+@media (max-width: 768px) {
+  [data-panel-size='compact'] .culture-all-grid,
+  [data-panel-size='roomy'] .culture-all-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(180px, 100%), 1fr));
+  }
+  [data-panel-size='roomy'] {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+  .panel-resizer {
+    height: 14px;
+  }
+}

@@ -1,0 +1,42 @@
+/* 面板位置拖动：标题栏即把手，与「拖上边沿改高度」的把手互不重叠。 */
+.panel-drag-handle {
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+.panel-drag-handle.panel-drag-active { cursor: grabbing; }
+
+/* 常显的极小复位图标：低对比不抢视线，hover 才提亮，9 个标题栏也不会显得杂乱。 */
+.panel-drag-reset {
+  flex: none;
+  margin-left: auto;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: inherit;
+  font-size: 13px;
+  line-height: 1;
+  color: rgba(159, 176, 204, 0.55);
+  border: 1px solid rgba(146, 168, 206, 0.22);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+}
+.panel-drag-reset:hover { color: #f0c574; border-color: rgba(233, 180, 76, 0.55); background: rgba(233, 180, 76, 0.08); }
+.panel-drag-reset:focus-visible { outline: 2px solid #1677ff; outline-offset: 2px; }
+
+/* 已偏离默认位置的面板给一圈极淡的提示，不改 transform（会踩 panel-in 动画）。 */
+[data-dragged='1'] {
+  outline: 1px solid rgba(233, 180, 76, 0.22);
+  outline-offset: -1px;
+}
+
+/* 小屏禁用位置拖动：工具箱在移动端 width:auto，偏移会让宽度计算错乱，
+   且 global.css 会隐藏部分面板。 */
+@media (max-width: 768px) {
+  .panel-drag-handle { cursor: default; touch-action: auto; }
+  [data-dragged='1'] { outline: none; }
+}

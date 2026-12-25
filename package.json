@@ -1,0 +1,32 @@
+{
+  "name": "travel-map",
+  "version": "1.0.0",
+  "private": true,
+  "description": "旅游地图软件 — 全国/浙江多级下钻 + 真实景点素材 + 高德测距路线",
+  "workspaces": [
+    "shared",
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "predev": "npm run build --workspace shared",
+    "dev": "concurrently -n server,web -c blue,green \"npm:dev:server\" \"npm:dev:web\"",
+    "dev:server": "npm run dev --workspace server",
+    "dev:web": "npm run dev --workspace web",
+    "build": "npm run build --workspace shared && npm run build --workspace server && npm run build --workspace web",
+    "start": "npm run start --workspace server",
+    "test": "npm run test --workspace server",
+    "typecheck": "npm run typecheck --workspace server && npm run typecheck --workspace web",
+    "cli": "tsx server/src/cli/index.ts",
+    "cli:build": "npm run build --workspace shared && tsc -p server/tsconfig.json",
+    "test:cli": "npm run test:cli --workspace server",
+    "deploy": "npm run build && npm start"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "concurrently": "^9.1.2",
+    "playwright-core": "^1.62.1",
+    "sharp": "^0.35.5",
+    "three": "^0.187.0"
+  }
+}

@@ -1,0 +1,146 @@
+/* 地形采用自然设色；面板留出地图空间，保持地区导航和原有详情面板可用。 */
+.china-3d-layer {
+  --terrain-ink: #263e3c;
+  --terrain-muted: #61736d;
+  --terrain-border: #42655225;
+  --terrain-surface: rgba(249, 250, 242, .93);
+  position: absolute;
+  inset: 0;
+  container-type: size;
+  z-index: 25;
+  overflow: hidden;
+  background: #c7dad8;
+  color: var(--terrain-ink);
+  font-size: 12px;
+}
+.china-3d-canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+.china-3d-canvas:active { cursor: grabbing; }
+.china-3d-layer button, .china-3d-layer select { font: inherit; }
+.china-3d-layer button { color: inherit; cursor: pointer; }
+.china-3d-layer button:disabled, .china-3d-layer select:disabled { opacity: .45; cursor: default; }
+.china-3d-layer :is(button, summary, select, input):focus-visible { outline: 3px solid #467b64; outline-offset: 3px; }
+.china-3d-layer button { transition: background .15s, border-color .15s; }
+.china-3d-layer button:not(:disabled):hover { background: #dce8db; border-color: #61856b80; }
+
+.china-3d-bar { position: absolute; top: 16px; left: 18px; right: 18px; display: flex; align-items: flex-start; gap: 16px; z-index: 2; pointer-events: none; }
+.china-3d-bar > * { pointer-events: auto; }
+.china-3d-heading { min-width: 0; display: flex; align-items: baseline; gap: 10px; color: #233e36; padding: 6px 10px; border-radius: 9px; background: var(--terrain-surface); box-shadow: 0 3px 16px #122c3114; }
+.china-3d-kicker { font-size: 11px; letter-spacing: .06em; white-space: nowrap; }
+.china-3d-kicker span { margin-left: 3px; font-size: 10px; border: 1px solid #456b5260; border-radius: 4px; padding: 1px 4px; }
+.china-3d-title { font-size: 22px; font-weight: 650; letter-spacing: .025em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.china-3d-hint { color: #486459; font-size: 11px; white-space: nowrap; }
+.china-3d-return { flex-shrink: 0; margin-left: auto; padding: 8px 12px; border: 1px solid #5b786445; border-radius: 8px; background: var(--terrain-surface); box-shadow: 0 3px 12px #23473c0c; }
+.china-3d-progress { position: absolute; top: 125px; left: 18px; display: flex; align-items: center; gap: 6px; min-height: 17px; padding: 3px 7px; border-radius: 5px; background: #163b43bd; color: #e1eeeb; z-index: 2; font-size: 10px; }
+.china-3d-progress button, .china-3d-warning button { border: 0; padding: 2px 6px; border-radius: 4px; color: #245a42; background: #f7faf0ba; text-decoration: underline; text-underline-offset: 3px; }
+.china-3d-dot { width: 5px; height: 5px; border-radius: 50%; background: #55836a; }
+.china-3d-dot.is-loading { box-shadow: 0 0 0 3px #55836a25; animation: terrain-pulse 1.5s ease-in-out infinite; }
+
+.china-3d-message { position: absolute; z-index: 4; top: 42%; left: 50%; transform: translate(-50%, -50%); width: min(330px, calc(100% - 32px)); padding: 22px; border: 1px solid var(--terrain-border); border-radius: 14px; background: var(--terrain-surface); text-align: center; box-shadow: 0 14px 50px #183e3320; backdrop-filter: blur(14px); }
+.china-3d-message strong { display: block; font-size: 15px; line-height: 1.5; }
+.china-3d-message p { margin: 7px 0 0; color: var(--terrain-muted); line-height: 1.65; overflow-wrap: anywhere; }
+.china-3d-message.is-error { border-color: #b17b4660; }
+.china-3d-message-actions { margin-top: 15px; display: flex; justify-content: center; gap: 9px; }
+.china-3d-message-actions button { min-height: 36px; padding: 6px 13px; border: 1px solid var(--terrain-border); border-radius: 7px; background: #edf3e6; }
+.china-3d-spinner { display: block; width: 20px; height: 20px; margin: 0 auto 13px; border: 2px solid #467b6428; border-top-color: #467b64; border-radius: 50%; animation: terrain-spin .8s linear infinite; }
+.china-3d-warning { position: absolute; top: 128px; left: 18px; z-index: 3; display: flex; align-items: center; gap: 8px; max-width: min(430px, calc(100% - 36px)); padding: 8px 10px; border-radius: 7px; border: 1px solid #b28a5340; background: #fbf6e8ec; color: #775d34; font-size: 11px; line-height: 1.5; }
+.china-3d-warning button { flex-shrink: 0; }
+
+.china-3d-bottom { position: absolute; left: 18px; right: 16px; bottom: 24px; z-index: 3; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; max-height: calc(100% - 164px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; pointer-events: none; }
+.china-3d-bottom > * { flex-shrink: 0; max-width: 100%; pointer-events: auto; }
+.china-3d-controls { width: 190px; margin-left: auto; box-sizing: border-box; border: 1px solid var(--terrain-border); border-radius: 12px; background: var(--terrain-surface); box-shadow: 0 5px 25px #23473c13; backdrop-filter: blur(12px); overflow: hidden; }
+.china-3d-controls summary { list-style: none; display: flex; justify-content: space-between; align-items: center; min-height: 40px; padding: 9px 12px; font-weight: 600; cursor: pointer; user-select: none; }
+.china-3d-controls summary::-webkit-details-marker { display: none; }
+.china-3d-controls-chevron { font-size: 15px; transform: rotate(180deg); }
+.china-3d-controls[open] .china-3d-controls-chevron { transform: none; }
+.china-3d-controls-body { padding: 0 10px 10px; max-height: min(340px, max(48px, calc(100cqh - 216px))); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+.china-3d-framing { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin-bottom: 8px; }
+.china-3d-framing button { min-height: 36px; padding: 5px; border: 1px solid var(--terrain-border); border-radius: 6px; background: #edf3e6; font-weight: 600; }
+.china-3d-camera-notice { margin: 0 0 8px; color: var(--terrain-muted); font-size: 10px; line-height: 1.6; overflow-wrap: anywhere; }
+.china-3d-segment { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; padding: 3px; border: 1px solid #42655218; border-radius: 8px; background: #dfe8dc; }
+.china-3d-segment button { min-height: 32px; border: 1px solid transparent; border-radius: 5px; background: transparent; }
+.china-3d-segment button[aria-pressed='true'] { background: #fffef7; box-shadow: 0 1px 5px #294c3518; color: #2d6048; }
+.china-3d-zoom { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin-top: 8px; }
+.china-3d-zoom button { min-height: 34px; padding: 4px; border: 1px solid var(--terrain-border); border-radius: 6px; background: #f9fbf3; }
+.china-3d-zoom button:nth-child(-n+2) { font-size: 18px; line-height: 1; }
+.china-3d-relief { margin-top: 12px; display: flex; align-items: center; justify-content: space-between; gap: 7px; color: var(--terrain-muted); font-size: 11px; }
+.china-3d-relief select { min-width: 0; max-width: 117px; min-height: 32px; padding: 4px 3px; border: 1px solid var(--terrain-border); border-radius: 5px; background: #fafbf5; color: var(--terrain-ink); font-size: 11px; }
+.china-3d-switches { display: flex; justify-content: space-between; gap: 5px; margin-top: 9px; }
+.china-3d-switches label { display: flex; align-items: center; gap: 4px; min-height: 30px; cursor: pointer; }
+.china-3d-switches input { width: 14px; height: 14px; accent-color: #477a5c; }
+
+.china-3d-legend { order: -1; width: min(292px, calc(100% - 202px)); min-width: min(240px, 100%); max-height: calc(100cqh - 176px); overflow-y: auto; scrollbar-width: thin; box-sizing: border-box; border: 1px solid var(--terrain-border); border-radius: 10px; padding: 10px 12px 5px; background: var(--terrain-surface); box-shadow: 0 5px 25px #23473c0d; backdrop-filter: blur(10px); }
+.china-3d-legend-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 8px; font-size: 11px; }
+.china-3d-legend-heading strong { font-weight: 600; }
+.china-3d-legend-heading > span { color: var(--terrain-muted); font-size: 10px; }
+.china-3d-height-ramp { height: 7px; border-radius: 3px; background: linear-gradient(90deg, #7e9873 0%, #9eaa7b 4%, #b7b087 15%, #b4a088 30%, #a99c8d 55%, #ccc5b5 75%, #e8e7df 95%); box-shadow: inset 0 0 0 1px #263e3c12; }
+.china-3d-height-ticks { position: relative; height: 13px; margin-top: 4px; color: #607368; font-size: 9px; font-variant-numeric: tabular-nums; }
+.china-3d-height-ticks span { position: absolute; top: 0; }
+.china-3d-height-ticks span:nth-child(1) { left: 0; }
+.china-3d-height-ticks span:nth-child(2) { left: 16.667%; transform: translateX(-50%); }
+.china-3d-height-ticks span:nth-child(3) { left: 50%; transform: translateX(-50%); }
+.china-3d-height-ticks span:nth-child(4) { right: 0; }
+.china-3d-legend p { margin: 0; line-height: 1.55; }
+.china-3d-data-details { margin-top: 3px; }
+.china-3d-data-details summary { display: flex; align-items: center; justify-content: space-between; min-height: 26px; list-style: none; color: #51675b; font-size: 10px; cursor: pointer; user-select: none; }
+.china-3d-data-details summary::-webkit-details-marker { display: none; }
+.china-3d-data-details summary::after { content: '+'; font-size: 15px; }
+.china-3d-data-details[open] summary::after { content: '−'; }
+.china-3d-data-body { max-height: min(220px, 32cqh); padding: 2px 0 6px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+.china-3d-legend .china-3d-source { color: #51675b; font-size: 10px; }
+.china-3d-sampling { color: #65766b; font-size: 10px; }
+.china-3d-note { margin-top: 4px !important; color: #7a8579; font-size: 9px; }
+
+.china-3d-on .china-3d-layer { z-index: 620; }
+.china-3d-on .province-panel,
+.china-3d-on .detail-panel,
+.china-3d-on .discover-panel,
+.china-3d-on .trip-panel,
+.china-3d-on .town-panel { z-index: 900; }
+.china-3d-on .region-nav-panel,
+.china-3d-on .region-navigator,
+.china-3d-on [class*='region-nav'] { z-index: 880; }
+.china-3d-on .leaflet-control-container { display: none; }
+.china-3d-on #map { visibility: hidden; }
+.china-3d-on .map-navigation-hint { display: none; }
+.china-3d-on .map-toolbar { display: none; }
+
+@media (min-width: 769px) {
+  .china-3d-on .app-body:has(> :is(.province-panel, .trip-panel, .town-panel)) .map-wrap { margin-right: 412px; min-width: 0; }
+  .china-3d-on .app-body:has(> .detail-panel) .map-wrap { margin-right: 452px; min-width: 0; }
+}
+
+@keyframes terrain-spin { to { transform: rotate(360deg); } }
+@keyframes terrain-pulse { 50% { opacity: .45; } }
+
+@media (max-width: 1100px) {
+  .china-3d-hint { display: none; }
+}
+@media (max-width: 768px) {
+  .china-3d-bar { top: 10px; left: max(10px, env(safe-area-inset-left)); right: max(10px, env(safe-area-inset-right)); gap: 8px; }
+  .china-3d-heading { gap: 7px; flex-wrap: wrap; align-items: center; }
+  .china-3d-kicker { font-size: 10px; }
+  .china-3d-title { font-size: 18px; max-width: 135px; }
+  .china-3d-return { min-height: 34px; padding: 6px 10px; font-size: 11px; }
+  .china-3d-progress { top: 124px; left: 10px; font-size: 10px; }
+  .china-3d-on .region-navigation { top: 72px; }
+  .china-3d-warning { top: 124px; left: 10px; max-width: calc(100% - 20px); }
+  .china-3d-bottom { left: max(10px, env(safe-area-inset-left)); right: max(10px, env(safe-area-inset-right)); bottom: calc(10px + env(safe-area-inset-bottom)); flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 8px; }
+  .china-3d-controls { align-self: flex-end; width: 190px; }
+  .china-3d-controls summary { min-height: 38px; padding: 8px 11px; }
+  .china-3d-controls-body { padding: 0 9px 9px; }
+  .china-3d-controls :is(button, select) { min-height: 36px; }
+  .china-3d-relief { flex-wrap: wrap; gap: 5px; }
+  .china-3d-relief select { max-width: none; flex: 1; }
+  .china-3d-legend { order: 1; width: 100%; max-width: 360px; padding: 9px 11px 3px; }
+  .china-3d-data-details summary { min-height: 30px; }
+  .china-3d-legend-heading { margin-bottom: 6px; }
+  .china-3d-message { top: 43%; padding: 18px; }
+  .china-3d-on .app-body:has(> :is(.province-panel, .detail-panel, .trip-panel, .town-panel)) :is(.china-3d-controls, .china-3d-legend) { visibility: hidden; }
+}
+@media (max-height: 560px) and (min-width: 769px) {
+  .china-3d-bottom { bottom: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .china-3d-layer *, .china-3d-layer *::before, .china-3d-layer *::after { animation: none !important; transition: none !important; }
+}
+

@@ -1,0 +1,136 @@
+/* 「融·合」主题解读：路线详情里的视觉锚点。
+   设计意图：整行独立成块，与左侧浮动的封面形成明确的节奏转折；
+   暖金引文 + 青绿景点标签，呼应产品的金色文化语义与山河语义。 */
+
+.fusion-block {
+  clear: both;
+  /* 评审意见：原 22/20 外距 + 四层背景叠加，总占位 ≈357px 几乎吃满 370px 滚动视口。
+     降到 14/12 + 单层渐变，总占位 ≈250px，首屏能完整露出引文与叙事前半。 */
+  margin: 14px 0 12px;
+  padding: 14px 18px 16px;
+  border: 1px solid rgba(233, 180, 76, 0.24);
+  border-radius: var(--r-lg, 12px);
+  background: linear-gradient(135deg, rgba(24, 60, 54, 0.26), rgba(12, 22, 31, 0.3));
+}
+
+.fusion-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: rgba(240, 197, 116, 0.82);
+}
+.fusion-eyebrow::after {
+  content: '';
+  flex: 1 1 auto;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(233, 180, 76, 0.32), transparent);
+}
+
+/* 左右两栏宽度接近，双轴并置才更像「融合」；叙事限宽 620px（约 46 汉字/行），
+   避免无详情面板时抽屉拉到 1408px 出现 66 字超长行。 */
+.fusion-main {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 22px;
+  align-items: start;
+}
+.fusion-bridge {
+  position: relative;
+  margin: 0;
+  padding-left: 14px;
+  font-size: 16px;
+  line-height: 1.62;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--gold-hi);
+}
+.fusion-bridge::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 4px;
+  bottom: 4px;
+  width: 2px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, var(--gold-hi), rgba(233, 180, 76, 0.08));
+}
+.fusion-text {
+  margin: 0;
+  max-width: 620px;
+  font-size: 13px;
+  line-height: 1.9;
+  color: #d5dce8;
+}
+
+.fusion-spots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+.fusion-spot {
+  padding: 11px 13px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: var(--r-md, 8px);
+  background: rgba(255, 255, 255, 0.025);
+}
+.fusion-spot strong {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--jade, #6fd3b2);
+}
+.fusion-spot p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.75;
+  color: var(--ink-2, #b7c0c9);
+}
+
+/* 景点详情侧：窄栏里的轻量融合视角，不占满整块 */
+.cip-fusion {
+  margin: 12px 0;
+  padding: 11px 14px 12px;
+  border-left: 2px solid var(--gold, #e9b44c);
+  border-radius: 0 var(--r-md, 8px) var(--r-md, 8px) 0;
+  background: linear-gradient(90deg, rgba(233, 180, 76, 0.09), transparent);
+}
+.cip-fusion-label {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  color: rgba(240, 197, 116, 0.82);
+}
+.cip-fusion strong {
+  display: block;
+  margin: 7px 0 0;
+  font-size: 13px;
+  line-height: 1.65;
+  font-weight: 600;
+  color: var(--gold-hi, #f0c574);
+}
+.cip-fusion p {
+  margin: 7px 0 0;
+  font-size: 12px;
+  line-height: 1.8;
+  color: var(--ink-2, #b7c0c9);
+}
+
+/* 紧凑档（面板被拖矮）时收紧，避免融合块把内容全挤下去 */
+[data-panel-size='compact'] .fusion-block { margin: 14px 0; padding: 14px 16px 16px; }
+[data-panel-size='compact'] .fusion-main { grid-template-columns: 1fr; gap: 12px; }
+[data-panel-size='compact'] .fusion-bridge { font-size: 15px; }
+
+@media (max-width: 768px) {
+  /* 窄屏路线视图滚动视口只有约 232px，融合块必须再减负 */
+  .fusion-block { margin: 12px 0 10px; padding: 12px 14px 14px; }
+  .fusion-main { grid-template-columns: 1fr; gap: 10px; }
+  .fusion-bridge { font-size: 15px; }
+  .fusion-text { font-size: 12.5px; line-height: 1.78; }
+  /* 三张景点卡改 2+1，比逐张堆叠省一整张卡的高度 */
+  .fusion-spots { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 14px; }
+}

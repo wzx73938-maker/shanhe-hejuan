@@ -1,0 +1,50 @@
+{
+  "_comment": "景点素材模板 —— 采集子代理按此结构输出，经 build-attraction-data.mjs 写入 attractions.json。严禁 AI 生成图片。",
+  "summary": "一句话简介（30-60字，客观描述）",
+  "sections": [
+    {
+      "title": "历史沿革",
+      "paragraphs": [
+        "详实段落1：具体年代、人物、事件，可核验史实，拒绝笼统。",
+        "详实段落2：延续发展，直到当代。"
+      ]
+    },
+    {
+      "title": "文化景观 / 核心看点",
+      "paragraphs": [
+        "具体景观名 + 得名由来 + 现状。"
+      ]
+    },
+    {
+      "title": "人文人物与事件",
+      "paragraphs": [
+        "与景点相关的历史人物、事件，具体到年代与作为。"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "url": "官方权威来源的可直接下载图片直链（jpg/png/webp）",
+      "alt": "图片内容描述",
+      "sourceKind": "official|gov|wiki|media",
+      "sourceTitle": "来源站名/页面标题",
+      "sourceUrl": "来源页面 URL"
+    }
+  ],
+  "videos": [
+    {
+      "title": "官方宣传视频标题",
+      "url": "官方视频页面 URL",
+      "sourceTitle": "视频来源站名"
+    }
+  ],
+  "officialUrl": "景区官方网站 URL",
+  "wikiUrl": "权威百科 URL",
+  "references": [
+    {
+      "kind": "official|gov|wiki|media",
+      "title": "参考来源标题",
+      "url": "参考来源 URL"
+    }
+  ]
+}

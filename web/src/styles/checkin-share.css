@@ -1,0 +1,35 @@
+.checkin-share-backdrop { position: fixed; inset: 0; z-index: 12000; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(5, 12, 18, .78); backdrop-filter: blur(5px); }
+.checkin-share-dialog { box-sizing: border-box; width: min(100%, 620px); max-height: min(92dvh, 980px); overflow-y: auto; overscroll-behavior: contain; border: 1px solid rgba(129, 173, 158, .34); border-radius: 16px; padding: 21px; background: var(--panel-bg, #14212c); color: var(--text, #e6edf3); box-shadow: 0 24px 90px rgba(0, 0, 0, .45); outline: none; }
+.checkin-share-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+.checkin-share-heading > div { min-width: 0; }
+.checkin-share-heading h2 { font-size: 19px; margin: 0 0 6px; line-height: 1.4; }
+.checkin-share-heading p { font-size: 12px; color: var(--text-dim, #a7b5bd); margin: 0; line-height: 1.7; overflow-wrap: anywhere; }
+.checkin-share-dialog button, .checkin-share-dialog a { font: inherit; }
+.checkin-share-close { flex: 0 0 36px; width: 36px; min-height: 36px; border: 1px solid var(--panel-border, #344650); border-radius: 8px; background: transparent; color: var(--text, #e6edf3); cursor: pointer; }
+.checkin-share-explanation { margin: 12px 0; font-size: 12px; line-height: 1.7; color: var(--text-dim, #a7b5bd); }
+.checkin-share-preview { display: flex; justify-content: center; align-items: center; min-height: 210px; max-height: 49dvh; overflow-y: auto; background: rgba(0, 0, 0, .2); border: 1px solid var(--panel-border, #344650); border-radius: 10px; scrollbar-gutter: stable; }
+.checkin-share-preview.has-card { padding: 8px; min-height: 0; overflow: hidden; }
+.checkin-share-preview img { display: block; width: auto; max-width: 100%; height: auto; max-height: 46dvh; object-fit: contain; border: 0; }
+.checkin-share-loading { color: #b7d7cb; font-size: 13px; line-height: 1.8; text-align: center; padding: 24px 16px; }
+.checkin-share-error { padding: 24px 18px; font-size: 13px; line-height: 1.8; color: #f2c1af; text-align: center; }
+.checkin-share-error p { margin: 8px 0 14px; }
+.checkin-share-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.checkin-share-actions button, .checkin-share-actions a, .checkin-share-error button { display: inline-flex; justify-content: center; align-items: center; min-height: 39px; padding: 8px 13px; border: 1px solid #4b6a60; border-radius: 8px; background: rgba(68, 113, 97, .12); color: #d7ebe3; text-decoration: none; font-size: 13px; line-height: 1.5; cursor: pointer; }
+.checkin-share-actions .checkin-share-primary { background: #21775f; border-color: #389c7e; color: #fff; font-weight: 600; }
+.checkin-share-dialog button:hover:not(:disabled), .checkin-share-actions a:hover { filter: brightness(1.13); }
+.checkin-share-dialog button:disabled { opacity: .5; cursor: wait; }
+.checkin-share-dialog button:focus-visible, .checkin-share-dialog a:focus-visible, .checkin-share-dialog textarea:focus-visible { outline: 2px solid #95d9be; outline-offset: 3px; }
+.checkin-share-text-toggle { border: none; background: none; color: #a9d3c4; padding: 5px 0; font-size: 12px !important; cursor: pointer; }
+.checkin-share-text { display: flex; flex-direction: column; gap: 7px; margin-top: 9px; font-size: 12px; color: var(--text-dim, #a7b5bd); }
+.checkin-share-text textarea { width: 100%; max-width: 100%; min-width: 0; min-height: 120px; border: 1px solid var(--panel-border, #344650); border-radius: 8px; padding: 10px; background: rgba(0, 0, 0, .2); color: var(--text, #e6edf3); font: inherit; line-height: 1.8; resize: vertical; }
+.checkin-share-feedback { margin: 12px 0 0; padding: 10px 12px; border-radius: 8px; background: rgba(86, 141, 120, .14); color: #c7e8da; font-size: 12px; line-height: 1.7; overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .checkin-share-backdrop { padding: 12px; align-items: center; }
+  .checkin-share-dialog { width: 100%; max-height: 94dvh; padding: 16px; border-radius: 13px; }
+  .checkin-share-heading h2 { font-size: 18px; }
+  .checkin-share-close { min-height: 42px; flex-basis: 42px; }
+  .checkin-share-preview { max-height: 43dvh; }
+  .checkin-share-preview img { max-height: 40dvh; }
+  .checkin-share-actions > * { min-height: 43px !important; flex: 1 1 auto; }
+  .checkin-share-text textarea { font-size: 16px; }
+}

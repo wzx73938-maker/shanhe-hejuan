@@ -1,0 +1,37 @@
+# deps
+node_modules/
+dist/
+build/
+
+# Portable Node runtime (download Node.js 20.9+ or 22 LTS separately)
+tools/runtime/
+
+# env / secrets（媒体素材不忽略：真实图片是项目内容，需入库）
+.env
+.env.local
+.env.*.local
+!*.example
+
+# data caches
+data/regions/cache/
+*.tmp
+.tmp-*
+
+# Personal / contest signed forms (never commit)
+*版权协议*
+*报名表*
+
+# 内部工具 / 本地调试产物（不入库）
+.workbuddy/
+/screenshots/
+shot-*.png
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+npm-debug.log*

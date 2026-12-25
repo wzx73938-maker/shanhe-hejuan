@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14463f"/>
+      <stop offset="0.55" stop-color="#0e322e"/>
+      <stop offset="1" stop-color="#081d1b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#f7dda0"/>
+      <stop offset="0.5" stop-color="#e9b44c"/>
+      <stop offset="1" stop-color="#c98a2b"/>
+    </linearGradient>
+    <linearGradient id="jade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#89efd0"/>
+      <stop offset="1" stop-color="#2f9e83"/>
+    </linearGradient>
+    <linearGradient id="route" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f7dda0"/>
+      <stop offset="1" stop-color="#e9b44c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 深青绿圆角底 + 细金边：与产品深色面板、金色文化语义一致 -->
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#bg)"/>
+  <rect x="10.5" y="10.5" width="235" height="235" rx="55.5" fill="none" stroke="#e9b44c" stroke-opacity="0.42" stroke-width="2.5"/>
+  <rect x="20" y="20" width="216" height="216" rx="48" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+
+  <!-- 两条交织的路线：青绿代表山河，金色代表文化脉络，呼应「融·合」 -->
+  <path d="M30 164 C 74 120, 106 200, 154 154 S 204 116, 226 148"
+        fill="none" stroke="url(#jade)" stroke-width="15" stroke-linecap="round" opacity="0.92"/>
+  <path d="M30 192 C 74 148, 106 228, 154 182 S 204 144, 226 176"
+        fill="none" stroke="url(#route)" stroke-width="9" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- 定位针落在路线交汇处，是 16px 下仍可辨识的主符号 -->
+  <path d="M128 40 C 95 40, 69 66, 69 99 C 69 138, 128 188, 128 188 C 128 188, 187 138, 187 99 C 187 66, 161 40, 128 40 Z"
+        fill="#0b2320" opacity="0.45" transform="translate(0,5)"/>
+  <path d="M128 38 C 95 38, 69 64, 69 97 C 69 136, 128 186, 128 186 C 128 186, 187 136, 187 97 C 187 64, 161 38, 128 38 Z"
+        fill="url(#gold)"/>
+  <circle cx="128" cy="96" r="21" fill="#0c2b27"/>
+  <circle cx="128" cy="96" r="13" fill="url(#jade)"/>
+
+  <!-- 微小星点，让大尺寸图标不空 -->
+  <circle cx="200" cy="55" r="5" fill="#89efd0" opacity="0.9"/>
+  <circle cx="56" cy="70" r="3.5" fill="#f7dda0" opacity="0.85"/>
+</svg>

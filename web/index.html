@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--
+      meta 说明的取舍：不写"最全的旅游地图"这种空话，直接写清数据量与能力。
+      搜索结果的摘要就是这一行，写虚了用户不会点，写实了点击率才上得去。
+    -->
+    <meta
+      name="description"
+      content="中国旅游地图：778 个 A 级景区与名人故居的真实讲解，2,842 个区县边界、41,929 个乡镇范围逐级下钻，测距算路、按兴趣主题生成分日行程，收藏与行程本地保存可导出。"
+    />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <meta name="theme-color" content="#0e322e" />
+    <!-- 不做索引：这是内部工具性质的应用，出现在搜索结果里没有价值 -->
+    <meta name="robots" content="noindex" />
+
+    <title>旅游地图 · 深度旅行导览</title>
+
+    <!-- 分享预览：微信/Twitter 等按 OG 读取，无图片时退化到 title+description -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="旅游地图" />
+    <meta property="og:title" content="旅游地图 · 深度旅行导览" />
+    <meta
+      property="og:description"
+      content="778 个景区的真实讲解 + 41,929 个乡镇逐级下钻 + 测距算路 + 分日行程推荐。"
+    />
+    <meta name="twitter:card" content="summary" />
+
+    <!-- 站点图标统一使用 assets/travel-map.svg 生成的多尺寸 ICO（见 scripts/build-icon.mjs）。
+         这里不要再声明第二个图标 link：浏览器会取最后一个，旧版 emoji 图标会把 ICO 覆盖掉。 -->
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

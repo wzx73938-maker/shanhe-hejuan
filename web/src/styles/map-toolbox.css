@@ -1,0 +1,206 @@
+/* 地图工具箱：筛选 / 推荐路线 / 发现中国 三合一。
+   容器固定在右上、最高 45vh；底部文化地图抽屉从约 54vh 开始，两者不重叠。 */
+.map-toolbox {
+  position: absolute;
+  /* 下移到全局搜索框（top:16 / 高约 40px）之下，避免中等屏宽时横向重叠、点击被 input 拦截 */
+  top: 64px;
+  right: 16px;
+  width: 348px;
+  /* 从 64px 起算仍须留在文化抽屉顶部（约 54vh）之上 */
+  max-height: min(42vh, 400px);
+  display: flex;
+  flex-direction: column;
+  z-index: 810;
+  border: 1px solid var(--panel-border);
+  border-radius: 14px;
+  background: var(--panel-bg);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+  animation: panel-in 0.28s cubic-bezier(0.25, 0.8, 0.3, 1) both;
+}
+
+.map-toolbox[data-collapsed='1'] {
+  width: auto;
+  max-height: none;
+}
+
+.toolbox-tabs {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px;
+  border-bottom: 1px solid rgba(146, 168, 206, 0.16);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.035), transparent);
+}
+
+.map-toolbox[data-collapsed='1'] .toolbox-tabs {
+  border-bottom: none;
+}
+
+.toolbox-tab {
+  flex: 1 1 auto;
+  padding: 5px 8px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-dim);
+  font-size: 11.5px;
+  font-family: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.toolbox-tab span {
+  margin-right: 3px;
+}
+
+.toolbox-tab:hover {
+  color: var(--text);
+  border-color: rgba(146, 168, 206, 0.28);
+}
+
+.toolbox-tab.on {
+  color: #1a1206;
+  background: linear-gradient(180deg, #f0c574, #e4a94b);
+  border-color: transparent;
+  font-weight: 700;
+}
+
+.toolbox-toggle {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  border: 1px solid rgba(146, 168, 206, 0.24);
+  background: transparent;
+  color: var(--text-dim);
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.toolbox-toggle:hover {
+  color: var(--text);
+  background: rgba(146, 168, 206, 0.14);
+}
+
+.toolbox-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 10px 12px 12px;
+}
+
+.toolbox-body::-webkit-scrollbar {
+  width: 7px;
+}
+
+.toolbox-body::-webkit-scrollbar-thumb {
+  background: rgba(146, 168, 206, 0.26);
+  border-radius: 999px;
+}
+
+/* 三个原面板本来各自 absolute 定位；嵌入工具箱后改为普通流式内容。 */
+.toolbox-body .panel {
+  position: relative;
+  left: auto;
+  right: auto;
+  top: auto;
+  bottom: auto;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  animation: none;
+  overflow: visible;
+  z-index: auto;
+}
+
+/* 移动端原规则会隐藏 :not(.is-open) 的筛选面板；嵌入态一律显示 */
+.toolbox-body .filter-panel:not(.is-open) {
+  display: block;
+}
+
+/* 嵌入态不再需要各自的收起/关闭按钮（统一由工具箱右上角的 ▼ 控制） */
+.toolbox-body .panel-close,
+.toolbox-body .panel-collapse,
+.toolbox-body .mobile-tool-close {
+  display: none;
+}
+
+.toolbox-body .panel-title {
+  margin: 0 0 10px;
+  padding: 0;
+  font-size: 13px;
+}
+
+.toolbox-body .discover-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.toolbox-body .discover-title {
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .map-toolbox {
+    left: 8px;
+    right: 8px;
+    top: 62px;
+    width: auto;
+    max-height: 38vh;
+  }
+
+  .map-toolbox[data-collapsed='1'] {
+    left: auto;
+    right: 8px;
+    max-height: none;
+  }
+
+  .toolbox-body {
+    max-height: calc(38vh - 44px);
+    padding: 8px 10px 10px;
+  }
+
+  .toolbox-tab {
+    font-size: 11px;
+    padding: 5px 4px;
+  }
+}
+
+/* 文化地图抽屉展开（且未与详情面板并排）时，工具箱主动收窄高度：
+   三个按钮与内容仍可见可滚动，但不再被抽屉压住下半截。 */
+.app:has(.culture-board[data-collapsed='0'][data-detail='0']) .map-toolbox:not([data-dragged='1']) {
+  max-height: min(30vh, 270px);
+}
+
+/* 右侧固定面板（省 380 / 详情 420 / 行程 400，均 right:16）与工具箱处在同一条右侧带，
+   而面板 z-index(40/45) 高于工具箱(810) 却是在另一个层叠上下文里——
+   实测重叠区命中的是 .detail-panel：工具箱被整块盖住，既看不见也点不到。
+   让位距离与 .culture-board 保持一致，三块 UI 右边界对齐。
+   仅 ≥769px 生效：移动端详情是下半屏 bottom-sheet，工具箱在上方区域，
+   两者本不重叠，让位反而会把工具箱推出屏幕左侧（实测 375px 时 x=-314）。 */
+@media (min-width: 769px) {
+  .app:has(.detail-panel) .map-toolbox:not([data-dragged='1']) { right: 452px; }
+  .app:has(.trip-panel) .map-toolbox:not([data-dragged='1']) { right: 428px; }
+  .app:has(.province-panel) .map-toolbox:not([data-dragged='1']) { right: 408px; }
+}
+
+/* 窄屏（769–1120px）右侧面板打开时，工具箱不再隐藏，而是整体左移让位；
+   min() 保证视口再窄也不会被推出左边界。≤768px 交给点击置顶处理。 */
+@media (min-width: 769px) and (max-width: 1120px) {
+  .app:has(.detail-panel) .map-toolbox { right: min(452px, calc(100vw - 364px)); }
+  .app:has(.trip-panel) .map-toolbox { right: min(428px, calc(100vw - 416px)); }
+  .app:has(.province-panel) .map-toolbox { right: min(408px, calc(100vw - 396px)); }
+}

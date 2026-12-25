@@ -1,0 +1,36 @@
+
+> travel-map@1.0.0 build
+> npm run build --workspace shared && npm run build --workspace server && npm run build --workspace web
+
+
+> travel-map-shared@1.0.0 build
+> tsc -p tsconfig.json
+
+
+> travel-map-server@1.0.0 build
+> tsc -p tsconfig.json
+
+
+> travel-map-web@1.0.0 build
+> tsc --noEmit -p tsconfig.json && vite build
+
+vite v6.4.3 building for production...
+transforming...
+
+images/layers.png referenced in images/layers.png didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+images/layers-2x.png referenced in images/layers-2x.png didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+images/marker-icon.png referenced in images/marker-icon.png didn't resolve at build time, it will remain unchanged to be resolved at runtime
+✓ 60 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   2.11 kB │ gzip:   1.31 kB
+dist/assets/index-BnH9UH2L.css   40.68 kB │ gzip:   8.59 kB
+dist/assets/index-BNBHDXA5.js   388.90 kB │ gzip: 123.92 kB │ map: 1,369.22 kB
+✓ built in 4.19s
+npm notice
+npm notice New major version of npm available! 11.13.0 -> 12.2.2
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.2
+npm notice To update run: npm install -g npm@12.2.2
+npm notice

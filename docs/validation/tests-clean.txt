@@ -1,0 +1,62 @@
+
+> travel-map@1.0.0 test
+> npm run test --workspace server
+
+
+> travel-map-server@1.0.0 test
+> vitest run
+
+
+ RUN  v2.1.9 C:/Users/lenovo/Documents/Codex/2026-11-10/k-y/outputs/travel-map-clean/server
+
+ ✓ src/lib/mock.test.ts (4 tests) 8ms
+ ✓ src/lib/rateLimit.test.ts (2 tests) 6ms
+ ✓ src/lib/recommend.test.ts (36 tests) 33ms
+ ✓ src/lib/geo.test.ts (33 tests) 43ms
+ ✓ src/cli/tests/cli-core.test.ts (70 tests) 39ms
+ ✓ src/app.test.ts (17 tests) 2851ms
+   ✓ travel-map server API > POST /api/route mock 模式返回路线 395ms
+   ✓ travel-map server API > GET /api/search 返回行政区候选（城市带 target adcode） 2019ms
+ ❯ src/cli/tests/cli-e2e.test.ts (49 tests | 1 failed) 23804ms
+   × 真实数据完整性 > 全部景点内容详实（hasDetail=true 且必备节齐全） 55ms
+     → sc-chengdu-panda 缺必备节「核心看点」，实际: 历史背景/核心景点/游玩建议: expected [ '历史背景', '核心景点', '游玩建议' ] to include '核心看点'
+   ✓ 乡镇示意范围（Voronoi 分区） > 大区县（乡镇数最多的几个）也能正常返回 4884ms
+   ✓ 复刻一致性 > 搜索索引条目数与数据规模吻合 2185ms
+   ✓ CLI 子进程 > info status --json 输出可被解析且含关键字段 810ms
+   ✓ CLI 子进程 > search --json 返回 items/total/q 850ms
+   ✓ CLI 子进程 > 所有命令的 --json 输出都可被 JSON.parse 解析 6542ms
+   ✓ 真实工作流 > W5 Agent 自主完成"找景点→查详情→规划路线"（全程 JSON） 3987ms
+   ✓ 真实工作流 > W3 区域下钻链路完整（省→市→区县→乡镇） 940ms
+   ✓ 真实工作流 > W1 跨城行程规划（杭州西湖→苏州→南京） 466ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/cli/tests/cli-e2e.test.ts > 真实数据完整性 > 全部景点内容详实（hasDetail=true 且必备节齐全）
+AssertionError: sc-chengdu-panda 缺必备节「核心看点」，实际: 历史背景/核心景点/游玩建议: expected [ '历史背景', '核心景点', '游玩建议' ] to include '核心看点'
+ ❯ src/cli/tests/cli-e2e.test.ts:129:72
+    127| 
+    128|       for (const req of REQUIRED) {
+    129|         expect(titles, `${a.id} 缺必备节「${req}」，实际: ${titles.joi…
+       |                                                                        ^
+    130|       }
+    131|       expect(VALID_FIRST, `${a.id} 首节「${titles[0]}」不在允许集合 ${…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed | 6 passed (7)
+      Tests  1 failed | 210 passed (211)
+   Start at  23:40:27
+   Duration  28.74s (transform 1.74s, setup 0ms, collect 10.18s, tests 26.78s, environment 3ms, prepare 11.17s)
+
+npm error Lifecycle script `test` failed with error:
+npm error code 1
+npm error path C:\Users\lenovo\Documents\Codex\2026-11-10\k-y\outputs\travel-map-clean\server
+npm error workspace travel-map-server@1.0.0
+npm error location C:\Users\lenovo\Documents\Codex\2026-11-10\k-y\outputs\travel-map-clean\server
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c vitest run
+npm notice
+npm notice New major version of npm available! 11.13.0 -> 12.2.2
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.2
+npm notice To update run: npm install -g npm@12.2.2
+npm notice

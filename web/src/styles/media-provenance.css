@@ -1,0 +1,45 @@
+.media-provenance {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-top: 6px;
+  color: var(--text-dim);
+  font-size: 11px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.media-provenance a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.media-provenance a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.media-provenance a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.detail-hero > .media-provenance {
+  margin-top: 0;
+  padding: 8px 10px;
+}
+
+.detail-gallery > div {
+  min-width: 0;
+}
+
+.media-provenance.lightbox-provenance {
+  margin-top: 6px;
+  color: #aebdcd;
+  align-items: center;
+}
+
+.lightbox-provenance a {
+  color: #a7c8ff;
+}

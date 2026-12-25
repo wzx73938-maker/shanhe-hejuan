@@ -1,0 +1,207 @@
+{
+  "pass": 28,
+  "fail": 2,
+  "info": 10,
+  "results": [
+    {
+      "id": "S2.0 默认全国视图确实触发 overviewSample 抽样",
+      "pass": true,
+      "evidence": "total=136 returned=136 markers全量=781 抽样砍掉=645 条（既有行为，非本轮引入）"
+    },
+    {
+      "id": "S2.mazu 全国视图母题未被抽样腰斩",
+      "pass": true,
+      "evidence": "hash=#/region/100000?tags=intangible | API total=37 returned=37 | 独立期望(按markers实算)=37 | total===returned=true | 被腰斩=false | 脏类型=0 | 前端请求=http://localhost:5173/api/attractions?regionAdcode=100000&tags=intangible"
+    },
+    {
+      "id": "S2.hakka 全国视图母题未被抽样腰斩",
+      "pass": true,
+      "evidence": "hash=#/region/100000?tags=humanity | API total=415 returned=415 | 独立期望(按markers实算)=415 | total===returned=true | 被腰斩=false | 脏类型=0 | 前端请求=http://localhost:5173/api/attractions?regionAdcode=100000&tags=humanity"
+    },
+    {
+      "id": "S2.sunyatsen 全国视图母题未被抽样腰斩",
+      "pass": true,
+      "evidence": "hash=#/region/100000?tags=history | API total=289 returned=289 | 独立期望(按markers实算)=289 | total===returned=true | 被腰斩=false | 脏类型=0 | 前端请求=http://localhost:5173/api/attractions?regionAdcode=100000&tags=history"
+    },
+    {
+      "id": "S2.9 全国视图三母题实际条数",
+      "pass": null,
+      "evidence": "intangible=37 / humanity=415 / history=289 | pageerror=0"
+    },
+    {
+      "id": "S3.1 点专题入口写 hash",
+      "pass": true,
+      "evidence": "hash=#/region/440000?tags=humanity"
+    },
+    {
+      "id": "S3.2 刷新后筛选状态恢复",
+      "pass": false,
+      "evidence": "hash=#/region/440000?tags=humanity | 人文chip aria-pressed=ERR:locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.filter-panel-toggle')\u001b[22m\n\u001b[2m    - locator resolved to <button aria-expanded=\"false\" class=\"filter-panel-toggle\" aria-controls=\"map-filter-panel\">筛选 · 1</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    58 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n | 刷新后前端带 tags=humanity 的请求数=1"
+    },
+    {
+      "id": "S3.3 刷新后说明条显隐",
+      "pass": null,
+      "evidence": "#union-narrative 可见=false —— 局部 state 不写 hash，按设计不持久化"
+    },
+    {
+      "id": "S3.4 快速连点入口 4 次 hash 稳定",
+      "pass": true,
+      "evidence": "hash序列去重=#/region/440000?tags=humanity | 终态=#/region/440000?tags=humanity | 说明条可见=false（偶数次 toggle 回关闭）"
+    },
+    {
+      "id": "S3.5 快速连点不同母题 store/URL 一致",
+      "pass": true,
+      "evidence": "hash序列=#/region/440000?tags=intangible -> #/region/440000?tags=humanity -> #/region/440000?tags=history -> #/region/440000?tags=intangible | 终态=#/region/440000?tags=intangible | 最后前端请求=http://localhost:5173/api/attractions?regionAdcode=440000&tags=intangible"
+    },
+    {
+      "id": "S3.6 入口与既有类型 chip 叠加",
+      "pass": true,
+      "evidence": "仅类型时=#/region/440000?tags=intangible&types=5A | 点入口后=#/region/440000?tags=humanity&types=5A（CLEAR_TAGS 只清 tags，types 保留并叠加）"
+    },
+    {
+      "id": "S3.7 叠加筛选结果与数据实算一致",
+      "pass": true,
+      "evidence": "API total=5 | 实算(813条中非脏+广东+5A+人文)=5"
+    },
+    {
+      "id": "S3.9 pageerror",
+      "pass": null,
+      "evidence": "0"
+    },
+    {
+      "id": "S4.C1 sections 缺 sec-history",
+      "pass": true,
+      "evidence": "历史段落占位=\"true\" 未渲染错误段落=\"true\" | pageerror=0 | consoleError=0 | 对照卡文本长度=145"
+    },
+    {
+      "id": "S4.C2 images[0].url 返回 404 → onError 隐藏",
+      "pass": true,
+      "evidence": "img 数=1 display=none src=/qa-404.png 未出现图片占位=\"true\" | pageerror=0 | consoleError=1 | 对照卡文本长度=146"
+    },
+    {
+      "id": "S4.C3 省份介绍接口 500",
+      "pass": false,
+      "evidence": "省份占位=\"true\" 景点正文仍正常=\"false\" | pageerror=0 | consoleError=2 | 对照卡文本长度=298"
+    },
+    {
+      "id": "S4.C4 景点请求直接 reject",
+      "pass": true,
+      "evidence": "加载失败提示=\"true\" 四个占位齐备=true | pageerror=0 | consoleError=2 | 对照卡文本长度=153"
+    },
+    {
+      "id": "S4.C5 字段类型异常（字符串冒充数组 / 数字冒充字符串）",
+      "pass": true,
+      "evidence": "name降级=\"true\" 占位齐备=true | pageerror=0 | consoleError=0 | 对照卡文本长度=133"
+    },
+    {
+      "id": "S4.C6 组合叠加：双侧 reject + 省份 500",
+      "pass": true,
+      "evidence": "双侧加载失败提示=true/true 省份占位=true/true 图片占位=true/true | pageerror=0 | consoleError=8 | 对照卡文本长度=79"
+    },
+    {
+      "id": "S5.1 markers 总数与脏类型",
+      "pass": true,
+      "evidence": "total=781 脏类型条目=0（数据实算 813-31-1=781）"
+    },
+    {
+      "id": "S5.2 /api/attractions/nearby 以脏条目坐标为圆心",
+      "pass": true,
+      "evidence": "样本=如家酒店（杭州西湖店）(120.1455,30.246) type=hotel | 返回=7 条 | 含该脏ID=false | 脏类型=0"
+    },
+    {
+      "id": "S5.3 /api/recommend/plan",
+      "pass": true,
+      "evidence": "status=200 响应长度=25292 | 命中脏景点ID=0 | 响应含脏类型字面量=无"
+    },
+    {
+      "id": "S5.4 被过滤 ID 直接取详情",
+      "pass": true,
+      "evidence": "id=zj-hangzhou-ht-westlake name=如家酒店（杭州西湖店） status=404 body={\"error\":\"not_found\",\"message\":\"无此景点: zj-hangzhou-ht-westlake\"}"
+    },
+    {
+      "id": "S5.5 搜索「如家酒店」",
+      "pass": true,
+      "evidence": "总命中=0 景点命中=0 脏条目命中=0 | 库中同名词条=如家酒店（杭州西湖店）(hotel)"
+    },
+    {
+      "id": "S5.5 搜索「世茂海峡大厦」",
+      "pass": true,
+      "evidence": "总命中=0 景点命中=0 脏条目命中=0 | 库中同名词条=无"
+    },
+    {
+      "id": "S5.5 搜索「钱江新城」",
+      "pass": true,
+      "evidence": "总命中=0 景点命中=0 脏条目命中=0 | 库中同名词条=杭州钱江新城CBD(urban_residence)"
+    },
+    {
+      "id": "S5.6 /api/attractions/featured 独立复核",
+      "pass": true,
+      "evidence": "分组数=3 条目=36 脏类型=0"
+    },
+    {
+      "id": "S5.9 世茂海峡大厦 & pageerror",
+      "pass": null,
+      "evidence": "库中存在=否 | pageerror=0"
+    },
+    {
+      "id": "S7.375px 无横向溢出",
+      "pass": true,
+      "evidence": "document.scrollWidth=375 innerWidth=375"
+    },
+    {
+      "id": "S7.375px 浮层完整落在视口内",
+      "pass": true,
+      "evidence": "浮层={\"x\":8,\"y\":203,\"w\":359,\"h\":601,\"right\":367,\"bottom\":804} position=fixed z-index=1200"
+    },
+    {
+      "id": "S7.375px 地图未重排（fixed 不参与 flex 流）",
+      "pass": true,
+      "evidence": "before.map={\"x\":0,\"y\":125,\"w\":375,\"h\":687} after.map={\"x\":0,\"y\":125,\"w\":375,\"h\":687}"
+    },
+    {
+      "id": "S7.375px 遮挡与面板冲突",
+      "pass": null,
+      "evidence": "浮层覆盖地图高度≈87% | app-header 底部=125 | 可见面板(z-index/矩形)=[]"
+    },
+    {
+      "id": "S7.375px 打开「我的旅行」后与浮层重叠",
+      "pass": null,
+      "evidence": "{\"zNarrative\":\"1200\",\"overlaps\":[{\"cls\":\"panel trip-panel\",\"z\":\"45\",\"rect\":{\"x\":8,\"y\":422,\"w\":359,\"h\":382}}]}"
+    },
+    {
+      "id": "S7.375px pageerror",
+      "pass": null,
+      "evidence": "0"
+    },
+    {
+      "id": "S7.768px 无横向溢出",
+      "pass": true,
+      "evidence": "document.scrollWidth=768 innerWidth=768"
+    },
+    {
+      "id": "S7.768px 浮层完整落在视口内",
+      "pass": true,
+      "evidence": "浮层={\"x\":8,\"y\":258,\"w\":752,\"h\":758,\"right\":760,\"bottom\":1016} position=fixed z-index=1200"
+    },
+    {
+      "id": "S7.768px 地图未重排（fixed 不参与 flex 流）",
+      "pass": true,
+      "evidence": "before.map={\"x\":0,\"y\":81,\"w\":768,\"h\":943} after.map={\"x\":0,\"y\":81,\"w\":768,\"h\":943}"
+    },
+    {
+      "id": "S7.768px 遮挡与面板冲突",
+      "pass": null,
+      "evidence": "浮层覆盖地图高度≈80% | app-header 底部=81 | 可见面板(z-index/矩形)=[]"
+    },
+    {
+      "id": "S7.768px 打开「我的旅行」后与浮层重叠",
+      "pass": null,
+      "evidence": "{\"zNarrative\":\"1200\",\"overlaps\":[{\"cls\":\"panel trip-panel\",\"z\":\"45\",\"rect\":{\"x\":8,\"y\":657,\"w\":752,\"h\":359}}]}"
+    },
+    {
+      "id": "S7.768px pageerror",
+      "pass": null,
+      "evidence": "0"
+    }
+  ]
+}

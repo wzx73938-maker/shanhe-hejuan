@@ -1,0 +1,78 @@
+{
+  "base": "http://localhost:52678",
+  "projectRoot": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-10\\k-y\\outputs\\travel-map-clean",
+  "results": [
+    {
+      "test": "health_mock",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "test": "media_bytes",
+      "path": "/media/attractions-ai/cs-yuelu.png",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "test": "media_bytes",
+      "path": "/media/attractions/nat-440000-180-1.jpg",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "test": "media_bytes",
+      "path": "/media/provinces/820000-2.jpg",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "test": "http",
+      "path": "/",
+      "status": 200,
+      "bytes": 2111,
+      "ok": true
+    },
+    {
+      "test": "http",
+      "path": "/api/regions/provinces",
+      "status": 200,
+      "bytes": 4494,
+      "ok": true
+    },
+    {
+      "test": "http",
+      "path": "/api/geo/water",
+      "status": 200,
+      "bytes": 4163145,
+      "ok": true
+    },
+    {
+      "test": "http",
+      "path": "/api/recommend/themes",
+      "status": 200,
+      "bytes": 1046,
+      "ok": true
+    },
+    {
+      "test": "mock_route",
+      "status": 200,
+      "ok": true,
+      "result": {
+        "mode": "driving",
+        "origin": [
+          120.1,
+          30.2
+        ],
+        "destination": [
+          120.2,
+          30.3
+        ],
+        "distance": 19837,
+        "duration": 1188,
+        "polyline": "120.100000,30.200000;120.120000,30.220000;120.140000,30.240000;120.160000,30.260000;120.180000,30.280000;120.200000,30.300000",
+        "isMock": true
+      }
+    }
+  ],
+  "ok": true
+}

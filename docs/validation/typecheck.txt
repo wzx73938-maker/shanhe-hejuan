@@ -1,0 +1,17 @@
+
+> travel-map@1.0.0 typecheck
+> npm run typecheck --workspace server && npm run typecheck --workspace web
+
+
+> travel-map-server@1.0.0 typecheck
+> tsc --noEmit -p tsconfig.json
+
+
+> travel-map-web@1.0.0 typecheck
+> tsc --noEmit -p tsconfig.json
+
+npm notice
+npm notice New major version of npm available! 11.13.0 -> 12.2.2
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.2
+npm notice To update run: npm install -g npm@12.2.2
+npm notice

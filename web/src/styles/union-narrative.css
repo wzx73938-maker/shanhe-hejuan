@@ -1,0 +1,268 @@
+/* ===== 「融·合 · 同源山河」专题说明条 =====
+   独立样式文件，只在 UnionNarrative.tsx 内 import，不改 global.css，
+   避免与既有布局/面板样式互相覆盖。浮层定位，不参与 flex 流，展开时不重排地图。 */
+
+.union-entry {
+  border-color: rgba(255, 196, 120, 0.5);
+  color: #ffd8a8;
+  white-space: nowrap;
+}
+.union-entry:hover {
+  background: rgba(255, 196, 120, 0.12);
+}
+
+.union-narrative {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  width: min(1080px, calc(100vw - 32px));
+  max-height: 68vh;
+  overflow-y: auto;
+  /* 原 1200 高于既有根级面板（header 40 / detail 40 / filter 42 / trip 45），
+     会把「我的旅行」等底部面板整块盖住，QA 实测移动端无法操作。
+     取 30：仍高于 .map-wrap(1) —— 浮层照常盖在地图上、几何与外观完全不变；
+     又低于所有既有面板 —— 面板展开时由它们盖在浮层之上，保持完全可操作。
+     只调整层叠顺序，不改定位/尺寸/显隐；说明条的局部 state 仍是 open，
+     不隐藏浮层是为了避免「再点一次入口才恢复」的状态错位。 */
+  z-index: 30;
+  padding: 16px 20px 18px;
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.65;
+  background: var(--panel-bg);
+  border: 1px solid rgba(255, 196, 120, 0.32);
+  border-radius: var(--radius);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(14px);
+}
+
+.union-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.union-head-text { min-width: 0; }
+.union-title {
+  margin: 0;
+  font-size: 18px;
+  letter-spacing: 2px;
+  color: #ffd8a8;
+}
+.union-subtitle {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: var(--text-dim);
+}
+.union-close { flex: none; }
+
+/* 统计条 */
+.union-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 10px;
+  padding: 9px 12px;
+  background: rgba(255, 196, 120, 0.08);
+  border: 1px solid rgba(255, 196, 120, 0.22);
+  border-radius: 8px;
+}
+.union-stat {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #ffcf94;
+  white-space: nowrap;
+}
+.union-stat + .union-stat::before {
+  content: '｜';
+  margin-right: 8px;
+  color: rgba(255, 255, 255, 0.22);
+}
+.union-device {
+  font-weight: 400;
+  color: var(--text-dim);
+}
+
+/* 母题预置按钮 */
+.union-themes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.union-label {
+  font-size: 12px;
+  color: var(--text-dim);
+  margin-right: 2px;
+}
+.union-theme-btn {
+  padding: 5px 12px;
+  font-size: 12.5px;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 120ms ease, border-color 120ms ease;
+}
+.union-theme-btn:hover { background: var(--bg-hover); }
+.union-theme-btn.active {
+  color: #1b1206;
+  background: #ffcf94;
+  border-color: #ffcf94;
+  font-weight: 600;
+}
+.union-theme-hint {
+  flex: 1 1 220px;
+  font-size: 11px;
+  color: var(--text-dim);
+  text-align: right;
+}
+
+/* 对照卡切换 */
+.union-pairs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  border-bottom: 1px solid var(--panel-border);
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+.union-pair-tab {
+  padding: 5px 10px;
+  font-size: 12px;
+  color: var(--text-dim);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.union-pair-tab:hover { color: var(--text); background: var(--bg-hover); }
+.union-pair-tab.active {
+  color: #ffd8a8;
+  background: rgba(255, 196, 120, 0.1);
+  border-color: rgba(255, 196, 120, 0.3);
+}
+
+.union-compare-title {
+  margin: 0 0 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.union-compare-note {
+  margin: 0 0 12px;
+  font-size: 11.5px;
+  color: var(--text-dim);
+}
+.union-compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.union-compare-side {
+  min-width: 0;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--panel-border);
+  border-radius: 10px;
+}
+.union-side-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.union-side-badge {
+  padding: 1px 8px;
+  font-size: 11px;
+  color: #ffd8a8;
+  background: rgba(255, 196, 120, 0.14);
+  border-radius: 999px;
+}
+.union-side-province {
+  font-size: 11.5px;
+  color: var(--text-dim);
+}
+.union-side-name {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+.union-side-img {
+  display: block;
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  background: rgba(255, 255, 255, 0.04);
+}
+.union-side-img-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11.5px;
+  color: var(--text-dim);
+  border: 1px dashed var(--panel-border);
+}
+.union-side-summary {
+  margin: 0 0 8px;
+  font-size: 12.5px;
+}
+.union-side-block { margin-bottom: 8px; }
+.union-side-label {
+  display: block;
+  font-size: 11px;
+  color: var(--text-dim);
+  margin-bottom: 2px;
+}
+.union-side-block p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--text);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.union-side-ref {
+  display: inline-block;
+  font-size: 11px;
+  color: var(--primary);
+  word-break: break-all;
+}
+/* 参考来源链接被协议白名单拒绝后降级为纯文本，不伪装成可点链接 */
+.union-side-ref-plain {
+  color: var(--text-dim);
+}
+.union-side-warn {
+  margin: 6px 0 0;
+  font-size: 11px;
+  color: #ffb96b;
+}
+
+.union-foot {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--panel-border);
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--text-dim);
+}
+
+@media (max-width: 768px) {
+  .union-narrative {
+    width: calc(100vw - 16px);
+    bottom: 8px;
+    /* QA 实测 375×812 时 74vh 覆盖地图约 87%、768×1024 约 80%。
+       收紧到 45vh：地图上半部始终可见；内容仍可在浮层内纵向滚动，不丢功能。
+       层叠顺序沿用基础规则里的 z-index:30（已低于既有面板），此处不再重复声明。 */
+    max-height: 45vh;
+    padding: 12px 14px 14px;
+  }
+  .union-compare-grid { grid-template-columns: 1fr; }
+  .union-theme-hint { text-align: left; }
+  .union-stat + .union-stat::before { content: ''; margin-right: 0; }
+  .union-side-img { height: 96px; }
+}

@@ -1,0 +1,15 @@
+{
+  "sha256_改前": "e15b65130b2c918ebfb172107e6e37bb9a1aa930f7a1fb5cfa17b30498024b82",
+  "常量定义行唯一命中": true,
+  "基线": "total=781 脏类型=0",
+  "改前常量": "export const NON_SCENIC_TYPES: readonly AttractionType[] = ['urban_residence', 'hotel'];",
+  "已临时改为[]": true,
+  "置空后": "total=813 脏类型=32 轮询次数=1",
+  "脏类型分项复现": "urban_residence=31 hotel=1",
+  "已执行恢复写入": true,
+  "恢复后": "total=781 脏类型=0 轮询次数=0",
+  "sha256_改后": "e15b65130b2c918ebfb172107e6e37bb9a1aa930f7a1fb5cfa17b30498024b82",
+  "sha256一致": true,
+  "结论": "已恢复（逐字节一致）",
+  "复验781通过": true
+}

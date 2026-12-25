@@ -1,0 +1,179 @@
+{
+  "pass": 15,
+  "fail": 0,
+  "info": 7,
+  "layout": [
+    {
+      "vp": {
+        "w": 375,
+        "h": 812,
+        "name": "375px"
+      },
+      "nr": {
+        "x": 8,
+        "y": 439,
+        "w": 359,
+        "h": 365,
+        "right": 367,
+        "bottom": 804
+      },
+      "coverPct": 53.1,
+      "viewPct": 45,
+      "z": "30",
+      "tabsOk": true,
+      "allPanel": true
+    },
+    {
+      "vp": {
+        "w": 768,
+        "h": 1024,
+        "name": "768px"
+      },
+      "nr": {
+        "x": 8,
+        "y": 555,
+        "w": 752,
+        "h": 461,
+        "right": 760,
+        "bottom": 1016
+      },
+      "coverPct": 48.9,
+      "viewPct": 45,
+      "z": "30",
+      "tabsOk": true,
+      "allPanel": true
+    },
+    {
+      "vp": {
+        "w": 1440,
+        "h": 900,
+        "name": "1440px"
+      },
+      "nr": {
+        "x": 180,
+        "y": 272,
+        "w": 1080,
+        "h": 612,
+        "right": 1260,
+        "bottom": 884
+      },
+      "coverPct": 71.9,
+      "viewPct": 68,
+      "z": "30",
+      "tabsOk": true,
+      "allPanel": true
+    }
+  ],
+  "results": [
+    {
+      "id": "A.375px 浮层几何/占比",
+      "pass": true,
+      "evidence": "矩形={\"x\":8,\"y\":439,\"w\":359,\"h\":365,\"right\":367,\"bottom\":804} maxH=365.4px clientH=363 scrollH=1584 | 占地图=53.1% 占视口=45% | z=30 pos=fixed | scrollW=375/375 | 地图重排=false"
+    },
+    {
+      "id": "A.375px trip-panel 三点命中",
+      "pass": true,
+      "evidence": "panel={\"x\":8,\"y\":422,\"w\":359,\"h\":382,\"right\":367,\"bottom\":804} z=45 | 三点=468:panel / 613:panel / 758:panel"
+    },
+    {
+      "id": "A.375px 两个 tab 可点",
+      "pass": true,
+      "evidence": "收藏夹 aria-selected=true | 我的行程 aria-selected=true"
+    },
+    {
+      "id": "A.375px 模拟改前 z=1200 对照",
+      "pass": null,
+      "evidence": "三点=468:浮层 / 613:浮层 / 758:浮层 | 恢复后 z=30 inline=\"\""
+    },
+    {
+      "id": "A.375px pageerror",
+      "pass": null,
+      "evidence": "0"
+    },
+    {
+      "id": "A.768px 浮层几何/占比",
+      "pass": true,
+      "evidence": "矩形={\"x\":8,\"y\":555,\"w\":752,\"h\":461,\"right\":760,\"bottom\":1016} maxH=460.8px clientH=459 scrollH=1168 | 占地图=48.9% 占视口=45% | z=30 pos=fixed | scrollW=768/768 | 地图重排=false"
+    },
+    {
+      "id": "A.768px trip-panel 三点命中",
+      "pass": true,
+      "evidence": "panel={\"x\":8,\"y\":657,\"w\":752,\"h\":359,\"right\":760,\"bottom\":1016} z=45 | 三点=700:panel / 837:panel / 973:panel"
+    },
+    {
+      "id": "A.768px 两个 tab 可点",
+      "pass": true,
+      "evidence": "收藏夹 aria-selected=true | 我的行程 aria-selected=true"
+    },
+    {
+      "id": "A.768px 模拟改前 z=1200 对照",
+      "pass": null,
+      "evidence": "三点=700:浮层 / 837:浮层 / 973:浮层 | 恢复后 z=30 inline=\"\""
+    },
+    {
+      "id": "A.768px pageerror",
+      "pass": null,
+      "evidence": "0"
+    },
+    {
+      "id": "A.1440px 浮层几何/占比",
+      "pass": true,
+      "evidence": "矩形={\"x\":180,\"y\":272,\"w\":1080,\"h\":612,\"right\":1260,\"bottom\":884} maxH=612px clientH=610 scrollH=815 | 占地图=71.9% 占视口=68% | z=30 pos=fixed | scrollW=1440/1440 | 地图重排=false"
+    },
+    {
+      "id": "A.1440px trip-panel 三点命中",
+      "pass": true,
+      "evidence": "panel={\"x\":1024,\"y\":65,\"w\":400,\"h\":819,\"right\":1424,\"bottom\":884} z=45 | 三点=163:panel / 475:panel / 786:panel"
+    },
+    {
+      "id": "A.1440px 两个 tab 可点",
+      "pass": true,
+      "evidence": "收藏夹 aria-selected=true | 我的行程 aria-selected=true"
+    },
+    {
+      "id": "A.1440px 模拟改前 z=1200 对照",
+      "pass": null,
+      "evidence": "三点=163:panel / 475:浮层 / 786:浮层 | 恢复后 z=30 inline=\"\""
+    },
+    {
+      "id": "A.1440px pageerror",
+      "pass": null,
+      "evidence": "0"
+    },
+    {
+      "id": "B1 javascript:alert(1)",
+      "pass": true,
+      "evidence": "侧卡<a>数=0 href=[] target=null rel=null | 降级SPAN=SPAN:\"参考来源：QA 参考来源\" title=\"参考来源链接不可用\" | 全页危险协议链接=0 | dialog=0 | pageerror=0"
+    },
+    {
+      "id": "B2 data:text/html",
+      "pass": true,
+      "evidence": "侧卡<a>数=0 href=[] target=null rel=null | 降级SPAN=SPAN:\"参考来源：QA 参考来源\" title=\"参考来源链接不可用\" | 全页危险协议链接=0 | dialog=0 | pageerror=0"
+    },
+    {
+      "id": "B3 相对路径 /evil",
+      "pass": true,
+      "evidence": "侧卡<a>数=0 href=[] target=null rel=null | 降级SPAN=SPAN:\"参考来源：QA 参考来源\" title=\"参考来源链接不可用\" | 全页危险协议链接=0 | dialog=0 | pageerror=0"
+    },
+    {
+      "id": "B4 大写 JAVASCRIPT:",
+      "pass": true,
+      "evidence": "侧卡<a>数=0 href=[] target=null rel=null | 降级SPAN=SPAN:\"参考来源：QA 参考来源\" title=\"参考来源链接不可用\" | 全页危险协议链接=0 | dialog=0 | pageerror=0"
+    },
+    {
+      "id": "B5 正常 https（白名单放行）",
+      "pass": true,
+      "evidence": "侧卡<a>数=1 href=[\"https://example.com/ref?q=1\"] target=_blank rel=noopener noreferrer | 降级SPAN=无 | 全页危险协议链接=0 | dialog=0 | pageerror=0"
+    },
+    {
+      "id": "B6 真实数据（不拦截）",
+      "pass": true,
+      "evidence": "侧卡<a>数=1 href=[\"https://commons.wikimedia.org/wiki/File:Mazu_Temple.jpg\"] target=_blank rel=noopener noreferrer | 降级SPAN=无 | 全页危险协议链接=0 | dialog=0 | pageerror=0"
+    },
+    {
+      "id": "桌面 1440 几何对照",
+      "pass": null,
+      "evidence": "实测={\"x\":180,\"y\":272,\"w\":1080,\"h\":612,\"right\":1260,\"bottom\":884} | 理论(68vh=612,bottom16,width1080)=x180..1260 / y272..884 / h612"
+    }
+  ]
+}

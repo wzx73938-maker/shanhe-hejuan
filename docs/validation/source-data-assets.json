@@ -1,0 +1,179 @@
+{
+  "originalRoot": "D:\\VX\\xwechat_files\\wxid_0o23uzlbeddo22_a7e1\\msg\\file\\2026-11\\travel-map\\travel-map",
+  "cleanRoot": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-10\\k-y\\outputs\\travel-map-clean",
+  "comparisons": {
+    "web/src": {
+      "originalFiles": 30,
+      "cleanFiles": 30,
+      "matchedFiles": 30,
+      "removedAllowed": [],
+      "addedAllowed": [],
+      "mismatches": []
+    },
+    "server/src": {
+      "originalFiles": 48,
+      "cleanFiles": 48,
+      "matchedFiles": 48,
+      "removedAllowed": [],
+      "addedAllowed": [],
+      "mismatches": []
+    },
+    "shared/src": {
+      "originalFiles": 2,
+      "cleanFiles": 2,
+      "matchedFiles": 2,
+      "removedAllowed": [],
+      "addedAllowed": [],
+      "mismatches": []
+    },
+    "config": {
+      "originalFiles": 13,
+      "matchedFiles": 13,
+      "mismatches": []
+    },
+    "data": {
+      "originalFiles": 7589,
+      "cleanFiles": 7517,
+      "matchedFiles": 7517,
+      "removedAllowed": [
+        "attractions-ai-list.txt",
+        "attractions-noimg-list.txt",
+        "attractions-outside-classified.json",
+        "attractions-outside.json",
+        "curated-tasks/11.json",
+        "curated-tasks/12.json",
+        "curated-tasks/13.json",
+        "curated-tasks/14.json",
+        "curated-tasks/15.json",
+        "curated-tasks/21.json",
+        "curated-tasks/22.json",
+        "curated-tasks/23.json",
+        "curated-tasks/31.json",
+        "curated-tasks/32.json",
+        "curated-tasks/33.json",
+        "curated-tasks/34.json",
+        "curated-tasks/35.json",
+        "curated-tasks/36.json",
+        "curated-tasks/37.json",
+        "curated-tasks/41.json",
+        "curated-tasks/42.json",
+        "curated-tasks/43.json",
+        "curated-tasks/44.json",
+        "curated-tasks/45.json",
+        "curated-tasks/46.json",
+        "curated-tasks/50.json",
+        "curated-tasks/51.json",
+        "curated-tasks/52.json",
+        "curated-tasks/53.json",
+        "curated-tasks/54.json",
+        "curated-tasks/61.json",
+        "curated-tasks/62.json",
+        "curated-tasks/63.json",
+        "curated-tasks/64.json",
+        "curated-tasks/65.json",
+        "curated-tasks/71.json",
+        "curated-tasks/81.json",
+        "curated-tasks/82.json",
+        "curated-tasks/key-11.json",
+        "curated-tasks/key-12.json",
+        "curated-tasks/key-13.json",
+        "curated-tasks/key-14.json",
+        "curated-tasks/key-15.json",
+        "curated-tasks/key-21.json",
+        "curated-tasks/key-22.json",
+        "curated-tasks/key-23.json",
+        "curated-tasks/key-31.json",
+        "curated-tasks/key-32.json",
+        "curated-tasks/key-33.json",
+        "curated-tasks/key-34.json",
+        "curated-tasks/key-35.json",
+        "curated-tasks/key-36.json",
+        "curated-tasks/key-37.json",
+        "curated-tasks/key-41.json",
+        "curated-tasks/key-42.json",
+        "curated-tasks/key-43.json",
+        "curated-tasks/key-44.json",
+        "curated-tasks/key-45.json",
+        "curated-tasks/key-46.json",
+        "curated-tasks/key-50.json",
+        "curated-tasks/key-51.json",
+        "curated-tasks/key-52.json",
+        "curated-tasks/key-53.json",
+        "curated-tasks/key-54.json",
+        "curated-tasks/key-61.json",
+        "curated-tasks/key-62.json",
+        "curated-tasks/key-63.json",
+        "curated-tasks/key-64.json",
+        "curated-tasks/key-65.json",
+        "curated-tasks/key-71.json",
+        "curated-tasks/key-81.json",
+        "curated-tasks/key-82.json"
+      ],
+      "addedAllowed": [],
+      "mismatches": []
+    },
+    "scripts": {
+      "originalFiles": 72,
+      "cleanFiles": 73,
+      "matchedFiles": 72,
+      "removedAllowed": [],
+      "addedAllowed": [
+        "README.md"
+      ],
+      "mismatches": []
+    }
+  },
+  "data": {
+    "original": {
+      "attractions": 778,
+      "attractionsWithImages": 766,
+      "provinces": 34,
+      "uniqueAttractionIds": 778,
+      "townFiles": 2846,
+      "townPoints": 41940,
+      "boundaryFiles": 3212,
+      "uniqueMediaPaths": 946,
+      "provinceInfoMedia": 54
+    },
+    "clean": {
+      "attractions": 778,
+      "attractionsWithImages": 766,
+      "provinces": 34,
+      "uniqueAttractionIds": 778,
+      "townFiles": 2846,
+      "townPoints": 41940,
+      "boundaryFiles": 3212,
+      "uniqueMediaPaths": 946,
+      "provinceInfoMedia": 54
+    },
+    "identicalAttractionIds": true,
+    "identicalProvinceAdcodes": true,
+    "identicalBoundaryFiles": true,
+    "identicalTownFiles": true,
+    "identicalTownIdentity": true
+  },
+  "media": {
+    "identicalUniquePaths": true,
+    "identicalProvinceInfoPaths": true,
+    "originalMissing": [],
+    "cleanMissing": [],
+    "originalUnsafe": [],
+    "cleanUnsafe": []
+  },
+  "assets": {
+    "indexPath": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-10\\k-y\\outputs\\travel-map-clean\\web\\dist\\index.html",
+    "references": [
+      "/assets/index-BNBHDXA5.js",
+      "/assets/index-BnH9UH2L.css"
+    ],
+    "checkedFiles": [
+      "assets/index-BNBHDXA5.js",
+      "assets/index-BnH9UH2L.css"
+    ],
+    "externalReferences": [],
+    "failures": [],
+    "ok": true
+  },
+  "failures": [],
+  "ok": true
+}
