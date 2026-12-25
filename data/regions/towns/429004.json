@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "42900450",
+  "name": "胡场镇",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.30702,
+   30.37498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900451",
+  "name": "毛嘴镇",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.03632,
+   30.41572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900452",
+  "name": "三伏潭镇",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.19485,
+   30.37367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900453",
+  "name": "郑场镇",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.03391,
+   30.49022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900454",
+  "name": "剅河镇",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.0901,
+   30.34124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900455",
+  "name": "沙湖镇",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.6794,
+   30.17078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900456",
+  "name": "杨林尾镇",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.51315,
+   30.13611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900457",
+  "name": "彭场镇",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.52143,
+   30.25099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900458",
+  "name": "西流河镇",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.69273,
+   30.31105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900459",
+  "name": "张沟镇",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.37821,
+   30.24733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900460",
+  "name": "郭河镇",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.2979,
+   30.24321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900461",
+  "name": "沔城镇",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.2291,
+   30.19654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900462",
+  "name": "通海口镇",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.15839,
+   30.19521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900463",
+  "name": "陈场镇",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.08544,
+   30.2359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900464",
+  "name": "龙华山街道",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.46108,
+   30.36956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900465",
+  "name": "干河街道",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.42688,
+   30.37396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900466",
+  "name": "沙嘴街道",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.45267,
+   30.35698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900467",
+  "name": "杜湖街道",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.41504,
+   30.33624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900468",
+  "name": "长埫口镇",
+  "parentDistrictAdcode": "429004",
+  "center": [
+   113.5639,
+   30.39678
+  ],
+  "radiusMeters": 3000
+ }
+]

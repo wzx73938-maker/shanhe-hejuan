@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "61072750",
+  "name": "接官亭镇",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   106.25358,
+   33.26565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072751",
+  "name": "两河口镇",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   106.35144,
+   33.34482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072752",
+  "name": "硖口驿镇",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   106.41194,
+   33.20935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072753",
+  "name": "郭镇",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   105.82443,
+   33.32074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072754",
+  "name": "横现河街道",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   106.08113,
+   33.34052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072755",
+  "name": "西淮坝镇",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   105.91244,
+   33.51746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072756",
+  "name": "黑河镇",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   106.4605,
+   33.21583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072757",
+  "name": "白雀寺镇",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   106.08248,
+   33.22241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072758",
+  "name": "乐素河镇",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   106.04085,
+   33.19662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072759",
+  "name": "金家河镇",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   105.96527,
+   33.33532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072760",
+  "name": "徐家坪镇",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   106.05784,
+   33.40319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072761",
+  "name": "白水江镇",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   106.08384,
+   33.57364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072762",
+  "name": "仙台坝镇",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   106.37007,
+   33.38568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072763",
+  "name": "马蹄湾镇",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   106.04379,
+   33.47117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072764",
+  "name": "兴州街道",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   106.15262,
+   33.32977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072765",
+  "name": "观音寺镇",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   106.45864,
+   33.36145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072766",
+  "name": "五龙洞镇",
+  "parentDistrictAdcode": "610727",
+  "center": [
+   106.21505,
+   33.50357
+  ],
+  "radiusMeters": 3000
+ }
+]

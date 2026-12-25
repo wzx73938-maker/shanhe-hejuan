@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "45112150",
+  "name": "凤凰乡",
+  "parentDistrictAdcode": "451121",
+  "center": [
+   111.30622,
+   24.23428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112151",
+  "name": "黄姚镇",
+  "parentDistrictAdcode": "451121",
+  "center": [
+   111.19962,
+   24.24845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112152",
+  "name": "樟木林镇",
+  "parentDistrictAdcode": "451121",
+  "center": [
+   111.26535,
+   24.14318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112153",
+  "name": "北陀镇",
+  "parentDistrictAdcode": "451121",
+  "center": [
+   111.02906,
+   24.00684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112154",
+  "name": "走马镇",
+  "parentDistrictAdcode": "451121",
+  "center": [
+   110.97315,
+   24.26057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112155",
+  "name": "文竹镇",
+  "parentDistrictAdcode": "451121",
+  "center": [
+   110.74224,
+   24.22216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112156",
+  "name": "五将镇",
+  "parentDistrictAdcode": "451121",
+  "center": [
+   110.85825,
+   24.00089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112157",
+  "name": "仙回乡",
+  "parentDistrictAdcode": "451121",
+  "center": [
+   110.67054,
+   24.25626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112158",
+  "name": "富罗镇",
+  "parentDistrictAdcode": "451121",
+  "center": [
+   111.14026,
+   24.00586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112159",
+  "name": "马江镇",
+  "parentDistrictAdcode": "451121",
+  "center": [
+   111.03997,
+   23.87804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112160",
+  "name": "木格乡",
+  "parentDistrictAdcode": "451121",
+  "center": [
+   110.98583,
+   23.80283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112161",
+  "name": "昭平镇",
+  "parentDistrictAdcode": "451121",
+  "center": [
+   110.80772,
+   24.17258
+  ],
+  "radiusMeters": 3000
+ }
+]

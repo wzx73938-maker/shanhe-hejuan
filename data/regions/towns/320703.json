@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "32070350",
+  "name": "连岛街道",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.45153,
+   34.7656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070351",
+  "name": "徐圩街道",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.48823,
+   34.61715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070352",
+  "name": "连云街道",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.45594,
+   34.72925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070353",
+  "name": "墟沟街道",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.36825,
+   34.73986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070354",
+  "name": "云山街道",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.37904,
+   34.6997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070355",
+  "name": "高公岛街道",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.48285,
+   34.70296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070356",
+  "name": "宿城街道",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.43759,
+   34.70131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070357",
+  "name": "东辛农场",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.38438,
+   34.54484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070358",
+  "name": "朝阳街道",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.3031,
+   34.68188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070359",
+  "name": "海州湾街道",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.34509,
+   34.75197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070360",
+  "name": "中云街道",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.35547,
+   34.68468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070361",
+  "name": "连云港经济技术开发区",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.24599,
+   34.72432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070362",
+  "name": "猴嘴街道",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.22875,
+   34.67921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070363",
+  "name": "板桥街道",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.41944,
+   34.65223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070364",
+  "name": "连云港徐圩新区",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.50868,
+   34.61952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070365",
+  "name": "江苏连云经济开发区",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.47002,
+   34.64517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070366",
+  "name": "连云港综合保税区",
+  "parentDistrictAdcode": "320703",
+  "center": [
+   119.32592,
+   34.70808
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "61062650",
+  "name": "周湾镇",
+  "parentDistrictAdcode": "610626",
+  "center": [
+   108.31213,
+   37.27322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062651",
+  "name": "白豹镇",
+  "parentDistrictAdcode": "610626",
+  "center": [
+   108.1232,
+   36.6573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062652",
+  "name": "庙沟镇",
+  "parentDistrictAdcode": "610626",
+  "center": [
+   107.9222,
+   36.88157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062653",
+  "name": "长城镇",
+  "parentDistrictAdcode": "610626",
+  "center": [
+   108.41107,
+   37.3184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062654",
+  "name": "五谷城镇",
+  "parentDistrictAdcode": "610626",
+  "center": [
+   108.37012,
+   37.10737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062655",
+  "name": "吴仓堡镇",
+  "parentDistrictAdcode": "610626",
+  "center": [
+   108.15722,
+   37.05432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062656",
+  "name": "铁边城镇",
+  "parentDistrictAdcode": "610626",
+  "center": [
+   107.85461,
+   36.98954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062657",
+  "name": "长官庙镇",
+  "parentDistrictAdcode": "610626",
+  "center": [
+   108.0103,
+   36.78971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062658",
+  "name": "吴起街道",
+  "parentDistrictAdcode": "610626",
+  "center": [
+   108.19824,
+   36.90724
+  ],
+  "radiusMeters": 3000
+ }
+]

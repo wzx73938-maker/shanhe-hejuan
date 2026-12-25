@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53070201",
+  "name": "大研街道",
+  "parentDistrictAdcode": "530702",
+  "center": [
+   100.2333,
+   26.8833
+  ],
+  "radiusMeters": 2500
+ },
+ {
+  "adcode": "53070202",
+  "name": "束河街道",
+  "parentDistrictAdcode": "530702",
+  "center": [
+   100.2,
+   26.9167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53070203",
+  "name": "西安街道",
+  "parentDistrictAdcode": "530702",
+  "center": [
+   100.2167,
+   26.8833
+  ],
+  "radiusMeters": 2500
+ },
+ {
+  "adcode": "53070250",
+  "name": "七河镇",
+  "parentDistrictAdcode": "530702",
+  "center": [
+   100.27237,
+   26.74811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53070251",
+  "name": "金安镇",
+  "parentDistrictAdcode": "530702",
+  "center": [
+   100.36305,
+   26.87019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53070252",
+  "name": "金江白族乡",
+  "parentDistrictAdcode": "530702",
+  "center": [
+   100.35573,
+   26.62916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53070253",
+  "name": "大东乡",
+  "parentDistrictAdcode": "530702",
+  "center": [
+   100.39489,
+   27.14611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53070254",
+  "name": "金山街道",
+  "parentDistrictAdcode": "530702",
+  "center": [
+   100.25385,
+   26.86521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53070255",
+  "name": "文化街道",
+  "parentDistrictAdcode": "530702",
+  "center": [
+   100.36414,
+   26.96235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53070256",
+  "name": "开南街道",
+  "parentDistrictAdcode": "530702",
+  "center": [
+   100.30046,
+   26.801
+  ],
+  "radiusMeters": 3000
+ }
+]

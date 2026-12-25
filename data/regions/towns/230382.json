@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "23038250",
+  "name": "连珠山镇",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   131.79252,
+   45.50941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038251",
+  "name": "裴德镇",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   131.90235,
+   45.63805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038252",
+  "name": "二人班乡",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   131.71095,
+   45.29654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038253",
+  "name": "兴凯镇",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   132.08015,
+   45.70662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038254",
+  "name": "太平乡",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   131.55605,
+   45.38788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038255",
+  "name": "富源乡",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   131.77425,
+   45.72149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038256",
+  "name": "杨木乡",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   132.44101,
+   45.60566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038257",
+  "name": "柳毛乡",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   132.79604,
+   45.2685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038258",
+  "name": "知一镇",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   132.00349,
+   45.52489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038259",
+  "name": "黑台镇",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   131.62235,
+   45.41541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038260",
+  "name": "白鱼湾镇",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   132.12447,
+   45.37512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038261",
+  "name": "八五五农场",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   131.594,
+   45.72924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038262",
+  "name": "承紫河乡",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   132.3704,
+   45.44346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038263",
+  "name": "当壁镇",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   132.00176,
+   45.27377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038264",
+  "name": "和平朝鲜族乡 화평조선족향",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   131.9014,
+   45.5625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038265",
+  "name": "兴凯湖农场",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   132.80445,
+   45.27134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038266",
+  "name": "兴凯湖乡",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   132.25825,
+   45.4541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038267",
+  "name": "中心街道",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   131.86583,
+   45.53891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038268",
+  "name": "八五七农场",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   132.46931,
+   45.62098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038269",
+  "name": "八五一一农场",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   132.07116,
+   45.71135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038270",
+  "name": "牡丹江管理局",
+  "parentDistrictAdcode": "230382",
+  "center": [
+   131.88074,
+   45.6556
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "45072250",
+  "name": "石埇镇",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.59683,
+   21.9449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072251",
+  "name": "乐民镇",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.51814,
+   22.59553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072252",
+  "name": "六硍镇",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.79242,
+   22.48111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072253",
+  "name": "寨圩镇",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.62918,
+   22.56873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072254",
+  "name": "张黄镇",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.45357,
+   22.00623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072255",
+  "name": "福旺镇",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.55925,
+   22.41021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072256",
+  "name": "江城街道",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.55824,
+   22.2623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072257",
+  "name": "龙门镇",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.46883,
+   22.18088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072258",
+  "name": "平睦镇",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.80251,
+   22.34601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072259",
+  "name": "泉水镇",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.4814,
+   21.90641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072260",
+  "name": "安石镇",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.50893,
+   21.977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072261",
+  "name": "大成镇",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.33339,
+   22.01966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072262",
+  "name": "白石水镇",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.28911,
+   22.09196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072263",
+  "name": "北通镇",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.33193,
+   22.22316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072264",
+  "name": "三合镇",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.42545,
+   22.33159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072265",
+  "name": "官垌镇",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.68178,
+   22.42948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072266",
+  "name": "小江街道",
+  "parentDistrictAdcode": "450722",
+  "center": [
+   109.54683,
+   22.27197
+  ],
+  "radiusMeters": 3000
+ }
+]

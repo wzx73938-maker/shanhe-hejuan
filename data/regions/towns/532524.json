@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "53252450",
+  "name": "甸尾乡",
+  "parentDistrictAdcode": "532524",
+  "center": [
+   102.71424,
+   23.76173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252451",
+  "name": "普雄乡",
+  "parentDistrictAdcode": "532524",
+  "center": [
+   103.03811,
+   23.50401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252452",
+  "name": "岔科镇",
+  "parentDistrictAdcode": "532524",
+  "center": [
+   103.04426,
+   23.86773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252453",
+  "name": "曲江镇",
+  "parentDistrictAdcode": "532524",
+  "center": [
+   102.79274,
+   23.9626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252454",
+  "name": "盘江乡",
+  "parentDistrictAdcode": "532524",
+  "center": [
+   103.13242,
+   24.015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252455",
+  "name": "临安镇",
+  "parentDistrictAdcode": "532524",
+  "center": [
+   102.82479,
+   23.61274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252456",
+  "name": "官厅镇",
+  "parentDistrictAdcode": "532524",
+  "center": [
+   102.72341,
+   23.3996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252457",
+  "name": "面甸镇",
+  "parentDistrictAdcode": "532524",
+  "center": [
+   103.01164,
+   23.63295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252458",
+  "name": "南庄镇",
+  "parentDistrictAdcode": "532524",
+  "center": [
+   102.82283,
+   23.71914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252459",
+  "name": "坡头乡",
+  "parentDistrictAdcode": "532524",
+  "center": [
+   102.85506,
+   23.37169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252460",
+  "name": "青龙镇",
+  "parentDistrictAdcode": "532524",
+  "center": [
+   102.74844,
+   23.55343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252461",
+  "name": "西庄镇",
+  "parentDistrictAdcode": "532524",
+  "center": [
+   102.7668,
+   23.64598
+  ],
+  "radiusMeters": 3000
+ }
+]

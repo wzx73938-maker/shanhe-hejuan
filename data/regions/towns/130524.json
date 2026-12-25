@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "13052450",
+  "name": "内步乡",
+  "parentDistrictAdcode": "130524",
+  "center": [
+   114.63953,
+   37.51381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052451",
+  "name": "王家庄乡",
+  "parentDistrictAdcode": "130524",
+  "center": [
+   114.65155,
+   37.47858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052452",
+  "name": "西汪镇",
+  "parentDistrictAdcode": "130524",
+  "center": [
+   114.69618,
+   37.45445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052453",
+  "name": "固城店镇",
+  "parentDistrictAdcode": "130524",
+  "center": [
+   114.73431,
+   37.59988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052454",
+  "name": "龙华镇",
+  "parentDistrictAdcode": "130524",
+  "center": [
+   114.69769,
+   37.54487
+  ],
+  "radiusMeters": 3000
+ }
+]

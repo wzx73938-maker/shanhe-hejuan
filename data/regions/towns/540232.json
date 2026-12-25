@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "54023250",
+  "name": "拉让乡",
+  "parentDistrictAdcode": "540232",
+  "center": [
+   84.03258,
+   29.76763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023251",
+  "name": "帕羊镇",
+  "parentDistrictAdcode": "540232",
+  "center": [
+   83.47175,
+   30.03828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023252",
+  "name": "隆格尔乡",
+  "parentDistrictAdcode": "540232",
+  "center": [
+   84.00134,
+   31.03586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023253",
+  "name": "琼果乡",
+  "parentDistrictAdcode": "540232",
+  "center": [
+   84.27438,
+   29.86789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023254",
+  "name": "帕江乡",
+  "parentDistrictAdcode": "540232",
+  "center": [
+   84.12869,
+   31.30292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023255",
+  "name": "偏吉乡",
+  "parentDistrictAdcode": "540232",
+  "center": [
+   83.60616,
+   29.75044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023256",
+  "name": "布多乡",
+  "parentDistrictAdcode": "540232",
+  "center": [
+   84.50338,
+   30.20107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023257",
+  "name": "吉玛乡",
+  "parentDistrictAdcode": "540232",
+  "center": [
+   84.36132,
+   30.79505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023258",
+  "name": "纳久乡",
+  "parentDistrictAdcode": "540232",
+  "center": [
+   83.33278,
+   29.88836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023259",
+  "name": "亚热乡",
+  "parentDistrictAdcode": "540232",
+  "center": [
+   83.98737,
+   29.65298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023260",
+  "name": "里孜镇",
+  "parentDistrictAdcode": "540232",
+  "center": [
+   84.04852,
+   29.52611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023261",
+  "name": "吉拉乡",
+  "parentDistrictAdcode": "540232",
+  "center": [
+   83.47147,
+   30.03895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023262",
+  "name": "霍尔巴乡",
+  "parentDistrictAdcode": "540232",
+  "center": [
+   83.40743,
+   30.09416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023263",
+  "name": "仁多乡",
+  "parentDistrictAdcode": "540232",
+  "center": [
+   83.18594,
+   31.27233
+  ],
+  "radiusMeters": 3000
+ }
+]

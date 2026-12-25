@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "62090250",
+  "name": "东洞镇",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.6259,
+   39.5443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090251",
+  "name": "西洞镇",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.45221,
+   39.64885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090252",
+  "name": "下河清镇",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.9739,
+   39.55441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090253",
+  "name": "总寨镇",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.66389,
+   39.64923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090254",
+  "name": "清水镇",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   99.05461,
+   39.36078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090255",
+  "name": "金佛寺镇",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.77299,
+   39.42047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090256",
+  "name": "上坝镇",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.70471,
+   39.60851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090257",
+  "name": "三墩镇",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.72501,
+   39.78397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090258",
+  "name": "银达镇",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.56357,
+   39.80038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090259",
+  "name": "泉湖镇",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.56481,
+   39.74887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090260",
+  "name": "果园镇",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.481,
+   39.78087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090261",
+  "name": "西峰镇",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.46948,
+   39.72733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090262",
+  "name": "铧尖镇",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.6509,
+   39.7112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090263",
+  "name": "丰乐镇",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.89042,
+   39.38358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090264",
+  "name": "东北街街道",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.51681,
+   39.74808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090265",
+  "name": "东南街街道",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.52098,
+   39.7433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090266",
+  "name": "新城街道",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.49011,
+   39.73618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090267",
+  "name": "西南街街道",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.50711,
+   39.74043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090268",
+  "name": "西北街街道",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.50694,
+   39.74502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090269",
+  "name": "玉门油田生活基地街道",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.48671,
+   39.72367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090270",
+  "name": "黄泥堡乡",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.82871,
+   39.71517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090271",
+  "name": "工业园街道",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.49391,
+   39.69769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62090272",
+  "name": "酒泉经济技术开发区",
+  "parentDistrictAdcode": "620902",
+  "center": [
+   98.47083,
+   39.69288
+  ],
+  "radiusMeters": 3000
+ }
+]

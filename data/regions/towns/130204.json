@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13020450",
+  "name": "京华街道",
+  "parentDistrictAdcode": "130204",
+  "center": [
+   118.45385,
+   39.74939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020451",
+  "name": "卑家店镇",
+  "parentDistrictAdcode": "130204",
+  "center": [
+   118.46357,
+   39.7493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020452",
+  "name": "唐家庄街道",
+  "parentDistrictAdcode": "130204",
+  "center": [
+   118.4624,
+   39.74109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020453",
+  "name": "林西街道",
+  "parentDistrictAdcode": "130204",
+  "center": [
+   118.45612,
+   39.7176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020454",
+  "name": "赵各庄街道",
+  "parentDistrictAdcode": "130204",
+  "center": [
+   118.42487,
+   39.76261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020455",
+  "name": "王辇庄乡",
+  "parentDistrictAdcode": "130204",
+  "center": [
+   118.36538,
+   39.74184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020456",
+  "name": "习家套乡",
+  "parentDistrictAdcode": "130204",
+  "center": [
+   118.40457,
+   39.72393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020457",
+  "name": "大庄坨乡",
+  "parentDistrictAdcode": "130204",
+  "center": [
+   118.45315,
+   39.71053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020458",
+  "name": "范各庄镇",
+  "parentDistrictAdcode": "130204",
+  "center": [
+   118.45491,
+   39.64958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020459",
+  "name": "古冶街道",
+  "parentDistrictAdcode": "130204",
+  "center": [
+   118.43622,
+   39.72824
+  ],
+  "radiusMeters": 3000
+ }
+]

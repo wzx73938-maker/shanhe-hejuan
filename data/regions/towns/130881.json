@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "13088150",
+  "name": "平泉镇",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.6958,
+   41.01078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088151",
+  "name": "台头山镇",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   119.04834,
+   41.09687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088152",
+  "name": "杨树岭镇",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.88424,
+   40.99641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088153",
+  "name": "卧龙镇",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.74374,
+   41.08145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088154",
+  "name": "七沟镇",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.45889,
+   41.00285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088155",
+  "name": "党坝镇",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.59987,
+   40.7711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088156",
+  "name": "小寺沟镇",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.62911,
+   40.88382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088157",
+  "name": "榆树林子镇",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   119.20137,
+   41.25892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088158",
+  "name": "茅兰沟乡",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.84786,
+   41.20116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088159",
+  "name": "平北镇",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.81241,
+   41.29046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088160",
+  "name": "北五十家子镇",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.81406,
+   41.35297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088161",
+  "name": "桲椤树镇",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.78859,
+   40.73248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088162",
+  "name": "道虎沟乡",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.75901,
+   40.93815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088163",
+  "name": "黄土梁子镇",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.77261,
+   41.22014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088164",
+  "name": "南五十家子镇",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.64438,
+   40.91331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088165",
+  "name": "七家岱乡",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.64002,
+   41.18306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088166",
+  "name": "青河镇",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.85289,
+   40.89247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088167",
+  "name": "王土房乡",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.53723,
+   41.10524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13088168",
+  "name": "柳溪镇",
+  "parentDistrictAdcode": "130881",
+  "center": [
+   118.64992,
+   41.23484
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "13112450",
+  "name": "大尹村镇",
+  "parentDistrictAdcode": "131124",
+  "center": [
+   115.82262,
+   38.31132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112451",
+  "name": "大官亭镇",
+  "parentDistrictAdcode": "131124",
+  "center": [
+   115.76513,
+   38.3296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112452",
+  "name": "留楚镇",
+  "parentDistrictAdcode": "131124",
+  "center": [
+   115.83587,
+   38.17686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112453",
+  "name": "王同岳镇",
+  "parentDistrictAdcode": "131124",
+  "center": [
+   115.7113,
+   38.20215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112454",
+  "name": "东里满镇",
+  "parentDistrictAdcode": "131124",
+  "center": [
+   115.59783,
+   38.13093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112455",
+  "name": "五公镇",
+  "parentDistrictAdcode": "131124",
+  "center": [
+   115.69158,
+   38.13385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112456",
+  "name": "饶阳镇",
+  "parentDistrictAdcode": "131124",
+  "center": [
+   115.73241,
+   38.23857
+  ],
+  "radiusMeters": 3000
+ }
+]

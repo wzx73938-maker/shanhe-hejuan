@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "21012350",
+  "name": "郝官屯镇",
+  "parentDistrictAdcode": "210123",
+  "center": [
+   123.49456,
+   42.6742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012351",
+  "name": "北四家子乡",
+  "parentDistrictAdcode": "210123",
+  "center": [
+   123.49341,
+   42.85125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012352",
+  "name": "二牛所口镇",
+  "parentDistrictAdcode": "210123",
+  "center": [
+   123.16008,
+   42.76625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012353",
+  "name": "张强镇",
+  "parentDistrictAdcode": "210123",
+  "center": [
+   123.00038,
+   42.68469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012354",
+  "name": "沙金台乡",
+  "parentDistrictAdcode": "210123",
+  "center": [
+   122.89396,
+   42.67599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012355",
+  "name": "柳树屯乡",
+  "parentDistrictAdcode": "210123",
+  "center": [
+   122.97294,
+   42.62861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012356",
+  "name": "海洲窝堡乡",
+  "parentDistrictAdcode": "210123",
+  "center": [
+   123.37574,
+   42.94101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012357",
+  "name": "两家子乡",
+  "parentDistrictAdcode": "210123",
+  "center": [
+   123.49379,
+   42.77709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012358",
+  "name": "东关街道",
+  "parentDistrictAdcode": "210123",
+  "center": [
+   123.35466,
+   42.70352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012359",
+  "name": "西关屯乡",
+  "parentDistrictAdcode": "210123",
+  "center": [
+   123.17546,
+   42.57726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012360",
+  "name": "方家屯镇",
+  "parentDistrictAdcode": "210123",
+  "center": [
+   123.2312,
+   42.62766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012361",
+  "name": "东升乡",
+  "parentDistrictAdcode": "210123",
+  "center": [
+   123.13534,
+   42.6533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012362",
+  "name": "北三家子街道",
+  "parentDistrictAdcode": "210123",
+  "center": [
+   123.46728,
+   42.96572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012363",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "210123",
+  "center": [
+   123.35234,
+   42.75074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012364",
+  "name": "小城子镇",
+  "parentDistrictAdcode": "210123",
+  "center": [
+   123.21065,
+   42.8907
+  ],
+  "radiusMeters": 3000
+ }
+]

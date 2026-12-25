@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "14072350",
+  "name": "青城镇",
+  "parentDistrictAdcode": "140723",
+  "center": [
+   113.8698,
+   37.3168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072351",
+  "name": "平松乡",
+  "parentDistrictAdcode": "140723",
+  "center": [
+   113.65567,
+   37.26775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072352",
+  "name": "横岭镇",
+  "parentDistrictAdcode": "140723",
+  "center": [
+   113.179,
+   37.30291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072353",
+  "name": "牛川乡",
+  "parentDistrictAdcode": "140723",
+  "center": [
+   113.70897,
+   37.39174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072354",
+  "name": "义兴镇",
+  "parentDistrictAdcode": "140723",
+  "center": [
+   113.57472,
+   37.33093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072355",
+  "name": "松烟镇",
+  "parentDistrictAdcode": "140723",
+  "center": [
+   113.71004,
+   37.19846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072356",
+  "name": "马坊乡",
+  "parentDistrictAdcode": "140723",
+  "center": [
+   113.24223,
+   37.53361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072357",
+  "name": "李阳镇",
+  "parentDistrictAdcode": "140723",
+  "center": [
+   113.61387,
+   37.40786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072358",
+  "name": "喂马乡",
+  "parentDistrictAdcode": "140723",
+  "center": [
+   113.52324,
+   37.26458
+  ],
+  "radiusMeters": 3000
+ }
+]

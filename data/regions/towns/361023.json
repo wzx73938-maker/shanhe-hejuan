@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "36102350",
+  "name": "白舍镇",
+  "parentDistrictAdcode": "361023",
+  "center": [
+   116.44206,
+   27.0427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102351",
+  "name": "东坪乡",
+  "parentDistrictAdcode": "361023",
+  "center": [
+   116.68753,
+   27.30648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102352",
+  "name": "傅坊乡",
+  "parentDistrictAdcode": "361023",
+  "center": [
+   116.59945,
+   26.97066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102353",
+  "name": "莱溪乡",
+  "parentDistrictAdcode": "361023",
+  "center": [
+   116.57893,
+   27.20778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102354",
+  "name": "洽湾镇",
+  "parentDistrictAdcode": "361023",
+  "center": [
+   116.57959,
+   27.27067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102355",
+  "name": "桑田镇",
+  "parentDistrictAdcode": "361023",
+  "center": [
+   116.57126,
+   27.1223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102356",
+  "name": "三溪乡",
+  "parentDistrictAdcode": "361023",
+  "center": [
+   116.39854,
+   27.14072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102357",
+  "name": "市山镇",
+  "parentDistrictAdcode": "361023",
+  "center": [
+   116.50206,
+   27.21118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102358",
+  "name": "太和镇",
+  "parentDistrictAdcode": "361023",
+  "center": [
+   116.61706,
+   27.04891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102359",
+  "name": "紫霄镇",
+  "parentDistrictAdcode": "361023",
+  "center": [
+   116.28731,
+   27.01427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102360",
+  "name": "琴城镇",
+  "parentDistrictAdcode": "361023",
+  "center": [
+   116.5392,
+   27.20808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102361",
+  "name": "太源乡",
+  "parentDistrictAdcode": "361023",
+  "center": [
+   116.65918,
+   27.1583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102362",
+  "name": "沙岗",
+  "parentDistrictAdcode": "361023",
+  "center": [
+   116.4354,
+   27.24582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102363",
+  "name": "中和",
+  "parentDistrictAdcode": "361023",
+  "center": [
+   116.48881,
+   27.02767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102364",
+  "name": "波罗",
+  "parentDistrictAdcode": "361023",
+  "center": [
+   116.40556,
+   27.00549
+  ],
+  "radiusMeters": 3000
+ }
+]

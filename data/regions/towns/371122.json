@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "37112250",
+  "name": "安庄镇",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.80755,
+   35.81065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112251",
+  "name": "浮来山街道",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.79355,
+   35.6301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112252",
+  "name": "峤山镇",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.93933,
+   35.64382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112253",
+  "name": "洛河镇",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.82697,
+   35.74776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112254",
+  "name": "桑园镇",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   119.04177,
+   35.67052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112255",
+  "name": "阎庄街道",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.82797,
+   35.66477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112256",
+  "name": "招贤镇",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.9294,
+   35.7242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112257",
+  "name": "龙山镇",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.99255,
+   35.51432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112258",
+  "name": "寨里河镇",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.92036,
+   35.46494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112259",
+  "name": "城阳街道",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.83453,
+   35.5869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112260",
+  "name": "店子集街道",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.91037,
+   35.57931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112261",
+  "name": "陵阳街道",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.88558,
+   35.5384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112262",
+  "name": "夏庄镇",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.68876,
+   35.4147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112263",
+  "name": "东莞镇",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.96946,
+   35.98703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112264",
+  "name": "刘官庄镇",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.79462,
+   35.51595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112265",
+  "name": "果庄镇",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.75586,
+   35.77369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112266",
+  "name": "碁山镇",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.88668,
+   35.8713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112267",
+  "name": "库山镇",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.97335,
+   35.91736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112268",
+  "name": "小店镇",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.80354,
+   35.41629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112269",
+  "name": "长岭镇",
+  "parentDistrictAdcode": "371122",
+  "center": [
+   118.83681,
+   35.47876
+  ],
+  "radiusMeters": 3000
+ }
+]

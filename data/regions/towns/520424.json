@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "52042450",
+  "name": "岗乌镇",
+  "parentDistrictAdcode": "520424",
+  "center": [
+   105.3397,
+   25.96137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042451",
+  "name": "白水镇",
+  "parentDistrictAdcode": "520424",
+  "center": [
+   105.66228,
+   25.97237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042452",
+  "name": "顶云街道",
+  "parentDistrictAdcode": "520424",
+  "center": [
+   105.55856,
+   25.9429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042453",
+  "name": "关索街道",
+  "parentDistrictAdcode": "520424",
+  "center": [
+   105.61997,
+   25.94794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042454",
+  "name": "沙营镇",
+  "parentDistrictAdcode": "520424",
+  "center": [
+   105.42649,
+   25.97113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042455",
+  "name": "新铺镇",
+  "parentDistrictAdcode": "520424",
+  "center": [
+   105.423,
+   25.86581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042456",
+  "name": "永宁镇",
+  "parentDistrictAdcode": "520424",
+  "center": [
+   105.48792,
+   25.9062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042457",
+  "name": "断桥镇",
+  "parentDistrictAdcode": "520424",
+  "center": [
+   105.64532,
+   25.88611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042458",
+  "name": "上关镇",
+  "parentDistrictAdcode": "520424",
+  "center": [
+   105.62212,
+   25.82075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042459",
+  "name": "普利乡",
+  "parentDistrictAdcode": "520424",
+  "center": [
+   105.54713,
+   25.7659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042460",
+  "name": "花江镇",
+  "parentDistrictAdcode": "520424",
+  "center": [
+   105.60991,
+   25.7465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042461",
+  "name": "龙潭街道",
+  "parentDistrictAdcode": "520424",
+  "center": [
+   105.61913,
+   25.93636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042462",
+  "name": "坡贡镇",
+  "parentDistrictAdcode": "520424",
+  "center": [
+   105.56812,
+   26.03048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042463",
+  "name": "百合街道",
+  "parentDistrictAdcode": "520424",
+  "center": [
+   105.5916,
+   25.91038
+  ],
+  "radiusMeters": 3000
+ }
+]

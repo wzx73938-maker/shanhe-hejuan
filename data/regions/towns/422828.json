@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "42282850",
+  "name": "铁炉乡",
+  "parentDistrictAdcode": "422828",
+  "center": [
+   110.50679,
+   29.73438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282851",
+  "name": "五里乡",
+  "parentDistrictAdcode": "422828",
+  "center": [
+   110.35001,
+   29.89399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282852",
+  "name": "燕子镇",
+  "parentDistrictAdcode": "422828",
+  "center": [
+   110.22256,
+   29.96319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282853",
+  "name": "容美镇",
+  "parentDistrictAdcode": "422828",
+  "center": [
+   110.03351,
+   29.88829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282854",
+  "name": "太平镇",
+  "parentDistrictAdcode": "422828",
+  "center": [
+   109.92742,
+   29.82916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282855",
+  "name": "下坪乡",
+  "parentDistrictAdcode": "422828",
+  "center": [
+   110.13904,
+   30.05749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282856",
+  "name": "中营镇",
+  "parentDistrictAdcode": "422828",
+  "center": [
+   109.9826,
+   29.97693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282857",
+  "name": "走马镇",
+  "parentDistrictAdcode": "422828",
+  "center": [
+   110.42625,
+   29.82439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282858",
+  "name": "邬阳乡",
+  "parentDistrictAdcode": "422828",
+  "center": [
+   110.1677,
+   30.1813
+  ],
+  "radiusMeters": 3000
+ }
+]

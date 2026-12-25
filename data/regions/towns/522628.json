@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "52262850",
+  "name": "启蒙镇",
+  "parentDistrictAdcode": "522628",
+  "center": [
+   109.01654,
+   26.48946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262851",
+  "name": "平秋镇",
+  "parentDistrictAdcode": "522628",
+  "center": [
+   109.04729,
+   26.6665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262852",
+  "name": "河口乡",
+  "parentDistrictAdcode": "522628",
+  "center": [
+   108.91275,
+   26.5544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262853",
+  "name": "敦寨镇",
+  "parentDistrictAdcode": "522628",
+  "center": [
+   109.27094,
+   26.49916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262854",
+  "name": "新化乡",
+  "parentDistrictAdcode": "522628",
+  "center": [
+   109.197,
+   26.40868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262855",
+  "name": "隆里乡",
+  "parentDistrictAdcode": "522628",
+  "center": [
+   109.10341,
+   26.4173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262856",
+  "name": "茅坪镇",
+  "parentDistrictAdcode": "522628",
+  "center": [
+   109.2428,
+   26.73524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262857",
+  "name": "三江镇",
+  "parentDistrictAdcode": "522628",
+  "center": [
+   109.2011,
+   26.67758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262858",
+  "name": "偶里乡",
+  "parentDistrictAdcode": "522628",
+  "center": [
+   109.15143,
+   26.59113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262859",
+  "name": "铜鼓镇",
+  "parentDistrictAdcode": "522628",
+  "center": [
+   109.31441,
+   26.57057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262860",
+  "name": "固本乡",
+  "parentDistrictAdcode": "522628",
+  "center": [
+   108.88553,
+   26.43651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262861",
+  "name": "大同乡",
+  "parentDistrictAdcode": "522628",
+  "center": [
+   109.24123,
+   26.65373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262862",
+  "name": "平略镇",
+  "parentDistrictAdcode": "522628",
+  "center": [
+   109.10399,
+   26.59952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262863",
+  "name": "钟灵乡",
+  "parentDistrictAdcode": "522628",
+  "center": [
+   109.14544,
+   26.48945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262864",
+  "name": "彦洞乡",
+  "parentDistrictAdcode": "522628",
+  "center": [
+   108.91895,
+   26.6246
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "41050250",
+  "name": "高庄镇",
+  "parentDistrictAdcode": "410502",
+  "center": [
+   114.43804,
+   36.04584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050251",
+  "name": "宝莲寺镇",
+  "parentDistrictAdcode": "410502",
+  "center": [
+   114.36949,
+   36.00653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050252",
+  "name": "北大街街道",
+  "parentDistrictAdcode": "410502",
+  "center": [
+   114.34969,
+   36.10182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050253",
+  "name": "东大街街道",
+  "parentDistrictAdcode": "410502",
+  "center": [
+   114.35691,
+   36.09506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050254",
+  "name": "东关街道",
+  "parentDistrictAdcode": "410502",
+  "center": [
+   114.3776,
+   36.0936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050255",
+  "name": "光华路街道",
+  "parentDistrictAdcode": "410502",
+  "center": [
+   114.37671,
+   36.08504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050256",
+  "name": "南关街道",
+  "parentDistrictAdcode": "410502",
+  "center": [
+   114.35512,
+   36.08163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050257",
+  "name": "甜水井街道",
+  "parentDistrictAdcode": "410502",
+  "center": [
+   114.35808,
+   36.10173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050258",
+  "name": "头二三道街街道",
+  "parentDistrictAdcode": "410502",
+  "center": [
+   114.36255,
+   36.09613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050259",
+  "name": "西大街街道",
+  "parentDistrictAdcode": "410502",
+  "center": [
+   114.34975,
+   36.09422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050260",
+  "name": "西关街道",
+  "parentDistrictAdcode": "410502",
+  "center": [
+   114.34273,
+   36.08677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050261",
+  "name": "永明路街道",
+  "parentDistrictAdcode": "410502",
+  "center": [
+   114.40784,
+   36.10508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050262",
+  "name": "中华路街道",
+  "parentDistrictAdcode": "410502",
+  "center": [
+   114.41078,
+   36.08495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050263",
+  "name": "紫薇大道街道",
+  "parentDistrictAdcode": "410502",
+  "center": [
+   114.37918,
+   36.10309
+  ],
+  "radiusMeters": 3000
+ }
+]

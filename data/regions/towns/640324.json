@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "64032450",
+  "name": "韦州镇",
+  "parentDistrictAdcode": "640324",
+  "center": [
+   106.47951,
+   37.28834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032451",
+  "name": "下马关镇",
+  "parentDistrictAdcode": "640324",
+  "center": [
+   106.45518,
+   37.11508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032452",
+  "name": "豫海镇",
+  "parentDistrictAdcode": "640324",
+  "center": [
+   105.91542,
+   36.97836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032453",
+  "name": "兴隆乡",
+  "parentDistrictAdcode": "640324",
+  "center": [
+   105.85338,
+   36.92392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032454",
+  "name": "王团镇",
+  "parentDistrictAdcode": "640324",
+  "center": [
+   106.00052,
+   36.8654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032455",
+  "name": "丁塘镇",
+  "parentDistrictAdcode": "640324",
+  "center": [
+   105.85255,
+   37.01875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032456",
+  "name": "河西镇",
+  "parentDistrictAdcode": "640324",
+  "center": [
+   105.80612,
+   37.09966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032457",
+  "name": "预旺镇",
+  "parentDistrictAdcode": "640324",
+  "center": [
+   106.37731,
+   36.82757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032458",
+  "name": "马高庄乡",
+  "parentDistrictAdcode": "640324",
+  "center": [
+   106.44776,
+   36.87574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032459",
+  "name": "张家塬乡",
+  "parentDistrictAdcode": "640324",
+  "center": [
+   106.33648,
+   36.70634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032460",
+  "name": "田老庄镇",
+  "parentDistrictAdcode": "640324",
+  "center": [
+   106.17759,
+   37.01297
+  ],
+  "radiusMeters": 3000
+ }
+]

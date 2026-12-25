@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "22240450",
+  "name": "杨泡乡 양포향",
+  "parentDistrictAdcode": "222404",
+  "center": [
+   130.50342,
+   42.90467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240451",
+  "name": "英安镇 영안진",
+  "parentDistrictAdcode": "222404",
+  "center": [
+   130.29112,
+   42.88871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240452",
+  "name": "密江乡 밀강향",
+  "parentDistrictAdcode": "222404",
+  "center": [
+   130.14469,
+   42.99599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240453",
+  "name": "板石镇 반석진",
+  "parentDistrictAdcode": "222404",
+  "center": [
+   130.3475,
+   42.78203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240454",
+  "name": "敬信镇 경신진",
+  "parentDistrictAdcode": "222404",
+  "center": [
+   130.47951,
+   42.63839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240455",
+  "name": "春化镇 춘화진",
+  "parentDistrictAdcode": "222404",
+  "center": [
+   131.08214,
+   43.19519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240456",
+  "name": "哈达门乡 하다문향",
+  "parentDistrictAdcode": "222404",
+  "center": [
+   130.49254,
+   42.93382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240457",
+  "name": "河南街道 하남가두",
+  "parentDistrictAdcode": "222404",
+  "center": [
+   130.37546,
+   42.86214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240458",
+  "name": "靖和街道 정화가두",
+  "parentDistrictAdcode": "222404",
+  "center": [
+   130.37181,
+   42.88047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240459",
+  "name": "近海街道 근해가두",
+  "parentDistrictAdcode": "222404",
+  "center": [
+   130.39733,
+   42.8421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240460",
+  "name": "马川子乡 마천자향",
+  "parentDistrictAdcode": "222404",
+  "center": [
+   130.42491,
+   42.8738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240461",
+  "name": "三家子乡 삼가자향",
+  "parentDistrictAdcode": "222404",
+  "center": [
+   130.30859,
+   42.83814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240462",
+  "name": "新安街道 신안가두",
+  "parentDistrictAdcode": "222404",
+  "center": [
+   130.35872,
+   42.86156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240463",
+  "name": "海东街道 해동가두",
+  "parentDistrictAdcode": "222404",
+  "center": [
+   130.35753,
+   42.8794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240464",
+  "name": "珲春边境经济合作区 훈춘변경경제합작구",
+  "parentDistrictAdcode": "222404",
+  "center": [
+   130.39671,
+   42.83938
+  ],
+  "radiusMeters": 3000
+ }
+]

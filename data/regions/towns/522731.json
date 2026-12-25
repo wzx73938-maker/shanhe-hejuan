@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "52273150",
+  "name": "摆金镇",
+  "parentDistrictAdcode": "522731",
+  "center": [
+   106.81732,
+   26.09901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273151",
+  "name": "芦山镇",
+  "parentDistrictAdcode": "522731",
+  "center": [
+   106.49131,
+   25.92731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273152",
+  "name": "雅水镇",
+  "parentDistrictAdcode": "522731",
+  "center": [
+   106.75517,
+   25.97337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273153",
+  "name": "岗度镇",
+  "parentDistrictAdcode": "522731",
+  "center": [
+   106.96019,
+   26.1805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273154",
+  "name": "宁旺乡",
+  "parentDistrictAdcode": "522731",
+  "center": [
+   106.89427,
+   26.10981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273155",
+  "name": "涟江街道",
+  "parentDistrictAdcode": "522731",
+  "center": [
+   106.65084,
+   26.12172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273156",
+  "name": "好花红镇",
+  "parentDistrictAdcode": "522731",
+  "center": [
+   106.59334,
+   26.0133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273157",
+  "name": "羡塘镇",
+  "parentDistrictAdcode": "522731",
+  "center": [
+   106.8022,
+   25.79913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273158",
+  "name": "断杉镇",
+  "parentDistrictAdcode": "522731",
+  "center": [
+   106.58119,
+   25.82838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273159",
+  "name": "三都镇",
+  "parentDistrictAdcode": "522731",
+  "center": [
+   106.61451,
+   26.04656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273160",
+  "name": "王佑镇",
+  "parentDistrictAdcode": "522731",
+  "center": [
+   106.49766,
+   25.82152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273161",
+  "name": "濛江街道",
+  "parentDistrictAdcode": "522731",
+  "center": [
+   106.67889,
+   26.18635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273162",
+  "name": "明田街道",
+  "parentDistrictAdcode": "522731",
+  "center": [
+   106.68725,
+   26.21809
+  ],
+  "radiusMeters": 3000
+ }
+]

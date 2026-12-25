@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "13022750",
+  "name": "白庙子镇",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.27683,
+   40.18541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022751",
+  "name": "东荒峪镇",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.40386,
+   40.20307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022752",
+  "name": "旧城乡",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.34755,
+   40.17008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022753",
+  "name": "洒河桥镇",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.25594,
+   40.3291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022754",
+  "name": "三屯营镇",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.20458,
+   40.2159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022755",
+  "name": "兴城镇",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.30912,
+   40.14101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022756",
+  "name": "东莲花院镇",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.41833,
+   39.98513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022757",
+  "name": "汉儿庄镇",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.22264,
+   40.36526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022758",
+  "name": "金厂峪镇",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.46647,
+   40.31413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022759",
+  "name": "滦阳镇",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.29892,
+   40.36856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022760",
+  "name": "栗乡街道",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.30553,
+   40.14434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022761",
+  "name": "罗家屯镇",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.56461,
+   40.1748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022762",
+  "name": "上营镇",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.49952,
+   40.38791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022763",
+  "name": "太平寨镇",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.53254,
+   40.23595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022764",
+  "name": "新集镇",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.40466,
+   40.09738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022765",
+  "name": "新庄子镇",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.29782,
+   40.06685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022766",
+  "name": "尹庄乡",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.49236,
+   40.12637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022767",
+  "name": "渔户寨乡",
+  "parentDistrictAdcode": "130227",
+  "center": [
+   118.39058,
+   40.26853
+  ],
+  "radiusMeters": 3000
+ }
+]

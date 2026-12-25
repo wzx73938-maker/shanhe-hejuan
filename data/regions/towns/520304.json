@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "52030450",
+  "name": "三合镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.76901,
+   27.4148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030451",
+  "name": "乌江镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.78786,
+   27.3085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030452",
+  "name": "龙坑街道",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.85822,
+   27.58532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030453",
+  "name": "鸭溪镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.66973,
+   27.5791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030454",
+  "name": "枫香镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.53509,
+   27.60579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030455",
+  "name": "苟江镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.84961,
+   27.46809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030456",
+  "name": "三岔镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.90743,
+   27.51448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030457",
+  "name": "新民镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.92157,
+   27.34532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030458",
+  "name": "尚嵇镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.96574,
+   27.37723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030459",
+  "name": "石板镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.74711,
+   27.50943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030460",
+  "name": "乐山镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.67284,
+   27.64106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030461",
+  "name": "南白街道",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.83365,
+   27.53556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030462",
+  "name": "团溪镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   107.13288,
+   27.467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030463",
+  "name": "马蹄镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.49675,
+   27.52707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030464",
+  "name": "泮水镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.36685,
+   27.5194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030465",
+  "name": "洪关乡",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.33478,
+   27.60504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030466",
+  "name": "茅栗镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   107.02762,
+   27.40444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030467",
+  "name": "铁厂镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   107.21216,
+   27.44865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030468",
+  "name": "西坪镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   107.21984,
+   27.52475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030469",
+  "name": "龙坪镇",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   107.03282,
+   27.55739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030470",
+  "name": "平正乡",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.50699,
+   27.6823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030471",
+  "name": "桂花桥街道",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.8581,
+   27.57932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030472",
+  "name": "影山湖街道",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.87202,
+   27.53309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030473",
+  "name": "播南街道",
+  "parentDistrictAdcode": "520304",
+  "center": [
+   106.82251,
+   27.51919
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "13098450",
+  "name": "河间经济开发东区",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.38609,
+   38.49195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098451",
+  "name": "兴村镇",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   115.99386,
+   38.50721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098452",
+  "name": "束城镇",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.39081,
+   38.53816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098453",
+  "name": "黎民居镇",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.50894,
+   38.43398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098454",
+  "name": "沙洼镇",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.17051,
+   38.41415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098455",
+  "name": "龙华店乡",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.08797,
+   38.35234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098456",
+  "name": "尊祖庄镇",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.37653,
+   38.47459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098457",
+  "name": "故仙镇",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.40338,
+   38.41922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098458",
+  "name": "瀛州路街道",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.1146,
+   38.44268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098459",
+  "name": "留古寺镇",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.22107,
+   38.53621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098460",
+  "name": "城垣西路街道",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.08115,
+   38.44328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098461",
+  "name": "果子洼乡",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.06027,
+   38.43111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098462",
+  "name": "沙河桥镇",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.33097,
+   38.39164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098463",
+  "name": "景和镇",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.45914,
+   38.39179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098464",
+  "name": "北石槽乡",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.21588,
+   38.59141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098465",
+  "name": "河间经济开发西区",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.15361,
+   38.44336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098466",
+  "name": "行别营镇",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.27455,
+   38.42061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098467",
+  "name": "时村乡",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.188,
+   38.48939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098468",
+  "name": "诗经村镇",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.12041,
+   38.53809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098469",
+  "name": "西九吉乡",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.13751,
+   38.38099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098470",
+  "name": "卧佛堂镇",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.27193,
+   38.6127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098471",
+  "name": "米各庄镇",
+  "parentDistrictAdcode": "130984",
+  "center": [
+   116.29333,
+   38.48687
+  ],
+  "radiusMeters": 3000
+ }
+]

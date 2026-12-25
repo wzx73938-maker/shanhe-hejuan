@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "37098250",
+  "name": "天宝镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.37259,
+   35.95296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098251",
+  "name": "东都镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.72216,
+   35.84269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098252",
+  "name": "谷里镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.53751,
+   35.92362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098253",
+  "name": "翟镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.67466,
+   35.94688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098254",
+  "name": "楼德镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.32108,
+   35.86401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098255",
+  "name": "禹村镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.3563,
+   35.85419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098256",
+  "name": "宫里镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.43797,
+   35.91151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098257",
+  "name": "小协镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.62308,
+   35.90112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098258",
+  "name": "泉沟镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.64228,
+   35.98152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098259",
+  "name": "羊流镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.54318,
+   35.99352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098260",
+  "name": "果都镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.50987,
+   35.95578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098261",
+  "name": "石莱镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.5034,
+   35.76373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098262",
+  "name": "新汶街道",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.67768,
+   35.86539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098263",
+  "name": "新甫街道",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.73501,
+   35.92161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098264",
+  "name": "汶南镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.77574,
+   35.812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098265",
+  "name": "放城镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.59395,
+   35.67982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098266",
+  "name": "龙廷镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.91655,
+   35.92388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098267",
+  "name": "刘杜镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.62067,
+   35.84439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098268",
+  "name": "西张庄镇",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.59678,
+   35.95691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098269",
+  "name": "青云街道",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.77091,
+   35.90518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098270",
+  "name": "岳家庄乡",
+  "parentDistrictAdcode": "370982",
+  "center": [
+   117.62566,
+   35.81163
+  ],
+  "radiusMeters": 3000
+ }
+]

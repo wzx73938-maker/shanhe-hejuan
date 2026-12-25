@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "45032950",
+  "name": "梅溪镇",
+  "parentDistrictAdcode": "450329",
+  "center": [
+   110.72126,
+   26.22032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032951",
+  "name": "车田乡",
+  "parentDistrictAdcode": "450329",
+  "center": [
+   110.46802,
+   26.00834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032952",
+  "name": "瓜里乡",
+  "parentDistrictAdcode": "450329",
+  "center": [
+   110.64417,
+   26.19388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032953",
+  "name": "中峰镇",
+  "parentDistrictAdcode": "450329",
+  "center": [
+   110.63155,
+   25.94229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032954",
+  "name": "河口乡",
+  "parentDistrictAdcode": "450329",
+  "center": [
+   110.34273,
+   25.95606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032955",
+  "name": "两水乡",
+  "parentDistrictAdcode": "450329",
+  "center": [
+   110.41617,
+   25.94595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032956",
+  "name": "资源镇",
+  "parentDistrictAdcode": "450329",
+  "center": [
+   110.64223,
+   26.03385
+  ],
+  "radiusMeters": 3000
+ }
+]

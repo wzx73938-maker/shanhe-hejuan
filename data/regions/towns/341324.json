@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "34132450",
+  "name": "屏山镇",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   117.85968,
+   33.56762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132451",
+  "name": "长沟镇",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   117.71498,
+   33.51261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132452",
+  "name": "大庄镇",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   117.88193,
+   33.70311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132453",
+  "name": "丁湖镇",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   117.82188,
+   33.36074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132454",
+  "name": "草沟镇",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   117.71965,
+   33.36898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132455",
+  "name": "山头镇",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   118.09692,
+   33.69332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132456",
+  "name": "黑塔镇",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   118.05912,
+   33.586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132457",
+  "name": "刘圩镇",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   118.08857,
+   33.64438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132458",
+  "name": "草庙镇",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   117.97571,
+   33.49161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132459",
+  "name": "黄圩镇",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   117.76287,
+   33.67818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132460",
+  "name": "大杨镇",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   117.79381,
+   33.62582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132461",
+  "name": "墩集镇",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   117.97644,
+   33.41148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132462",
+  "name": "大路口镇",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   117.89339,
+   33.37771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132463",
+  "name": "瓦坊镇",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   117.95825,
+   33.65979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132464",
+  "name": "虹城街道",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   117.87725,
+   33.48665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132465",
+  "name": "运河街道",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   117.91255,
+   33.48595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132466",
+  "name": "泗水街道",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   117.91954,
+   33.48657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132467",
+  "name": "泗城镇",
+  "parentDistrictAdcode": "341324",
+  "center": [
+   117.86846,
+   33.4664
+  ],
+  "radiusMeters": 3000
+ }
+]

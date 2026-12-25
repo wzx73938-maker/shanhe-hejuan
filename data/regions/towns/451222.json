@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "45122250",
+  "name": "坡结乡",
+  "parentDistrictAdcode": "451222",
+  "center": [
+   107.07573,
+   25.15423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122251",
+  "name": "向阳镇",
+  "parentDistrictAdcode": "451222",
+  "center": [
+   106.9525,
+   25.0811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122252",
+  "name": "八腊乡",
+  "parentDistrictAdcode": "451222",
+  "center": [
+   107.05114,
+   24.94783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122253",
+  "name": "更新乡",
+  "parentDistrictAdcode": "451222",
+  "center": [
+   106.86586,
+   24.67409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122254",
+  "name": "纳直乡",
+  "parentDistrictAdcode": "451222",
+  "center": [
+   106.93537,
+   24.78386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122255",
+  "name": "三堡乡",
+  "parentDistrictAdcode": "451222",
+  "center": [
+   107.08319,
+   25.37237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122256",
+  "name": "六排镇",
+  "parentDistrictAdcode": "451222",
+  "center": [
+   107.17323,
+   24.9975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122257",
+  "name": "岜暮乡",
+  "parentDistrictAdcode": "451222",
+  "center": [
+   107.19879,
+   24.88173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122258",
+  "name": "下老乡",
+  "parentDistrictAdcode": "451222",
+  "center": [
+   106.7281,
+   25.10563
+  ],
+  "radiusMeters": 3000
+ }
+]

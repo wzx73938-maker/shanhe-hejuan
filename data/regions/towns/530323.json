@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53032350",
+  "name": "彩云镇",
+  "parentDistrictAdcode": "530323",
+  "center": [
+   103.91986,
+   24.70075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032351",
+  "name": "丹凤街道",
+  "parentDistrictAdcode": "530323",
+  "center": [
+   103.99115,
+   24.82852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032352",
+  "name": "大同街道",
+  "parentDistrictAdcode": "530323",
+  "center": [
+   104.07943,
+   24.77353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032353",
+  "name": "高良壮族苗族瑶族乡",
+  "parentDistrictAdcode": "530323",
+  "center": [
+   104.35329,
+   24.51306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032354",
+  "name": "葵山镇",
+  "parentDistrictAdcode": "530323",
+  "center": [
+   103.81198,
+   24.76937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032355",
+  "name": "龙庆彝族壮族乡",
+  "parentDistrictAdcode": "530323",
+  "center": [
+   104.08128,
+   24.54931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032356",
+  "name": "五龙壮族乡",
+  "parentDistrictAdcode": "530323",
+  "center": [
+   104.29162,
+   24.61869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032357",
+  "name": "雄壁镇",
+  "parentDistrictAdcode": "530323",
+  "center": [
+   103.82903,
+   24.86958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032358",
+  "name": "漾月街道",
+  "parentDistrictAdcode": "530323",
+  "center": [
+   103.97977,
+   24.82193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032359",
+  "name": "竹基镇",
+  "parentDistrictAdcode": "530323",
+  "center": [
+   104.0442,
+   24.91322
+  ],
+  "radiusMeters": 3000
+ }
+]

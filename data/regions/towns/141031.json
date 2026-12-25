@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "14103150",
+  "name": "午城镇",
+  "parentDistrictAdcode": "141031",
+  "center": [
+   110.86963,
+   36.49935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103151",
+  "name": "黄土镇",
+  "parentDistrictAdcode": "141031",
+  "center": [
+   111.11123,
+   36.62786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103152",
+  "name": "阳头升乡",
+  "parentDistrictAdcode": "141031",
+  "center": [
+   110.84693,
+   36.64845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103153",
+  "name": "下李乡",
+  "parentDistrictAdcode": "141031",
+  "center": [
+   111.01804,
+   36.80809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103154",
+  "name": "寨子乡",
+  "parentDistrictAdcode": "141031",
+  "center": [
+   110.99821,
+   36.60155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103155",
+  "name": "城南乡",
+  "parentDistrictAdcode": "141031",
+  "center": [
+   110.93553,
+   36.68734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103156",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "141031",
+  "center": [
+   110.93755,
+   36.6956
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "54052650",
+  "name": "哲古镇",
+  "parentDistrictAdcode": "540526",
+  "center": [
+   91.63419,
+   28.70309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052651",
+  "name": "乃西乡",
+  "parentDistrictAdcode": "540526",
+  "center": [
+   91.38453,
+   28.35528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052652",
+  "name": "古堆乡",
+  "parentDistrictAdcode": "540526",
+  "center": [
+   91.86604,
+   28.54599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052653",
+  "name": "措美镇",
+  "parentDistrictAdcode": "540526",
+  "center": [
+   91.42838,
+   28.43896
+  ],
+  "radiusMeters": 3000
+ }
+]

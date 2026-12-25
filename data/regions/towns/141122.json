@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "14112250",
+  "name": "西营镇",
+  "parentDistrictAdcode": "141122",
+  "center": [
+   112.12767,
+   37.48062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112251",
+  "name": "西社镇",
+  "parentDistrictAdcode": "141122",
+  "center": [
+   111.96537,
+   37.54784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112252",
+  "name": "东坡底乡",
+  "parentDistrictAdcode": "141122",
+  "center": [
+   111.79057,
+   37.68336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112253",
+  "name": "庞泉沟镇",
+  "parentDistrictAdcode": "141122",
+  "center": [
+   111.51131,
+   37.79166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112254",
+  "name": "会立乡",
+  "parentDistrictAdcode": "141122",
+  "center": [
+   111.83364,
+   37.60543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112255",
+  "name": "水峪贯镇",
+  "parentDistrictAdcode": "141122",
+  "center": [
+   111.94792,
+   37.65168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112256",
+  "name": "洪相乡",
+  "parentDistrictAdcode": "141122",
+  "center": [
+   112.09769,
+   37.53274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112257",
+  "name": "岭底乡",
+  "parentDistrictAdcode": "141122",
+  "center": [
+   112.13676,
+   37.59927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112258",
+  "name": "夏家营镇",
+  "parentDistrictAdcode": "141122",
+  "center": [
+   112.20088,
+   37.56396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112259",
+  "name": "天宁镇",
+  "parentDistrictAdcode": "141122",
+  "center": [
+   112.1608,
+   37.55103
+  ],
+  "radiusMeters": 3000
+ }
+]

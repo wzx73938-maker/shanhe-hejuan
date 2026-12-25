@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "51018150",
+  "name": "蒲阳街道",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.68893,
+   31.03344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018151",
+  "name": "天马镇",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.75583,
+   30.97503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018152",
+  "name": "胥家",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.6956,
+   30.99654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018153",
+  "name": "虹口",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.65577,
+   31.11189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018154",
+  "name": "向峨",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.71778,
+   31.0833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018155",
+  "name": "聚源镇",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.68265,
+   30.94475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018156",
+  "name": "柳街",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.66869,
+   30.78462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018157",
+  "name": "石羊镇",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.6481,
+   30.84385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018158",
+  "name": "安龙",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.61303,
+   30.78648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018159",
+  "name": "翠月湖",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.66071,
+   30.9052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018160",
+  "name": "崇义",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.73109,
+   30.91646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018161",
+  "name": "青城山镇",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.59077,
+   30.87866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018162",
+  "name": "大观",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.57514,
+   30.84738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018163",
+  "name": "中兴",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.62356,
+   30.91967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018164",
+  "name": "奎光塔街道",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.63551,
+   30.96208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018165",
+  "name": "灌口街道",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.62678,
+   31.00306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018166",
+  "name": "玉堂街道",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.60858,
+   30.97102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018167",
+  "name": "幸福街道",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.65392,
+   30.98502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018168",
+  "name": "龙池镇",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.5541,
+   31.05325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018169",
+  "name": "银杏街道",
+  "parentDistrictAdcode": "510181",
+  "center": [
+   103.65856,
+   31.00882
+  ],
+  "radiusMeters": 3000
+ }
+]

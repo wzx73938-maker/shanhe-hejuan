@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "46040050",
+  "name": "白马井镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.21893,
+   19.69643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040051",
+  "name": "王五镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.29575,
+   19.65365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040052",
+  "name": "南丰镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.55179,
+   19.41795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040053",
+  "name": "那大镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.54649,
+   19.51488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040054",
+  "name": "雅星镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.26915,
+   19.44451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040055",
+  "name": "兰洋镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.66395,
+   19.46003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040056",
+  "name": "东成镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.46145,
+   19.70386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040057",
+  "name": "光村镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.48141,
+   19.81814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040058",
+  "name": "新州镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.31623,
+   19.71431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040059",
+  "name": "中和镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.3495,
+   19.74397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040060",
+  "name": "大成镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.39962,
+   19.50819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040061",
+  "name": "洋浦经济开发区",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.20767,
+   19.76147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040062",
+  "name": "峨蔓镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.26732,
+   19.85468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040063",
+  "name": "海头镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   108.95323,
+   19.50297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040064",
+  "name": "和庆镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.64084,
+   19.52518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040065",
+  "name": "木棠镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.35012,
+   19.80391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46040066",
+  "name": "排浦镇",
+  "parentDistrictAdcode": "460400",
+  "center": [
+   109.16341,
+   19.63858
+  ],
+  "radiusMeters": 3000
+ }
+]

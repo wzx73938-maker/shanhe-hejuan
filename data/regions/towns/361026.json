@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "36102650",
+  "name": "二都镇",
+  "parentDistrictAdcode": "361026",
+  "center": [
+   116.17701,
+   27.45317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102651",
+  "name": "梨溪镇",
+  "parentDistrictAdcode": "361026",
+  "center": [
+   116.37167,
+   27.62501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102652",
+  "name": "南源乡",
+  "parentDistrictAdcode": "361026",
+  "center": [
+   116.41289,
+   27.48543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102653",
+  "name": "棠阴镇",
+  "parentDistrictAdcode": "361026",
+  "center": [
+   116.3088,
+   27.49072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102654",
+  "name": "桃陂镇",
+  "parentDistrictAdcode": "361026",
+  "center": [
+   116.27524,
+   27.62865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102655",
+  "name": "圳口乡",
+  "parentDistrictAdcode": "361026",
+  "center": [
+   116.3478,
+   27.39566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102656",
+  "name": "凤冈镇",
+  "parentDistrictAdcode": "361026",
+  "center": [
+   116.22274,
+   27.54413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102657",
+  "name": "新丰乡",
+  "parentDistrictAdcode": "361026",
+  "center": [
+   116.22012,
+   27.10602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102658",
+  "name": "神岗乡",
+  "parentDistrictAdcode": "361026",
+  "center": [
+   116.34438,
+   27.31335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102659",
+  "name": "东陂镇",
+  "parentDistrictAdcode": "361026",
+  "center": [
+   116.13789,
+   27.20669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102660",
+  "name": "黄陂镇",
+  "parentDistrictAdcode": "361026",
+  "center": [
+   116.12982,
+   27.29929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102661",
+  "name": "中港镇",
+  "parentDistrictAdcode": "361026",
+  "center": [
+   116.22212,
+   27.34637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102662",
+  "name": "城南",
+  "parentDistrictAdcode": "361026",
+  "center": [
+   116.21963,
+   27.53797
+  ],
+  "radiusMeters": 3000
+ }
+]

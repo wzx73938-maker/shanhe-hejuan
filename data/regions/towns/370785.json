@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "37078550",
+  "name": "朝阳街道",
+  "parentDistrictAdcode": "370785",
+  "center": [
+   119.79403,
+   36.36155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078551",
+  "name": "醴泉街道",
+  "parentDistrictAdcode": "370785",
+  "center": [
+   119.76051,
+   36.38356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078552",
+  "name": "密水街道",
+  "parentDistrictAdcode": "370785",
+  "center": [
+   119.76559,
+   36.35522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078553",
+  "name": "姜庄镇",
+  "parentDistrictAdcode": "370785",
+  "center": [
+   119.79003,
+   36.49228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078554",
+  "name": "井沟镇",
+  "parentDistrictAdcode": "370785",
+  "center": [
+   119.55228,
+   36.28489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078555",
+  "name": "柴沟镇",
+  "parentDistrictAdcode": "370785",
+  "center": [
+   119.63259,
+   36.24933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078556",
+  "name": "柏城镇",
+  "parentDistrictAdcode": "370785",
+  "center": [
+   119.79266,
+   36.32472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078557",
+  "name": "阚家镇",
+  "parentDistrictAdcode": "370785",
+  "center": [
+   119.58364,
+   36.37225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078558",
+  "name": "大牟家镇",
+  "parentDistrictAdcode": "370785",
+  "center": [
+   119.66383,
+   36.56052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078559",
+  "name": "夏庄镇",
+  "parentDistrictAdcode": "370785",
+  "center": [
+   119.83337,
+   36.43469
+  ],
+  "radiusMeters": 3000
+ }
+]

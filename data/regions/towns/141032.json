@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "14103250",
+  "name": "桑壁镇",
+  "parentDistrictAdcode": "141032",
+  "center": [
+   110.72184,
+   36.63617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103251",
+  "name": "乾坤湾乡",
+  "parentDistrictAdcode": "141032",
+  "center": [
+   110.52068,
+   36.6715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103252",
+  "name": "望海寺乡",
+  "parentDistrictAdcode": "141032",
+  "center": [
+   110.48193,
+   36.77498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103253",
+  "name": "坡头乡",
+  "parentDistrictAdcode": "141032",
+  "center": [
+   110.69344,
+   36.82812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103254",
+  "name": "芝河镇",
+  "parentDistrictAdcode": "141032",
+  "center": [
+   110.62832,
+   36.76237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103255",
+  "name": "楼山乡",
+  "parentDistrictAdcode": "141032",
+  "center": [
+   110.5921,
+   36.55438
+  ],
+  "radiusMeters": 3000
+ }
+]

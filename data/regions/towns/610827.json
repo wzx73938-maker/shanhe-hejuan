@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "61082750",
+  "name": "桃镇",
+  "parentDistrictAdcode": "610827",
+  "center": [
+   110.36965,
+   37.80474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082751",
+  "name": "印斗镇",
+  "parentDistrictAdcode": "610827",
+  "center": [
+   110.32256,
+   37.88935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082752",
+  "name": "杨家沟镇",
+  "parentDistrictAdcode": "610827",
+  "center": [
+   110.30972,
+   37.72094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082753",
+  "name": "沙家店镇",
+  "parentDistrictAdcode": "610827",
+  "center": [
+   110.19446,
+   37.91378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082754",
+  "name": "杜家石沟镇",
+  "parentDistrictAdcode": "610827",
+  "center": [
+   110.07565,
+   37.76634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082755",
+  "name": "郭兴庄镇",
+  "parentDistrictAdcode": "610827",
+  "center": [
+   109.9013,
+   37.86145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082756",
+  "name": "龙镇",
+  "parentDistrictAdcode": "610827",
+  "center": [
+   110.00044,
+   37.86845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082757",
+  "name": "城郊镇",
+  "parentDistrictAdcode": "610827",
+  "center": [
+   110.19386,
+   37.72277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082758",
+  "name": "银州街道",
+  "parentDistrictAdcode": "610827",
+  "center": [
+   110.17269,
+   37.76715
+  ],
+  "radiusMeters": 3000
+ }
+]

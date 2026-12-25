@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "14082450",
+  "name": "化峪镇",
+  "parentDistrictAdcode": "140824",
+  "center": [
+   110.88307,
+   35.63787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082451",
+  "name": "翟店镇",
+  "parentDistrictAdcode": "140824",
+  "center": [
+   110.90904,
+   35.49315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082452",
+  "name": "清河镇",
+  "parentDistrictAdcode": "140824",
+  "center": [
+   111.02159,
+   35.52129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082453",
+  "name": "太阳乡",
+  "parentDistrictAdcode": "140824",
+  "center": [
+   110.974,
+   35.50034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082454",
+  "name": "蔡村乡",
+  "parentDistrictAdcode": "140824",
+  "center": [
+   110.8865,
+   35.53764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082455",
+  "name": "西社镇",
+  "parentDistrictAdcode": "140824",
+  "center": [
+   111.01323,
+   35.65541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082456",
+  "name": "稷峰镇",
+  "parentDistrictAdcode": "140824",
+  "center": [
+   110.98124,
+   35.60281
+  ],
+  "radiusMeters": 3000
+ }
+]

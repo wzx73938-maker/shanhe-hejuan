@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "65322650",
+  "name": "喀拉克尔乡 قارقى",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.22544,
+   36.98135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322651",
+  "name": "阿羌乡 ئاچچان",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.95049,
+   36.45872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322652",
+  "name": "奥依托格拉克乡 ئويتوغراق",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.92401,
+   36.83777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322653",
+  "name": "先拜巴扎镇 شەنبە بازار",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.50594,
+   36.85075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322654",
+  "name": "兰干乡 لەنگەر",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.49931,
+   36.69497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322655",
+  "name": "希吾勒乡 شىۋول",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.36383,
+   36.98318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322656",
+  "name": "阿日希乡 ئارىش",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.6053,
+   36.7558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322657",
+  "name": "阿热勒乡 ئارال",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.66602,
+   36.81339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322658",
+  "name": "科克亚乡 كۆكيار",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.63347,
+   36.81859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322659",
+  "name": "加依乡 جاي",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.63647,
+   36.85311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322660",
+  "name": "托格日尕孜乡 توغراغاز",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.46965,
+   36.84838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322661",
+  "name": "斯也克乡 سىيەك",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.52602,
+   36.87842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322662",
+  "name": "英巴格乡 يىڭىباغ",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.67244,
+   36.99298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322663",
+  "name": "玉泉镇",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.29488,
+   36.89498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322664",
+  "name": "木尕拉镇 مۇغاللا",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.65812,
+   36.85631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322665",
+  "name": "达里亚博依乡",
+  "parentDistrictAdcode": "653226",
+  "center": [
+   81.40298,
+   37.59948
+  ],
+  "radiusMeters": 3000
+ }
+]

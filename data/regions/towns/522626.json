@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "52262650",
+  "name": "龙田镇",
+  "parentDistrictAdcode": "522626",
+  "center": [
+   108.49875,
+   27.32905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262651",
+  "name": "思旸镇",
+  "parentDistrictAdcode": "522626",
+  "center": [
+   108.75644,
+   27.20938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262652",
+  "name": "天马镇",
+  "parentDistrictAdcode": "522626",
+  "center": [
+   108.7242,
+   27.36454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262653",
+  "name": "凯本镇",
+  "parentDistrictAdcode": "522626",
+  "center": [
+   108.62627,
+   27.45414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262654",
+  "name": "客楼镇",
+  "parentDistrictAdcode": "522626",
+  "center": [
+   108.42858,
+   27.39005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262655",
+  "name": "平庄镇",
+  "parentDistrictAdcode": "522626",
+  "center": [
+   108.54178,
+   27.4023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262656",
+  "name": "注溪镇",
+  "parentDistrictAdcode": "522626",
+  "center": [
+   108.64188,
+   27.2595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262657",
+  "name": "羊桥乡",
+  "parentDistrictAdcode": "522626",
+  "center": [
+   108.86038,
+   27.46078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262658",
+  "name": "天星乡",
+  "parentDistrictAdcode": "522626",
+  "center": [
+   108.86633,
+   27.39701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262659",
+  "name": "水尾镇",
+  "parentDistrictAdcode": "522626",
+  "center": [
+   108.93731,
+   27.37618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262660",
+  "name": "大有镇",
+  "parentDistrictAdcode": "522626",
+  "center": [
+   108.83182,
+   27.24491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262661",
+  "name": "㵲水街道",
+  "parentDistrictAdcode": "522626",
+  "center": [
+   108.82927,
+   27.17789
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "36020250",
+  "name": "鲇鱼山镇",
+  "parentDistrictAdcode": "360202",
+  "center": [
+   117.11084,
+   29.20188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36020251",
+  "name": "荷塘乡",
+  "parentDistrictAdcode": "360202",
+  "center": [
+   117.14359,
+   29.17429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36020252",
+  "name": "西郊街道",
+  "parentDistrictAdcode": "360202",
+  "center": [
+   117.18929,
+   29.28753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36020253",
+  "name": "新枫街道",
+  "parentDistrictAdcode": "360202",
+  "center": [
+   117.19505,
+   29.27949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36020254",
+  "name": "丽阳镇",
+  "parentDistrictAdcode": "360202",
+  "center": [
+   117.06892,
+   29.22103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36020255",
+  "name": "吕蒙街道",
+  "parentDistrictAdcode": "360202",
+  "center": [
+   117.17816,
+   29.26692
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "63222150",
+  "name": "青石嘴镇",
+  "parentDistrictAdcode": "632221",
+  "center": [
+   101.41853,
+   37.46678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222151",
+  "name": "珠固乡",
+  "parentDistrictAdcode": "632221",
+  "center": [
+   102.22252,
+   37.16023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222152",
+  "name": "仙米乡",
+  "parentDistrictAdcode": "632221",
+  "center": [
+   102.0026,
+   37.28758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222153",
+  "name": "苏吉滩乡",
+  "parentDistrictAdcode": "632221",
+  "center": [
+   101.22165,
+   37.51526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222154",
+  "name": "皇城蒙古族乡",
+  "parentDistrictAdcode": "632221",
+  "center": [
+   101.19958,
+   37.62396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222155",
+  "name": "北山乡",
+  "parentDistrictAdcode": "632221",
+  "center": [
+   101.62306,
+   37.43195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222156",
+  "name": "东川镇",
+  "parentDistrictAdcode": "632221",
+  "center": [
+   101.85354,
+   37.32001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222157",
+  "name": "麻莲乡",
+  "parentDistrictAdcode": "632221",
+  "center": [
+   101.69712,
+   37.34621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222158",
+  "name": "泉口镇",
+  "parentDistrictAdcode": "632221",
+  "center": [
+   101.74044,
+   37.35281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222159",
+  "name": "西滩乡",
+  "parentDistrictAdcode": "632221",
+  "center": [
+   101.69173,
+   37.39733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222160",
+  "name": "阴田乡",
+  "parentDistrictAdcode": "632221",
+  "center": [
+   101.792,
+   37.32448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222161",
+  "name": "浩门农场",
+  "parentDistrictAdcode": "632221",
+  "center": [
+   101.4544,
+   37.46452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222162",
+  "name": "门源种马场",
+  "parentDistrictAdcode": "632221",
+  "center": [
+   101.4164,
+   37.53666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222163",
+  "name": "浩门镇",
+  "parentDistrictAdcode": "632221",
+  "center": [
+   101.62366,
+   37.37637
+  ],
+  "radiusMeters": 3000
+ }
+]

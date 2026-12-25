@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "12010550",
+  "name": "光复道街道",
+  "parentDistrictAdcode": "120105",
+  "center": [
+   117.19972,
+   39.14366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010551",
+  "name": "望海楼街道",
+  "parentDistrictAdcode": "120105",
+  "center": [
+   117.20278,
+   39.15349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010552",
+  "name": "鸿顺里街道",
+  "parentDistrictAdcode": "120105",
+  "center": [
+   117.196,
+   39.15866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010553",
+  "name": "铁东路街道",
+  "parentDistrictAdcode": "120105",
+  "center": [
+   117.20395,
+   39.18915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010554",
+  "name": "新开河街道",
+  "parentDistrictAdcode": "120105",
+  "center": [
+   117.18397,
+   39.17566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010555",
+  "name": "宁园街道",
+  "parentDistrictAdcode": "120105",
+  "center": [
+   117.21876,
+   39.16151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010556",
+  "name": "王串场街道",
+  "parentDistrictAdcode": "120105",
+  "center": [
+   117.22006,
+   39.15306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010557",
+  "name": "建昌道街道",
+  "parentDistrictAdcode": "120105",
+  "center": [
+   117.22988,
+   39.1732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010558",
+  "name": "月牙河街道",
+  "parentDistrictAdcode": "120105",
+  "center": [
+   117.24593,
+   39.16275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010559",
+  "name": "江都路街道",
+  "parentDistrictAdcode": "120105",
+  "center": [
+   117.24459,
+   39.15614
+  ],
+  "radiusMeters": 3000
+ }
+]

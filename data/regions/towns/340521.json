@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "34052150",
+  "name": "大陇镇",
+  "parentDistrictAdcode": "340521",
+  "center": [
+   118.71852,
+   31.43156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052151",
+  "name": "黄池镇",
+  "parentDistrictAdcode": "340521",
+  "center": [
+   118.60602,
+   31.30794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052152",
+  "name": "护河镇",
+  "parentDistrictAdcode": "340521",
+  "center": [
+   118.59459,
+   31.50886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052153",
+  "name": "江心乡",
+  "parentDistrictAdcode": "340521",
+  "center": [
+   118.45475,
+   31.59397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052154",
+  "name": "太白镇",
+  "parentDistrictAdcode": "340521",
+  "center": [
+   118.47614,
+   31.51414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052155",
+  "name": "石桥镇",
+  "parentDistrictAdcode": "340521",
+  "center": [
+   118.60515,
+   31.43988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052156",
+  "name": "塘南镇",
+  "parentDistrictAdcode": "340521",
+  "center": [
+   118.66304,
+   31.41212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052157",
+  "name": "乌溪镇",
+  "parentDistrictAdcode": "340521",
+  "center": [
+   118.6613,
+   31.30682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052158",
+  "name": "姑孰镇",
+  "parentDistrictAdcode": "340521",
+  "center": [
+   118.50352,
+   31.56386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052159",
+  "name": "年陡镇",
+  "parentDistrictAdcode": "340521",
+  "center": [
+   118.46208,
+   31.43261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052160",
+  "name": "湖阳镇",
+  "parentDistrictAdcode": "340521",
+  "center": [
+   118.82916,
+   31.38334
+  ],
+  "radiusMeters": 3000
+ }
+]

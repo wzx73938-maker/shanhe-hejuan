@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "43112250",
+  "name": "白牙市镇",
+  "parentDistrictAdcode": "431122",
+  "center": [
+   111.2919,
+   26.39876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112251",
+  "name": "川岩乡",
+  "parentDistrictAdcode": "431122",
+  "center": [
+   111.35566,
+   26.45142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112252",
+  "name": "水岭乡",
+  "parentDistrictAdcode": "431122",
+  "center": [
+   111.21739,
+   26.44077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112253",
+  "name": "石期市镇",
+  "parentDistrictAdcode": "431122",
+  "center": [
+   111.43794,
+   26.27149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112254",
+  "name": "紫溪市镇",
+  "parentDistrictAdcode": "431122",
+  "center": [
+   111.2436,
+   26.32711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112255",
+  "name": "南桥镇",
+  "parentDistrictAdcode": "431122",
+  "center": [
+   111.47046,
+   26.83256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112256",
+  "name": "芦洪市镇",
+  "parentDistrictAdcode": "431122",
+  "center": [
+   111.48848,
+   26.61556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112257",
+  "name": "端桥铺镇",
+  "parentDistrictAdcode": "431122",
+  "center": [
+   111.46556,
+   26.49518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112258",
+  "name": "井头圩镇",
+  "parentDistrictAdcode": "431122",
+  "center": [
+   111.39756,
+   26.39498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112259",
+  "name": "鹿马桥镇",
+  "parentDistrictAdcode": "431122",
+  "center": [
+   111.43996,
+   26.57333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112260",
+  "name": "花桥镇",
+  "parentDistrictAdcode": "431122",
+  "center": [
+   111.4775,
+   26.74403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112261",
+  "name": "新圩江镇",
+  "parentDistrictAdcode": "431122",
+  "center": [
+   111.40706,
+   26.6816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112262",
+  "name": "大庙口镇",
+  "parentDistrictAdcode": "431122",
+  "center": [
+   111.10017,
+   26.38714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112263",
+  "name": "横塘镇",
+  "parentDistrictAdcode": "431122",
+  "center": [
+   111.36256,
+   26.21235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112264",
+  "name": "大盛镇",
+  "parentDistrictAdcode": "431122",
+  "center": [
+   111.38358,
+   26.82413
+  ],
+  "radiusMeters": 3000
+ }
+]

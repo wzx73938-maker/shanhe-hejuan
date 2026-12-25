@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53292650",
+  "name": "南涧镇",
+  "parentDistrictAdcode": "532926",
+  "center": [
+   100.52202,
+   25.0441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292651",
+  "name": "公郎镇",
+  "parentDistrictAdcode": "532926",
+  "center": [
+   100.31117,
+   24.83624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292652",
+  "name": "无量山镇",
+  "parentDistrictAdcode": "532926",
+  "center": [
+   100.55742,
+   24.8016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292653",
+  "name": "碧溪乡",
+  "parentDistrictAdcode": "532926",
+  "center": [
+   100.2944,
+   24.91574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292654",
+  "name": "宝华镇",
+  "parentDistrictAdcode": "532926",
+  "center": [
+   100.48981,
+   24.90704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292655",
+  "name": "乐秋乡",
+  "parentDistrictAdcode": "532926",
+  "center": [
+   100.33674,
+   24.98684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292656",
+  "name": "小湾东镇",
+  "parentDistrictAdcode": "532926",
+  "center": [
+   100.13178,
+   24.71798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292657",
+  "name": "拥翠乡",
+  "parentDistrictAdcode": "532926",
+  "center": [
+   100.38304,
+   24.92984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292658",
+  "name": "新民",
+  "parentDistrictAdcode": "532926",
+  "center": [
+   100.21439,
+   24.80242
+  ],
+  "radiusMeters": 3000
+ }
+]

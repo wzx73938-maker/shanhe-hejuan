@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "45122550",
+  "name": "天河镇",
+  "parentDistrictAdcode": "451225",
+  "center": [
+   108.69574,
+   24.77623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122551",
+  "name": "四把镇",
+  "parentDistrictAdcode": "451225",
+  "center": [
+   108.81556,
+   24.72843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122552",
+  "name": "怀群镇",
+  "parentDistrictAdcode": "451225",
+  "center": [
+   108.57491,
+   24.83378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122553",
+  "name": "兼爱乡",
+  "parentDistrictAdcode": "451225",
+  "center": [
+   108.56826,
+   24.90556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122554",
+  "name": "龙岸镇",
+  "parentDistrictAdcode": "451225",
+  "center": [
+   109.00311,
+   25.036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122555",
+  "name": "乔善乡",
+  "parentDistrictAdcode": "451225",
+  "center": [
+   108.72631,
+   24.85346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122556",
+  "name": "宝坛乡",
+  "parentDistrictAdcode": "451225",
+  "center": [
+   108.78783,
+   24.96483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122557",
+  "name": "纳翁乡",
+  "parentDistrictAdcode": "451225",
+  "center": [
+   108.69542,
+   24.95485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122558",
+  "name": "东门镇",
+  "parentDistrictAdcode": "451225",
+  "center": [
+   108.90205,
+   24.77779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122559",
+  "name": "小长安镇",
+  "parentDistrictAdcode": "451225",
+  "center": [
+   109.04954,
+   24.8824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122560",
+  "name": "黄金镇",
+  "parentDistrictAdcode": "451225",
+  "center": [
+   108.91728,
+   24.95546
+  ],
+  "radiusMeters": 3000
+ }
+]

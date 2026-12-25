@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "34120350",
+  "name": "插花镇",
+  "parentDistrictAdcode": "341203",
+  "center": [
+   115.95821,
+   33.00944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120351",
+  "name": "袁寨镇",
+  "parentDistrictAdcode": "341203",
+  "center": [
+   115.94013,
+   32.85019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120352",
+  "name": "正午镇",
+  "parentDistrictAdcode": "341203",
+  "center": [
+   115.98171,
+   32.91947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120353",
+  "name": "河东街道",
+  "parentDistrictAdcode": "341203",
+  "center": [
+   115.85785,
+   32.91424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120354",
+  "name": "新华街道",
+  "parentDistrictAdcode": "341203",
+  "center": [
+   115.89341,
+   32.96129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120355",
+  "name": "向阳街道",
+  "parentDistrictAdcode": "341203",
+  "center": [
+   115.86143,
+   32.90466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120356",
+  "name": "杨楼孜镇",
+  "parentDistrictAdcode": "341203",
+  "center": [
+   116.14873,
+   32.81142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120357",
+  "name": "老庙镇",
+  "parentDistrictAdcode": "341203",
+  "center": [
+   116.13405,
+   32.92842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120358",
+  "name": "新乌江镇",
+  "parentDistrictAdcode": "341203",
+  "center": [
+   116.1618,
+   32.86307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120359",
+  "name": "枣庄镇",
+  "parentDistrictAdcode": "341203",
+  "center": [
+   116.07314,
+   32.9167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120360",
+  "name": "口孜镇",
+  "parentDistrictAdcode": "341203",
+  "center": [
+   116.07402,
+   32.83631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120361",
+  "name": "冉庙镇",
+  "parentDistrictAdcode": "341203",
+  "center": [
+   115.94569,
+   33.06688
+  ],
+  "radiusMeters": 3000
+ }
+]

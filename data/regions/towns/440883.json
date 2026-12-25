@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "44088350",
+  "name": "王村港镇",
+  "parentDistrictAdcode": "440883",
+  "center": [
+   110.94746,
+   21.43706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088351",
+  "name": "兰石镇",
+  "parentDistrictAdcode": "440883",
+  "center": [
+   110.83284,
+   21.52143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088352",
+  "name": "浅水镇",
+  "parentDistrictAdcode": "440883",
+  "center": [
+   110.75914,
+   21.5882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088353",
+  "name": "樟铺镇",
+  "parentDistrictAdcode": "440883",
+  "center": [
+   110.70348,
+   21.45373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088354",
+  "name": "塘㙍镇",
+  "parentDistrictAdcode": "440883",
+  "center": [
+   110.53851,
+   21.46615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088355",
+  "name": "梅菉街道",
+  "parentDistrictAdcode": "440883",
+  "center": [
+   110.77472,
+   21.44604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088356",
+  "name": "长岐镇",
+  "parentDistrictAdcode": "440883",
+  "center": [
+   110.73124,
+   21.52755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088357",
+  "name": "覃巴镇",
+  "parentDistrictAdcode": "440883",
+  "center": [
+   110.86122,
+   21.43661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088358",
+  "name": "博铺街道",
+  "parentDistrictAdcode": "440883",
+  "center": [
+   110.79991,
+   21.45008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088359",
+  "name": "大山江街道",
+  "parentDistrictAdcode": "440883",
+  "center": [
+   110.79784,
+   21.42636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088360",
+  "name": "海滨街道",
+  "parentDistrictAdcode": "440883",
+  "center": [
+   110.78707,
+   21.40271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088361",
+  "name": "振文镇",
+  "parentDistrictAdcode": "440883",
+  "center": [
+   110.70982,
+   21.42562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088362",
+  "name": "塘尾街道",
+  "parentDistrictAdcode": "440883",
+  "center": [
+   110.73782,
+   21.3925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088363",
+  "name": "吴阳镇",
+  "parentDistrictAdcode": "440883",
+  "center": [
+   110.6901,
+   21.34774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088364",
+  "name": "黄坡镇",
+  "parentDistrictAdcode": "440883",
+  "center": [
+   110.60026,
+   21.33764
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "34050350",
+  "name": "濮塘镇",
+  "parentDistrictAdcode": "340503",
+  "center": [
+   118.6515,
+   31.71056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050351",
+  "name": "霍里",
+  "parentDistrictAdcode": "340503",
+  "center": [
+   118.58145,
+   31.69188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050352",
+  "name": "桃源路",
+  "parentDistrictAdcode": "340503",
+  "center": [
+   118.52246,
+   31.68017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050353",
+  "name": "湖东路",
+  "parentDistrictAdcode": "340503",
+  "center": [
+   118.51266,
+   31.68579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050354",
+  "name": "沙塘路",
+  "parentDistrictAdcode": "340503",
+  "center": [
+   118.50399,
+   31.70282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050355",
+  "name": "解放路",
+  "parentDistrictAdcode": "340503",
+  "center": [
+   118.51134,
+   31.69937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050356",
+  "name": "江东",
+  "parentDistrictAdcode": "340503",
+  "center": [
+   118.5276,
+   31.72015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050357",
+  "name": "塘西",
+  "parentDistrictAdcode": "340503",
+  "center": [
+   118.50355,
+   31.71704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050358",
+  "name": "金家庄",
+  "parentDistrictAdcode": "340503",
+  "center": [
+   118.49217,
+   31.72383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050359",
+  "name": "慈湖高新区",
+  "parentDistrictAdcode": "340503",
+  "center": [
+   118.51477,
+   31.74387
+  ],
+  "radiusMeters": 3000
+ }
+]

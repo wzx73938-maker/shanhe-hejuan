@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "63010250",
+  "name": "八一路街道",
+  "parentDistrictAdcode": "630102",
+  "center": [
+   101.80903,
+   36.58308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010251",
+  "name": "大众街街道",
+  "parentDistrictAdcode": "630102",
+  "center": [
+   101.79824,
+   36.5974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010252",
+  "name": "东关大街街道",
+  "parentDistrictAdcode": "630102",
+  "center": [
+   101.79922,
+   36.62133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010253",
+  "name": "火车站街道",
+  "parentDistrictAdcode": "630102",
+  "center": [
+   101.82876,
+   36.61771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010254",
+  "name": "乐家湾镇",
+  "parentDistrictAdcode": "630102",
+  "center": [
+   101.87344,
+   36.56516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010255",
+  "name": "林家崖街道",
+  "parentDistrictAdcode": "630102",
+  "center": [
+   101.80393,
+   36.62633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010256",
+  "name": "清真巷街道",
+  "parentDistrictAdcode": "630102",
+  "center": [
+   101.79253,
+   36.60792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010257",
+  "name": "韵家口镇",
+  "parentDistrictAdcode": "630102",
+  "center": [
+   101.87024,
+   36.58032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010258",
+  "name": "周家泉街道",
+  "parentDistrictAdcode": "630102",
+  "center": [
+   101.8086,
+   36.61464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010259",
+  "name": "东川工业园区",
+  "parentDistrictAdcode": "630102",
+  "center": [
+   101.87457,
+   36.56072
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "62011150",
+  "name": "花庄镇",
+  "parentDistrictAdcode": "620111",
+  "center": [
+   103.17798,
+   36.18898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62011151",
+  "name": "海石湾镇",
+  "parentDistrictAdcode": "620111",
+  "center": [
+   102.85926,
+   36.34468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62011152",
+  "name": "平安镇",
+  "parentDistrictAdcode": "620111",
+  "center": [
+   103.28621,
+   36.16661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62011153",
+  "name": "窑街街道",
+  "parentDistrictAdcode": "620111",
+  "center": [
+   102.8744,
+   36.43319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62011154",
+  "name": "矿区街道",
+  "parentDistrictAdcode": "620111",
+  "center": [
+   102.86773,
+   36.41538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62011155",
+  "name": "下窑",
+  "parentDistrictAdcode": "620111",
+  "center": [
+   102.86944,
+   36.41306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62011156",
+  "name": "华龙街道",
+  "parentDistrictAdcode": "620111",
+  "center": [
+   102.88017,
+   36.34336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62011157",
+  "name": "红古镇",
+  "parentDistrictAdcode": "620111",
+  "center": [
+   102.96041,
+   36.2924
+  ],
+  "radiusMeters": 3000
+ }
+]

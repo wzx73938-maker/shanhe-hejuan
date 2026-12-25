@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "43038150",
+  "name": "金石镇",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.46009,
+   27.99943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038151",
+  "name": "壶天镇",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.05097,
+   27.8527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038152",
+  "name": "棋梓镇",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.22747,
+   27.7236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038153",
+  "name": "潭市镇",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.34735,
+   27.71386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038154",
+  "name": "东山街道",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.53727,
+   27.72152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038155",
+  "name": "昆仑桥街道",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.5262,
+   27.73134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038156",
+  "name": "新湘路街道",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.52949,
+   27.73571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038157",
+  "name": "望春门街道",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.53393,
+   27.73895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038158",
+  "name": "梅桥镇",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.53715,
+   27.64777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038159",
+  "name": "山枣镇",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.46061,
+   27.65894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038160",
+  "name": "东郊乡",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.55031,
+   27.76007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038161",
+  "name": "育塅乡",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.45609,
+   27.80525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038162",
+  "name": "泉塘镇",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.48555,
+   27.73816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038163",
+  "name": "龙洞镇",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.51944,
+   27.83395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038164",
+  "name": "白田镇",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.41016,
+   27.91883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038165",
+  "name": "翻江镇",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.18073,
+   27.83415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038166",
+  "name": "月山镇",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.31409,
+   27.82975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038167",
+  "name": "虞塘镇",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.35591,
+   27.60787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038168",
+  "name": "中沙镇",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.3562,
+   27.54099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038169",
+  "name": "栗山镇",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.41151,
+   27.62302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038170",
+  "name": "毛田镇",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.11919,
+   27.67853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038171",
+  "name": "金薮乡",
+  "parentDistrictAdcode": "430381",
+  "center": [
+   112.30791,
+   27.9434
+  ],
+  "radiusMeters": 3000
+ }
+]

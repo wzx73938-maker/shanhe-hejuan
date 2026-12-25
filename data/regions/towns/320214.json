@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "32021450",
+  "name": "鸿山街道",
+  "parentDistrictAdcode": "320214",
+  "center": [
+   120.49634,
+   31.48857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021451",
+  "name": "硕放街道",
+  "parentDistrictAdcode": "320214",
+  "center": [
+   120.447,
+   31.47756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021452",
+  "name": "梅村街道",
+  "parentDistrictAdcode": "320214",
+  "center": [
+   120.43036,
+   31.54297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021453",
+  "name": "江溪街道",
+  "parentDistrictAdcode": "320214",
+  "center": [
+   120.3365,
+   31.57014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021454",
+  "name": "新安街道",
+  "parentDistrictAdcode": "320214",
+  "center": [
+   120.37959,
+   31.48822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021455",
+  "name": "旺庄街道",
+  "parentDistrictAdcode": "320214",
+  "center": [
+   120.40541,
+   31.52473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021456",
+  "name": "南站",
+  "parentDistrictAdcode": "320214",
+  "center": [
+   120.3236,
+   31.56179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021457",
+  "name": "江溪",
+  "parentDistrictAdcode": "320214",
+  "center": [
+   120.35675,
+   31.5572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021458",
+  "name": "旺庄",
+  "parentDistrictAdcode": "320214",
+  "center": [
+   120.3556,
+   31.54325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021459",
+  "name": "坊前",
+  "parentDistrictAdcode": "320214",
+  "center": [
+   120.38665,
+   31.55777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021460",
+  "name": "长江路",
+  "parentDistrictAdcode": "320214",
+  "center": [
+   120.34332,
+   31.56107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021461",
+  "name": "鸿声",
+  "parentDistrictAdcode": "320214",
+  "center": [
+   120.50213,
+   31.52173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021462",
+  "name": "后宅",
+  "parentDistrictAdcode": "320214",
+  "center": [
+   120.49701,
+   31.48132
+  ],
+  "radiusMeters": 3000
+ }
+]

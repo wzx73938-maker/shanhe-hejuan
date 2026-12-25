@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41018450",
+  "name": "龙湖街道",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.68232,
+   34.60287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018451",
+  "name": "具茨山国家级森林公园",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.58002,
+   34.34431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018452",
+  "name": "龙王乡",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.86091,
+   34.46271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018453",
+  "name": "新华路街道",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.74791,
+   34.39232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018454",
+  "name": "新建路街道",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.72652,
+   34.39641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018455",
+  "name": "新烟街道",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.76824,
+   34.39031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018456",
+  "name": "新村镇",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.71112,
+   34.43544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018457",
+  "name": "和庄镇",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.79125,
+   34.39096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018458",
+  "name": "八千乡",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.82795,
+   34.3756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018459",
+  "name": "梨河镇",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.73675,
+   34.35098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018460",
+  "name": "城关乡",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.70701,
+   34.3891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018461",
+  "name": "观音寺镇",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.68936,
+   34.33024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018462",
+  "name": "辛店镇",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.60687,
+   34.38156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018463",
+  "name": "薛店镇",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.79851,
+   34.49731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018464",
+  "name": "郭店镇",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.72293,
+   34.52981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018465",
+  "name": "孟庄镇",
+  "parentDistrictAdcode": "410184",
+  "center": [
+   113.81843,
+   34.57937
+  ],
+  "radiusMeters": 3000
+ }
+]

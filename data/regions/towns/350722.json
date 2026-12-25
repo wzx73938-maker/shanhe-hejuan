@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "35072250",
+  "name": "富岭镇",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.64659,
+   27.89225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072251",
+  "name": "莲塘镇",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.52094,
+   27.92059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072252",
+  "name": "万安乡",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.55861,
+   27.91327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072253",
+  "name": "仙阳镇",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.52395,
+   28.0434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072254",
+  "name": "九牧镇",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.44922,
+   28.16816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072255",
+  "name": "盘亭乡",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.43187,
+   28.24059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072256",
+  "name": "临江镇",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.45981,
+   27.81526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072257",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.37674,
+   27.92586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072258",
+  "name": "石陂镇",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.37014,
+   27.6976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072259",
+  "name": "忠信镇",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.58566,
+   28.12292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072260",
+  "name": "管厝乡",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.63444,
+   28.03207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072261",
+  "name": "南浦街道",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.53859,
+   27.91817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072262",
+  "name": "河滨街道",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.53443,
+   27.91419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072263",
+  "name": "官路乡",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.53053,
+   28.20628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072264",
+  "name": "古楼乡",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.34214,
+   28.03939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072265",
+  "name": "枫溪乡",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.25744,
+   27.8223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072266",
+  "name": "山下乡",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.30732,
+   27.79417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072267",
+  "name": "水北街镇",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.57193,
+   27.69189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072268",
+  "name": "濠村乡",
+  "parentDistrictAdcode": "350722",
+  "center": [
+   118.47409,
+   27.58731
+  ],
+  "radiusMeters": 3000
+ }
+]

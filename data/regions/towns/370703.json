@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37070350",
+  "name": "潍北农场",
+  "parentDistrictAdcode": "370703",
+  "center": [
+   119.23391,
+   36.94397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070351",
+  "name": "大家洼街道",
+  "parentDistrictAdcode": "370703",
+  "center": [
+   118.98787,
+   37.12011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070352",
+  "name": "央子街道",
+  "parentDistrictAdcode": "370703",
+  "center": [
+   119.15956,
+   37.04418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070353",
+  "name": "固堤街道",
+  "parentDistrictAdcode": "370703",
+  "center": [
+   119.17799,
+   36.853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070354",
+  "name": "张氏街道",
+  "parentDistrictAdcode": "370703",
+  "center": [
+   119.15999,
+   36.77158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070355",
+  "name": "双杨街道",
+  "parentDistrictAdcode": "370703",
+  "center": [
+   119.04066,
+   36.81046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070356",
+  "name": "开元街道",
+  "parentDistrictAdcode": "370703",
+  "center": [
+   119.16423,
+   36.78985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070357",
+  "name": "朱里街道",
+  "parentDistrictAdcode": "370703",
+  "center": [
+   119.38869,
+   36.73521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070358",
+  "name": "潍坊综合保税区北区",
+  "parentDistrictAdcode": "370703",
+  "center": [
+   119.11782,
+   37.17301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070359",
+  "name": "潍坊滨海区",
+  "parentDistrictAdcode": "370703",
+  "center": [
+   119.17892,
+   37.1312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070360",
+  "name": "高里街道",
+  "parentDistrictAdcode": "370703",
+  "center": [
+   119.04288,
+   36.84536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070361",
+  "name": "寒亭街道",
+  "parentDistrictAdcode": "370703",
+  "center": [
+   119.20581,
+   36.7732
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "37082650",
+  "name": "留庄镇",
+  "parentDistrictAdcode": "370826",
+  "center": [
+   116.93958,
+   35.00225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082651",
+  "name": "傅村街道",
+  "parentDistrictAdcode": "370826",
+  "center": [
+   117.07637,
+   34.85096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082652",
+  "name": "欢城镇",
+  "parentDistrictAdcode": "370826",
+  "center": [
+   117.08296,
+   34.89455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082653",
+  "name": "南阳镇",
+  "parentDistrictAdcode": "370826",
+  "center": [
+   116.67202,
+   35.09411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082654",
+  "name": "鲁桥镇",
+  "parentDistrictAdcode": "370826",
+  "center": [
+   116.72283,
+   35.20027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082655",
+  "name": "两城镇",
+  "parentDistrictAdcode": "370826",
+  "center": [
+   116.73523,
+   35.13613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082656",
+  "name": "马坡镇",
+  "parentDistrictAdcode": "370826",
+  "center": [
+   116.74085,
+   35.23342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082657",
+  "name": "微山岛镇",
+  "parentDistrictAdcode": "370826",
+  "center": [
+   117.25104,
+   34.65939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082658",
+  "name": "赵庙镇",
+  "parentDistrictAdcode": "370826",
+  "center": [
+   116.98313,
+   34.77562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082659",
+  "name": "西平镇",
+  "parentDistrictAdcode": "370826",
+  "center": [
+   116.93158,
+   34.85324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082660",
+  "name": "张楼镇",
+  "parentDistrictAdcode": "370826",
+  "center": [
+   116.92266,
+   34.87408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082661",
+  "name": "高楼乡",
+  "parentDistrictAdcode": "370826",
+  "center": [
+   117.07156,
+   34.68928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082662",
+  "name": "韩庄镇",
+  "parentDistrictAdcode": "370826",
+  "center": [
+   117.37204,
+   34.60049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082663",
+  "name": "昭阳街道",
+  "parentDistrictAdcode": "370826",
+  "center": [
+   117.12888,
+   34.78663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082664",
+  "name": "夏镇街道",
+  "parentDistrictAdcode": "370826",
+  "center": [
+   117.13301,
+   34.81519
+  ],
+  "radiusMeters": 3000
+ }
+]

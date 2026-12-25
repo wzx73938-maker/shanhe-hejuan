@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53292750",
+  "name": "大仓镇",
+  "parentDistrictAdcode": "532927",
+  "center": [
+   100.22357,
+   25.41653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292751",
+  "name": "庙街镇",
+  "parentDistrictAdcode": "532927",
+  "center": [
+   100.27984,
+   25.31079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292752",
+  "name": "永建镇",
+  "parentDistrictAdcode": "532927",
+  "center": [
+   100.21455,
+   25.42454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292753",
+  "name": "牛街乡",
+  "parentDistrictAdcode": "532927",
+  "center": [
+   100.08757,
+   25.03842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292754",
+  "name": "紫金乡",
+  "parentDistrictAdcode": "532927",
+  "center": [
+   100.02697,
+   25.42758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292755",
+  "name": "五印乡",
+  "parentDistrictAdcode": "532927",
+  "center": [
+   100.12937,
+   25.1491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292756",
+  "name": "青华乡",
+  "parentDistrictAdcode": "532927",
+  "center": [
+   100.22149,
+   25.01735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292757",
+  "name": "马鞍山乡",
+  "parentDistrictAdcode": "532927",
+  "center": [
+   100.13859,
+   25.33544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292758",
+  "name": "南诏镇",
+  "parentDistrictAdcode": "532927",
+  "center": [
+   100.30762,
+   25.22974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292759",
+  "name": "巍宝山乡",
+  "parentDistrictAdcode": "532927",
+  "center": [
+   100.32233,
+   25.18158
+  ],
+  "radiusMeters": 3000
+ }
+]

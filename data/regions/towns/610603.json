@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "61060350",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "610603",
+  "center": [
+   109.21358,
+   36.64803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060351",
+  "name": "砖窑湾镇",
+  "parentDistrictAdcode": "610603",
+  "center": [
+   109.1395,
+   36.68523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060352",
+  "name": "招安镇",
+  "parentDistrictAdcode": "610603",
+  "center": [
+   109.19418,
+   36.80417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060353",
+  "name": "沿河湾镇",
+  "parentDistrictAdcode": "610603",
+  "center": [
+   109.3728,
+   36.75374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060354",
+  "name": "王家湾乡",
+  "parentDistrictAdcode": "610603",
+  "center": [
+   109.14284,
+   37.29054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060355",
+  "name": "化子坪镇",
+  "parentDistrictAdcode": "610603",
+  "center": [
+   109.08802,
+   37.08189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060356",
+  "name": "坪桥镇",
+  "parentDistrictAdcode": "610603",
+  "center": [
+   109.213,
+   37.13678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060357",
+  "name": "建华镇",
+  "parentDistrictAdcode": "610603",
+  "center": [
+   109.29864,
+   36.95711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060358",
+  "name": "真武洞街道",
+  "parentDistrictAdcode": "610603",
+  "center": [
+   109.33032,
+   36.86171
+  ],
+  "radiusMeters": 3000
+ }
+]

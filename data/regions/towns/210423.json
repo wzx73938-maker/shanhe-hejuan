@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "21042350",
+  "name": "英额门镇",
+  "parentDistrictAdcode": "210423",
+  "center": [
+   125.08256,
+   42.1718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042351",
+  "name": "夏家堡镇",
+  "parentDistrictAdcode": "210423",
+  "center": [
+   124.69397,
+   42.256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042352",
+  "name": "枸乃甸乡",
+  "parentDistrictAdcode": "210423",
+  "center": [
+   124.91154,
+   42.19558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042353",
+  "name": "南口前镇",
+  "parentDistrictAdcode": "210423",
+  "center": [
+   124.60891,
+   42.01187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042354",
+  "name": "草市镇",
+  "parentDistrictAdcode": "210423",
+  "center": [
+   125.22938,
+   42.29689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042355",
+  "name": "北三家镇",
+  "parentDistrictAdcode": "210423",
+  "center": [
+   124.71821,
+   42.04875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042356",
+  "name": "湾甸子镇",
+  "parentDistrictAdcode": "210423",
+  "center": [
+   125.1218,
+   41.95891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042357",
+  "name": "土口子乡",
+  "parentDistrictAdcode": "210423",
+  "center": [
+   125.07358,
+   42.32459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042358",
+  "name": "南山城镇",
+  "parentDistrictAdcode": "210423",
+  "center": [
+   125.27749,
+   42.11125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042359",
+  "name": "大孤家镇",
+  "parentDistrictAdcode": "210423",
+  "center": [
+   124.84802,
+   42.37817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042360",
+  "name": "红透山镇",
+  "parentDistrictAdcode": "210423",
+  "center": [
+   124.50662,
+   41.9931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042361",
+  "name": "敖家堡乡",
+  "parentDistrictAdcode": "210423",
+  "center": [
+   124.78419,
+   41.9131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042362",
+  "name": "大苏河乡",
+  "parentDistrictAdcode": "210423",
+  "center": [
+   124.96007,
+   41.92131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042363",
+  "name": "清原镇",
+  "parentDistrictAdcode": "210423",
+  "center": [
+   124.91788,
+   42.09038
+  ],
+  "radiusMeters": 3000
+ }
+]

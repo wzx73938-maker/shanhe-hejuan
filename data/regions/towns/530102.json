@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53010250",
+  "name": "大观街道",
+  "parentDistrictAdcode": "530102",
+  "center": [
+   102.69727,
+   25.03861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010251",
+  "name": "丰宁街道",
+  "parentDistrictAdcode": "530102",
+  "center": [
+   102.6796,
+   25.05925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010252",
+  "name": "黑林铺街道",
+  "parentDistrictAdcode": "530102",
+  "center": [
+   102.65364,
+   25.06396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010253",
+  "name": "红云街道",
+  "parentDistrictAdcode": "530102",
+  "center": [
+   102.72529,
+   25.11396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010254",
+  "name": "华山街道",
+  "parentDistrictAdcode": "530102",
+  "center": [
+   102.70564,
+   25.05211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010255",
+  "name": "护国街道",
+  "parentDistrictAdcode": "530102",
+  "center": [
+   102.71188,
+   25.03996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010256",
+  "name": "莲华街道",
+  "parentDistrictAdcode": "530102",
+  "center": [
+   102.6984,
+   25.06663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010257",
+  "name": "龙翔街道",
+  "parentDistrictAdcode": "530102",
+  "center": [
+   102.68875,
+   25.04914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010258",
+  "name": "普吉街道",
+  "parentDistrictAdcode": "530102",
+  "center": [
+   102.67008,
+   25.09928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010259",
+  "name": "西翥街道",
+  "parentDistrictAdcode": "530102",
+  "center": [
+   102.66335,
+   25.15969
+  ],
+  "radiusMeters": 3000
+ }
+]

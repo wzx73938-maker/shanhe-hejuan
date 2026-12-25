@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51332750",
+  "name": "新都镇",
+  "parentDistrictAdcode": "513327",
+  "center": [
+   100.6798,
+   31.39459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332751",
+  "name": "充古乡",
+  "parentDistrictAdcode": "513327",
+  "center": [
+   100.2692,
+   31.64607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332752",
+  "name": "旦都乡",
+  "parentDistrictAdcode": "513327",
+  "center": [
+   100.43647,
+   31.55217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332753",
+  "name": "泥巴乡",
+  "parentDistrictAdcode": "513327",
+  "center": [
+   100.69181,
+   31.51715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332754",
+  "name": "雅德乡",
+  "parentDistrictAdcode": "513327",
+  "center": [
+   100.56002,
+   31.46369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332755",
+  "name": "仁达乡",
+  "parentDistrictAdcode": "513327",
+  "center": [
+   100.84947,
+   31.21097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332756",
+  "name": "虾拉沱镇",
+  "parentDistrictAdcode": "513327",
+  "center": [
+   100.74784,
+   31.29514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332757",
+  "name": "宜木乡",
+  "parentDistrictAdcode": "513327",
+  "center": [
+   100.76929,
+   31.29555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332758",
+  "name": "洛秋乡",
+  "parentDistrictAdcode": "513327",
+  "center": [
+   100.59751,
+   31.37921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332759",
+  "name": "更知乡",
+  "parentDistrictAdcode": "513327",
+  "center": [
+   100.25958,
+   31.63791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332760",
+  "name": "卡娘乡",
+  "parentDistrictAdcode": "513327",
+  "center": [
+   100.40483,
+   31.74336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332761",
+  "name": "上罗科马镇",
+  "parentDistrictAdcode": "513327",
+  "center": [
+   100.75853,
+   31.58389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332762",
+  "name": "下罗科马乡",
+  "parentDistrictAdcode": "513327",
+  "center": [
+   100.89289,
+   31.54137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332763",
+  "name": "朱倭镇",
+  "parentDistrictAdcode": "513327",
+  "center": [
+   100.30956,
+   31.63449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332764",
+  "name": "宗麦乡",
+  "parentDistrictAdcode": "513327",
+  "center": [
+   100.97248,
+   31.59193
+  ],
+  "radiusMeters": 3000
+ }
+]

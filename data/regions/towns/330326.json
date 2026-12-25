@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "33032650",
+  "name": "昆阳镇",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   120.56626,
+   27.66064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032651",
+  "name": "南雁镇",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   120.26232,
+   27.61449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032652",
+  "name": "水头镇",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   120.32218,
+   27.63464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032653",
+  "name": "腾蛟镇",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   120.32757,
+   27.68026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032654",
+  "name": "顺溪镇",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   120.19521,
+   27.56509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032655",
+  "name": "南麂镇",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   121.07032,
+   27.46455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032656",
+  "name": "万全镇",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   120.57879,
+   27.71843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032657",
+  "name": "鳌江镇",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   120.55861,
+   27.59341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032658",
+  "name": "山门镇",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   120.24025,
+   27.63286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032659",
+  "name": "萧江镇",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   120.4763,
+   27.56995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032660",
+  "name": "海西镇",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   120.67363,
+   27.65981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032661",
+  "name": "怀溪镇",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   120.19826,
+   27.65108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032662",
+  "name": "凤卧镇",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   120.28133,
+   27.66172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032663",
+  "name": "麻步镇",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   120.42092,
+   27.59077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032664",
+  "name": "闹村乡",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   120.30427,
+   27.56459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032665",
+  "name": "青街乡",
+  "parentDistrictAdcode": "330326",
+  "center": [
+   120.22648,
+   27.54968
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "13030450",
+  "name": "戴河镇",
+  "parentDistrictAdcode": "130304",
+  "center": [
+   119.43388,
+   39.85101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030451",
+  "name": "东山街道",
+  "parentDistrictAdcode": "130304",
+  "center": [
+   119.51777,
+   39.82502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030452",
+  "name": "海滨镇",
+  "parentDistrictAdcode": "130304",
+  "center": [
+   119.48141,
+   39.82374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030453",
+  "name": "牛头崖镇",
+  "parentDistrictAdcode": "130304",
+  "center": [
+   119.40153,
+   39.83743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030454",
+  "name": "西山街道",
+  "parentDistrictAdcode": "130304",
+  "center": [
+   119.46706,
+   39.82224
+  ],
+  "radiusMeters": 3000
+ }
+]

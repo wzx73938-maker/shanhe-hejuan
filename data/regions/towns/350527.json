@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "35052750",
+  "name": "金湖鎮",
+  "parentDistrictAdcode": "350527",
+  "center": [
+   118.42191,
+   24.43866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052751",
+  "name": "金城鎮",
+  "parentDistrictAdcode": "350527",
+  "center": [
+   118.32533,
+   24.43006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052752",
+  "name": "烈嶼鄉",
+  "parentDistrictAdcode": "350527",
+  "center": [
+   118.24935,
+   24.42654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052753",
+  "name": "金沙鎮",
+  "parentDistrictAdcode": "350527",
+  "center": [
+   118.41816,
+   24.48638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052754",
+  "name": "金寧鄉",
+  "parentDistrictAdcode": "350527",
+  "center": [
+   118.33982,
+   24.44808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052755",
+  "name": "古寧頭",
+  "parentDistrictAdcode": "350527",
+  "center": [
+   118.31848,
+   24.48151
+  ],
+  "radiusMeters": 3000
+ }
+]

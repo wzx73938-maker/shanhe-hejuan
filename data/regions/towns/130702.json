@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "13070250",
+  "name": "东望山乡",
+  "parentDistrictAdcode": "130702",
+  "center": [
+   115.0795,
+   40.74989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070251",
+  "name": "大仓盖镇",
+  "parentDistrictAdcode": "130702",
+  "center": [
+   115.00567,
+   40.71235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070252",
+  "name": "红旗楼街道",
+  "parentDistrictAdcode": "130702",
+  "center": [
+   114.8969,
+   40.7924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070253",
+  "name": "胜利北路街道",
+  "parentDistrictAdcode": "130702",
+  "center": [
+   114.90535,
+   40.81283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070254",
+  "name": "五一路街道",
+  "parentDistrictAdcode": "130702",
+  "center": [
+   114.89672,
+   40.82827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070255",
+  "name": "花园街街道",
+  "parentDistrictAdcode": "130702",
+  "center": [
+   114.88305,
+   40.80971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070256",
+  "name": "工业路街道",
+  "parentDistrictAdcode": "130702",
+  "center": [
+   114.88535,
+   40.80417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070257",
+  "name": "马路东街道",
+  "parentDistrictAdcode": "130702",
+  "center": [
+   114.91369,
+   40.74089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070258",
+  "name": "南站街道",
+  "parentDistrictAdcode": "130702",
+  "center": [
+   114.89183,
+   40.7518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070259",
+  "name": "老鸦庄镇",
+  "parentDistrictAdcode": "130702",
+  "center": [
+   114.88388,
+   40.76346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070260",
+  "name": "姚家庄镇",
+  "parentDistrictAdcode": "130702",
+  "center": [
+   114.93124,
+   40.74742
+  ],
+  "radiusMeters": 3000
+ }
+]

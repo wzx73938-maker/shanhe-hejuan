@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "15010350",
+  "name": "钢铁路街道",
+  "parentDistrictAdcode": "150103",
+  "center": [
+   111.62542,
+   40.81018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010351",
+  "name": "光明路街道",
+  "parentDistrictAdcode": "150103",
+  "center": [
+   111.64355,
+   40.81799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010352",
+  "name": "海拉尔西路街道",
+  "parentDistrictAdcode": "150103",
+  "center": [
+   111.63565,
+   40.83226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010353",
+  "name": "环河街街道",
+  "parentDistrictAdcode": "150103",
+  "center": [
+   111.65018,
+   40.81166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010354",
+  "name": "通道街街道",
+  "parentDistrictAdcode": "150103",
+  "center": [
+   111.65753,
+   40.81255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010355",
+  "name": "新华西路街道",
+  "parentDistrictAdcode": "150103",
+  "center": [
+   111.65158,
+   40.81915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010356",
+  "name": "攸攸板镇",
+  "parentDistrictAdcode": "150103",
+  "center": [
+   111.59479,
+   40.83337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010357",
+  "name": "中山西路街道",
+  "parentDistrictAdcode": "150103",
+  "center": [
+   111.66453,
+   40.80357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010358",
+  "name": "阿拉善北路街道",
+  "parentDistrictAdcode": "150103",
+  "center": [
+   111.61697,
+   40.84339
+  ],
+  "radiusMeters": 3000
+ }
+]

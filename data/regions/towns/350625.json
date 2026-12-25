@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "35062550",
+  "name": "坂里乡",
+  "parentDistrictAdcode": "350625",
+  "center": [
+   117.65689,
+   24.77929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062551",
+  "name": "枋洋镇",
+  "parentDistrictAdcode": "350625",
+  "center": [
+   117.86494,
+   24.82046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062552",
+  "name": "岩溪镇",
+  "parentDistrictAdcode": "350625",
+  "center": [
+   117.76986,
+   24.74366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062553",
+  "name": "武安街道",
+  "parentDistrictAdcode": "350625",
+  "center": [
+   117.75671,
+   24.6227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062554",
+  "name": "陈巷镇",
+  "parentDistrictAdcode": "350625",
+  "center": [
+   117.79708,
+   24.65806
+  ],
+  "radiusMeters": 3000
+ }
+]

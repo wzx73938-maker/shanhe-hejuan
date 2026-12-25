@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "41078350",
+  "name": "孟岗街道",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.78128,
+   35.1755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078351",
+  "name": "武邱乡",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.92387,
+   35.28551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078352",
+  "name": "蒲东街道",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.70483,
+   35.20271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078353",
+  "name": "恼里镇",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.7509,
+   35.07012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078354",
+  "name": "芦岗乡",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.8176,
+   35.16799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078355",
+  "name": "满村镇",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.7318,
+   35.25611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078356",
+  "name": "张三寨镇",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.70806,
+   35.29936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078357",
+  "name": "丁栾镇",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.76798,
+   35.28696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078358",
+  "name": "佘家镇",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.86294,
+   35.33261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078359",
+  "name": "苗寨镇",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.87726,
+   35.25397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078360",
+  "name": "赵堤镇",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.90222,
+   35.32564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078361",
+  "name": "方里镇",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.83989,
+   35.27758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078362",
+  "name": "常村镇",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.56221,
+   35.17984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078363",
+  "name": "樊相镇",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.64607,
+   35.28058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078364",
+  "name": "南蒲街道",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.66047,
+   35.14539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078365",
+  "name": "蒲北街道",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.65005,
+   35.22225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078366",
+  "name": "蒲西街道",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.6393,
+   35.19711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078367",
+  "name": "魏庄街道",
+  "parentDistrictAdcode": "410783",
+  "center": [
+   114.7062,
+   35.12693
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "61033150",
+  "name": "桃川镇",
+  "parentDistrictAdcode": "610331",
+  "center": [
+   107.55363,
+   34.05434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033151",
+  "name": "鹦鸽镇",
+  "parentDistrictAdcode": "610331",
+  "center": [
+   107.65294,
+   34.0941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033152",
+  "name": "黄柏塬镇",
+  "parentDistrictAdcode": "610331",
+  "center": [
+   107.52029,
+   33.80936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033153",
+  "name": "王家堎镇",
+  "parentDistrictAdcode": "610331",
+  "center": [
+   107.1133,
+   33.86487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033154",
+  "name": "靖口镇",
+  "parentDistrictAdcode": "610331",
+  "center": [
+   107.12076,
+   33.99297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033155",
+  "name": "太白河镇",
+  "parentDistrictAdcode": "610331",
+  "center": [
+   107.21262,
+   33.81951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033156",
+  "name": "咀头镇",
+  "parentDistrictAdcode": "610331",
+  "center": [
+   107.31399,
+   34.0553
+  ],
+  "radiusMeters": 3000
+ }
+]

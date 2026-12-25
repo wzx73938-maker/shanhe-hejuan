@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "13092350",
+  "name": "东光镇",
+  "parentDistrictAdcode": "130923",
+  "center": [
+   116.55557,
+   37.88028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092351",
+  "name": "大单镇",
+  "parentDistrictAdcode": "130923",
+  "center": [
+   116.83495,
+   37.85872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092352",
+  "name": "找王镇",
+  "parentDistrictAdcode": "130923",
+  "center": [
+   116.63243,
+   37.86691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092353",
+  "name": "龙王李镇",
+  "parentDistrictAdcode": "130923",
+  "center": [
+   116.63527,
+   37.80144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092354",
+  "name": "灯明寺镇",
+  "parentDistrictAdcode": "130923",
+  "center": [
+   116.74603,
+   37.89288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092355",
+  "name": "秦村镇",
+  "parentDistrictAdcode": "130923",
+  "center": [
+   116.77975,
+   37.84891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092356",
+  "name": "于桥镇",
+  "parentDistrictAdcode": "130923",
+  "center": [
+   116.67807,
+   37.96059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092357",
+  "name": "连镇镇",
+  "parentDistrictAdcode": "130923",
+  "center": [
+   116.48277,
+   37.80192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092358",
+  "name": "南霞口镇",
+  "parentDistrictAdcode": "130923",
+  "center": [
+   116.57217,
+   37.96421
+  ],
+  "radiusMeters": 3000
+ }
+]

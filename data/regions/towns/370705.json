@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "37070550",
+  "name": "潍坊高新区",
+  "parentDistrictAdcode": "370705",
+  "center": [
+   119.21578,
+   36.71222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070551",
+  "name": "新钢街道",
+  "parentDistrictAdcode": "370705",
+  "center": [
+   119.22889,
+   36.62291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070552",
+  "name": "梨园街道",
+  "parentDistrictAdcode": "370705",
+  "center": [
+   119.15531,
+   36.68904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070553",
+  "name": "新城街道",
+  "parentDistrictAdcode": "370705",
+  "center": [
+   119.17147,
+   36.7277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070554",
+  "name": "东关街道",
+  "parentDistrictAdcode": "370705",
+  "center": [
+   119.12202,
+   36.71541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070555",
+  "name": "新昌街道",
+  "parentDistrictAdcode": "370705",
+  "center": [
+   119.2402,
+   36.72035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070556",
+  "name": "潍坊综合保税区",
+  "parentDistrictAdcode": "370705",
+  "center": [
+   119.24144,
+   36.70636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070557",
+  "name": "汶泉街道",
+  "parentDistrictAdcode": "370705",
+  "center": [
+   119.24143,
+   36.70723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070558",
+  "name": "清池街道",
+  "parentDistrictAdcode": "370705",
+  "center": [
+   119.22193,
+   36.70214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070559",
+  "name": "北苑街道",
+  "parentDistrictAdcode": "370705",
+  "center": [
+   119.11666,
+   36.7484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070560",
+  "name": "廿里堡街道",
+  "parentDistrictAdcode": "370705",
+  "center": [
+   119.13518,
+   36.66747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070561",
+  "name": "潍州路街道",
+  "parentDistrictAdcode": "370705",
+  "center": [
+   119.12016,
+   36.6958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070562",
+  "name": "大虞街道",
+  "parentDistrictAdcode": "370705",
+  "center": [
+   119.12856,
+   36.72026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070563",
+  "name": "北海路街道",
+  "parentDistrictAdcode": "370705",
+  "center": [
+   119.15265,
+   36.72881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070564",
+  "name": "广文街道",
+  "parentDistrictAdcode": "370705",
+  "center": [
+   119.13601,
+   36.69864
+  ],
+  "radiusMeters": 3000
+ }
+]

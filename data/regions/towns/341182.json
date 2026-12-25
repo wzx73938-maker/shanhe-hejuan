@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "34118250",
+  "name": "桥头镇",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   117.95742,
+   32.90074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118251",
+  "name": "古沛镇",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.00141,
+   32.98745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118252",
+  "name": "管店镇",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.07663,
+   32.66048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118253",
+  "name": "三界镇",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.12502,
+   32.57472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118254",
+  "name": "张八岭镇",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.21841,
+   32.50406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118255",
+  "name": "自来桥镇",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.39069,
+   32.65777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118256",
+  "name": "石坝镇",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.1212,
+   32.75392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118257",
+  "name": "涧溪镇",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.26336,
+   32.80835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118258",
+  "name": "苏巷镇",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.09558,
+   32.87199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118259",
+  "name": "女山湖镇",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.22864,
+   32.94758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118260",
+  "name": "横山",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.01713,
+   32.6718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118261",
+  "name": "明东街道",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.07543,
+   32.78349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118262",
+  "name": "岗集",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   117.94818,
+   32.85032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118263",
+  "name": "明光街道",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   117.99194,
+   32.77791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118264",
+  "name": "柳巷镇",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.13633,
+   33.15861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118265",
+  "name": "潘村镇",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.15067,
+   33.09251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118266",
+  "name": "泊岗乡",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.17258,
+   33.18083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118267",
+  "name": "紫阳",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.09077,
+   33.06006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118268",
+  "name": "浮山",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.08393,
+   33.14138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118269",
+  "name": "邵岗",
+  "parentDistrictAdcode": "341182",
+  "center": [
+   118.1613,
+   32.95503
+  ],
+  "radiusMeters": 3000
+ }
+]

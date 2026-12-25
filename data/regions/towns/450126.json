@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "45012650",
+  "name": "黎塘镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   109.13387,
+   23.20032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012651",
+  "name": "露圩镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   109.03568,
+   23.01741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012652",
+  "name": "思陇镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   108.65188,
+   23.16501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012653",
+  "name": "和吉镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   109.12895,
+   23.28045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012654",
+  "name": "新圩镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   108.79408,
+   23.3306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012655",
+  "name": "邹圩镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   108.8879,
+   23.37134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012656",
+  "name": "陈平镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   108.79756,
+   23.03374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012657",
+  "name": "甘棠镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   108.99401,
+   22.97634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012658",
+  "name": "洋桥镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   109.02243,
+   23.31284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012659",
+  "name": "新桥镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   108.75599,
+   23.21382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012660",
+  "name": "古辣镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   108.9829,
+   23.11105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012661",
+  "name": "中华镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   108.94558,
+   23.13288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012662",
+  "name": "武陵镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   108.89938,
+   23.1386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012663",
+  "name": "大桥镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   108.92574,
+   23.20193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012664",
+  "name": "王灵镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   108.99979,
+   23.17609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012665",
+  "name": "宾州镇",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   108.81358,
+   23.22224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012666",
+  "name": "黎塘工业园区",
+  "parentDistrictAdcode": "450126",
+  "center": [
+   109.14069,
+   23.18788
+  ],
+  "radiusMeters": 3000
+ }
+]

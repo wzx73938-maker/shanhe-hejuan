@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "51333050",
+  "name": "更庆镇",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   98.58136,
+   31.81511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333051",
+  "name": "马尼干戈镇",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   99.20348,
+   31.92541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333052",
+  "name": "竹庆镇",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   98.86573,
+   32.12759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333053",
+  "name": "八帮乡",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   98.79839,
+   31.64386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333054",
+  "name": "麦宿镇",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   98.9919,
+   31.63044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333055",
+  "name": "岳巴乡",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   99.02891,
+   31.58411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333056",
+  "name": "卡松渡乡",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   98.39804,
+   32.05356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333057",
+  "name": "柯洛洞乡",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   98.68606,
+   31.97206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333058",
+  "name": "俄南乡",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   98.37906,
+   32.25161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333059",
+  "name": "俄支乡",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   98.37629,
+   32.32565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333060",
+  "name": "浪多乡",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   98.94039,
+   32.29854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333061",
+  "name": "白垭乡",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   98.69779,
+   31.53175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333062",
+  "name": "错阿镇",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   99.42149,
+   31.81156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333063",
+  "name": "中扎科镇",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   99.49997,
+   32.00154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333064",
+  "name": "龚垭镇",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   98.56784,
+   31.71741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333065",
+  "name": "上燃姑乡",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   99.46783,
+   32.18565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333066",
+  "name": "汪布顶乡",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   98.42326,
+   31.8356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333067",
+  "name": "温拖镇",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   99.29498,
+   32.24599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333068",
+  "name": "玉隆乡",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   99.3406,
+   31.88206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333069",
+  "name": "阿须镇",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   99.00474,
+   32.40201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333070",
+  "name": "打滚镇",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   99.06918,
+   32.42896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333071",
+  "name": "年古乡",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   99.35463,
+   32.16385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333072",
+  "name": "亚丁乡",
+  "parentDistrictAdcode": "513330",
+  "center": [
+   99.04642,
+   32.40511
+  ],
+  "radiusMeters": 3000
+ }
+]

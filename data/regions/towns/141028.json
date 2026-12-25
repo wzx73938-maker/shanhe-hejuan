@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "14102850",
+  "name": "壶口镇",
+  "parentDistrictAdcode": "141028",
+  "center": [
+   110.46081,
+   36.10844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102851",
+  "name": "文城乡",
+  "parentDistrictAdcode": "141028",
+  "center": [
+   110.51231,
+   36.22074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102852",
+  "name": "车城乡",
+  "parentDistrictAdcode": "141028",
+  "center": [
+   110.72547,
+   36.16554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102853",
+  "name": "吉昌镇",
+  "parentDistrictAdcode": "141028",
+  "center": [
+   110.68459,
+   36.09732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102854",
+  "name": "柏山寺乡",
+  "parentDistrictAdcode": "141028",
+  "center": [
+   110.59434,
+   35.9938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102855",
+  "name": "屯里镇",
+  "parentDistrictAdcode": "141028",
+  "center": [
+   110.90477,
+   36.221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102856",
+  "name": "中垛乡",
+  "parentDistrictAdcode": "141028",
+  "center": [
+   110.69527,
+   35.99628
+  ],
+  "radiusMeters": 3000
+ }
+]

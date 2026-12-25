@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "44020550",
+  "name": "乌石镇",
+  "parentDistrictAdcode": "440205",
+  "center": [
+   113.60065,
+   24.57108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020551",
+  "name": "枫湾镇",
+  "parentDistrictAdcode": "440205",
+  "center": [
+   113.81946,
+   24.7877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020552",
+  "name": "樟市镇",
+  "parentDistrictAdcode": "440205",
+  "center": [
+   113.52941,
+   24.54462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020553",
+  "name": "沙溪镇",
+  "parentDistrictAdcode": "440205",
+  "center": [
+   113.67548,
+   24.61101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020554",
+  "name": "马坝镇",
+  "parentDistrictAdcode": "440205",
+  "center": [
+   113.59899,
+   24.67681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020555",
+  "name": "罗坑镇",
+  "parentDistrictAdcode": "440205",
+  "center": [
+   113.34346,
+   24.51671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020556",
+  "name": "白土镇",
+  "parentDistrictAdcode": "440205",
+  "center": [
+   113.528,
+   24.67851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020557",
+  "name": "小坑镇",
+  "parentDistrictAdcode": "440205",
+  "center": [
+   113.82764,
+   24.70781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020558",
+  "name": "大塘镇",
+  "parentDistrictAdcode": "440205",
+  "center": [
+   113.69818,
+   24.76702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020559",
+  "name": "松山街道",
+  "parentDistrictAdcode": "440205",
+  "center": [
+   113.63272,
+   24.69147
+  ],
+  "radiusMeters": 3000
+ }
+]

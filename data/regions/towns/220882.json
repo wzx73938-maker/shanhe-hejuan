@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "22088250",
+  "name": "叉干镇",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   123.39327,
+   45.43893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088251",
+  "name": "舍力镇",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   123.37079,
+   45.55974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088252",
+  "name": "大岗子镇",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   123.57355,
+   45.23225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088253",
+  "name": "新平安镇",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   123.6718,
+   45.34362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088254",
+  "name": "安北街道",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   124.25419,
+   45.53436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088255",
+  "name": "安广镇",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   123.77125,
+   45.59082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088256",
+  "name": "长虹街道",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   124.28209,
+   45.49761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088257",
+  "name": "大赉乡",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   124.27931,
+   45.50351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088258",
+  "name": "丰收镇",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   123.63403,
+   45.67375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088259",
+  "name": "红岗子乡",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   123.90035,
+   45.62235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088260",
+  "name": "慧阳街道",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   124.30701,
+   45.50496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088261",
+  "name": "锦华街道",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   124.27671,
+   45.50849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088262",
+  "name": "两家子镇",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   123.95182,
+   45.52451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088263",
+  "name": "乐胜乡",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   123.77541,
+   45.56013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088264",
+  "name": "联合乡",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   124.18304,
+   45.48906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088265",
+  "name": "临江街道",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   124.29537,
+   45.51765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088266",
+  "name": "龙沼镇",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   123.60847,
+   45.09527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088267",
+  "name": "烧锅镇乡",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   123.54207,
+   45.6516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088268",
+  "name": "四棵树乡",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   124.1965,
+   45.41495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088269",
+  "name": "太山镇",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   124.08261,
+   45.56078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088270",
+  "name": "新艾里乡",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   123.40487,
+   45.65287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088271",
+  "name": "月亮泡镇",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   124.0086,
+   45.69695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088272",
+  "name": "海坨乡",
+  "parentDistrictAdcode": "220882",
+  "center": [
+   123.96571,
+   45.23866
+  ],
+  "radiusMeters": 3000
+ }
+]

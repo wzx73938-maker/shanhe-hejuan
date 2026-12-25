@@ -1,0 +1,302 @@
+[
+ {
+  "adcode": "23010450",
+  "name": "巨源镇",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.97621,
+   45.94276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010451",
+  "name": "永源镇",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   127.01364,
+   45.77711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010452",
+  "name": "滨江街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.6527,
+   45.77723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010453",
+  "name": "崇俭街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.66378,
+   45.78887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010454",
+  "name": "大兴街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.64163,
+   45.79072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010455",
+  "name": "大有坊街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.6931,
+   45.77378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010456",
+  "name": "东莱街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.64999,
+   45.77889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010457",
+  "name": "东原街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.65666,
+   45.79574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010458",
+  "name": "化工街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.74151,
+   45.77024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010459",
+  "name": "火车头街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.70591,
+   45.78665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010460",
+  "name": "靖宇街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.64483,
+   45.78284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010461",
+  "name": "黎华街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.68128,
+   45.79712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010462",
+  "name": "民强街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.69265,
+   45.78109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010463",
+  "name": "民主镇",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.80618,
+   45.85783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010464",
+  "name": "南马街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.64433,
+   45.76902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010465",
+  "name": "南市街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.65958,
+   45.78302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010466",
+  "name": "南直路街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.70082,
+   45.77934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010467",
+  "name": "仁里街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.65592,
+   45.78843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010468",
+  "name": "三棵树大街街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.69841,
+   45.80009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010469",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.62985,
+   45.77975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010470",
+  "name": "水泥路街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.7233,
+   45.83216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010471",
+  "name": "太古街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.65238,
+   45.78424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010472",
+  "name": "太平大街街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.68682,
+   45.79145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010473",
+  "name": "团结镇",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.80887,
+   45.78377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010474",
+  "name": "新乐街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.68023,
+   45.78338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010475",
+  "name": "新一街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.71794,
+   45.79466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010476",
+  "name": "振江街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.67005,
+   45.79745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010477",
+  "name": "新成街道",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.72399,
+   45.77307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010478",
+  "name": "天恒山",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   126.79617,
+   45.7933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010479",
+  "name": "永源循环经济产业园",
+  "parentDistrictAdcode": "230104",
+  "center": [
+   127.0595,
+   45.7729
+  ],
+  "radiusMeters": 3000
+ }
+]

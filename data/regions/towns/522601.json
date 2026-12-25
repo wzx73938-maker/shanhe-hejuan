@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "52260150",
+  "name": "下司镇",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   107.80317,
+   26.51579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260151",
+  "name": "舟溪镇",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   107.93202,
+   26.48766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260152",
+  "name": "城西街道",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   107.96885,
+   26.58207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260153",
+  "name": "鸭塘街道",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   107.92497,
+   26.53669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260154",
+  "name": "大十字街道",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   107.98071,
+   26.57589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260155",
+  "name": "西门街道",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   107.97749,
+   26.58683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260156",
+  "name": "三棵树镇",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   108.06744,
+   26.5626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260157",
+  "name": "湾溪街道",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   107.97588,
+   26.59725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260158",
+  "name": "洗马河街道",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   107.98791,
+   26.582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260159",
+  "name": "大风洞镇",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   107.81219,
+   26.71105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260160",
+  "name": "龙场镇",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   107.92702,
+   26.66123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260161",
+  "name": "炉山镇",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   107.78667,
+   26.65586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260162",
+  "name": "旁海镇",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   108.06335,
+   26.72806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260163",
+  "name": "湾水镇",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   107.98614,
+   26.73616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260164",
+  "name": "万潮镇",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   107.84844,
+   26.60559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260165",
+  "name": "碧波镇",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   107.63228,
+   26.52955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260166",
+  "name": "开怀街道",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   108.04439,
+   26.5513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260167",
+  "name": "白午街道",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   107.86359,
+   26.51943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260168",
+  "name": "白果井街道",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   108.02584,
+   26.58104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52260169",
+  "name": "凯棠镇",
+  "parentDistrictAdcode": "522601",
+  "center": [
+   108.12978,
+   26.71509
+  ],
+  "radiusMeters": 3000
+ }
+]

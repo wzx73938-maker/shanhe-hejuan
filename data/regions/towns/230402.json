@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "23040250",
+  "name": "北山街道",
+  "parentDistrictAdcode": "230402",
+  "center": [
+   130.28452,
+   47.35677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040251",
+  "name": "光明街道",
+  "parentDistrictAdcode": "230402",
+  "center": [
+   130.29285,
+   47.34045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040252",
+  "name": "红军街道",
+  "parentDistrictAdcode": "230402",
+  "center": [
+   130.29139,
+   47.35022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040253",
+  "name": "南翼街道",
+  "parentDistrictAdcode": "230402",
+  "center": [
+   130.30759,
+   47.33592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040254",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "230402",
+  "center": [
+   130.2986,
+   47.33839
+  ],
+  "radiusMeters": 3000
+ }
+]

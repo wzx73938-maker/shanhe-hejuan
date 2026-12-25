@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "41030550",
+  "name": "长安路街道",
+  "parentDistrictAdcode": "410305",
+  "center": [
+   112.3816,
+   34.67613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030551",
+  "name": "长春路街道",
+  "parentDistrictAdcode": "410305",
+  "center": [
+   112.41161,
+   34.66841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030552",
+  "name": "重庆路街道",
+  "parentDistrictAdcode": "410305",
+  "center": [
+   112.36284,
+   34.6824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030553",
+  "name": "工农街道",
+  "parentDistrictAdcode": "410305",
+  "center": [
+   112.33563,
+   34.65982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030554",
+  "name": "湖北路街道",
+  "parentDistrictAdcode": "410305",
+  "center": [
+   112.38764,
+   34.65757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030555",
+  "name": "南昌路街道",
+  "parentDistrictAdcode": "410305",
+  "center": [
+   112.39649,
+   34.65141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030556",
+  "name": "天津路街道",
+  "parentDistrictAdcode": "410305",
+  "center": [
+   112.39884,
+   34.67278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030557",
+  "name": "武汉路街道",
+  "parentDistrictAdcode": "410305",
+  "center": [
+   112.34797,
+   34.67558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030558",
+  "name": "辛店街道",
+  "parentDistrictAdcode": "410305",
+  "center": [
+   112.34524,
+   34.59804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030559",
+  "name": "徐家营街道",
+  "parentDistrictAdcode": "410305",
+  "center": [
+   112.36925,
+   34.61205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030560",
+  "name": "瀛洲街道",
+  "parentDistrictAdcode": "410305",
+  "center": [
+   112.39832,
+   34.62954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030561",
+  "name": "郑州路街道",
+  "parentDistrictAdcode": "410305",
+  "center": [
+   112.36463,
+   34.66164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030562",
+  "name": "周山路街道",
+  "parentDistrictAdcode": "410305",
+  "center": [
+   112.39467,
+   34.64047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030563",
+  "name": "珠江路街道",
+  "parentDistrictAdcode": "410305",
+  "center": [
+   112.41315,
+   34.64656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030564",
+  "name": "河南自贸区洛阳片区",
+  "parentDistrictAdcode": "410305",
+  "center": [
+   112.39848,
+   34.63584
+  ],
+  "radiusMeters": 3000
+ }
+]

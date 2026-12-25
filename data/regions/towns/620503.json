@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "62050350",
+  "name": "渭南镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   105.66335,
+   34.67781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050351",
+  "name": "东岔镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   106.66446,
+   34.37988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050352",
+  "name": "元龙镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   106.16327,
+   34.53141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050353",
+  "name": "伯阳镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   106.05952,
+   34.52953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050354",
+  "name": "社棠镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   105.97709,
+   34.55644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050355",
+  "name": "三岔镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   106.40589,
+   34.51478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050356",
+  "name": "花牛镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   105.82697,
+   34.56447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050357",
+  "name": "麦积镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   106.00069,
+   34.38843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050358",
+  "name": "甘泉镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   105.93925,
+   34.45256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050359",
+  "name": "马跑泉镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   105.91066,
+   34.5382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050360",
+  "name": "新阳镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   105.52024,
+   34.68897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050361",
+  "name": "五龙镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   105.52039,
+   34.75317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050362",
+  "name": "中滩镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   105.66128,
+   34.70158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050363",
+  "name": "党川镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   106.14089,
+   34.3346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050364",
+  "name": "利桥镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   106.40896,
+   34.24299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050365",
+  "name": "道北街道",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   105.89521,
+   34.56861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050366",
+  "name": "琥珀镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   105.46685,
+   34.7101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050367",
+  "name": "石佛镇",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   105.70885,
+   34.7014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050368",
+  "name": "北道埠街道",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   105.8949,
+   34.56495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050369",
+  "name": "桥南街道",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   105.8961,
+   34.55177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050370",
+  "name": "甘肃（天水）国际陆港",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   105.66794,
+   34.67311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050371",
+  "name": "三阳新区",
+  "parentDistrictAdcode": "620503",
+  "center": [
+   105.69499,
+   34.67418
+  ],
+  "radiusMeters": 3000
+ }
+]

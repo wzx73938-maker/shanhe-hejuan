@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "13032450",
+  "name": "石门镇",
+  "parentDistrictAdcode": "130324",
+  "center": [
+   118.85199,
+   39.73097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032451",
+  "name": "燕河营镇",
+  "parentDistrictAdcode": "130324",
+  "center": [
+   119.06746,
+   40.04002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032452",
+  "name": "陈官屯镇",
+  "parentDistrictAdcode": "130324",
+  "center": [
+   119.01515,
+   39.97725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032453",
+  "name": "蛤泊镇",
+  "parentDistrictAdcode": "130324",
+  "center": [
+   119.01479,
+   39.76853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032454",
+  "name": "刘家营乡",
+  "parentDistrictAdcode": "130324",
+  "center": [
+   118.94363,
+   40.1073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032455",
+  "name": "刘田各庄镇",
+  "parentDistrictAdcode": "130324",
+  "center": [
+   119.02628,
+   39.82093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032456",
+  "name": "木井镇",
+  "parentDistrictAdcode": "130324",
+  "center": [
+   118.90595,
+   39.751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032457",
+  "name": "潘庄镇",
+  "parentDistrictAdcode": "130324",
+  "center": [
+   118.93191,
+   40.05187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032458",
+  "name": "双望镇",
+  "parentDistrictAdcode": "130324",
+  "center": [
+   119.06355,
+   39.91128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032459",
+  "name": "下寨乡",
+  "parentDistrictAdcode": "130324",
+  "center": [
+   118.97098,
+   39.88911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032460",
+  "name": "印庄镇",
+  "parentDistrictAdcode": "130324",
+  "center": [
+   118.98539,
+   39.94759
+  ],
+  "radiusMeters": 3000
+ }
+]

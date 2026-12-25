@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "54033050",
+  "name": "草卡镇",
+  "parentDistrictAdcode": "540330",
+  "center": [
+   94.68201,
+   30.90991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54033051",
+  "name": "拉孜乡",
+  "parentDistrictAdcode": "540330",
+  "center": [
+   95.00988,
+   30.78848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54033052",
+  "name": "金岭乡",
+  "parentDistrictAdcode": "540330",
+  "center": [
+   94.37065,
+   30.72234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54033053",
+  "name": "加贡乡",
+  "parentDistrictAdcode": "540330",
+  "center": [
+   93.95641,
+   30.68885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54033054",
+  "name": "边坝镇",
+  "parentDistrictAdcode": "540330",
+  "center": [
+   94.84741,
+   30.82642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54033055",
+  "name": "马秀乡",
+  "parentDistrictAdcode": "540330",
+  "center": [
+   94.66291,
+   30.99637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54033056",
+  "name": "马武乡",
+  "parentDistrictAdcode": "540330",
+  "center": [
+   95.20023,
+   30.92674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54033057",
+  "name": "尼木乡",
+  "parentDistrictAdcode": "540330",
+  "center": [
+   94.32483,
+   31.2414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54033058",
+  "name": "热玉乡",
+  "parentDistrictAdcode": "540330",
+  "center": [
+   95.13462,
+   31.15707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54033059",
+  "name": "沙丁乡",
+  "parentDistrictAdcode": "540330",
+  "center": [
+   94.48542,
+   31.25803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54033060",
+  "name": "都瓦乡",
+  "parentDistrictAdcode": "540330",
+  "center": [
+   94.92768,
+   31.00224
+  ],
+  "radiusMeters": 3000
+ }
+]

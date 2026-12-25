@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "54032950",
+  "name": "康沙镇",
+  "parentDistrictAdcode": "540329",
+  "center": [
+   96.11029,
+   30.74826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032951",
+  "name": "马利镇",
+  "parentDistrictAdcode": "540329",
+  "center": [
+   96.23114,
+   30.87874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032952",
+  "name": "硕督镇",
+  "parentDistrictAdcode": "540329",
+  "center": [
+   95.65039,
+   30.80729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032953",
+  "name": "中亦乡",
+  "parentDistrictAdcode": "540329",
+  "center": [
+   95.46195,
+   30.78046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032954",
+  "name": "白达乡",
+  "parentDistrictAdcode": "540329",
+  "center": [
+   96.35248,
+   30.80916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032955",
+  "name": "玉西乡",
+  "parentDistrictAdcode": "540329",
+  "center": [
+   96.30792,
+   30.71885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032956",
+  "name": "腊久乡",
+  "parentDistrictAdcode": "540329",
+  "center": [
+   96.16547,
+   30.54863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032957",
+  "name": "新荣乡",
+  "parentDistrictAdcode": "540329",
+  "center": [
+   95.7726,
+   30.95127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032958",
+  "name": "达龙乡",
+  "parentDistrictAdcode": "540329",
+  "center": [
+   95.96537,
+   30.93546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032959",
+  "name": "俄西乡",
+  "parentDistrictAdcode": "540329",
+  "center": [
+   95.56036,
+   30.92646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032960",
+  "name": "孜托镇",
+  "parentDistrictAdcode": "540329",
+  "center": [
+   95.8279,
+   30.74112
+  ],
+  "radiusMeters": 3000
+ }
+]

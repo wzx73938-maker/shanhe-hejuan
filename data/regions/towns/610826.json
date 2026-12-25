@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "61082650",
+  "name": "义合镇",
+  "parentDistrictAdcode": "610826",
+  "center": [
+   110.47944,
+   37.51043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082651",
+  "name": "田庄镇",
+  "parentDistrictAdcode": "610826",
+  "center": [
+   110.16484,
+   37.42694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082652",
+  "name": "吉镇",
+  "parentDistrictAdcode": "610826",
+  "center": [
+   110.48428,
+   37.72639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082653",
+  "name": "四十里铺镇",
+  "parentDistrictAdcode": "610826",
+  "center": [
+   110.23082,
+   37.62486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082654",
+  "name": "薛家河镇",
+  "parentDistrictAdcode": "610826",
+  "center": [
+   110.34916,
+   37.66167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082655",
+  "name": "枣林坪镇",
+  "parentDistrictAdcode": "610826",
+  "center": [
+   110.62662,
+   37.39648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082656",
+  "name": "崔家湾镇",
+  "parentDistrictAdcode": "610826",
+  "center": [
+   110.38993,
+   37.34528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082657",
+  "name": "薛家峁镇",
+  "parentDistrictAdcode": "610826",
+  "center": [
+   110.35782,
+   37.3822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082658",
+  "name": "张家砭镇",
+  "parentDistrictAdcode": "610826",
+  "center": [
+   110.24005,
+   37.50458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082659",
+  "name": "白家硷镇",
+  "parentDistrictAdcode": "610826",
+  "center": [
+   110.32751,
+   37.45265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082660",
+  "name": "石家湾镇",
+  "parentDistrictAdcode": "610826",
+  "center": [
+   110.16796,
+   37.57174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082661",
+  "name": "名州镇",
+  "parentDistrictAdcode": "610826",
+  "center": [
+   110.27076,
+   37.5036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082662",
+  "name": "满堂川镇",
+  "parentDistrictAdcode": "610826",
+  "center": [
+   110.43148,
+   37.51444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082663",
+  "name": "定仙墕镇",
+  "parentDistrictAdcode": "610826",
+  "center": [
+   110.54511,
+   37.33771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082664",
+  "name": "中角镇",
+  "parentDistrictAdcode": "610826",
+  "center": [
+   110.49675,
+   37.57139
+  ],
+  "radiusMeters": 3000
+ }
+]

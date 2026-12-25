@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "34040450",
+  "name": "李郢孜镇",
+  "parentDistrictAdcode": "340404",
+  "center": [
+   116.89656,
+   32.57753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040451",
+  "name": "唐山镇",
+  "parentDistrictAdcode": "340404",
+  "center": [
+   116.83726,
+   32.58637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040452",
+  "name": "孤堆乡",
+  "parentDistrictAdcode": "340404",
+  "center": [
+   116.92005,
+   32.54912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040453",
+  "name": "杨公镇",
+  "parentDistrictAdcode": "340404",
+  "center": [
+   116.97574,
+   32.51763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040454",
+  "name": "孙庙乡",
+  "parentDistrictAdcode": "340404",
+  "center": [
+   116.95838,
+   32.43468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040455",
+  "name": "立新",
+  "parentDistrictAdcode": "340404",
+  "center": [
+   116.85735,
+   32.60749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040456",
+  "name": "蔡家岗",
+  "parentDistrictAdcode": "340404",
+  "center": [
+   116.8705,
+   32.60409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040457",
+  "name": "谢家集",
+  "parentDistrictAdcode": "340404",
+  "center": [
+   116.871,
+   32.59738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040458",
+  "name": "平山",
+  "parentDistrictAdcode": "340404",
+  "center": [
+   116.85632,
+   32.59435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040459",
+  "name": "谢三村街道",
+  "parentDistrictAdcode": "340404",
+  "center": [
+   116.85554,
+   32.6038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040460",
+  "name": "望峰岗镇",
+  "parentDistrictAdcode": "340404",
+  "center": [
+   116.90333,
+   32.60444
+  ],
+  "radiusMeters": 3000
+ }
+]

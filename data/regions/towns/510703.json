@@ -1,0 +1,252 @@
+[
+ {
+  "adcode": "51070350",
+  "name": "涪城区",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.76208,
+   31.45491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070351",
+  "name": "吴家镇",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.69855,
+   31.38855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070352",
+  "name": "杨家镇",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.71999,
+   31.33861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070353",
+  "name": "玉皇镇",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.71031,
+   31.29347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070354",
+  "name": "金峰镇",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.63963,
+   31.33961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070355",
+  "name": "关帝镇",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.78431,
+   31.32105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070356",
+  "name": "丰谷镇",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.82849,
+   31.34917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070357",
+  "name": "河边镇",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.54942,
+   31.45896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070358",
+  "name": "青义镇",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.70265,
+   31.52426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070359",
+  "name": "朝阳街道",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.719,
+   31.45727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070360",
+  "name": "城北街道",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.74265,
+   31.46317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070361",
+  "name": "城郊街道",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.71469,
+   31.50224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070362",
+  "name": "城南街道",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.76089,
+   31.40312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070363",
+  "name": "城厢街道",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.75753,
+   31.4568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070364",
+  "name": "工区街道",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.73872,
+   31.49015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070365",
+  "name": "科创园街道",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.69315,
+   31.47718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070366",
+  "name": "龙门镇",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.69615,
+   31.56193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070367",
+  "name": "磨家镇",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.58753,
+   31.42533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070368",
+  "name": "南山街道",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.74536,
+   31.4498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070369",
+  "name": "石洞",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.67508,
+   31.3248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070370",
+  "name": "石塘街道",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.72493,
+   31.4326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070371",
+  "name": "塘汛",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.79606,
+   31.39574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070372",
+  "name": "新皂镇",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.6429,
+   31.44373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070373",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.638,
+   31.45875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070374",
+  "name": "河北-平武工业园区",
+  "parentDistrictAdcode": "510703",
+  "center": [
+   104.57378,
+   31.45657
+  ],
+  "radiusMeters": 3000
+ }
+]

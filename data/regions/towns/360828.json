@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "36082850",
+  "name": "五丰镇",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   114.75558,
+   26.4662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082851",
+  "name": "枧头镇",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   114.86244,
+   26.53458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082852",
+  "name": "夏造镇",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   114.71147,
+   26.17735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082853",
+  "name": "百嘉镇",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   114.73563,
+   26.57993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082854",
+  "name": "顺峰乡",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   115.0364,
+   26.18506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082855",
+  "name": "涧田乡",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   115.01514,
+   26.26278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082856",
+  "name": "宝山乡",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   115.01105,
+   26.34405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082857",
+  "name": "武术乡",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   114.96766,
+   26.32945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082858",
+  "name": "弹前乡",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   114.85862,
+   26.24014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082859",
+  "name": "罗塘乡",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   114.70913,
+   26.50019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082860",
+  "name": "韶口乡",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   114.72173,
+   26.59182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082861",
+  "name": "沙坪镇",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   114.82409,
+   26.29854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082862",
+  "name": "窑头镇",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   114.80016,
+   26.63785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082863",
+  "name": "高陂镇",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   114.63729,
+   26.62907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082864",
+  "name": "潞田镇",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   114.60785,
+   26.53376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082865",
+  "name": "芙蓉镇",
+  "parentDistrictAdcode": "360828",
+  "center": [
+   114.78098,
+   26.4649
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "62292550",
+  "name": "松鸣镇",
+  "parentDistrictAdcode": "622925",
+  "center": [
+   103.40874,
+   35.27199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292551",
+  "name": "买家集镇",
+  "parentDistrictAdcode": "622925",
+  "center": [
+   103.25661,
+   35.37666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292552",
+  "name": "新营镇",
+  "parentDistrictAdcode": "622925",
+  "center": [
+   103.27031,
+   35.33628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292553",
+  "name": "新庄乡",
+  "parentDistrictAdcode": "622925",
+  "center": [
+   103.36056,
+   35.3331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292554",
+  "name": "三合镇",
+  "parentDistrictAdcode": "622925",
+  "center": [
+   103.36342,
+   35.45738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292555",
+  "name": "梁家寺乡",
+  "parentDistrictAdcode": "622925",
+  "center": [
+   103.39944,
+   35.50853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292556",
+  "name": "卜家庄乡",
+  "parentDistrictAdcode": "622925",
+  "center": [
+   103.30053,
+   35.4179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292557",
+  "name": "三十里铺镇",
+  "parentDistrictAdcode": "622925",
+  "center": [
+   103.25893,
+   35.46848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292558",
+  "name": "罗家集镇",
+  "parentDistrictAdcode": "622925",
+  "center": [
+   103.1825,
+   35.40837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292559",
+  "name": "马家堡镇",
+  "parentDistrictAdcode": "622925",
+  "center": [
+   103.20979,
+   35.45946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292560",
+  "name": "陈家集镇",
+  "parentDistrictAdcode": "622925",
+  "center": [
+   103.32902,
+   35.50111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292561",
+  "name": "达浪乡",
+  "parentDistrictAdcode": "622925",
+  "center": [
+   103.37984,
+   35.41229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292562",
+  "name": "城关镇",
+  "parentDistrictAdcode": "622925",
+  "center": [
+   103.3521,
+   35.42626
+  ],
+  "radiusMeters": 3000
+ }
+]

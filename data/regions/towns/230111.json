@@ -1,0 +1,252 @@
+[
+ {
+  "adcode": "23011150",
+  "name": "长岭街道",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.64692,
+   46.0476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011151",
+  "name": "康金街道",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.80823,
+   46.19832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011152",
+  "name": "三电街道",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.65386,
+   45.97244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011153",
+  "name": "白奎镇",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   127.0014,
+   46.36714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011154",
+  "name": "大用镇",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.72125,
+   46.27453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011155",
+  "name": "二八镇",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   127.03451,
+   46.11468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011156",
+  "name": "方台镇",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.9371,
+   46.09044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011157",
+  "name": "呼兰街道",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.61183,
+   45.98939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011158",
+  "name": "建设路街道",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.6072,
+   45.97444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011159",
+  "name": "兰河街道",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.59369,
+   45.97808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011160",
+  "name": "莲花镇",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.78928,
+   46.33903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011161",
+  "name": "利民街道",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.6024,
+   45.89453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011162",
+  "name": "利业街道",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.57532,
+   45.89228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011163",
+  "name": "孟家乡",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.55703,
+   46.06256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011164",
+  "name": "沈家街道",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.77226,
+   46.09599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011165",
+  "name": "石人镇",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.89409,
+   46.29417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011166",
+  "name": "双井街道",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.72522,
+   46.03949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011167",
+  "name": "许堡乡",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.68714,
+   46.1653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011168",
+  "name": "学院路街道",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.55458,
+   45.87383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011169",
+  "name": "杨林乡",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   127.13868,
+   46.07977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011170",
+  "name": "腰堡街道",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.75924,
+   45.97429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011171",
+  "name": "萧乡街道",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.61264,
+   45.9852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011172",
+  "name": "裕民街道",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.52091,
+   45.86983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011173",
+  "name": "哈尔滨利民经济技术开发区",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.56754,
+   45.89282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011174",
+  "name": "松花江避暑城",
+  "parentDistrictAdcode": "230111",
+  "center": [
+   126.67977,
+   45.89422
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "21090550",
+  "name": "河西镇",
+  "parentDistrictAdcode": "210905",
+  "center": [
+   121.39537,
+   41.75067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090551",
+  "name": "清河街道",
+  "parentDistrictAdcode": "210905",
+  "center": [
+   121.41913,
+   41.78049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090552",
+  "name": "乌龙坝镇",
+  "parentDistrictAdcode": "210905",
+  "center": [
+   121.46273,
+   41.75926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090553",
+  "name": "新北街道",
+  "parentDistrictAdcode": "210905",
+  "center": [
+   121.40609,
+   41.77986
+  ],
+  "radiusMeters": 3000
+ }
+]

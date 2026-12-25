@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "42010450",
+  "name": "六角亭街道",
+  "parentDistrictAdcode": "420104",
+  "center": [
+   114.275,
+   30.57466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010451",
+  "name": "汉水桥街道",
+  "parentDistrictAdcode": "420104",
+  "center": [
+   114.24234,
+   30.57556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010452",
+  "name": "宗关街道",
+  "parentDistrictAdcode": "420104",
+  "center": [
+   114.22886,
+   30.5788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010453",
+  "name": "古田街道",
+  "parentDistrictAdcode": "420104",
+  "center": [
+   114.1919,
+   30.59268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010454",
+  "name": "韩家墩街道",
+  "parentDistrictAdcode": "420104",
+  "center": [
+   114.21235,
+   30.58876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010455",
+  "name": "宝丰街道",
+  "parentDistrictAdcode": "420104",
+  "center": [
+   114.26028,
+   30.57781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010456",
+  "name": "荣华街道",
+  "parentDistrictAdcode": "420104",
+  "center": [
+   114.26372,
+   30.57121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010457",
+  "name": "汉中街道",
+  "parentDistrictAdcode": "420104",
+  "center": [
+   114.25639,
+   30.56707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010458",
+  "name": "汉正街道",
+  "parentDistrictAdcode": "420104",
+  "center": [
+   114.27391,
+   30.56588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010459",
+  "name": "长丰街道",
+  "parentDistrictAdcode": "420104",
+  "center": [
+   114.20242,
+   30.60921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010460",
+  "name": "易家街道",
+  "parentDistrictAdcode": "420104",
+  "center": [
+   114.16788,
+   30.61071
+  ],
+  "radiusMeters": 3000
+ }
+]

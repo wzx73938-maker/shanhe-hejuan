@@ -1,0 +1,432 @@
+[
+ {
+  "adcode": "43122450",
+  "name": "小江口",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.45276,
+   27.87821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122451",
+  "name": "低庄镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.73432,
+   28.07341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122452",
+  "name": "观音阁镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.62189,
+   27.99563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122453",
+  "name": "木溪",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.59326,
+   28.08867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122454",
+  "name": "水田庄",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.82317,
+   28.04544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122455",
+  "name": "龙潭镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.54661,
+   27.41131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122456",
+  "name": "三江镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.87587,
+   27.95528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122457",
+  "name": "桥江镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.68482,
+   27.93347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122458",
+  "name": "双井镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.68367,
+   28.02081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122459",
+  "name": "岩家垅",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.7341,
+   28.01512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122460",
+  "name": "油洋乡",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.77536,
+   27.94805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122461",
+  "name": "祖师殿镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.76537,
+   28.03741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122462",
+  "name": "岗东",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.83491,
+   27.91876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122463",
+  "name": "新田",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.73578,
+   27.88089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122464",
+  "name": "淘金坪乡",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.70198,
+   27.82869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122465",
+  "name": "中都乡",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.76451,
+   27.72384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122466",
+  "name": "沿溪乡",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.75903,
+   27.65533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122467",
+  "name": "黄茅园镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.47094,
+   27.40561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122468",
+  "name": "统溪河镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.56503,
+   27.7438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122469",
+  "name": "小横垅乡",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.52685,
+   27.60315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122470",
+  "name": "仲夏",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.55825,
+   27.87193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122471",
+  "name": "洑水湾",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.37004,
+   27.87167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122472",
+  "name": "大江口镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.39251,
+   27.8652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122473",
+  "name": "横板桥",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.52504,
+   27.39063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122474",
+  "name": "温水",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.56325,
+   27.37174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122475",
+  "name": "北斗溪镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.58426,
+   27.57756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122476",
+  "name": "九溪江",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.61933,
+   27.65585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122477",
+  "name": "两丫坪镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.67731,
+   27.70922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122478",
+  "name": "龙王江",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.62357,
+   27.76972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122479",
+  "name": "桐木溪",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.61464,
+   27.81429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122480",
+  "name": "水东镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.63769,
+   27.84481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122481",
+  "name": "深子湖镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.74667,
+   28.1252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122482",
+  "name": "水隘",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.79137,
+   28.17405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122483",
+  "name": "让家溪",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.74785,
+   28.23578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122484",
+  "name": "思蒙镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.51367,
+   27.82853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122485",
+  "name": "均坪镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.54306,
+   28.01105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122486",
+  "name": "舒溶溪乡",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.50669,
+   27.95557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122487",
+  "name": "大华",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.60741,
+   27.42536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122488",
+  "name": "龙庄湾乡",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.66172,
+   27.45107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122489",
+  "name": "葛竹坪镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.59961,
+   27.49501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122490",
+  "name": "大渭溪",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.64451,
+   28.1586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122491",
+  "name": "善溪",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.94365,
+   28.03749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122492",
+  "name": "卢峰镇",
+  "parentDistrictAdcode": "431224",
+  "center": [
+   110.59406,
+   27.90783
+  ],
+  "radiusMeters": 3000
+ }
+]

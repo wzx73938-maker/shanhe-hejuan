@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "43092150",
+  "name": "南洲镇",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.39162,
+   29.36943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092151",
+  "name": "明山头镇",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.54853,
+   29.29791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092152",
+  "name": "乌嘴乡",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.47964,
+   29.30148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092153",
+  "name": "大通湖管理区",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.6329,
+   29.19081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092154",
+  "name": "北洲子镇",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.68952,
+   29.16298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092155",
+  "name": "河口乡",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.63944,
+   29.21792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092156",
+  "name": "茅草街镇",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.32399,
+   29.06407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092157",
+  "name": "厂窖镇",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.25159,
+   29.15184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092158",
+  "name": "武圣宫镇",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.24895,
+   29.2359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092159",
+  "name": "麻河口镇",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.27729,
+   29.2949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092160",
+  "name": "金盆镇",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.6754,
+   29.09759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092161",
+  "name": "沙堡洲办事处",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.56485,
+   29.2224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092162",
+  "name": "三仙湖镇",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.3421,
+   29.16109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092163",
+  "name": "青树嘴镇",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.40205,
+   29.21796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092164",
+  "name": "华阁镇",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.66272,
+   29.29639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092165",
+  "name": "浪拔湖镇",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.35,
+   29.41988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092166",
+  "name": "河坝镇",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.64243,
+   29.18766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092167",
+  "name": "中鱼口镇",
+  "parentDistrictAdcode": "430921",
+  "center": [
+   112.38775,
+   29.28777
+  ],
+  "radiusMeters": 3000
+ }
+]

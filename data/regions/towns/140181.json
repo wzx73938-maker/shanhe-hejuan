@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "14018150",
+  "name": "河口镇",
+  "parentDistrictAdcode": "140181",
+  "center": [
+   112.22731,
+   37.92353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14018151",
+  "name": "屯兰街道",
+  "parentDistrictAdcode": "140181",
+  "center": [
+   112.10918,
+   37.8995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14018152",
+  "name": "岔口乡",
+  "parentDistrictAdcode": "140181",
+  "center": [
+   111.8783,
+   37.84443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14018153",
+  "name": "马兰镇",
+  "parentDistrictAdcode": "140181",
+  "center": [
+   112.0357,
+   37.84895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14018154",
+  "name": "常安乡",
+  "parentDistrictAdcode": "140181",
+  "center": [
+   112.04583,
+   37.80581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14018155",
+  "name": "原相乡",
+  "parentDistrictAdcode": "140181",
+  "center": [
+   112.07817,
+   37.78103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14018156",
+  "name": "邢家社乡",
+  "parentDistrictAdcode": "140181",
+  "center": [
+   112.18872,
+   37.79654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14018157",
+  "name": "梭峪乡",
+  "parentDistrictAdcode": "140181",
+  "center": [
+   112.08723,
+   37.94658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14018158",
+  "name": "镇城底镇",
+  "parentDistrictAdcode": "140181",
+  "center": [
+   112.0634,
+   37.95306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14018159",
+  "name": "嘉乐泉乡",
+  "parentDistrictAdcode": "140181",
+  "center": [
+   112.09875,
+   37.99191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14018160",
+  "name": "阁上乡",
+  "parentDistrictAdcode": "140181",
+  "center": [
+   112.15191,
+   38.0984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14018161",
+  "name": "东曲街道",
+  "parentDistrictAdcode": "140181",
+  "center": [
+   112.23531,
+   37.885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14018162",
+  "name": "桃园街道",
+  "parentDistrictAdcode": "140181",
+  "center": [
+   112.14351,
+   37.87388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14018163",
+  "name": "西曲街道",
+  "parentDistrictAdcode": "140181",
+  "center": [
+   112.14783,
+   37.94042
+  ],
+  "radiusMeters": 3000
+ }
+]

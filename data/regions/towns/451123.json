@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "45112350",
+  "name": "麦岭镇",
+  "parentDistrictAdcode": "451123",
+  "center": [
+   111.3275,
+   25.0583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112351",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "451123",
+  "center": [
+   111.40212,
+   24.64738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112352",
+  "name": "朝东镇",
+  "parentDistrictAdcode": "451123",
+  "center": [
+   111.1706,
+   25.01904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112353",
+  "name": "城北镇",
+  "parentDistrictAdcode": "451123",
+  "center": [
+   111.2501,
+   24.93545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112354",
+  "name": "福利镇",
+  "parentDistrictAdcode": "451123",
+  "center": [
+   111.37885,
+   24.87435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112355",
+  "name": "富阳镇",
+  "parentDistrictAdcode": "451123",
+  "center": [
+   111.27628,
+   24.81524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112356",
+  "name": "葛坡镇",
+  "parentDistrictAdcode": "451123",
+  "center": [
+   111.27977,
+   24.94745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112357",
+  "name": "古城镇",
+  "parentDistrictAdcode": "451123",
+  "center": [
+   111.33341,
+   24.80694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112358",
+  "name": "莲山镇",
+  "parentDistrictAdcode": "451123",
+  "center": [
+   111.35431,
+   24.75909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112359",
+  "name": "柳家乡",
+  "parentDistrictAdcode": "451123",
+  "center": [
+   111.24683,
+   24.73269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112360",
+  "name": "石家乡",
+  "parentDistrictAdcode": "451123",
+  "center": [
+   111.39145,
+   24.9514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112361",
+  "name": "新华乡",
+  "parentDistrictAdcode": "451123",
+  "center": [
+   111.41997,
+   24.83036
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "61060250",
+  "name": "蟠龙镇",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.61763,
+   36.87736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060251",
+  "name": "南泥湾镇",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.6627,
+   36.3223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060252",
+  "name": "冯庄乡",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.5567,
+   36.74852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060253",
+  "name": "甘谷驿镇",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.81701,
+   36.70857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060254",
+  "name": "河庄坪镇",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.43899,
+   36.66758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060255",
+  "name": "梁村乡",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.57753,
+   36.8285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060256",
+  "name": "李渠镇",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.61714,
+   36.67405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060257",
+  "name": "临镇",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.97976,
+   36.34515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060258",
+  "name": "柳林镇",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.47751,
+   36.5548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060259",
+  "name": "麻洞川镇",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.81969,
+   36.38826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060260",
+  "name": "青化砭镇",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.64468,
+   36.78216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060261",
+  "name": "姚店镇",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.68765,
+   36.68951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060262",
+  "name": "枣园街道",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.42711,
+   36.62654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060263",
+  "name": "桥沟街道",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.52934,
+   36.62225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060264",
+  "name": "延安新区",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.49457,
+   36.6406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060265",
+  "name": "万花山镇",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.40378,
+   36.56218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060266",
+  "name": "凤凰山街道",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.4879,
+   36.59709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060267",
+  "name": "宝塔山街道",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.49729,
+   36.60023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060268",
+  "name": "南市街道",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.47956,
+   36.58287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060269",
+  "name": "川口乡",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.57722,
+   36.63374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060270",
+  "name": "新城街道",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.51603,
+   36.63573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61060271",
+  "name": "肤施街道",
+  "parentDistrictAdcode": "610602",
+  "center": [
+   109.50646,
+   36.57167
+  ],
+  "radiusMeters": 3000
+ }
+]

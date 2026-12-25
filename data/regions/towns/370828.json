@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "37082850",
+  "name": "鸡黍镇",
+  "parentDistrictAdcode": "370828",
+  "center": [
+   116.19757,
+   34.95483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082851",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "370828",
+  "center": [
+   116.28182,
+   34.96149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082852",
+  "name": "司马镇",
+  "parentDistrictAdcode": "370828",
+  "center": [
+   116.31823,
+   34.91807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082853",
+  "name": "霄云镇",
+  "parentDistrictAdcode": "370828",
+  "center": [
+   116.38672,
+   34.90418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082854",
+  "name": "化雨镇",
+  "parentDistrictAdcode": "370828",
+  "center": [
+   116.36777,
+   34.97629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082855",
+  "name": "王丕",
+  "parentDistrictAdcode": "370828",
+  "center": [
+   116.31254,
+   35.01161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082856",
+  "name": "鱼山镇",
+  "parentDistrictAdcode": "370828",
+  "center": [
+   116.24519,
+   35.07005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082857",
+  "name": "马庙镇",
+  "parentDistrictAdcode": "370828",
+  "center": [
+   116.17699,
+   35.0709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082858",
+  "name": "羊山镇",
+  "parentDistrictAdcode": "370828",
+  "center": [
+   116.25545,
+   35.16933
+  ],
+  "radiusMeters": 3000
+ }
+]

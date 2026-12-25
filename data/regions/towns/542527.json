@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "54252750",
+  "name": "江让乡",
+  "parentDistrictAdcode": "542527",
+  "center": [
+   85.00736,
+   30.73555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252751",
+  "name": "措勤镇",
+  "parentDistrictAdcode": "542527",
+  "center": [
+   85.16026,
+   31.01719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252752",
+  "name": "磁石乡",
+  "parentDistrictAdcode": "542527",
+  "center": [
+   85.64511,
+   31.18089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252753",
+  "name": "达雄乡",
+  "parentDistrictAdcode": "542527",
+  "center": [
+   85.07328,
+   31.34814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252754",
+  "name": "曲洛乡",
+  "parentDistrictAdcode": "542527",
+  "center": [
+   85.21011,
+   30.70369
+  ],
+  "radiusMeters": 3000
+ }
+]

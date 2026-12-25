@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "13012650",
+  "name": "陈庄镇",
+  "parentDistrictAdcode": "130126",
+  "center": [
+   114.10523,
+   38.57023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012651",
+  "name": "寨头乡",
+  "parentDistrictAdcode": "130126",
+  "center": [
+   114.04023,
+   38.56439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012652",
+  "name": "狗台乡",
+  "parentDistrictAdcode": "130126",
+  "center": [
+   114.32665,
+   38.32752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012653",
+  "name": "牛城乡",
+  "parentDistrictAdcode": "130126",
+  "center": [
+   114.3091,
+   38.27416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012654",
+  "name": "南燕川乡",
+  "parentDistrictAdcode": "130126",
+  "center": [
+   114.24048,
+   38.47816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012655",
+  "name": "北谭庄乡",
+  "parentDistrictAdcode": "130126",
+  "center": [
+   114.29173,
+   38.51653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012656",
+  "name": "慈峪镇",
+  "parentDistrictAdcode": "130126",
+  "center": [
+   114.31949,
+   38.4499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012657",
+  "name": "岔头镇",
+  "parentDistrictAdcode": "130126",
+  "center": [
+   114.26117,
+   38.55506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012658",
+  "name": "南营乡",
+  "parentDistrictAdcode": "130126",
+  "center": [
+   113.93748,
+   38.65331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012659",
+  "name": "北洼乡",
+  "parentDistrictAdcode": "130126",
+  "center": [
+   114.44808,
+   38.35003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012660",
+  "name": "南寨乡",
+  "parentDistrictAdcode": "130126",
+  "center": [
+   114.39617,
+   38.38223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012661",
+  "name": "青同镇",
+  "parentDistrictAdcode": "130126",
+  "center": [
+   114.35645,
+   38.38343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012662",
+  "name": "三圣院乡",
+  "parentDistrictAdcode": "130126",
+  "center": [
+   114.43615,
+   38.28468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012663",
+  "name": "塔上镇",
+  "parentDistrictAdcode": "130126",
+  "center": [
+   114.20239,
+   38.40777
+  ],
+  "radiusMeters": 3000
+ }
+]

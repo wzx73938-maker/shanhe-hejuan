@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "41052350",
+  "name": "五陵镇",
+  "parentDistrictAdcode": "410523",
+  "center": [
+   114.58461,
+   35.84905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052351",
+  "name": "菜园镇",
+  "parentDistrictAdcode": "410523",
+  "center": [
+   114.52864,
+   35.95474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052352",
+  "name": "古贤镇",
+  "parentDistrictAdcode": "410523",
+  "center": [
+   114.46496,
+   35.94607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052353",
+  "name": "白营镇",
+  "parentDistrictAdcode": "410523",
+  "center": [
+   114.42907,
+   35.93716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052354",
+  "name": "城关镇",
+  "parentDistrictAdcode": "410523",
+  "center": [
+   114.36735,
+   35.91516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052355",
+  "name": "韩庄镇",
+  "parentDistrictAdcode": "410523",
+  "center": [
+   114.35002,
+   35.93087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052356",
+  "name": "任固镇",
+  "parentDistrictAdcode": "410523",
+  "center": [
+   114.64107,
+   35.96305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052357",
+  "name": "瓦岗镇",
+  "parentDistrictAdcode": "410523",
+  "center": [
+   114.47735,
+   35.8572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052358",
+  "name": "伏道镇",
+  "parentDistrictAdcode": "410523",
+  "center": [
+   114.42847,
+   35.88038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052359",
+  "name": "宜沟镇",
+  "parentDistrictAdcode": "410523",
+  "center": [
+   114.32651,
+   35.83106
+  ],
+  "radiusMeters": 3000
+ }
+]

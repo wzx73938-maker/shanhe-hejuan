@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "53092250",
+  "name": "爱华镇",
+  "parentDistrictAdcode": "530922",
+  "center": [
+   100.13811,
+   24.43755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092251",
+  "name": "幸福镇",
+  "parentDistrictAdcode": "530922",
+  "center": [
+   99.95333,
+   24.14515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092252",
+  "name": "栗树彝族傣族乡",
+  "parentDistrictAdcode": "530922",
+  "center": [
+   100.46587,
+   24.20744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092253",
+  "name": "后箐彝族乡",
+  "parentDistrictAdcode": "530922",
+  "center": [
+   100.45973,
+   24.33831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092254",
+  "name": "忙怀彝族布朗族乡",
+  "parentDistrictAdcode": "530922",
+  "center": [
+   100.48216,
+   24.51607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092255",
+  "name": "晓街乡",
+  "parentDistrictAdcode": "530922",
+  "center": [
+   100.23906,
+   24.37674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092256",
+  "name": "茶房乡",
+  "parentDistrictAdcode": "530922",
+  "center": [
+   100.18713,
+   24.23682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092257",
+  "name": "大寨镇",
+  "parentDistrictAdcode": "530922",
+  "center": [
+   100.27486,
+   24.10339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092258",
+  "name": "大朝山西镇",
+  "parentDistrictAdcode": "530922",
+  "center": [
+   100.31717,
+   24.03419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092259",
+  "name": "涌宝镇",
+  "parentDistrictAdcode": "530922",
+  "center": [
+   100.3126,
+   24.27387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092260",
+  "name": "漫湾镇",
+  "parentDistrictAdcode": "530922",
+  "center": [
+   100.46981,
+   24.59276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092261",
+  "name": "茂兰镇",
+  "parentDistrictAdcode": "530922",
+  "center": [
+   100.23907,
+   24.5697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092262",
+  "name": "头道水",
+  "parentDistrictAdcode": "530922",
+  "center": [
+   100.07792,
+   24.28343
+  ],
+  "radiusMeters": 3000
+ }
+]

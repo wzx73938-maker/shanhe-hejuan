@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "61083150",
+  "name": "苗家坪镇",
+  "parentDistrictAdcode": "610831",
+  "center": [
+   110.06737,
+   37.5782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083151",
+  "name": "电市镇",
+  "parentDistrictAdcode": "610831",
+  "center": [
+   109.77475,
+   37.63235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083152",
+  "name": "砖庙镇",
+  "parentDistrictAdcode": "610831",
+  "center": [
+   109.78609,
+   37.48675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083153",
+  "name": "裴家湾镇",
+  "parentDistrictAdcode": "610831",
+  "center": [
+   110.05204,
+   37.38486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083154",
+  "name": "淮宁湾镇",
+  "parentDistrictAdcode": "610831",
+  "center": [
+   110.10579,
+   37.40846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083155",
+  "name": "马岔镇",
+  "parentDistrictAdcode": "610831",
+  "center": [
+   109.63729,
+   37.55842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083156",
+  "name": "何家集镇",
+  "parentDistrictAdcode": "610831",
+  "center": [
+   109.84956,
+   37.35533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083157",
+  "name": "老君殿镇",
+  "parentDistrictAdcode": "610831",
+  "center": [
+   109.92076,
+   37.37312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083158",
+  "name": "周家硷镇",
+  "parentDistrictAdcode": "610831",
+  "center": [
+   109.74301,
+   37.57311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083159",
+  "name": "马蹄沟镇",
+  "parentDistrictAdcode": "610831",
+  "center": [
+   109.90934,
+   37.60124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083160",
+  "name": "驼耳巷乡",
+  "parentDistrictAdcode": "610831",
+  "center": [
+   109.9257,
+   37.52269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083161",
+  "name": "三川口镇",
+  "parentDistrictAdcode": "610831",
+  "center": [
+   109.946,
+   37.6894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083162",
+  "name": "双湖峪街道",
+  "parentDistrictAdcode": "610831",
+  "center": [
+   110.03008,
+   37.61229
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "61072550",
+  "name": "褒城镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.95768,
+   33.2014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072551",
+  "name": "茶店镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.46594,
+   33.19376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072552",
+  "name": "定军山镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.67143,
+   33.14095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072553",
+  "name": "金泉镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.8486,
+   33.14405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072554",
+  "name": "老道寺镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.89263,
+   33.16678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072555",
+  "name": "同沟寺镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.7538,
+   33.17016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072556",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.73894,
+   33.12547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072557",
+  "name": "武侯镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.61856,
+   33.1482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072558",
+  "name": "新街子镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.82925,
+   33.15894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072559",
+  "name": "元墩镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.65592,
+   33.05231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072560",
+  "name": "镇川镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.72676,
+   33.08382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072561",
+  "name": "周家山镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.7148,
+   33.17049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072562",
+  "name": "阜川镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.69622,
+   33.00453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072563",
+  "name": "张家河镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.56637,
+   33.43558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072564",
+  "name": "新铺镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.45599,
+   33.10284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072565",
+  "name": "青羊驿镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.39928,
+   33.08458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072566",
+  "name": "长沟河镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.63614,
+   33.25696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072567",
+  "name": "漆树坝镇",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.60042,
+   32.96063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072568",
+  "name": "勉阳街道",
+  "parentDistrictAdcode": "610725",
+  "center": [
+   106.68123,
+   33.15737
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "15092550",
+  "name": "岱海镇",
+  "parentDistrictAdcode": "150925",
+  "center": [
+   112.6474,
+   40.60609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092551",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "150925",
+  "center": [
+   112.27215,
+   40.45775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092552",
+  "name": "曹碾乡",
+  "parentDistrictAdcode": "150925",
+  "center": [
+   112.63103,
+   40.31062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092553",
+  "name": "蛮汉镇",
+  "parentDistrictAdcode": "150925",
+  "center": [
+   112.19198,
+   40.7062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092554",
+  "name": "鸿茅镇",
+  "parentDistrictAdcode": "150925",
+  "center": [
+   112.50614,
+   40.54096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092555",
+  "name": "麦胡图镇",
+  "parentDistrictAdcode": "150925",
+  "center": [
+   112.76075,
+   40.62937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092556",
+  "name": "天成乡",
+  "parentDistrictAdcode": "150925",
+  "center": [
+   112.85791,
+   40.50498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092557",
+  "name": "六苏木镇",
+  "parentDistrictAdcode": "150925",
+  "center": [
+   112.52372,
+   40.45257
+  ],
+  "radiusMeters": 3000
+ }
+]

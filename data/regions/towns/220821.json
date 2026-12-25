@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "22082150",
+  "name": "东屏镇",
+  "parentDistrictAdcode": "220821",
+  "center": [
+   123.28287,
+   46.09133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082151",
+  "name": "坦途镇",
+  "parentDistrictAdcode": "220821",
+  "center": [
+   123.34948,
+   46.18653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082152",
+  "name": "大屯镇",
+  "parentDistrictAdcode": "220821",
+  "center": [
+   123.77484,
+   45.90897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082153",
+  "name": "嘎什根乡",
+  "parentDistrictAdcode": "220821",
+  "center": [
+   123.67632,
+   46.21638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082154",
+  "name": "哈吐气乡",
+  "parentDistrictAdcode": "220821",
+  "center": [
+   123.42335,
+   46.15992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082155",
+  "name": "黑鱼泡镇",
+  "parentDistrictAdcode": "220821",
+  "center": [
+   123.36726,
+   45.83808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082156",
+  "name": "建平乡",
+  "parentDistrictAdcode": "220821",
+  "center": [
+   123.16257,
+   45.88622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082157",
+  "name": "莫莫格乡",
+  "parentDistrictAdcode": "220821",
+  "center": [
+   123.62922,
+   45.94973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082158",
+  "name": "五棵树镇",
+  "parentDistrictAdcode": "220821",
+  "center": [
+   123.71624,
+   46.07532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082159",
+  "name": "沿江镇",
+  "parentDistrictAdcode": "220821",
+  "center": [
+   123.78147,
+   45.80026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082160",
+  "name": "赉北街道",
+  "parentDistrictAdcode": "220821",
+  "center": [
+   123.20841,
+   45.85217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082161",
+  "name": "镇东街道",
+  "parentDistrictAdcode": "220821",
+  "center": [
+   123.21144,
+   45.83611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082162",
+  "name": "鹤城街道",
+  "parentDistrictAdcode": "220821",
+  "center": [
+   123.19215,
+   45.83405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082163",
+  "name": "镇赉镇",
+  "parentDistrictAdcode": "220821",
+  "center": [
+   123.19149,
+   45.84962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082164",
+  "name": "四方坨子农场",
+  "parentDistrictAdcode": "220821",
+  "center": [
+   123.84058,
+   46.11029
+  ],
+  "radiusMeters": 3000
+ }
+]

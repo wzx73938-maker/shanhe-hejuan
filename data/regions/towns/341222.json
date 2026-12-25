@@ -1,0 +1,312 @@
+[
+ {
+  "adcode": "34122250",
+  "name": "赵庙镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.52829,
+   33.40284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122251",
+  "name": "大庙集镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.46596,
+   33.3868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122252",
+  "name": "五星镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.56872,
+   33.31054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122253",
+  "name": "双浮镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.57331,
+   33.2946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122254",
+  "name": "蔡庙镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.48034,
+   33.30805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122255",
+  "name": "高庙镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.53172,
+   33.26465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122256",
+  "name": "皮条孙镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.46231,
+   33.27876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122257",
+  "name": "三堂镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.82455,
+   33.31955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122258",
+  "name": "原墙镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.7402,
+   33.29892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122259",
+  "name": "郭庙镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.70444,
+   33.26576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122260",
+  "name": "关集镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.73784,
+   33.17809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122261",
+  "name": "赵集乡",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.6977,
+   33.14984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122262",
+  "name": "三塔镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.80312,
+   33.23066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122263",
+  "name": "宫集镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.80463,
+   33.37219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122264",
+  "name": "二郎镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.81094,
+   33.41859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122265",
+  "name": "阮桥镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.73741,
+   33.36109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122266",
+  "name": "坟台镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.73596,
+   33.43527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122267",
+  "name": "马集镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.62629,
+   33.34757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122268",
+  "name": "倪邱镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.6224,
+   33.40739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122269",
+  "name": "李兴镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.47537,
+   33.47936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122270",
+  "name": "清浅镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.47688,
+   33.5351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122271",
+  "name": "双庙镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.52397,
+   33.46283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122272",
+  "name": "洪山镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.5878,
+   33.49225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122273",
+  "name": "桑营镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.64339,
+   33.55
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122274",
+  "name": "旧县镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.59923,
+   33.20846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122275",
+  "name": "大新镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.54667,
+   33.14907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122276",
+  "name": "肖口镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.4794,
+   33.15504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122277",
+  "name": "胡总镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.53811,
+   33.10924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122278",
+  "name": "税镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.47584,
+   33.22797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122279",
+  "name": "城关镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.6236,
+   33.16706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122280",
+  "name": "苗老集镇",
+  "parentDistrictAdcode": "341222",
+  "center": [
+   115.89905,
+   33.32679
+  ],
+  "radiusMeters": 3000
+ }
+]

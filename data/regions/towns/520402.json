@@ -1,0 +1,252 @@
+[
+ {
+  "adcode": "52040250",
+  "name": "双堡镇",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   106.18407,
+   26.16906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040251",
+  "name": "七眼桥镇",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   106.06337,
+   26.29618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040252",
+  "name": "蔡官镇",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.98699,
+   26.33332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040253",
+  "name": "大西桥镇",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   106.12775,
+   26.33534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040254",
+  "name": "东屯乡",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   106.24181,
+   26.20824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040255",
+  "name": "黄腊乡",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   106.24194,
+   26.27832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040256",
+  "name": "轿子山镇",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.93463,
+   26.32848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040257",
+  "name": "鸡场乡",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   106.08073,
+   26.04632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040258",
+  "name": "旧州镇",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   106.14125,
+   26.24938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040259",
+  "name": "刘官乡",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   106.2115,
+   26.26665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040260",
+  "name": "龙宫镇",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.88537,
+   26.09759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040261",
+  "name": "宁谷镇",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.98727,
+   26.20643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040262",
+  "name": "宋旗镇",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.87224,
+   26.23166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040263",
+  "name": "新场乡",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.93461,
+   26.09963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040264",
+  "name": "杨武乡",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   106.184,
+   26.0494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040265",
+  "name": "岩腊乡",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.96843,
+   26.03735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040266",
+  "name": "幺铺镇",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.85135,
+   26.16733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040267",
+  "name": "新安街道",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.98844,
+   26.28638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040268",
+  "name": "西航街道",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.91722,
+   26.24292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040269",
+  "name": "华西街道",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.95429,
+   26.22512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040270",
+  "name": "东关街道",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.95676,
+   26.25347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040271",
+  "name": "北街街道",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.93145,
+   26.24694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040272",
+  "name": "西街街道",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.92682,
+   26.24052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040273",
+  "name": "东街街道",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.94047,
+   26.25071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040274",
+  "name": "南街街道",
+  "parentDistrictAdcode": "520402",
+  "center": [
+   105.93901,
+   26.23847
+  ],
+  "radiusMeters": 3000
+ }
+]

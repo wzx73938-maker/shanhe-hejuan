@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "12010250",
+  "name": "二号桥街道",
+  "parentDistrictAdcode": "120102",
+  "center": [
+   117.28616,
+   39.09873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010251",
+  "name": "大王庄街道",
+  "parentDistrictAdcode": "120102",
+  "center": [
+   117.22165,
+   39.12647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010252",
+  "name": "中山门街道",
+  "parentDistrictAdcode": "120102",
+  "center": [
+   117.26538,
+   39.1067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010253",
+  "name": "大直沽街道",
+  "parentDistrictAdcode": "120102",
+  "center": [
+   117.24356,
+   39.11244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010254",
+  "name": "富民路街道",
+  "parentDistrictAdcode": "120102",
+  "center": [
+   117.25194,
+   39.09244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010255",
+  "name": "鲁山道街道",
+  "parentDistrictAdcode": "120102",
+  "center": [
+   117.2805,
+   39.15022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010256",
+  "name": "常州道街道",
+  "parentDistrictAdcode": "120102",
+  "center": [
+   117.25012,
+   39.14664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010257",
+  "name": "东新街道",
+  "parentDistrictAdcode": "120102",
+  "center": [
+   117.27641,
+   39.14249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010258",
+  "name": "春华街道",
+  "parentDistrictAdcode": "120102",
+  "center": [
+   117.20826,
+   39.14019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010259",
+  "name": "唐家口街道",
+  "parentDistrictAdcode": "120102",
+  "center": [
+   117.23464,
+   39.13157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010260",
+  "name": "向阳楼街道",
+  "parentDistrictAdcode": "120102",
+  "center": [
+   117.25239,
+   39.13611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010261",
+  "name": "上杭路街道",
+  "parentDistrictAdcode": "120102",
+  "center": [
+   117.25761,
+   39.12302
+  ],
+  "radiusMeters": 3000
+ }
+]

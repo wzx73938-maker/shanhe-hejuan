@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53252550",
+  "name": "宝秀镇",
+  "parentDistrictAdcode": "532525",
+  "center": [
+   102.39678,
+   23.76372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252551",
+  "name": "异龙镇",
+  "parentDistrictAdcode": "532525",
+  "center": [
+   102.49198,
+   23.71313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252552",
+  "name": "龙朋镇",
+  "parentDistrictAdcode": "532525",
+  "center": [
+   102.57158,
+   23.88587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252553",
+  "name": "新城乡",
+  "parentDistrictAdcode": "532525",
+  "center": [
+   102.53438,
+   23.80324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252554",
+  "name": "哨冲镇",
+  "parentDistrictAdcode": "532525",
+  "center": [
+   102.49592,
+   23.9744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252555",
+  "name": "龙武镇",
+  "parentDistrictAdcode": "532525",
+  "center": [
+   102.40171,
+   23.99689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252556",
+  "name": "牛街镇",
+  "parentDistrictAdcode": "532525",
+  "center": [
+   102.44292,
+   23.44605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252557",
+  "name": "大桥乡",
+  "parentDistrictAdcode": "532525",
+  "center": [
+   102.35717,
+   23.85633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252558",
+  "name": "坝心镇",
+  "parentDistrictAdcode": "532525",
+  "center": [
+   102.63493,
+   23.65267
+  ],
+  "radiusMeters": 3000
+ }
+]

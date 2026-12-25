@@ -1,0 +1,332 @@
+[
+ {
+  "adcode": "51072250",
+  "name": "潼川镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.08821,
+   31.09818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072251",
+  "name": "芦溪镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   104.8806,
+   31.27253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072252",
+  "name": "建平镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   104.90057,
+   31.12324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072253",
+  "name": "乐安镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   104.99312,
+   31.09988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072254",
+  "name": "北坝镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.09891,
+   31.09285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072255",
+  "name": "新德镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.05779,
+   31.14873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072256",
+  "name": "三元镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.24477,
+   31.2336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072257",
+  "name": "八洞镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   104.81221,
+   31.07973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072258",
+  "name": "西平镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   104.85884,
+   31.01807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072259",
+  "name": "塔山镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.12496,
+   31.31015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072260",
+  "name": "忠孝乡",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.20201,
+   31.28712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072261",
+  "name": "紫河镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.24068,
+   30.75081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072262",
+  "name": "永明镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   104.87811,
+   31.36395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072263",
+  "name": "中新镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.1689,
+   31.00452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072264",
+  "name": "新生镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.06706,
+   30.94161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072265",
+  "name": "秋林镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.25556,
+   31.14511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072266",
+  "name": "新鲁镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   104.83162,
+   31.19689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072267",
+  "name": "金石镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   104.78117,
+   31.14381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072268",
+  "name": "中太镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   104.97135,
+   31.38398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072269",
+  "name": "龙树镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.17369,
+   31.39551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072270",
+  "name": "断石乡",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.09703,
+   31.01858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072271",
+  "name": "观桥镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.07528,
+   30.85718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072272",
+  "name": "古井镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   104.96562,
+   31.00869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072273",
+  "name": "建中镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.16195,
+   30.74943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072274",
+  "name": "景福镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.17817,
+   30.84967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072275",
+  "name": "老马镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   104.99419,
+   31.26255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072276",
+  "name": "灵兴镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.01203,
+   31.15274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072277",
+  "name": "立新镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   104.76239,
+   31.26961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072278",
+  "name": "鲁班镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.02383,
+   30.92449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072279",
+  "name": "郪江镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.09391,
+   30.76312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072280",
+  "name": "石安镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.09505,
+   31.20276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072281",
+  "name": "富顺镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   105.17666,
+   31.17757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072282",
+  "name": "刘营镇",
+  "parentDistrictAdcode": "510722",
+  "center": [
+   104.98335,
+   31.21349
+  ],
+  "radiusMeters": 3000
+ }
+]

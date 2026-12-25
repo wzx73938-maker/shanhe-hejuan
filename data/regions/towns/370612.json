@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "37061250",
+  "name": "高陵镇",
+  "parentDistrictAdcode": "370612",
+  "center": [
+   121.52394,
+   37.29301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061251",
+  "name": "王格庄镇",
+  "parentDistrictAdcode": "370612",
+  "center": [
+   121.40728,
+   37.1696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061252",
+  "name": "玉林店镇",
+  "parentDistrictAdcode": "370612",
+  "center": [
+   121.62622,
+   37.28026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061253",
+  "name": "宁海街道",
+  "parentDistrictAdcode": "370612",
+  "center": [
+   121.61478,
+   37.39309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061254",
+  "name": "武宁街道",
+  "parentDistrictAdcode": "370612",
+  "center": [
+   121.56087,
+   37.368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061255",
+  "name": "水道镇",
+  "parentDistrictAdcode": "370612",
+  "center": [
+   121.58253,
+   37.171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061256",
+  "name": "莒格庄镇",
+  "parentDistrictAdcode": "370612",
+  "center": [
+   121.69086,
+   37.16815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061257",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "370612",
+  "center": [
+   121.78105,
+   37.33507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061258",
+  "name": "观水镇",
+  "parentDistrictAdcode": "370612",
+  "center": [
+   121.26791,
+   37.21577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061259",
+  "name": "姜格庄街道",
+  "parentDistrictAdcode": "370612",
+  "center": [
+   121.81798,
+   37.41814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061260",
+  "name": "文化街道",
+  "parentDistrictAdcode": "370612",
+  "center": [
+   121.59459,
+   37.38159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061261",
+  "name": "昆嵛镇",
+  "parentDistrictAdcode": "370612",
+  "center": [
+   121.74137,
+   37.30079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061262",
+  "name": "大窑街道",
+  "parentDistrictAdcode": "370612",
+  "center": [
+   121.65971,
+   37.39264
+  ],
+  "radiusMeters": 3000
+ }
+]

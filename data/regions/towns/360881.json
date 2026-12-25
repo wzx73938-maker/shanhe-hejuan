@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "36088150",
+  "name": "古城镇",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.00628,
+   26.75376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088151",
+  "name": "新城镇",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.08437,
+   26.75636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088152",
+  "name": "茅坪镇",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.03148,
+   26.63486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088153",
+  "name": "龙市镇",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   113.9553,
+   26.70265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088154",
+  "name": "拿山镇",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.30276,
+   26.74504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088155",
+  "name": "厦坪镇",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.26932,
+   26.72044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088156",
+  "name": "茨坪镇",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.1681,
+   26.56687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088157",
+  "name": "红星街道",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.29954,
+   26.74557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088158",
+  "name": "井冈山市工业园区",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.27363,
+   26.73786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088159",
+  "name": "罗浮镇",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.22717,
+   26.64742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088160",
+  "name": "白石垦殖场",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.11799,
+   26.72979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088161",
+  "name": "柏露乡",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.12671,
+   26.72191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088162",
+  "name": "光明乡",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.23948,
+   26.40927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088163",
+  "name": "黄垇乡",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.23935,
+   26.47718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088164",
+  "name": "东上乡",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   113.917,
+   26.7064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088165",
+  "name": "睦村乡",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   113.91808,
+   26.62963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088166",
+  "name": "葛田乡",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   113.99477,
+   26.65576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088167",
+  "name": "碧溪镇",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.3902,
+   26.78188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088168",
+  "name": "大陇",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.03153,
+   26.63704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088169",
+  "name": "下七",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.24317,
+   26.40836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36088170",
+  "name": "鹅岭",
+  "parentDistrictAdcode": "360881",
+  "center": [
+   114.12451,
+   26.72238
+  ],
+  "radiusMeters": 3000
+ }
+]

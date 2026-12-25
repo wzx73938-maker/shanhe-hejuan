@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "52012350",
+  "name": "扎佐街道",
+  "parentDistrictAdcode": "520123",
+  "center": [
+   106.71739,
+   26.85507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012351",
+  "name": "久长街道",
+  "parentDistrictAdcode": "520123",
+  "center": [
+   106.69827,
+   26.93119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012352",
+  "name": "大石乡",
+  "parentDistrictAdcode": "520123",
+  "center": [
+   106.46094,
+   27.02287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012353",
+  "name": "六广镇",
+  "parentDistrictAdcode": "520123",
+  "center": [
+   106.44104,
+   26.99427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012354",
+  "name": "洒坪镇",
+  "parentDistrictAdcode": "520123",
+  "center": [
+   106.47977,
+   26.9267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012355",
+  "name": "六桶镇",
+  "parentDistrictAdcode": "520123",
+  "center": [
+   106.45418,
+   27.09119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012356",
+  "name": "谷堡镇",
+  "parentDistrictAdcode": "520123",
+  "center": [
+   106.52559,
+   26.85257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012357",
+  "name": "小箐镇",
+  "parentDistrictAdcode": "520123",
+  "center": [
+   106.53262,
+   26.93394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012358",
+  "name": "六屯镇",
+  "parentDistrictAdcode": "520123",
+  "center": [
+   106.83618,
+   26.96636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012359",
+  "name": "龙场街道",
+  "parentDistrictAdcode": "520123",
+  "center": [
+   106.59481,
+   26.83826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012360",
+  "name": "景阳街道",
+  "parentDistrictAdcode": "520123",
+  "center": [
+   106.72041,
+   26.84733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012361",
+  "name": "阳明洞街道",
+  "parentDistrictAdcode": "520123",
+  "center": [
+   106.61354,
+   26.83424
+  ],
+  "radiusMeters": 3000
+ }
+]

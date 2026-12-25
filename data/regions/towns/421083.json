@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "42108350",
+  "name": "燕窝镇",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   114.01898,
+   30.08104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108351",
+  "name": "新滩镇",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.89484,
+   30.16576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108352",
+  "name": "府场镇",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.1628,
+   30.10153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108353",
+  "name": "曹市镇",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.22096,
+   30.08689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108354",
+  "name": "万全镇",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.39157,
+   30.02746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108355",
+  "name": "峰口镇",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.34579,
+   30.0814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108356",
+  "name": "沙口镇",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.2874,
+   29.97785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108357",
+  "name": "瞿家湾镇",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.19516,
+   29.96412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108358",
+  "name": "黄家口镇",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.55768,
+   30.06542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108359",
+  "name": "汊河镇",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.47344,
+   29.99892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108360",
+  "name": "戴家场镇",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.23096,
+   30.02148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108361",
+  "name": "新堤街道",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.46689,
+   29.80924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108362",
+  "name": "螺山镇",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.31872,
+   29.66621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108363",
+  "name": "乌林镇",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.60399,
+   29.90997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108364",
+  "name": "龙口镇",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.76438,
+   29.93867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108365",
+  "name": "老湾乡",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.67476,
+   29.96947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108366",
+  "name": "滨湖街道",
+  "parentDistrictAdcode": "421083",
+  "center": [
+   113.47642,
+   29.87235
+  ],
+  "radiusMeters": 3000
+ }
+]

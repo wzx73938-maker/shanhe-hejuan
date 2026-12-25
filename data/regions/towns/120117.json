@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "12011750",
+  "name": "潘庄镇",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.47622,
+   39.34501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011751",
+  "name": "宁河镇",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.76262,
+   39.46319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011752",
+  "name": "海北镇",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.60946,
+   39.37436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011753",
+  "name": "新华路街道",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.74442,
+   39.3812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011754",
+  "name": "唐山芦台经济开发区",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.74761,
+   39.38057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011755",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.80877,
+   39.48698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011756",
+  "name": "芦台街道",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.82247,
+   39.32826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011757",
+  "name": "桥北街道",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.8013,
+   39.3406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011758",
+  "name": "天津市宁河区现代产业区",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.43527,
+   39.24549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011759",
+  "name": "苗庄镇",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.8176,
+   39.4289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011760",
+  "name": "大北涧沽镇",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.74172,
+   39.34154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011761",
+  "name": "俵口镇",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.57543,
+   39.32984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011762",
+  "name": "七里海镇",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.6739,
+   39.30969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011763",
+  "name": "北淮淀镇",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.5811,
+   39.26304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011764",
+  "name": "造甲城镇",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.4318,
+   39.28325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011765",
+  "name": "丰台镇",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.75738,
+   39.54705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011766",
+  "name": "廉庄镇",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.76912,
+   39.40593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011767",
+  "name": "东棘坨镇",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.55666,
+   39.4201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011768",
+  "name": "清河农场",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.68004,
+   39.2293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011769",
+  "name": "岳龙镇",
+  "parentDistrictAdcode": "120117",
+  "center": [
+   117.86194,
+   39.57379
+  ],
+  "radiusMeters": 3000
+ }
+]

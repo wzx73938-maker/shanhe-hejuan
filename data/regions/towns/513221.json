@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "51322150",
+  "name": "耿达镇",
+  "parentDistrictAdcode": "513221",
+  "center": [
+   103.31119,
+   31.08934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322151",
+  "name": "水磨镇",
+  "parentDistrictAdcode": "513221",
+  "center": [
+   103.42025,
+   30.92948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322152",
+  "name": "映秀镇",
+  "parentDistrictAdcode": "513221",
+  "center": [
+   103.48852,
+   31.05416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322153",
+  "name": "草坡",
+  "parentDistrictAdcode": "513221",
+  "center": [
+   103.43598,
+   31.25842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322154",
+  "name": "绵虒镇",
+  "parentDistrictAdcode": "513221",
+  "center": [
+   103.49796,
+   31.35987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322155",
+  "name": "雁门乡",
+  "parentDistrictAdcode": "513221",
+  "center": [
+   103.61693,
+   31.49117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322156",
+  "name": "灞州镇",
+  "parentDistrictAdcode": "513221",
+  "center": [
+   103.53878,
+   31.56496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322157",
+  "name": "三江镇",
+  "parentDistrictAdcode": "513221",
+  "center": [
+   103.34347,
+   30.91619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322158",
+  "name": "卧龙镇",
+  "parentDistrictAdcode": "513221",
+  "center": [
+   103.19985,
+   31.03985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322159",
+  "name": "漩口镇",
+  "parentDistrictAdcode": "513221",
+  "center": [
+   103.44257,
+   30.99237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322160",
+  "name": "银杏乡",
+  "parentDistrictAdcode": "513221",
+  "center": [
+   103.48722,
+   31.14241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322161",
+  "name": "威州镇",
+  "parentDistrictAdcode": "513221",
+  "center": [
+   103.58324,
+   31.47709
+  ],
+  "radiusMeters": 3000
+ }
+]

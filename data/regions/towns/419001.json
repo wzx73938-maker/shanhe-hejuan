@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41900150",
+  "name": "轵城镇",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.59764,
+   35.04011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41900151",
+  "name": "邵原镇",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.13331,
+   35.15956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41900152",
+  "name": "梨林镇",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.71327,
+   35.07604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41900153",
+  "name": "下冶镇",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.19983,
+   35.03286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41900154",
+  "name": "王屋镇",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.27326,
+   35.11391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41900155",
+  "name": "思礼镇",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.50756,
+   35.10139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41900156",
+  "name": "大峪镇",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.39627,
+   34.93784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41900157",
+  "name": "坡头镇",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.52479,
+   34.92882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41900158",
+  "name": "承留镇",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.49828,
+   35.07739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41900159",
+  "name": "五龙口镇",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.68912,
+   35.13586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41900160",
+  "name": "克井镇",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.54297,
+   35.1603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41900161",
+  "name": "沁园街道",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.57378,
+   35.07128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41900162",
+  "name": "济水街道",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.58774,
+   35.08775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41900163",
+  "name": "北海街道",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.5752,
+   35.10264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41900164",
+  "name": "天坛街道",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.55498,
+   35.09598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41900165",
+  "name": "玉泉街道",
+  "parentDistrictAdcode": "419001",
+  "center": [
+   112.61566,
+   35.09279
+  ],
+  "radiusMeters": 3000
+ }
+]

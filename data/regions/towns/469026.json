@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "46902650",
+  "name": "七叉镇",
+  "parentDistrictAdcode": "469026",
+  "center": [
+   109.07139,
+   19.11502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902651",
+  "name": "王下乡",
+  "parentDistrictAdcode": "469026",
+  "center": [
+   109.14597,
+   19.00551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902652",
+  "name": "石碌镇",
+  "parentDistrictAdcode": "469026",
+  "center": [
+   109.05147,
+   19.25832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902653",
+  "name": "乌烈镇",
+  "parentDistrictAdcode": "469026",
+  "center": [
+   108.78917,
+   19.28391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902654",
+  "name": "海尾镇",
+  "parentDistrictAdcode": "469026",
+  "center": [
+   108.8189,
+   19.42204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902655",
+  "name": "昌化镇",
+  "parentDistrictAdcode": "469026",
+  "center": [
+   108.68089,
+   19.32934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902656",
+  "name": "叉河镇",
+  "parentDistrictAdcode": "469026",
+  "center": [
+   108.95822,
+   19.23985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902657",
+  "name": "十月田镇",
+  "parentDistrictAdcode": "469026",
+  "center": [
+   108.95744,
+   19.32801
+  ],
+  "radiusMeters": 3000
+ }
+]

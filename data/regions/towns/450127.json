@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "45012750",
+  "name": "峦城镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   108.91916,
+   22.79737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012751",
+  "name": "新福镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   108.96222,
+   22.52075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012752",
+  "name": "云表镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   109.39031,
+   22.90366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012753",
+  "name": "校椅镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   109.23939,
+   22.83105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012754",
+  "name": "那阳镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   109.32935,
+   22.70389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012755",
+  "name": "陶圩镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   109.12721,
+   22.82682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012756",
+  "name": "马山镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   109.5253,
+   22.6638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012757",
+  "name": "六景镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   108.88036,
+   22.87667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012758",
+  "name": "平朗镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   108.90907,
+   22.67927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012759",
+  "name": "平马镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   109.03988,
+   22.71385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012760",
+  "name": "石塘镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   109.0715,
+   22.88401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012761",
+  "name": "莲塘镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   109.15339,
+   22.70802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012762",
+  "name": "南乡镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   109.21261,
+   22.51852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012763",
+  "name": "百合镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   109.45974,
+   22.68725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012764",
+  "name": "镇龙乡",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   109.2479,
+   23.02955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012765",
+  "name": "马岭镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   109.34267,
+   22.81682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012766",
+  "name": "横州镇",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   109.27857,
+   22.69736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012767",
+  "name": "六景工业园区",
+  "parentDistrictAdcode": "450127",
+  "center": [
+   108.90249,
+   22.8627
+  ],
+  "radiusMeters": 3000
+ }
+]

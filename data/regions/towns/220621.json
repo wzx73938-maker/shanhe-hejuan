@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "22062150",
+  "name": "露水河镇",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.81045,
+   42.51944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062151",
+  "name": "松江河镇",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.48956,
+   42.16976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062152",
+  "name": "温泉社区",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.19946,
+   42.15222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062153",
+  "name": "漫江镇",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.59681,
+   41.94985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062154",
+  "name": "北岗镇",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.5331,
+   42.42327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062155",
+  "name": "万良镇",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.29616,
+   42.43486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062156",
+  "name": "沿江乡",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.80273,
+   42.76338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062157",
+  "name": "抽水乡",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.0862,
+   42.39712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062158",
+  "name": "泉阳镇",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.54256,
+   42.35155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062159",
+  "name": "兴参镇",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.22385,
+   42.47746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062160",
+  "name": "新屯子镇",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.30744,
+   42.55599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062161",
+  "name": "东岗镇",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.50102,
+   42.14634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062162",
+  "name": "仙人桥镇",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.2388,
+   42.17229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062163",
+  "name": "兴隆乡",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.38637,
+   42.26491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062164",
+  "name": "抚松镇",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.2738,
+   42.33362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062165",
+  "name": "抚松新城",
+  "parentDistrictAdcode": "220621",
+  "center": [
+   127.45022,
+   42.2197
+  ],
+  "radiusMeters": 3000
+ }
+]

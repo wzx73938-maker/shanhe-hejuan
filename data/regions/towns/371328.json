@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "37132850",
+  "name": "蒙阴街道",
+  "parentDistrictAdcode": "371328",
+  "center": [
+   117.95018,
+   35.70928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132851",
+  "name": "坦埠镇",
+  "parentDistrictAdcode": "371328",
+  "center": [
+   118.22385,
+   35.79972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132852",
+  "name": "垛庄镇",
+  "parentDistrictAdcode": "371328",
+  "center": [
+   118.16458,
+   35.54534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132853",
+  "name": "野店镇",
+  "parentDistrictAdcode": "371328",
+  "center": [
+   118.09719,
+   35.88069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132854",
+  "name": "桃墟镇",
+  "parentDistrictAdcode": "371328",
+  "center": [
+   118.02445,
+   35.62321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132855",
+  "name": "旧寨乡",
+  "parentDistrictAdcode": "371328",
+  "center": [
+   118.11629,
+   35.75245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132856",
+  "name": "常路镇",
+  "parentDistrictAdcode": "371328",
+  "center": [
+   117.85718,
+   35.80756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132857",
+  "name": "岱崮镇",
+  "parentDistrictAdcode": "371328",
+  "center": [
+   118.18576,
+   35.94949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132858",
+  "name": "联城镇",
+  "parentDistrictAdcode": "371328",
+  "center": [
+   117.85949,
+   35.69684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132859",
+  "name": "高都镇",
+  "parentDistrictAdcode": "371328",
+  "center": [
+   117.94122,
+   35.82961
+  ],
+  "radiusMeters": 3000
+ }
+]

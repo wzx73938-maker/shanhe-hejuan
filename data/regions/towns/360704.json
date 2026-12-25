@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "36070450",
+  "name": "三溪乡",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   115.30942,
+   26.09672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070451",
+  "name": "白鹭乡",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   115.15716,
+   26.24081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070452",
+  "name": "五云镇",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   114.89707,
+   25.99377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070453",
+  "name": "南塘镇",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   115.26273,
+   26.08738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070454",
+  "name": "吉埠镇",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   115.16744,
+   26.00772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070455",
+  "name": "梅林街道",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   115.01691,
+   25.86514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070456",
+  "name": "江口镇",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   115.14051,
+   25.95526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070457",
+  "name": "沙地镇",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   114.82695,
+   26.1025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070458",
+  "name": "王母渡镇",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   114.99637,
+   25.61393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070459",
+  "name": "田村镇",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   115.15255,
+   26.15958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070460",
+  "name": "茅店镇",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   115.05131,
+   25.9029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070461",
+  "name": "储潭镇",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   114.96427,
+   25.94286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070462",
+  "name": "大埠乡",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   115.07497,
+   25.69109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070463",
+  "name": "大田乡",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   115.13514,
+   25.853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070464",
+  "name": "湖江镇",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   114.97664,
+   26.09184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070465",
+  "name": "石芫乡",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   115.116,
+   26.03305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070466",
+  "name": "长洛乡",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   115.19041,
+   25.79793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070467",
+  "name": "阳埠乡",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   114.92539,
+   25.6135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070468",
+  "name": "韩坊镇",
+  "parentDistrictAdcode": "360704",
+  "center": [
+   115.09877,
+   25.48793
+  ],
+  "radiusMeters": 3000
+ }
+]

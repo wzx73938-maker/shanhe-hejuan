@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "23042250",
+  "name": "北山乡",
+  "parentDistrictAdcode": "230422",
+  "center": [
+   131.7394,
+   47.45447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042251",
+  "name": "北岗乡",
+  "parentDistrictAdcode": "230422",
+  "center": [
+   131.77144,
+   47.35289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042252",
+  "name": "富强乡",
+  "parentDistrictAdcode": "230422",
+  "center": [
+   131.61449,
+   47.31267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042253",
+  "name": "忠仁镇",
+  "parentDistrictAdcode": "230422",
+  "center": [
+   131.84981,
+   47.54824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042254",
+  "name": "新富乡",
+  "parentDistrictAdcode": "230422",
+  "center": [
+   131.4592,
+   47.40293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042255",
+  "name": "福兴乡",
+  "parentDistrictAdcode": "230422",
+  "center": [
+   131.6677,
+   47.58321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042256",
+  "name": "绥东镇",
+  "parentDistrictAdcode": "230422",
+  "center": [
+   132.10822,
+   47.41965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042257",
+  "name": "连生乡",
+  "parentDistrictAdcode": "230422",
+  "center": [
+   131.95196,
+   47.41056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042258",
+  "name": "普阳农场",
+  "parentDistrictAdcode": "230422",
+  "center": [
+   131.36524,
+   47.28067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042259",
+  "name": "二九零农场",
+  "parentDistrictAdcode": "230422",
+  "center": [
+   132.10811,
+   47.57785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042260",
+  "name": "绥滨农场",
+  "parentDistrictAdcode": "230422",
+  "center": [
+   131.69245,
+   47.52292
+  ],
+  "radiusMeters": 3000
+ }
+]

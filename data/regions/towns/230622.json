@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "23062250",
+  "name": "三站镇",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   125.62465,
+   45.57626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062251",
+  "name": "义顺蒙古族乡 ᠶᠢᠱᠦᠨ",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   124.435,
+   45.81275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062252",
+  "name": "二站镇",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   125.30663,
+   45.52115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062253",
+  "name": "古龙镇",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   124.22293,
+   45.85068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062254",
+  "name": "和平乡",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   125.14484,
+   45.55676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062255",
+  "name": "大兴乡",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   124.64547,
+   45.77822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062256",
+  "name": "头台镇",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   124.8457,
+   45.67551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062257",
+  "name": "新站镇",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   124.40866,
+   45.71126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062258",
+  "name": "民意乡",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   124.47752,
+   45.52094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062259",
+  "name": "浩德蒙古族乡 ᠬᠣᠣ ᠳ᠋ᠸ",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   124.51316,
+   45.72344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062260",
+  "name": "福兴乡",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   125.62615,
+   45.62705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062261",
+  "name": "茂兴镇",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   124.54766,
+   45.54909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062262",
+  "name": "薄荷台乡",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   125.41882,
+   45.54662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062263",
+  "name": "超等蒙古族乡 ᠴᠣᠭᠠ᠋ᠳᠣᠨ",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   124.71892,
+   45.54404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062264",
+  "name": "古恰镇",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   124.88245,
+   45.52067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062265",
+  "name": "肇源镇",
+  "parentDistrictAdcode": "230622",
+  "center": [
+   125.09519,
+   45.52446
+  ],
+  "radiusMeters": 3000
+ }
+]

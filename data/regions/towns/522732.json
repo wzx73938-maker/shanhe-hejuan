@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "52273250",
+  "name": "三合街道",
+  "parentDistrictAdcode": "522732",
+  "center": [
+   107.86187,
+   25.96932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273251",
+  "name": "恒丰乡",
+  "parentDistrictAdcode": "522732",
+  "center": [
+   107.83392,
+   25.63789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273252",
+  "name": "九阡镇",
+  "parentDistrictAdcode": "522732",
+  "center": [
+   108.01745,
+   25.60985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273253",
+  "name": "三洞乡",
+  "parentDistrictAdcode": "522732",
+  "center": [
+   107.91812,
+   25.72728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273254",
+  "name": "周覃镇",
+  "parentDistrictAdcode": "522732",
+  "center": [
+   107.90696,
+   25.62894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273255",
+  "name": "廷牌镇",
+  "parentDistrictAdcode": "522732",
+  "center": [
+   107.8459,
+   25.6821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273256",
+  "name": "普安镇",
+  "parentDistrictAdcode": "522732",
+  "center": [
+   107.81614,
+   26.07987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273257",
+  "name": "都江镇",
+  "parentDistrictAdcode": "522732",
+  "center": [
+   108.09665,
+   25.93508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273258",
+  "name": "大河镇",
+  "parentDistrictAdcode": "522732",
+  "center": [
+   107.81203,
+   25.94042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273259",
+  "name": "中和镇",
+  "parentDistrictAdcode": "522732",
+  "center": [
+   107.90288,
+   25.79796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273260",
+  "name": "凤羽街道",
+  "parentDistrictAdcode": "522732",
+  "center": [
+   107.87614,
+   25.97599
+  ],
+  "radiusMeters": 3000
+ }
+]

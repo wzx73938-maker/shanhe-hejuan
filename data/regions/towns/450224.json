@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "45022450",
+  "name": "长安镇",
+  "parentDistrictAdcode": "450224",
+  "center": [
+   109.40023,
+   25.22379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022451",
+  "name": "板榄镇",
+  "parentDistrictAdcode": "450224",
+  "center": [
+   109.63519,
+   25.41032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022452",
+  "name": "大将镇",
+  "parentDistrictAdcode": "450224",
+  "center": [
+   109.52946,
+   25.28194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022453",
+  "name": "大坡乡",
+  "parentDistrictAdcode": "450224",
+  "center": [
+   109.52859,
+   25.15034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022454",
+  "name": "雅瑶乡",
+  "parentDistrictAdcode": "450224",
+  "center": [
+   109.66374,
+   25.26853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022455",
+  "name": "泗顶镇",
+  "parentDistrictAdcode": "450224",
+  "center": [
+   109.52984,
+   25.03381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022456",
+  "name": "东起乡",
+  "parentDistrictAdcode": "450224",
+  "center": [
+   109.39535,
+   24.96241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022457",
+  "name": "大良镇",
+  "parentDistrictAdcode": "450224",
+  "center": [
+   109.34042,
+   24.83392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022458",
+  "name": "潭头乡",
+  "parentDistrictAdcode": "450224",
+  "center": [
+   109.2981,
+   24.83305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022459",
+  "name": "浮石镇",
+  "parentDistrictAdcode": "450224",
+  "center": [
+   109.36031,
+   25.12102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022460",
+  "name": "沙子乡",
+  "parentDistrictAdcode": "450224",
+  "center": [
+   109.47077,
+   24.90352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022461",
+  "name": "桥板乡",
+  "parentDistrictAdcode": "450224",
+  "center": [
+   109.5621,
+   24.91759
+  ],
+  "radiusMeters": 3000
+ }
+]

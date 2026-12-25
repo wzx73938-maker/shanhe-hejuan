@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "52232450",
+  "name": "光照镇",
+  "parentDistrictAdcode": "522324",
+  "center": [
+   105.3052,
+   25.85351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232451",
+  "name": "莲城街道",
+  "parentDistrictAdcode": "522324",
+  "center": [
+   105.21853,
+   25.82289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232452",
+  "name": "茶马镇",
+  "parentDistrictAdcode": "522324",
+  "center": [
+   105.18382,
+   25.90979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232453",
+  "name": "碧痕镇",
+  "parentDistrictAdcode": "522324",
+  "center": [
+   105.15086,
+   25.73075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232454",
+  "name": "沙子镇",
+  "parentDistrictAdcode": "522324",
+  "center": [
+   105.14314,
+   25.79305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232455",
+  "name": "大厂镇",
+  "parentDistrictAdcode": "522324",
+  "center": [
+   105.16993,
+   25.67622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232456",
+  "name": "紫马乡",
+  "parentDistrictAdcode": "522324",
+  "center": [
+   105.25726,
+   25.61358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232457",
+  "name": "安谷乡",
+  "parentDistrictAdcode": "522324",
+  "center": [
+   105.24179,
+   25.64322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232458",
+  "name": "鸡场镇",
+  "parentDistrictAdcode": "522324",
+  "center": [
+   105.29062,
+   25.76386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232459",
+  "name": "长流乡",
+  "parentDistrictAdcode": "522324",
+  "center": [
+   105.16709,
+   26.13637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232460",
+  "name": "中营镇",
+  "parentDistrictAdcode": "522324",
+  "center": [
+   105.12499,
+   26.05382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232461",
+  "name": "花贡镇",
+  "parentDistrictAdcode": "522324",
+  "center": [
+   105.09097,
+   25.99831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232462",
+  "name": "三宝街道",
+  "parentDistrictAdcode": "522324",
+  "center": [
+   105.24234,
+   25.82963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232463",
+  "name": "东观街道",
+  "parentDistrictAdcode": "522324",
+  "center": [
+   105.22362,
+   25.83688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232464",
+  "name": "腾龙街道",
+  "parentDistrictAdcode": "522324",
+  "center": [
+   105.14179,
+   25.77783
+  ],
+  "radiusMeters": 3000
+ }
+]

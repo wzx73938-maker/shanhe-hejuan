@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "42020350",
+  "name": "八泉街道",
+  "parentDistrictAdcode": "420203",
+  "center": [
+   115.10203,
+   30.20619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42020351",
+  "name": "牧羊湖街道",
+  "parentDistrictAdcode": "420203",
+  "center": [
+   115.05695,
+   30.18629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42020352",
+  "name": "澄月街道",
+  "parentDistrictAdcode": "420203",
+  "center": [
+   115.07006,
+   30.19851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42020353",
+  "name": "河口镇",
+  "parentDistrictAdcode": "420203",
+  "center": [
+   115.2353,
+   30.15478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42020354",
+  "name": "章山街道",
+  "parentDistrictAdcode": "420203",
+  "center": [
+   115.17981,
+   30.15846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42020355",
+  "name": "黄思湾街道",
+  "parentDistrictAdcode": "420203",
+  "center": [
+   115.13225,
+   30.19563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42020356",
+  "name": "西塞街道",
+  "parentDistrictAdcode": "420203",
+  "center": [
+   115.17395,
+   30.20855
+  ],
+  "radiusMeters": 3000
+ }
+]

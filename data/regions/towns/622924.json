@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "62292450",
+  "name": "三甲集镇",
+  "parentDistrictAdcode": "622924",
+  "center": [
+   103.75492,
+   35.56329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292451",
+  "name": "庄窠集镇",
+  "parentDistrictAdcode": "622924",
+  "center": [
+   103.47383,
+   35.37549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292452",
+  "name": "阿力麻土东乡族乡",
+  "parentDistrictAdcode": "622924",
+  "center": [
+   103.50205,
+   35.47966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292453",
+  "name": "官坊乡",
+  "parentDistrictAdcode": "622924",
+  "center": [
+   103.45711,
+   35.40384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292454",
+  "name": "买家巷镇",
+  "parentDistrictAdcode": "622924",
+  "center": [
+   103.459,
+   35.45528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292455",
+  "name": "齐家镇",
+  "parentDistrictAdcode": "622924",
+  "center": [
+   103.8351,
+   35.48787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292456",
+  "name": "祁家集镇",
+  "parentDistrictAdcode": "622924",
+  "center": [
+   103.67575,
+   35.50518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292457",
+  "name": "水泉乡",
+  "parentDistrictAdcode": "622924",
+  "center": [
+   103.72401,
+   35.46743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292458",
+  "name": "城关镇",
+  "parentDistrictAdcode": "622924",
+  "center": [
+   103.58013,
+   35.48146
+  ],
+  "radiusMeters": 3000
+ }
+]

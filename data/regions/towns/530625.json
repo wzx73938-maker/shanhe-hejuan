@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "53062550",
+  "name": "黄华镇",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.55344,
+   27.99075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062551",
+  "name": "码口镇",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.30444,
+   27.61854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062552",
+  "name": "大兴镇",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.38199,
+   27.70024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062553",
+  "name": "茂林镇",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.59123,
+   27.627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062554",
+  "name": "马楠苗族彝族乡",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.63501,
+   28.03873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062555",
+  "name": "水竹乡",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.67556,
+   27.94121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062556",
+  "name": "青胜乡",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.86168,
+   28.42657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062557",
+  "name": "桧溪镇",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.88099,
+   28.32007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062558",
+  "name": "团结乡",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.85034,
+   28.20341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062559",
+  "name": "细沙乡",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.98171,
+   28.29971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062560",
+  "name": "务基镇",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.50162,
+   28.10767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062561",
+  "name": "墨翰乡",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.73715,
+   27.82289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062562",
+  "name": "伍寨彝族苗族乡",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.52618,
+   27.60306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062563",
+  "name": "莲峰镇",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.59089,
+   27.811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062564",
+  "name": "溪洛渡街道",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.63212,
+   28.23237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062565",
+  "name": "永兴街道",
+  "parentDistrictAdcode": "530625",
+  "center": [
+   103.63541,
+   28.22862
+  ],
+  "radiusMeters": 3000
+ }
+]

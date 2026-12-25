@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "42052850",
+  "name": "大堰乡",
+  "parentDistrictAdcode": "420528",
+  "center": [
+   111.08885,
+   30.33661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052851",
+  "name": "都镇湾镇",
+  "parentDistrictAdcode": "420528",
+  "center": [
+   110.96329,
+   30.41199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052852",
+  "name": "龙舟坪镇",
+  "parentDistrictAdcode": "420528",
+  "center": [
+   111.16544,
+   30.49282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052853",
+  "name": "磨市镇",
+  "parentDistrictAdcode": "420528",
+  "center": [
+   111.23493,
+   30.40596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052854",
+  "name": "渔峡口镇",
+  "parentDistrictAdcode": "420528",
+  "center": [
+   110.50623,
+   30.41752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052855",
+  "name": "资丘镇",
+  "parentDistrictAdcode": "420528",
+  "center": [
+   110.68606,
+   30.43706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052856",
+  "name": "贺家坪镇",
+  "parentDistrictAdcode": "420528",
+  "center": [
+   110.83018,
+   30.60867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052857",
+  "name": "火烧坪乡",
+  "parentDistrictAdcode": "420528",
+  "center": [
+   110.73119,
+   30.50359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052858",
+  "name": "鸭子口乡",
+  "parentDistrictAdcode": "420528",
+  "center": [
+   110.93303,
+   30.44073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052859",
+  "name": "高家堰镇",
+  "parentDistrictAdcode": "420528",
+  "center": [
+   111.05348,
+   30.59977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052860",
+  "name": "榔坪镇",
+  "parentDistrictAdcode": "420528",
+  "center": [
+   110.51258,
+   30.61083
+  ],
+  "radiusMeters": 3000
+ }
+]

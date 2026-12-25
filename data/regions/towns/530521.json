@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "53052150",
+  "name": "太平镇",
+  "parentDistrictAdcode": "530521",
+  "center": [
+   99.02764,
+   24.83384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052151",
+  "name": "由旺镇",
+  "parentDistrictAdcode": "530521",
+  "center": [
+   99.10777,
+   24.86805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052152",
+  "name": "姚关镇",
+  "parentDistrictAdcode": "530521",
+  "center": [
+   99.23286,
+   24.60307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052153",
+  "name": "甸阳镇",
+  "parentDistrictAdcode": "530521",
+  "center": [
+   99.18909,
+   24.72426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052154",
+  "name": "何元乡",
+  "parentDistrictAdcode": "530521",
+  "center": [
+   99.12483,
+   24.6924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052155",
+  "name": "仁和镇",
+  "parentDistrictAdcode": "530521",
+  "center": [
+   99.17024,
+   24.77126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052156",
+  "name": "摆榔彝族布朗族乡",
+  "parentDistrictAdcode": "530521",
+  "center": [
+   99.26819,
+   24.6398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052157",
+  "name": "旧城乡",
+  "parentDistrictAdcode": "530521",
+  "center": [
+   99.23984,
+   24.41752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052158",
+  "name": "酒房乡",
+  "parentDistrictAdcode": "530521",
+  "center": [
+   99.13673,
+   24.46526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052159",
+  "name": "老麦乡",
+  "parentDistrictAdcode": "530521",
+  "center": [
+   99.24295,
+   24.88011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052160",
+  "name": "木老元布朗族彝族乡",
+  "parentDistrictAdcode": "530521",
+  "center": [
+   99.32109,
+   24.71797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052161",
+  "name": "水长乡",
+  "parentDistrictAdcode": "530521",
+  "center": [
+   99.07808,
+   24.92235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052162",
+  "name": "万兴乡",
+  "parentDistrictAdcode": "530521",
+  "center": [
+   99.17699,
+   24.58028
+  ],
+  "radiusMeters": 3000
+ }
+]

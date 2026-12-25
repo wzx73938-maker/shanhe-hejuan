@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "61020450",
+  "name": "庙湾镇",
+  "parentDistrictAdcode": "610204",
+  "center": [
+   108.77793,
+   35.1605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020451",
+  "name": "瑶曲镇",
+  "parentDistrictAdcode": "610204",
+  "center": [
+   108.88107,
+   35.19167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020452",
+  "name": "董家河镇",
+  "parentDistrictAdcode": "610204",
+  "center": [
+   109.00015,
+   34.96075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020453",
+  "name": "关庄镇",
+  "parentDistrictAdcode": "610204",
+  "center": [
+   108.87477,
+   34.9582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020454",
+  "name": "坡头街道",
+  "parentDistrictAdcode": "610204",
+  "center": [
+   108.89935,
+   34.8516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020455",
+  "name": "锦阳路街道",
+  "parentDistrictAdcode": "610204",
+  "center": [
+   108.94539,
+   34.93343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020456",
+  "name": "孙塬镇",
+  "parentDistrictAdcode": "610204",
+  "center": [
+   109.0301,
+   34.94362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020457",
+  "name": "小丘镇",
+  "parentDistrictAdcode": "610204",
+  "center": [
+   108.77762,
+   34.90885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020458",
+  "name": "石柱镇",
+  "parentDistrictAdcode": "610204",
+  "center": [
+   108.96502,
+   35.07036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020459",
+  "name": "天宝路街道",
+  "parentDistrictAdcode": "610204",
+  "center": [
+   108.97247,
+   34.9196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020460",
+  "name": "咸丰路街道",
+  "parentDistrictAdcode": "610204",
+  "center": [
+   108.92895,
+   34.89805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020461",
+  "name": "照金镇",
+  "parentDistrictAdcode": "610204",
+  "center": [
+   108.6385,
+   35.0572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020462",
+  "name": "正阳路街道",
+  "parentDistrictAdcode": "610204",
+  "center": [
+   108.95521,
+   34.88935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020463",
+  "name": "永安路街道",
+  "parentDistrictAdcode": "610204",
+  "center": [
+   108.97749,
+   34.90956
+  ],
+  "radiusMeters": 3000
+ }
+]

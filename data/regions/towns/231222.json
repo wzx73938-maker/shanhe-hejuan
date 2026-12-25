@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "23122250",
+  "name": "红光镇",
+  "parentDistrictAdcode": "231222",
+  "center": [
+   126.29274,
+   46.34477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122251",
+  "name": "榆林镇",
+  "parentDistrictAdcode": "231222",
+  "center": [
+   126.2829,
+   46.11079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122252",
+  "name": "康荣镇",
+  "parentDistrictAdcode": "231222",
+  "center": [
+   126.18882,
+   46.17784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122253",
+  "name": "北安乡",
+  "parentDistrictAdcode": "231222",
+  "center": [
+   126.24374,
+   46.44177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122254",
+  "name": "长岗乡",
+  "parentDistrictAdcode": "231222",
+  "center": [
+   126.43653,
+   46.3464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122255",
+  "name": "长江乡",
+  "parentDistrictAdcode": "231222",
+  "center": [
+   126.53016,
+   46.30247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122256",
+  "name": "奋斗镇",
+  "parentDistrictAdcode": "231222",
+  "center": [
+   126.10507,
+   46.23264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122257",
+  "name": "红星乡",
+  "parentDistrictAdcode": "231222",
+  "center": [
+   126.20944,
+   46.29647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122258",
+  "name": "兰河乡",
+  "parentDistrictAdcode": "231222",
+  "center": [
+   126.43252,
+   46.23542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122259",
+  "name": "燎原镇",
+  "parentDistrictAdcode": "231222",
+  "center": [
+   125.83356,
+   46.54754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122260",
+  "name": "临江镇",
+  "parentDistrictAdcode": "231222",
+  "center": [
+   126.47244,
+   46.44413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122261",
+  "name": "平山镇",
+  "parentDistrictAdcode": "231222",
+  "center": [
+   126.1119,
+   46.39124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122262",
+  "name": "星火乡",
+  "parentDistrictAdcode": "231222",
+  "center": [
+   125.78045,
+   46.46527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122263",
+  "name": "远大镇",
+  "parentDistrictAdcode": "231222",
+  "center": [
+   126.06397,
+   46.47388
+  ],
+  "radiusMeters": 3000
+ }
+]

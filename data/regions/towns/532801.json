@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "53280150",
+  "name": "勐养镇 ᦵᦈᦲᧃᧈᦵᦙᦲᧂᦍᦱᧂ",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   100.89418,
+   22.08475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53280151",
+  "name": "勐龙镇 ᦵᦈᦲᧃᧈᦵᦙᦲᧂᦷᦟᧂ",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   100.67839,
+   21.58001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53280152",
+  "name": "东风镇",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   100.74037,
+   21.70019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53280153",
+  "name": "基诺山基诺族乡",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   101.00527,
+   22.03621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53280154",
+  "name": "勐罕镇 ᦵᦈᦲᧃᧈᦵᦙᦲᧂᦣᧄ",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   100.92633,
+   21.85081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53280155",
+  "name": "景哈哈尼族乡 ᦶᦌᧂᧈᦵᦋᧂᦣᦱ",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   100.934,
+   21.83859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53280156",
+  "name": "大渡岗乡",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   100.93107,
+   22.36808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53280157",
+  "name": "橄榄坝农场",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   100.93142,
+   21.84818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53280158",
+  "name": "嘎洒街道 ᦂᦱᧆ ᦌᦻ",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   100.7633,
+   21.95244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53280159",
+  "name": "景讷乡 ᦶᦌᧂᧈᦵᦋᧂᦵᦐᦲ",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   100.79614,
+   22.43151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53280160",
+  "name": "勐旺乡 ᦶᦌᧂᧈᦵᦙᦲᧂᦢᦱᧂᧈ",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   101.29247,
+   22.48497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53280161",
+  "name": "普文镇",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   101.06206,
+   22.50929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53280162",
+  "name": "允景洪街道 ᦵᦞᧂ ᦵᦋᧂ ᦣᦳᧂᧈ",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   100.80327,
+   22.00478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53280163",
+  "name": "嘎栋街道",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   100.74472,
+   22.03493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53280164",
+  "name": "曼弄枫街道 ᦢᦱᧃᧉ ᦐᦸᧂ ᦝᦸᧂ",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   100.77865,
+   21.96105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53280165",
+  "name": "江北街道",
+  "parentDistrictAdcode": "532801",
+  "center": [
+   100.80434,
+   22.01903
+  ],
+  "radiusMeters": 3000
+ }
+]

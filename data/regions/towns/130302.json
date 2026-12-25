@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "13030250",
+  "name": "白塔岭街道",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.54778,
+   39.9059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030251",
+  "name": "北港镇",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.54897,
+   39.98244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030252",
+  "name": "北环路街道",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.57831,
+   39.95141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030253",
+  "name": "东港镇",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.66807,
+   39.9653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030254",
+  "name": "东环路街道",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.6349,
+   39.95127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030255",
+  "name": "杜庄镇",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.53382,
+   40.02057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030256",
+  "name": "港城大街街道",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.6016,
+   39.94873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030257",
+  "name": "海滨路街道",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.60006,
+   39.92299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030258",
+  "name": "海港镇",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.59081,
+   39.96556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030259",
+  "name": "海阳镇",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.54894,
+   39.95557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030260",
+  "name": "河东街道",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.63376,
+   39.93674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030261",
+  "name": "黄河道街道",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.5298,
+   39.94182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030262",
+  "name": "建设大街街道",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.61164,
+   39.93682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030263",
+  "name": "石门寨镇",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.60776,
+   40.09393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030264",
+  "name": "腾飞路街道",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.50098,
+   39.94689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030265",
+  "name": "文化路街道",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.59341,
+   39.93566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030266",
+  "name": "西港镇",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.55807,
+   39.91513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030267",
+  "name": "西港路街道",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.56961,
+   39.94029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030268",
+  "name": "燕山大街街道",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.60097,
+   39.95832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030269",
+  "name": "驻操营镇",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.59807,
+   40.17462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030270",
+  "name": "珠江道街道",
+  "parentDistrictAdcode": "130302",
+  "center": [
+   119.54563,
+   39.93422
+  ],
+  "radiusMeters": 3000
+ }
+]

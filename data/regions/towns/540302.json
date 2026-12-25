@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "54030250",
+  "name": "城关镇",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   97.18149,
+   31.13855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030251",
+  "name": "埃西乡",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   97.34878,
+   31.06009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030252",
+  "name": "卡若镇",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   97.20717,
+   31.06565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030253",
+  "name": "俄洛镇",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   97.08506,
+   31.18232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030254",
+  "name": "如意乡",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   97.17806,
+   31.21127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030255",
+  "name": "面达乡",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   97.26235,
+   32.07112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030256",
+  "name": "妥坝乡",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   97.52579,
+   31.28473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030257",
+  "name": "若巴乡",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   97.06138,
+   30.97828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030258",
+  "name": "拉多乡",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   97.42638,
+   31.55624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030259",
+  "name": "日通乡",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   97.21782,
+   31.37027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030260",
+  "name": "柴维乡",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   97.14226,
+   31.56751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030261",
+  "name": "约巴乡",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   96.95907,
+   31.72737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030262",
+  "name": "沙贡乡",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   96.87497,
+   31.39427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030263",
+  "name": "芒达乡",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   96.80774,
+   31.51385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030264",
+  "name": "嘎玛乡",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   96.99485,
+   31.83902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030265",
+  "name": "加卡新区",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   97.33735,
+   30.97241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030266",
+  "name": "四川桥街道",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   97.17771,
+   31.15094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030267",
+  "name": "玛塘街道",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   97.17918,
+   31.13765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54030268",
+  "name": "马草坝街道",
+  "parentDistrictAdcode": "540302",
+  "center": [
+   97.18112,
+   31.129
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "32101250",
+  "name": "丁伙镇",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.61377,
+   32.51449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101251",
+  "name": "丁沟镇",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.66843,
+   32.56123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101252",
+  "name": "仙女镇",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.55602,
+   32.42775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101253",
+  "name": "吴桥镇",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.75261,
+   32.4409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101254",
+  "name": "大桥镇",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.71617,
+   32.36906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101255",
+  "name": "宜陵镇",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.67683,
+   32.48054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101256",
+  "name": "小纪镇",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.76674,
+   32.6241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101257",
+  "name": "樊川镇",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.69241,
+   32.66133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101258",
+  "name": "武坚镇",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.78781,
+   32.75467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101259",
+  "name": "浦头镇",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.83237,
+   32.37701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101260",
+  "name": "真武镇",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.58405,
+   32.61493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101261",
+  "name": "邵伯镇",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.51922,
+   32.52174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101262",
+  "name": "郭村镇",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.80869,
+   32.47936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101263",
+  "name": "周西",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.82895,
+   32.70704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101264",
+  "name": "黄思",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.78234,
+   32.70726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101265",
+  "name": "宗家",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.72706,
+   32.60236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101266",
+  "name": "竹墩",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.74285,
+   32.63226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101267",
+  "name": "富民",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.74596,
+   32.67498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101268",
+  "name": "高徐",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.77929,
+   32.66171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101269",
+  "name": "吴堡",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.85891,
+   32.66627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32101270",
+  "name": "正谊",
+  "parentDistrictAdcode": "321012",
+  "center": [
+   119.61591,
+   32.40482
+  ],
+  "radiusMeters": 3000
+ }
+]

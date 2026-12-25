@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "41142250",
+  "name": "后台乡",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   114.8933,
+   34.32181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142251",
+  "name": "白楼乡",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   115.11187,
+   34.23735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142252",
+  "name": "白庙乡",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   115.10188,
+   34.355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142253",
+  "name": "长岗镇",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   114.9174,
+   34.34572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142254",
+  "name": "潮庄镇",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   114.94844,
+   34.27603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142255",
+  "name": "城关镇",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   115.06083,
+   34.4283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142256",
+  "name": "凤城街道",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   115.07996,
+   34.41936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142257",
+  "name": "董店街道",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   115.10089,
+   34.48498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142258",
+  "name": "河堤镇",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   115.12487,
+   34.28726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142259",
+  "name": "河集乡",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   115.00865,
+   34.35502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142260",
+  "name": "胡堂乡",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   115.13985,
+   34.33797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142261",
+  "name": "涧岗乡",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   115.04279,
+   34.51782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142262",
+  "name": "匡城镇",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   114.9665,
+   34.37191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142263",
+  "name": "蓼堤镇",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   114.95849,
+   34.5347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142264",
+  "name": "平岗镇",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   115.06983,
+   34.26323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142265",
+  "name": "尚屯镇",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   114.99259,
+   34.43042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142266",
+  "name": "孙聚寨乡",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   114.9986,
+   34.30917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142267",
+  "name": "西陵寺镇",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   114.94144,
+   34.47612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142268",
+  "name": "尤吉屯乡",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   115.14386,
+   34.43922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142269",
+  "name": "周堂镇",
+  "parentDistrictAdcode": "411422",
+  "center": [
+   115.15883,
+   34.39267
+  ],
+  "radiusMeters": 3000
+ }
+]

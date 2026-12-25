@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "32090450",
+  "name": "南阳镇",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.57819,
+   33.12752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090451",
+  "name": "白驹镇",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.31321,
+   33.07327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090452",
+  "name": "三龙镇",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.50666,
+   33.41587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090453",
+  "name": "大桥镇",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.6443,
+   32.98563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090454",
+  "name": "草庙镇",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.66972,
+   33.05696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090455",
+  "name": "方强",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.42944,
+   33.37785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090456",
+  "name": "小海镇",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.48915,
+   33.037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090457",
+  "name": "西团镇",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.43221,
+   33.11544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090458",
+  "name": "新丰镇",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.45855,
+   33.26497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090459",
+  "name": "上海农场",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.53513,
+   33.32137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090460",
+  "name": "草堰镇",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.3241,
+   32.94968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090461",
+  "name": "万盈镇",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.57683,
+   33.04593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090462",
+  "name": "大丰港经济开发区",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.7375,
+   33.25647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090463",
+  "name": "刘庄镇",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.30323,
+   33.15419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090464",
+  "name": "大中街道",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.46311,
+   33.19349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090465",
+  "name": "新团",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.37211,
+   33.17202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090466",
+  "name": "大中农场",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.64821,
+   33.14142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090467",
+  "name": "通商",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.59297,
+   33.12902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090468",
+  "name": "丰华街道",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.50864,
+   33.21706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090469",
+  "name": "东坝头农场",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.62796,
+   33.19233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090470",
+  "name": "方强农场",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.48462,
+   33.49588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090471",
+  "name": "阜丰",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.46077,
+   33.21486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090472",
+  "name": "大道",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.46044,
+   33.19132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090473",
+  "name": "南翔街道",
+  "parentDistrictAdcode": "320904",
+  "center": [
+   120.4021,
+   33.17672
+  ],
+  "radiusMeters": 3000
+ }
+]

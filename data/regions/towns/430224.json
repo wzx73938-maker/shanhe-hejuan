@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "43022450",
+  "name": "高陇镇",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.79112,
+   26.94777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022451",
+  "name": "湖口镇",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.65696,
+   26.60273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022452",
+  "name": "界首镇",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.41185,
+   26.60342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022453",
+  "name": "舲舫乡",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.61948,
+   26.72212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022454",
+  "name": "马江镇",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.54543,
+   26.70807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022455",
+  "name": "洣江街道",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.56091,
+   26.78863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022456",
+  "name": "平水",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.40716,
+   26.83978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022457",
+  "name": "思聪街道",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.54924,
+   26.81017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022458",
+  "name": "桃坑乡",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.77508,
+   26.67967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022459",
+  "name": "下东街道",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.53668,
+   26.77068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022460",
+  "name": "严塘镇",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.70127,
+   26.78486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022461",
+  "name": "腰潞镇",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.6458,
+   26.88031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022462",
+  "name": "枣市镇",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.45046,
+   26.66755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022463",
+  "name": "秩堂镇",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.86521,
+   26.93976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022464",
+  "name": "虎踞镇",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.3958,
+   26.91317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022465",
+  "name": "火田镇",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.71788,
+   26.93079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022466",
+  "name": "云阳街道",
+  "parentDistrictAdcode": "430224",
+  "center": [
+   113.55,
+   26.78835
+  ],
+  "radiusMeters": 3000
+ }
+]

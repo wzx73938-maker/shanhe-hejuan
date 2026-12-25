@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "52262750",
+  "name": "地湖乡",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.5619,
+   26.74745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262751",
+  "name": "坪地镇",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.0729,
+   26.93325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262752",
+  "name": "邦洞街道",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.19147,
+   26.97175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262753",
+  "name": "高酿镇",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.18309,
+   26.83878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262754",
+  "name": "坌处镇",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.3269,
+   26.77558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262755",
+  "name": "远口镇",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.40911,
+   26.82317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262756",
+  "name": "瓮洞镇",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.4126,
+   27.06095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262757",
+  "name": "蓝田镇",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.2997,
+   27.02612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262758",
+  "name": "注溪乡",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.24723,
+   27.10508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262759",
+  "name": "白市镇",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.44805,
+   26.97098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262760",
+  "name": "江东镇",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.46713,
+   26.98136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262761",
+  "name": "凤城街道",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.21578,
+   26.90816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262762",
+  "name": "社学街道",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.25863,
+   26.91664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262763",
+  "name": "渡马镇",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.34195,
+   26.96274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262764",
+  "name": "石洞镇",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.03451,
+   26.77905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262765",
+  "name": "竹林镇",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.45887,
+   26.76286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262766",
+  "name": "联山街道",
+  "parentDistrictAdcode": "522627",
+  "center": [
+   109.20366,
+   26.93467
+  ],
+  "radiusMeters": 3000
+ }
+]

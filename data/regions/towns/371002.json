@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "37100250",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.1715,
+   37.37537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100251",
+  "name": "孙家疃街道",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.11329,
+   37.54082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100252",
+  "name": "羊亭镇",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.04428,
+   37.42353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100253",
+  "name": "田和街道",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.06931,
+   37.50594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100254",
+  "name": "怡园街道",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.07242,
+   37.5207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100255",
+  "name": "西苑街道",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.15152,
+   37.4204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100256",
+  "name": "皇冠街道",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.16315,
+   37.42647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100257",
+  "name": "凤林街道",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.17144,
+   37.40519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100258",
+  "name": "环翠楼街道",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.10571,
+   37.4976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100259",
+  "name": "鲸园街道",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.13325,
+   37.51502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100260",
+  "name": "竹岛街道",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.1335,
+   37.4899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100261",
+  "name": "嵩山街道",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.13576,
+   37.4191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100262",
+  "name": "张村镇",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.03803,
+   37.48473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100263",
+  "name": "初村镇",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   121.93505,
+   37.40812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100264",
+  "name": "草庙子镇",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.12013,
+   37.30956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100265",
+  "name": "汪疃镇",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   121.97584,
+   37.30902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100266",
+  "name": "蔄山镇",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.07035,
+   37.28594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100267",
+  "name": "崮山镇",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.24518,
+   37.4072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100268",
+  "name": "桥头镇",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.28726,
+   37.31838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100269",
+  "name": "泊于镇",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.35621,
+   37.37716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100270",
+  "name": "临港经济技术开发区",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.14284,
+   37.34266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100271",
+  "name": "威海经济技术开发区",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.15025,
+   37.43339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37100272",
+  "name": "火炬高技术产业开发区",
+  "parentDistrictAdcode": "371002",
+  "center": [
+   122.03467,
+   37.52232
+  ],
+  "radiusMeters": 3000
+ }
+]

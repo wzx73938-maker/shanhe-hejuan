@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "21042250",
+  "name": "上夹河镇",
+  "parentDistrictAdcode": "210422",
+  "center": [
+   124.48685,
+   41.85415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042251",
+  "name": "木奇镇",
+  "parentDistrictAdcode": "210422",
+  "center": [
+   124.62842,
+   41.7732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042252",
+  "name": "南杂木镇",
+  "parentDistrictAdcode": "210422",
+  "center": [
+   124.40919,
+   41.96705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042253",
+  "name": "苇子峪镇",
+  "parentDistrictAdcode": "210422",
+  "center": [
+   124.51097,
+   41.43526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042254",
+  "name": "下夹河乡",
+  "parentDistrictAdcode": "210422",
+  "center": [
+   124.43546,
+   41.3814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042255",
+  "name": "榆树乡",
+  "parentDistrictAdcode": "210422",
+  "center": [
+   124.82138,
+   41.64437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042256",
+  "name": "红升乡",
+  "parentDistrictAdcode": "210422",
+  "center": [
+   125.14322,
+   41.70892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042257",
+  "name": "北四平乡",
+  "parentDistrictAdcode": "210422",
+  "center": [
+   125.1843,
+   41.79485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042258",
+  "name": "红庙子乡",
+  "parentDistrictAdcode": "210422",
+  "center": [
+   125.15042,
+   41.5355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042259",
+  "name": "响水河子乡",
+  "parentDistrictAdcode": "210422",
+  "center": [
+   125.35205,
+   41.60769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042260",
+  "name": "旺清门镇",
+  "parentDistrictAdcode": "210422",
+  "center": [
+   125.30701,
+   41.68299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042261",
+  "name": "平顶山镇",
+  "parentDistrictAdcode": "210422",
+  "center": [
+   124.76935,
+   41.41358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042262",
+  "name": "大四平镇",
+  "parentDistrictAdcode": "210422",
+  "center": [
+   124.71868,
+   41.32176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042263",
+  "name": "永陵镇",
+  "parentDistrictAdcode": "210422",
+  "center": [
+   124.82842,
+   41.71098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042264",
+  "name": "新宾镇",
+  "parentDistrictAdcode": "210422",
+  "center": [
+   125.03736,
+   41.7392
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "45142250",
+  "name": "城中镇",
+  "parentDistrictAdcode": "451422",
+  "center": [
+   107.08053,
+   22.13293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142251",
+  "name": "爱店镇",
+  "parentDistrictAdcode": "451422",
+  "center": [
+   107.03308,
+   21.81799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142252",
+  "name": "亭亮镇",
+  "parentDistrictAdcode": "451422",
+  "center": [
+   107.18889,
+   22.21571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142253",
+  "name": "那堪镇",
+  "parentDistrictAdcode": "451422",
+  "center": [
+   107.60428,
+   22.07726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142254",
+  "name": "峙浪乡",
+  "parentDistrictAdcode": "451422",
+  "center": [
+   107.10963,
+   21.88125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142255",
+  "name": "东安乡",
+  "parentDistrictAdcode": "451422",
+  "center": [
+   107.20585,
+   22.11533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142256",
+  "name": "明江镇",
+  "parentDistrictAdcode": "451422",
+  "center": [
+   107.13586,
+   22.11352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142257",
+  "name": "寨安乡",
+  "parentDistrictAdcode": "451422",
+  "center": [
+   107.06641,
+   22.08664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142258",
+  "name": "海渊镇",
+  "parentDistrictAdcode": "451422",
+  "center": [
+   107.44118,
+   22.11216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142259",
+  "name": "桐棉镇",
+  "parentDistrictAdcode": "451422",
+  "center": [
+   107.30878,
+   21.81351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142260",
+  "name": "那楠乡",
+  "parentDistrictAdcode": "451422",
+  "center": [
+   107.43394,
+   21.90686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142261",
+  "name": "板棍乡",
+  "parentDistrictAdcode": "451422",
+  "center": [
+   107.35932,
+   22.07181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142262",
+  "name": "北江乡",
+  "parentDistrictAdcode": "451422",
+  "center": [
+   107.38575,
+   22.10214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142263",
+  "name": "天西华侨农场",
+  "parentDistrictAdcode": "451422",
+  "center": [
+   107.19008,
+   22.27923
+  ],
+  "radiusMeters": 3000
+ }
+]

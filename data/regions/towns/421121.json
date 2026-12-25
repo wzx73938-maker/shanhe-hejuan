@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "42112150",
+  "name": "淋山河镇",
+  "parentDistrictAdcode": "421121",
+  "center": [
+   114.89043,
+   30.7437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112151",
+  "name": "杜皮乡",
+  "parentDistrictAdcode": "421121",
+  "center": [
+   115.05372,
+   30.79751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112152",
+  "name": "但店镇",
+  "parentDistrictAdcode": "421121",
+  "center": [
+   115.18422,
+   30.76241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112153",
+  "name": "马曹庙镇",
+  "parentDistrictAdcode": "421121",
+  "center": [
+   115.02463,
+   30.65544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112154",
+  "name": "贾庙乡",
+  "parentDistrictAdcode": "421121",
+  "center": [
+   115.08725,
+   30.79434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112155",
+  "name": "团风镇",
+  "parentDistrictAdcode": "421121",
+  "center": [
+   114.86936,
+   30.63288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112156",
+  "name": "总路咀镇",
+  "parentDistrictAdcode": "421121",
+  "center": [
+   115.07901,
+   30.69922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112157",
+  "name": "方高坪镇",
+  "parentDistrictAdcode": "421121",
+  "center": [
+   114.9289,
+   30.6817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112158",
+  "name": "上巴河镇",
+  "parentDistrictAdcode": "421121",
+  "center": [
+   115.09797,
+   30.64775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112159",
+  "name": "回龙山镇",
+  "parentDistrictAdcode": "421121",
+  "center": [
+   114.97912,
+   30.6089
+  ],
+  "radiusMeters": 3000
+ }
+]

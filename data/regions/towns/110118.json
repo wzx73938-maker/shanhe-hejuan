@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "11011850",
+  "name": "溪翁庄镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   116.85405,
+   40.47504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011851",
+  "name": "北庄镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   117.1809,
+   40.50946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011852",
+  "name": "古北口镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   117.16369,
+   40.69207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011853",
+  "name": "太师屯镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   117.1283,
+   40.53735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011854",
+  "name": "穆家峪镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   116.94358,
+   40.41172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011855",
+  "name": "大城子镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   117.10993,
+   40.39285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011856",
+  "name": "巨各庄镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   116.94783,
+   40.38161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011857",
+  "name": "不老屯镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   116.97797,
+   40.56726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011858",
+  "name": "冯家峪镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   116.87595,
+   40.62049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011859",
+  "name": "高岭镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   117.1108,
+   40.60429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011860",
+  "name": "石城镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   116.82103,
+   40.54109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011861",
+  "name": "新城子镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   117.3307,
+   40.63885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011862",
+  "name": "东邵渠镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   116.9679,
+   40.29358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011863",
+  "name": "鼓楼街道",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   116.8407,
+   40.36827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011864",
+  "name": "果园街道",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   116.8359,
+   40.37935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011865",
+  "name": "密云镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   116.84285,
+   40.38846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011866",
+  "name": "檀营乡",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   116.86782,
+   40.38528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011867",
+  "name": "西田各庄镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   116.7548,
+   40.36677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011868",
+  "name": "十里堡镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   116.80192,
+   40.35805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011869",
+  "name": "河南寨镇",
+  "parentDistrictAdcode": "110118",
+  "center": [
+   116.82719,
+   40.33124
+  ],
+  "radiusMeters": 3000
+ }
+]

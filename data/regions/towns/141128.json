@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "14112850",
+  "name": "大武镇",
+  "parentDistrictAdcode": "141128",
+  "center": [
+   111.16833,
+   37.64647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112851",
+  "name": "北武当镇",
+  "parentDistrictAdcode": "141128",
+  "center": [
+   111.3385,
+   37.76005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112852",
+  "name": "峪口镇",
+  "parentDistrictAdcode": "141128",
+  "center": [
+   111.22393,
+   37.74177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112853",
+  "name": "麻地会乡",
+  "parentDistrictAdcode": "141128",
+  "center": [
+   111.26934,
+   37.94372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112854",
+  "name": "积翠乡",
+  "parentDistrictAdcode": "141128",
+  "center": [
+   111.32947,
+   37.98979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112855",
+  "name": "马坊镇",
+  "parentDistrictAdcode": "141128",
+  "center": [
+   111.40067,
+   38.01719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112856",
+  "name": "圪洞镇",
+  "parentDistrictAdcode": "141128",
+  "center": [
+   111.23817,
+   37.89037
+  ],
+  "radiusMeters": 3000
+ }
+]

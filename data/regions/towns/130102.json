@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "13010250",
+  "name": "西兆通镇",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.60188,
+   38.07615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010251",
+  "name": "南村镇",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.64259,
+   38.06114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010252",
+  "name": "桃园镇",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.51979,
+   38.08573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010253",
+  "name": "高营镇",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.54407,
+   38.07805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010254",
+  "name": "长丰街道",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.5487,
+   38.06941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010255",
+  "name": "阜康街道",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.49844,
+   38.0594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010256",
+  "name": "广安街道",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.52574,
+   38.0475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010257",
+  "name": "河东街道",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.55093,
+   38.04168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010258",
+  "name": "建安街道",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.50695,
+   38.05807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010259",
+  "name": "建北街道",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.522,
+   38.06416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010260",
+  "name": "青园街道",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.51719,
+   38.0446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010261",
+  "name": "胜利北街道",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.50765,
+   38.07896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010262",
+  "name": "谈固街道",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.57467,
+   38.05071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010263",
+  "name": "育才街道",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.53634,
+   38.05323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010264",
+  "name": "跃进街道",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.5556,
+   38.05495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010265",
+  "name": "中山东路街道",
+  "parentDistrictAdcode": "130102",
+  "center": [
+   114.50512,
+   38.04628
+  ],
+  "radiusMeters": 3000
+ }
+]

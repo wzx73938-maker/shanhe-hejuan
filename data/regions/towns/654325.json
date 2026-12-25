@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "65432550",
+  "name": "塔克什肯镇 تايكەشكەن",
+  "parentDistrictAdcode": "654325",
+  "center": [
+   90.80647,
+   46.19157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432551",
+  "name": "阿尕什敖包乡 اعاشوبا",
+  "parentDistrictAdcode": "654325",
+  "center": [
+   90.42782,
+   46.28825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432552",
+  "name": "查干郭勒乡 شاعانعول",
+  "parentDistrictAdcode": "654325",
+  "center": [
+   90.74751,
+   46.48066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432553",
+  "name": "阿热勒托别镇 ارالتوبە",
+  "parentDistrictAdcode": "654325",
+  "center": [
+   90.21964,
+   46.52006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432554",
+  "name": "萨尔托海乡 سارىتوعاي",
+  "parentDistrictAdcode": "654325",
+  "center": [
+   90.15364,
+   46.05765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432555",
+  "name": "阿热勒镇 ارال",
+  "parentDistrictAdcode": "654325",
+  "center": [
+   90.31968,
+   46.74597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432556",
+  "name": "青河镇 شىڭگىل قالاشىعى",
+  "parentDistrictAdcode": "654325",
+  "center": [
+   90.38271,
+   46.6743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432557",
+  "name": "阿格达拉镇 اقدالا",
+  "parentDistrictAdcode": "654325",
+  "center": [
+   90.05332,
+   46.30342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432558",
+  "name": "科克塔斯村 كوكتاس",
+  "parentDistrictAdcode": "654325",
+  "center": [
+   90.21696,
+   46.5181
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "44080350",
+  "name": "友谊街道",
+  "parentDistrictAdcode": "440803",
+  "center": [
+   110.40582,
+   21.18687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080351",
+  "name": "爱国街道",
+  "parentDistrictAdcode": "440803",
+  "center": [
+   110.41594,
+   21.18871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080352",
+  "name": "建设街道",
+  "parentDistrictAdcode": "440803",
+  "center": [
+   110.39061,
+   21.18784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080353",
+  "name": "东新街道",
+  "parentDistrictAdcode": "440803",
+  "center": [
+   110.38176,
+   21.1935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080354",
+  "name": "工农街道",
+  "parentDistrictAdcode": "440803",
+  "center": [
+   110.40315,
+   21.19311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080355",
+  "name": "解放街道",
+  "parentDistrictAdcode": "440803",
+  "center": [
+   110.41062,
+   21.19927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080356",
+  "name": "海滨街道",
+  "parentDistrictAdcode": "440803",
+  "center": [
+   110.41673,
+   21.20459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080357",
+  "name": "新园街道",
+  "parentDistrictAdcode": "440803",
+  "center": [
+   110.40564,
+   21.21215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080358",
+  "name": "新兴街道",
+  "parentDistrictAdcode": "440803",
+  "center": [
+   110.38193,
+   21.2107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080359",
+  "name": "海头街道",
+  "parentDistrictAdcode": "440803",
+  "center": [
+   110.34977,
+   21.20569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080360",
+  "name": "乐华街道",
+  "parentDistrictAdcode": "440803",
+  "center": [
+   110.41653,
+   21.22682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080361",
+  "name": "泉庄街道",
+  "parentDistrictAdcode": "440803",
+  "center": [
+   110.40238,
+   21.24789
+  ],
+  "radiusMeters": 3000
+ }
+]

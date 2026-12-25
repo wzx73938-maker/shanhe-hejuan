@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "51160350",
+  "name": "广兴镇",
+  "parentDistrictAdcode": "511603",
+  "center": [
+   106.94175,
+   30.64694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51160351",
+  "name": "观阁镇",
+  "parentDistrictAdcode": "511603",
+  "center": [
+   106.91666,
+   30.58383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51160352",
+  "name": "代市镇",
+  "parentDistrictAdcode": "511603",
+  "center": [
+   106.8226,
+   30.51635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51160353",
+  "name": "光辉乡",
+  "parentDistrictAdcode": "511603",
+  "center": [
+   106.96774,
+   30.61035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51160354",
+  "name": "小井乡",
+  "parentDistrictAdcode": "511603",
+  "center": [
+   106.92525,
+   30.55033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51160355",
+  "name": "桂兴镇",
+  "parentDistrictAdcode": "511603",
+  "center": [
+   106.9091,
+   30.46975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51160356",
+  "name": "大佛寺街道",
+  "parentDistrictAdcode": "511603",
+  "center": [
+   106.89661,
+   30.49714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51160357",
+  "name": "观塘镇",
+  "parentDistrictAdcode": "511603",
+  "center": [
+   106.74026,
+   30.51324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51160358",
+  "name": "护安镇",
+  "parentDistrictAdcode": "511603",
+  "center": [
+   106.69661,
+   30.50398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51160359",
+  "name": "虎城镇",
+  "parentDistrictAdcode": "511603",
+  "center": [
+   106.77196,
+   30.54021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51160360",
+  "name": "奎阁街道",
+  "parentDistrictAdcode": "511603",
+  "center": [
+   106.66718,
+   30.47244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51160361",
+  "name": "龙滩镇",
+  "parentDistrictAdcode": "511603",
+  "center": [
+   106.9538,
+   30.57925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51160362",
+  "name": "龙塘街道",
+  "parentDistrictAdcode": "511603",
+  "center": [
+   106.89999,
+   30.49469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51160363",
+  "name": "新桥街道",
+  "parentDistrictAdcode": "511603",
+  "center": [
+   106.84602,
+   30.47962
+  ],
+  "radiusMeters": 3000
+ }
+]

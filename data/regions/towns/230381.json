@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "23038150",
+  "name": "杨岗镇",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   132.28164,
+   45.71432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038151",
+  "name": "虎头镇",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   133.66836,
+   45.98544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038152",
+  "name": "东方红镇",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   133.08944,
+   46.20625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038153",
+  "name": "迎春镇",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   132.94347,
+   46.04812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038154",
+  "name": "东诚镇",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   133.04111,
+   45.7915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038155",
+  "name": "伟光乡",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   133.04688,
+   45.86818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038156",
+  "name": "宝东镇",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   132.80904,
+   45.74649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038157",
+  "name": "珍宝岛乡",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   133.59153,
+   46.21674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038158",
+  "name": "新乐乡",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   132.93532,
+   45.84625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038159",
+  "name": "阿北乡",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   133.27073,
+   46.20596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038160",
+  "name": "庆丰农场",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   133.07222,
+   45.78659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038161",
+  "name": "八五八农场",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   133.33049,
+   45.72105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038162",
+  "name": "八五六农场",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   132.70506,
+   45.62521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038163",
+  "name": "八五零农场",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   132.48938,
+   45.73453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038164",
+  "name": "云山农场",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   132.49165,
+   45.91446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23038165",
+  "name": "八五四农场",
+  "parentDistrictAdcode": "230381",
+  "center": [
+   132.94733,
+   46.057
+  ],
+  "radiusMeters": 3000
+ }
+]

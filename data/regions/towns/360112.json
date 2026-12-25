@@ -1,0 +1,492 @@
+[
+ {
+  "adcode": "36011250",
+  "name": "湾里管理局",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.73661,
+   28.70695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011251",
+  "name": "乐化镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.8707,
+   28.82026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011252",
+  "name": "长堎街道",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.82131,
+   28.69691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011253",
+  "name": "望城镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.79981,
+   28.67302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011254",
+  "name": "西山镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.62162,
+   28.55633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011255",
+  "name": "石岗镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.63547,
+   28.4444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011256",
+  "name": "松湖镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.676,
+   28.38598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011257",
+  "name": "樵舍镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.98983,
+   28.84688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011258",
+  "name": "溪霞镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.84526,
+   28.85598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011259",
+  "name": "象山镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.98728,
+   28.95168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011260",
+  "name": "石埠镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.6856,
+   28.59059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011261",
+  "name": "联圩镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   116.06247,
+   28.95753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011262",
+  "name": "流湖镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.72826,
+   28.46377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011263",
+  "name": "厚田镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.79784,
+   28.46112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011264",
+  "name": "金桥乡",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.90975,
+   28.97149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011265",
+  "name": "铁河乡",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.97508,
+   29.0274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011266",
+  "name": "大塘坪镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.90746,
+   28.99101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011267",
+  "name": "昌邑乡",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   116.06171,
+   29.01819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011268",
+  "name": "南矶乡",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   116.35894,
+   28.94514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011269",
+  "name": "站前街道",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.72969,
+   28.71279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011270",
+  "name": "幸福街道",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.73407,
+   28.69974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011271",
+  "name": "招贤镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.74108,
+   28.69315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011272",
+  "name": "梅岭镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.75474,
+   28.79167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011273",
+  "name": "罗亭镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.79196,
+   28.88834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011274",
+  "name": "太平镇",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.72228,
+   28.80863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011275",
+  "name": "义渡",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.70764,
+   28.41022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011276",
+  "name": "北郊",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.81121,
+   28.69188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011277",
+  "name": "成新农场",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   116.14478,
+   28.92847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011278",
+  "name": "朱港农场",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   116.19634,
+   28.94125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011279",
+  "name": "恒湖垦殖场",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   116.07936,
+   28.99481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011280",
+  "name": "新丰垦殖场",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.65564,
+   28.59039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011281",
+  "name": "红星",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.66556,
+   28.72246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011282",
+  "name": "七里岗",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.94407,
+   28.85171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011283",
+  "name": "长堎",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.82742,
+   28.67987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011284",
+  "name": "昌良",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   116.05346,
+   28.99217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011285",
+  "name": "观咀",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.93844,
+   29.02618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011286",
+  "name": "松湖",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.65528,
+   28.37529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011287",
+  "name": "石岗",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.62224,
+   28.43925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011288",
+  "name": "太平",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.72231,
+   28.80219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011289",
+  "name": "新建经开区",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.73534,
+   28.6314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011290",
+  "name": "乐化",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.86662,
+   28.81389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011291",
+  "name": "西山",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.63238,
+   28.54856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011292",
+  "name": "望城",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.78175,
+   28.67327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011293",
+  "name": "新祺周管理处",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.84038,
+   28.9293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011294",
+  "name": "儒乐湖管理处",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.94253,
+   28.79338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011295",
+  "name": "欣悦湖街道",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.80043,
+   28.68791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011296",
+  "name": "龙兴街道",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.74989,
+   28.62628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011297",
+  "name": "洗药湖管理处",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.66521,
+   28.72249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011298",
+  "name": "璜垦",
+  "parentDistrictAdcode": "360112",
+  "center": [
+   115.74358,
+   28.63003
+  ],
+  "radiusMeters": 3000
+ }
+]

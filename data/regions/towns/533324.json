@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "53332450",
+  "name": "普拉底乡",
+  "parentDistrictAdcode": "533324",
+  "center": [
+   98.77706,
+   27.59651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332451",
+  "name": "丙中洛镇",
+  "parentDistrictAdcode": "533324",
+  "center": [
+   98.62169,
+   28.01445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332452",
+  "name": "独龙江乡",
+  "parentDistrictAdcode": "533324",
+  "center": [
+   98.33572,
+   27.87428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332453",
+  "name": "捧当乡",
+  "parentDistrictAdcode": "533324",
+  "center": [
+   98.67416,
+   27.88928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332454",
+  "name": "茨开镇",
+  "parentDistrictAdcode": "533324",
+  "center": [
+   98.66761,
+   27.73566
+  ],
+  "radiusMeters": 3000
+ }
+]

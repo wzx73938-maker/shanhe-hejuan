@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "65320150",
+  "name": "玉龙喀什镇 يورۇڭقاش",
+  "parentDistrictAdcode": "653201",
+  "center": [
+   79.98545,
+   37.09047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65320151",
+  "name": "拉斯奎镇 لاسكۇي",
+  "parentDistrictAdcode": "653201",
+  "center": [
+   79.87341,
+   37.16797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65320152",
+  "name": "肖尔巴格乡 شورباغ",
+  "parentDistrictAdcode": "653201",
+  "center": [
+   79.88419,
+   37.11972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65320153",
+  "name": "吉亚乡 جىيا",
+  "parentDistrictAdcode": "653201",
+  "center": [
+   79.99815,
+   37.16199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65320154",
+  "name": "伊里其乡 ئىلچى",
+  "parentDistrictAdcode": "653201",
+  "center": [
+   79.95191,
+   37.13017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65320155",
+  "name": "古江巴格乡 گۇجانباغ يىزىسى",
+  "parentDistrictAdcode": "653201",
+  "center": [
+   79.9294,
+   37.0793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65320156",
+  "name": "吐沙拉镇 تۇساللا",
+  "parentDistrictAdcode": "653201",
+  "center": [
+   79.89288,
+   37.06428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65320157",
+  "name": "古江巴格街道 گۇجانباغ",
+  "parentDistrictAdcode": "653201",
+  "center": [
+   79.93477,
+   37.10112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65320158",
+  "name": "古勒巴格街道 گۈلباغ",
+  "parentDistrictAdcode": "653201",
+  "center": [
+   79.92056,
+   37.10605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65320159",
+  "name": "纳尔巴格街道 نارباغ",
+  "parentDistrictAdcode": "653201",
+  "center": [
+   79.93611,
+   37.12196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65320160",
+  "name": "努尔巴格街道 نۇرباغ",
+  "parentDistrictAdcode": "653201",
+  "center": [
+   79.92011,
+   37.11623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65320161",
+  "name": "玉河街道",
+  "parentDistrictAdcode": "653201",
+  "center": [
+   79.95088,
+   37.10479
+  ],
+  "radiusMeters": 3000
+ }
+]

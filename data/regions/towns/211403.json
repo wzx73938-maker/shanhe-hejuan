@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "21140350",
+  "name": "双树乡",
+  "parentDistrictAdcode": "211403",
+  "center": [
+   120.79242,
+   40.70366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140351",
+  "name": "北港街道",
+  "parentDistrictAdcode": "211403",
+  "center": [
+   120.9269,
+   40.78446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140352",
+  "name": "滨海街道",
+  "parentDistrictAdcode": "211403",
+  "center": [
+   120.83512,
+   40.6967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140353",
+  "name": "葫芦岛北港工业区",
+  "parentDistrictAdcode": "211403",
+  "center": [
+   120.94626,
+   40.76381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140354",
+  "name": "葫芦岛街道",
+  "parentDistrictAdcode": "211403",
+  "center": [
+   120.99189,
+   40.72832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140355",
+  "name": "连湾街道",
+  "parentDistrictAdcode": "211403",
+  "center": [
+   120.90487,
+   40.71055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140356",
+  "name": "龙湾街道",
+  "parentDistrictAdcode": "211403",
+  "center": [
+   120.8688,
+   40.70093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140357",
+  "name": "双龙街道",
+  "parentDistrictAdcode": "211403",
+  "center": [
+   120.83387,
+   40.71885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140358",
+  "name": "玉皇街道",
+  "parentDistrictAdcode": "211403",
+  "center": [
+   120.87507,
+   40.73462
+  ],
+  "radiusMeters": 3000
+ }
+]

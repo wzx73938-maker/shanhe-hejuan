@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "42011350",
+  "name": "东荆街道",
+  "parentDistrictAdcode": "420113",
+  "center": [
+   113.91672,
+   30.34353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011351",
+  "name": "湘口街道",
+  "parentDistrictAdcode": "420113",
+  "center": [
+   113.85318,
+   30.26217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011352",
+  "name": "邓南街道",
+  "parentDistrictAdcode": "420113",
+  "center": [
+   113.98278,
+   30.30043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011353",
+  "name": "纱帽街道",
+  "parentDistrictAdcode": "420113",
+  "center": [
+   114.0858,
+   30.31468
+  ],
+  "radiusMeters": 3000
+ }
+]

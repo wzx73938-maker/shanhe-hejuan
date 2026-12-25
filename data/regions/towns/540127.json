@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "54012750",
+  "name": "扎西岗乡",
+  "parentDistrictAdcode": "540127",
+  "center": [
+   91.91705,
+   29.76208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012751",
+  "name": "日多乡",
+  "parentDistrictAdcode": "540127",
+  "center": [
+   92.23803,
+   29.6922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012752",
+  "name": "门巴乡",
+  "parentDistrictAdcode": "540127",
+  "center": [
+   92.20817,
+   30.09918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012753",
+  "name": "甲玛镇",
+  "parentDistrictAdcode": "540127",
+  "center": [
+   91.66424,
+   29.76869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012754",
+  "name": "尼玛江热乡",
+  "parentDistrictAdcode": "540127",
+  "center": [
+   91.90938,
+   29.98571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012755",
+  "name": "扎雪乡",
+  "parentDistrictAdcode": "540127",
+  "center": [
+   91.76865,
+   30.0737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012756",
+  "name": "唐加乡",
+  "parentDistrictAdcode": "540127",
+  "center": [
+   91.77599,
+   29.88935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012757",
+  "name": "工卡镇",
+  "parentDistrictAdcode": "540127",
+  "center": [
+   91.73302,
+   29.83983
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "44090250",
+  "name": "鳌头镇",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.86552,
+   21.55313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090251",
+  "name": "羊角镇",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.98529,
+   21.66938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090252",
+  "name": "镇盛镇",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.85235,
+   21.60708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090253",
+  "name": "金塘镇",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.84101,
+   21.74655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090254",
+  "name": "公馆镇",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.84165,
+   21.68075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090255",
+  "name": "新华街道",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.85262,
+   21.67804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090256",
+  "name": "新坡镇",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.89459,
+   21.66067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090257",
+  "name": "山阁镇",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.93541,
+   21.72197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090258",
+  "name": "高山镇",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.90623,
+   21.64739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090259",
+  "name": "站前街道",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.94588,
+   21.64234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090260",
+  "name": "城南街道",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.91846,
+   21.63861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090261",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.90194,
+   21.66446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090262",
+  "name": "河东街道",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.93066,
+   21.66178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090263",
+  "name": "官渡街道",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.90921,
+   21.66846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090264",
+  "name": "露天矿街道",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.89807,
+   21.68925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090265",
+  "name": "袂花镇",
+  "parentDistrictAdcode": "440902",
+  "center": [
+   110.93738,
+   21.58191
+  ],
+  "radiusMeters": 3000
+ }
+]

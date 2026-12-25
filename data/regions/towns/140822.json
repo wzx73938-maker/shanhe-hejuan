@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "14082250",
+  "name": "荣河镇",
+  "parentDistrictAdcode": "140822",
+  "center": [
+   110.55362,
+   35.35405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082251",
+  "name": "里望乡",
+  "parentDistrictAdcode": "140822",
+  "center": [
+   110.81434,
+   35.48106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082252",
+  "name": "南张乡",
+  "parentDistrictAdcode": "140822",
+  "center": [
+   110.71941,
+   35.42237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082253",
+  "name": "通化镇",
+  "parentDistrictAdcode": "140822",
+  "center": [
+   110.71051,
+   35.46203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082254",
+  "name": "王显乡",
+  "parentDistrictAdcode": "140822",
+  "center": [
+   110.60823,
+   35.2649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082255",
+  "name": "高村镇",
+  "parentDistrictAdcode": "140822",
+  "center": [
+   110.73856,
+   35.36458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082256",
+  "name": "贾村乡",
+  "parentDistrictAdcode": "140822",
+  "center": [
+   110.65734,
+   35.34553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082257",
+  "name": "光华乡",
+  "parentDistrictAdcode": "140822",
+  "center": [
+   110.59624,
+   35.40003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082258",
+  "name": "裴庄镇",
+  "parentDistrictAdcode": "140822",
+  "center": [
+   110.64327,
+   35.43724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082259",
+  "name": "万泉乡",
+  "parentDistrictAdcode": "140822",
+  "center": [
+   110.80457,
+   35.36304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082260",
+  "name": "皇甫乡",
+  "parentDistrictAdcode": "140822",
+  "center": [
+   110.87498,
+   35.33461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082261",
+  "name": "汉薛镇",
+  "parentDistrictAdcode": "140822",
+  "center": [
+   110.91813,
+   35.30932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082262",
+  "name": "西村乡",
+  "parentDistrictAdcode": "140822",
+  "center": [
+   110.89987,
+   35.42868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082263",
+  "name": "解店镇",
+  "parentDistrictAdcode": "140822",
+  "center": [
+   110.84494,
+   35.4141
+  ],
+  "radiusMeters": 3000
+ }
+]

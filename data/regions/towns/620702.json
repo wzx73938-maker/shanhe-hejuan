@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "62070250",
+  "name": "花寨乡",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.36548,
+   38.62378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070251",
+  "name": "碱滩镇",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.62731,
+   38.90078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070252",
+  "name": "沙井镇",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.26899,
+   39.10006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070253",
+  "name": "靖安乡",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.42136,
+   39.09496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070254",
+  "name": "安阳乡",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.41296,
+   38.61952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070255",
+  "name": "龙渠乡",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.2853,
+   38.81659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070256",
+  "name": "大满镇",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.40254,
+   38.79753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070257",
+  "name": "甘浚镇",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.17566,
+   38.96454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070258",
+  "name": "梁家墩镇",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.46238,
+   38.92544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070259",
+  "name": "上秦镇",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.52663,
+   38.93864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070260",
+  "name": "乌江镇",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.4228,
+   39.03953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070261",
+  "name": "三闸镇",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.51617,
+   38.99821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070262",
+  "name": "新墩镇",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.40493,
+   38.9198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070263",
+  "name": "党寨镇",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.47223,
+   38.85517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070264",
+  "name": "小满镇",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.35484,
+   38.84994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070265",
+  "name": "长安镇",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.43186,
+   38.89108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070266",
+  "name": "明永镇",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.30791,
+   39.01274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62070267",
+  "name": "火车站街道",
+  "parentDistrictAdcode": "620702",
+  "center": [
+   100.51911,
+   38.97092
+  ],
+  "radiusMeters": 3000
+ }
+]

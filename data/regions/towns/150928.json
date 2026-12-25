@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "15092850",
+  "name": "当郎忽洞苏木",
+  "parentDistrictAdcode": "150928",
+  "center": [
+   112.91501,
+   41.67013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092851",
+  "name": "乌兰哈达苏木",
+  "parentDistrictAdcode": "150928",
+  "center": [
+   113.14638,
+   41.63985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092852",
+  "name": "锡勒乡",
+  "parentDistrictAdcode": "150928",
+  "center": [
+   112.93487,
+   41.2748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092853",
+  "name": "土牧尔台镇",
+  "parentDistrictAdcode": "150928",
+  "center": [
+   113.1347,
+   41.85453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092854",
+  "name": "红格尔图镇",
+  "parentDistrictAdcode": "150928",
+  "center": [
+   113.09099,
+   41.7101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092855",
+  "name": "大六号镇",
+  "parentDistrictAdcode": "150928",
+  "center": [
+   113.29316,
+   41.22307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092856",
+  "name": "白音察干镇",
+  "parentDistrictAdcode": "150928",
+  "center": [
+   113.21928,
+   41.45791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092857",
+  "name": "贲红镇",
+  "parentDistrictAdcode": "150928",
+  "center": [
+   113.25392,
+   41.29055
+  ],
+  "radiusMeters": 3000
+ }
+]

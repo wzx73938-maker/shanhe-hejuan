@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "22058201",
+  "name": "太王镇",
+  "parentDistrictAdcode": "220582",
+  "center": [
+   126.1833,
+   41.1167
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "22058202",
+  "name": "青石镇",
+  "parentDistrictAdcode": "220582",
+  "center": [
+   126.25,
+   41.15
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "22058203",
+  "name": "麻线乡",
+  "parentDistrictAdcode": "220582",
+  "center": [
+   126.15,
+   41.0833
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "22058250",
+  "name": "清河镇",
+  "parentDistrictAdcode": "220582",
+  "center": [
+   125.93643,
+   41.44078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058251",
+  "name": "头道镇",
+  "parentDistrictAdcode": "220582",
+  "center": [
+   125.87935,
+   41.51899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058252",
+  "name": "大路镇",
+  "parentDistrictAdcode": "220582",
+  "center": [
+   125.77869,
+   40.99965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058253",
+  "name": "凉水乡 량수향",
+  "parentDistrictAdcode": "220582",
+  "center": [
+   125.85897,
+   40.92992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058254",
+  "name": "榆林镇",
+  "parentDistrictAdcode": "220582",
+  "center": [
+   125.9451,
+   40.99306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058255",
+  "name": "花甸镇",
+  "parentDistrictAdcode": "220582",
+  "center": [
+   125.78497,
+   41.30142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058256",
+  "name": "财源镇",
+  "parentDistrictAdcode": "220582",
+  "center": [
+   125.71938,
+   41.33982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058257",
+  "name": "城东街道",
+  "parentDistrictAdcode": "220582",
+  "center": [
+   126.20966,
+   41.13818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058258",
+  "name": "黎明街道",
+  "parentDistrictAdcode": "220582",
+  "center": [
+   126.19349,
+   41.13034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058259",
+  "name": "台上镇",
+  "parentDistrictAdcode": "220582",
+  "center": [
+   125.84924,
+   41.30052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058260",
+  "name": "通胜街道",
+  "parentDistrictAdcode": "220582",
+  "center": [
+   126.1782,
+   41.12969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058261",
+  "name": "团结街道",
+  "parentDistrictAdcode": "220582",
+  "center": [
+   126.18428,
+   41.12349
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "11011401",
+  "name": "十三陵镇",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.2264,
+   40.2739
+  ],
+  "radiusMeters": 6000
+ },
+ {
+  "adcode": "11011402",
+  "name": "南口镇",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.1186,
+   40.2389
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "11011403",
+  "name": "小汤山镇",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.3856,
+   40.1767
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "11011450",
+  "name": "东小口镇",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.40839,
+   40.05849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011451",
+  "name": "中国电子昌平科技园",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.25132,
+   40.20068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011452",
+  "name": "沙河镇",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.29048,
+   40.14924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011453",
+  "name": "兴寿镇",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.40939,
+   40.21446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011454",
+  "name": "崔村镇",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.35318,
+   40.22054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011455",
+  "name": "北七家镇",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.42458,
+   40.11788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011456",
+  "name": "马池口镇",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.16838,
+   40.18275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011457",
+  "name": "阳坊镇",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.13949,
+   40.13873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011458",
+  "name": "南邵镇",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.28625,
+   40.20779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011459",
+  "name": "百善镇",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.31846,
+   40.19185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011460",
+  "name": "流村镇",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.0637,
+   40.18245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011461",
+  "name": "延寿镇",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.25094,
+   40.29526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011462",
+  "name": "城北街道",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.26314,
+   40.22246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011463",
+  "name": "城南街道",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.25465,
+   40.21283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011464",
+  "name": "天通苑北街道",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.4171,
+   40.07175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011465",
+  "name": "天通苑南街道",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.42052,
+   40.06571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011466",
+  "name": "霍营街道",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.36587,
+   40.08383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011467",
+  "name": "回龙观街道",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.32467,
+   40.06438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011468",
+  "name": "龙泽园街道",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.34544,
+   40.07474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011469",
+  "name": "史各庄街道",
+  "parentDistrictAdcode": "110114",
+  "center": [
+   116.29223,
+   40.1001
+  ],
+  "radiusMeters": 3000
+ }
+]

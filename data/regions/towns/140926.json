@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "14092650",
+  "name": "杜家村镇",
+  "parentDistrictAdcode": "140926",
+  "center": [
+   112.1379,
+   38.57673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092651",
+  "name": "王村镇",
+  "parentDistrictAdcode": "140926",
+  "center": [
+   111.87007,
+   38.39202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092652",
+  "name": "堂尔上乡",
+  "parentDistrictAdcode": "140926",
+  "center": [
+   112.24193,
+   38.52889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092653",
+  "name": "康家会镇",
+  "parentDistrictAdcode": "140926",
+  "center": [
+   112.19192,
+   38.31763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092654",
+  "name": "赤泥洼乡",
+  "parentDistrictAdcode": "140926",
+  "center": [
+   112.13574,
+   38.20565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092655",
+  "name": "娑婆乡",
+  "parentDistrictAdcode": "140926",
+  "center": [
+   112.20791,
+   38.41163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092656",
+  "name": "丰润镇",
+  "parentDistrictAdcode": "140926",
+  "center": [
+   111.87356,
+   38.24217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092657",
+  "name": "神峪沟乡",
+  "parentDistrictAdcode": "140926",
+  "center": [
+   111.89744,
+   38.29312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092658",
+  "name": "娘子神乡",
+  "parentDistrictAdcode": "140926",
+  "center": [
+   112.04169,
+   38.34967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092659",
+  "name": "双路镇",
+  "parentDistrictAdcode": "140926",
+  "center": [
+   112.09381,
+   38.48376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092660",
+  "name": "中庄乡",
+  "parentDistrictAdcode": "140926",
+  "center": [
+   112.06878,
+   38.49674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092661",
+  "name": "段家寨乡",
+  "parentDistrictAdcode": "140926",
+  "center": [
+   111.98771,
+   38.47511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092662",
+  "name": "辛村乡",
+  "parentDistrictAdcode": "140926",
+  "center": [
+   111.90837,
+   38.45199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092663",
+  "name": "鹅城镇",
+  "parentDistrictAdcode": "140926",
+  "center": [
+   111.9176,
+   38.3494
+  ],
+  "radiusMeters": 3000
+ }
+]

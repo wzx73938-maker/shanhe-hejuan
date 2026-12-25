@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "41021250",
+  "name": "仇楼镇",
+  "parentDistrictAdcode": "410212",
+  "center": [
+   114.59556,
+   34.63706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41021251",
+  "name": "陈留镇",
+  "parentDistrictAdcode": "410212",
+  "center": [
+   114.53407,
+   34.66895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41021252",
+  "name": "朱仙镇",
+  "parentDistrictAdcode": "410212",
+  "center": [
+   114.26729,
+   34.61443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41021253",
+  "name": "曲兴镇",
+  "parentDistrictAdcode": "410212",
+  "center": [
+   114.6794,
+   34.82783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41021254",
+  "name": "半坡店乡",
+  "parentDistrictAdcode": "410212",
+  "center": [
+   114.50937,
+   34.62696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41021255",
+  "name": "袁坊乡",
+  "parentDistrictAdcode": "410212",
+  "center": [
+   114.50784,
+   34.86445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41021256",
+  "name": "兴隆乡",
+  "parentDistrictAdcode": "410212",
+  "center": [
+   114.51384,
+   34.77135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41021257",
+  "name": "万隆乡",
+  "parentDistrictAdcode": "410212",
+  "center": [
+   114.43578,
+   34.60291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41021258",
+  "name": "范村乡",
+  "parentDistrictAdcode": "410212",
+  "center": [
+   114.40733,
+   34.68008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41021259",
+  "name": "西姜寨乡",
+  "parentDistrictAdcode": "410212",
+  "center": [
+   114.22385,
+   34.6287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41021260",
+  "name": "八里湾镇",
+  "parentDistrictAdcode": "410212",
+  "center": [
+   114.58532,
+   34.74439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41021261",
+  "name": "罗王镇",
+  "parentDistrictAdcode": "410212",
+  "center": [
+   114.69302,
+   34.79452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41021262",
+  "name": "刘店乡",
+  "parentDistrictAdcode": "410212",
+  "center": [
+   114.6189,
+   34.86571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41021263",
+  "name": "城东街道",
+  "parentDistrictAdcode": "410212",
+  "center": [
+   114.44316,
+   34.75688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41021264",
+  "name": "杜良乡",
+  "parentDistrictAdcode": "410212",
+  "center": [
+   114.56274,
+   34.80861
+  ],
+  "radiusMeters": 3000
+ }
+]

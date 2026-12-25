@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "14043150",
+  "name": "郭道镇",
+  "parentDistrictAdcode": "140431",
+  "center": [
+   112.31773,
+   36.67246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14043151",
+  "name": "法中乡",
+  "parentDistrictAdcode": "140431",
+  "center": [
+   112.40452,
+   36.41903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14043152",
+  "name": "中峪乡",
+  "parentDistrictAdcode": "140431",
+  "center": [
+   112.24331,
+   36.44836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14043153",
+  "name": "李元镇",
+  "parentDistrictAdcode": "140431",
+  "center": [
+   112.23222,
+   36.56723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14043154",
+  "name": "聪子峪乡",
+  "parentDistrictAdcode": "140431",
+  "center": [
+   112.22354,
+   36.78076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14043155",
+  "name": "韩洪乡",
+  "parentDistrictAdcode": "140431",
+  "center": [
+   112.21038,
+   36.63899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14043156",
+  "name": "交口乡",
+  "parentDistrictAdcode": "140431",
+  "center": [
+   112.39399,
+   36.61672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14043157",
+  "name": "赤石桥乡",
+  "parentDistrictAdcode": "140431",
+  "center": [
+   112.32143,
+   36.81063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14043158",
+  "name": "景凤镇",
+  "parentDistrictAdcode": "140431",
+  "center": [
+   112.43583,
+   36.87415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14043159",
+  "name": "王陶镇",
+  "parentDistrictAdcode": "140431",
+  "center": [
+   112.19446,
+   36.8771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14043160",
+  "name": "灵空山镇",
+  "parentDistrictAdcode": "140431",
+  "center": [
+   112.14476,
+   36.54811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14043161",
+  "name": "王和镇",
+  "parentDistrictAdcode": "140431",
+  "center": [
+   112.16453,
+   36.9831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14043162",
+  "name": "沁河镇",
+  "parentDistrictAdcode": "140431",
+  "center": [
+   112.34002,
+   36.49819
+  ],
+  "radiusMeters": 3000
+ }
+]

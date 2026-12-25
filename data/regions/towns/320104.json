@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "32010450",
+  "name": "光华路街道",
+  "parentDistrictAdcode": "320104",
+  "center": [
+   118.8337,
+   32.0112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010451",
+  "name": "五老村街道",
+  "parentDistrictAdcode": "320104",
+  "center": [
+   118.7976,
+   32.03684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010452",
+  "name": "朝天宫街道",
+  "parentDistrictAdcode": "320104",
+  "center": [
+   118.78151,
+   32.0324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010453",
+  "name": "双塘街道",
+  "parentDistrictAdcode": "320104",
+  "center": [
+   118.77447,
+   32.01766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010454",
+  "name": "洪武路街道",
+  "parentDistrictAdcode": "320104",
+  "center": [
+   118.79294,
+   32.02803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010455",
+  "name": "夫子庙街道",
+  "parentDistrictAdcode": "320104",
+  "center": [
+   118.78259,
+   32.01375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010456",
+  "name": "秦虹街道",
+  "parentDistrictAdcode": "320104",
+  "center": [
+   118.80104,
+   32.00465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010457",
+  "name": "中华门街道",
+  "parentDistrictAdcode": "320104",
+  "center": [
+   118.78084,
+   32.01068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010458",
+  "name": "红花街道",
+  "parentDistrictAdcode": "320104",
+  "center": [
+   118.81304,
+   32.01052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010459",
+  "name": "月牙湖街道",
+  "parentDistrictAdcode": "320104",
+  "center": [
+   118.83222,
+   32.02854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010460",
+  "name": "瑞金路街道",
+  "parentDistrictAdcode": "320104",
+  "center": [
+   118.81296,
+   32.03672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010461",
+  "name": "大光路街道",
+  "parentDistrictAdcode": "320104",
+  "center": [
+   118.80601,
+   32.02499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010462",
+  "name": "南部新城",
+  "parentDistrictAdcode": "320104",
+  "center": [
+   118.82463,
+   31.9898
+  ],
+  "radiusMeters": 3000
+ }
+]

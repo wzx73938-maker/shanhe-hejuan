@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "44520250",
+  "name": "东升街道",
+  "parentDistrictAdcode": "445202",
+  "center": [
+   116.38197,
+   23.54857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44520251",
+  "name": "东兴街道",
+  "parentDistrictAdcode": "445202",
+  "center": [
+   116.34803,
+   23.54784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44520252",
+  "name": "东阳街道",
+  "parentDistrictAdcode": "445202",
+  "center": [
+   116.35066,
+   23.57437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44520253",
+  "name": "榕华街道",
+  "parentDistrictAdcode": "445202",
+  "center": [
+   116.3694,
+   23.54254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44520254",
+  "name": "榕东街道",
+  "parentDistrictAdcode": "445202",
+  "center": [
+   116.38632,
+   23.53516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44520255",
+  "name": "渔湖街道",
+  "parentDistrictAdcode": "445202",
+  "center": [
+   116.41478,
+   23.51623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44520256",
+  "name": "新兴街道",
+  "parentDistrictAdcode": "445202",
+  "center": [
+   116.36596,
+   23.52908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44520257",
+  "name": "梅云街道",
+  "parentDistrictAdcode": "445202",
+  "center": [
+   116.30808,
+   23.51377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44520258",
+  "name": "仙桥街道",
+  "parentDistrictAdcode": "445202",
+  "center": [
+   116.35608,
+   23.48822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44520259",
+  "name": "砲台镇",
+  "parentDistrictAdcode": "445202",
+  "center": [
+   116.49194,
+   23.51034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44520260",
+  "name": "登岗镇",
+  "parentDistrictAdcode": "445202",
+  "center": [
+   116.52008,
+   23.53732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44520261",
+  "name": "地都镇",
+  "parentDistrictAdcode": "445202",
+  "center": [
+   116.55473,
+   23.44763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44520262",
+  "name": "进贤门街道",
+  "parentDistrictAdcode": "445202",
+  "center": [
+   116.33802,
+   23.54161
+  ],
+  "radiusMeters": 3000
+ }
+]

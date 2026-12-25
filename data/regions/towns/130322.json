@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "13032250",
+  "name": "泥井镇",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   119.14839,
+   39.61961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032251",
+  "name": "新集镇",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   118.98818,
+   39.57806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032252",
+  "name": "刘台庄镇",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   119.16023,
+   39.5323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032253",
+  "name": "靖安镇",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   118.8802,
+   39.64307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032254",
+  "name": "朱各庄镇",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   118.80931,
+   39.73752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032255",
+  "name": "安山镇",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   118.96119,
+   39.68945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032256",
+  "name": "大蒲河镇",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   119.2703,
+   39.73771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032257",
+  "name": "葛条港乡",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   119.22671,
+   39.70557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032258",
+  "name": "荒佃庄镇",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   119.08656,
+   39.53131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032259",
+  "name": "两山乡",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   119.19488,
+   39.74178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032260",
+  "name": "龙家店镇",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   119.0482,
+   39.71389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032261",
+  "name": "马坨店乡",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   119.04969,
+   39.61586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032262",
+  "name": "茹荷镇",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   119.15032,
+   39.48928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032263",
+  "name": "十里铺乡",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   119.10823,
+   39.72471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032264",
+  "name": "团林乡",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   119.25513,
+   39.61546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032265",
+  "name": "北戴河新区",
+  "parentDistrictAdcode": "130322",
+  "center": [
+   119.30965,
+   39.69652
+  ],
+  "radiusMeters": 3000
+ }
+]

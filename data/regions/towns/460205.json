@@ -1,0 +1,32 @@
+[
+  {
+    "adcode": "46020501",
+    "name": "海棠湾镇",
+    "parentDistrictAdcode": "460205",
+    "center": [
+      109.7333,
+      18.35
+    ],
+    "radiusMeters": 5000
+  },
+  {
+    "adcode": "46020502",
+    "name": "藤桥镇",
+    "parentDistrictAdcode": "460205",
+    "center": [
+      109.7667,
+      18.3833
+    ],
+    "radiusMeters": 4500
+  },
+  {
+    "adcode": "46020503",
+    "name": "林旺镇",
+    "parentDistrictAdcode": "460205",
+    "center": [
+      109.7167,
+      18.3333
+    ],
+    "radiusMeters": 4500
+  }
+]

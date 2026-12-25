@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "23020650",
+  "name": "长青乡",
+  "parentDistrictAdcode": "230206",
+  "center": [
+   123.60822,
+   47.22122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020651",
+  "name": "杜尔门沁乡",
+  "parentDistrictAdcode": "230206",
+  "center": [
+   123.56588,
+   47.16718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020652",
+  "name": "北兴街道",
+  "parentDistrictAdcode": "230206",
+  "center": [
+   123.62776,
+   47.21978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020653",
+  "name": "电力街道",
+  "parentDistrictAdcode": "230206",
+  "center": [
+   123.58835,
+   47.17691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020654",
+  "name": "和平街道",
+  "parentDistrictAdcode": "230206",
+  "center": [
+   123.5875,
+   47.24214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020655",
+  "name": "红岸街道",
+  "parentDistrictAdcode": "230206",
+  "center": [
+   123.64606,
+   47.20661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020656",
+  "name": "红宝石街道",
+  "parentDistrictAdcode": "230206",
+  "center": [
+   123.62152,
+   47.21197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020657",
+  "name": "铁北街道",
+  "parentDistrictAdcode": "230206",
+  "center": [
+   123.65718,
+   47.21968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020658",
+  "name": "幸福街道",
+  "parentDistrictAdcode": "230206",
+  "center": [
+   123.59912,
+   47.20855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020659",
+  "name": "沿江街道",
+  "parentDistrictAdcode": "230206",
+  "center": [
+   123.63097,
+   47.19581
+  ],
+  "radiusMeters": 3000
+ }
+]

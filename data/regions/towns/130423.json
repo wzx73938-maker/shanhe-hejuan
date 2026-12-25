@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "13042350",
+  "name": "柳园镇",
+  "parentDistrictAdcode": "130423",
+  "center": [
+   114.59417,
+   36.1657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042351",
+  "name": "砖寨营镇",
+  "parentDistrictAdcode": "130423",
+  "center": [
+   114.69355,
+   36.17598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042352",
+  "name": "称勾集镇",
+  "parentDistrictAdcode": "130423",
+  "center": [
+   114.69896,
+   36.23411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042353",
+  "name": "西羊羔乡",
+  "parentDistrictAdcode": "130423",
+  "center": [
+   114.67484,
+   36.34321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042354",
+  "name": "狄邱乡",
+  "parentDistrictAdcode": "130423",
+  "center": [
+   114.58641,
+   36.28896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042355",
+  "name": "杜村集镇",
+  "parentDistrictAdcode": "130423",
+  "center": [
+   114.52011,
+   36.26998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042356",
+  "name": "孙陶集镇",
+  "parentDistrictAdcode": "130423",
+  "center": [
+   114.51829,
+   36.19252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042357",
+  "name": "章里集镇",
+  "parentDistrictAdcode": "130423",
+  "center": [
+   114.50256,
+   36.37432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042358",
+  "name": "柏鹤集镇",
+  "parentDistrictAdcode": "130423",
+  "center": [
+   114.70777,
+   36.28792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042359",
+  "name": "张村集镇",
+  "parentDistrictAdcode": "130423",
+  "center": [
+   114.61241,
+   36.24156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042360",
+  "name": "南东坊镇",
+  "parentDistrictAdcode": "130423",
+  "center": [
+   114.52305,
+   36.34947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042361",
+  "name": "邺城镇",
+  "parentDistrictAdcode": "130423",
+  "center": [
+   114.45995,
+   36.3107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042362",
+  "name": "习文镇",
+  "parentDistrictAdcode": "130423",
+  "center": [
+   114.40746,
+   36.24281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042363",
+  "name": "临漳镇",
+  "parentDistrictAdcode": "130423",
+  "center": [
+   114.61608,
+   36.34058
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "13062650",
+  "name": "贤寓镇",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.61711,
+   39.17825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062651",
+  "name": "肖村乡",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.70363,
+   39.17394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062652",
+  "name": "李郁庄乡",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.85897,
+   39.23795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062653",
+  "name": "张家庄乡",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.56154,
+   39.21107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062654",
+  "name": "北南蔡乡",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.90752,
+   39.12946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062655",
+  "name": "内章镇",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.81596,
+   39.20562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062656",
+  "name": "小朱庄镇",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.9178,
+   39.21031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062657",
+  "name": "定兴镇",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.79106,
+   39.26683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062658",
+  "name": "杨村镇",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.84024,
+   39.14469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062659",
+  "name": "柳卓乡",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.77122,
+   39.17499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062660",
+  "name": "固城镇",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.72342,
+   39.14031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062661",
+  "name": "姚村镇",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.54551,
+   39.15211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062662",
+  "name": "北河镇",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.76018,
+   39.21332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062663",
+  "name": "天宫寺镇",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.89755,
+   39.23755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062664",
+  "name": "高里镇",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.68981,
+   39.27817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062665",
+  "name": "东落堡镇",
+  "parentDistrictAdcode": "130626",
+  "center": [
+   115.76622,
+   39.27756
+  ],
+  "radiusMeters": 3000
+ }
+]

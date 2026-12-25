@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "34052250",
+  "name": "清溪镇",
+  "parentDistrictAdcode": "340522",
+  "center": [
+   118.00093,
+   31.65342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052251",
+  "name": "林头镇",
+  "parentDistrictAdcode": "340522",
+  "center": [
+   117.96145,
+   31.54747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052252",
+  "name": "运漕镇",
+  "parentDistrictAdcode": "340522",
+  "center": [
+   118.07944,
+   31.42303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052253",
+  "name": "仙踪镇",
+  "parentDistrictAdcode": "340522",
+  "center": [
+   118.00712,
+   31.80014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052254",
+  "name": "昭关镇",
+  "parentDistrictAdcode": "340522",
+  "center": [
+   118.07668,
+   31.81377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052255",
+  "name": "东关",
+  "parentDistrictAdcode": "340522",
+  "center": [
+   117.98858,
+   31.49619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052256",
+  "name": "铜闸镇",
+  "parentDistrictAdcode": "340522",
+  "center": [
+   118.08025,
+   31.48902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052257",
+  "name": "陶厂镇",
+  "parentDistrictAdcode": "340522",
+  "center": [
+   118.12474,
+   31.5956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052258",
+  "name": "环峰镇",
+  "parentDistrictAdcode": "340522",
+  "center": [
+   118.10449,
+   31.70825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052259",
+  "name": "塔岗",
+  "parentDistrictAdcode": "340522",
+  "center": [
+   118.08708,
+   31.50099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052260",
+  "name": "含山县经济开发区",
+  "parentDistrictAdcode": "340522",
+  "center": [
+   118.12414,
+   31.74055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052261",
+  "name": "谢集",
+  "parentDistrictAdcode": "340522",
+  "center": [
+   118.05134,
+   31.82313
+  ],
+  "radiusMeters": 3000
+ }
+]

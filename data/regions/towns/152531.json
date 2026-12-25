@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "15253150",
+  "name": "大北沟镇",
+  "parentDistrictAdcode": "152531",
+  "center": [
+   116.09274,
+   41.98783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15253151",
+  "name": "滦源镇",
+  "parentDistrictAdcode": "152531",
+  "center": [
+   116.74835,
+   42.17402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15253152",
+  "name": "西干沟乡",
+  "parentDistrictAdcode": "152531",
+  "center": [
+   116.19294,
+   41.99657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15253153",
+  "name": "多伦诺尔镇",
+  "parentDistrictAdcode": "152531",
+  "center": [
+   116.48471,
+   42.20685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15253154",
+  "name": "蔡木山乡",
+  "parentDistrictAdcode": "152531",
+  "center": [
+   116.48738,
+   42.28519
+  ],
+  "radiusMeters": 3000
+ }
+]

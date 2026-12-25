@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "32038150",
+  "name": "高流镇",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.52435,
+   34.31318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038151",
+  "name": "港头镇",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.22478,
+   34.32509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038152",
+  "name": "棋盘镇",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.23178,
+   34.24251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038153",
+  "name": "草桥镇",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.11957,
+   34.34237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038154",
+  "name": "马陵山镇",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.36598,
+   34.20366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038155",
+  "name": "新店镇",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.34106,
+   34.1412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038156",
+  "name": "邵店镇",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.44197,
+   34.12819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038157",
+  "name": "时集镇",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.48814,
+   34.20395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038158",
+  "name": "双塘镇",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.47896,
+   34.36719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038159",
+  "name": "阿湖镇",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.60682,
+   34.37154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038160",
+  "name": "新安街道",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.34419,
+   34.35935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038161",
+  "name": "窑湾镇",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.086,
+   34.18278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038162",
+  "name": "北沟街道",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.39862,
+   34.35647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038163",
+  "name": "唐店街道",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.35455,
+   34.29804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038164",
+  "name": "墨河街道",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.3087,
+   34.339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038165",
+  "name": "瓦窑镇",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.23639,
+   34.37673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038166",
+  "name": "合沟镇",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.14107,
+   34.4103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038167",
+  "name": "锡沂工业园区",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.38695,
+   34.34354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32038168",
+  "name": "钟吾街道",
+  "parentDistrictAdcode": "320381",
+  "center": [
+   118.34007,
+   34.3865
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "44040450",
+  "name": "三灶镇",
+  "parentDistrictAdcode": "440404",
+  "center": [
+   113.35188,
+   22.04733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040451",
+  "name": "红旗镇",
+  "parentDistrictAdcode": "440404",
+  "center": [
+   113.34562,
+   22.13885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040452",
+  "name": "平沙镇",
+  "parentDistrictAdcode": "440404",
+  "center": [
+   113.18811,
+   22.10516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040453",
+  "name": "南水镇",
+  "parentDistrictAdcode": "440404",
+  "center": [
+   113.23693,
+   22.02697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040454",
+  "name": "西城街道",
+  "parentDistrictAdcode": "440404",
+  "center": [
+   113.37172,
+   22.11889
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "65282550",
+  "name": "库拉木勒克乡 قوراملىق",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   85.74976,
+   37.42184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282551",
+  "name": "阿羌镇 ئاچچان",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   85.47528,
+   37.30646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282552",
+  "name": "塔提让镇 تاتىراڭ",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   85.70327,
+   38.46692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282553",
+  "name": "塔中镇 تارىم ئوتتۇرا",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   83.61485,
+   39.01877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282554",
+  "name": "阿热勒镇 ئارال",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   85.57262,
+   38.12691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282555",
+  "name": "琼库勒乡 چوڭكۆل",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   85.5356,
+   38.11172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282556",
+  "name": "托格拉克勒克乡 توغراقلىق",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   85.52179,
+   38.13726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282557",
+  "name": "巴格艾日克乡 باغئېرىق",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   85.518,
+   38.17656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282558",
+  "name": "英吾斯塘乡 يېڭىئۆستەڭ",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   85.44331,
+   38.17213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282559",
+  "name": "阿克提坎墩乡 ئاق تېكەندۆڭ",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   85.5685,
+   38.33131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282560",
+  "name": "阔什萨特玛乡 قوشساتما",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   85.54335,
+   38.33582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282561",
+  "name": "金山镇 جىنشەن",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   85.38343,
+   38.20728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282562",
+  "name": "南屯镇 نەنتۇن",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   84.143,
+   37.75719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282563",
+  "name": "奥依亚依拉克镇",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   84.14869,
+   37.74873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282564",
+  "name": "且末镇 چەرچەن",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   85.53203,
+   38.13532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282565",
+  "name": "奥依亚依拉克村 ئوييايلاق كەنتى",
+  "parentDistrictAdcode": "652825",
+  "center": [
+   84.21391,
+   36.98006
+  ],
+  "radiusMeters": 3000
+ }
+]

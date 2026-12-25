@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "62012250",
+  "name": "什川镇",
+  "parentDistrictAdcode": "620122",
+  "center": [
+   104.01237,
+   36.16048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012251",
+  "name": "保利·领袖山",
+  "parentDistrictAdcode": "620122",
+  "center": [
+   103.72899,
+   36.13393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012252",
+  "name": "黑石镇",
+  "parentDistrictAdcode": "620122",
+  "center": [
+   103.88766,
+   36.51312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012253",
+  "name": "忠和镇",
+  "parentDistrictAdcode": "620122",
+  "center": [
+   103.80351,
+   36.22773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012254",
+  "name": "水阜镇",
+  "parentDistrictAdcode": "620122",
+  "center": [
+   103.84659,
+   36.30384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012255",
+  "name": "西岔镇",
+  "parentDistrictAdcode": "620122",
+  "center": [
+   103.76458,
+   36.52387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012256",
+  "name": "石洞镇",
+  "parentDistrictAdcode": "620122",
+  "center": [
+   103.95065,
+   36.32455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012257",
+  "name": "九合镇",
+  "parentDistrictAdcode": "620122",
+  "center": [
+   103.63185,
+   36.25932
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "43312301",
+  "name": "沱江镇",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.6,
+   27.95
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "43312302",
+  "name": "阿拉营镇",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.5167,
+   27.9333
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "43312303",
+  "name": "山江镇",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.5667,
+   28.0167
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "43312350",
+  "name": "筸子坪镇",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.65792,
+   28.19392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312351",
+  "name": "禾库镇",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.47737,
+   28.18383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312352",
+  "name": "吉信镇",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.61008,
+   28.10399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312353",
+  "name": "腊尔山镇",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.38708,
+   28.08129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312354",
+  "name": "两林乡",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.38871,
+   28.15448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312355",
+  "name": "柳薄",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.46365,
+   28.21871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312356",
+  "name": "米良",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.51238,
+   28.24039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312357",
+  "name": "千工坪镇",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.50652,
+   28.02668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312358",
+  "name": "三拱桥",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.65255,
+   28.1849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312359",
+  "name": "林峰乡",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.52974,
+   27.84588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312360",
+  "name": "水打田乡",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.6101,
+   27.84433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312361",
+  "name": "茶田镇",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.35872,
+   27.80771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312362",
+  "name": "新场镇",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.45041,
+   27.87269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312363",
+  "name": "落潮井镇",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.34072,
+   27.92625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312364",
+  "name": "廖家桥镇",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.52259,
+   27.92887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312365",
+  "name": "麻冲乡",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.36431,
+   27.97101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312366",
+  "name": "官庄",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.68084,
+   27.98145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312367",
+  "name": "木江坪镇",
+  "parentDistrictAdcode": "433123",
+  "center": [
+   109.72424,
+   28.0442
+  ],
+  "radiusMeters": 3000
+ }
+]

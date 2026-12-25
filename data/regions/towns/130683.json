@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "13068350",
+  "name": "祁州路街道",
+  "parentDistrictAdcode": "130683",
+  "center": [
+   115.32784,
+   38.40235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068351",
+  "name": "伍仁桥镇",
+  "parentDistrictAdcode": "130683",
+  "center": [
+   115.32856,
+   38.3005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068352",
+  "name": "西佛落镇",
+  "parentDistrictAdcode": "130683",
+  "center": [
+   115.32892,
+   38.53194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068353",
+  "name": "南娄底乡",
+  "parentDistrictAdcode": "130683",
+  "center": [
+   115.31858,
+   38.27235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068354",
+  "name": "药都街道",
+  "parentDistrictAdcode": "130683",
+  "center": [
+   115.33165,
+   38.43049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068355",
+  "name": "石佛镇",
+  "parentDistrictAdcode": "130683",
+  "center": [
+   115.44593,
+   38.39951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068356",
+  "name": "明官店乡",
+  "parentDistrictAdcode": "130683",
+  "center": [
+   115.32874,
+   38.33589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068357",
+  "name": "大五女镇",
+  "parentDistrictAdcode": "130683",
+  "center": [
+   115.21528,
+   38.37127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068358",
+  "name": "北段村乡",
+  "parentDistrictAdcode": "130683",
+  "center": [
+   115.29685,
+   38.47052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068359",
+  "name": "西城镇",
+  "parentDistrictAdcode": "130683",
+  "center": [
+   115.37811,
+   38.36838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068360",
+  "name": "郑章镇",
+  "parentDistrictAdcode": "130683",
+  "center": [
+   115.26555,
+   38.38419
+  ],
+  "radiusMeters": 3000
+ }
+]

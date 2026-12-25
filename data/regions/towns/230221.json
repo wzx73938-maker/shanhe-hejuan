@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "23022150",
+  "name": "景星镇",
+  "parentDistrictAdcode": "230221",
+  "center": [
+   123.03588,
+   47.07279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022151",
+  "name": "白山镇",
+  "parentDistrictAdcode": "230221",
+  "center": [
+   123.25051,
+   47.26992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022152",
+  "name": "黑岗乡",
+  "parentDistrictAdcode": "230221",
+  "center": [
+   123.4095,
+   47.25028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022153",
+  "name": "鲁河乡",
+  "parentDistrictAdcode": "230221",
+  "center": [
+   123.00364,
+   47.44742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022154",
+  "name": "七棵树镇",
+  "parentDistrictAdcode": "230221",
+  "center": [
+   123.26615,
+   47.52884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022155",
+  "name": "哈拉海乡",
+  "parentDistrictAdcode": "230221",
+  "center": [
+   123.41131,
+   47.4368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022156",
+  "name": "杏山镇",
+  "parentDistrictAdcode": "230221",
+  "center": [
+   122.96614,
+   46.93716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022157",
+  "name": "济沁河乡",
+  "parentDistrictAdcode": "230221",
+  "center": [
+   122.70198,
+   47.38093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022158",
+  "name": "龙兴镇",
+  "parentDistrictAdcode": "230221",
+  "center": [
+   122.75591,
+   47.48929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022159",
+  "name": "华民乡",
+  "parentDistrictAdcode": "230221",
+  "center": [
+   123.46393,
+   47.12503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022160",
+  "name": "山泉镇",
+  "parentDistrictAdcode": "230221",
+  "center": [
+   122.87241,
+   47.23931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022161",
+  "name": "头站镇",
+  "parentDistrictAdcode": "230221",
+  "center": [
+   123.2593,
+   46.96299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022162",
+  "name": "广厚乡",
+  "parentDistrictAdcode": "230221",
+  "center": [
+   123.39598,
+   47.08257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022163",
+  "name": "龙江镇",
+  "parentDistrictAdcode": "230221",
+  "center": [
+   123.18535,
+   47.33184
+  ],
+  "radiusMeters": 3000
+ }
+]

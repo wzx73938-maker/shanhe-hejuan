@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "23042150",
+  "name": "东明朝鲜族乡 동명조선족향",
+  "parentDistrictAdcode": "230421",
+  "center": [
+   130.85573,
+   47.57924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042151",
+  "name": "名山镇",
+  "parentDistrictAdcode": "230421",
+  "center": [
+   131.07865,
+   47.68109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042152",
+  "name": "太平沟乡",
+  "parentDistrictAdcode": "230421",
+  "center": [
+   130.66725,
+   48.1332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042153",
+  "name": "团结镇",
+  "parentDistrictAdcode": "230421",
+  "center": [
+   130.88105,
+   47.48596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042154",
+  "name": "云山镇",
+  "parentDistrictAdcode": "230421",
+  "center": [
+   130.65408,
+   47.72635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042155",
+  "name": "鹤北镇",
+  "parentDistrictAdcode": "230421",
+  "center": [
+   130.46601,
+   47.54129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042156",
+  "name": "肇兴镇",
+  "parentDistrictAdcode": "230421",
+  "center": [
+   131.34967,
+   47.72382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042157",
+  "name": "共青农场",
+  "parentDistrictAdcode": "230421",
+  "center": [
+   130.7145,
+   47.58211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042158",
+  "name": "宝泉岭管理局",
+  "parentDistrictAdcode": "230421",
+  "center": [
+   130.54225,
+   47.43331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042159",
+  "name": "江滨农场",
+  "parentDistrictAdcode": "230421",
+  "center": [
+   131.4748,
+   47.62195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042160",
+  "name": "军川农场",
+  "parentDistrictAdcode": "230421",
+  "center": [
+   131.26184,
+   47.53247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042161",
+  "name": "名山农场",
+  "parentDistrictAdcode": "230421",
+  "center": [
+   131.111,
+   47.62591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23042162",
+  "name": "凤翔镇",
+  "parentDistrictAdcode": "230421",
+  "center": [
+   130.82755,
+   47.58155
+  ],
+  "radiusMeters": 3000
+ }
+]

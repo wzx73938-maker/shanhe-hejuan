@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "34050450",
+  "name": "银塘镇",
+  "parentDistrictAdcode": "340504",
+  "center": [
+   118.53304,
+   31.60085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050451",
+  "name": "向山镇",
+  "parentDistrictAdcode": "340504",
+  "center": [
+   118.6025,
+   31.66553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050452",
+  "name": "平湖",
+  "parentDistrictAdcode": "340504",
+  "center": [
+   118.49378,
+   31.69183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050453",
+  "name": "雨山",
+  "parentDistrictAdcode": "340504",
+  "center": [
+   118.49185,
+   31.68686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050454",
+  "name": "采石街道",
+  "parentDistrictAdcode": "340504",
+  "center": [
+   118.46467,
+   31.65392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050455",
+  "name": "安民",
+  "parentDistrictAdcode": "340504",
+  "center": [
+   118.48561,
+   31.6766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050456",
+  "name": "马鞍山市经济技术开发区",
+  "parentDistrictAdcode": "340504",
+  "center": [
+   118.49011,
+   31.63425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050457",
+  "name": "佳山乡",
+  "parentDistrictAdcode": "340504",
+  "center": [
+   118.5471,
+   31.64793
+  ],
+  "radiusMeters": 3000
+ }
+]

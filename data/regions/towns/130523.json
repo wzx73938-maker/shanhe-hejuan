@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "13052350",
+  "name": "獐獏乡",
+  "parentDistrictAdcode": "130523",
+  "center": [
+   114.21807,
+   37.35458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052351",
+  "name": "南赛乡",
+  "parentDistrictAdcode": "130523",
+  "center": [
+   114.29944,
+   37.32702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052352",
+  "name": "五郭店乡",
+  "parentDistrictAdcode": "130523",
+  "center": [
+   114.5223,
+   37.34049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052353",
+  "name": "柳林镇",
+  "parentDistrictAdcode": "130523",
+  "center": [
+   114.39371,
+   37.29515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052354",
+  "name": "官庄镇",
+  "parentDistrictAdcode": "130523",
+  "center": [
+   114.51558,
+   37.20256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052355",
+  "name": "金店镇",
+  "parentDistrictAdcode": "130523",
+  "center": [
+   114.58962,
+   37.27777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052356",
+  "name": "大孟村镇",
+  "parentDistrictAdcode": "130523",
+  "center": [
+   114.47759,
+   37.22716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052357",
+  "name": "侯家庄乡",
+  "parentDistrictAdcode": "130523",
+  "center": [
+   114.09541,
+   37.32071
+  ],
+  "radiusMeters": 3000
+ }
+]

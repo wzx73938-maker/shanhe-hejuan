@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "23012550",
+  "name": "宾州镇",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   127.48815,
+   45.75646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012551",
+  "name": "常安镇",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   127.84669,
+   45.76589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012552",
+  "name": "宾安镇",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   127.76772,
+   45.84381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012553",
+  "name": "新甸镇",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   127.83458,
+   45.91885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012554",
+  "name": "糖坊镇",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   127.06359,
+   45.91161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012555",
+  "name": "永和乡",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   127.09364,
+   45.84217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012556",
+  "name": "宾西镇",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   127.16529,
+   45.75426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012557",
+  "name": "摆渡镇",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   128.15573,
+   45.90813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012558",
+  "name": "经建乡",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   127.62532,
+   45.81943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012559",
+  "name": "居仁镇",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   127.28649,
+   45.76293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012560",
+  "name": "满井镇",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   127.2785,
+   45.91138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012561",
+  "name": "民和乡",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   127.56836,
+   45.90782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012562",
+  "name": "鸟河乡",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   127.46473,
+   45.90439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012563",
+  "name": "宁远镇",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   127.92227,
+   45.73286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012564",
+  "name": "平坊镇",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   127.47065,
+   45.55636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012565",
+  "name": "三宝乡",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   127.67442,
+   45.75793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012566",
+  "name": "胜利镇",
+  "parentDistrictAdcode": "230125",
+  "center": [
+   128.05371,
+   45.80055
+  ],
+  "radiusMeters": 3000
+ }
+]

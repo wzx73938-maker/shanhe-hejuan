@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "14103050",
+  "name": "曲峨镇",
+  "parentDistrictAdcode": "141030",
+  "center": [
+   110.62936,
+   36.44739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103051",
+  "name": "太德乡",
+  "parentDistrictAdcode": "141030",
+  "center": [
+   110.80308,
+   36.54488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103052",
+  "name": "昕水镇",
+  "parentDistrictAdcode": "141030",
+  "center": [
+   110.76078,
+   36.46892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103053",
+  "name": "三多乡",
+  "parentDistrictAdcode": "141030",
+  "center": [
+   110.81445,
+   36.38456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103054",
+  "name": "太古镇",
+  "parentDistrictAdcode": "141030",
+  "center": [
+   110.57047,
+   36.44276
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "53310250",
+  "name": "姐告",
+  "parentDistrictAdcode": "533102",
+  "center": [
+   97.89113,
+   23.97955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310251",
+  "name": "畹町镇",
+  "parentDistrictAdcode": "533102",
+  "center": [
+   98.07283,
+   24.07943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310252",
+  "name": "户育乡",
+  "parentDistrictAdcode": "533102",
+  "center": [
+   97.73023,
+   23.94993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310253",
+  "name": "弄岛镇",
+  "parentDistrictAdcode": "533102",
+  "center": [
+   97.66366,
+   23.87074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310254",
+  "name": "姐勒",
+  "parentDistrictAdcode": "533102",
+  "center": [
+   97.905,
+   24.03343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310255",
+  "name": "勐秀乡",
+  "parentDistrictAdcode": "533102",
+  "center": [
+   97.79647,
+   24.06586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310256",
+  "name": "姐相镇",
+  "parentDistrictAdcode": "533102",
+  "center": [
+   97.74845,
+   23.915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310257",
+  "name": "勐卯街道",
+  "parentDistrictAdcode": "533102",
+  "center": [
+   97.84222,
+   24.01534
+  ],
+  "radiusMeters": 3000
+ }
+]

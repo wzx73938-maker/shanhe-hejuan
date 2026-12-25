@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "37068350",
+  "name": "夏邱镇",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   119.90085,
+   37.01315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068351",
+  "name": "沙河镇",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   119.76844,
+   37.0381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068352",
+  "name": "驿道镇",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   120.17572,
+   37.23388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068353",
+  "name": "金城镇",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   120.10819,
+   37.42029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068354",
+  "name": "朱桥镇",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   120.1016,
+   37.35455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068355",
+  "name": "土山镇",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   119.69069,
+   37.05564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068356",
+  "name": "程郭镇",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   120.00534,
+   37.22267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068357",
+  "name": "城港路街道",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   119.93977,
+   37.21995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068358",
+  "name": "三山岛街道",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   119.95172,
+   37.40128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068359",
+  "name": "金仓街道",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   119.95234,
+   37.37533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068360",
+  "name": "文峰路街道",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   119.93769,
+   37.128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068361",
+  "name": "永安路街道",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   119.93483,
+   37.17651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068362",
+  "name": "文昌路街道",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   119.94276,
+   37.16988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068363",
+  "name": "郭家店镇",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   120.15852,
+   37.09256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068364",
+  "name": "平里店镇",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   120.02558,
+   37.29265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068365",
+  "name": "虎头崖镇",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   119.87522,
+   37.13698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068366",
+  "name": "柞村镇",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   119.94685,
+   37.06097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068367",
+  "name": "莱州工业园区",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   119.9514,
+   37.40109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068368",
+  "name": "莱州经济开发区",
+  "parentDistrictAdcode": "370683",
+  "center": [
+   119.93977,
+   37.21889
+  ],
+  "radiusMeters": 3000
+ }
+]

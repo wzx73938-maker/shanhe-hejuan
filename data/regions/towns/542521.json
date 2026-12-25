@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "54252150",
+  "name": "巴嘎镇",
+  "parentDistrictAdcode": "542521",
+  "center": [
+   81.28822,
+   30.97521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252151",
+  "name": "霍尔镇",
+  "parentDistrictAdcode": "542521",
+  "center": [
+   81.61532,
+   30.7712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252152",
+  "name": "普兰镇",
+  "parentDistrictAdcode": "542521",
+  "center": [
+   81.18067,
+   30.28572
+  ],
+  "radiusMeters": 3000
+ }
+]

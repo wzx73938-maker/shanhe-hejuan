@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "51343550",
+  "name": "海棠镇",
+  "parentDistrictAdcode": "513435",
+  "center": [
+   102.55645,
+   29.03558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343551",
+  "name": "吉米镇",
+  "parentDistrictAdcode": "513435",
+  "center": [
+   102.85921,
+   28.8006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343552",
+  "name": "普昌镇",
+  "parentDistrictAdcode": "513435",
+  "center": [
+   102.79605,
+   28.92453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343553",
+  "name": "斯觉镇",
+  "parentDistrictAdcode": "513435",
+  "center": [
+   102.77583,
+   28.82724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343554",
+  "name": "田坝镇",
+  "parentDistrictAdcode": "513435",
+  "center": [
+   102.71947,
+   29.04473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343555",
+  "name": "新市坝镇",
+  "parentDistrictAdcode": "513435",
+  "center": [
+   102.77703,
+   28.97556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343556",
+  "name": "玉田镇",
+  "parentDistrictAdcode": "513435",
+  "center": [
+   102.72036,
+   28.93649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343557",
+  "name": "乌史大桥镇",
+  "parentDistrictAdcode": "513435",
+  "center": [
+   102.90232,
+   29.21573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343558",
+  "name": "嘎日乡",
+  "parentDistrictAdcode": "513435",
+  "center": [
+   102.68852,
+   28.87408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343559",
+  "name": "前进",
+  "parentDistrictAdcode": "513435",
+  "center": [
+   102.7314,
+   29.02722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343560",
+  "name": "沙岱乡",
+  "parentDistrictAdcode": "513435",
+  "center": [
+   102.76942,
+   29.11857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343561",
+  "name": "苏雄镇",
+  "parentDistrictAdcode": "513435",
+  "center": [
+   102.86317,
+   29.1511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343562",
+  "name": "团结乡",
+  "parentDistrictAdcode": "513435",
+  "center": [
+   102.64759,
+   28.99294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343563",
+  "name": "新茶乡",
+  "parentDistrictAdcode": "513435",
+  "center": [
+   102.63883,
+   29.0587
+  ],
+  "radiusMeters": 3000
+ }
+]

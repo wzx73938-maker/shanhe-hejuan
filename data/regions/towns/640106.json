@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "64010650",
+  "name": "丰登镇",
+  "parentDistrictAdcode": "640106",
+  "center": [
+   106.2494,
+   38.55207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010651",
+  "name": "良田镇",
+  "parentDistrictAdcode": "640106",
+  "center": [
+   106.11866,
+   38.35702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010652",
+  "name": "北京中路街道",
+  "parentDistrictAdcode": "640106",
+  "center": [
+   106.23046,
+   38.47442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010653",
+  "name": "长城中路街道",
+  "parentDistrictAdcode": "640106",
+  "center": [
+   106.24177,
+   38.45332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010654",
+  "name": "黄河东路街道",
+  "parentDistrictAdcode": "640106",
+  "center": [
+   106.18909,
+   38.48191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010655",
+  "name": "满城北街街道",
+  "parentDistrictAdcode": "640106",
+  "center": [
+   106.18503,
+   38.508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010656",
+  "name": "上海西路街道",
+  "parentDistrictAdcode": "640106",
+  "center": [
+   106.23006,
+   38.49561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010657",
+  "name": "贺兰山中路街道",
+  "parentDistrictAdcode": "640106",
+  "center": [
+   106.23095,
+   38.51928
+  ],
+  "radiusMeters": 3000
+ }
+]

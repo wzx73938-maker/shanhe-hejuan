@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "43312550",
+  "name": "复兴镇",
+  "parentDistrictAdcode": "433125",
+  "center": [
+   109.56863,
+   28.63349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312551",
+  "name": "葫芦镇",
+  "parentDistrictAdcode": "433125",
+  "center": [
+   109.76873,
+   28.53497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312552",
+  "name": "水田河镇",
+  "parentDistrictAdcode": "433125",
+  "center": [
+   109.58787,
+   28.52645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312553",
+  "name": "长潭河乡",
+  "parentDistrictAdcode": "433125",
+  "center": [
+   109.64043,
+   28.57304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312554",
+  "name": "阳朝乡",
+  "parentDistrictAdcode": "433125",
+  "center": [
+   109.70422,
+   28.66291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312555",
+  "name": "普戎镇",
+  "parentDistrictAdcode": "433125",
+  "center": [
+   109.62106,
+   28.85541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312556",
+  "name": "大妥",
+  "parentDistrictAdcode": "433125",
+  "center": [
+   109.51729,
+   28.67214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312557",
+  "name": "吕洞山镇",
+  "parentDistrictAdcode": "433125",
+  "center": [
+   109.6681,
+   28.41695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312558",
+  "name": "毛沟镇",
+  "parentDistrictAdcode": "433125",
+  "center": [
+   109.38559,
+   28.59642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312559",
+  "name": "野竹坪",
+  "parentDistrictAdcode": "433125",
+  "center": [
+   109.29824,
+   28.67216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312560",
+  "name": "碗米坡镇",
+  "parentDistrictAdcode": "433125",
+  "center": [
+   109.49527,
+   28.77555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312561",
+  "name": "比耳镇",
+  "parentDistrictAdcode": "433125",
+  "center": [
+   109.38525,
+   28.80185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312562",
+  "name": "清水坪镇",
+  "parentDistrictAdcode": "433125",
+  "center": [
+   109.28944,
+   28.77211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312563",
+  "name": "迁陵镇",
+  "parentDistrictAdcode": "433125",
+  "center": [
+   109.64814,
+   28.70798
+  ],
+  "radiusMeters": 3000
+ }
+]

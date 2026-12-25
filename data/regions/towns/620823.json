@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "62082350",
+  "name": "新窑镇",
+  "parentDistrictAdcode": "620823",
+  "center": [
+   106.91597,
+   35.15599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082351",
+  "name": "黄花乡",
+  "parentDistrictAdcode": "620823",
+  "center": [
+   107.00985,
+   35.21916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082352",
+  "name": "柏树镇",
+  "parentDistrictAdcode": "620823",
+  "center": [
+   107.1727,
+   35.34421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082353",
+  "name": "黄寨镇",
+  "parentDistrictAdcode": "620823",
+  "center": [
+   106.9565,
+   35.36762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082354",
+  "name": "锦屏镇",
+  "parentDistrictAdcode": "620823",
+  "center": [
+   107.02787,
+   35.3014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082355",
+  "name": "木林乡",
+  "parentDistrictAdcode": "620823",
+  "center": [
+   107.14446,
+   35.24718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082356",
+  "name": "五举农场",
+  "parentDistrictAdcode": "620823",
+  "center": [
+   107.03455,
+   35.06267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082357",
+  "name": "锦屏街道",
+  "parentDistrictAdcode": "620823",
+  "center": [
+   107.03241,
+   35.30044
+  ],
+  "radiusMeters": 3000
+ }
+]

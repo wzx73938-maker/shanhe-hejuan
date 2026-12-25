@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "41050550",
+  "name": "北蒙街道",
+  "parentDistrictAdcode": "410505",
+  "center": [
+   114.31154,
+   36.15292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050551",
+  "name": "电厂路街道",
+  "parentDistrictAdcode": "410505",
+  "center": [
+   114.27715,
+   36.11912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050552",
+  "name": "梅园庄街道",
+  "parentDistrictAdcode": "410505",
+  "center": [
+   114.29786,
+   36.11522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050553",
+  "name": "清风街街道",
+  "parentDistrictAdcode": "410505",
+  "center": [
+   114.33243,
+   36.09548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050554",
+  "name": "纱厂路街道",
+  "parentDistrictAdcode": "410505",
+  "center": [
+   114.33318,
+   36.12336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050555",
+  "name": "铁西路街道",
+  "parentDistrictAdcode": "410505",
+  "center": [
+   114.33172,
+   36.10797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050556",
+  "name": "相台街道",
+  "parentDistrictAdcode": "410505",
+  "center": [
+   114.27345,
+   36.12218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050557",
+  "name": "西郊乡",
+  "parentDistrictAdcode": "410505",
+  "center": [
+   114.3106,
+   36.11927
+  ],
+  "radiusMeters": 3000
+ }
+]

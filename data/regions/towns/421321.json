@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "42132150",
+  "name": "安居镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.20646,
+   31.74301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132151",
+  "name": "均川镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.22779,
+   31.65075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132152",
+  "name": "新街镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.22037,
+   31.81717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132153",
+  "name": "厉山镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.30061,
+   31.85498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132154",
+  "name": "澴潭镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.07235,
+   31.81018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132155",
+  "name": "三里岗镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.08091,
+   31.49377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132156",
+  "name": "柳林镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.23787,
+   31.53236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132157",
+  "name": "洪山镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   112.9154,
+   31.6691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132158",
+  "name": "殷店镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.50985,
+   32.06937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132159",
+  "name": "长岗镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   112.97781,
+   31.54925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132160",
+  "name": "尚市镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.24356,
+   31.93928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132161",
+  "name": "淮河镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.596,
+   32.3458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132162",
+  "name": "草店镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.67373,
+   32.18913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132163",
+  "name": "万福镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.05601,
+   32.00317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132164",
+  "name": "唐县镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.12541,
+   31.97827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132165",
+  "name": "万和镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.28461,
+   32.22871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132166",
+  "name": "小林镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.72795,
+   32.31246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132167",
+  "name": "吴山镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.07759,
+   32.13528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42132168",
+  "name": "高城镇",
+  "parentDistrictAdcode": "421321",
+  "center": [
+   113.44937,
+   31.94513
+  ],
+  "radiusMeters": 3000
+ }
+]

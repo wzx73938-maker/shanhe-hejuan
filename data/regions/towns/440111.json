@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "44011150",
+  "name": "江高镇",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.2347,
+   23.29068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011151",
+  "name": "太和镇",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.35578,
+   23.29235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011152",
+  "name": "松洲街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.22615,
+   23.16948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011153",
+  "name": "金沙街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.20483,
+   23.15472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011154",
+  "name": "石井街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.22669,
+   23.21039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011155",
+  "name": "均禾街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.28156,
+   23.25607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011156",
+  "name": "人和镇",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.29839,
+   23.33457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011157",
+  "name": "同和街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.32492,
+   23.19723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011158",
+  "name": "京溪街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.33843,
+   23.18878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011159",
+  "name": "新市街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.25649,
+   23.19923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011160",
+  "name": "三元里街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.26374,
+   23.16085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011161",
+  "name": "棠景街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.2521,
+   23.17989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011162",
+  "name": "同德街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.23795,
+   23.17035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011163",
+  "name": "永平街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.3142,
+   23.24958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011164",
+  "name": "景泰街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.27225,
+   23.16767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011165",
+  "name": "黄石街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.27255,
+   23.20709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011166",
+  "name": "钟落潭镇",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.40457,
+   23.38532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011167",
+  "name": "嘉禾街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.28818,
+   23.25033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011168",
+  "name": "龙归街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.31991,
+   23.27747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011169",
+  "name": "大源街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.36241,
+   23.29241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011170",
+  "name": "云城街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.26487,
+   23.19871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011171",
+  "name": "鹤龙街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.27085,
+   23.21471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011172",
+  "name": "石门街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.21657,
+   23.2298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011173",
+  "name": "白云湖街道",
+  "parentDistrictAdcode": "440111",
+  "center": [
+   113.25076,
+   23.23594
+  ],
+  "radiusMeters": 3000
+ }
+]

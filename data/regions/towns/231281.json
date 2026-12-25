@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "23128150",
+  "name": "安达镇",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.342,
+   46.41157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128151",
+  "name": "老虎岗镇",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.58649,
+   46.74634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128152",
+  "name": "中本镇",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.47136,
+   46.58269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128153",
+  "name": "任民镇",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.54968,
+   46.63842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128154",
+  "name": "升平镇",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.27779,
+   46.21634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128155",
+  "name": "古大湖镇",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.44645,
+   46.40958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128156",
+  "name": "安虹街道",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.33424,
+   46.40502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128157",
+  "name": "昌德镇",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.01872,
+   46.14277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128158",
+  "name": "火石山镇",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.67964,
+   46.50163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128159",
+  "name": "吉兴岗镇",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.79171,
+   46.63013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128160",
+  "name": "太平庄镇",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.40017,
+   46.8427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128161",
+  "name": "铁西街道",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.32181,
+   46.39869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128162",
+  "name": "万宝山镇",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.20967,
+   46.39252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128163",
+  "name": "卧里屯镇",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.29729,
+   46.46978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128164",
+  "name": "先源乡",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.45005,
+   46.48886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128165",
+  "name": "新兴街道",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.33351,
+   46.41511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23128166",
+  "name": "羊草镇",
+  "parentDistrictAdcode": "231281",
+  "center": [
+   125.42107,
+   46.33389
+  ],
+  "radiusMeters": 3000
+ }
+]

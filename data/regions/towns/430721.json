@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "43072150",
+  "name": "安丰乡",
+  "parentDistrictAdcode": "430721",
+  "center": [
+   112.07645,
+   29.41681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072151",
+  "name": "官垱镇",
+  "parentDistrictAdcode": "430721",
+  "center": [
+   112.23896,
+   29.59142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072152",
+  "name": "黄山头镇",
+  "parentDistrictAdcode": "430721",
+  "center": [
+   112.16953,
+   29.65583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072153",
+  "name": "大湖口镇",
+  "parentDistrictAdcode": "430721",
+  "center": [
+   112.08688,
+   29.64547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072154",
+  "name": "安全乡",
+  "parentDistrictAdcode": "430721",
+  "center": [
+   112.19572,
+   29.54332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072155",
+  "name": "安障乡",
+  "parentDistrictAdcode": "430721",
+  "center": [
+   112.18835,
+   29.46763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072156",
+  "name": "大鲸港镇",
+  "parentDistrictAdcode": "430721",
+  "center": [
+   112.14878,
+   29.41697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072157",
+  "name": "深柳镇",
+  "parentDistrictAdcode": "430721",
+  "center": [
+   112.20156,
+   29.40447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072158",
+  "name": "安康乡",
+  "parentDistrictAdcode": "430721",
+  "center": [
+   112.13184,
+   29.36214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072159",
+  "name": "陈家嘴镇",
+  "parentDistrictAdcode": "430721",
+  "center": [
+   112.14081,
+   29.22173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072160",
+  "name": "下渔口镇",
+  "parentDistrictAdcode": "430721",
+  "center": [
+   112.1586,
+   29.27457
+  ],
+  "radiusMeters": 3000
+ }
+]

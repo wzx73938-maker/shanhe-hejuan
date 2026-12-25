@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "34011150",
+  "name": "滨湖新区",
+  "parentDistrictAdcode": "340111",
+  "center": [
+   117.28253,
+   31.74801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34011151",
+  "name": "义城街道",
+  "parentDistrictAdcode": "340111",
+  "center": [
+   117.34293,
+   31.7303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34011152",
+  "name": "大圩镇",
+  "parentDistrictAdcode": "340111",
+  "center": [
+   117.37589,
+   31.77346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34011153",
+  "name": "淝河镇",
+  "parentDistrictAdcode": "340111",
+  "center": [
+   117.3171,
+   31.80523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34011154",
+  "name": "常青街道",
+  "parentDistrictAdcode": "340111",
+  "center": [
+   117.26116,
+   31.80497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34011155",
+  "name": "芜湖路街道",
+  "parentDistrictAdcode": "340111",
+  "center": [
+   117.27661,
+   31.83976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34011156",
+  "name": "包公街道",
+  "parentDistrictAdcode": "340111",
+  "center": [
+   117.2912,
+   31.83882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34011157",
+  "name": "望湖街道",
+  "parentDistrictAdcode": "340111",
+  "center": [
+   117.29735,
+   31.809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34011158",
+  "name": "烟墩街道",
+  "parentDistrictAdcode": "340111",
+  "center": [
+   117.28024,
+   31.72829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34011159",
+  "name": "驷佩塘街道",
+  "parentDistrictAdcode": "340111",
+  "center": [
+   117.29524,
+   31.73755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34011160",
+  "name": "骆岗街道",
+  "parentDistrictAdcode": "340111",
+  "center": [
+   117.32783,
+   31.77925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34011161",
+  "name": "方兴街道",
+  "parentDistrictAdcode": "340111",
+  "center": [
+   117.31048,
+   31.74221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34011162",
+  "name": "临湖社区",
+  "parentDistrictAdcode": "340111",
+  "center": [
+   117.24205,
+   31.71206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34011163",
+  "name": "万年埠街道",
+  "parentDistrictAdcode": "340111",
+  "center": [
+   117.30148,
+   31.70551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34011164",
+  "name": "同安街道",
+  "parentDistrictAdcode": "340111",
+  "center": [
+   117.29996,
+   31.81963
+  ],
+  "radiusMeters": 3000
+ }
+]

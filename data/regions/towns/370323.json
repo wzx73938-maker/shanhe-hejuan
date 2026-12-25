@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37032350",
+  "name": "张家坡镇",
+  "parentDistrictAdcode": "370323",
+  "center": [
+   118.43359,
+   36.0746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032351",
+  "name": "南麻街道",
+  "parentDistrictAdcode": "370323",
+  "center": [
+   118.13381,
+   36.18536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032352",
+  "name": "历山街道",
+  "parentDistrictAdcode": "370323",
+  "center": [
+   118.16025,
+   36.18507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032353",
+  "name": "南鲁山镇",
+  "parentDistrictAdcode": "370323",
+  "center": [
+   118.08484,
+   36.25041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032354",
+  "name": "石桥镇",
+  "parentDistrictAdcode": "370323",
+  "center": [
+   118.33969,
+   36.14609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032355",
+  "name": "燕崖镇",
+  "parentDistrictAdcode": "370323",
+  "center": [
+   118.2059,
+   36.11767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032356",
+  "name": "中庄镇",
+  "parentDistrictAdcode": "370323",
+  "center": [
+   118.29727,
+   36.0707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032357",
+  "name": "大张庄镇",
+  "parentDistrictAdcode": "370323",
+  "center": [
+   118.01827,
+   36.02117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032358",
+  "name": "西里镇",
+  "parentDistrictAdcode": "370323",
+  "center": [
+   118.33135,
+   36.03487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032359",
+  "name": "东里镇",
+  "parentDistrictAdcode": "370323",
+  "center": [
+   118.36219,
+   36.01758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032360",
+  "name": "悦庄镇",
+  "parentDistrictAdcode": "370323",
+  "center": [
+   118.25751,
+   36.20724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032361",
+  "name": "鲁村镇",
+  "parentDistrictAdcode": "370323",
+  "center": [
+   118.05001,
+   36.19711
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41102550",
+  "name": "紫云镇",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.43725,
+   33.81811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102551",
+  "name": "麦岭镇",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.65168,
+   33.77294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102552",
+  "name": "城关镇",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.48408,
+   33.84563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102553",
+  "name": "茨沟乡",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.58896,
+   33.83145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102554",
+  "name": "丁营乡",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.60894,
+   33.75313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102555",
+  "name": "范湖乡",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.68704,
+   33.84406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102556",
+  "name": "汾陈镇",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.5371,
+   33.96917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102557",
+  "name": "姜庄乡",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.71106,
+   33.73917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102558",
+  "name": "库庄镇",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.56501,
+   33.90119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102559",
+  "name": "山头店镇",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.52811,
+   33.78705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102560",
+  "name": "十里铺镇",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.43742,
+   33.88101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102561",
+  "name": "双庙乡",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.63997,
+   33.90589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102562",
+  "name": "王洛镇",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.48629,
+   33.96662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102563",
+  "name": "颍桥镇",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.59097,
+   33.96188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102564",
+  "name": "颍阳镇",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.61796,
+   33.94968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102565",
+  "name": "湛北镇",
+  "parentDistrictAdcode": "411025",
+  "center": [
+   113.45038,
+   33.77656
+  ],
+  "radiusMeters": 3000
+ }
+]

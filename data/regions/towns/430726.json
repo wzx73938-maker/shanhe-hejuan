@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "43072650",
+  "name": "楚江街道",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.37985,
+   29.58687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072651",
+  "name": "宝峰街道",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.3907,
+   29.58323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072652",
+  "name": "夹山镇",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.4417,
+   29.50774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072653",
+  "name": "白云镇",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.1837,
+   29.63179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072654",
+  "name": "磨市镇",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   110.92436,
+   29.76608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072655",
+  "name": "所街乡",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   110.90181,
+   29.87794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072656",
+  "name": "维新镇",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.06001,
+   29.74186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072657",
+  "name": "新关镇",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.31295,
+   29.61712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072658",
+  "name": "雁池乡",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   110.92443,
+   29.79587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072659",
+  "name": "皂市镇",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.24116,
+   29.65176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072660",
+  "name": "易家渡镇",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.47754,
+   29.59266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072661",
+  "name": "罗坪乡",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   110.70585,
+   29.75588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072662",
+  "name": "南北镇",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   110.54934,
+   29.86653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072663",
+  "name": "蒙泉镇",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.47971,
+   29.41232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072664",
+  "name": "二都街道",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.44137,
+   29.57502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072665",
+  "name": "永兴街道",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.43116,
+   29.59406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072666",
+  "name": "壶瓶山镇",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   110.7837,
+   29.93493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072667",
+  "name": "新铺镇",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.38406,
+   29.68225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072668",
+  "name": "三圣乡",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.25798,
+   29.80471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072669",
+  "name": "子良镇",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.21589,
+   30.0042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072670",
+  "name": "太平镇",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.0835,
+   29.97262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072671",
+  "name": "东山峰农场",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   110.69511,
+   29.92005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072672",
+  "name": "大同山林场",
+  "parentDistrictAdcode": "430726",
+  "center": [
+   111.10918,
+   29.81947
+  ],
+  "radiusMeters": 3000
+ }
+]

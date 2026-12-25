@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "42030250",
+  "name": "大川镇",
+  "parentDistrictAdcode": "420302",
+  "center": [
+   110.70772,
+   32.5421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030251",
+  "name": "茅塔乡",
+  "parentDistrictAdcode": "420302",
+  "center": [
+   110.82624,
+   32.51775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030252",
+  "name": "武当路街道",
+  "parentDistrictAdcode": "420302",
+  "center": [
+   110.81561,
+   32.59297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030253",
+  "name": "二堰街道",
+  "parentDistrictAdcode": "420302",
+  "center": [
+   110.78438,
+   32.61233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030254",
+  "name": "五堰街道",
+  "parentDistrictAdcode": "420302",
+  "center": [
+   110.79031,
+   32.64292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030255",
+  "name": "白浪街道",
+  "parentDistrictAdcode": "420302",
+  "center": [
+   110.86601,
+   32.57616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030256",
+  "name": "鸳鸯乡",
+  "parentDistrictAdcode": "420302",
+  "center": [
+   110.88556,
+   32.59271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030257",
+  "name": "小川乡",
+  "parentDistrictAdcode": "420302",
+  "center": [
+   110.72185,
+   32.46263
+  ],
+  "radiusMeters": 3000
+ }
+]

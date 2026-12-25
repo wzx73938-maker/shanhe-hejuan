@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "65232350",
+  "name": "大丰镇",
+  "parentDistrictAdcode": "652323",
+  "center": [
+   86.59329,
+   44.18027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232351",
+  "name": "二十里店镇",
+  "parentDistrictAdcode": "652323",
+  "center": [
+   86.96897,
+   44.15911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232352",
+  "name": "五工台镇",
+  "parentDistrictAdcode": "652323",
+  "center": [
+   86.79887,
+   44.19322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232353",
+  "name": "园户村镇",
+  "parentDistrictAdcode": "652323",
+  "center": [
+   86.8966,
+   44.20082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232354",
+  "name": "雀尔沟镇",
+  "parentDistrictAdcode": "652323",
+  "center": [
+   86.4796,
+   43.8641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232355",
+  "name": "县良种繁育场",
+  "parentDistrictAdcode": "652323",
+  "center": [
+   86.9206,
+   44.1845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232356",
+  "name": "呼图壁种牛场",
+  "parentDistrictAdcode": "652323",
+  "center": [
+   86.93368,
+   44.19545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232357",
+  "name": "干河子林场",
+  "parentDistrictAdcode": "652323",
+  "center": [
+   86.54196,
+   44.19327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232358",
+  "name": "石梯子哈萨克族乡",
+  "parentDistrictAdcode": "652323",
+  "center": [
+   86.81522,
+   43.9937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232359",
+  "name": "芳草湖农场",
+  "parentDistrictAdcode": "652323",
+  "center": [
+   86.68399,
+   44.53857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232360",
+  "name": "独山子乡",
+  "parentDistrictAdcode": "652323",
+  "center": [
+   86.76948,
+   44.08119
+  ],
+  "radiusMeters": 3000
+ }
+]

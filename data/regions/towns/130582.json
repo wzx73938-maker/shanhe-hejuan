@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "13058250",
+  "name": "十里亭镇",
+  "parentDistrictAdcode": "130582",
+  "center": [
+   114.35264,
+   36.95556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058251",
+  "name": "沙河城镇",
+  "parentDistrictAdcode": "130582",
+  "center": [
+   114.5081,
+   36.94166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058252",
+  "name": "綦村镇",
+  "parentDistrictAdcode": "130582",
+  "center": [
+   114.3065,
+   36.9398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058253",
+  "name": "白塔镇",
+  "parentDistrictAdcode": "130582",
+  "center": [
+   114.30268,
+   36.88123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058254",
+  "name": "新城镇",
+  "parentDistrictAdcode": "130582",
+  "center": [
+   114.35674,
+   36.87819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058255",
+  "name": "柴关乡",
+  "parentDistrictAdcode": "130582",
+  "center": [
+   114.09434,
+   36.90862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058256",
+  "name": "留村镇",
+  "parentDistrictAdcode": "130582",
+  "center": [
+   114.55773,
+   36.95674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058257",
+  "name": "赞善街道",
+  "parentDistrictAdcode": "130582",
+  "center": [
+   114.45139,
+   36.87382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058258",
+  "name": "周庄街道",
+  "parentDistrictAdcode": "130582",
+  "center": [
+   114.49718,
+   36.9013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058259",
+  "name": "桥东街道",
+  "parentDistrictAdcode": "130582",
+  "center": [
+   114.51675,
+   36.87013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058260",
+  "name": "褡裢街道",
+  "parentDistrictAdcode": "130582",
+  "center": [
+   114.51713,
+   36.85459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058261",
+  "name": "桥西街道",
+  "parentDistrictAdcode": "130582",
+  "center": [
+   114.49303,
+   36.86915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058262",
+  "name": "蝉房乡",
+  "parentDistrictAdcode": "130582",
+  "center": [
+   113.98694,
+   37.01124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058263",
+  "name": "刘石岗镇",
+  "parentDistrictAdcode": "130582",
+  "center": [
+   114.21254,
+   36.89468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058264",
+  "name": "册井镇",
+  "parentDistrictAdcode": "130582",
+  "center": [
+   114.15104,
+   36.8735
+  ],
+  "radiusMeters": 3000
+ }
+]

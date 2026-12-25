@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "21011350",
+  "name": "马刚街道",
+  "parentDistrictAdcode": "210113",
+  "center": [
+   123.64253,
+   42.02581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011351",
+  "name": "黄家街道",
+  "parentDistrictAdcode": "210113",
+  "center": [
+   123.50977,
+   42.11037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011352",
+  "name": "道义街道",
+  "parentDistrictAdcode": "210113",
+  "center": [
+   123.38987,
+   41.93847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011353",
+  "name": "兴隆台街道",
+  "parentDistrictAdcode": "210113",
+  "center": [
+   123.35949,
+   42.0649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011354",
+  "name": "尹家街道",
+  "parentDistrictAdcode": "210113",
+  "center": [
+   123.36061,
+   42.03173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011355",
+  "name": "石佛寺街道",
+  "parentDistrictAdcode": "210113",
+  "center": [
+   123.34257,
+   42.13251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011356",
+  "name": "辉山街道",
+  "parentDistrictAdcode": "210113",
+  "center": [
+   123.59373,
+   41.94441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011357",
+  "name": "虎石台街道",
+  "parentDistrictAdcode": "210113",
+  "center": [
+   123.52163,
+   41.95052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011358",
+  "name": "财落街道",
+  "parentDistrictAdcode": "210113",
+  "center": [
+   123.42145,
+   42.01464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011359",
+  "name": "沈北街道",
+  "parentDistrictAdcode": "210113",
+  "center": [
+   123.53856,
+   42.05039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011360",
+  "name": "新城子街道",
+  "parentDistrictAdcode": "210113",
+  "center": [
+   123.51999,
+   42.05411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011361",
+  "name": "正良街道",
+  "parentDistrictAdcode": "210113",
+  "center": [
+   123.42068,
+   41.92765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011362",
+  "name": "孝信街道",
+  "parentDistrictAdcode": "210113",
+  "center": [
+   123.43466,
+   41.93191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011363",
+  "name": "清水台街道",
+  "parentDistrictAdcode": "210113",
+  "center": [
+   123.61257,
+   42.02579
+  ],
+  "radiusMeters": 3000
+ }
+]

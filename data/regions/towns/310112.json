@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "31011250",
+  "name": "莘庄镇",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.37792,
+   31.11028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011251",
+  "name": "紫竹科学园区",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.4524,
+   31.02102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011252",
+  "name": "吴泾镇",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.45543,
+   31.03856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011253",
+  "name": "闵行",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.42589,
+   30.99988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011254",
+  "name": "江川路街道",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.41808,
+   31.00919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011255",
+  "name": "浦锦街道",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.49572,
+   31.09101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011256",
+  "name": "马桥镇",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.36898,
+   31.0299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011257",
+  "name": "北桥",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.41137,
+   31.04485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011258",
+  "name": "颛桥镇",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.40073,
+   31.06609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011259",
+  "name": "朱行",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.42394,
+   31.12319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011260",
+  "name": "梅陇镇",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.42675,
+   31.10218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011261",
+  "name": "杜行",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.49724,
+   31.05368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011262",
+  "name": "浦江镇",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.51646,
+   31.07615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011263",
+  "name": "华漕镇",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.29315,
+   31.20738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011264",
+  "name": "虹桥镇",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.38469,
+   31.17712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011265",
+  "name": "七宝镇",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.35089,
+   31.15833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011266",
+  "name": "新虹街道",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.30822,
+   31.2056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011267",
+  "name": "古美路街道",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.38696,
+   31.15027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011268",
+  "name": "莘庄工业区",
+  "parentDistrictAdcode": "310112",
+  "center": [
+   121.38513,
+   31.07984
+  ],
+  "radiusMeters": 3000
+ }
+]

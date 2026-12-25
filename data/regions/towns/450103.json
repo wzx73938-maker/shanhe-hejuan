@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "45010350",
+  "name": "南阳镇",
+  "parentDistrictAdcode": "450103",
+  "center": [
+   108.79628,
+   22.76719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010351",
+  "name": "伶俐镇",
+  "parentDistrictAdcode": "450103",
+  "center": [
+   108.76423,
+   22.85285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010352",
+  "name": "刘圩镇",
+  "parentDistrictAdcode": "450103",
+  "center": [
+   108.64383,
+   22.72676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010353",
+  "name": "长塘镇",
+  "parentDistrictAdcode": "450103",
+  "center": [
+   108.65381,
+   22.83092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010354",
+  "name": "新竹街道",
+  "parentDistrictAdcode": "450103",
+  "center": [
+   108.34507,
+   22.81796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010355",
+  "name": "中山街道",
+  "parentDistrictAdcode": "450103",
+  "center": [
+   108.35218,
+   22.7934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010356",
+  "name": "津头街道",
+  "parentDistrictAdcode": "450103",
+  "center": [
+   108.35914,
+   22.80503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010357",
+  "name": "仙葫经济开发区",
+  "parentDistrictAdcode": "450103",
+  "center": [
+   108.44856,
+   22.80992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010358",
+  "name": "南湖街道",
+  "parentDistrictAdcode": "450103",
+  "center": [
+   108.37295,
+   22.82469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010359",
+  "name": "建政街道",
+  "parentDistrictAdcode": "450103",
+  "center": [
+   108.35797,
+   22.83383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010360",
+  "name": "东盟商务区",
+  "parentDistrictAdcode": "450103",
+  "center": [
+   108.39873,
+   22.8077
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "21100450",
+  "name": "兰家镇",
+  "parentDistrictAdcode": "211004",
+  "center": [
+   123.17412,
+   41.2042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100451",
+  "name": "长征街道",
+  "parentDistrictAdcode": "211004",
+  "center": [
+   123.22173,
+   41.20481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100452",
+  "name": "工农街道",
+  "parentDistrictAdcode": "211004",
+  "center": [
+   123.19213,
+   41.2068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100453",
+  "name": "光华街道",
+  "parentDistrictAdcode": "211004",
+  "center": [
+   123.20386,
+   41.21304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100454",
+  "name": "曙光镇",
+  "parentDistrictAdcode": "211004",
+  "center": [
+   123.23841,
+   41.19979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100455",
+  "name": "新村街道",
+  "parentDistrictAdcode": "211004",
+  "center": [
+   123.2112,
+   41.1883
+  ],
+  "radiusMeters": 3000
+ }
+]

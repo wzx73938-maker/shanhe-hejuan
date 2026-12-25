@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "35011150",
+  "name": "宦溪镇",
+  "parentDistrictAdcode": "350111",
+  "center": [
+   119.35751,
+   26.17285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011151",
+  "name": "日溪乡",
+  "parentDistrictAdcode": "350111",
+  "center": [
+   119.27562,
+   26.34762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011152",
+  "name": "鼓山镇",
+  "parentDistrictAdcode": "350111",
+  "center": [
+   119.35287,
+   26.07253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011153",
+  "name": "王庄街道",
+  "parentDistrictAdcode": "350111",
+  "center": [
+   119.32645,
+   26.0798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011154",
+  "name": "象园街道",
+  "parentDistrictAdcode": "350111",
+  "center": [
+   119.32828,
+   26.06646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011155",
+  "name": "岳峰镇",
+  "parentDistrictAdcode": "350111",
+  "center": [
+   119.3403,
+   26.09661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011156",
+  "name": "寿山乡",
+  "parentDistrictAdcode": "350111",
+  "center": [
+   119.2788,
+   26.18644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011157",
+  "name": "新店镇",
+  "parentDistrictAdcode": "350111",
+  "center": [
+   119.31129,
+   26.12766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011158",
+  "name": "茶园街道",
+  "parentDistrictAdcode": "350111",
+  "center": [
+   119.31991,
+   26.11107
+  ],
+  "radiusMeters": 3000
+ }
+]

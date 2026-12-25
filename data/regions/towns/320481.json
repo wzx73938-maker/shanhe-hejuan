@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "32048150",
+  "name": "南渡镇",
+  "parentDistrictAdcode": "320481",
+  "center": [
+   119.33437,
+   31.43915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32048151",
+  "name": "上兴镇",
+  "parentDistrictAdcode": "320481",
+  "center": [
+   119.25535,
+   31.52576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32048152",
+  "name": "竹箦镇",
+  "parentDistrictAdcode": "320481",
+  "center": [
+   119.33166,
+   31.55811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32048153",
+  "name": "上黄镇",
+  "parentDistrictAdcode": "320481",
+  "center": [
+   119.57022,
+   31.54454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32048154",
+  "name": "埭头镇",
+  "parentDistrictAdcode": "320481",
+  "center": [
+   119.52362,
+   31.49359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32048155",
+  "name": "别桥镇",
+  "parentDistrictAdcode": "320481",
+  "center": [
+   119.46844,
+   31.55602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32048156",
+  "name": "溧城街道",
+  "parentDistrictAdcode": "320481",
+  "center": [
+   119.49499,
+   31.42939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32048157",
+  "name": "戴埠镇",
+  "parentDistrictAdcode": "320481",
+  "center": [
+   119.50497,
+   31.30788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32048158",
+  "name": "天目湖镇",
+  "parentDistrictAdcode": "320481",
+  "center": [
+   119.44692,
+   31.32364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32048159",
+  "name": "社渚镇",
+  "parentDistrictAdcode": "320481",
+  "center": [
+   119.27803,
+   31.31536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32048160",
+  "name": "后周",
+  "parentDistrictAdcode": "320481",
+  "center": [
+   119.38411,
+   31.5671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32048161",
+  "name": "昆仑街道",
+  "parentDistrictAdcode": "320481",
+  "center": [
+   119.45939,
+   31.44403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32048162",
+  "name": "天目新城",
+  "parentDistrictAdcode": "320481",
+  "center": [
+   119.46815,
+   31.375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32048163",
+  "name": "古县街道",
+  "parentDistrictAdcode": "320481",
+  "center": [
+   119.45365,
+   31.35989
+  ],
+  "radiusMeters": 3000
+ }
+]

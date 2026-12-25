@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37081250",
+  "name": "漕河镇",
+  "parentDistrictAdcode": "370812",
+  "center": [
+   116.78617,
+   35.66533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081251",
+  "name": "颜店镇",
+  "parentDistrictAdcode": "370812",
+  "center": [
+   116.6568,
+   35.56274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081252",
+  "name": "新驿镇",
+  "parentDistrictAdcode": "370812",
+  "center": [
+   116.67814,
+   35.64687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081253",
+  "name": "兴隆庄街道",
+  "parentDistrictAdcode": "370812",
+  "center": [
+   116.84564,
+   35.51897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081254",
+  "name": "小孟镇",
+  "parentDistrictAdcode": "370812",
+  "center": [
+   116.68312,
+   35.69677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081255",
+  "name": "大安镇",
+  "parentDistrictAdcode": "370812",
+  "center": [
+   116.77419,
+   35.61604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081256",
+  "name": "新兖镇",
+  "parentDistrictAdcode": "370812",
+  "center": [
+   116.81039,
+   35.52383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081257",
+  "name": "龙桥街道",
+  "parentDistrictAdcode": "370812",
+  "center": [
+   116.77913,
+   35.54851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081258",
+  "name": "鼓楼街道",
+  "parentDistrictAdcode": "370812",
+  "center": [
+   116.82945,
+   35.5519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081259",
+  "name": "酒仙桥街道",
+  "parentDistrictAdcode": "370812",
+  "center": [
+   116.84769,
+   35.56039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081260",
+  "name": "王因街道",
+  "parentDistrictAdcode": "370812",
+  "center": [
+   116.7748,
+   35.46059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081261",
+  "name": "黄屯街道",
+  "parentDistrictAdcode": "370812",
+  "center": [
+   116.71955,
+   35.45756
+  ],
+  "radiusMeters": 3000
+ }
+]

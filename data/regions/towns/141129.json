@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "14112950",
+  "name": "金罗镇",
+  "parentDistrictAdcode": "141129",
+  "center": [
+   111.12589,
+   37.43563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112951",
+  "name": "枝柯镇",
+  "parentDistrictAdcode": "141129",
+  "center": [
+   111.30159,
+   37.29429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112952",
+  "name": "武家庄镇",
+  "parentDistrictAdcode": "141129",
+  "center": [
+   111.00495,
+   37.2477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112953",
+  "name": "暖泉镇",
+  "parentDistrictAdcode": "141129",
+  "center": [
+   110.99039,
+   37.11429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112954",
+  "name": "下枣林乡",
+  "parentDistrictAdcode": "141129",
+  "center": [
+   111.09307,
+   37.34513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112955",
+  "name": "宁乡镇",
+  "parentDistrictAdcode": "141129",
+  "center": [
+   111.18588,
+   37.35287
+  ],
+  "radiusMeters": 3000
+ }
+]

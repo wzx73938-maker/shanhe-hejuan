@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "44020350",
+  "name": "重阳镇",
+  "parentDistrictAdcode": "440203",
+  "center": [
+   113.46606,
+   24.87953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020351",
+  "name": "江湾镇",
+  "parentDistrictAdcode": "440203",
+  "center": [
+   113.23118,
+   24.62323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020352",
+  "name": "龙归镇",
+  "parentDistrictAdcode": "440203",
+  "center": [
+   113.4601,
+   24.72956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020353",
+  "name": "新华街道",
+  "parentDistrictAdcode": "440203",
+  "center": [
+   113.57986,
+   24.79688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020354",
+  "name": "惠民街道",
+  "parentDistrictAdcode": "440203",
+  "center": [
+   113.59026,
+   24.80979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020355",
+  "name": "西河镇",
+  "parentDistrictAdcode": "440203",
+  "center": [
+   113.56166,
+   24.79844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020356",
+  "name": "西联镇",
+  "parentDistrictAdcode": "440203",
+  "center": [
+   113.53185,
+   24.75641
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "61063250",
+  "name": "店头镇",
+  "parentDistrictAdcode": "610632",
+  "center": [
+   109.08696,
+   35.6381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063251",
+  "name": "阿党镇",
+  "parentDistrictAdcode": "610632",
+  "center": [
+   109.29186,
+   35.68738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063252",
+  "name": "隆坊镇",
+  "parentDistrictAdcode": "610632",
+  "center": [
+   109.18461,
+   35.69291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063253",
+  "name": "桥山街道",
+  "parentDistrictAdcode": "610632",
+  "center": [
+   109.25378,
+   35.58746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063254",
+  "name": "田庄镇",
+  "parentDistrictAdcode": "610632",
+  "center": [
+   109.38209,
+   35.54149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063255",
+  "name": "双龙镇",
+  "parentDistrictAdcode": "610632",
+  "center": [
+   108.95981,
+   35.67043
+  ],
+  "radiusMeters": 3000
+ }
+]

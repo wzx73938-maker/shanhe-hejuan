@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "52272850",
+  "name": "沫阳镇",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.8598,
+   25.49905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272851",
+  "name": "沟亭乡",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.66357,
+   25.33958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272852",
+  "name": "红水河镇",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.62524,
+   25.16144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272853",
+  "name": "罗悃镇",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.60905,
+   25.32002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272854",
+  "name": "罗暮乡",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.52791,
+   25.19548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272855",
+  "name": "罗苏乡",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.52642,
+   25.28271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272856",
+  "name": "罗妥乡",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.68621,
+   25.2231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272857",
+  "name": "纳坪乡",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.45674,
+   25.37082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272858",
+  "name": "木引镇",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.44074,
+   25.49019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272859",
+  "name": "茂井镇",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.898,
+   25.38155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272860",
+  "name": "云干乡",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.76277,
+   25.49006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272861",
+  "name": "龙坪镇",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.7405,
+   25.42263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272862",
+  "name": "边阳镇",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.63352,
+   25.62335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272863",
+  "name": "逢亭镇",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.56148,
+   25.41423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272864",
+  "name": "凤亭乡",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.7892,
+   25.22777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272865",
+  "name": "斛兴街道",
+  "parentDistrictAdcode": "522728",
+  "center": [
+   106.7559,
+   25.43103
+  ],
+  "radiusMeters": 3000
+ }
+]

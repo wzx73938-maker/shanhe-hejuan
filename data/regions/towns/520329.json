@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "52032950",
+  "name": "白泥镇",
+  "parentDistrictAdcode": "520329",
+  "center": [
+   107.90297,
+   27.21287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032951",
+  "name": "龙溪镇",
+  "parentDistrictAdcode": "520329",
+  "center": [
+   107.73956,
+   27.30264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032952",
+  "name": "大乌江镇",
+  "parentDistrictAdcode": "520329",
+  "center": [
+   107.70504,
+   27.39555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032953",
+  "name": "小腮镇",
+  "parentDistrictAdcode": "520329",
+  "center": [
+   107.78627,
+   27.25681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032954",
+  "name": "敖溪镇",
+  "parentDistrictAdcode": "520329",
+  "center": [
+   107.62241,
+   27.52182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032955",
+  "name": "构皮滩镇",
+  "parentDistrictAdcode": "520329",
+  "center": [
+   107.57452,
+   27.32421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032956",
+  "name": "花山乡",
+  "parentDistrictAdcode": "520329",
+  "center": [
+   107.51111,
+   27.34293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032957",
+  "name": "松烟镇",
+  "parentDistrictAdcode": "520329",
+  "center": [
+   107.62356,
+   27.60582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032958",
+  "name": "关兴镇",
+  "parentDistrictAdcode": "520329",
+  "center": [
+   107.73185,
+   27.57151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032959",
+  "name": "龙家镇",
+  "parentDistrictAdcode": "520329",
+  "center": [
+   107.57613,
+   27.51669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032960",
+  "name": "子营街道",
+  "parentDistrictAdcode": "520329",
+  "center": [
+   107.89612,
+   27.2162
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "31011050",
+  "name": "五角场街道",
+  "parentDistrictAdcode": "310110",
+  "center": [
+   121.51971,
+   31.30505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011051",
+  "name": "平凉路街道",
+  "parentDistrictAdcode": "310110",
+  "center": [
+   121.5193,
+   31.26132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011052",
+  "name": "江浦路街道",
+  "parentDistrictAdcode": "310110",
+  "center": [
+   121.51746,
+   31.26651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011053",
+  "name": "四平路街道",
+  "parentDistrictAdcode": "310110",
+  "center": [
+   121.51178,
+   31.2767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011054",
+  "name": "控江路街道",
+  "parentDistrictAdcode": "310110",
+  "center": [
+   121.52778,
+   31.28431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011055",
+  "name": "延吉新村街道",
+  "parentDistrictAdcode": "310110",
+  "center": [
+   121.53322,
+   31.28434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011056",
+  "name": "大桥街道",
+  "parentDistrictAdcode": "310110",
+  "center": [
+   121.52984,
+   31.26802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011057",
+  "name": "定海路街道",
+  "parentDistrictAdcode": "310110",
+  "center": [
+   121.54916,
+   31.27892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011058",
+  "name": "长白新村街道",
+  "parentDistrictAdcode": "310110",
+  "center": [
+   121.54314,
+   31.2927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011059",
+  "name": "长海路街道",
+  "parentDistrictAdcode": "310110",
+  "center": [
+   121.52064,
+   31.30836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011060",
+  "name": "新江湾城街道",
+  "parentDistrictAdcode": "310110",
+  "center": [
+   121.52206,
+   31.32913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011061",
+  "name": "殷行街道",
+  "parentDistrictAdcode": "310110",
+  "center": [
+   121.53807,
+   31.32398
+  ],
+  "radiusMeters": 3000
+ }
+]

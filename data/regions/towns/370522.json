@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "37052250",
+  "name": "盐窝镇",
+  "parentDistrictAdcode": "370522",
+  "center": [
+   118.38005,
+   37.64828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052251",
+  "name": "陈庄镇",
+  "parentDistrictAdcode": "370522",
+  "center": [
+   118.47727,
+   37.68382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052252",
+  "name": "北宋镇",
+  "parentDistrictAdcode": "370522",
+  "center": [
+   118.16017,
+   37.43839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052253",
+  "name": "刁口乡",
+  "parentDistrictAdcode": "370522",
+  "center": [
+   118.62355,
+   38.02826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052254",
+  "name": "明集乡",
+  "parentDistrictAdcode": "370522",
+  "center": [
+   118.23375,
+   37.59599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052255",
+  "name": "汀罗镇",
+  "parentDistrictAdcode": "370522",
+  "center": [
+   118.53456,
+   37.77645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052256",
+  "name": "凤凰城街道",
+  "parentDistrictAdcode": "370522",
+  "center": [
+   118.21764,
+   37.49267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052257",
+  "name": "利津街道",
+  "parentDistrictAdcode": "370522",
+  "center": [
+   118.26093,
+   37.50804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052258",
+  "name": "利津中小企业创业园",
+  "parentDistrictAdcode": "370522",
+  "center": [
+   118.22649,
+   37.65515
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "35088150",
+  "name": "官田乡",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.48514,
+   25.04728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35088151",
+  "name": "新桥镇",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.51559,
+   25.59555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35088152",
+  "name": "灵地乡",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.59016,
+   25.60539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35088153",
+  "name": "吾祠乡",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.64775,
+   25.59181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35088154",
+  "name": "赤水镇",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.29117,
+   25.60963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35088155",
+  "name": "双洋镇",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.36517,
+   25.60478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35088156",
+  "name": "象湖镇",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.63359,
+   25.41767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35088157",
+  "name": "溪南镇",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.58198,
+   25.39867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35088158",
+  "name": "南洋镇",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.35706,
+   25.40802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35088159",
+  "name": "桂林街道",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.4196,
+   25.28663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35088160",
+  "name": "和平镇",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.42729,
+   25.33902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35088161",
+  "name": "芦芝镇",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.46073,
+   25.27622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35088162",
+  "name": "菁城街道",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.41297,
+   25.29433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35088163",
+  "name": "西园镇",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.36654,
+   25.32701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35088164",
+  "name": "拱桥镇",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.3261,
+   25.24142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35088165",
+  "name": "永福镇",
+  "parentDistrictAdcode": "350881",
+  "center": [
+   117.30795,
+   25.06258
+  ],
+  "radiusMeters": 3000
+ }
+]

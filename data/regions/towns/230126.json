@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "23012650",
+  "name": "西集镇",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.18017,
+   46.15034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012651",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.11277,
+   46.44049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012652",
+  "name": "万发镇",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.12777,
+   46.53704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012653",
+  "name": "巴彦港镇",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.54544,
+   46.04702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012654",
+  "name": "德祥乡",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.18766,
+   46.49384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012655",
+  "name": "丰乐乡",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.1427,
+   46.24463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012656",
+  "name": "富江乡",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.46276,
+   46.03485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012657",
+  "name": "黑山镇",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.4771,
+   46.44493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012658",
+  "name": "红光乡",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   126.97328,
+   46.42576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012659",
+  "name": "华山乡",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.37281,
+   46.22944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012660",
+  "name": "龙庙镇",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.23056,
+   46.35467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012661",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.46378,
+   46.2089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012662",
+  "name": "山后乡",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.40813,
+   46.59205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012663",
+  "name": "松花江乡",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.33969,
+   46.04583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012664",
+  "name": "天增镇",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.33677,
+   46.57048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012665",
+  "name": "洼兴镇",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.48541,
+   46.35934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012666",
+  "name": "镇东乡",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.50962,
+   46.29156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012667",
+  "name": "双山乡",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.42043,
+   46.37974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012668",
+  "name": "兴隆林业局",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.13278,
+   46.44207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012669",
+  "name": "巴彦镇",
+  "parentDistrictAdcode": "230126",
+  "center": [
+   127.40759,
+   46.08342
+  ],
+  "radiusMeters": 3000
+ }
+]

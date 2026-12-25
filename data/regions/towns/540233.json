@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "54023350",
+  "name": "下亚东乡 གྲོ་མོ་སྨད་ཆུས",
+  "parentDistrictAdcode": "540233",
+  "center": [
+   88.92941,
+   27.42563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023351",
+  "name": "下司马镇 ཤར་གསིང་མ།",
+  "parentDistrictAdcode": "540233",
+  "center": [
+   88.90768,
+   27.48427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023352",
+  "name": "康布乡 ཁམ་བུ་",
+  "parentDistrictAdcode": "540233",
+  "center": [
+   88.96664,
+   27.68841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023353",
+  "name": "吉汝乡 དགྱེས་རུ",
+  "parentDistrictAdcode": "540233",
+  "center": [
+   89.05047,
+   28.17454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023354",
+  "name": "帕里镇 ཕག་ར",
+  "parentDistrictAdcode": "540233",
+  "center": [
+   89.15511,
+   27.71826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023355",
+  "name": "上亚东乡 གྲོ་མོ་སྨད།",
+  "parentDistrictAdcode": "540233",
+  "center": [
+   88.97256,
+   27.51504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023356",
+  "name": "堆纳乡 དུད་སྣ",
+  "parentDistrictAdcode": "540233",
+  "center": [
+   89.23497,
+   27.97563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023357",
+  "name": "洞曲乡",
+  "parentDistrictAdcode": "540233",
+  "center": [
+   89.00981,
+   27.30323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023358",
+  "name": "巴夏乡",
+  "parentDistrictAdcode": "540233",
+  "center": [
+   89.00871,
+   27.31873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023359",
+  "name": "邦嘎乡",
+  "parentDistrictAdcode": "540233",
+  "center": [
+   89.01277,
+   27.49376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023360",
+  "name": "查玛乡",
+  "parentDistrictAdcode": "540233",
+  "center": [
+   89.03215,
+   27.52863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023361",
+  "name": "基伍乡",
+  "parentDistrictAdcode": "540233",
+  "center": [
+   89.08371,
+   27.56733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023362",
+  "name": "曲塘乡",
+  "parentDistrictAdcode": "540233",
+  "center": [
+   89.10596,
+   27.60154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023363",
+  "name": "朗波多乡",
+  "parentDistrictAdcode": "540233",
+  "center": [
+   88.95819,
+   27.40482
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "21110350",
+  "name": "欢喜岭街道",
+  "parentDistrictAdcode": "211103",
+  "center": [
+   121.68823,
+   41.0491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110351",
+  "name": "平安街道",
+  "parentDistrictAdcode": "211103",
+  "center": [
+   121.65559,
+   41.05761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110352",
+  "name": "新生街道",
+  "parentDistrictAdcode": "211103",
+  "center": [
+   121.93451,
+   41.15852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110353",
+  "name": "曙光街道",
+  "parentDistrictAdcode": "211103",
+  "center": [
+   121.89888,
+   41.2079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110354",
+  "name": "渤海街道",
+  "parentDistrictAdcode": "211103",
+  "center": [
+   122.10309,
+   41.14081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110355",
+  "name": "创新街道",
+  "parentDistrictAdcode": "211103",
+  "center": [
+   122.06911,
+   41.1168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110356",
+  "name": "兴海街道",
+  "parentDistrictAdcode": "211103",
+  "center": [
+   122.07364,
+   41.15673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110357",
+  "name": "兴隆街道",
+  "parentDistrictAdcode": "211103",
+  "center": [
+   122.0661,
+   41.13661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110358",
+  "name": "新工街道",
+  "parentDistrictAdcode": "211103",
+  "center": [
+   122.10064,
+   41.16071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110359",
+  "name": "兴盛街道",
+  "parentDistrictAdcode": "211103",
+  "center": [
+   122.10851,
+   41.11682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110360",
+  "name": "振兴街道",
+  "parentDistrictAdcode": "211103",
+  "center": [
+   122.08975,
+   41.12077
+  ],
+  "radiusMeters": 3000
+ }
+]

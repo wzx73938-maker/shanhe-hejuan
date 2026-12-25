@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "23050550",
+  "name": "太保镇",
+  "parentDistrictAdcode": "230505",
+  "center": [
+   131.24325,
+   46.73346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050551",
+  "name": "集贤街道",
+  "parentDistrictAdcode": "230505",
+  "center": [
+   131.26064,
+   46.76736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050552",
+  "name": "振兴东路街道",
+  "parentDistrictAdcode": "230505",
+  "center": [
+   131.34924,
+   46.5981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050553",
+  "name": "振兴中路街道",
+  "parentDistrictAdcode": "230505",
+  "center": [
+   131.3269,
+   46.59315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050554",
+  "name": "新立煤矿",
+  "parentDistrictAdcode": "230505",
+  "center": [
+   131.26905,
+   46.76801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050555",
+  "name": "双鸭山市经济技术开发区",
+  "parentDistrictAdcode": "230505",
+  "center": [
+   131.21595,
+   46.73217
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "63272450",
+  "name": "扎河乡",
+  "parentDistrictAdcode": "632724",
+  "center": [
+   94.91729,
+   34.26357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272451",
+  "name": "多玛乡 སྟོད་མ།",
+  "parentDistrictAdcode": "632724",
+  "center": [
+   93.17512,
+   33.71243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272452",
+  "name": "治渠乡",
+  "parentDistrictAdcode": "632724",
+  "center": [
+   95.50058,
+   34.30399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272453",
+  "name": "多彩乡",
+  "parentDistrictAdcode": "632724",
+  "center": [
+   95.42198,
+   33.80783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272454",
+  "name": "立新乡",
+  "parentDistrictAdcode": "632724",
+  "center": [
+   96.06378,
+   33.60051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272455",
+  "name": "索加乡",
+  "parentDistrictAdcode": "632724",
+  "center": [
+   93.67279,
+   33.8897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272456",
+  "name": "加吉博洛格镇",
+  "parentDistrictAdcode": "632724",
+  "center": [
+   95.62055,
+   33.8568
+  ],
+  "radiusMeters": 3000
+ }
+]

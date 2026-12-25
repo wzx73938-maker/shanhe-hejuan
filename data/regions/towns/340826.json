@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "34082650",
+  "name": "华亭镇",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.11051,
+   30.23169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082651",
+  "name": "复兴镇",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.4202,
+   29.90263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082652",
+  "name": "河塌乡",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.24105,
+   30.26959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082653",
+  "name": "孚玉镇",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.11571,
+   30.16615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082654",
+  "name": "程岭乡",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.30755,
+   30.19293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082655",
+  "name": "许岭镇",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.33368,
+   30.13359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082656",
+  "name": "下仓镇",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.4124,
+   30.03256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082657",
+  "name": "千岭乡",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.22347,
+   30.09171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082658",
+  "name": "隘口乡",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.05509,
+   30.30626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082659",
+  "name": "北浴乡",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   115.95327,
+   30.37847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082660",
+  "name": "洲头镇",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.32876,
+   29.86554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082661",
+  "name": "汇口镇",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.25001,
+   29.81578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082662",
+  "name": "佐坝镇",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.11328,
+   30.06176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082663",
+  "name": "长铺镇",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.22706,
+   30.2049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082664",
+  "name": "九姑乡",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.23837,
+   30.11003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082665",
+  "name": "高岭乡",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.30909,
+   30.24584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082666",
+  "name": "二郎镇",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.05928,
+   30.27613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082667",
+  "name": "趾凤乡",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.15225,
+   30.35434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082668",
+  "name": "凉亭镇",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.17818,
+   30.32139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082669",
+  "name": "陈汉乡",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.01116,
+   30.34041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082670",
+  "name": "柳坪乡",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   115.96503,
+   30.31088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082671",
+  "name": "九成监狱",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.53831,
+   30.06117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082672",
+  "name": "华阳河农场",
+  "parentDistrictAdcode": "340826",
+  "center": [
+   116.41695,
+   29.92145
+  ],
+  "radiusMeters": 3000
+ }
+]

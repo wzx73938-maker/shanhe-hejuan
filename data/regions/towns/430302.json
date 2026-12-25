@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "43030250",
+  "name": "鹤岭镇",
+  "parentDistrictAdcode": "430302",
+  "center": [
+   112.85982,
+   27.9623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030251",
+  "name": "楠竹山镇",
+  "parentDistrictAdcode": "430302",
+  "center": [
+   112.66683,
+   27.84531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030252",
+  "name": "长城乡",
+  "parentDistrictAdcode": "430302",
+  "center": [
+   112.88096,
+   27.85783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030253",
+  "name": "先锋街道",
+  "parentDistrictAdcode": "430302",
+  "center": [
+   112.89034,
+   27.87026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030254",
+  "name": "万楼街道",
+  "parentDistrictAdcode": "430302",
+  "center": [
+   112.93573,
+   27.87647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030255",
+  "name": "昭潭街道",
+  "parentDistrictAdcode": "430302",
+  "center": [
+   112.89219,
+   27.85892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030256",
+  "name": "姜畲镇",
+  "parentDistrictAdcode": "430302",
+  "center": [
+   112.78402,
+   27.85187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030257",
+  "name": "城正街街道",
+  "parentDistrictAdcode": "430302",
+  "center": [
+   112.91724,
+   27.86294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030258",
+  "name": "云塘街道",
+  "parentDistrictAdcode": "430302",
+  "center": [
+   112.90894,
+   27.86545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030259",
+  "name": "广场街道",
+  "parentDistrictAdcode": "430302",
+  "center": [
+   112.89614,
+   27.86826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030260",
+  "name": "窑湾街道",
+  "parentDistrictAdcode": "430302",
+  "center": [
+   112.8936,
+   27.84756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030261",
+  "name": "羊牯塘",
+  "parentDistrictAdcode": "430302",
+  "center": [
+   112.86,
+   27.867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030262",
+  "name": "九华街道",
+  "parentDistrictAdcode": "430302",
+  "center": [
+   112.96592,
+   27.92371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030263",
+  "name": "和平街道",
+  "parentDistrictAdcode": "430302",
+  "center": [
+   112.94419,
+   27.92179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030264",
+  "name": "雨湖路街道",
+  "parentDistrictAdcode": "430302",
+  "center": [
+   112.90874,
+   27.86028
+  ],
+  "radiusMeters": 3000
+ }
+]

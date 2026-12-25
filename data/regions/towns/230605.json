@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "23060550",
+  "name": "八百垧街道",
+  "parentDistrictAdcode": "230605",
+  "center": [
+   124.8435,
+   46.45153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060551",
+  "name": "创业街道",
+  "parentDistrictAdcode": "230605",
+  "center": [
+   124.78839,
+   46.39708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060552",
+  "name": "红岗街道",
+  "parentDistrictAdcode": "230605",
+  "center": [
+   124.88944,
+   46.40321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060553",
+  "name": "解放街道",
+  "parentDistrictAdcode": "230605",
+  "center": [
+   124.94332,
+   46.52572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060554",
+  "name": "杏南街道",
+  "parentDistrictAdcode": "230605",
+  "center": [
+   124.88749,
+   46.27255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060555",
+  "name": "杏树岗镇",
+  "parentDistrictAdcode": "230605",
+  "center": [
+   124.90038,
+   46.32161
+  ],
+  "radiusMeters": 3000
+ }
+]

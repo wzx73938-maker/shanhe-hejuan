@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37162550",
+  "name": "纯化镇",
+  "parentDistrictAdcode": "371625",
+  "center": [
+   118.27846,
+   37.26328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162551",
+  "name": "店子镇",
+  "parentDistrictAdcode": "371625",
+  "center": [
+   118.29502,
+   37.06784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162552",
+  "name": "兴福镇",
+  "parentDistrictAdcode": "371625",
+  "center": [
+   118.24963,
+   37.03084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162553",
+  "name": "曹王镇",
+  "parentDistrictAdcode": "371625",
+  "center": [
+   118.15632,
+   37.02373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162554",
+  "name": "吕艺镇",
+  "parentDistrictAdcode": "371625",
+  "center": [
+   118.26563,
+   37.20707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162555",
+  "name": "陈户镇",
+  "parentDistrictAdcode": "371625",
+  "center": [
+   118.2223,
+   37.25327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162556",
+  "name": "湖滨镇",
+  "parentDistrictAdcode": "371625",
+  "center": [
+   118.19872,
+   37.09854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162557",
+  "name": "庞家镇",
+  "parentDistrictAdcode": "371625",
+  "center": [
+   118.09759,
+   37.21717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162558",
+  "name": "乔庄镇",
+  "parentDistrictAdcode": "371625",
+  "center": [
+   118.21311,
+   37.34202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162559",
+  "name": "城东街道",
+  "parentDistrictAdcode": "371625",
+  "center": [
+   118.13018,
+   37.16579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162560",
+  "name": "锦秋街道",
+  "parentDistrictAdcode": "371625",
+  "center": [
+   118.13146,
+   37.13793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162561",
+  "name": "博昌街道",
+  "parentDistrictAdcode": "371625",
+  "center": [
+   118.1283,
+   37.15433
+  ],
+  "radiusMeters": 3000
+ }
+]

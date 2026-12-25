@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "23118150",
+  "name": "东胜乡",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.67304,
+   48.23511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118151",
+  "name": "主星乡",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.97731,
+   47.72854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118152",
+  "name": "二井镇",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.52461,
+   48.35708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118153",
+  "name": "城郊乡",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.49448,
+   48.23953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118154",
+  "name": "杨家乡",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.75074,
+   47.84006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118155",
+  "name": "海星镇",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.92145,
+   47.76119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118156",
+  "name": "石泉镇",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.62782,
+   47.68473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118157",
+  "name": "赵光镇",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.73598,
+   48.06545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118158",
+  "name": "通北镇",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.76998,
+   47.77186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118159",
+  "name": "北岗街道",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.5,
+   48.25598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118160",
+  "name": "和平街道",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.51107,
+   48.246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118161",
+  "name": "庆华街道",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.53208,
+   48.23854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118162",
+  "name": "铁南街道",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.50714,
+   48.23123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118163",
+  "name": "铁西街道",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.48401,
+   48.24074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118164",
+  "name": "兆麟街道",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.51186,
+   48.23998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118165",
+  "name": "长水河农场",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   127.00751,
+   48.41448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118166",
+  "name": "红星农场",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   126.9622,
+   48.12789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118167",
+  "name": "建设农场",
+  "parentDistrictAdcode": "231181",
+  "center": [
+   127.10336,
+   47.81949
+  ],
+  "radiusMeters": 3000
+ }
+]

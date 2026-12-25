@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "41052250",
+  "name": "瓦店镇",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.55481,
+   36.03515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052251",
+  "name": "白璧镇",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.49702,
+   36.08749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052252",
+  "name": "马家乡",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.0282,
+   36.03694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052253",
+  "name": "善应镇",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.13395,
+   36.05137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052254",
+  "name": "辛村镇",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.64348,
+   36.03705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052255",
+  "name": "吕村镇",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.62806,
+   36.09143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052256",
+  "name": "永和镇",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.56975,
+   36.09418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052257",
+  "name": "韩陵镇",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.41892,
+   36.15323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052258",
+  "name": "洪河屯乡",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.30245,
+   36.18893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052259",
+  "name": "都里镇",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.03174,
+   36.27119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052260",
+  "name": "铜冶镇",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.07165,
+   36.2296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052261",
+  "name": "水冶镇",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.1334,
+   36.12933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052262",
+  "name": "安丰乡",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.28818,
+   36.2264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052263",
+  "name": "伦掌镇",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.14231,
+   36.24673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052264",
+  "name": "崔家桥镇",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.47487,
+   36.1401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052265",
+  "name": "曲沟镇",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.21334,
+   36.11063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052266",
+  "name": "许家沟乡",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.09821,
+   36.11854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052267",
+  "name": "北郭乡",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.71328,
+   36.08503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052268",
+  "name": "磊口乡",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.00324,
+   36.15438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052269",
+  "name": "李珍街道",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.06281,
+   36.2342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052270",
+  "name": "水冶街道",
+  "parentDistrictAdcode": "410522",
+  "center": [
+   114.12527,
+   36.13023
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "37010550",
+  "name": "无影山街道",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   116.97771,
+   36.68394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010551",
+  "name": "天桥东街街道",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   116.99903,
+   36.67442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010552",
+  "name": "工人新村北村街道",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   116.99217,
+   36.69662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010553",
+  "name": "工人新村南村街道",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   116.99324,
+   36.69045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010554",
+  "name": "堤口路街道",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   116.96806,
+   36.68275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010555",
+  "name": "北坦街道",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   117.00892,
+   36.67598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010556",
+  "name": "宝华街街道",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   116.98231,
+   36.67486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010557",
+  "name": "官扎营街道",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   116.99221,
+   36.67705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010558",
+  "name": "纬北路街道",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   117.00378,
+   36.67558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010559",
+  "name": "药山街道",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   116.96493,
+   36.71749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010560",
+  "name": "北园街道",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   117.03836,
+   36.69556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010561",
+  "name": "泺口街道",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   116.98477,
+   36.71204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010562",
+  "name": "济南新旧动能转换起步区",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   117.04657,
+   36.77352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010563",
+  "name": "大桥街道",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   117.03249,
+   36.78031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010564",
+  "name": "桑梓店街道",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   116.91958,
+   36.78085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010565",
+  "name": "制锦市街道",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   117.01103,
+   36.66869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010566",
+  "name": "济南市新材料产业园区",
+  "parentDistrictAdcode": "370105",
+  "center": [
+   116.90079,
+   36.79803
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "14082950",
+  "name": "张村镇",
+  "parentDistrictAdcode": "140829",
+  "center": [
+   111.07864,
+   34.8302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082951",
+  "name": "三门镇",
+  "parentDistrictAdcode": "140829",
+  "center": [
+   111.34361,
+   34.87951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082952",
+  "name": "曹川镇",
+  "parentDistrictAdcode": "140829",
+  "center": [
+   111.52704,
+   34.89995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082953",
+  "name": "部官镇",
+  "parentDistrictAdcode": "140829",
+  "center": [
+   111.17322,
+   34.89021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082954",
+  "name": "洪池镇",
+  "parentDistrictAdcode": "140829",
+  "center": [
+   110.94799,
+   34.77986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082955",
+  "name": "张店镇",
+  "parentDistrictAdcode": "140829",
+  "center": [
+   111.19469,
+   34.9757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082956",
+  "name": "杜马乡",
+  "parentDistrictAdcode": "140829",
+  "center": [
+   111.10734,
+   34.87495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082957",
+  "name": "圣人涧镇",
+  "parentDistrictAdcode": "140829",
+  "center": [
+   111.2203,
+   34.83804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082958",
+  "name": "常乐镇",
+  "parentDistrictAdcode": "140829",
+  "center": [
+   111.01393,
+   34.77793
+  ],
+  "radiusMeters": 3000
+ }
+]

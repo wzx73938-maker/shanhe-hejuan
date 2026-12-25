@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "23090350",
+  "name": "桃山区",
+  "parentDistrictAdcode": "230903",
+  "center": [
+   130.97966,
+   45.78101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090351",
+  "name": "桃北街道",
+  "parentDistrictAdcode": "230903",
+  "center": [
+   131.01564,
+   45.77626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090352",
+  "name": "桃东街道",
+  "parentDistrictAdcode": "230903",
+  "center": [
+   131.02727,
+   45.76986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090353",
+  "name": "桃南街道",
+  "parentDistrictAdcode": "230903",
+  "center": [
+   131.0266,
+   45.76235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090354",
+  "name": "桃山街道",
+  "parentDistrictAdcode": "230903",
+  "center": [
+   130.96073,
+   45.7626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090355",
+  "name": "万宝河镇",
+  "parentDistrictAdcode": "230903",
+  "center": [
+   130.9874,
+   45.77948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090356",
+  "name": "兴岗街道",
+  "parentDistrictAdcode": "230903",
+  "center": [
+   130.95435,
+   45.78487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090357",
+  "name": "茄子河镇",
+  "parentDistrictAdcode": "230903",
+  "center": [
+   131.03132,
+   45.78547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090358",
+  "name": "兴富街道",
+  "parentDistrictAdcode": "230903",
+  "center": [
+   130.96893,
+   45.7983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090359",
+  "name": "桃源街道",
+  "parentDistrictAdcode": "230903",
+  "center": [
+   131.0161,
+   45.76336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090360",
+  "name": "桃西街道",
+  "parentDistrictAdcode": "230903",
+  "center": [
+   130.98617,
+   45.77089
+  ],
+  "radiusMeters": 3000
+ }
+]

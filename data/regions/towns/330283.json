@@ -1,0 +1,22 @@
+[
+  {
+    "adcode": "33028301",
+    "name": "溪口镇",
+    "parentDistrictAdcode": "330283",
+    "center": [
+      121.279,
+      29.69
+    ],
+    "radiusMeters": 5000
+  },
+  {
+    "adcode": "33028302",
+    "name": "锦屏街道",
+    "parentDistrictAdcode": "330283",
+    "center": [
+      121.4102,
+      29.6561
+    ],
+    "radiusMeters": 3500
+  }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "34080250",
+  "name": "老峰镇",
+  "parentDistrictAdcode": "340802",
+  "center": [
+   117.15879,
+   30.5454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080251",
+  "name": "安庆经济技术开发区",
+  "parentDistrictAdcode": "340802",
+  "center": [
+   117.15791,
+   30.53493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080252",
+  "name": "新洲乡",
+  "parentDistrictAdcode": "340802",
+  "center": [
+   117.20178,
+   30.49222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080253",
+  "name": "长风镇",
+  "parentDistrictAdcode": "340802",
+  "center": [
+   117.23234,
+   30.57046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080254",
+  "name": "新河路街道",
+  "parentDistrictAdcode": "340802",
+  "center": [
+   117.07165,
+   30.50493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080255",
+  "name": "宜城路街道",
+  "parentDistrictAdcode": "340802",
+  "center": [
+   117.04347,
+   30.50765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080256",
+  "name": "孝肃路街道",
+  "parentDistrictAdcode": "340802",
+  "center": [
+   117.04757,
+   30.51021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080257",
+  "name": "华中路街道",
+  "parentDistrictAdcode": "340802",
+  "center": [
+   117.05608,
+   30.51027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080258",
+  "name": "人民路街道",
+  "parentDistrictAdcode": "340802",
+  "center": [
+   117.05104,
+   30.50108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080259",
+  "name": "龙狮桥镇",
+  "parentDistrictAdcode": "340802",
+  "center": [
+   117.08358,
+   30.51666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080260",
+  "name": "滨江街道",
+  "parentDistrictAdcode": "340802",
+  "center": [
+   117.14254,
+   30.52983
+  ],
+  "radiusMeters": 3000
+ }
+]

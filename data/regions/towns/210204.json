@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "21020450",
+  "name": "春柳街道",
+  "parentDistrictAdcode": "210204",
+  "center": [
+   121.58261,
+   38.93806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21020451",
+  "name": "黑石礁街道",
+  "parentDistrictAdcode": "210204",
+  "center": [
+   121.55009,
+   38.87635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21020452",
+  "name": "李家街道",
+  "parentDistrictAdcode": "210204",
+  "center": [
+   121.55871,
+   38.93871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21020453",
+  "name": "马栏街道",
+  "parentDistrictAdcode": "210204",
+  "center": [
+   121.55701,
+   38.91884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21020454",
+  "name": "南沙河口街道",
+  "parentDistrictAdcode": "210204",
+  "center": [
+   121.55892,
+   38.90069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21020455",
+  "name": "星海湾街道",
+  "parentDistrictAdcode": "210204",
+  "center": [
+   121.57906,
+   38.88555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21020456",
+  "name": "西安路街道",
+  "parentDistrictAdcode": "210204",
+  "center": [
+   121.59716,
+   38.9163
+  ],
+  "radiusMeters": 3000
+ }
+]

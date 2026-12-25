@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "23012950",
+  "name": "安山乡",
+  "parentDistrictAdcode": "230129",
+  "center": [
+   128.52589,
+   45.51547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012951",
+  "name": "加信镇",
+  "parentDistrictAdcode": "230129",
+  "center": [
+   128.71467,
+   45.67034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012952",
+  "name": "六团镇",
+  "parentDistrictAdcode": "230129",
+  "center": [
+   128.49161,
+   45.58123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012953",
+  "name": "青川乡",
+  "parentDistrictAdcode": "230129",
+  "center": [
+   128.10972,
+   45.44577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012954",
+  "name": "庆阳农场",
+  "parentDistrictAdcode": "230129",
+  "center": [
+   128.82016,
+   45.51273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012955",
+  "name": "寿山乡",
+  "parentDistrictAdcode": "230129",
+  "center": [
+   128.44805,
+   45.44732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012956",
+  "name": "延河镇",
+  "parentDistrictAdcode": "230129",
+  "center": [
+   128.14267,
+   45.38824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012957",
+  "name": "玉河镇",
+  "parentDistrictAdcode": "230129",
+  "center": [
+   128.37755,
+   45.39386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012958",
+  "name": "中和镇",
+  "parentDistrictAdcode": "230129",
+  "center": [
+   128.77773,
+   45.50609
+  ],
+  "radiusMeters": 3000
+ }
+]

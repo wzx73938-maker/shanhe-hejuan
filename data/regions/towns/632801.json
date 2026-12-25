@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "63280150",
+  "name": "察尔汗",
+  "parentDistrictAdcode": "632801",
+  "center": [
+   95.30333,
+   36.79573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280151",
+  "name": "唐古拉山镇",
+  "parentDistrictAdcode": "632801",
+  "center": [
+   92.44136,
+   34.21434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280152",
+  "name": "雁石坪镇 ཡན་ཤིས་ཕིན།",
+  "parentDistrictAdcode": "632801",
+  "center": [
+   92.07081,
+   33.59583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280153",
+  "name": "色务乡",
+  "parentDistrictAdcode": "632801",
+  "center": [
+   90.29668,
+   33.74063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280154",
+  "name": "郭勒木德镇",
+  "parentDistrictAdcode": "632801",
+  "center": [
+   94.82418,
+   36.43052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280155",
+  "name": "大格勒乡",
+  "parentDistrictAdcode": "632801",
+  "center": [
+   95.75325,
+   36.44366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280156",
+  "name": "乌图美仁乡",
+  "parentDistrictAdcode": "632801",
+  "center": [
+   93.1606,
+   36.90865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280157",
+  "name": "玛荣乡 དམར་རོང།",
+  "parentDistrictAdcode": "632801",
+  "center": [
+   92.58557,
+   32.98246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280158",
+  "name": "河西街道",
+  "parentDistrictAdcode": "632801",
+  "center": [
+   94.88719,
+   36.4278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280159",
+  "name": "金峰路街道",
+  "parentDistrictAdcode": "632801",
+  "center": [
+   94.90905,
+   36.41363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280160",
+  "name": "昆仑路街道",
+  "parentDistrictAdcode": "632801",
+  "center": [
+   94.91633,
+   36.399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280161",
+  "name": "西藏路街道",
+  "parentDistrictAdcode": "632801",
+  "center": [
+   94.87248,
+   36.37975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280162",
+  "name": "黄河路街道",
+  "parentDistrictAdcode": "632801",
+  "center": [
+   94.93253,
+   36.38333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280163",
+  "name": "玛曲乡 དམར་ཆུ།",
+  "parentDistrictAdcode": "632801",
+  "center": [
+   91.55443,
+   33.99608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280164",
+  "name": "藏青工业园乡",
+  "parentDistrictAdcode": "632801",
+  "center": [
+   95.09644,
+   36.32888
+  ],
+  "radiusMeters": 3000
+ }
+]

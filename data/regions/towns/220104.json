@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "22010450",
+  "name": "乐山镇",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.30048,
+   43.57211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010451",
+  "name": "永春镇",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.30223,
+   43.73249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010452",
+  "name": "重庆街道",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.31726,
+   43.8902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010453",
+  "name": "富锋街道",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.20851,
+   43.80014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010454",
+  "name": "硅谷街道",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.23559,
+   43.80229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010455",
+  "name": "桂林街道",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.31551,
+   43.86643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010456",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.29577,
+   43.87062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010457",
+  "name": "湖西街道",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.28237,
+   43.85859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010458",
+  "name": "南湖街道",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.30816,
+   43.84397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010459",
+  "name": "前进街道",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.27515,
+   43.84585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010460",
+  "name": "清和街道",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.30367,
+   43.88905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010461",
+  "name": "永昌街道",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.31652,
+   43.87752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010462",
+  "name": "双德街道",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.28287,
+   43.83169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010463",
+  "name": "超越街道",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.24817,
+   43.77844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010464",
+  "name": "飞跃街道",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.24296,
+   43.81108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010465",
+  "name": "长春高新技术产业开发区",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.25881,
+   43.78863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010466",
+  "name": "长春朝阳经济开发区",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.20472,
+   43.79668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010467",
+  "name": "长春永春医药城",
+  "parentDistrictAdcode": "220104",
+  "center": [
+   125.31134,
+   43.75869
+  ],
+  "radiusMeters": 3000
+ }
+]

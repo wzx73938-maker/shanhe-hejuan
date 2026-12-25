@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51343050",
+  "name": "对坪镇",
+  "parentDistrictAdcode": "513430",
+  "center": [
+   103.06287,
+   27.41638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343051",
+  "name": "热水河乡",
+  "parentDistrictAdcode": "513430",
+  "center": [
+   103.27479,
+   27.59667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343052",
+  "name": "丙底镇",
+  "parentDistrictAdcode": "513430",
+  "center": [
+   103.16692,
+   27.89179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343053",
+  "name": "德溪镇",
+  "parentDistrictAdcode": "513430",
+  "center": [
+   103.36374,
+   27.72304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343054",
+  "name": "甲依乡",
+  "parentDistrictAdcode": "513430",
+  "center": [
+   103.18181,
+   27.6799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343055",
+  "name": "基觉乡",
+  "parentDistrictAdcode": "513430",
+  "center": [
+   103.09059,
+   27.66649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343056",
+  "name": "芦稿镇",
+  "parentDistrictAdcode": "513430",
+  "center": [
+   103.20544,
+   27.5349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343057",
+  "name": "洛觉镇",
+  "parentDistrictAdcode": "513430",
+  "center": [
+   103.401,
+   27.77912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343058",
+  "name": "南瓦镇",
+  "parentDistrictAdcode": "513430",
+  "center": [
+   103.10873,
+   27.81139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343059",
+  "name": "派来镇",
+  "parentDistrictAdcode": "513430",
+  "center": [
+   103.15345,
+   27.57081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343060",
+  "name": "青松乡",
+  "parentDistrictAdcode": "513430",
+  "center": [
+   103.06094,
+   27.53033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343061",
+  "name": "百草坡镇",
+  "parentDistrictAdcode": "513430",
+  "center": [
+   103.20635,
+   27.78021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343062",
+  "name": "天地坝镇",
+  "parentDistrictAdcode": "513430",
+  "center": [
+   103.25038,
+   27.6919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343063",
+  "name": "小银木乡",
+  "parentDistrictAdcode": "513430",
+  "center": [
+   103.0826,
+   27.6119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343064",
+  "name": "山江乡",
+  "parentDistrictAdcode": "513430",
+  "center": [
+   102.99923,
+   27.37555
+  ],
+  "radiusMeters": 3000
+ }
+]

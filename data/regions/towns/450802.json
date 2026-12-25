@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "45080250",
+  "name": "大圩镇",
+  "parentDistrictAdcode": "450802",
+  "center": [
+   109.76112,
+   23.19467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080251",
+  "name": "庆丰镇",
+  "parentDistrictAdcode": "450802",
+  "center": [
+   109.76567,
+   23.2559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080252",
+  "name": "奇石乡",
+  "parentDistrictAdcode": "450802",
+  "center": [
+   109.68355,
+   23.29831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080253",
+  "name": "中里乡",
+  "parentDistrictAdcode": "450802",
+  "center": [
+   109.62258,
+   23.24955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080254",
+  "name": "港城街道",
+  "parentDistrictAdcode": "450802",
+  "center": [
+   109.6021,
+   23.12771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080255",
+  "name": "根竹镇",
+  "parentDistrictAdcode": "450802",
+  "center": [
+   109.50065,
+   23.11984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080256",
+  "name": "武乐镇",
+  "parentDistrictAdcode": "450802",
+  "center": [
+   109.79246,
+   23.11374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080257",
+  "name": "贵城街道",
+  "parentDistrictAdcode": "450802",
+  "center": [
+   109.60762,
+   23.09117
+  ],
+  "radiusMeters": 3000
+ }
+]

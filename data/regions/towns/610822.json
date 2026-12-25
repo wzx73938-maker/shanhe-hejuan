@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "61082250",
+  "name": "孤山镇",
+  "parentDistrictAdcode": "610822",
+  "center": [
+   110.90563,
+   39.07567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082251",
+  "name": "新民镇",
+  "parentDistrictAdcode": "610822",
+  "center": [
+   110.74806,
+   39.08545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082252",
+  "name": "木瓜镇",
+  "parentDistrictAdcode": "610822",
+  "center": [
+   110.96445,
+   39.18618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082253",
+  "name": "黄甫镇",
+  "parentDistrictAdcode": "610822",
+  "center": [
+   111.09659,
+   39.28525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082254",
+  "name": "清水镇",
+  "parentDistrictAdcode": "610822",
+  "center": [
+   111.06646,
+   39.25033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082255",
+  "name": "庙沟门镇",
+  "parentDistrictAdcode": "610822",
+  "center": [
+   110.7803,
+   39.24248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082256",
+  "name": "三道沟镇",
+  "parentDistrictAdcode": "610822",
+  "center": [
+   110.71208,
+   39.17228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082257",
+  "name": "大昌汗镇",
+  "parentDistrictAdcode": "610822",
+  "center": [
+   110.50877,
+   39.29603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082258",
+  "name": "老高川镇",
+  "parentDistrictAdcode": "610822",
+  "center": [
+   110.55367,
+   39.20402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082259",
+  "name": "田家寨镇",
+  "parentDistrictAdcode": "610822",
+  "center": [
+   110.76635,
+   38.97795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082260",
+  "name": "古城镇",
+  "parentDistrictAdcode": "610822",
+  "center": [
+   110.98022,
+   39.5247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082261",
+  "name": "哈镇",
+  "parentDistrictAdcode": "610822",
+  "center": [
+   110.84357,
+   39.44243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082262",
+  "name": "武家庄镇",
+  "parentDistrictAdcode": "610822",
+  "center": [
+   110.8955,
+   38.84673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082263",
+  "name": "府谷镇",
+  "parentDistrictAdcode": "610822",
+  "center": [
+   111.06729,
+   39.02883
+  ],
+  "radiusMeters": 3000
+ }
+]

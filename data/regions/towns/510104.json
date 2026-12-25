@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "51010450",
+  "name": "春熙路街道",
+  "parentDistrictAdcode": "510104",
+  "center": [
+   104.0743,
+   30.65386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010451",
+  "name": "锦官驿街道",
+  "parentDistrictAdcode": "510104",
+  "center": [
+   104.08607,
+   30.64749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010452",
+  "name": "书院街街道",
+  "parentDistrictAdcode": "510104",
+  "center": [
+   104.08781,
+   30.66182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010453",
+  "name": "牛市口街道",
+  "parentDistrictAdcode": "510104",
+  "center": [
+   104.09982,
+   30.63834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010454",
+  "name": "沙河街道",
+  "parentDistrictAdcode": "510104",
+  "center": [
+   104.11653,
+   30.62837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010455",
+  "name": "东湖街道",
+  "parentDistrictAdcode": "510104",
+  "center": [
+   104.09574,
+   30.61574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010456",
+  "name": "狮子山街道",
+  "parentDistrictAdcode": "510104",
+  "center": [
+   104.1189,
+   30.61239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010457",
+  "name": "锦华路街道",
+  "parentDistrictAdcode": "510104",
+  "center": [
+   104.09564,
+   30.60191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010458",
+  "name": "成龙路街道",
+  "parentDistrictAdcode": "510104",
+  "center": [
+   104.13166,
+   30.59772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010459",
+  "name": "柳江街道",
+  "parentDistrictAdcode": "510104",
+  "center": [
+   104.08673,
+   30.58524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010460",
+  "name": "三圣街道",
+  "parentDistrictAdcode": "510104",
+  "center": [
+   104.14217,
+   30.58895
+  ],
+  "radiusMeters": 3000
+ }
+]

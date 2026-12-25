@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "44010350",
+  "name": "桥中街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.22504,
+   23.12037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010351",
+  "name": "石围塘街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.2127,
+   23.11158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010352",
+  "name": "东漖街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.22926,
+   23.08173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010353",
+  "name": "茶滘街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.22659,
+   23.08899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010354",
+  "name": "海龙街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.21287,
+   23.0729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010355",
+  "name": "中南街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.22109,
+   23.05221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010356",
+  "name": "东沙街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.24422,
+   23.05547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010357",
+  "name": "白鹤洞街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.24672,
+   23.0793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010358",
+  "name": "冲口街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.2469,
+   23.08542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010359",
+  "name": "花地街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.23427,
+   23.09873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010360",
+  "name": "昌华街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.23576,
+   23.11549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010361",
+  "name": "逢源街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.24289,
+   23.12347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010362",
+  "name": "龙津街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.24861,
+   23.12276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010363",
+  "name": "金花街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.24972,
+   23.12764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010364",
+  "name": "彩虹街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.23802,
+   23.12909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010365",
+  "name": "南源街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.23459,
+   23.13778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010366",
+  "name": "站前街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.24784,
+   23.13994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010367",
+  "name": "西村街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.2401,
+   23.14459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010368",
+  "name": "多宝街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.24017,
+   23.11307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010369",
+  "name": "岭南街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.24774,
+   23.11003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010370",
+  "name": "沙面街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.24827,
+   23.10725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010371",
+  "name": "华林街道",
+  "parentDistrictAdcode": "440103",
+  "center": [
+   113.24316,
+   23.11775
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "45031250",
+  "name": "五通镇",
+  "parentDistrictAdcode": "450312",
+  "center": [
+   110.0715,
+   25.37389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031251",
+  "name": "六塘镇",
+  "parentDistrictAdcode": "450312",
+  "center": [
+   110.29217,
+   24.99453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031252",
+  "name": "南边山镇",
+  "parentDistrictAdcode": "450312",
+  "center": [
+   110.26981,
+   24.95165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031253",
+  "name": "会仙镇",
+  "parentDistrictAdcode": "450312",
+  "center": [
+   110.21654,
+   25.06462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031254",
+  "name": "黄沙乡",
+  "parentDistrictAdcode": "450312",
+  "center": [
+   109.92587,
+   25.50684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031255",
+  "name": "宛田乡",
+  "parentDistrictAdcode": "450312",
+  "center": [
+   110.06525,
+   25.54567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031256",
+  "name": "中庸镇",
+  "parentDistrictAdcode": "450312",
+  "center": [
+   110.0844,
+   25.4602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031257",
+  "name": "茶洞镇",
+  "parentDistrictAdcode": "450312",
+  "center": [
+   109.96645,
+   25.23626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031258",
+  "name": "两江镇",
+  "parentDistrictAdcode": "450312",
+  "center": [
+   110.02572,
+   25.20157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031259",
+  "name": "四塘镇",
+  "parentDistrictAdcode": "450312",
+  "center": [
+   110.13141,
+   25.16161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031260",
+  "name": "临桂镇",
+  "parentDistrictAdcode": "450312",
+  "center": [
+   110.18638,
+   25.27928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031261",
+  "name": "崇文街道",
+  "parentDistrictAdcode": "450312",
+  "center": [
+   110.16398,
+   25.24143
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "61011350",
+  "name": "等驾坡街道",
+  "parentDistrictAdcode": "610113",
+  "center": [
+   109.01593,
+   34.23313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011351",
+  "name": "电子城街道",
+  "parentDistrictAdcode": "610113",
+  "center": [
+   108.91883,
+   34.20357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011352",
+  "name": "曲江街道",
+  "parentDistrictAdcode": "610113",
+  "center": [
+   108.99599,
+   34.21096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011353",
+  "name": "大雁塔街道",
+  "parentDistrictAdcode": "610113",
+  "center": [
+   108.96578,
+   34.22549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011354",
+  "name": "小寨路街道",
+  "parentDistrictAdcode": "610113",
+  "center": [
+   108.94438,
+   34.22464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011355",
+  "name": "长延堡街道",
+  "parentDistrictAdcode": "610113",
+  "center": [
+   108.95577,
+   34.19594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011356",
+  "name": "漳浒寨街道",
+  "parentDistrictAdcode": "610113",
+  "center": [
+   108.82083,
+   34.24556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011357",
+  "name": "鱼化寨街道",
+  "parentDistrictAdcode": "610113",
+  "center": [
+   108.84001,
+   34.21693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011358",
+  "name": "丈八街道",
+  "parentDistrictAdcode": "610113",
+  "center": [
+   108.87769,
+   34.21667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011359",
+  "name": "杜城街道",
+  "parentDistrictAdcode": "610113",
+  "center": [
+   108.89486,
+   34.17904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011360",
+  "name": "高新区",
+  "parentDistrictAdcode": "610113",
+  "center": [
+   108.88824,
+   34.19606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011361",
+  "name": "曲江新区",
+  "parentDistrictAdcode": "610113",
+  "center": [
+   109.0219,
+   34.19987
+  ],
+  "radiusMeters": 3000
+ }
+]

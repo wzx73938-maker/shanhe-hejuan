@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "45122350",
+  "name": "凤城镇",
+  "parentDistrictAdcode": "451223",
+  "center": [
+   107.04134,
+   24.54763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122351",
+  "name": "江洲乡",
+  "parentDistrictAdcode": "451223",
+  "center": [
+   106.95688,
+   24.31961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122352",
+  "name": "三门海镇",
+  "parentDistrictAdcode": "451223",
+  "center": [
+   107.06008,
+   24.37864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122353",
+  "name": "金牙乡",
+  "parentDistrictAdcode": "451223",
+  "center": [
+   106.9028,
+   24.56486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122354",
+  "name": "平乐乡",
+  "parentDistrictAdcode": "451223",
+  "center": [
+   106.96932,
+   24.46029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122355",
+  "name": "中亭乡",
+  "parentDistrictAdcode": "451223",
+  "center": [
+   106.87877,
+   24.4744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122356",
+  "name": "长洲镇",
+  "parentDistrictAdcode": "451223",
+  "center": [
+   107.19603,
+   24.59325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122357",
+  "name": "乔音乡",
+  "parentDistrictAdcode": "451223",
+  "center": [
+   107.01384,
+   24.65332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122358",
+  "name": "砦牙乡",
+  "parentDistrictAdcode": "451223",
+  "center": [
+   107.19127,
+   24.67873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122359",
+  "name": "思源街道",
+  "parentDistrictAdcode": "451223",
+  "center": [
+   107.03613,
+   24.52836
+  ],
+  "radiusMeters": 3000
+ }
+]

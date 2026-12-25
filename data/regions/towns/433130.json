@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "43313050",
+  "name": "洛塔乡",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.52928,
+   29.20101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313051",
+  "name": "洗车河镇",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.53401,
+   29.06601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313052",
+  "name": "召市镇",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.42182,
+   29.23651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313053",
+  "name": "三元",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.49989,
+   29.5593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313054",
+  "name": "石羔街道",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.46637,
+   29.51037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313055",
+  "name": "里耶镇",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.29667,
+   28.78331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313056",
+  "name": "石牌镇",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.59211,
+   29.5756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313057",
+  "name": "苗儿滩镇",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.47892,
+   28.94616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313058",
+  "name": "隆头",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.43451,
+   28.88075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313059",
+  "name": "内溪乡",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.33002,
+   28.90073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313060",
+  "name": "靛房镇",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.57346,
+   28.97429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313061",
+  "name": "大安乡",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.67334,
+   29.53756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313062",
+  "name": "农车镇",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.63374,
+   29.17292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313063",
+  "name": "茨岩塘镇",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.60435,
+   29.40927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313064",
+  "name": "咱果乡",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.35422,
+   29.02608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313065",
+  "name": "桂塘镇",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.25826,
+   29.10382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313066",
+  "name": "民安街道",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.43667,
+   29.44537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313067",
+  "name": "华塘街道",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.4253,
+   29.4774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313068",
+  "name": "新城",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.4579,
+   29.45781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313069",
+  "name": "洗洛镇",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.46887,
+   29.40436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313070",
+  "name": "茅坪乡",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.49375,
+   29.34007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313071",
+  "name": "兴隆街道",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.53256,
+   29.45458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313072",
+  "name": "水田坝镇",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.724,
+   29.45317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43313073",
+  "name": "红岩溪镇",
+  "parentDistrictAdcode": "433130",
+  "center": [
+   109.62804,
+   29.28548
+  ],
+  "radiusMeters": 3000
+ }
+]

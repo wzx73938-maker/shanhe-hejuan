@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "23010850",
+  "name": "保国街道",
+  "parentDistrictAdcode": "230108",
+  "center": [
+   126.67183,
+   45.59506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010851",
+  "name": "联盟街道",
+  "parentDistrictAdcode": "230108",
+  "center": [
+   126.66511,
+   45.58529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010852",
+  "name": "平房镇",
+  "parentDistrictAdcode": "230108",
+  "center": [
+   126.68939,
+   45.60206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010853",
+  "name": "平新街道",
+  "parentDistrictAdcode": "230108",
+  "center": [
+   126.63638,
+   45.57982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010854",
+  "name": "兴建街道",
+  "parentDistrictAdcode": "230108",
+  "center": [
+   126.65691,
+   45.60469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010855",
+  "name": "新疆街道",
+  "parentDistrictAdcode": "230108",
+  "center": [
+   126.62393,
+   45.61026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010856",
+  "name": "新伟街道",
+  "parentDistrictAdcode": "230108",
+  "center": [
+   126.61667,
+   45.60341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010857",
+  "name": "友协街道",
+  "parentDistrictAdcode": "230108",
+  "center": [
+   126.63447,
+   45.60108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010858",
+  "name": "平盛街道",
+  "parentDistrictAdcode": "230108",
+  "center": [
+   126.64733,
+   45.57244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010859",
+  "name": "哈南工业新城",
+  "parentDistrictAdcode": "230108",
+  "center": [
+   126.61274,
+   45.57862
+  ],
+  "radiusMeters": 3000
+ }
+]

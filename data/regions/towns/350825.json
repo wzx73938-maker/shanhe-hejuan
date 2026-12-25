@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "35082550",
+  "name": "庙前镇",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.68454,
+   25.327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082551",
+  "name": "北团镇",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.72131,
+   25.79704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082552",
+  "name": "隔川镇",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.74518,
+   25.75393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082553",
+  "name": "揭乐乡",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.78771,
+   25.72552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082554",
+  "name": "罗坊乡",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.68832,
+   25.74766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082555",
+  "name": "曲溪乡",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.91978,
+   25.65068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082556",
+  "name": "四堡镇",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.70862,
+   25.89173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082557",
+  "name": "文亨镇",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.75902,
+   25.66452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082558",
+  "name": "莒溪镇",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.74342,
+   25.49181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082559",
+  "name": "朋口镇",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.69134,
+   25.5265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082560",
+  "name": "新泉镇",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.61655,
+   25.35184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082561",
+  "name": "宣和镇",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.64546,
+   25.60744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082562",
+  "name": "赖源乡",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   117.02255,
+   25.56044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082563",
+  "name": "姑田镇",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.97043,
+   25.69261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082564",
+  "name": "莲峰镇",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.75524,
+   25.70596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082565",
+  "name": "林坊镇",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.72469,
+   25.68796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082566",
+  "name": "塘前乡",
+  "parentDistrictAdcode": "350825",
+  "center": [
+   116.85734,
+   25.76511
+  ],
+  "radiusMeters": 3000
+ }
+]

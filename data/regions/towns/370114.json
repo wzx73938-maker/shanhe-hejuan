@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "37011450",
+  "name": "龙山街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.38036,
+   36.736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011451",
+  "name": "枣园街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.46406,
+   36.72983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011452",
+  "name": "普集街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.647,
+   36.70402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011453",
+  "name": "刁镇街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.51105,
+   36.8825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011454",
+  "name": "文祖街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.52495,
+   36.60384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011455",
+  "name": "相公庄街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.55691,
+   36.75937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011456",
+  "name": "明水街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.54818,
+   36.71434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011457",
+  "name": "双山街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.54799,
+   36.68571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011458",
+  "name": "埠村街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.46775,
+   36.63519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011459",
+  "name": "圣井街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.4318,
+   36.67328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011460",
+  "name": "高官寨街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.32697,
+   36.91496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011461",
+  "name": "官庄街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.61524,
+   36.67223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011462",
+  "name": "绣惠街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.49824,
+   36.81424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011463",
+  "name": "垛庄镇",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.4336,
+   36.49599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011464",
+  "name": "黄河街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.30405,
+   36.97552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011465",
+  "name": "曹范街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.40697,
+   36.6182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011466",
+  "name": "水寨",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.42888,
+   36.90514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011467",
+  "name": "白云湖街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.39097,
+   36.8236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011468",
+  "name": "宁家埠街道",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.43724,
+   36.81936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011469",
+  "name": "济南综合保税区",
+  "parentDistrictAdcode": "370114",
+  "center": [
+   117.21374,
+   36.89246
+  ],
+  "radiusMeters": 3000
+ }
+]

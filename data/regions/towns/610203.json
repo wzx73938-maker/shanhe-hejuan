@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "61020350",
+  "name": "陈炉镇",
+  "parentDistrictAdcode": "610203",
+  "center": [
+   109.16094,
+   35.02487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020351",
+  "name": "金锁关镇",
+  "parentDistrictAdcode": "610203",
+  "center": [
+   109.05672,
+   35.20935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020352",
+  "name": "王石凹街道",
+  "parentDistrictAdcode": "610203",
+  "center": [
+   109.20149,
+   35.10599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020353",
+  "name": "城关街道",
+  "parentDistrictAdcode": "610203",
+  "center": [
+   109.10254,
+   35.10786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020354",
+  "name": "三里洞街道",
+  "parentDistrictAdcode": "610203",
+  "center": [
+   109.10287,
+   35.09357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020355",
+  "name": "印台街道",
+  "parentDistrictAdcode": "610203",
+  "center": [
+   109.09601,
+   35.13667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020356",
+  "name": "广阳镇",
+  "parentDistrictAdcode": "610203",
+  "center": [
+   109.36057,
+   35.11829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020357",
+  "name": "红土镇",
+  "parentDistrictAdcode": "610203",
+  "center": [
+   109.26652,
+   35.13748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020358",
+  "name": "阿庄镇",
+  "parentDistrictAdcode": "610203",
+  "center": [
+   109.30556,
+   35.17263
+  ],
+  "radiusMeters": 3000
+ }
+]

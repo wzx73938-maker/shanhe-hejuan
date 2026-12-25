@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "13072850",
+  "name": "柴沟堡镇",
+  "parentDistrictAdcode": "130728",
+  "center": [
+   114.42462,
+   40.67173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072851",
+  "name": "左卫镇",
+  "parentDistrictAdcode": "130728",
+  "center": [
+   114.70282,
+   40.68033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072852",
+  "name": "渡口堡乡",
+  "parentDistrictAdcode": "130728",
+  "center": [
+   114.28362,
+   40.68696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072853",
+  "name": "西沙城乡",
+  "parentDistrictAdcode": "130728",
+  "center": [
+   114.45756,
+   40.58126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072854",
+  "name": "头百户镇",
+  "parentDistrictAdcode": "130728",
+  "center": [
+   114.53223,
+   40.53408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072855",
+  "name": "怀安城镇",
+  "parentDistrictAdcode": "130728",
+  "center": [
+   114.47242,
+   40.46469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072856",
+  "name": "太平庄乡",
+  "parentDistrictAdcode": "130728",
+  "center": [
+   114.62151,
+   40.5689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072857",
+  "name": "第六屯乡",
+  "parentDistrictAdcode": "130728",
+  "center": [
+   114.56858,
+   40.66208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072858",
+  "name": "第三堡乡",
+  "parentDistrictAdcode": "130728",
+  "center": [
+   114.61267,
+   40.43954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072859",
+  "name": "王虎屯乡",
+  "parentDistrictAdcode": "130728",
+  "center": [
+   114.37962,
+   40.42963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072860",
+  "name": "西湾堡乡",
+  "parentDistrictAdcode": "130728",
+  "center": [
+   114.36256,
+   40.574
+  ],
+  "radiusMeters": 3000
+ }
+]

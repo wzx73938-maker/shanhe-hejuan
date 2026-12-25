@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "53250450",
+  "name": "弥阳街道",
+  "parentDistrictAdcode": "532504",
+  "center": [
+   103.43714,
+   24.40205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250451",
+  "name": "东山镇",
+  "parentDistrictAdcode": "532504",
+  "center": [
+   103.64449,
+   24.25707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250452",
+  "name": "新哨镇",
+  "parentDistrictAdcode": "532504",
+  "center": [
+   103.45093,
+   24.24856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250453",
+  "name": "巡检司镇",
+  "parentDistrictAdcode": "532504",
+  "center": [
+   103.18549,
+   23.96018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250454",
+  "name": "虹溪镇",
+  "parentDistrictAdcode": "532504",
+  "center": [
+   103.31876,
+   24.14497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250455",
+  "name": "五山乡",
+  "parentDistrictAdcode": "532504",
+  "center": [
+   103.21288,
+   24.17156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250456",
+  "name": "朋普镇",
+  "parentDistrictAdcode": "532504",
+  "center": [
+   103.34991,
+   23.96488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250457",
+  "name": "西三镇",
+  "parentDistrictAdcode": "532504",
+  "center": [
+   103.41724,
+   24.49527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250458",
+  "name": "西一镇",
+  "parentDistrictAdcode": "532504",
+  "center": [
+   103.27834,
+   24.46233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250459",
+  "name": "西二镇",
+  "parentDistrictAdcode": "532504",
+  "center": [
+   103.18025,
+   24.42129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250460",
+  "name": "江边乡",
+  "parentDistrictAdcode": "532504",
+  "center": [
+   103.60776,
+   24.01981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250461",
+  "name": "东风街道",
+  "parentDistrictAdcode": "532504",
+  "center": [
+   103.40816,
+   24.34268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250462",
+  "name": "竹园镇",
+  "parentDistrictAdcode": "532504",
+  "center": [
+   103.41904,
+   24.10877
+  ],
+  "radiusMeters": 3000
+ }
+]

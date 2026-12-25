@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "44088250",
+  "name": "调风镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   110.25428,
+   20.67961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088251",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   110.06011,
+   20.89813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088252",
+  "name": "附城镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   110.09785,
+   20.94124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088253",
+  "name": "纪家镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   109.78558,
+   20.94744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088254",
+  "name": "雷高镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   110.18528,
+   20.80884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088255",
+  "name": "企水镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   109.76426,
+   20.76304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088256",
+  "name": "沈塘镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   110.11942,
+   20.98618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088257",
+  "name": "西湖街道",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   110.07245,
+   20.92587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088258",
+  "name": "新城街道",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   110.07491,
+   20.92174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088259",
+  "name": "杨家镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   109.96157,
+   20.89473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088260",
+  "name": "客路镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   110.00837,
+   21.08866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088261",
+  "name": "雷城街道",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   110.09518,
+   20.90325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088262",
+  "name": "龙门镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   110.02347,
+   20.69331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088263",
+  "name": "英利镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   110.08687,
+   20.57032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088264",
+  "name": "东里镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   110.3549,
+   20.78752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088265",
+  "name": "唐家镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   109.84845,
+   20.83958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088266",
+  "name": "松竹镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   110.05413,
+   20.84159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088267",
+  "name": "南兴镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   110.08485,
+   20.79474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088268",
+  "name": "北和镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   109.86677,
+   20.65285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088269",
+  "name": "乌石镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   109.8449,
+   20.55592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088270",
+  "name": "覃斗镇",
+  "parentDistrictAdcode": "440882",
+  "center": [
+   109.90963,
+   20.53131
+  ],
+  "radiusMeters": 3000
+ }
+]

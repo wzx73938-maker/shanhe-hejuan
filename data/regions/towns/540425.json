@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "54042550",
+  "name": "察瓦龙乡",
+  "parentDistrictAdcode": "540425",
+  "center": [
+   98.46425,
+   28.47574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042551",
+  "name": "Kibithu",
+  "parentDistrictAdcode": "540425",
+  "center": [
+   97.0169,
+   28.27907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042552",
+  "name": "竹瓦根镇",
+  "parentDistrictAdcode": "540425",
+  "center": [
+   97.45989,
+   28.65771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042553",
+  "name": "古玉乡",
+  "parentDistrictAdcode": "540425",
+  "center": [
+   97.22185,
+   29.14495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042554",
+  "name": "古拉乡",
+  "parentDistrictAdcode": "540425",
+  "center": [
+   97.95281,
+   29.02192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042555",
+  "name": "下察隅镇",
+  "parentDistrictAdcode": "540425",
+  "center": [
+   97.01693,
+   28.49969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042556",
+  "name": "上察隅镇",
+  "parentDistrictAdcode": "540425",
+  "center": [
+   96.7764,
+   28.71828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042557",
+  "name": "Chaglagam",
+  "parentDistrictAdcode": "540425",
+  "center": [
+   96.60581,
+   28.30612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042558",
+  "name": "Delei Bridge Point",
+  "parentDistrictAdcode": "540425",
+  "center": [
+   96.52388,
+   28.07771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042559",
+  "name": "Metengliang",
+  "parentDistrictAdcode": "540425",
+  "center": [
+   96.53274,
+   28.20167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042560",
+  "name": "Anini",
+  "parentDistrictAdcode": "540425",
+  "center": [
+   95.90496,
+   28.79339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042561",
+  "name": "Walong",
+  "parentDistrictAdcode": "540425",
+  "center": [
+   97.01694,
+   28.12534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042562",
+  "name": "Goiliang",
+  "parentDistrictAdcode": "540425",
+  "center": [
+   96.63916,
+   28.14155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042563",
+  "name": "Airfield Ziro Point",
+  "parentDistrictAdcode": "540425",
+  "center": [
+   96.54689,
+   28.07126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042564",
+  "name": "Hayuliang",
+  "parentDistrictAdcode": "540425",
+  "center": [
+   96.54311,
+   28.07228
+  ],
+  "radiusMeters": 3000
+ }
+]

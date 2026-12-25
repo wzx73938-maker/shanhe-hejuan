@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "44030950",
+  "name": "观湖街道",
+  "parentDistrictAdcode": "440309",
+  "center": [
+   114.07188,
+   22.69513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030951",
+  "name": "观澜街道",
+  "parentDistrictAdcode": "440309",
+  "center": [
+   114.05902,
+   22.7306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030952",
+  "name": "福城街道",
+  "parentDistrictAdcode": "440309",
+  "center": [
+   114.02578,
+   22.72946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030953",
+  "name": "大浪街道",
+  "parentDistrictAdcode": "440309",
+  "center": [
+   114.00707,
+   22.68034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030954",
+  "name": "龙华街道",
+  "parentDistrictAdcode": "440309",
+  "center": [
+   114.01953,
+   22.65595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030955",
+  "name": "民治街道",
+  "parentDistrictAdcode": "440309",
+  "center": [
+   114.03468,
+   22.62001
+  ],
+  "radiusMeters": 3000
+ }
+]

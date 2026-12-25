@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "53262750",
+  "name": "莲城镇",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   105.06587,
+   24.04804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262751",
+  "name": "八宝镇",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   105.43108,
+   23.7456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262752",
+  "name": "黑支果乡",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   105.17724,
+   23.63114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262753",
+  "name": "南屏镇",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   105.20162,
+   23.75866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262754",
+  "name": "珠琳镇",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   104.6597,
+   23.99028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262755",
+  "name": "旧莫乡",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   104.85878,
+   23.95322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262756",
+  "name": "珠街镇",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   104.90293,
+   23.7443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262757",
+  "name": "篆角乡",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   104.93105,
+   23.60849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262758",
+  "name": "者太乡",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   104.63117,
+   24.25794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262759",
+  "name": "底圩乡",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   104.88217,
+   24.27575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262760",
+  "name": "者兔乡",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   104.78441,
+   24.1364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262761",
+  "name": "那洒镇",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   104.81281,
+   23.7417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262762",
+  "name": "曙光乡",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   105.06628,
+   23.75245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262763",
+  "name": "董堡乡",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   105.14667,
+   23.9016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262764",
+  "name": "坝美镇",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   105.084,
+   24.26142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262765",
+  "name": "板蚌乡",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   105.47828,
+   23.91743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262766",
+  "name": "杨柳井乡",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   105.27544,
+   23.92627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262767",
+  "name": "五珠乡",
+  "parentDistrictAdcode": "532627",
+  "center": [
+   104.69126,
+   23.79999
+  ],
+  "radiusMeters": 3000
+ }
+]

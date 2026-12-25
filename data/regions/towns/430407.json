@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "43040750",
+  "name": "角山镇",
+  "parentDistrictAdcode": "430407",
+  "center": [
+   112.56446,
+   26.98075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040751",
+  "name": "青山街道",
+  "parentDistrictAdcode": "430407",
+  "center": [
+   112.60411,
+   26.90176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040752",
+  "name": "人民路街道",
+  "parentDistrictAdcode": "430407",
+  "center": [
+   112.6109,
+   26.89916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040753",
+  "name": "松木",
+  "parentDistrictAdcode": "430407",
+  "center": [
+   112.62024,
+   26.96522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040754",
+  "name": "潇湘街道",
+  "parentDistrictAdcode": "430407",
+  "center": [
+   112.61074,
+   26.90763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040755",
+  "name": "五一街道",
+  "parentDistrictAdcode": "430407",
+  "center": [
+   112.61872,
+   26.92128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040756",
+  "name": "合江街道",
+  "parentDistrictAdcode": "430407",
+  "center": [
+   112.64739,
+   26.93793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040757",
+  "name": "黄沙湾街道",
+  "parentDistrictAdcode": "430407",
+  "center": [
+   112.60153,
+   26.92438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040758",
+  "name": "金源街道",
+  "parentDistrictAdcode": "430407",
+  "center": [
+   112.62214,
+   26.96368
+  ],
+  "radiusMeters": 3000
+ }
+]

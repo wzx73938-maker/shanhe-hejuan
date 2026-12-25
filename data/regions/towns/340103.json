@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "34010350",
+  "name": "海棠街道",
+  "parentDistrictAdcode": "340103",
+  "center": [
+   117.27092,
+   31.89308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010351",
+  "name": "三十岗乡",
+  "parentDistrictAdcode": "340103",
+  "center": [
+   117.1257,
+   31.92791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010352",
+  "name": "四里河",
+  "parentDistrictAdcode": "340103",
+  "center": [
+   117.24837,
+   31.88464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010353",
+  "name": "双岗",
+  "parentDistrictAdcode": "340103",
+  "center": [
+   117.28434,
+   31.88458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010354",
+  "name": "大杨镇",
+  "parentDistrictAdcode": "340103",
+  "center": [
+   117.21253,
+   31.91856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010355",
+  "name": "庐阳经开区",
+  "parentDistrictAdcode": "340103",
+  "center": [
+   117.27221,
+   31.93995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010356",
+  "name": "三孝口",
+  "parentDistrictAdcode": "340103",
+  "center": [
+   117.27552,
+   31.86115
+  ],
+  "radiusMeters": 3000
+ }
+]

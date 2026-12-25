@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "22011250",
+  "name": "齐家镇",
+  "parentDistrictAdcode": "220112",
+  "center": [
+   125.71012,
+   43.68892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011251",
+  "name": "太平镇",
+  "parentDistrictAdcode": "220112",
+  "center": [
+   125.73697,
+   43.40534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011252",
+  "name": "鹿乡镇",
+  "parentDistrictAdcode": "220112",
+  "center": [
+   125.4896,
+   43.56514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011253",
+  "name": "平湖街道",
+  "parentDistrictAdcode": "220112",
+  "center": [
+   125.70866,
+   43.56409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011254",
+  "name": "山河街道",
+  "parentDistrictAdcode": "220112",
+  "center": [
+   125.92068,
+   43.42053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011255",
+  "name": "奢岭街道",
+  "parentDistrictAdcode": "220112",
+  "center": [
+   125.54786,
+   43.67621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011256",
+  "name": "双营子乡",
+  "parentDistrictAdcode": "220112",
+  "center": [
+   125.58715,
+   43.58573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011257",
+  "name": "云山街道",
+  "parentDistrictAdcode": "220112",
+  "center": [
+   125.65926,
+   43.53782
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "62112650",
+  "name": "禾驮镇",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   104.22559,
+   34.45633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112651",
+  "name": "闾井镇",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   104.5598,
+   34.31814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112652",
+  "name": "马坞镇",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   104.92072,
+   34.42896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112653",
+  "name": "麻子川镇",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   104.1133,
+   34.28124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112654",
+  "name": "申都乡",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   104.39616,
+   34.4052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112655",
+  "name": "寺沟镇",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   104.08213,
+   34.36431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112656",
+  "name": "锁龙乡",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   104.70744,
+   34.38154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112657",
+  "name": "蒲麻镇",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   104.41284,
+   34.53855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112658",
+  "name": "茶埠镇",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   104.09433,
+   34.48512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112659",
+  "name": "梅川镇",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   104.06961,
+   34.53992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112660",
+  "name": "维新镇",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   103.87206,
+   34.66724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112661",
+  "name": "西寨镇",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   103.80414,
+   34.49221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112662",
+  "name": "秦许乡",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   103.99775,
+   34.36776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112663",
+  "name": "十里镇",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   103.95538,
+   34.42142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112664",
+  "name": "西江镇",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   104.01396,
+   34.5639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112665",
+  "name": "清水镇",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   103.91107,
+   34.4531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112666",
+  "name": "中寨镇",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   103.96722,
+   34.64713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112667",
+  "name": "岷阳镇",
+  "parentDistrictAdcode": "621126",
+  "center": [
+   104.03653,
+   34.44037
+  ],
+  "radiusMeters": 3000
+ }
+]

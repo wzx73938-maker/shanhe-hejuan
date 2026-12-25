@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "37012450",
+  "name": "洪范池镇",
+  "parentDistrictAdcode": "370124",
+  "center": [
+   116.28861,
+   36.10475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37012451",
+  "name": "孝直镇",
+  "parentDistrictAdcode": "370124",
+  "center": [
+   116.45472,
+   36.11267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37012452",
+  "name": "榆山街道",
+  "parentDistrictAdcode": "370124",
+  "center": [
+   116.45733,
+   36.30189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37012453",
+  "name": "锦水街道",
+  "parentDistrictAdcode": "370124",
+  "center": [
+   116.42996,
+   36.26575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37012454",
+  "name": "安城镇",
+  "parentDistrictAdcode": "370124",
+  "center": [
+   116.50509,
+   36.29397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37012455",
+  "name": "玫瑰镇",
+  "parentDistrictAdcode": "370124",
+  "center": [
+   116.38414,
+   36.23845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37012456",
+  "name": "孔村镇",
+  "parentDistrictAdcode": "370124",
+  "center": [
+   116.4647,
+   36.17546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37012457",
+  "name": "东阿镇",
+  "parentDistrictAdcode": "370124",
+  "center": [
+   116.28577,
+   36.17751
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "14062350",
+  "name": "牛心堡乡",
+  "parentDistrictAdcode": "140623",
+  "center": [
+   112.53618,
+   40.05197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062351",
+  "name": "李达窑乡",
+  "parentDistrictAdcode": "140623",
+  "center": [
+   112.46142,
+   40.23759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062352",
+  "name": "威远镇",
+  "parentDistrictAdcode": "140623",
+  "center": [
+   112.34805,
+   39.95059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062353",
+  "name": "杨千河乡",
+  "parentDistrictAdcode": "140623",
+  "center": [
+   112.31471,
+   40.10279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062354",
+  "name": "右卫镇",
+  "parentDistrictAdcode": "140623",
+  "center": [
+   112.35135,
+   40.16259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062355",
+  "name": "元堡子镇",
+  "parentDistrictAdcode": "140623",
+  "center": [
+   112.57565,
+   39.77792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062356",
+  "name": "高家堡乡",
+  "parentDistrictAdcode": "140623",
+  "center": [
+   112.45701,
+   39.79645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062357",
+  "name": "新城镇",
+  "parentDistrictAdcode": "140623",
+  "center": [
+   112.47453,
+   39.98946
+  ],
+  "radiusMeters": 3000
+ }
+]

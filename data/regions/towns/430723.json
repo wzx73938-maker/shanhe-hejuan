@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "43072350",
+  "name": "涔南镇",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.77449,
+   29.74733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072351",
+  "name": "车溪乡",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.69646,
+   29.71423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072352",
+  "name": "大堰垱镇",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.63899,
+   29.74741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072353",
+  "name": "复兴厂镇",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.85118,
+   29.83167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072354",
+  "name": "金罗镇",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.60077,
+   29.82496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072355",
+  "name": "梦溪镇",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.82353,
+   29.75255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072356",
+  "name": "王家厂镇",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.54273,
+   29.76014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072357",
+  "name": "盐井镇",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.76517,
+   29.84018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072358",
+  "name": "澧南镇",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.72654,
+   29.59535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072359",
+  "name": "澧西街道",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.73204,
+   29.62711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072360",
+  "name": "如东镇",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.98865,
+   29.73286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072361",
+  "name": "码头铺镇",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.41435,
+   29.77074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072362",
+  "name": "甘溪滩镇",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.38604,
+   29.86408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072363",
+  "name": "城头山镇",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.65956,
+   29.66256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072364",
+  "name": "官垸镇",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   112.01332,
+   29.5561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072365",
+  "name": "澧澹街道",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.82713,
+   29.63183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072366",
+  "name": "小渡口镇",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.91345,
+   29.62697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072367",
+  "name": "火连坡镇",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.45981,
+   29.88174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072368",
+  "name": "澧阳街道",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.7571,
+   29.65186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072369",
+  "name": "澧浦街道",
+  "parentDistrictAdcode": "430723",
+  "center": [
+   111.77981,
+   29.64417
+  ],
+  "radiusMeters": 3000
+ }
+]

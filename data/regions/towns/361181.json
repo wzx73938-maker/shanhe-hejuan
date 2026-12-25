@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "36118150",
+  "name": "泗洲镇",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.70724,
+   29.05386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118151",
+  "name": "新岗山镇",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.92899,
+   29.10371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118152",
+  "name": "昄大乡",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   118.05019,
+   29.02249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118153",
+  "name": "李宅乡",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.9236,
+   29.00656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118154",
+  "name": "龙头山乡",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.84681,
+   28.94394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118155",
+  "name": "万村乡",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.47739,
+   28.71043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118156",
+  "name": "张村乡",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.56839,
+   28.85753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118157",
+  "name": "黄柏乡",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.44891,
+   28.8013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118158",
+  "name": "绕二镇",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.64484,
+   28.83454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118159",
+  "name": "香屯街道",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.54417,
+   29.00146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118160",
+  "name": "海口镇",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.81292,
+   29.09627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118161",
+  "name": "铜矿新区",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.6948,
+   29.0561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118162",
+  "name": "新营街道",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.62076,
+   28.92244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118163",
+  "name": "花桥镇",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.72072,
+   28.93086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118164",
+  "name": "银城街道",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.57847,
+   28.95132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118165",
+  "name": "大茅山镇",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.852,
+   28.91631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36118166",
+  "name": "铜矿街道",
+  "parentDistrictAdcode": "361181",
+  "center": [
+   117.71689,
+   29.03913
+  ],
+  "radiusMeters": 3000
+ }
+]

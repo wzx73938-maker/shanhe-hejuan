@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "51111250",
+  "name": "金山镇",
+  "parentDistrictAdcode": "511112",
+  "center": [
+   103.89715,
+   29.44185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111251",
+  "name": "金粟镇",
+  "parentDistrictAdcode": "511112",
+  "center": [
+   103.87027,
+   29.32436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111252",
+  "name": "竹根镇",
+  "parentDistrictAdcode": "511112",
+  "center": [
+   103.80888,
+   29.41869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111253",
+  "name": "石麟镇",
+  "parentDistrictAdcode": "511112",
+  "center": [
+   103.72436,
+   29.37289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111254",
+  "name": "西坝镇",
+  "parentDistrictAdcode": "511112",
+  "center": [
+   103.79692,
+   29.37869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111255",
+  "name": "冠英镇",
+  "parentDistrictAdcode": "511112",
+  "center": [
+   103.76937,
+   29.45854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111256",
+  "name": "蔡金镇",
+  "parentDistrictAdcode": "511112",
+  "center": [
+   103.71322,
+   29.43824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111257",
+  "name": "牛华镇",
+  "parentDistrictAdcode": "511112",
+  "center": [
+   103.80502,
+   29.45944
+  ],
+  "radiusMeters": 3000
+ }
+]

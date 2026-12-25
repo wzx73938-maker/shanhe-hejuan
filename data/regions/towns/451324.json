@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "45132450",
+  "name": "头排镇",
+  "parentDistrictAdcode": "451324",
+  "center": [
+   110.0587,
+   24.32671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132451",
+  "name": "长垌乡",
+  "parentDistrictAdcode": "451324",
+  "center": [
+   110.10686,
+   24.06909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132452",
+  "name": "大樟乡",
+  "parentDistrictAdcode": "451324",
+  "center": [
+   109.90988,
+   23.88446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132453",
+  "name": "金秀镇",
+  "parentDistrictAdcode": "451324",
+  "center": [
+   110.18847,
+   24.13023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132454",
+  "name": "六巷乡",
+  "parentDistrictAdcode": "451324",
+  "center": [
+   110.0675,
+   23.8957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132455",
+  "name": "罗香乡",
+  "parentDistrictAdcode": "451324",
+  "center": [
+   110.28081,
+   23.93631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132456",
+  "name": "三角乡",
+  "parentDistrictAdcode": "451324",
+  "center": [
+   110.12905,
+   24.25698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132457",
+  "name": "桐木镇",
+  "parentDistrictAdcode": "451324",
+  "center": [
+   109.98329,
+   24.19434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132458",
+  "name": "忠良乡",
+  "parentDistrictAdcode": "451324",
+  "center": [
+   110.36831,
+   24.17608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132459",
+  "name": "三江乡",
+  "parentDistrictAdcode": "451324",
+  "center": [
+   110.14297,
+   24.39807
+  ],
+  "radiusMeters": 3000
+ }
+]

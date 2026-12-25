@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "45122750",
+  "name": "巴马镇",
+  "parentDistrictAdcode": "451227",
+  "center": [
+   107.25294,
+   24.14116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122751",
+  "name": "燕洞镇",
+  "parentDistrictAdcode": "451227",
+  "center": [
+   107.16368,
+   24.02751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122752",
+  "name": "凤凰乡",
+  "parentDistrictAdcode": "451227",
+  "center": [
+   107.42283,
+   24.19861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122753",
+  "name": "甲篆镇",
+  "parentDistrictAdcode": "451227",
+  "center": [
+   107.12361,
+   24.21249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122754",
+  "name": "那社乡",
+  "parentDistrictAdcode": "451227",
+  "center": [
+   107.01994,
+   24.27717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122755",
+  "name": "所略乡",
+  "parentDistrictAdcode": "451227",
+  "center": [
+   107.00588,
+   24.088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122756",
+  "name": "西山乡",
+  "parentDistrictAdcode": "451227",
+  "center": [
+   107.19349,
+   24.23063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122757",
+  "name": "百林乡",
+  "parentDistrictAdcode": "451227",
+  "center": [
+   107.41328,
+   23.90586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122758",
+  "name": "那桃乡",
+  "parentDistrictAdcode": "451227",
+  "center": [
+   107.33485,
+   24.01369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122759",
+  "name": "东山乡",
+  "parentDistrictAdcode": "451227",
+  "center": [
+   107.53185,
+   24.22253
+  ],
+  "radiusMeters": 3000
+ }
+]

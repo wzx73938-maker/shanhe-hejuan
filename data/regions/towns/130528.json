@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "13052850",
+  "name": "贾家口镇",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   115.06805,
+   37.59461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052851",
+  "name": "东汪镇",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   115.02218,
+   37.5474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052852",
+  "name": "换马店镇",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   114.84879,
+   37.68135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052853",
+  "name": "苏家庄镇",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   115.09645,
+   37.75117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052854",
+  "name": "四芝兰镇",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   115.15795,
+   37.71536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052855",
+  "name": "侯口镇",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   115.15791,
+   37.55776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052856",
+  "name": "纪昌庄镇",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   115.16163,
+   37.67622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052857",
+  "name": "唐邱镇",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   114.98198,
+   37.68781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052858",
+  "name": "大陆村镇",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   115.04847,
+   37.66829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052859",
+  "name": "大曹庄镇",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   114.93387,
+   37.5567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052860",
+  "name": "徐家河乡",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   114.93365,
+   37.47137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052861",
+  "name": "北鱼乡",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   114.88468,
+   37.48535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052862",
+  "name": "耿庄桥镇",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   114.99006,
+   37.45408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052863",
+  "name": "北河庄镇",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   114.86906,
+   37.56369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052864",
+  "name": "河渠镇",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   114.83386,
+   37.59896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052865",
+  "name": "凤凰镇",
+  "parentDistrictAdcode": "130528",
+  "center": [
+   114.91663,
+   37.62716
+  ],
+  "radiusMeters": 3000
+ }
+]

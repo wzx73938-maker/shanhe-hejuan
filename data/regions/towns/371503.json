@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "37150350",
+  "name": "博平镇",
+  "parentDistrictAdcode": "371503",
+  "center": [
+   116.11733,
+   36.58594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37150351",
+  "name": "菜屯镇",
+  "parentDistrictAdcode": "371503",
+  "center": [
+   116.02526,
+   36.7279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37150352",
+  "name": "韩屯镇",
+  "parentDistrictAdcode": "371503",
+  "center": [
+   116.14518,
+   36.67137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37150353",
+  "name": "贾寨镇",
+  "parentDistrictAdcode": "371503",
+  "center": [
+   115.93984,
+   36.65258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37150354",
+  "name": "乐平铺镇",
+  "parentDistrictAdcode": "371503",
+  "center": [
+   116.25946,
+   36.45429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37150355",
+  "name": "冯官屯镇",
+  "parentDistrictAdcode": "371503",
+  "center": [
+   116.2904,
+   36.65839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37150356",
+  "name": "振兴街道",
+  "parentDistrictAdcode": "371503",
+  "center": [
+   116.2436,
+   36.56382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37150357",
+  "name": "信发街道",
+  "parentDistrictAdcode": "371503",
+  "center": [
+   116.26063,
+   36.61212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37150358",
+  "name": "温陈街道",
+  "parentDistrictAdcode": "371503",
+  "center": [
+   116.17699,
+   36.58312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37150359",
+  "name": "杜郎口镇",
+  "parentDistrictAdcode": "371503",
+  "center": [
+   116.38791,
+   36.56455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37150360",
+  "name": "胡屯镇",
+  "parentDistrictAdcode": "371503",
+  "center": [
+   116.22212,
+   36.66338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37150361",
+  "name": "肖家庄镇",
+  "parentDistrictAdcode": "371503",
+  "center": [
+   116.04665,
+   36.65376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37150362",
+  "name": "洪官屯镇",
+  "parentDistrictAdcode": "371503",
+  "center": [
+   115.97793,
+   36.57868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37150363",
+  "name": "杨官屯乡",
+  "parentDistrictAdcode": "371503",
+  "center": [
+   116.01029,
+   36.58621
+  ],
+  "radiusMeters": 3000
+ }
+]

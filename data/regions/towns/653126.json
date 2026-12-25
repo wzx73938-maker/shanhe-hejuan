@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "65312650",
+  "name": "依力克其乡 يىلىقچى",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.25252,
+   37.95014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312651",
+  "name": "柯克亚乡 كۆكيار",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.1862,
+   37.3946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312652",
+  "name": "宗朗乡 زوڭلاڭ",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.45431,
+   37.56603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312653",
+  "name": "乌夏巴什镇 ئۇششاقۋاش",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.43118,
+   37.41902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312654",
+  "name": "棋盘乡 چىپان",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   76.9087,
+   37.72619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312655",
+  "name": "伯西热克乡 بەشئىرىق",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.49424,
+   37.87166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312656",
+  "name": "铁提乡 تېتىر",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.43359,
+   37.85415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312657",
+  "name": "洛克乡 لوق",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.5505,
+   37.8593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312658",
+  "name": "恰尔巴格镇 چاھارباغ",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.34414,
+   37.97711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312659",
+  "name": "吐古其乡 تۆگىچى",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.44689,
+   37.91579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312660",
+  "name": "白杨镇",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.46502,
+   37.97413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312661",
+  "name": "萨依巴格乡 سايباغ",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.29335,
+   37.83816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312662",
+  "name": "江格勒斯乡 جاڭگال ئەسكى",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.50094,
+   38.05581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312663",
+  "name": "巴仁乡 بارىن",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.41908,
+   37.96319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312664",
+  "name": "依提木孔镇 يېتىملىقۇم",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.40115,
+   37.87951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312665",
+  "name": "金果镇 چاسا مىچىت",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.43427,
+   37.88379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312666",
+  "name": "乌吉热克乡 غوجىئىرىق",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.37849,
+   38.03203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312667",
+  "name": "夏合甫乡 شاخاپ",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.27706,
+   37.96525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312668",
+  "name": "杏花镇",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.33609,
+   37.32648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312669",
+  "name": "玉叶镇",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   76.68833,
+   36.9768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312670",
+  "name": "永康镇",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   76.98441,
+   36.84084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312671",
+  "name": "宝玉镇 باۋيۈ بازىرى",
+  "parentDistrictAdcode": "653126",
+  "center": [
+   77.00728,
+   36.44539
+  ],
+  "radiusMeters": 3000
+ }
+]

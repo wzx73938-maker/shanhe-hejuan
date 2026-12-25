@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "62072550",
+  "name": "大马营镇",
+  "parentDistrictAdcode": "620725",
+  "center": [
+   101.19215,
+   38.3408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072551",
+  "name": "霍城镇",
+  "parentDistrictAdcode": "620725",
+  "center": [
+   101.05398,
+   38.39831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072552",
+  "name": "山丹马场",
+  "parentDistrictAdcode": "620725",
+  "center": [
+   101.19082,
+   38.3269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072553",
+  "name": "位奇镇",
+  "parentDistrictAdcode": "620725",
+  "center": [
+   101.13386,
+   38.63279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072554",
+  "name": "东乐镇",
+  "parentDistrictAdcode": "620725",
+  "center": [
+   100.82478,
+   38.82483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072555",
+  "name": "陈户镇",
+  "parentDistrictAdcode": "620725",
+  "center": [
+   101.24125,
+   38.57946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072556",
+  "name": "老军乡",
+  "parentDistrictAdcode": "620725",
+  "center": [
+   101.38029,
+   38.5486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072557",
+  "name": "李桥乡",
+  "parentDistrictAdcode": "620725",
+  "center": [
+   101.10961,
+   38.47596
+  ],
+  "radiusMeters": 3000
+ }
+]

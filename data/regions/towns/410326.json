@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "41032650",
+  "name": "小店镇",
+  "parentDistrictAdcode": "410326",
+  "center": [
+   112.55472,
+   34.17414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032651",
+  "name": "柏树镇",
+  "parentDistrictAdcode": "410326",
+  "center": [
+   112.39072,
+   34.1326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032652",
+  "name": "大安工业园区",
+  "parentDistrictAdcode": "410326",
+  "center": [
+   112.57422,
+   34.30912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032653",
+  "name": "付店镇",
+  "parentDistrictAdcode": "410326",
+  "center": [
+   112.35816,
+   33.9312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032654",
+  "name": "上店镇",
+  "parentDistrictAdcode": "410326",
+  "center": [
+   112.41885,
+   34.11529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032655",
+  "name": "蔡店乡",
+  "parentDistrictAdcode": "410326",
+  "center": [
+   112.43343,
+   34.29247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032656",
+  "name": "靳村乡",
+  "parentDistrictAdcode": "410326",
+  "center": [
+   112.27105,
+   33.94794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032657",
+  "name": "刘店镇",
+  "parentDistrictAdcode": "410326",
+  "center": [
+   112.57301,
+   34.09041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032658",
+  "name": "内埠镇",
+  "parentDistrictAdcode": "410326",
+  "center": [
+   112.52673,
+   34.30137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032659",
+  "name": "三屯镇",
+  "parentDistrictAdcode": "410326",
+  "center": [
+   112.50511,
+   34.06446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032660",
+  "name": "十八盘乡",
+  "parentDistrictAdcode": "410326",
+  "center": [
+   112.40526,
+   34.03444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032661",
+  "name": "陶营镇",
+  "parentDistrictAdcode": "410326",
+  "center": [
+   112.50108,
+   34.26334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032662",
+  "name": "王坪乡",
+  "parentDistrictAdcode": "410326",
+  "center": [
+   112.46317,
+   33.92855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032663",
+  "name": "城关镇",
+  "parentDistrictAdcode": "410326",
+  "center": [
+   112.46452,
+   34.14898
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "adcode": "62060250",
+  "name": "黄羊镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.84807,
+   37.67288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060251",
+  "name": "永昌镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.59534,
+   38.06158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060252",
+  "name": "洪祥镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.53368,
+   38.12198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060253",
+  "name": "双城镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.59169,
+   38.1537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060254",
+  "name": "丰乐镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.36584,
+   38.07125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060255",
+  "name": "长城镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.90362,
+   37.91141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060256",
+  "name": "四坝镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.68394,
+   38.11107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060257",
+  "name": "谢河镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.77723,
+   37.69803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060258",
+  "name": "清源镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.80344,
+   37.88538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060259",
+  "name": "武南镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.72625,
+   37.82746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060260",
+  "name": "高坝镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.682,
+   37.88725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060261",
+  "name": "金羊镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.64387,
+   37.94584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060262",
+  "name": "和平镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.62557,
+   37.91422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060263",
+  "name": "羊下坝镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.66889,
+   38.00731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060264",
+  "name": "中坝镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.65762,
+   37.98396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060265",
+  "name": "永丰镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.46828,
+   38.01508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060266",
+  "name": "古城镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.64612,
+   37.74671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060267",
+  "name": "张义镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.66109,
+   37.52339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060268",
+  "name": "发放镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.69064,
+   37.93952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060269",
+  "name": "西营镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.43657,
+   37.97213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060270",
+  "name": "金沙镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.59904,
+   37.96324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060271",
+  "name": "怀安镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.53579,
+   37.97845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060272",
+  "name": "河东镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.7902,
+   37.75584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060273",
+  "name": "松树镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.54659,
+   37.94211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060274",
+  "name": "清水镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.73904,
+   37.8954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060275",
+  "name": "下双镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.71451,
+   38.07227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060276",
+  "name": "五和镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.50786,
+   38.04585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060277",
+  "name": "吴家井镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.98885,
+   37.79074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060278",
+  "name": "金河镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.81993,
+   37.81413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060279",
+  "name": "韩佐镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.68747,
+   37.77029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060280",
+  "name": "大柳镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.71797,
+   37.99268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060281",
+  "name": "柏树镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.56921,
+   37.90718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060282",
+  "name": "金塔镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.57657,
+   37.85765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060283",
+  "name": "九墩镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.73711,
+   38.14252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060284",
+  "name": "新华镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.60215,
+   37.82877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060285",
+  "name": "金山镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.25703,
+   38.07406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060286",
+  "name": "康宁镇",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.35512,
+   38.01896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62060287",
+  "name": "黄羊河街道",
+  "parentDistrictAdcode": "620602",
+  "center": [
+   102.88289,
+   37.76696
+  ],
+  "radiusMeters": 3000
+ }
+]

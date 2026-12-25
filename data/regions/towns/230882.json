@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "23088250",
+  "name": "二龙山镇",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   132.50099,
+   47.32291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088251",
+  "name": "兴隆岗镇",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   132.57316,
+   46.97395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088252",
+  "name": "向阳川镇",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   132.34633,
+   47.29474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088253",
+  "name": "头林镇",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   132.26145,
+   47.05756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088254",
+  "name": "宏胜镇",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   132.74207,
+   46.93398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088255",
+  "name": "锦山镇",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   131.75262,
+   47.05043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088256",
+  "name": "上街基镇",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   131.88642,
+   47.21556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088257",
+  "name": "砚山镇",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   132.19837,
+   47.15943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088258",
+  "name": "大榆树镇",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   132.15016,
+   47.28827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088259",
+  "name": "长安镇",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   131.97479,
+   47.13349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088260",
+  "name": "新建街道",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   132.48586,
+   47.3972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088261",
+  "name": "建三江",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   132.64134,
+   47.25629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088262",
+  "name": "创业农场",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   133.06453,
+   47.36741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088263",
+  "name": "大兴农场",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   132.87818,
+   46.98353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088264",
+  "name": "城东街道",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   132.04347,
+   47.2635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088265",
+  "name": "城西街道",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   132.02687,
+   47.24955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088266",
+  "name": "七星农场",
+  "parentDistrictAdcode": "230882",
+  "center": [
+   132.64096,
+   47.26945
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "53010350",
+  "name": "司家营",
+  "parentDistrictAdcode": "530103",
+  "center": [
+   102.74928,
+   25.10776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010351",
+  "name": "双龙街道",
+  "parentDistrictAdcode": "530103",
+  "center": [
+   102.84954,
+   25.11114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010352",
+  "name": "阿子营街道",
+  "parentDistrictAdcode": "530103",
+  "center": [
+   102.77948,
+   25.33727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010353",
+  "name": "滇源街道",
+  "parentDistrictAdcode": "530103",
+  "center": [
+   102.87851,
+   25.29222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010354",
+  "name": "东华街道",
+  "parentDistrictAdcode": "530103",
+  "center": [
+   102.73745,
+   25.05257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010355",
+  "name": "鼓楼街道",
+  "parentDistrictAdcode": "530103",
+  "center": [
+   102.72331,
+   25.04824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010356",
+  "name": "金辰街道",
+  "parentDistrictAdcode": "530103",
+  "center": [
+   102.74209,
+   25.08399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010357",
+  "name": "联盟街道",
+  "parentDistrictAdcode": "530103",
+  "center": [
+   102.72422,
+   25.06394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010358",
+  "name": "龙泉街道",
+  "parentDistrictAdcode": "530103",
+  "center": [
+   102.77988,
+   25.14204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010359",
+  "name": "青云街道",
+  "parentDistrictAdcode": "530103",
+  "center": [
+   102.7823,
+   25.06006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010360",
+  "name": "松华街道",
+  "parentDistrictAdcode": "530103",
+  "center": [
+   102.73987,
+   25.24336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010361",
+  "name": "茨坝街道",
+  "parentDistrictAdcode": "530103",
+  "center": [
+   102.74521,
+   25.1612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53010362",
+  "name": "拓东街道",
+  "parentDistrictAdcode": "530103",
+  "center": [
+   102.72549,
+   25.0385
+  ],
+  "radiusMeters": 3000
+ }
+]

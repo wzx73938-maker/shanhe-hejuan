@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "35062950",
+  "name": "华丰镇",
+  "parentDistrictAdcode": "350629",
+  "center": [
+   117.53843,
+   25.00104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062951",
+  "name": "高车乡",
+  "parentDistrictAdcode": "350629",
+  "center": [
+   117.4757,
+   24.8769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062952",
+  "name": "高安镇",
+  "parentDistrictAdcode": "350629",
+  "center": [
+   117.39994,
+   24.85457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062953",
+  "name": "湖林乡",
+  "parentDistrictAdcode": "350629",
+  "center": [
+   117.55421,
+   25.11365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062954",
+  "name": "沙建镇",
+  "parentDistrictAdcode": "350629",
+  "center": [
+   117.56119,
+   24.71256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062955",
+  "name": "仙都镇",
+  "parentDistrictAdcode": "350629",
+  "center": [
+   117.65256,
+   25.02092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062956",
+  "name": "新圩镇",
+  "parentDistrictAdcode": "350629",
+  "center": [
+   117.55838,
+   24.92753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062957",
+  "name": "丰山镇",
+  "parentDistrictAdcode": "350629",
+  "center": [
+   117.63525,
+   24.65187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062958",
+  "name": "马坑乡",
+  "parentDistrictAdcode": "350629",
+  "center": [
+   117.35575,
+   24.9574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062959",
+  "name": "福建土楼华安旅游区",
+  "parentDistrictAdcode": "350629",
+  "center": [
+   117.70523,
+   25.0389
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,292 @@
+[
+ {
+  "adcode": "43128150",
+  "name": "安江镇",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.14351,
+   27.31732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128151",
+  "name": "托口镇",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   109.62988,
+   27.11251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128152",
+  "name": "沙湾乡",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.06207,
+   27.19965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128153",
+  "name": "江市镇",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   109.7409,
+   27.12498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128154",
+  "name": "龙船塘乡",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.14523,
+   27.1136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128155",
+  "name": "深渡乡",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.09419,
+   27.12907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128156",
+  "name": "雪峰镇",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.28968,
+   27.33383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128157",
+  "name": "茅渡乡",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.20259,
+   27.36875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128158",
+  "name": "岔头乡",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.15278,
+   27.36294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128159",
+  "name": "群峰乡",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.32495,
+   27.36878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128160",
+  "name": "硖洲",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.1641,
+   27.31141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128161",
+  "name": "黔城镇",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   109.8288,
+   27.20279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128162",
+  "name": "塘湾镇",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.45215,
+   27.26477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128163",
+  "name": "洗马乡",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.46708,
+   27.3107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128164",
+  "name": "沅河镇",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   109.6726,
+   27.1939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128165",
+  "name": "沅江路街道",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.00053,
+   27.1175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128166",
+  "name": "河滨路街道",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.0134,
+   27.1118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128167",
+  "name": "高坡街街道",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.00208,
+   27.11168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128168",
+  "name": "新街街道",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.00511,
+   27.10842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128169",
+  "name": "横岩乡",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   109.91701,
+   27.13845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128170",
+  "name": "岩垅乡",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   109.76963,
+   27.22153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128171",
+  "name": "红岩",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   109.82519,
+   27.26412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128172",
+  "name": "太平乡",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.06669,
+   27.24366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128173",
+  "name": "大崇乡",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.19615,
+   27.27338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128174",
+  "name": "熟坪乡",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.16772,
+   27.19241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128175",
+  "name": "湾溪乡",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.40903,
+   27.41064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128176",
+  "name": "铁山乡",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.31054,
+   27.27399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128177",
+  "name": "龙田",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.11495,
+   27.30625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43128178",
+  "name": "桂花园乡",
+  "parentDistrictAdcode": "431281",
+  "center": [
+   110.01655,
+   27.11152
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "65282350",
+  "name": "蒲昌镇",
+  "parentDistrictAdcode": "652823",
+  "center": [
+   87.6945,
+   40.64587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282351",
+  "name": "三十五团(旧)",
+  "parentDistrictAdcode": "652823",
+  "center": [
+   87.80925,
+   40.65754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282352",
+  "name": "塔里木乡 تارىم",
+  "parentDistrictAdcode": "652823",
+  "center": [
+   86.27348,
+   41.29144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282353",
+  "name": "兴平镇 شىڭپىڭ",
+  "parentDistrictAdcode": "652823",
+  "center": [
+   86.29596,
+   41.33799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282354",
+  "name": "团结镇 ئىتتىپاق",
+  "parentDistrictAdcode": "652823",
+  "center": [
+   86.26439,
+   41.32544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282355",
+  "name": "墩阔坦乡 دۆڭقوتان",
+  "parentDistrictAdcode": "652823",
+  "center": [
+   86.06966,
+   41.16281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282356",
+  "name": "喀尔曲尕乡 قارچۇغا",
+  "parentDistrictAdcode": "652823",
+  "center": [
+   85.34434,
+   40.95852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282357",
+  "name": "阿克苏普乡 ئاقسوپى",
+  "parentDistrictAdcode": "652823",
+  "center": [
+   86.56297,
+   41.26998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282358",
+  "name": "古勒巴格乡 گۈلباغ",
+  "parentDistrictAdcode": "652823",
+  "center": [
+   86.1688,
+   41.35074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282359",
+  "name": "罗杨镇",
+  "parentDistrictAdcode": "652823",
+  "center": [
+   86.95203,
+   40.88386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282360",
+  "name": "三十二团(旧)",
+  "parentDistrictAdcode": "652823",
+  "center": [
+   87.08123,
+   40.83815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282361",
+  "name": "营盘镇",
+  "parentDistrictAdcode": "652823",
+  "center": [
+   87.19581,
+   40.83216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282362",
+  "name": "尉犁镇 لوپنۇر بازىرى",
+  "parentDistrictAdcode": "652823",
+  "center": [
+   86.2598,
+   41.3371
+  ],
+  "radiusMeters": 3000
+ }
+]

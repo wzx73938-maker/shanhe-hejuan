@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "34182450",
+  "name": "伏岭镇",
+  "parentDistrictAdcode": "341824",
+  "center": [
+   118.73376,
+   30.1364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182451",
+  "name": "荆州乡",
+  "parentDistrictAdcode": "341824",
+  "center": [
+   118.86746,
+   30.18906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182452",
+  "name": "扬溪镇",
+  "parentDistrictAdcode": "341824",
+  "center": [
+   118.64793,
+   30.15334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182453",
+  "name": "金沙镇",
+  "parentDistrictAdcode": "341824",
+  "center": [
+   118.73666,
+   30.26034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182454",
+  "name": "临溪镇",
+  "parentDistrictAdcode": "341824",
+  "center": [
+   118.54121,
+   29.98789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182455",
+  "name": "华阳镇",
+  "parentDistrictAdcode": "341824",
+  "center": [
+   118.59652,
+   30.06529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182456",
+  "name": "瀛洲镇",
+  "parentDistrictAdcode": "341824",
+  "center": [
+   118.64727,
+   30.05874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182457",
+  "name": "长安镇",
+  "parentDistrictAdcode": "341824",
+  "center": [
+   118.52867,
+   30.14604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182458",
+  "name": "上庄镇",
+  "parentDistrictAdcode": "341824",
+  "center": [
+   118.44,
+   30.12199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182459",
+  "name": "板桥头乡",
+  "parentDistrictAdcode": "341824",
+  "center": [
+   118.60676,
+   30.19574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182460",
+  "name": "家朋乡",
+  "parentDistrictAdcode": "341824",
+  "center": [
+   118.81557,
+   30.23733
+  ],
+  "radiusMeters": 3000
+ }
+]

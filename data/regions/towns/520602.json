@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "52060250",
+  "name": "川硐街道",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.23195,
+   27.8118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060251",
+  "name": "滑石乡",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.32232,
+   27.8077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060252",
+  "name": "漾头镇",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.42426,
+   27.69298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060253",
+  "name": "云场坪镇",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.35959,
+   27.75714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060254",
+  "name": "六龙山乡",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.32878,
+   27.62728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060255",
+  "name": "瓦屋乡",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.39781,
+   27.63486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060256",
+  "name": "市中街道",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.19237,
+   27.71757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060257",
+  "name": "坝黄镇",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.03049,
+   27.71554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060258",
+  "name": "桐木坪乡",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.07362,
+   27.65414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060259",
+  "name": "仁山街道",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.16113,
+   27.69063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060260",
+  "name": "和平乡",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.10138,
+   27.78077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060261",
+  "name": "正光街道",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.25203,
+   27.75372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060262",
+  "name": "铜兴街道",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.18769,
+   27.69193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060263",
+  "name": "灯塔街道",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.25865,
+   27.73316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060264",
+  "name": "河西街道",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.17893,
+   27.72218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060265",
+  "name": "环北街道",
+  "parentDistrictAdcode": "520602",
+  "center": [
+   109.19551,
+   27.72364
+  ],
+  "radiusMeters": 3000
+ }
+]

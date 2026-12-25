@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "53042850",
+  "name": "甘庄街道",
+  "parentDistrictAdcode": "530428",
+  "center": [
+   102.0384,
+   23.75841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042851",
+  "name": "洼垤乡",
+  "parentDistrictAdcode": "530428",
+  "center": [
+   102.28565,
+   23.53995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042852",
+  "name": "因远镇",
+  "parentDistrictAdcode": "530428",
+  "center": [
+   101.85055,
+   23.40285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042853",
+  "name": "那诺乡",
+  "parentDistrictAdcode": "530428",
+  "center": [
+   102.11835,
+   23.38407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042854",
+  "name": "羊街乡",
+  "parentDistrictAdcode": "530428",
+  "center": [
+   102.05613,
+   23.43831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042855",
+  "name": "红河街道",
+  "parentDistrictAdcode": "530428",
+  "center": [
+   102.00525,
+   23.59708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042856",
+  "name": "曼来镇",
+  "parentDistrictAdcode": "530428",
+  "center": [
+   101.87929,
+   23.65594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042857",
+  "name": "青龙厂",
+  "parentDistrictAdcode": "530428",
+  "center": [
+   102.00345,
+   23.69457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042858",
+  "name": "咪哩乡",
+  "parentDistrictAdcode": "530428",
+  "center": [
+   101.85204,
+   23.5028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042859",
+  "name": "龙潭乡",
+  "parentDistrictAdcode": "530428",
+  "center": [
+   102.17039,
+   23.6529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042860",
+  "name": "澧江街道",
+  "parentDistrictAdcode": "530428",
+  "center": [
+   102.01141,
+   23.59649
+  ],
+  "radiusMeters": 3000
+ }
+]

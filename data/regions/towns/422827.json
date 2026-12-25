@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "42282750",
+  "name": "大河镇",
+  "parentDistrictAdcode": "422827",
+  "center": [
+   109.18148,
+   29.42865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282751",
+  "name": "旧司镇",
+  "parentDistrictAdcode": "422827",
+  "center": [
+   109.25784,
+   29.43058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282752",
+  "name": "绿水镇",
+  "parentDistrictAdcode": "422827",
+  "center": [
+   109.31505,
+   29.37644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282753",
+  "name": "翔凤镇",
+  "parentDistrictAdcode": "422827",
+  "center": [
+   109.40761,
+   29.5051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282754",
+  "name": "革勒车镇",
+  "parentDistrictAdcode": "422827",
+  "center": [
+   109.25141,
+   29.54717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282755",
+  "name": "三胡乡",
+  "parentDistrictAdcode": "422827",
+  "center": [
+   109.33118,
+   29.57286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282756",
+  "name": "百福司镇",
+  "parentDistrictAdcode": "422827",
+  "center": [
+   109.2241,
+   29.20119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282757",
+  "name": "漫水乡",
+  "parentDistrictAdcode": "422827",
+  "center": [
+   109.27642,
+   29.2758
+  ],
+  "radiusMeters": 3000
+ }
+]

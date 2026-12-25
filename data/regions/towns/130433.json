@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "13043350",
+  "name": "寿山寺镇",
+  "parentDistrictAdcode": "130433",
+  "center": [
+   115.22095,
+   36.54844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043351",
+  "name": "房寨镇",
+  "parentDistrictAdcode": "130433",
+  "center": [
+   115.1998,
+   36.51566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043352",
+  "name": "南徐村乡",
+  "parentDistrictAdcode": "130433",
+  "center": [
+   115.33353,
+   36.62892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043353",
+  "name": "王桥镇",
+  "parentDistrictAdcode": "130433",
+  "center": [
+   115.23831,
+   36.50463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043354",
+  "name": "路桥乡",
+  "parentDistrictAdcode": "130433",
+  "center": [
+   115.35048,
+   36.68226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043355",
+  "name": "魏僧寨镇",
+  "parentDistrictAdcode": "130433",
+  "center": [
+   115.38796,
+   36.71455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043356",
+  "name": "柴堡镇",
+  "parentDistrictAdcode": "130433",
+  "center": [
+   115.26833,
+   36.60064
+  ],
+  "radiusMeters": 3000
+ }
+]

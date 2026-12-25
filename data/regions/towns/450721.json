@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "45072150",
+  "name": "陆屋镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   108.95013,
+   22.28094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072151",
+  "name": "太平镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   108.81181,
+   22.42853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072152",
+  "name": "旧州镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   108.94113,
+   22.39734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072153",
+  "name": "丰塘镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   109.31385,
+   22.56215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072154",
+  "name": "平南镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   109.21337,
+   22.51176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072155",
+  "name": "檀圩镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   109.20616,
+   22.3421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072156",
+  "name": "石塘镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   109.50706,
+   22.58342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072157",
+  "name": "沙坪镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   108.9654,
+   22.51836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072158",
+  "name": "武利镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   109.23787,
+   22.1567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072159",
+  "name": "伯劳镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   109.11711,
+   22.11179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072160",
+  "name": "三隆镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   109.03349,
+   22.27913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072161",
+  "name": "烟墩镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   109.08482,
+   22.4782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072162",
+  "name": "平山镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   109.4333,
+   22.51123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072163",
+  "name": "文利镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   109.26308,
+   22.01726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072164",
+  "name": "灵城街道",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   109.29818,
+   22.42284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072165",
+  "name": "三海街道",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   109.28378,
+   22.40503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072166",
+  "name": "新圩镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   109.29261,
+   22.37673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072167",
+  "name": "佛子镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   109.38135,
+   22.44022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45072168",
+  "name": "那隆镇",
+  "parentDistrictAdcode": "450721",
+  "center": [
+   109.11093,
+   22.32742
+  ],
+  "radiusMeters": 3000
+ }
+]

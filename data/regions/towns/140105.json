@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "14010550",
+  "name": "北格镇",
+  "parentDistrictAdcode": "140105",
+  "center": [
+   112.53832,
+   37.63738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010551",
+  "name": "刘家堡乡",
+  "parentDistrictAdcode": "140105",
+  "center": [
+   112.47455,
+   37.64937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010552",
+  "name": "西温庄乡",
+  "parentDistrictAdcode": "140105",
+  "center": [
+   112.62824,
+   37.7274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010553",
+  "name": "北营街道",
+  "parentDistrictAdcode": "140105",
+  "center": [
+   112.64628,
+   37.8085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010554",
+  "name": "黄陵街道",
+  "parentDistrictAdcode": "140105",
+  "center": [
+   112.6172,
+   37.7755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010555",
+  "name": "龙城街道",
+  "parentDistrictAdcode": "140105",
+  "center": [
+   112.57405,
+   37.76851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010556",
+  "name": "平阳路街道",
+  "parentDistrictAdcode": "140105",
+  "center": [
+   112.54997,
+   37.8134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010557",
+  "name": "坞城街道",
+  "parentDistrictAdcode": "140105",
+  "center": [
+   112.57973,
+   37.80579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010558",
+  "name": "小店街道",
+  "parentDistrictAdcode": "140105",
+  "center": [
+   112.56417,
+   37.73163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010559",
+  "name": "营盘街道",
+  "parentDistrictAdcode": "140105",
+  "center": [
+   112.57189,
+   37.83181
+  ],
+  "radiusMeters": 3000
+ }
+]

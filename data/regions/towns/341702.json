@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "34170250",
+  "name": "牌楼镇",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.30141,
+   30.34965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170251",
+  "name": "唐田镇",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.20538,
+   30.36036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170252",
+  "name": "涓桥镇",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.41417,
+   30.52372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170253",
+  "name": "殷汇镇",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.35498,
+   30.47355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170254",
+  "name": "乌沙镇",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.30234,
+   30.64673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170255",
+  "name": "梅街镇",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.57755,
+   30.45772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170256",
+  "name": "梅村镇",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.53812,
+   30.39431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170257",
+  "name": "棠溪镇",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.6151,
+   30.34415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170258",
+  "name": "江口街道",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.56025,
+   30.69393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170259",
+  "name": "梅龙",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.63841,
+   30.76472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170260",
+  "name": "池阳街道",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.47987,
+   30.65275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170261",
+  "name": "秋浦街道",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.49342,
+   30.65227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170262",
+  "name": "里山街道",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.51001,
+   30.59615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170263",
+  "name": "秋江街道",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.37717,
+   30.61838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170264",
+  "name": "马衙",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.61626,
+   30.63679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170265",
+  "name": "墩上",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.72162,
+   30.63013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170266",
+  "name": "池州国家级经济技术开发区",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.50619,
+   30.67596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170267",
+  "name": "牛头山镇",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.23797,
+   30.48203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170268",
+  "name": "清溪",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.50301,
+   30.61577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170269",
+  "name": "清风街道",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.49072,
+   30.65948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170270",
+  "name": "杏花村街道",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.47396,
+   30.65796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34170271",
+  "name": "梅里",
+  "parentDistrictAdcode": "341702",
+  "center": [
+   117.44469,
+   30.64906
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "64010450",
+  "name": "掌政镇",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.3618,
+   38.4039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010451",
+  "name": "大新镇",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.31472,
+   38.44366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010452",
+  "name": "月牙湖乡",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.56722,
+   38.59932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010453",
+  "name": "凤凰北街街道",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.26307,
+   38.48071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010454",
+  "name": "通贵乡",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.49079,
+   38.49609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010455",
+  "name": "解放西街街道",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.272,
+   38.47087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010456",
+  "name": "文化街街道",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.28557,
+   38.47117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010457",
+  "name": "富宁街街道",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.26795,
+   38.46679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010458",
+  "name": "新华街街道",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.28232,
+   38.46359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010459",
+  "name": "前进街街道",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.27537,
+   38.46554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010460",
+  "name": "玉皇阁北街街道",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.28998,
+   38.47655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010461",
+  "name": "丽景街街道",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.2921,
+   38.49038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010462",
+  "name": "胜利街街道",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.27428,
+   38.4317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010463",
+  "name": "银古路街道",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.2942,
+   38.45277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010464",
+  "name": "中山南街街道",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.29053,
+   38.46282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010465",
+  "name": "苏银产业园",
+  "parentDistrictAdcode": "640104",
+  "center": [
+   106.50343,
+   38.36334
+  ],
+  "radiusMeters": 3000
+ }
+]

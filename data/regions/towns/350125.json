@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "35012550",
+  "name": "白云乡",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.91075,
+   26.03318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012551",
+  "name": "长庆镇",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.58451,
+   25.88124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012552",
+  "name": "城峰镇",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.96358,
+   25.86825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012553",
+  "name": "丹云乡",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   119.02784,
+   25.99058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012554",
+  "name": "东洋乡",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.64547,
+   25.91043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012555",
+  "name": "富泉乡",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.88714,
+   25.83786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012556",
+  "name": "盖洋乡",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.48934,
+   25.83693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012557",
+  "name": "葛岭镇",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   119.08173,
+   25.87872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012558",
+  "name": "红星乡",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.84194,
+   25.99069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012559",
+  "name": "岭路乡",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.93851,
+   25.81681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012560",
+  "name": "盘谷乡",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.8064,
+   25.97462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012561",
+  "name": "清凉镇",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.92512,
+   25.89838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012562",
+  "name": "嵩口镇",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.58946,
+   25.80092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012563",
+  "name": "同安镇",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.76172,
+   25.83347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012564",
+  "name": "霞拔乡",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.69354,
+   25.92474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012565",
+  "name": "大洋镇",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.78404,
+   25.9137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012566",
+  "name": "赤锡乡",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.86094,
+   25.77714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012567",
+  "name": "梧桐镇",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.749,
+   25.72723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012568",
+  "name": "洑口乡",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.47257,
+   25.75947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012569",
+  "name": "塘前乡",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   119.15607,
+   25.86376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012570",
+  "name": "樟城镇",
+  "parentDistrictAdcode": "350125",
+  "center": [
+   118.93512,
+   25.86782
+  ],
+  "radiusMeters": 3000
+ }
+]

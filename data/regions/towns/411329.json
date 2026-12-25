@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "41132950",
+  "name": "汉城街道",
+  "parentDistrictAdcode": "411329",
+  "center": [
+   112.36688,
+   32.51058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132951",
+  "name": "王集镇",
+  "parentDistrictAdcode": "411329",
+  "center": [
+   112.30666,
+   32.61682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132952",
+  "name": "王庄镇",
+  "parentDistrictAdcode": "411329",
+  "center": [
+   112.42811,
+   32.39381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132953",
+  "name": "樊集乡",
+  "parentDistrictAdcode": "411329",
+  "center": [
+   112.42091,
+   32.62701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132954",
+  "name": "沙堰镇",
+  "parentDistrictAdcode": "411329",
+  "center": [
+   112.46302,
+   32.60397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132955",
+  "name": "新甸铺镇",
+  "parentDistrictAdcode": "411329",
+  "center": [
+   112.30995,
+   32.40943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132956",
+  "name": "城郊乡",
+  "parentDistrictAdcode": "411329",
+  "center": [
+   112.35848,
+   32.48531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132957",
+  "name": "汉华街道",
+  "parentDistrictAdcode": "411329",
+  "center": [
+   112.3801,
+   32.53137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132958",
+  "name": "溧河铺镇",
+  "parentDistrictAdcode": "411329",
+  "center": [
+   112.46503,
+   32.51556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132959",
+  "name": "前高庙乡",
+  "parentDistrictAdcode": "411329",
+  "center": [
+   112.51785,
+   32.4913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132960",
+  "name": "上港乡",
+  "parentDistrictAdcode": "411329",
+  "center": [
+   112.32298,
+   32.50021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132961",
+  "name": "上庄乡",
+  "parentDistrictAdcode": "411329",
+  "center": [
+   112.3761,
+   32.65245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132962",
+  "name": "施庵镇",
+  "parentDistrictAdcode": "411329",
+  "center": [
+   112.55076,
+   32.59214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132963",
+  "name": "歪子镇",
+  "parentDistrictAdcode": "411329",
+  "center": [
+   112.38812,
+   32.7284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132964",
+  "name": "五星镇",
+  "parentDistrictAdcode": "411329",
+  "center": [
+   112.39409,
+   32.40751
+  ],
+  "radiusMeters": 3000
+ }
+]

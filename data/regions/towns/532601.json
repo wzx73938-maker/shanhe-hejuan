@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "53260150",
+  "name": "平坝镇",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   104.1004,
+   23.24128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260151",
+  "name": "马塘镇",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   104.05296,
+   23.49502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260152",
+  "name": "古木镇",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   104.26432,
+   23.26155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260153",
+  "name": "坝心彝族乡",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   104.02955,
+   23.38512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260154",
+  "name": "东山彝族乡",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   104.28043,
+   23.40064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260155",
+  "name": "开化街道",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   104.24988,
+   23.36933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260156",
+  "name": "卧龙街道",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   104.2385,
+   23.37919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260157",
+  "name": "新平街道",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   104.26407,
+   23.35471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260158",
+  "name": "德厚镇",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   103.86884,
+   23.58057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260159",
+  "name": "红甸回族乡",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   103.98462,
+   23.63678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260160",
+  "name": "小街镇",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   104.02711,
+   23.25787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260161",
+  "name": "追栗街镇",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   104.38414,
+   23.3021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260162",
+  "name": "薄竹镇",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   103.945,
+   23.47556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260163",
+  "name": "秉烈彝族乡",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   104.08891,
+   23.61691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260164",
+  "name": "柳井彝族乡",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   104.30167,
+   23.19242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260165",
+  "name": "喜古乡",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   104.09124,
+   23.40411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53260166",
+  "name": "新街乡",
+  "parentDistrictAdcode": "532601",
+  "center": [
+   104.01618,
+   23.19897
+  ],
+  "radiusMeters": 3000
+ }
+]

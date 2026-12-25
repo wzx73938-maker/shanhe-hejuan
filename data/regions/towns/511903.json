@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "51190350",
+  "name": "九镇",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.43314,
+   31.86285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190351",
+  "name": "上八庙镇",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.56306,
+   31.85768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190352",
+  "name": "渔溪镇",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.48603,
+   31.81778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190353",
+  "name": "下八庙镇",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.47049,
+   31.634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190354",
+  "name": "花丛镇",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.47553,
+   31.69692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190355",
+  "name": "茶坝镇",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.57745,
+   31.58487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190356",
+  "name": "群乐镇",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.60546,
+   31.52946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190357",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.64659,
+   31.71352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190358",
+  "name": "玉山镇",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.71047,
+   31.64154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190359",
+  "name": "关公镇",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.65472,
+   31.60427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190360",
+  "name": "双胜镇",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.58899,
+   31.63529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190361",
+  "name": "柳林镇",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.55036,
+   31.70755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190362",
+  "name": "雪山镇",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.48162,
+   31.89279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190363",
+  "name": "尹家镇",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.43892,
+   31.65893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190364",
+  "name": "登科街道",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.63724,
+   31.78904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190365",
+  "name": "文治街道",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.62591,
+   31.79267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190366",
+  "name": "司城街道",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.61064,
+   31.81057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190367",
+  "name": "明阳镇",
+  "parentDistrictAdcode": "511903",
+  "center": [
+   106.59932,
+   31.74161
+  ],
+  "radiusMeters": 3000
+ }
+]

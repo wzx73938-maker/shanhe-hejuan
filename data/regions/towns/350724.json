@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "35072450",
+  "name": "花桥乡",
+  "parentDistrictAdcode": "350724",
+  "center": [
+   118.7215,
+   27.59164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072451",
+  "name": "旧县乡",
+  "parentDistrictAdcode": "350724",
+  "center": [
+   118.86074,
+   27.60203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072452",
+  "name": "渭田镇",
+  "parentDistrictAdcode": "350724",
+  "center": [
+   118.79229,
+   27.70833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072453",
+  "name": "溪东乡",
+  "parentDistrictAdcode": "350724",
+  "center": [
+   118.7827,
+   27.74797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072454",
+  "name": "祖墩乡",
+  "parentDistrictAdcode": "350724",
+  "center": [
+   118.6984,
+   27.64905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072455",
+  "name": "河东乡",
+  "parentDistrictAdcode": "350724",
+  "center": [
+   118.79564,
+   27.52259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072456",
+  "name": "松源街道",
+  "parentDistrictAdcode": "350724",
+  "center": [
+   118.7814,
+   27.52407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072457",
+  "name": "郑墩镇",
+  "parentDistrictAdcode": "350724",
+  "center": [
+   118.70262,
+   27.49236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072458",
+  "name": "茶平乡",
+  "parentDistrictAdcode": "350724",
+  "center": [
+   118.81836,
+   27.47644
+  ],
+  "radiusMeters": 3000
+ }
+]

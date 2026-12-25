@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "33040250",
+  "name": "新篁",
+  "parentDistrictAdcode": "330402",
+  "center": [
+   120.92299,
+   30.61859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33040251",
+  "name": "余新镇",
+  "parentDistrictAdcode": "330402",
+  "center": [
+   120.79431,
+   30.66664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33040252",
+  "name": "新丰镇",
+  "parentDistrictAdcode": "330402",
+  "center": [
+   120.92311,
+   30.70785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33040253",
+  "name": "大桥镇",
+  "parentDistrictAdcode": "330402",
+  "center": [
+   120.8567,
+   30.74653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33040254",
+  "name": "凤桥镇",
+  "parentDistrictAdcode": "330402",
+  "center": [
+   120.85957,
+   30.65633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33040255",
+  "name": "七星街道",
+  "parentDistrictAdcode": "330402",
+  "center": [
+   120.81874,
+   30.81217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33040256",
+  "name": "世合理想大地",
+  "parentDistrictAdcode": "330402",
+  "center": [
+   120.85543,
+   30.70131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33040257",
+  "name": "长水街道",
+  "parentDistrictAdcode": "330402",
+  "center": [
+   120.75758,
+   30.72793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33040258",
+  "name": "城南街道",
+  "parentDistrictAdcode": "330402",
+  "center": [
+   120.73626,
+   30.7326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33040259",
+  "name": "东栅街道",
+  "parentDistrictAdcode": "330402",
+  "center": [
+   120.77466,
+   30.73747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33040260",
+  "name": "南湖街道",
+  "parentDistrictAdcode": "330402",
+  "center": [
+   120.77007,
+   30.75614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33040261",
+  "name": "禾兴街道",
+  "parentDistrictAdcode": "330402",
+  "center": [
+   120.73913,
+   30.76081
+  ],
+  "radiusMeters": 3000
+ }
+]

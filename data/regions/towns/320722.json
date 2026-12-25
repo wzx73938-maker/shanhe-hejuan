@@ -1,0 +1,262 @@
+[
+ {
+  "adcode": "32072250",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.68061,
+   34.60102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072251",
+  "name": "安峰镇",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.75602,
+   34.38447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072252",
+  "name": "曲阳镇",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.71434,
+   34.45073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072253",
+  "name": "石湖乡",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.66664,
+   34.49369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072254",
+  "name": "房山镇",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.84772,
+   34.45445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072255",
+  "name": "平明镇",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.96543,
+   34.47094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072256",
+  "name": "青湖镇",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.83248,
+   34.67154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072257",
+  "name": "白塔埠镇",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.93994,
+   34.57241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072258",
+  "name": "黄川镇",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.92155,
+   34.70754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072259",
+  "name": "双店镇",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.58747,
+   34.59736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072260",
+  "name": "驼峰乡",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.84821,
+   34.54292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072261",
+  "name": "桃林镇",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.48602,
+   34.51155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072262",
+  "name": "山左口镇",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.48547,
+   34.59581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072263",
+  "name": "石梁河镇",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.86384,
+   34.75691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072264",
+  "name": "石榴街道",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.77447,
+   34.56633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072265",
+  "name": "张湾乡",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   119.04982,
+   34.50134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072266",
+  "name": "牛山街道",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.74307,
+   34.52179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072267",
+  "name": "洪庄镇",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.59505,
+   34.46938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072268",
+  "name": "李埝乡",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.60575,
+   34.66842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072269",
+  "name": "种畜场",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.68334,
+   34.42702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072270",
+  "name": "南辰",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.73908,
+   34.74661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072271",
+  "name": "横沟",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.73918,
+   34.63741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072272",
+  "name": "东海农场",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.79277,
+   34.45439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072273",
+  "name": "李埝林场",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.56307,
+   34.64475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072274",
+  "name": "种猪场",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.8333,
+   34.51495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072275",
+  "name": "江苏东海经济开发区",
+  "parentDistrictAdcode": "320722",
+  "center": [
+   118.83114,
+   34.54412
+  ],
+  "radiusMeters": 3000
+ }
+]

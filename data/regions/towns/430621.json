@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "43062150",
+  "name": "公田镇",
+  "parentDistrictAdcode": "430621",
+  "center": [
+   113.47752,
+   29.13848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062151",
+  "name": "柏祥镇",
+  "parentDistrictAdcode": "430621",
+  "center": [
+   113.30683,
+   29.05391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062152",
+  "name": "步仙镇",
+  "parentDistrictAdcode": "430621",
+  "center": [
+   113.38597,
+   29.02411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062153",
+  "name": "长湖乡",
+  "parentDistrictAdcode": "430621",
+  "center": [
+   113.25077,
+   29.03925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062154",
+  "name": "筻口镇",
+  "parentDistrictAdcode": "430621",
+  "center": [
+   113.29482,
+   29.18489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062155",
+  "name": "麻塘街道",
+  "parentDistrictAdcode": "430621",
+  "center": [
+   113.0969,
+   29.24593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062156",
+  "name": "新开镇",
+  "parentDistrictAdcode": "430621",
+  "center": [
+   113.18088,
+   29.2471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062157",
+  "name": "新墙镇",
+  "parentDistrictAdcode": "430621",
+  "center": [
+   113.23279,
+   29.11682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062158",
+  "name": "杨林街镇",
+  "parentDistrictAdcode": "430621",
+  "center": [
+   113.39298,
+   29.10498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062159",
+  "name": "月田镇",
+  "parentDistrictAdcode": "430621",
+  "center": [
+   113.63853,
+   29.08173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062160",
+  "name": "张谷英镇",
+  "parentDistrictAdcode": "430621",
+  "center": [
+   113.48596,
+   29.00254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062161",
+  "name": "毛田镇",
+  "parentDistrictAdcode": "430621",
+  "center": [
+   113.60604,
+   29.22678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062162",
+  "name": "黄沙街镇",
+  "parentDistrictAdcode": "430621",
+  "center": [
+   113.13684,
+   29.01575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062163",
+  "name": "中洲乡",
+  "parentDistrictAdcode": "430621",
+  "center": [
+   113.03907,
+   29.08813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062164",
+  "name": "荣家湾街道",
+  "parentDistrictAdcode": "430621",
+  "center": [
+   113.12321,
+   29.13524
+  ],
+  "radiusMeters": 3000
+ }
+]

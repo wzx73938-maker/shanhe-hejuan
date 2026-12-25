@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "45102250",
+  "name": "那拔镇",
+  "parentDistrictAdcode": "451022",
+  "center": [
+   107.15058,
+   23.85072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102251",
+  "name": "朔良镇",
+  "parentDistrictAdcode": "451022",
+  "center": [
+   107.30425,
+   23.78901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102252",
+  "name": "义圩镇",
+  "parentDistrictAdcode": "451022",
+  "center": [
+   107.2143,
+   23.91719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102253",
+  "name": "林逢镇",
+  "parentDistrictAdcode": "451022",
+  "center": [
+   107.21024,
+   23.58951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102254",
+  "name": "作登乡",
+  "parentDistrictAdcode": "451022",
+  "center": [
+   107.01988,
+   23.46886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102255",
+  "name": "思林镇",
+  "parentDistrictAdcode": "451022",
+  "center": [
+   107.34499,
+   23.50244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102256",
+  "name": "江城镇",
+  "parentDistrictAdcode": "451022",
+  "center": [
+   107.13356,
+   23.33018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102257",
+  "name": "印茶镇",
+  "parentDistrictAdcode": "451022",
+  "center": [
+   107.14603,
+   23.4185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102258",
+  "name": "平马镇",
+  "parentDistrictAdcode": "451022",
+  "center": [
+   107.12518,
+   23.60261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102259",
+  "name": "祥周镇",
+  "parentDistrictAdcode": "451022",
+  "center": [
+   107.01357,
+   23.63622
+  ],
+  "radiusMeters": 3000
+ }
+]

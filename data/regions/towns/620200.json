@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "62020050",
+  "name": "新城镇",
+  "parentDistrictAdcode": "620200",
+  "center": [
+   98.45202,
+   39.87501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62020051",
+  "name": "钢城街道",
+  "parentDistrictAdcode": "620200",
+  "center": [
+   98.30359,
+   39.78304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62020052",
+  "name": "雄关街道",
+  "parentDistrictAdcode": "620200",
+  "center": [
+   98.27514,
+   39.78377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62020053",
+  "name": "峪泉镇",
+  "parentDistrictAdcode": "620200",
+  "center": [
+   98.23087,
+   39.8087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62020054",
+  "name": "文殊镇",
+  "parentDistrictAdcode": "620200",
+  "center": [
+   98.37663,
+   39.69454
+  ],
+  "radiusMeters": 3000
+ }
+]

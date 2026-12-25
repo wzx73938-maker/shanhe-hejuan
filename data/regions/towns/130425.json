@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "13042550",
+  "name": "铺上镇",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.08833,
+   36.34461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042551",
+  "name": "沙圪塔镇",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.12417,
+   36.47179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042552",
+  "name": "黄金堤镇",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.18514,
+   36.44009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042553",
+  "name": "营镇乡",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.2989,
+   36.43591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042554",
+  "name": "杨桥镇",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.1098,
+   36.42695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042555",
+  "name": "王村乡",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.00673,
+   36.40429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042556",
+  "name": "西未庄乡",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.11658,
+   36.29287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042557",
+  "name": "旧治乡",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.14616,
+   36.2464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042558",
+  "name": "大街镇",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.20791,
+   36.29078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042559",
+  "name": "万堤镇",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.18119,
+   36.37881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042560",
+  "name": "红庙乡",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.27656,
+   36.35033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042561",
+  "name": "金滩镇",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.31457,
+   36.33848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042562",
+  "name": "龙王庙镇",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.2299,
+   36.21645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042563",
+  "name": "西付集镇",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.31328,
+   36.13362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042564",
+  "name": "埝头乡",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.36538,
+   36.16775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042565",
+  "name": "束馆镇",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.41137,
+   36.17765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042566",
+  "name": "张铁集镇",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.35227,
+   36.2747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042567",
+  "name": "北峰镇",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.4134,
+   36.22688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042568",
+  "name": "孙甘店镇",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.32583,
+   36.22648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042569",
+  "name": "大名镇",
+  "parentDistrictAdcode": "130425",
+  "center": [
+   115.16067,
+   36.29834
+  ],
+  "radiusMeters": 3000
+ }
+]

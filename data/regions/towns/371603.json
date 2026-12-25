@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "37160350",
+  "name": "滨海镇",
+  "parentDistrictAdcode": "371603",
+  "center": [
+   118.19803,
+   37.90173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160351",
+  "name": "下河乡",
+  "parentDistrictAdcode": "371603",
+  "center": [
+   118.29094,
+   37.82591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160352",
+  "name": "古城镇",
+  "parentDistrictAdcode": "371603",
+  "center": [
+   117.80201,
+   37.68421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160353",
+  "name": "城北工业园区",
+  "parentDistrictAdcode": "371603",
+  "center": [
+   118.16215,
+   37.7871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160354",
+  "name": "海防办事处",
+  "parentDistrictAdcode": "371603",
+  "center": [
+   118.41185,
+   38.03387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160355",
+  "name": "利国乡",
+  "parentDistrictAdcode": "371603",
+  "center": [
+   118.2432,
+   37.69324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160356",
+  "name": "黄升镇",
+  "parentDistrictAdcode": "371603",
+  "center": [
+   117.96774,
+   37.61722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160357",
+  "name": "大高镇",
+  "parentDistrictAdcode": "371603",
+  "center": [
+   117.87095,
+   37.60829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160358",
+  "name": "泊头镇",
+  "parentDistrictAdcode": "371603",
+  "center": [
+   118.07663,
+   37.64058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160359",
+  "name": "冯家镇",
+  "parentDistrictAdcode": "371603",
+  "center": [
+   117.96683,
+   37.78485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160360",
+  "name": "下洼镇",
+  "parentDistrictAdcode": "371603",
+  "center": [
+   117.88553,
+   37.70383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160361",
+  "name": "富源街道",
+  "parentDistrictAdcode": "371603",
+  "center": [
+   118.16558,
+   37.69941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160362",
+  "name": "富国街道",
+  "parentDistrictAdcode": "371603",
+  "center": [
+   118.12642,
+   37.70127
+  ],
+  "radiusMeters": 3000
+ }
+]

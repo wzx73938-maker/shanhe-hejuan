@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "44030350",
+  "name": "莲塘街道",
+  "parentDistrictAdcode": "440303",
+  "center": [
+   114.16882,
+   22.5648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030351",
+  "name": "桂园街道",
+  "parentDistrictAdcode": "440303",
+  "center": [
+   114.11223,
+   22.54422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030352",
+  "name": "东门街道",
+  "parentDistrictAdcode": "440303",
+  "center": [
+   114.11822,
+   22.5497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030353",
+  "name": "黄贝街道",
+  "parentDistrictAdcode": "440303",
+  "center": [
+   114.15008,
+   22.5537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030354",
+  "name": "翠竹街道",
+  "parentDistrictAdcode": "440303",
+  "center": [
+   114.12979,
+   22.57015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030355",
+  "name": "南湖街道",
+  "parentDistrictAdcode": "440303",
+  "center": [
+   114.12633,
+   22.54329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030356",
+  "name": "笋岗街道",
+  "parentDistrictAdcode": "440303",
+  "center": [
+   114.11191,
+   22.56436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030357",
+  "name": "东湖街道",
+  "parentDistrictAdcode": "440303",
+  "center": [
+   114.14151,
+   22.58106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030358",
+  "name": "东晓街道",
+  "parentDistrictAdcode": "440303",
+  "center": [
+   114.12135,
+   22.57995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030359",
+  "name": "清水河街道",
+  "parentDistrictAdcode": "440303",
+  "center": [
+   114.1098,
+   22.57978
+  ],
+  "radiusMeters": 3000
+ }
+]

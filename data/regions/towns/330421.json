@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "33042150",
+  "name": "大云镇",
+  "parentDistrictAdcode": "330421",
+  "center": [
+   120.95585,
+   30.78073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042151",
+  "name": "西塘镇",
+  "parentDistrictAdcode": "330421",
+  "center": [
+   120.89121,
+   30.93934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042152",
+  "name": "魏塘街道",
+  "parentDistrictAdcode": "330421",
+  "center": [
+   120.91611,
+   30.84765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042153",
+  "name": "罗星街道",
+  "parentDistrictAdcode": "330421",
+  "center": [
+   120.92056,
+   30.82849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042154",
+  "name": "惠民街道",
+  "parentDistrictAdcode": "330421",
+  "center": [
+   120.97444,
+   30.83694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042155",
+  "name": "姚庄镇",
+  "parentDistrictAdcode": "330421",
+  "center": [
+   120.96117,
+   30.90929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042156",
+  "name": "陶庄镇",
+  "parentDistrictAdcode": "330421",
+  "center": [
+   120.81486,
+   30.96644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042157",
+  "name": "干窑镇",
+  "parentDistrictAdcode": "330421",
+  "center": [
+   120.899,
+   30.88689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042158",
+  "name": "天凝镇",
+  "parentDistrictAdcode": "330421",
+  "center": [
+   120.82033,
+   30.88974
+  ],
+  "radiusMeters": 3000
+ }
+]

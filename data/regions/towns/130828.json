@@ -1,0 +1,392 @@
+[
+ {
+  "adcode": "13082850",
+  "name": "新拨镇",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.73019,
+   42.30529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082851",
+  "name": "塞罕坝机械林场",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.25725,
+   42.40851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082852",
+  "name": "山湾子乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.82096,
+   42.38878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082853",
+  "name": "棋盘山镇",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.6565,
+   42.1014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082854",
+  "name": "腰站镇",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.87729,
+   41.85797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082855",
+  "name": "围场镇",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.76327,
+   41.92318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082856",
+  "name": "姜家店乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.60292,
+   42.50609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082857",
+  "name": "黄土坎乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.75431,
+   41.77209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082858",
+  "name": "西龙头乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   116.94225,
+   41.88687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082859",
+  "name": "哈里哈镇",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.56361,
+   42.1677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082860",
+  "name": "南山嘴乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.01404,
+   41.85439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082861",
+  "name": "杨家湾乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   118.02245,
+   42.05099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082862",
+  "name": "四合永镇",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.83062,
+   41.80852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082863",
+  "name": "四道沟乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.93986,
+   41.72608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082864",
+  "name": "大唤起乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.56114,
+   42.05811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082865",
+  "name": "石桌子乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.16097,
+   41.84174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082866",
+  "name": "国营御道口牧场",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.09538,
+   42.26953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082867",
+  "name": "下伙房乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.47358,
+   41.84202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082868",
+  "name": "牌楼乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.30478,
+   41.93733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082869",
+  "name": "三义永乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.93996,
+   42.4178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082870",
+  "name": "宝元栈乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.63428,
+   42.33378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082871",
+  "name": "银窝沟乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   118.01944,
+   41.90622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082872",
+  "name": "御道口镇",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   116.98707,
+   42.14018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082873",
+  "name": "半截塔镇",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.46789,
+   41.93586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082874",
+  "name": "朝阳地镇",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   118.22923,
+   42.02179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082875",
+  "name": "广发永乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.82311,
+   42.1134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082876",
+  "name": "张家湾乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.97427,
+   42.3351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082877",
+  "name": "龙头山镇",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.69811,
+   41.98579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082878",
+  "name": "新地镇",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   118.26238,
+   41.89538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082879",
+  "name": "燕格柏乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.34426,
+   42.06447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082880",
+  "name": "朝阳湾镇",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.95457,
+   42.05379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082881",
+  "name": "老窝铺乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   116.98775,
+   42.02916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082882",
+  "name": "大头山乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.23365,
+   41.88996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082883",
+  "name": "克勒沟镇",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   118.17439,
+   41.94613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082884",
+  "name": "郭家湾乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.9764,
+   42.13546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082885",
+  "name": "道坝子乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.56409,
+   41.97637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082886",
+  "name": "城子镇",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.21576,
+   41.95875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082887",
+  "name": "育太和乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   117.8923,
+   42.12
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082888",
+  "name": "兰旗卡伦乡",
+  "parentDistrictAdcode": "130828",
+  "center": [
+   118.0093,
+   41.76789
+  ],
+  "radiusMeters": 3000
+ }
+]

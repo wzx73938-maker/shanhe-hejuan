@@ -1,0 +1,22 @@
+[
+ {
+  "adcode": "23075150",
+  "name": "西林镇",
+  "parentDistrictAdcode": "230751",
+  "center": [
+   129.30926,
+   47.47563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23075151",
+  "name": "金山屯镇",
+  "parentDistrictAdcode": "230751",
+  "center": [
+   129.4337,
+   47.4135
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "43092250",
+  "name": "大栗港镇",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   111.89192,
+   28.48076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092251",
+  "name": "武潭镇",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   111.75081,
+   28.52327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092252",
+  "name": "松木塘镇",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   112.04168,
+   28.31842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092253",
+  "name": "花果山乡",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   112.24469,
+   28.54026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092254",
+  "name": "灰山港镇",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   112.2427,
+   28.28935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092255",
+  "name": "河溪水乡",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   112.22742,
+   28.32099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092256",
+  "name": "浮邱山乡",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   112.07688,
+   28.47587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092257",
+  "name": "鸬鹚渡镇",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   111.97242,
+   28.47073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092258",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   112.07552,
+   28.41215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092259",
+  "name": "石牛江镇",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   112.16132,
+   28.42907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092260",
+  "name": "马迹塘镇",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   111.76528,
+   28.46996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092261",
+  "name": "鲊埠乡",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   111.82438,
+   28.55793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092262",
+  "name": "三堂街镇",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   111.92542,
+   28.60715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092263",
+  "name": "修山镇",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   112.0347,
+   28.59161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092264",
+  "name": "沾溪镇",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   111.98723,
+   28.55888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092265",
+  "name": "牛田镇",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   112.17666,
+   28.35994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092266",
+  "name": "桃花江镇",
+  "parentDistrictAdcode": "430922",
+  "center": [
+   112.14013,
+   28.52195
+  ],
+  "radiusMeters": 3000
+ }
+]

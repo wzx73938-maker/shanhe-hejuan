@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "23030650",
+  "name": "城子河街道",
+  "parentDistrictAdcode": "230306",
+  "center": [
+   131.01591,
+   45.36006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030651",
+  "name": "正阳街道",
+  "parentDistrictAdcode": "230306",
+  "center": [
+   131.08044,
+   45.35872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030652",
+  "name": "永丰乡 영풍향",
+  "parentDistrictAdcode": "230306",
+  "center": [
+   131.00343,
+   45.31474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030653",
+  "name": "长青乡",
+  "parentDistrictAdcode": "230306",
+  "center": [
+   131.03185,
+   45.3396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030654",
+  "name": "城西街道",
+  "parentDistrictAdcode": "230306",
+  "center": [
+   130.99664,
+   45.34481
+  ],
+  "radiusMeters": 3000
+ }
+]

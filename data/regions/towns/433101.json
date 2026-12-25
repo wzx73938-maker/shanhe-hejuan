@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "43310150",
+  "name": "乾州街道",
+  "parentDistrictAdcode": "433101",
+  "center": [
+   109.69817,
+   28.25424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43310151",
+  "name": "矮寨镇",
+  "parentDistrictAdcode": "433101",
+  "center": [
+   109.59903,
+   28.32266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43310152",
+  "name": "河溪镇",
+  "parentDistrictAdcode": "433101",
+  "center": [
+   109.81662,
+   28.21981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43310153",
+  "name": "已略乡",
+  "parentDistrictAdcode": "433101",
+  "center": [
+   109.71328,
+   28.36182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43310154",
+  "name": "马颈坳镇",
+  "parentDistrictAdcode": "433101",
+  "center": [
+   109.80178,
+   28.40298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43310155",
+  "name": "社塘坡",
+  "parentDistrictAdcode": "433101",
+  "center": [
+   109.61794,
+   28.23453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43310156",
+  "name": "双塘街道",
+  "parentDistrictAdcode": "433101",
+  "center": [
+   109.71029,
+   28.19015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43310157",
+  "name": "太平镇",
+  "parentDistrictAdcode": "433101",
+  "center": [
+   109.83341,
+   28.29801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43310158",
+  "name": "石家冲街道",
+  "parentDistrictAdcode": "433101",
+  "center": [
+   109.65418,
+   28.30544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43310159",
+  "name": "镇溪街道",
+  "parentDistrictAdcode": "433101",
+  "center": [
+   109.73609,
+   28.30393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43310160",
+  "name": "峒河街道",
+  "parentDistrictAdcode": "433101",
+  "center": [
+   109.7412,
+   28.32102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43310161",
+  "name": "吉凤街道",
+  "parentDistrictAdcode": "433101",
+  "center": [
+   109.67702,
+   28.22667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43310162",
+  "name": "排吼",
+  "parentDistrictAdcode": "433101",
+  "center": [
+   109.92439,
+   28.2995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43310163",
+  "name": "丹青镇",
+  "parentDistrictAdcode": "433101",
+  "center": [
+   109.96683,
+   28.35503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43310164",
+  "name": "排绸",
+  "parentDistrictAdcode": "433101",
+  "center": [
+   109.99192,
+   28.35664
+  ],
+  "radiusMeters": 3000
+ }
+]

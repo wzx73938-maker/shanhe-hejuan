@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "33010950",
+  "name": "楼塔镇",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.14015,
+   29.91244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010951",
+  "name": "党湾镇",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.54962,
+   30.22542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010952",
+  "name": "益农镇",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.59303,
+   30.19489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010953",
+  "name": "新街街道",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.33804,
+   30.19146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010954",
+  "name": "瓜沥镇",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.45817,
+   30.19048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010955",
+  "name": "衙前镇",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.39051,
+   30.16712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010956",
+  "name": "靖江街道",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.47626,
+   30.23008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010957",
+  "name": "南阳街道",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.44402,
+   30.26243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010958",
+  "name": "闻堰街道",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.18384,
+   30.12314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010959",
+  "name": "义桥镇",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.20516,
+   30.06758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010960",
+  "name": "临浦镇",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.24905,
+   30.04564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010961",
+  "name": "戴村镇",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.19548,
+   30.01843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010962",
+  "name": "所前镇",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.28306,
+   30.11215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010963",
+  "name": "蜀山街道",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.26113,
+   30.12467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010964",
+  "name": "城厢街道",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.27405,
+   30.16051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010965",
+  "name": "北干街道",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.27709,
+   30.18158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010966",
+  "name": "宁围街道",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.28004,
+   30.2153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010967",
+  "name": "新塘街道",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.30899,
+   30.14849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010968",
+  "name": "萧山商业城",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.29103,
+   30.16712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010969",
+  "name": "红山农场",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.38651,
+   30.23139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010970",
+  "name": "进化镇",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.29309,
+   30.0112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010971",
+  "name": "河上镇",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.17347,
+   29.94897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010972",
+  "name": "浦阳镇",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.2496,
+   29.98155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010973",
+  "name": "盈丰街道",
+  "parentDistrictAdcode": "330109",
+  "center": [
+   120.26825,
+   30.2195
+  ],
+  "radiusMeters": 3000
+ }
+]

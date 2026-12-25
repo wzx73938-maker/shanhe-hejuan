@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "34172250",
+  "name": "小河镇",
+  "parentDistrictAdcode": "341722",
+  "center": [
+   117.30694,
+   30.25567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172251",
+  "name": "仁里镇",
+  "parentDistrictAdcode": "341722",
+  "center": [
+   117.47787,
+   30.20586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172252",
+  "name": "丁香镇",
+  "parentDistrictAdcode": "341722",
+  "center": [
+   117.34817,
+   30.19039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172253",
+  "name": "大演乡",
+  "parentDistrictAdcode": "341722",
+  "center": [
+   117.49471,
+   30.15211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172254",
+  "name": "横渡镇",
+  "parentDistrictAdcode": "341722",
+  "center": [
+   117.55509,
+   30.18769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172255",
+  "name": "七都镇",
+  "parentDistrictAdcode": "341722",
+  "center": [
+   117.77959,
+   30.23574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172256",
+  "name": "矶滩乡",
+  "parentDistrictAdcode": "341722",
+  "center": [
+   117.44345,
+   30.26012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172257",
+  "name": "仙寓镇",
+  "parentDistrictAdcode": "341722",
+  "center": [
+   117.40672,
+   30.10839
+  ],
+  "radiusMeters": 3000
+ }
+]

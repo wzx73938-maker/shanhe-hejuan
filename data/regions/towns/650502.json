@@ -1,0 +1,312 @@
+[
+ {
+  "adcode": "65050250",
+  "name": "星星峡镇 ئارايۇلتۇز",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   95.1332,
+   41.79752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050251",
+  "name": "东河街道 شەرقىي ئۆستەڭ",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.53858,
+   42.83005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050252",
+  "name": "城北街道 شەھەر شىمالىي",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.51488,
+   42.84547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050253",
+  "name": "西河街道 غەربىي ئۆستەڭ",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.49863,
+   42.82239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050254",
+  "name": "七角井镇 يەتتەقۇدۇق",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   91.47345,
+   43.48822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050255",
+  "name": "二堡镇 ئاستانە",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.1716,
+   42.96246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050256",
+  "name": "天山乡 تەڭرىتاغ",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.8866,
+   43.14166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050257",
+  "name": "雅满苏镇 يامانسۇ",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.88072,
+   41.89393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050258",
+  "name": "回城乡 شەھەر ئىچى",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.48685,
+   42.80782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050259",
+  "name": "三道岭镇 تارانچى",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   92.67664,
+   43.14803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050260",
+  "name": "陶家宫镇 پالۋانتۇر",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.58806,
+   42.83432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050261",
+  "name": "五堡镇 قارادۆۋە",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   92.83903,
+   42.87349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050262",
+  "name": "白石头乡 ئاقتاش",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.6284,
+   43.37707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050263",
+  "name": "大泉湾乡 بۇلۇڭتوغراق",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.89817,
+   42.73676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050264",
+  "name": "德外里都如克乡 دەۋەلدۈرۈك / دەبەلدىرىك",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   92.95465,
+   43.33301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050265",
+  "name": "花园乡 راھەتباغ",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.48835,
+   42.7818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050266",
+  "name": "柳树沟乡 قويلۇق",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   92.71388,
+   43.39943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050267",
+  "name": "丽园街道 گۈلباغ",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.49209,
+   42.84308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050268",
+  "name": "南湖乡 بوغاز",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.42216,
+   42.57813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050269",
+  "name": "乌拉台哈萨克民族乡 ئۇلاتاي قازاق يېزىسى‎ / ۇلاتاي قازاق ۇلتتىق اۋىلى",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   94.09426,
+   42.59703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050270",
+  "name": "石油新城街道 نېفىتلىك يېڭى شەھىرى",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.49788,
+   42.89536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050271",
+  "name": "双井子乡 قوشقۇدۇق",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   95.76105,
+   41.93299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050272",
+  "name": "西山乡 غەربىتاغ",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.29904,
+   43.26287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050273",
+  "name": "兵团火箭农场 راكېتا دېھقانچىلىق مەيدانى",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.4457,
+   42.87812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050274",
+  "name": "兵团红星二场 قىزىليۇلتۇز 2-مەيدانى",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.28678,
+   42.88851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050275",
+  "name": "二道湖镇",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.59108,
+   42.77283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050276",
+  "name": "兵团红星三场(旧)",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.54381,
+   42.87137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050277",
+  "name": "兵团柳树泉农场 لىۇشۇچۇەن دېھقانچىلىق مەيدانى",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   92.86015,
+   43.05513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050278",
+  "name": "红星二牧场（旧）",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   94.14124,
+   42.56047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050279",
+  "name": "黄田镇",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.73733,
+   42.7986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65050280",
+  "name": "骆驿镇",
+  "parentDistrictAdcode": "650502",
+  "center": [
+   93.95955,
+   42.66307
+  ],
+  "radiusMeters": 3000
+ }
+]

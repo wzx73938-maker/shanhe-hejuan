@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53232450",
+  "name": "龙川镇",
+  "parentDistrictAdcode": "532324",
+  "center": [
+   101.27309,
+   25.19119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232451",
+  "name": "雨露白族乡",
+  "parentDistrictAdcode": "532324",
+  "center": [
+   101.28242,
+   25.09155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232452",
+  "name": "沙桥镇",
+  "parentDistrictAdcode": "532324",
+  "center": [
+   101.1456,
+   25.2357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232453",
+  "name": "五街镇",
+  "parentDistrictAdcode": "532324",
+  "center": [
+   101.00713,
+   25.16132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232454",
+  "name": "五顶山乡",
+  "parentDistrictAdcode": "532324",
+  "center": [
+   100.80418,
+   24.96681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232455",
+  "name": "一街乡",
+  "parentDistrictAdcode": "532324",
+  "center": [
+   100.8851,
+   25.15457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232456",
+  "name": "红土坡镇",
+  "parentDistrictAdcode": "532324",
+  "center": [
+   100.82353,
+   25.03299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232457",
+  "name": "兔街镇",
+  "parentDistrictAdcode": "532324",
+  "center": [
+   100.79722,
+   24.79626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232458",
+  "name": "罗武庄乡",
+  "parentDistrictAdcode": "532324",
+  "center": [
+   100.76722,
+   25.11284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232459",
+  "name": "马街镇",
+  "parentDistrictAdcode": "532324",
+  "center": [
+   100.85003,
+   24.88706
+  ],
+  "radiusMeters": 3000
+ }
+]

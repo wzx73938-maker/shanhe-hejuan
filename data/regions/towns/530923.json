@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53092350",
+  "name": "永康镇",
+  "parentDistrictAdcode": "530923",
+  "center": [
+   99.38435,
+   24.11038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092351",
+  "name": "乌木龙彝族乡",
+  "parentDistrictAdcode": "530923",
+  "center": [
+   99.70275,
+   24.1975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092352",
+  "name": "亚练乡",
+  "parentDistrictAdcode": "530923",
+  "center": [
+   99.5678,
+   24.23197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092353",
+  "name": "勐板乡",
+  "parentDistrictAdcode": "530923",
+  "center": [
+   99.14908,
+   24.08362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092354",
+  "name": "崇岗乡",
+  "parentDistrictAdcode": "530923",
+  "center": [
+   99.43091,
+   23.8657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092355",
+  "name": "班卡乡",
+  "parentDistrictAdcode": "530923",
+  "center": [
+   99.47871,
+   24.0169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092356",
+  "name": "大山乡",
+  "parentDistrictAdcode": "530923",
+  "center": [
+   99.38337,
+   23.94178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092357",
+  "name": "德党镇",
+  "parentDistrictAdcode": "530923",
+  "center": [
+   99.25162,
+   24.0272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092358",
+  "name": "大雪山乡",
+  "parentDistrictAdcode": "530923",
+  "center": [
+   99.74246,
+   24.02347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092359",
+  "name": "小勐统镇",
+  "parentDistrictAdcode": "530923",
+  "center": [
+   99.28619,
+   24.20491
+  ],
+  "radiusMeters": 3000
+ }
+]

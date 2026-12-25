@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "23080550",
+  "name": "佳东街道",
+  "parentDistrictAdcode": "230805",
+  "center": [
+   130.41487,
+   46.81863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23080551",
+  "name": "佳南街道",
+  "parentDistrictAdcode": "230805",
+  "center": [
+   130.44619,
+   46.77605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23080552",
+  "name": "建国街道",
+  "parentDistrictAdcode": "230805",
+  "center": [
+   130.40469,
+   46.82455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23080553",
+  "name": "松江乡",
+  "parentDistrictAdcode": "230805",
+  "center": [
+   130.43954,
+   46.83676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23080554",
+  "name": "晓云街道",
+  "parentDistrictAdcode": "230805",
+  "center": [
+   130.40683,
+   46.80717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23080555",
+  "name": "造纸街道",
+  "parentDistrictAdcode": "230805",
+  "center": [
+   130.41773,
+   46.82513
+  ],
+  "radiusMeters": 3000
+ }
+]

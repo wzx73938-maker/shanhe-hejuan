@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41132150",
+  "name": "云阳镇",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.71999,
+   33.44396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132151",
+  "name": "乔端镇",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.10972,
+   33.57139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132152",
+  "name": "板山坪镇",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.23719,
+   33.45845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132153",
+  "name": "白土岗镇",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.37023,
+   33.44623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132154",
+  "name": "马市坪乡",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.2494,
+   33.56118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132155",
+  "name": "城关镇",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.43342,
+   33.49106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132156",
+  "name": "城郊乡",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.45122,
+   33.48773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132157",
+  "name": "崔庄镇",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.39712,
+   33.5292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132158",
+  "name": "皇后乡",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.75904,
+   33.4768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132159",
+  "name": "皇路店镇",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.6408,
+   33.25611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132160",
+  "name": "留山镇",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.54984,
+   33.46807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132161",
+  "name": "南河店镇",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.41064,
+   33.35374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132162",
+  "name": "石门乡",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.48803,
+   33.28714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132163",
+  "name": "五朵镇",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.35613,
+   33.28582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132164",
+  "name": "太山庙乡",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.64582,
+   33.3949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132165",
+  "name": "小店乡",
+  "parentDistrictAdcode": "411321",
+  "center": [
+   112.6318,
+   33.46112
+  ],
+  "radiusMeters": 3000
+ }
+]

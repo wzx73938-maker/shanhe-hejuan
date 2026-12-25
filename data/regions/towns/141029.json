@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "14102950",
+  "name": "枣岭乡",
+  "parentDistrictAdcode": "141029",
+  "center": [
+   110.65851,
+   35.80468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102951",
+  "name": "西坡镇",
+  "parentDistrictAdcode": "141029",
+  "center": [
+   110.70271,
+   35.76754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102952",
+  "name": "尉庄乡",
+  "parentDistrictAdcode": "141029",
+  "center": [
+   110.93749,
+   35.89185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102953",
+  "name": "双鹤乡",
+  "parentDistrictAdcode": "141029",
+  "center": [
+   111.15519,
+   35.98152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102954",
+  "name": "关王庙乡",
+  "parentDistrictAdcode": "141029",
+  "center": [
+   111.10794,
+   35.87353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102955",
+  "name": "西交口乡",
+  "parentDistrictAdcode": "141029",
+  "center": [
+   110.81258,
+   35.79579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102956",
+  "name": "管头镇",
+  "parentDistrictAdcode": "141029",
+  "center": [
+   111.01121,
+   36.04523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102957",
+  "name": "台头镇",
+  "parentDistrictAdcode": "141029",
+  "center": [
+   111.1083,
+   36.08952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102958",
+  "name": "光华镇",
+  "parentDistrictAdcode": "141029",
+  "center": [
+   111.21108,
+   36.04231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102959",
+  "name": "昌宁镇",
+  "parentDistrictAdcode": "141029",
+  "center": [
+   110.86523,
+   35.97892
+  ],
+  "radiusMeters": 3000
+ }
+]

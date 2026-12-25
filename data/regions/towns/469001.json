@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "46900150",
+  "name": "通什镇",
+  "parentDistrictAdcode": "469001",
+  "center": [
+   109.51719,
+   18.78082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900151",
+  "name": "毛阳镇",
+  "parentDistrictAdcode": "469001",
+  "center": [
+   109.5322,
+   18.93881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900152",
+  "name": "水满乡",
+  "parentDistrictAdcode": "469001",
+  "center": [
+   109.66294,
+   18.88337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900153",
+  "name": "南圣镇",
+  "parentDistrictAdcode": "469001",
+  "center": [
+   109.59209,
+   18.73798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900154",
+  "name": "畅好乡",
+  "parentDistrictAdcode": "469001",
+  "center": [
+   109.48244,
+   18.73544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900155",
+  "name": "番阳镇",
+  "parentDistrictAdcode": "469001",
+  "center": [
+   109.39858,
+   18.87578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900156",
+  "name": "毛道乡",
+  "parentDistrictAdcode": "469001",
+  "center": [
+   109.41015,
+   18.79182
+  ],
+  "radiusMeters": 3000
+ }
+]

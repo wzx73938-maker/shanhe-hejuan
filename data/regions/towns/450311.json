@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "45031150",
+  "name": "奇峰镇",
+  "parentDistrictAdcode": "450311",
+  "center": [
+   110.34282,
+   25.16994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031151",
+  "name": "良丰街道",
+  "parentDistrictAdcode": "450311",
+  "center": [
+   110.29479,
+   25.10796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031152",
+  "name": "雁山镇",
+  "parentDistrictAdcode": "450311",
+  "center": [
+   110.29507,
+   25.10755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031153",
+  "name": "大埠乡",
+  "parentDistrictAdcode": "450311",
+  "center": [
+   110.31986,
+   25.03449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031154",
+  "name": "草坪乡",
+  "parentDistrictAdcode": "450311",
+  "center": [
+   110.44995,
+   25.05729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45031155",
+  "name": "柘木镇",
+  "parentDistrictAdcode": "450311",
+  "center": [
+   110.32714,
+   25.21008
+  ],
+  "radiusMeters": 3000
+ }
+]

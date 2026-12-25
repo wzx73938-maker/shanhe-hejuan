@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "23071750",
+  "name": "朝阳街道",
+  "parentDistrictAdcode": "230717",
+  "center": [
+   128.89693,
+   47.73638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23071751",
+  "name": "东升镇",
+  "parentDistrictAdcode": "230717",
+  "center": [
+   128.93855,
+   47.76029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23071752",
+  "name": "红升街道",
+  "parentDistrictAdcode": "230717",
+  "center": [
+   128.89981,
+   47.72404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23071753",
+  "name": "前进街道",
+  "parentDistrictAdcode": "230717",
+  "center": [
+   128.87251,
+   47.71572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23071754",
+  "name": "旭日街道",
+  "parentDistrictAdcode": "230717",
+  "center": [
+   128.92104,
+   47.73588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23071755",
+  "name": "美溪镇",
+  "parentDistrictAdcode": "230717",
+  "center": [
+   129.13122,
+   47.63594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23071756",
+  "name": "新欣街道",
+  "parentDistrictAdcode": "230717",
+  "center": [
+   128.88265,
+   47.72102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23071757",
+  "name": "南郡街道",
+  "parentDistrictAdcode": "230717",
+  "center": [
+   128.88094,
+   47.70861
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "37162350",
+  "name": "水湾镇",
+  "parentDistrictAdcode": "371623",
+  "center": [
+   117.70779,
+   37.822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162351",
+  "name": "车王镇",
+  "parentDistrictAdcode": "371623",
+  "center": [
+   117.64447,
+   37.88149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162352",
+  "name": "碣石山镇",
+  "parentDistrictAdcode": "371623",
+  "center": [
+   117.68735,
+   38.00765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162353",
+  "name": "柳堡镇",
+  "parentDistrictAdcode": "371623",
+  "center": [
+   117.75272,
+   37.97143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162354",
+  "name": "埕口镇",
+  "parentDistrictAdcode": "371623",
+  "center": [
+   117.73503,
+   38.10295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162355",
+  "name": "马山子镇",
+  "parentDistrictAdcode": "371623",
+  "center": [
+   117.85199,
+   38.04571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162356",
+  "name": "北海新区",
+  "parentDistrictAdcode": "371623",
+  "center": [
+   117.86633,
+   38.0219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162357",
+  "name": "海丰街道",
+  "parentDistrictAdcode": "371623",
+  "center": [
+   117.61007,
+   37.75064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162358",
+  "name": "信阳镇",
+  "parentDistrictAdcode": "371623",
+  "center": [
+   117.61913,
+   37.80268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162359",
+  "name": "棣丰街道",
+  "parentDistrictAdcode": "371623",
+  "center": [
+   117.6616,
+   37.74099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162360",
+  "name": "西小王镇",
+  "parentDistrictAdcode": "371623",
+  "center": [
+   117.81615,
+   37.86077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162361",
+  "name": "佘家镇",
+  "parentDistrictAdcode": "371623",
+  "center": [
+   117.85003,
+   37.81266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162362",
+  "name": "小泊头镇",
+  "parentDistrictAdcode": "371623",
+  "center": [
+   117.60203,
+   38.0524
+  ],
+  "radiusMeters": 3000
+ }
+]

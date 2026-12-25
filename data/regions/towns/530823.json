@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "53082350",
+  "name": "曼等乡",
+  "parentDistrictAdcode": "530823",
+  "center": [
+   100.54359,
+   24.29045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082351",
+  "name": "景福镇",
+  "parentDistrictAdcode": "530823",
+  "center": [
+   100.61979,
+   24.33946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082352",
+  "name": "林街乡",
+  "parentDistrictAdcode": "530823",
+  "center": [
+   100.57993,
+   24.45754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082353",
+  "name": "漫湾镇",
+  "parentDistrictAdcode": "530823",
+  "center": [
+   100.48739,
+   24.63978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082354",
+  "name": "大朝山东镇",
+  "parentDistrictAdcode": "530823",
+  "center": [
+   100.45717,
+   24.01754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082355",
+  "name": "文龙镇",
+  "parentDistrictAdcode": "530823",
+  "center": [
+   100.73338,
+   24.64373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082356",
+  "name": "安定镇",
+  "parentDistrictAdcode": "530823",
+  "center": [
+   100.61595,
+   24.73222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082357",
+  "name": "大街镇",
+  "parentDistrictAdcode": "530823",
+  "center": [
+   101.04249,
+   24.35057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082358",
+  "name": "花山镇",
+  "parentDistrictAdcode": "530823",
+  "center": [
+   101.1106,
+   24.26676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082359",
+  "name": "锦屏镇",
+  "parentDistrictAdcode": "530823",
+  "center": [
+   100.83602,
+   24.44973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082360",
+  "name": "龙街乡",
+  "parentDistrictAdcode": "530823",
+  "center": [
+   100.87609,
+   24.61423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082361",
+  "name": "太忠镇",
+  "parentDistrictAdcode": "530823",
+  "center": [
+   100.93914,
+   24.49746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082362",
+  "name": "文井镇",
+  "parentDistrictAdcode": "530823",
+  "center": [
+   100.93419,
+   24.30047
+  ],
+  "radiusMeters": 3000
+ }
+]

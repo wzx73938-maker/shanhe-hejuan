@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "65312450",
+  "name": "图呼其乡 توخىچى",
+  "parentDistrictAdcode": "653124",
+  "center": [
+   77.24427,
+   38.02544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312451",
+  "name": "奎依巴格镇 كۈيباغ",
+  "parentDistrictAdcode": "653124",
+  "center": [
+   77.15719,
+   38.08084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312452",
+  "name": "布依鲁克塔吉克族乡 بويلۇق",
+  "parentDistrictAdcode": "653124",
+  "center": [
+   77.1942,
+   38.02282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312453",
+  "name": "阿克塔木乡 ئاقتام",
+  "parentDistrictAdcode": "653124",
+  "center": [
+   77.15202,
+   38.12346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312454",
+  "name": "奎依巴格乡 كۈيباغ يىزىسى",
+  "parentDistrictAdcode": "653124",
+  "center": [
+   77.16406,
+   38.11106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312455",
+  "name": "古勒巴格乡 گۈلباغ",
+  "parentDistrictAdcode": "653124",
+  "center": [
+   77.35806,
+   38.20082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312456",
+  "name": "阿依库勒乡 ئايكۆل",
+  "parentDistrictAdcode": "653124",
+  "center": [
+   77.21607,
+   38.17503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312457",
+  "name": "赛力乡 سەيلى",
+  "parentDistrictAdcode": "653124",
+  "center": [
+   77.27429,
+   38.14704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312458",
+  "name": "依玛乡 يىما",
+  "parentDistrictAdcode": "653124",
+  "center": [
+   77.33771,
+   38.24274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312459",
+  "name": "依肯苏乡 ئىككىسۇ",
+  "parentDistrictAdcode": "653124",
+  "center": [
+   77.28945,
+   38.09909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312460",
+  "name": "波斯喀木乡 پوسكام يېزىسى",
+  "parentDistrictAdcode": "653124",
+  "center": [
+   77.26277,
+   38.19033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312461",
+  "name": "桐安乡 توڭئەن",
+  "parentDistrictAdcode": "653124",
+  "center": [
+   77.04019,
+   38.02609
+  ],
+  "radiusMeters": 3000
+ }
+]

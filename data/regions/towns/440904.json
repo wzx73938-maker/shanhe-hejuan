@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "44090450",
+  "name": "林头镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.05886,
+   21.6631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090451",
+  "name": "岭门镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.38315,
+   21.57241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090452",
+  "name": "马踏镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.34226,
+   21.61641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090453",
+  "name": "观珠镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.1789,
+   21.69239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090454",
+  "name": "霞洞镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.11304,
+   21.73594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090455",
+  "name": "坡心镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.00516,
+   21.63227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090456",
+  "name": "那霍镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.23947,
+   21.88646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090457",
+  "name": "黄岭镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.15898,
+   21.8351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090458",
+  "name": "沙琅镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.22215,
+   21.7771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090459",
+  "name": "望夫镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.38411,
+   21.73249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090460",
+  "name": "麻岗镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.18348,
+   21.53554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090461",
+  "name": "博贺镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.23102,
+   21.48907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090462",
+  "name": "旦场镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.10304,
+   21.52037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090463",
+  "name": "沙院镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   110.96302,
+   21.49079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090464",
+  "name": "电城镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.29778,
+   21.51525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090465",
+  "name": "小良镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   110.89868,
+   21.4878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090466",
+  "name": "树仔镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.231,
+   21.53423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090467",
+  "name": "七迳镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   110.99637,
+   21.5644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090468",
+  "name": "陈村街道",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.06099,
+   21.52807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090469",
+  "name": "南海街道",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.04981,
+   21.46428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090470",
+  "name": "水东街道",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.00265,
+   21.51138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090471",
+  "name": "高地街道",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   110.9973,
+   21.48833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090472",
+  "name": "罗坑镇",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.25625,
+   21.82434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44090473",
+  "name": "电海街道",
+  "parentDistrictAdcode": "440904",
+  "center": [
+   111.01377,
+   21.54715
+  ],
+  "radiusMeters": 3000
+ }
+]

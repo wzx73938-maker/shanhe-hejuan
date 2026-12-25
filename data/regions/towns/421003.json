@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "42100350",
+  "name": "八岭山镇",
+  "parentDistrictAdcode": "421003",
+  "center": [
+   112.11069,
+   30.39885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100351",
+  "name": "纪南镇",
+  "parentDistrictAdcode": "421003",
+  "center": [
+   112.20367,
+   30.44065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100352",
+  "name": "弥市镇",
+  "parentDistrictAdcode": "421003",
+  "center": [
+   112.1236,
+   30.2239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100353",
+  "name": "川店镇",
+  "parentDistrictAdcode": "421003",
+  "center": [
+   112.08077,
+   30.5867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100354",
+  "name": "马山镇",
+  "parentDistrictAdcode": "421003",
+  "center": [
+   112.00869,
+   30.48688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100355",
+  "name": "郢城镇",
+  "parentDistrictAdcode": "421003",
+  "center": [
+   112.21519,
+   30.36416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100356",
+  "name": "李埠镇",
+  "parentDistrictAdcode": "421003",
+  "center": [
+   112.07259,
+   30.31983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100357",
+  "name": "东城街道",
+  "parentDistrictAdcode": "421003",
+  "center": [
+   112.19541,
+   30.34893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100358",
+  "name": "西城街道",
+  "parentDistrictAdcode": "421003",
+  "center": [
+   112.18689,
+   30.35708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100359",
+  "name": "城南街道",
+  "parentDistrictAdcode": "421003",
+  "center": [
+   112.18788,
+   30.34352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100360",
+  "name": "菱角湖管理区",
+  "parentDistrictAdcode": "421003",
+  "center": [
+   111.96238,
+   30.4656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100361",
+  "name": "太湖港管理区",
+  "parentDistrictAdcode": "421003",
+  "center": [
+   112.07458,
+   30.35839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100362",
+  "name": "太湖港街道",
+  "parentDistrictAdcode": "421003",
+  "center": [
+   112.02048,
+   30.35612
+  ],
+  "radiusMeters": 3000
+ }
+]

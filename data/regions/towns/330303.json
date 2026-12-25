@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "33030350",
+  "name": "天河街道",
+  "parentDistrictAdcode": "330303",
+  "center": [
+   120.7928,
+   27.86344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030351",
+  "name": "状元街道",
+  "parentDistrictAdcode": "330303",
+  "center": [
+   120.76389,
+   27.97079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030352",
+  "name": "海滨街道",
+  "parentDistrictAdcode": "330303",
+  "center": [
+   120.83838,
+   27.91215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030353",
+  "name": "永中街道",
+  "parentDistrictAdcode": "330303",
+  "center": [
+   120.81509,
+   27.91883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030354",
+  "name": "永兴街道",
+  "parentDistrictAdcode": "330303",
+  "center": [
+   120.82197,
+   27.89129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030355",
+  "name": "蒲州街道",
+  "parentDistrictAdcode": "330303",
+  "center": [
+   120.73002,
+   27.99124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030356",
+  "name": "瑶溪街道",
+  "parentDistrictAdcode": "330303",
+  "center": [
+   120.7796,
+   27.94504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030357",
+  "name": "温州经济技术开发区",
+  "parentDistrictAdcode": "330303",
+  "center": [
+   120.80581,
+   27.82304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030358",
+  "name": "沙城街道",
+  "parentDistrictAdcode": "330303",
+  "center": [
+   120.8119,
+   27.87661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030359",
+  "name": "海城街道",
+  "parentDistrictAdcode": "330303",
+  "center": [
+   120.76385,
+   27.83089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030360",
+  "name": "星海街道",
+  "parentDistrictAdcode": "330303",
+  "center": [
+   120.81708,
+   27.87272
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "22242601",
+  "name": "二道白河镇",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.1167,
+   42.45
+  ],
+  "radiusMeters": 6000
+ },
+ {
+  "adcode": "22242602",
+  "name": "松江镇",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.25,
+   42.55
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "22242603",
+  "name": "明月镇",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.9,
+   42.5833
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "22242650",
+  "name": "两江镇 량강진",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.10574,
+   42.65445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242651",
+  "name": "二道白河镇 이도백하진",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.11578,
+   42.42291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242652",
+  "name": "松江镇 송강진",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.33207,
+   42.57817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242653",
+  "name": "亮兵镇 량병진",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.78389,
+   43.19085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242654",
+  "name": "石门镇 석문진",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   129.0218,
+   43.03961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242655",
+  "name": "明月镇 명월진",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.91726,
+   43.10597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242656",
+  "name": "新合乡 신합향",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.52409,
+   42.95662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242657",
+  "name": "万宝镇 만보진",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.32971,
+   42.87285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242658",
+  "name": "永庆乡 영경향",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.26047,
+   42.72498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242659",
+  "name": "九龙街道 구룡가두",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.90301,
+   43.10642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242660",
+  "name": "瓮声街道 옹성가두",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.92264,
+   43.11485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242661",
+  "name": "长兴街道 장흥가두",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.91696,
+   43.10268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242662",
+  "name": "美人松",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.13195,
+   42.43404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242663",
+  "name": "滨河",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.1162,
+   42.42057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242664",
+  "name": "白河",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.11739,
+   42.43986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242665",
+  "name": "安图经济开发区 안도경제개발구",
+  "parentDistrictAdcode": "222426",
+  "center": [
+   128.96443,
+   43.06956
+  ],
+  "radiusMeters": 3000
+ }
+]

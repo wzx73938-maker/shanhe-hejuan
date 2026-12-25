@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "41018350",
+  "name": "白寨镇",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.5262,
+   34.59549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018351",
+  "name": "超化镇",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.3935,
+   34.45252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018352",
+  "name": "城关镇",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.36692,
+   34.51205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018353",
+  "name": "大隗镇",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.50192,
+   34.446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018354",
+  "name": "苟堂镇",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.4953,
+   34.39944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018355",
+  "name": "尖山风景区",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.2473,
+   34.60635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018356",
+  "name": "来集镇",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.46043,
+   34.48829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018357",
+  "name": "刘寨镇",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.54413,
+   34.49707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018358",
+  "name": "米村镇",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.28331,
+   34.55102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018359",
+  "name": "牛店镇",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.26929,
+   34.50968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018360",
+  "name": "平陌镇",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.31035,
+   34.45419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018361",
+  "name": "青屏街街道",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.37419,
+   34.53688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018362",
+  "name": "曲梁镇",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.59502,
+   34.5151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018363",
+  "name": "西大街街道",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.33355,
+   34.53221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018364",
+  "name": "新华路街道",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.40732,
+   34.52824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018365",
+  "name": "袁庄镇",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.36648,
+   34.57017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018366",
+  "name": "岳村镇",
+  "parentDistrictAdcode": "410183",
+  "center": [
+   113.47141,
+   34.54811
+  ],
+  "radiusMeters": 3000
+ }
+]

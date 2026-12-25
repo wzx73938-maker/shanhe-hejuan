@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "45010850",
+  "name": "南晓镇",
+  "parentDistrictAdcode": "450108",
+  "center": [
+   108.41816,
+   22.30443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010851",
+  "name": "那陈镇",
+  "parentDistrictAdcode": "450108",
+  "center": [
+   108.28172,
+   22.44909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010852",
+  "name": "良庆镇",
+  "parentDistrictAdcode": "450108",
+  "center": [
+   108.41683,
+   22.74939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010853",
+  "name": "大塘镇",
+  "parentDistrictAdcode": "450108",
+  "center": [
+   108.38415,
+   22.38288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010854",
+  "name": "那马镇",
+  "parentDistrictAdcode": "450108",
+  "center": [
+   108.3891,
+   22.63346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010855",
+  "name": "玉洞街道",
+  "parentDistrictAdcode": "450108",
+  "center": [
+   108.34603,
+   22.72715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010856",
+  "name": "大沙田街道",
+  "parentDistrictAdcode": "450108",
+  "center": [
+   108.32152,
+   22.75903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010857",
+  "name": "良庆经济开发区",
+  "parentDistrictAdcode": "450108",
+  "center": [
+   108.33257,
+   22.72397
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53018150",
+  "name": "八街街道",
+  "parentDistrictAdcode": "530181",
+  "center": [
+   102.36215,
+   24.66421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53018151",
+  "name": "太平新城街道",
+  "parentDistrictAdcode": "530181",
+  "center": [
+   102.58195,
+   24.94865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53018152",
+  "name": "温泉街道",
+  "parentDistrictAdcode": "530181",
+  "center": [
+   102.44713,
+   24.96054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53018153",
+  "name": "草铺街道",
+  "parentDistrictAdcode": "530181",
+  "center": [
+   102.38202,
+   24.93229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53018154",
+  "name": "连然街道",
+  "parentDistrictAdcode": "530181",
+  "center": [
+   102.47091,
+   24.91693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53018155",
+  "name": "禄脿街道",
+  "parentDistrictAdcode": "530181",
+  "center": [
+   102.26656,
+   24.96545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53018156",
+  "name": "金方街道",
+  "parentDistrictAdcode": "530181",
+  "center": [
+   102.497,
+   24.90088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53018157",
+  "name": "县街街道",
+  "parentDistrictAdcode": "530181",
+  "center": [
+   102.41889,
+   24.85491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53018158",
+  "name": "青龙街道",
+  "parentDistrictAdcode": "530181",
+  "center": [
+   102.3275,
+   25.01854
+  ],
+  "radiusMeters": 3000
+ }
+]

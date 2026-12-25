@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "65312350",
+  "name": "克孜勒乡 قىزىل",
+  "parentDistrictAdcode": "653123",
+  "center": [
+   76.46213,
+   38.65604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312351",
+  "name": "龙甫乡 لومپا",
+  "parentDistrictAdcode": "653123",
+  "center": [
+   76.06176,
+   38.95437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312352",
+  "name": "芒辛镇 ماڭشىن",
+  "parentDistrictAdcode": "653123",
+  "center": [
+   76.20462,
+   38.93214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312353",
+  "name": "乌恰镇 ئۇلۇغچات",
+  "parentDistrictAdcode": "653123",
+  "center": [
+   76.08263,
+   38.85465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312354",
+  "name": "乔勒潘乡 چولپان",
+  "parentDistrictAdcode": "653123",
+  "center": [
+   76.12063,
+   38.94522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312355",
+  "name": "萨罕镇 ساغان",
+  "parentDistrictAdcode": "653123",
+  "center": [
+   76.3171,
+   38.93846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312356",
+  "name": "苏盖提乡 سۆگەت",
+  "parentDistrictAdcode": "653123",
+  "center": [
+   76.20496,
+   38.79492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312357",
+  "name": "托普鲁克乡 توپلۇق",
+  "parentDistrictAdcode": "653123",
+  "center": [
+   76.3107,
+   38.7744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312358",
+  "name": "依格孜也尔乡 ئىگىزيار",
+  "parentDistrictAdcode": "653123",
+  "center": [
+   76.192,
+   38.65932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312359",
+  "name": "英也尔乡 يىڭى يەر",
+  "parentDistrictAdcode": "653123",
+  "center": [
+   76.29896,
+   38.97347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312360",
+  "name": "艾古斯乡 ئەگۈس",
+  "parentDistrictAdcode": "653123",
+  "center": [
+   75.95658,
+   38.92463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312361",
+  "name": "色提力乡 سىيىتلە",
+  "parentDistrictAdcode": "653123",
+  "center": [
+   76.22471,
+   39.00848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312362",
+  "name": "城关乡 شەھەر يېزىسى",
+  "parentDistrictAdcode": "653123",
+  "center": [
+   76.16975,
+   38.92223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312363",
+  "name": "东风镇",
+  "parentDistrictAdcode": "653123",
+  "center": [
+   76.19303,
+   38.84676
+  ],
+  "radiusMeters": 3000
+ }
+]

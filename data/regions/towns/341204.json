@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "34120450",
+  "name": "宁老庄镇",
+  "parentDistrictAdcode": "341204",
+  "center": [
+   115.72996,
+   33.00457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120451",
+  "name": "行流镇",
+  "parentDistrictAdcode": "341204",
+  "center": [
+   115.71924,
+   33.0476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120452",
+  "name": "闻集镇",
+  "parentDistrictAdcode": "341204",
+  "center": [
+   115.6326,
+   33.0669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120453",
+  "name": "中市街道",
+  "parentDistrictAdcode": "341204",
+  "center": [
+   115.80868,
+   32.94419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120454",
+  "name": "伍明镇",
+  "parentDistrictAdcode": "341204",
+  "center": [
+   115.86897,
+   33.0566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120455",
+  "name": "周棚街道",
+  "parentDistrictAdcode": "341204",
+  "center": [
+   115.84892,
+   32.99398
+  ],
+  "radiusMeters": 3000
+ }
+]

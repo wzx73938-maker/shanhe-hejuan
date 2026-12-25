@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "43112650",
+  "name": "中和镇",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   111.86374,
+   25.70736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112651",
+  "name": "棉花坪乡",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   111.95437,
+   25.72623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112652",
+  "name": "舜陵街道",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   111.94819,
+   25.58141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112653",
+  "name": "天堂镇",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   111.89164,
+   25.54998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112654",
+  "name": "禾亭镇",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   112.0222,
+   25.66337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112655",
+  "name": "太平镇",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   112.12861,
+   25.65833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112656",
+  "name": "水市镇",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   111.90054,
+   25.45007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112657",
+  "name": "仁和镇",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   111.96326,
+   25.68113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112658",
+  "name": "九嶷山乡",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   111.98386,
+   25.35924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112659",
+  "name": "鲤溪镇",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   112.07457,
+   25.90207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112660",
+  "name": "保安镇",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   112.08912,
+   25.72994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112661",
+  "name": "冷水镇",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   112.03686,
+   25.55024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112662",
+  "name": "湾井镇",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   112.0111,
+   25.47218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112663",
+  "name": "五龙山乡",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   112.08616,
+   25.97767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112664",
+  "name": "桐木漯乡",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   111.95881,
+   25.93792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112665",
+  "name": "柏家坪镇",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   111.98433,
+   25.84288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112666",
+  "name": "清水桥镇",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   111.94982,
+   25.88092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112667",
+  "name": "东溪街道",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   111.95958,
+   25.58756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112668",
+  "name": "桐山街道",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   111.94083,
+   25.58704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112669",
+  "name": "文庙街道",
+  "parentDistrictAdcode": "431126",
+  "center": [
+   111.94165,
+   25.59563
+  ],
+  "radiusMeters": 3000
+ }
+]

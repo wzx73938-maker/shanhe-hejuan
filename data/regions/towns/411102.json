@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "41110250",
+  "name": "阴阳赵镇",
+  "parentDistrictAdcode": "411102",
+  "center": [
+   113.90931,
+   33.5822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110251",
+  "name": "大刘镇",
+  "parentDistrictAdcode": "411102",
+  "center": [
+   113.90873,
+   33.50174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110252",
+  "name": "空冢郭镇",
+  "parentDistrictAdcode": "411102",
+  "center": [
+   113.95876,
+   33.51431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110253",
+  "name": "干河陈街道",
+  "parentDistrictAdcode": "411102",
+  "center": [
+   114.02826,
+   33.55829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110254",
+  "name": "老街街道",
+  "parentDistrictAdcode": "411102",
+  "center": [
+   114.04272,
+   33.57569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110255",
+  "name": "马路街街道",
+  "parentDistrictAdcode": "411102",
+  "center": [
+   114.03829,
+   33.56308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110256",
+  "name": "顺河街街道",
+  "parentDistrictAdcode": "411102",
+  "center": [
+   114.02637,
+   33.57217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110257",
+  "name": "问十镇",
+  "parentDistrictAdcode": "411102",
+  "center": [
+   113.81765,
+   33.46825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110258",
+  "name": "沙澧街道",
+  "parentDistrictAdcode": "411102",
+  "center": [
+   113.98834,
+   33.54495
+  ],
+  "radiusMeters": 3000
+ }
+]

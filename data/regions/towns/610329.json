@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "61032950",
+  "name": "两亭镇",
+  "parentDistrictAdcode": "610329",
+  "center": [
+   107.49271,
+   34.78637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032951",
+  "name": "招贤镇",
+  "parentDistrictAdcode": "610329",
+  "center": [
+   107.62798,
+   34.74854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032952",
+  "name": "崔木镇",
+  "parentDistrictAdcode": "610329",
+  "center": [
+   107.8656,
+   34.81101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032953",
+  "name": "丈八镇",
+  "parentDistrictAdcode": "610329",
+  "center": [
+   107.65259,
+   34.89544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032954",
+  "name": "酒房镇",
+  "parentDistrictAdcode": "610329",
+  "center": [
+   107.39787,
+   34.81415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032955",
+  "name": "九成宫镇",
+  "parentDistrictAdcode": "610329",
+  "center": [
+   107.79432,
+   34.67607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032956",
+  "name": "常丰镇",
+  "parentDistrictAdcode": "610329",
+  "center": [
+   107.97326,
+   34.7339
+  ],
+  "radiusMeters": 3000
+ }
+]

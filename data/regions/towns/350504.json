@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "35050450",
+  "name": "罗溪镇",
+  "parentDistrictAdcode": "350504",
+  "center": [
+   118.61045,
+   25.21002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050451",
+  "name": "双阳街道",
+  "parentDistrictAdcode": "350504",
+  "center": [
+   118.61552,
+   24.99397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050452",
+  "name": "虹山乡",
+  "parentDistrictAdcode": "350504",
+  "center": [
+   118.59587,
+   25.2752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050453",
+  "name": "河市镇",
+  "parentDistrictAdcode": "350504",
+  "center": [
+   118.62501,
+   25.04641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050454",
+  "name": "马甲镇",
+  "parentDistrictAdcode": "350504",
+  "center": [
+   118.62102,
+   25.11876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050455",
+  "name": "万安街道",
+  "parentDistrictAdcode": "350504",
+  "center": [
+   118.67112,
+   24.94688
+  ],
+  "radiusMeters": 3000
+ }
+]

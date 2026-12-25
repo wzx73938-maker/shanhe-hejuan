@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "41172850",
+  "name": "灈阳街道",
+  "parentDistrictAdcode": "411728",
+  "center": [
+   114.00487,
+   33.14741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172851",
+  "name": "花庄镇",
+  "parentDistrictAdcode": "411728",
+  "center": [
+   113.7861,
+   33.11423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172852",
+  "name": "文城乡",
+  "parentDistrictAdcode": "411728",
+  "center": [
+   113.80373,
+   33.05396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172853",
+  "name": "常庄镇",
+  "parentDistrictAdcode": "411728",
+  "center": [
+   114.09499,
+   33.17422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172854",
+  "name": "嵖岈山镇",
+  "parentDistrictAdcode": "411728",
+  "center": [
+   113.74603,
+   33.20585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172855",
+  "name": "车站街道",
+  "parentDistrictAdcode": "411728",
+  "center": [
+   114.03191,
+   33.14319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172856",
+  "name": "褚堂街道",
+  "parentDistrictAdcode": "411728",
+  "center": [
+   113.9507,
+   33.09564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172857",
+  "name": "和兴镇",
+  "parentDistrictAdcode": "411728",
+  "center": [
+   113.98479,
+   33.22111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172858",
+  "name": "槐树乡",
+  "parentDistrictAdcode": "411728",
+  "center": [
+   113.73195,
+   33.24812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172859",
+  "name": "莲花湖街道",
+  "parentDistrictAdcode": "411728",
+  "center": [
+   113.99102,
+   33.14481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172860",
+  "name": "沈寨镇",
+  "parentDistrictAdcode": "411728",
+  "center": [
+   113.87276,
+   33.23371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172861",
+  "name": "石寨铺镇",
+  "parentDistrictAdcode": "411728",
+  "center": [
+   114.09298,
+   33.07865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172862",
+  "name": "阳丰镇",
+  "parentDistrictAdcode": "411728",
+  "center": [
+   113.85878,
+   33.13227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172863",
+  "name": "玉山镇",
+  "parentDistrictAdcode": "411728",
+  "center": [
+   113.8209,
+   33.19768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172864",
+  "name": "开源街道",
+  "parentDistrictAdcode": "411728",
+  "center": [
+   114.07026,
+   33.05529
+  ],
+  "radiusMeters": 3000
+ }
+]

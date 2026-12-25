@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "44022401",
+  "name": "丹霞街道",
+  "parentDistrictAdcode": "440224",
+  "center": [
+   113.75,
+   25.0833
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "44022402",
+  "name": "周田镇",
+  "parentDistrictAdcode": "440224",
+  "center": [
+   113.8333,
+   25.0167
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "44022403",
+  "name": "大桥镇",
+  "parentDistrictAdcode": "440224",
+  "center": [
+   113.8,
+   25.1333
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "44022450",
+  "name": "长江镇",
+  "parentDistrictAdcode": "440224",
+  "center": [
+   113.92157,
+   25.33124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022451",
+  "name": "城口镇",
+  "parentDistrictAdcode": "440224",
+  "center": [
+   113.74207,
+   25.31951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022452",
+  "name": "董塘镇",
+  "parentDistrictAdcode": "440224",
+  "center": [
+   113.6321,
+   25.07795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022453",
+  "name": "扶溪镇",
+  "parentDistrictAdcode": "440224",
+  "center": [
+   113.85919,
+   25.21701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022454",
+  "name": "红山镇",
+  "parentDistrictAdcode": "440224",
+  "center": [
+   113.5996,
+   25.25582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022455",
+  "name": "石塘镇",
+  "parentDistrictAdcode": "440224",
+  "center": [
+   113.58379,
+   25.07669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022456",
+  "name": "闻韶镇",
+  "parentDistrictAdcode": "440224",
+  "center": [
+   113.89233,
+   25.13679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022457",
+  "name": "黄坑镇",
+  "parentDistrictAdcode": "440224",
+  "center": [
+   113.82931,
+   25.05634
+  ],
+  "radiusMeters": 3000
+ }
+]

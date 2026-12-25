@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "34040250",
+  "name": "九龙岗镇",
+  "parentDistrictAdcode": "340402",
+  "center": [
+   117.08951,
+   32.61554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040251",
+  "name": "孔店乡",
+  "parentDistrictAdcode": "340402",
+  "center": [
+   117.13636,
+   32.5481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040252",
+  "name": "上窑镇",
+  "parentDistrictAdcode": "340402",
+  "center": [
+   117.15668,
+   32.72093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040253",
+  "name": "大通",
+  "parentDistrictAdcode": "340402",
+  "center": [
+   117.05679,
+   32.63277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040254",
+  "name": "洛河镇",
+  "parentDistrictAdcode": "340402",
+  "center": [
+   117.09281,
+   32.67679
+  ],
+  "radiusMeters": 3000
+ }
+]

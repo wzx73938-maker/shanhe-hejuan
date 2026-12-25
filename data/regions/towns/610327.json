@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "61032750",
+  "name": "东风镇",
+  "parentDistrictAdcode": "610327",
+  "center": [
+   106.96538,
+   34.80499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032751",
+  "name": "固关镇",
+  "parentDistrictAdcode": "610327",
+  "center": [
+   106.62504,
+   34.95615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032752",
+  "name": "温水镇",
+  "parentDistrictAdcode": "610327",
+  "center": [
+   106.822,
+   34.94375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032753",
+  "name": "新集川镇",
+  "parentDistrictAdcode": "610327",
+  "center": [
+   106.66666,
+   35.06921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032754",
+  "name": "八渡镇",
+  "parentDistrictAdcode": "610327",
+  "center": [
+   106.876,
+   34.7523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032755",
+  "name": "东南镇",
+  "parentDistrictAdcode": "610327",
+  "center": [
+   106.86782,
+   34.86488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032756",
+  "name": "河北镇",
+  "parentDistrictAdcode": "610327",
+  "center": [
+   106.956,
+   34.99174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032757",
+  "name": "天成镇",
+  "parentDistrictAdcode": "610327",
+  "center": [
+   106.7307,
+   34.8682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032758",
+  "name": "曹家湾镇",
+  "parentDistrictAdcode": "610327",
+  "center": [
+   106.74761,
+   34.90414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032759",
+  "name": "城关镇",
+  "parentDistrictAdcode": "610327",
+  "center": [
+   106.84838,
+   34.89327
+  ],
+  "radiusMeters": 3000
+ }
+]

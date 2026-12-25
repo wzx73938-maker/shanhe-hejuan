@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "14058150",
+  "name": "北诗镇",
+  "parentDistrictAdcode": "140581",
+  "center": [
+   113.08059,
+   35.75324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14058151",
+  "name": "建宁乡",
+  "parentDistrictAdcode": "140581",
+  "center": [
+   113.11133,
+   35.84324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14058152",
+  "name": "三甲镇",
+  "parentDistrictAdcode": "140581",
+  "center": [
+   112.97007,
+   35.85181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14058153",
+  "name": "神农镇",
+  "parentDistrictAdcode": "140581",
+  "center": [
+   112.97002,
+   35.87775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14058154",
+  "name": "石末乡",
+  "parentDistrictAdcode": "140581",
+  "center": [
+   113.09078,
+   35.69195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14058155",
+  "name": "河西镇",
+  "parentDistrictAdcode": "140581",
+  "center": [
+   112.94113,
+   35.71429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14058156",
+  "name": "米山镇",
+  "parentDistrictAdcode": "140581",
+  "center": [
+   112.96993,
+   35.76251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14058157",
+  "name": "野川镇",
+  "parentDistrictAdcode": "140581",
+  "center": [
+   112.84916,
+   35.79136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14058158",
+  "name": "寺庄镇",
+  "parentDistrictAdcode": "140581",
+  "center": [
+   112.87412,
+   35.86034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14058159",
+  "name": "陈区镇",
+  "parentDistrictAdcode": "140581",
+  "center": [
+   113.04085,
+   35.84877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14058160",
+  "name": "原村乡",
+  "parentDistrictAdcode": "140581",
+  "center": [
+   112.81522,
+   35.76091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14058161",
+  "name": "马村镇",
+  "parentDistrictAdcode": "140581",
+  "center": [
+   112.82179,
+   35.7289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14058162",
+  "name": "北城街街道",
+  "parentDistrictAdcode": "140581",
+  "center": [
+   112.92371,
+   35.80024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14058163",
+  "name": "东城街街道",
+  "parentDistrictAdcode": "140581",
+  "center": [
+   112.95428,
+   35.80198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14058164",
+  "name": "南城街街道",
+  "parentDistrictAdcode": "140581",
+  "center": [
+   112.92293,
+   35.78513
+  ],
+  "radiusMeters": 3000
+ }
+]

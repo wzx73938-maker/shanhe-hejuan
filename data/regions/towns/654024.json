@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "65402450",
+  "name": "巩留县牛场",
+  "parentDistrictAdcode": "654024",
+  "center": [
+   82.27567,
+   43.48116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402451",
+  "name": "提克阿热克镇",
+  "parentDistrictAdcode": "654024",
+  "center": [
+   82.0615,
+   43.51276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402452",
+  "name": "东买里镇",
+  "parentDistrictAdcode": "654024",
+  "center": [
+   82.26384,
+   43.45847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402453",
+  "name": "金琪珊镇",
+  "parentDistrictAdcode": "654024",
+  "center": [
+   82.00384,
+   43.57232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402454",
+  "name": "库尔德宁镇 كۆلدەنەڭ /كولدەنەڭ",
+  "parentDistrictAdcode": "654024",
+  "center": [
+   82.67969,
+   43.27794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402455",
+  "name": "综合农场",
+  "parentDistrictAdcode": "654024",
+  "center": [
+   82.16409,
+   43.46627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402456",
+  "name": "吉尔格郎乡 جىرغالاڭ / جىرعالاڭ",
+  "parentDistrictAdcode": "654024",
+  "center": [
+   82.54951,
+   43.27736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402457",
+  "name": "阿克吐别克镇",
+  "parentDistrictAdcode": "654024",
+  "center": [
+   81.91739,
+   43.57643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402458",
+  "name": "巩留镇",
+  "parentDistrictAdcode": "654024",
+  "center": [
+   82.23651,
+   43.48381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402459",
+  "name": "阿尕尔森镇",
+  "parentDistrictAdcode": "654024",
+  "center": [
+   82.41626,
+   43.49029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402460",
+  "name": "塔斯托别乡",
+  "parentDistrictAdcode": "654024",
+  "center": [
+   82.14614,
+   43.47124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402461",
+  "name": "阔什阿尕什羊场",
+  "parentDistrictAdcode": "654024",
+  "center": [
+   82.33249,
+   43.48045
+  ],
+  "radiusMeters": 3000
+ }
+]

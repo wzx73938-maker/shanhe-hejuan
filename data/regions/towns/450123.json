@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "45012350",
+  "name": "丁当镇",
+  "parentDistrictAdcode": "450123",
+  "center": [
+   107.96814,
+   23.12446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012351",
+  "name": "雁江镇",
+  "parentDistrictAdcode": "450123",
+  "center": [
+   107.63957,
+   23.26753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012352",
+  "name": "都结乡",
+  "parentDistrictAdcode": "450123",
+  "center": [
+   107.46916,
+   23.1872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012353",
+  "name": "屏山乡",
+  "parentDistrictAdcode": "450123",
+  "center": [
+   107.59258,
+   22.94825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012354",
+  "name": "那桐镇",
+  "parentDistrictAdcode": "450123",
+  "center": [
+   107.87073,
+   23.0402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012355",
+  "name": "乔建镇",
+  "parentDistrictAdcode": "450123",
+  "center": [
+   107.72963,
+   23.06681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012356",
+  "name": "城厢镇",
+  "parentDistrictAdcode": "450123",
+  "center": [
+   107.6894,
+   23.17301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012357",
+  "name": "古潭乡",
+  "parentDistrictAdcode": "450123",
+  "center": [
+   107.77624,
+   22.9812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012358",
+  "name": "南圩镇",
+  "parentDistrictAdcode": "450123",
+  "center": [
+   107.66951,
+   23.12962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012359",
+  "name": "布泉乡",
+  "parentDistrictAdcode": "450123",
+  "center": [
+   107.45152,
+   23.09306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012360",
+  "name": "隆安华侨管理区",
+  "parentDistrictAdcode": "450123",
+  "center": [
+   107.88443,
+   23.05332
+  ],
+  "radiusMeters": 3000
+ }
+]

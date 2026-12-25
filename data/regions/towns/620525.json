@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "62052550",
+  "name": "龙山镇",
+  "parentDistrictAdcode": "620525",
+  "center": [
+   106.08843,
+   35.03747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052551",
+  "name": "马鹿镇",
+  "parentDistrictAdcode": "620525",
+  "center": [
+   106.45789,
+   34.91081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052552",
+  "name": "恭门镇",
+  "parentDistrictAdcode": "620525",
+  "center": [
+   106.30228,
+   34.94106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052553",
+  "name": "平安乡",
+  "parentDistrictAdcode": "620525",
+  "center": [
+   106.31834,
+   35.01972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052554",
+  "name": "张棉驿乡",
+  "parentDistrictAdcode": "620525",
+  "center": [
+   106.23635,
+   35.14532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052555",
+  "name": "刘堡镇",
+  "parentDistrictAdcode": "620525",
+  "center": [
+   106.23832,
+   35.05752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052556",
+  "name": "胡川镇",
+  "parentDistrictAdcode": "620525",
+  "center": [
+   106.14872,
+   34.92568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052557",
+  "name": "川王镇",
+  "parentDistrictAdcode": "620525",
+  "center": [
+   106.155,
+   35.08244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052558",
+  "name": "大阳镇",
+  "parentDistrictAdcode": "620525",
+  "center": [
+   106.07443,
+   34.98566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052559",
+  "name": "梁山镇",
+  "parentDistrictAdcode": "620525",
+  "center": [
+   105.97797,
+   35.07231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052560",
+  "name": "连五乡",
+  "parentDistrictAdcode": "620525",
+  "center": [
+   106.11133,
+   35.09499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052561",
+  "name": "马关镇",
+  "parentDistrictAdcode": "620525",
+  "center": [
+   106.04022,
+   35.06556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052562",
+  "name": "木河乡",
+  "parentDistrictAdcode": "620525",
+  "center": [
+   106.14153,
+   35.02229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052563",
+  "name": "阎家乡",
+  "parentDistrictAdcode": "620525",
+  "center": [
+   106.38062,
+   34.92281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052564",
+  "name": "张家川镇",
+  "parentDistrictAdcode": "620525",
+  "center": [
+   106.21068,
+   34.9926
+  ],
+  "radiusMeters": 3000
+ }
+]

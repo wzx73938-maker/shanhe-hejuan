@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "11011650",
+  "name": "喇叭沟门乡",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.622,
+   40.90245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011651",
+  "name": "长哨营乡",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.7507,
+   40.79382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011652",
+  "name": "渤海镇",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.46664,
+   40.41537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011653",
+  "name": "汤河口镇",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.64495,
+   40.73708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011654",
+  "name": "琉璃庙镇",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.65052,
+   40.62831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011655",
+  "name": "桥梓镇",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.57438,
+   40.29008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011656",
+  "name": "宝山镇",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.56981,
+   40.69507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011657",
+  "name": "怀北镇",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.68941,
+   40.38857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011658",
+  "name": "雁栖镇",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.69493,
+   40.36201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011659",
+  "name": "杨宋镇",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.68497,
+   40.296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011660",
+  "name": "北房镇",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.70294,
+   40.32642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011661",
+  "name": "庙城镇",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.63449,
+   40.2929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011662",
+  "name": "怀柔镇",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.64041,
+   40.30194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011663",
+  "name": "九渡河镇",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.45951,
+   40.36109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011664",
+  "name": "泉河街道",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.63404,
+   40.32131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011665",
+  "name": "龙山街道",
+  "parentDistrictAdcode": "110116",
+  "center": [
+   116.63728,
+   40.3155
+  ],
+  "radiusMeters": 3000
+ }
+]

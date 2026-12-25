@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14042550",
+  "name": "玉峡关镇",
+  "parentDistrictAdcode": "140425",
+  "center": [
+   113.5656,
+   36.03131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042551",
+  "name": "石城镇",
+  "parentDistrictAdcode": "140425",
+  "center": [
+   113.64592,
+   36.35879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042552",
+  "name": "虹梯关乡",
+  "parentDistrictAdcode": "140425",
+  "center": [
+   113.5559,
+   36.22737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042553",
+  "name": "龙溪镇",
+  "parentDistrictAdcode": "140425",
+  "center": [
+   113.41968,
+   36.06065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042554",
+  "name": "西沟乡",
+  "parentDistrictAdcode": "140425",
+  "center": [
+   113.44566,
+   36.14474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042555",
+  "name": "东寺头乡",
+  "parentDistrictAdcode": "140425",
+  "center": [
+   113.55587,
+   36.14998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042556",
+  "name": "北耽车乡",
+  "parentDistrictAdcode": "140425",
+  "center": [
+   113.50406,
+   36.34578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042557",
+  "name": "北社乡",
+  "parentDistrictAdcode": "140425",
+  "center": [
+   113.30654,
+   36.25275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042558",
+  "name": "苗庄镇",
+  "parentDistrictAdcode": "140425",
+  "center": [
+   113.27749,
+   36.2125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042559",
+  "name": "阳高乡",
+  "parentDistrictAdcode": "140425",
+  "center": [
+   113.59177,
+   36.35201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042560",
+  "name": "青羊镇",
+  "parentDistrictAdcode": "140425",
+  "center": [
+   113.43798,
+   36.19857
+  ],
+  "radiusMeters": 3000
+ }
+]

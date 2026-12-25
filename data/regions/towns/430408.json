@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "43040850",
+  "name": "呆鹰岭镇",
+  "parentDistrictAdcode": "430408",
+  "center": [
+   112.53025,
+   26.90684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040851",
+  "name": "雨母山镇",
+  "parentDistrictAdcode": "430408",
+  "center": [
+   112.53504,
+   26.83514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040852",
+  "name": "蒸湘街道",
+  "parentDistrictAdcode": "430408",
+  "center": [
+   112.58488,
+   26.90512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040853",
+  "name": "联合街道",
+  "parentDistrictAdcode": "430408",
+  "center": [
+   112.6016,
+   26.88475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040854",
+  "name": "红湘街道",
+  "parentDistrictAdcode": "430408",
+  "center": [
+   112.59251,
+   26.88862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040855",
+  "name": "华兴街道",
+  "parentDistrictAdcode": "430408",
+  "center": [
+   112.5548,
+   26.91346
+  ],
+  "radiusMeters": 3000
+ }
+]

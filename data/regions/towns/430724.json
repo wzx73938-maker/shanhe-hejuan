@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "43072450",
+  "name": "刻木山乡",
+  "parentDistrictAdcode": "430724",
+  "center": [
+   111.55746,
+   29.70159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072451",
+  "name": "新安镇",
+  "parentDistrictAdcode": "430724",
+  "center": [
+   111.51621,
+   29.64868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072452",
+  "name": "佘市桥镇",
+  "parentDistrictAdcode": "430724",
+  "center": [
+   111.52597,
+   29.44135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072453",
+  "name": "四新岗镇",
+  "parentDistrictAdcode": "430724",
+  "center": [
+   111.6435,
+   29.3516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072454",
+  "name": "太浮镇",
+  "parentDistrictAdcode": "430724",
+  "center": [
+   111.59509,
+   29.28705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072455",
+  "name": "望城街道",
+  "parentDistrictAdcode": "430724",
+  "center": [
+   111.65501,
+   29.42964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072456",
+  "name": "合口镇",
+  "parentDistrictAdcode": "430724",
+  "center": [
+   111.59148,
+   29.6275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072457",
+  "name": "停弦渡镇",
+  "parentDistrictAdcode": "430724",
+  "center": [
+   111.63251,
+   29.5839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072458",
+  "name": "修梅镇",
+  "parentDistrictAdcode": "430724",
+  "center": [
+   111.6335,
+   29.51157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072459",
+  "name": "烽火乡",
+  "parentDistrictAdcode": "430724",
+  "center": [
+   111.75079,
+   29.45795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43072460",
+  "name": "安福街道",
+  "parentDistrictAdcode": "430724",
+  "center": [
+   111.65554,
+   29.44718
+  ],
+  "radiusMeters": 3000
+ }
+]

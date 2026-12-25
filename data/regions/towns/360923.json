@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "36092350",
+  "name": "敖阳街道",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   114.93055,
+   28.23571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092351",
+  "name": "墨山乡",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   114.60578,
+   28.16372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092352",
+  "name": "田心镇",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   114.6097,
+   28.13063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092353",
+  "name": "镇渡乡",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   114.60531,
+   28.20096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092354",
+  "name": "敖山镇",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   114.9841,
+   28.26021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092355",
+  "name": "锦江镇",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   114.91695,
+   28.22723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092356",
+  "name": "芦洲乡",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   114.84551,
+   28.20355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092357",
+  "name": "塔下乡",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   114.95019,
+   28.21728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092358",
+  "name": "徐家渡镇",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   114.70765,
+   28.24328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092359",
+  "name": "野市乡",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   114.93859,
+   28.30574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092360",
+  "name": "翰堂镇",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   114.79507,
+   28.15039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092361",
+  "name": "南港镇",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   114.85016,
+   28.0875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092362",
+  "name": "蒙山镇",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   114.97036,
+   28.11941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092363",
+  "name": "新界埠镇",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   115.06287,
+   28.22182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092364",
+  "name": "泗溪镇",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   115.08908,
+   28.31575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092365",
+  "name": "上高县工业园区",
+  "parentDistrictAdcode": "360923",
+  "center": [
+   114.95893,
+   28.25293
+  ],
+  "radiusMeters": 3000
+ }
+]

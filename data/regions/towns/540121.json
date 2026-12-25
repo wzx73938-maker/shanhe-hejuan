@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "54012150",
+  "name": "甘丹曲果镇 དགའ་ལྡན་ཆོས་འཁོར།",
+  "parentDistrictAdcode": "540121",
+  "center": [
+   91.25553,
+   29.89679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012151",
+  "name": "唐古镇",
+  "parentDistrictAdcode": "540121",
+  "center": [
+   91.51772,
+   30.30031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012152",
+  "name": "卡孜乡 མཁར་རྩེ།",
+  "parentDistrictAdcode": "540121",
+  "center": [
+   91.17442,
+   29.90105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012153",
+  "name": "春堆乡",
+  "parentDistrictAdcode": "540121",
+  "center": [
+   91.03245,
+   29.93443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012154",
+  "name": "强嘎镇",
+  "parentDistrictAdcode": "540121",
+  "center": [
+   91.13749,
+   29.94445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012155",
+  "name": "松盘乡",
+  "parentDistrictAdcode": "540121",
+  "center": [
+   91.27047,
+   29.97784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012156",
+  "name": "江热夏乡",
+  "parentDistrictAdcode": "540121",
+  "center": [
+   91.35295,
+   29.86515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012157",
+  "name": "阿朗乡",
+  "parentDistrictAdcode": "540121",
+  "center": [
+   91.49365,
+   30.10793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012158",
+  "name": "边交林镇",
+  "parentDistrictAdcode": "540121",
+  "center": [
+   91.43751,
+   29.80553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012159",
+  "name": "旁多乡",
+  "parentDistrictAdcode": "540121",
+  "center": [
+   91.36513,
+   30.17034
+  ],
+  "radiusMeters": 3000
+ }
+]

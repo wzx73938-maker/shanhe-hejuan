@@ -1,0 +1,402 @@
+[
+ {
+  "adcode": "62120250",
+  "name": "两水镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.80868,
+   33.42899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120251",
+  "name": "洛塘镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.27029,
+   33.06852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120252",
+  "name": "琵琶镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.3182,
+   33.16464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120253",
+  "name": "东江镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.95456,
+   33.3768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120254",
+  "name": "汉林镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.90575,
+   33.4737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120255",
+  "name": "安化镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.04525,
+   33.50485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120256",
+  "name": "池坝乡",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.78329,
+   33.64028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120257",
+  "name": "佛崖镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.27821,
+   33.43608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120258",
+  "name": "甘泉镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.16331,
+   33.44015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120259",
+  "name": "郭河乡",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.15412,
+   33.34904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120260",
+  "name": "汉王镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.01242,
+   33.34328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120261",
+  "name": "黄坪镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.33709,
+   33.32062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120262",
+  "name": "角弓镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.64478,
+   33.56483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120263",
+  "name": "桔柑镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.10229,
+   33.28771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120264",
+  "name": "龙坝乡",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.29885,
+   33.62067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120265",
+  "name": "龙凤乡",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.04622,
+   33.39521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120266",
+  "name": "隆兴镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.19811,
+   33.59593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120267",
+  "name": "马街镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.95804,
+   33.45814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120268",
+  "name": "马营镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.8645,
+   33.58006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120269",
+  "name": "磨坝藏族乡",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.9897,
+   33.24654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120270",
+  "name": "蒲池乡",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.81519,
+   33.52797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120271",
+  "name": "三河镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.16841,
+   33.29865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120272",
+  "name": "石门镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.73944,
+   33.4809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120273",
+  "name": "外纳镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.05312,
+   33.20463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120274",
+  "name": "月照乡",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.15946,
+   33.14033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120275",
+  "name": "玉皇乡",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.22965,
+   33.29076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120276",
+  "name": "鱼龙镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.18471,
+   33.50839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120277",
+  "name": "枫相乡",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.31597,
+   32.90477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120278",
+  "name": "三仓镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.11594,
+   33.01587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120279",
+  "name": "五库镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.01797,
+   33.02546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120280",
+  "name": "五马镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.44798,
+   33.05607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120281",
+  "name": "裕河镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.48989,
+   32.99708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120282",
+  "name": "城关镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.9241,
+   33.39222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120283",
+  "name": "姚寨镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.92652,
+   33.38199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120284",
+  "name": "柏林镇",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   105.00652,
+   33.48341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120285",
+  "name": "江北街道",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.96629,
+   33.36926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120286",
+  "name": "江南街道",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.9056,
+   33.40057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120287",
+  "name": "吉石坝街道",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.83332,
+   33.41169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120288",
+  "name": "钟楼街道",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.912,
+   33.40323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62120289",
+  "name": "坪垭乡",
+  "parentDistrictAdcode": "621202",
+  "center": [
+   104.68324,
+   33.52107
+  ],
+  "radiusMeters": 3000
+ }
+]

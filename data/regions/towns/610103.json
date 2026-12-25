@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61010350",
+  "name": "张家村街道",
+  "parentDistrictAdcode": "610103",
+  "center": [
+   108.9352,
+   34.24747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010351",
+  "name": "东关南街街道",
+  "parentDistrictAdcode": "610103",
+  "center": [
+   108.97461,
+   34.25745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010352",
+  "name": "南院门街道",
+  "parentDistrictAdcode": "610103",
+  "center": [
+   108.9419,
+   34.25764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010353",
+  "name": "柏树林街道",
+  "parentDistrictAdcode": "610103",
+  "center": [
+   108.96539,
+   34.25492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010354",
+  "name": "太乙路街道",
+  "parentDistrictAdcode": "610103",
+  "center": [
+   108.9682,
+   34.2463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010355",
+  "name": "文艺路街道",
+  "parentDistrictAdcode": "610103",
+  "center": [
+   108.9523,
+   34.24453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010356",
+  "name": "长乐坊街道",
+  "parentDistrictAdcode": "610103",
+  "center": [
+   108.97536,
+   34.26421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010357",
+  "name": "长安路街道",
+  "parentDistrictAdcode": "610103",
+  "center": [
+   108.9479,
+   34.23855
+  ],
+  "radiusMeters": 3000
+ }
+]

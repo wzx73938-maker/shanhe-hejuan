@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "34030350",
+  "name": "天桥",
+  "parentDistrictAdcode": "340303",
+  "center": [
+   117.36478,
+   32.94621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030351",
+  "name": "青年",
+  "parentDistrictAdcode": "340303",
+  "center": [
+   117.36169,
+   32.94148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030352",
+  "name": "纬二路",
+  "parentDistrictAdcode": "340303",
+  "center": [
+   117.35484,
+   32.94175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030353",
+  "name": "黄庄",
+  "parentDistrictAdcode": "340303",
+  "center": [
+   117.35506,
+   32.93531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030354",
+  "name": "燕山乡",
+  "parentDistrictAdcode": "340303",
+  "center": [
+   117.38791,
+   32.85912
+  ],
+  "radiusMeters": 3000
+ }
+]

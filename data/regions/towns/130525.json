@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "13052550",
+  "name": "大张庄乡",
+  "parentDistrictAdcode": "130525",
+  "center": [
+   114.84889,
+   37.40133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052551",
+  "name": "千户营乡",
+  "parentDistrictAdcode": "130525",
+  "center": [
+   114.92094,
+   37.40304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052552",
+  "name": "双碑乡",
+  "parentDistrictAdcode": "130525",
+  "center": [
+   114.62819,
+   37.33297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052553",
+  "name": "东良镇",
+  "parentDistrictAdcode": "130525",
+  "center": [
+   114.65329,
+   37.30357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052554",
+  "name": "北楼乡",
+  "parentDistrictAdcode": "130525",
+  "center": [
+   114.70608,
+   37.28023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052555",
+  "name": "固城镇",
+  "parentDistrictAdcode": "130525",
+  "center": [
+   114.77509,
+   37.461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052556",
+  "name": "莲子镇",
+  "parentDistrictAdcode": "130525",
+  "center": [
+   114.8601,
+   37.29068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052557",
+  "name": "山口镇",
+  "parentDistrictAdcode": "130525",
+  "center": [
+   114.71298,
+   37.37712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052558",
+  "name": "尹村镇",
+  "parentDistrictAdcode": "130525",
+  "center": [
+   114.57616,
+   37.39071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052559",
+  "name": "魏家庄镇",
+  "parentDistrictAdcode": "130525",
+  "center": [
+   114.75144,
+   37.28304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052560",
+  "name": "牛家桥乡",
+  "parentDistrictAdcode": "130525",
+  "center": [
+   114.90289,
+   37.35556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052561",
+  "name": "柳行农场",
+  "parentDistrictAdcode": "130525",
+  "center": [
+   114.79834,
+   37.38921
+  ],
+  "radiusMeters": 3000
+ }
+]

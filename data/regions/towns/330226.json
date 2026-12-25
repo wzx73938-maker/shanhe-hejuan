@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "33022650",
+  "name": "岔路镇",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.31502,
+   29.20212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022651",
+  "name": "黄坛镇",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.36434,
+   29.28817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022652",
+  "name": "力洋镇",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.62143,
+   29.30433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022653",
+  "name": "前童镇",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.34815,
+   29.22876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022654",
+  "name": "桑洲镇",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.31796,
+   29.15358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022655",
+  "name": "一市镇",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.479,
+   29.20048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022656",
+  "name": "深甽镇",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.34859,
+   29.41559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022657",
+  "name": "西店镇",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.43632,
+   29.4803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022658",
+  "name": "梅林街道",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.44039,
+   29.37579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022659",
+  "name": "强蛟镇",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.53086,
+   29.45805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022660",
+  "name": "长街镇",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.7141,
+   29.24743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022661",
+  "name": "大佳何镇",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.55515,
+   29.42544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022662",
+  "name": "茶院镇",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.57278,
+   29.31495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022663",
+  "name": "越溪乡",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.52147,
+   29.26472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022664",
+  "name": "跃龙街道",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.4336,
+   29.29532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022665",
+  "name": "桃源街道",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.45588,
+   29.33604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022666",
+  "name": "桥头胡街道",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.48923,
+   29.38002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022667",
+  "name": "胡陈乡",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.67667,
+   29.32593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022668",
+  "name": "宁海汽车城",
+  "parentDistrictAdcode": "330226",
+  "center": [
+   121.47,
+   29.36109
+  ],
+  "radiusMeters": 3000
+ }
+]

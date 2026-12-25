@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "14078150",
+  "name": "义棠镇",
+  "parentDistrictAdcode": "140781",
+  "center": [
+   111.8453,
+   37.00328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14078151",
+  "name": "绵山镇",
+  "parentDistrictAdcode": "140781",
+  "center": [
+   111.8982,
+   37.00171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14078152",
+  "name": "龙凤镇",
+  "parentDistrictAdcode": "140781",
+  "center": [
+   111.98133,
+   36.98271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14078153",
+  "name": "城关乡",
+  "parentDistrictAdcode": "140781",
+  "center": [
+   111.90488,
+   37.03428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14078154",
+  "name": "宋𦙶乡",
+  "parentDistrictAdcode": "140781",
+  "center": [
+   111.92949,
+   37.04799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14078155",
+  "name": "三佳乡",
+  "parentDistrictAdcode": "140781",
+  "center": [
+   111.97933,
+   37.05235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14078156",
+  "name": "洪山镇",
+  "parentDistrictAdcode": "140781",
+  "center": [
+   112.0295,
+   37.03518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14078157",
+  "name": "连福镇",
+  "parentDistrictAdcode": "140781",
+  "center": [
+   112.03317,
+   37.05705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14078158",
+  "name": "义安镇",
+  "parentDistrictAdcode": "140781",
+  "center": [
+   111.99463,
+   37.08471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14078159",
+  "name": "张兰镇",
+  "parentDistrictAdcode": "140781",
+  "center": [
+   112.07162,
+   37.12614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14078160",
+  "name": "北关街道",
+  "parentDistrictAdcode": "140781",
+  "center": [
+   111.93214,
+   37.03346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14078161",
+  "name": "北坛街道",
+  "parentDistrictAdcode": "140781",
+  "center": [
+   111.92198,
+   37.04485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14078162",
+  "name": "东南街道",
+  "parentDistrictAdcode": "140781",
+  "center": [
+   111.92822,
+   37.02809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14078163",
+  "name": "西关街道",
+  "parentDistrictAdcode": "140781",
+  "center": [
+   111.89576,
+   37.02824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14078164",
+  "name": "西南街道",
+  "parentDistrictAdcode": "140781",
+  "center": [
+   111.90842,
+   37.01803
+  ],
+  "radiusMeters": 3000
+ }
+]

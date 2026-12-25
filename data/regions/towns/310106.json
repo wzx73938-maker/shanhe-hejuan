@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "31010650",
+  "name": "天目西路街道",
+  "parentDistrictAdcode": "310106",
+  "center": [
+   121.46119,
+   31.24705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010651",
+  "name": "芷江西路街道",
+  "parentDistrictAdcode": "310106",
+  "center": [
+   121.46482,
+   31.25842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010652",
+  "name": "江宁路街道",
+  "parentDistrictAdcode": "310106",
+  "center": [
+   121.44776,
+   31.2401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010653",
+  "name": "石门二路街道",
+  "parentDistrictAdcode": "310106",
+  "center": [
+   121.45744,
+   31.23581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010654",
+  "name": "南京西路街道",
+  "parentDistrictAdcode": "310106",
+  "center": [
+   121.45238,
+   31.22254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010655",
+  "name": "静安寺街道",
+  "parentDistrictAdcode": "310106",
+  "center": [
+   121.44349,
+   31.22461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010656",
+  "name": "曹家渡街道",
+  "parentDistrictAdcode": "310106",
+  "center": [
+   121.43986,
+   31.22953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010657",
+  "name": "大宁路街道",
+  "parentDistrictAdcode": "310106",
+  "center": [
+   121.45704,
+   31.28522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010658",
+  "name": "共和新路街道",
+  "parentDistrictAdcode": "310106",
+  "center": [
+   121.46236,
+   31.27364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010659",
+  "name": "宝山路街道",
+  "parentDistrictAdcode": "310106",
+  "center": [
+   121.46871,
+   31.26166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010660",
+  "name": "彭浦镇",
+  "parentDistrictAdcode": "310106",
+  "center": [
+   121.44024,
+   31.28317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010661",
+  "name": "临汾路街道",
+  "parentDistrictAdcode": "310106",
+  "center": [
+   121.46039,
+   31.31046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010662",
+  "name": "彭浦新村街道",
+  "parentDistrictAdcode": "310106",
+  "center": [
+   121.44661,
+   31.31249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010663",
+  "name": "北站街道",
+  "parentDistrictAdcode": "310106",
+  "center": [
+   121.47002,
+   31.2407
+  ],
+  "radiusMeters": 3000
+ }
+]

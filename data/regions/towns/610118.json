@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "61011850",
+  "name": "草堂街道",
+  "parentDistrictAdcode": "610118",
+  "center": [
+   108.72285,
+   34.04026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011851",
+  "name": "大王街道",
+  "parentDistrictAdcode": "610118",
+  "center": [
+   108.6453,
+   34.20388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011852",
+  "name": "甘河街道",
+  "parentDistrictAdcode": "610118",
+  "center": [
+   108.51942,
+   34.15702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011853",
+  "name": "蒋村街道",
+  "parentDistrictAdcode": "610118",
+  "center": [
+   108.47824,
+   34.08151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011854",
+  "name": "涝店街道",
+  "parentDistrictAdcode": "610118",
+  "center": [
+   108.55854,
+   34.17051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011855",
+  "name": "庞光街道",
+  "parentDistrictAdcode": "610118",
+  "center": [
+   108.67435,
+   34.0355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011856",
+  "name": "石井街道",
+  "parentDistrictAdcode": "610118",
+  "center": [
+   108.59395,
+   34.04157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011857",
+  "name": "余下街道",
+  "parentDistrictAdcode": "610118",
+  "center": [
+   108.62951,
+   34.063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011858",
+  "name": "祖庵街道",
+  "parentDistrictAdcode": "610118",
+  "center": [
+   108.49217,
+   34.10444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011859",
+  "name": "苍游镇",
+  "parentDistrictAdcode": "610118",
+  "center": [
+   108.65896,
+   34.16164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011860",
+  "name": "秦渡街道",
+  "parentDistrictAdcode": "610118",
+  "center": [
+   108.75457,
+   34.10522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011861",
+  "name": "渭丰街道",
+  "parentDistrictAdcode": "610118",
+  "center": [
+   108.60678,
+   34.19985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011862",
+  "name": "五竹街道",
+  "parentDistrictAdcode": "610118",
+  "center": [
+   108.6573,
+   34.10848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011863",
+  "name": "玉蝉街道",
+  "parentDistrictAdcode": "610118",
+  "center": [
+   108.57418,
+   34.10535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011864",
+  "name": "甘亭街道",
+  "parentDistrictAdcode": "610118",
+  "center": [
+   108.60239,
+   34.10771
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "23012750",
+  "name": "大贵镇",
+  "parentDistrictAdcode": "230127",
+  "center": [
+   127.80957,
+   46.24414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012751",
+  "name": "东兴镇",
+  "parentDistrictAdcode": "230127",
+  "center": [
+   127.87286,
+   46.37913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012752",
+  "name": "建国乡",
+  "parentDistrictAdcode": "230127",
+  "center": [
+   128.07585,
+   45.99556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012753",
+  "name": "吉兴乡",
+  "parentDistrictAdcode": "230127",
+  "center": [
+   127.92041,
+   46.00753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012754",
+  "name": "利东镇",
+  "parentDistrictAdcode": "230127",
+  "center": [
+   127.89503,
+   46.08153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012755",
+  "name": "柳河镇",
+  "parentDistrictAdcode": "230127",
+  "center": [
+   127.72257,
+   46.01573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012756",
+  "name": "兴隆林业局街道",
+  "parentDistrictAdcode": "230127",
+  "center": [
+   128.13622,
+   46.2465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012757",
+  "name": "新民镇",
+  "parentDistrictAdcode": "230127",
+  "center": [
+   127.82212,
+   46.32021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012758",
+  "name": "满天乡",
+  "parentDistrictAdcode": "230127",
+  "center": [
+   127.7637,
+   46.44392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012759",
+  "name": "白杨木林场",
+  "parentDistrictAdcode": "230127",
+  "center": [
+   128.13808,
+   46.24688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012760",
+  "name": "木兰镇",
+  "parentDistrictAdcode": "230127",
+  "center": [
+   128.04879,
+   45.95003
+  ],
+  "radiusMeters": 3000
+ }
+]

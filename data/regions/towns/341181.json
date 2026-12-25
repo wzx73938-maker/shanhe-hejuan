@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "34118150",
+  "name": "万寿镇",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   119.08141,
+   32.72487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118151",
+  "name": "仁和集镇",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   119.11894,
+   32.62655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118152",
+  "name": "冶山镇",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   119.02047,
+   32.60778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118153",
+  "name": "大通镇",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   118.84713,
+   32.82706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118154",
+  "name": "张铺镇",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   118.79156,
+   32.76103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118155",
+  "name": "新街镇",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   118.85281,
+   32.62938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118156",
+  "name": "杨村镇",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   118.9841,
+   32.7854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118157",
+  "name": "永丰镇",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   118.99776,
+   32.7304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118158",
+  "name": "汊涧镇",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   118.77561,
+   32.66658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118159",
+  "name": "石梁镇",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   118.87867,
+   32.69042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118160",
+  "name": "秦栏镇",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   119.17557,
+   32.60155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118161",
+  "name": "郑集镇",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   118.94925,
+   32.59202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118162",
+  "name": "金集镇",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   119.07439,
+   32.55855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118163",
+  "name": "铜城镇",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   118.93915,
+   32.88765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118164",
+  "name": "广陵街道",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   119.02416,
+   32.6838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34118165",
+  "name": "千秋街道",
+  "parentDistrictAdcode": "341181",
+  "center": [
+   119.00328,
+   32.69134
+  ],
+  "radiusMeters": 3000
+ }
+]

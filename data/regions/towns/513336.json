@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "51333650",
+  "name": "香巴拉镇",
+  "parentDistrictAdcode": "513336",
+  "center": [
+   99.80011,
+   28.93429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333651",
+  "name": "沙贡乡",
+  "parentDistrictAdcode": "513336",
+  "center": [
+   99.91256,
+   29.12655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333652",
+  "name": "水洼乡",
+  "parentDistrictAdcode": "513336",
+  "center": [
+   99.87959,
+   29.02061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333653",
+  "name": "然乌乡",
+  "parentDistrictAdcode": "513336",
+  "center": [
+   99.86594,
+   28.73352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333654",
+  "name": "洞松乡",
+  "parentDistrictAdcode": "513336",
+  "center": [
+   99.81148,
+   28.75826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333655",
+  "name": "白依乡",
+  "parentDistrictAdcode": "513336",
+  "center": [
+   99.58832,
+   28.91378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333656",
+  "name": "定波乡",
+  "parentDistrictAdcode": "513336",
+  "center": [
+   99.55316,
+   29.27801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333657",
+  "name": "正斗乡",
+  "parentDistrictAdcode": "513336",
+  "center": [
+   99.55173,
+   29.13154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333658",
+  "name": "热打镇",
+  "parentDistrictAdcode": "513336",
+  "center": [
+   99.6438,
+   29.10172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333659",
+  "name": "青德镇",
+  "parentDistrictAdcode": "513336",
+  "center": [
+   99.83366,
+   28.8438
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "45020350",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "450203",
+  "center": [
+   109.61724,
+   24.25181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020351",
+  "name": "雒容镇",
+  "parentDistrictAdcode": "450203",
+  "center": [
+   109.60153,
+   24.40302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020352",
+  "name": "里雍镇",
+  "parentDistrictAdcode": "450203",
+  "center": [
+   109.58397,
+   24.18687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020353",
+  "name": "阳和街道",
+  "parentDistrictAdcode": "450203",
+  "center": [
+   109.48408,
+   24.31135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020354",
+  "name": "洛埠镇",
+  "parentDistrictAdcode": "450203",
+  "center": [
+   109.51838,
+   24.4317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020355",
+  "name": "柳东新区",
+  "parentDistrictAdcode": "450203",
+  "center": [
+   109.54674,
+   24.37546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020356",
+  "name": "白莲街道",
+  "parentDistrictAdcode": "450203",
+  "center": [
+   109.44043,
+   24.24037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020357",
+  "name": "五里亭街道",
+  "parentDistrictAdcode": "450203",
+  "center": [
+   109.4412,
+   24.28128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020358",
+  "name": "天马街道",
+  "parentDistrictAdcode": "450203",
+  "center": [
+   109.41496,
+   24.28521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020359",
+  "name": "荣军街道",
+  "parentDistrictAdcode": "450203",
+  "center": [
+   109.42697,
+   24.29623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020360",
+  "name": "驾鹤街道",
+  "parentDistrictAdcode": "450203",
+  "center": [
+   109.42337,
+   24.30718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020361",
+  "name": "麒麟街道",
+  "parentDistrictAdcode": "450203",
+  "center": [
+   109.45226,
+   24.30284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020362",
+  "name": "箭盘山街道",
+  "parentDistrictAdcode": "450203",
+  "center": [
+   109.43332,
+   24.31484
+  ],
+  "radiusMeters": 3000
+ }
+]

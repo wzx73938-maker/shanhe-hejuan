@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "23020550",
+  "name": "榆树屯镇",
+  "parentDistrictAdcode": "230205",
+  "center": [
+   123.89058,
+   47.15943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020551",
+  "name": "水师营镇",
+  "parentDistrictAdcode": "230205",
+  "center": [
+   123.99839,
+   47.24868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020552",
+  "name": "道北街道",
+  "parentDistrictAdcode": "230205",
+  "center": [
+   123.8198,
+   47.16507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020553",
+  "name": "林机街道",
+  "parentDistrictAdcode": "230205",
+  "center": [
+   123.94395,
+   47.20557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020554",
+  "name": "新建街道",
+  "parentDistrictAdcode": "230205",
+  "center": [
+   123.79821,
+   47.15751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020555",
+  "name": "新兴街道",
+  "parentDistrictAdcode": "230205",
+  "center": [
+   123.81466,
+   47.15468
+  ],
+  "radiusMeters": 3000
+ }
+]

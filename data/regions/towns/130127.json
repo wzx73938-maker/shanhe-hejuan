@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "13012750",
+  "name": "万城镇",
+  "parentDistrictAdcode": "130127",
+  "center": [
+   114.53868,
+   37.63111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012751",
+  "name": "中韩镇",
+  "parentDistrictAdcode": "130127",
+  "center": [
+   114.59834,
+   37.66353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012752",
+  "name": "富村镇",
+  "parentDistrictAdcode": "130127",
+  "center": [
+   114.54724,
+   37.60575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012753",
+  "name": "大营镇",
+  "parentDistrictAdcode": "130127",
+  "center": [
+   114.65943,
+   37.60227
+  ],
+  "radiusMeters": 3000
+ }
+]

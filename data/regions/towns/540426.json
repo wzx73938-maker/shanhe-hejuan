@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "54042650",
+  "name": "金东乡",
+  "parentDistrictAdcode": "540426",
+  "center": [
+   93.38263,
+   28.96479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042651",
+  "name": "朗镇",
+  "parentDistrictAdcode": "540426",
+  "center": [
+   92.97632,
+   29.04793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042652",
+  "name": "仲达镇",
+  "parentDistrictAdcode": "540426",
+  "center": [
+   92.8337,
+   29.06707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042653",
+  "name": "洞嘎镇",
+  "parentDistrictAdcode": "540426",
+  "center": [
+   93.18958,
+   29.01121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042654",
+  "name": "登木乡",
+  "parentDistrictAdcode": "540426",
+  "center": [
+   92.83641,
+   28.88459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042655",
+  "name": "拉多乡",
+  "parentDistrictAdcode": "540426",
+  "center": [
+   93.05521,
+   28.93558
+  ],
+  "radiusMeters": 3000
+ }
+]

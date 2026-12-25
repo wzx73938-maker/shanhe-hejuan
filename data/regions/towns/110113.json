@@ -1,0 +1,262 @@
+[
+ {
+  "adcode": "11011350",
+  "name": "高丽营镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.55098,
+   40.14759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011351",
+  "name": "后沙峪镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.54392,
+   40.10501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011352",
+  "name": "天竺镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.57672,
+   40.05916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011353",
+  "name": "木林镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.78101,
+   40.24568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011354",
+  "name": "北小营镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.72861,
+   40.20061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011355",
+  "name": "龙湾屯镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.85831,
+   40.23229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011356",
+  "name": "仁和镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.65334,
+   40.11759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011357",
+  "name": "杨镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.831,
+   40.15328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011358",
+  "name": "牛栏山镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.65442,
+   40.21032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011359",
+  "name": "南法信镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.6107,
+   40.11926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011360",
+  "name": "马坡镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.65784,
+   40.17106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011361",
+  "name": "李桥镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.6439,
+   40.06151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011362",
+  "name": "李遂镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.75737,
+   40.09089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011363",
+  "name": "南彩镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.71123,
+   40.13374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011364",
+  "name": "北务镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.82885,
+   40.06959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011365",
+  "name": "大孙各庄镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.91941,
+   40.08726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011366",
+  "name": "张镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.95107,
+   40.15159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011367",
+  "name": "北石槽镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.53591,
+   40.24818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011368",
+  "name": "赵全营镇",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.59319,
+   40.21202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011369",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.65041,
+   40.12018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011370",
+  "name": "光明街道",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.66187,
+   40.13032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011371",
+  "name": "石园街道",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.65995,
+   40.11253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011372",
+  "name": "空港街道",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.55597,
+   40.101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011373",
+  "name": "双丰街道",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.64932,
+   40.1758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011374",
+  "name": "旺泉街道",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.63653,
+   40.12327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011375",
+  "name": "首都机场街道",
+  "parentDistrictAdcode": "110113",
+  "center": [
+   116.59146,
+   40.04799
+  ],
+  "radiusMeters": 3000
+ }
+]

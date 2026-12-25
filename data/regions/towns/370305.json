@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37030550",
+  "name": "金岭镇",
+  "parentDistrictAdcode": "370305",
+  "center": [
+   118.20309,
+   36.79783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030551",
+  "name": "金山镇",
+  "parentDistrictAdcode": "370305",
+  "center": [
+   118.23092,
+   36.74065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030552",
+  "name": "皇城镇",
+  "parentDistrictAdcode": "370305",
+  "center": [
+   118.41598,
+   36.87251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030553",
+  "name": "稷下街道",
+  "parentDistrictAdcode": "370305",
+  "center": [
+   118.29994,
+   36.83312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030554",
+  "name": "齐都镇",
+  "parentDistrictAdcode": "370305",
+  "center": [
+   118.35097,
+   36.854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030555",
+  "name": "齐陵街道",
+  "parentDistrictAdcode": "370305",
+  "center": [
+   118.37496,
+   36.79564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030556",
+  "name": "闻韶街道",
+  "parentDistrictAdcode": "370305",
+  "center": [
+   118.3149,
+   36.81263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030557",
+  "name": "雪宫街道",
+  "parentDistrictAdcode": "370305",
+  "center": [
+   118.30859,
+   36.80942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030558",
+  "name": "朱台镇",
+  "parentDistrictAdcode": "370305",
+  "center": [
+   118.26045,
+   36.94028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030559",
+  "name": "敬仲镇",
+  "parentDistrictAdcode": "370305",
+  "center": [
+   118.36325,
+   36.93733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030560",
+  "name": "凤凰镇",
+  "parentDistrictAdcode": "370305",
+  "center": [
+   118.22572,
+   36.8648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030561",
+  "name": "辛店街道",
+  "parentDistrictAdcode": "370305",
+  "center": [
+   118.31881,
+   36.80702
+  ],
+  "radiusMeters": 3000
+ }
+]

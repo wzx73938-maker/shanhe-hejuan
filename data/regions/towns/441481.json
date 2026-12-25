@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "44148150",
+  "name": "刁坊镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.75696,
+   24.09272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148151",
+  "name": "龙田镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.71186,
+   24.21667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148152",
+  "name": "坭陂镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.81913,
+   24.07813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148153",
+  "name": "宁中镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.74384,
+   24.15411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148154",
+  "name": "新陂镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.69666,
+   24.15529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148155",
+  "name": "永和镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.80409,
+   24.14192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148156",
+  "name": "水口镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.89921,
+   23.98321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148157",
+  "name": "新圩镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.86942,
+   24.05308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148158",
+  "name": "黄槐镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.77701,
+   24.46898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148159",
+  "name": "叶塘镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.66517,
+   24.19237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148160",
+  "name": "径南镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.92396,
+   24.18772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148161",
+  "name": "石马镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.83263,
+   24.2822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148162",
+  "name": "罗浮镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.58392,
+   24.52407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148163",
+  "name": "罗岗镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.63819,
+   24.4229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148164",
+  "name": "黄陂镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.74294,
+   24.40863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148165",
+  "name": "大坪镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.58525,
+   24.32979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148166",
+  "name": "合水镇",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.70273,
+   24.25012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148167",
+  "name": "兴田街道",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.73146,
+   24.12923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148168",
+  "name": "福兴街道",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.72585,
+   24.12392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44148169",
+  "name": "宁新街道",
+  "parentDistrictAdcode": "441481",
+  "center": [
+   115.74954,
+   24.13705
+  ],
+  "radiusMeters": 3000
+ }
+]

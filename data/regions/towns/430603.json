@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "43060350",
+  "name": "文桥",
+  "parentDistrictAdcode": "430603",
+  "center": [
+   113.36601,
+   29.53604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060351",
+  "name": "陆城镇",
+  "parentDistrictAdcode": "430603",
+  "center": [
+   113.29947,
+   29.58634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060352",
+  "name": "路口镇",
+  "parentDistrictAdcode": "430603",
+  "center": [
+   113.36431,
+   29.51351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060353",
+  "name": "云溪街道",
+  "parentDistrictAdcode": "430603",
+  "center": [
+   113.27814,
+   29.47363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060354",
+  "name": "长岭街道",
+  "parentDistrictAdcode": "430603",
+  "center": [
+   113.36407,
+   29.55057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060355",
+  "name": "松杨湖街道",
+  "parentDistrictAdcode": "430603",
+  "center": [
+   113.20019,
+   29.4895
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51323150",
+  "name": "茸安乡",
+  "parentDistrictAdcode": "513231",
+  "center": [
+   101.60379,
+   32.52824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323151",
+  "name": "安羌镇",
+  "parentDistrictAdcode": "513231",
+  "center": [
+   101.90596,
+   32.77526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323152",
+  "name": "阿坝镇",
+  "parentDistrictAdcode": "513231",
+  "center": [
+   101.70137,
+   32.90401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323153",
+  "name": "安斗乡",
+  "parentDistrictAdcode": "513231",
+  "center": [
+   101.56187,
+   32.99056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323154",
+  "name": "垮沙乡",
+  "parentDistrictAdcode": "513231",
+  "center": [
+   101.52692,
+   32.61257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323155",
+  "name": "查理乡",
+  "parentDistrictAdcode": "513231",
+  "center": [
+   102.05273,
+   32.74095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323156",
+  "name": "麦尔玛镇",
+  "parentDistrictAdcode": "513231",
+  "center": [
+   101.9934,
+   32.85696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323157",
+  "name": "龙藏乡",
+  "parentDistrictAdcode": "513231",
+  "center": [
+   101.70009,
+   32.94041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323158",
+  "name": "麦昆乡",
+  "parentDistrictAdcode": "513231",
+  "center": [
+   101.75602,
+   32.90559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323159",
+  "name": "求吉玛乡",
+  "parentDistrictAdcode": "513231",
+  "center": [
+   101.84505,
+   33.44671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323160",
+  "name": "贾洛镇",
+  "parentDistrictAdcode": "513231",
+  "center": [
+   102.22305,
+   33.04523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323161",
+  "name": "各莫镇",
+  "parentDistrictAdcode": "513231",
+  "center": [
+   101.61094,
+   32.985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323162",
+  "name": "河支镇",
+  "parentDistrictAdcode": "513231",
+  "center": [
+   101.64874,
+   32.90869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323163",
+  "name": "四洼乡",
+  "parentDistrictAdcode": "513231",
+  "center": [
+   101.66626,
+   32.95662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323164",
+  "name": "柯河乡",
+  "parentDistrictAdcode": "513231",
+  "center": [
+   101.36397,
+   32.6038
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "32128350",
+  "name": "元竹镇",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.17965,
+   32.32219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128351",
+  "name": "分界镇",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.33471,
+   32.27593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128352",
+  "name": "古溪镇",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.33939,
+   32.34402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128353",
+  "name": "姚王街道",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.07339,
+   32.1719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128354",
+  "name": "宣堡镇",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.00207,
+   32.28961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128355",
+  "name": "广陵镇",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.24092,
+   32.10239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128356",
+  "name": "张桥镇",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.06466,
+   32.11406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128357",
+  "name": "新街镇",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.11298,
+   32.3329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128358",
+  "name": "曲霞镇",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.16183,
+   32.09846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128359",
+  "name": "根思乡",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.01539,
+   32.25037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128360",
+  "name": "横垛",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.2828,
+   32.3124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128361",
+  "name": "延令街道",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.03615,
+   32.16677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128362",
+  "name": "珊瑚镇",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.3246,
+   32.17545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128363",
+  "name": "滨江镇",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   119.97069,
+   32.14427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128364",
+  "name": "黄桥镇",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.24641,
+   32.24237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128365",
+  "name": "虹桥镇",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   119.98835,
+   32.04946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128366",
+  "name": "河失镇",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.13685,
+   32.20064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128367",
+  "name": "济川街道",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.03159,
+   32.18421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128368",
+  "name": "北新",
+  "parentDistrictAdcode": "321283",
+  "center": [
+   120.11147,
+   32.33533
+  ],
+  "radiusMeters": 3000
+ }
+]

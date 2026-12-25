@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "54023450",
+  "name": "折巴乡",
+  "parentDistrictAdcode": "540234",
+  "center": [
+   85.35437,
+   29.2142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023451",
+  "name": "吉隆镇",
+  "parentDistrictAdcode": "540234",
+  "center": [
+   85.32556,
+   28.39559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023452",
+  "name": "宗嘎镇",
+  "parentDistrictAdcode": "540234",
+  "center": [
+   85.29886,
+   28.8528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023453",
+  "name": "差那乡",
+  "parentDistrictAdcode": "540234",
+  "center": [
+   85.8859,
+   29.17773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023454",
+  "name": "贡当乡",
+  "parentDistrictAdcode": "540234",
+  "center": [
+   84.76762,
+   28.75278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023455",
+  "name": "萨勒乡",
+  "parentDistrictAdcode": "540234",
+  "center": [
+   85.44832,
+   28.3701
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "44122650",
+  "name": "九市镇",
+  "parentDistrictAdcode": "441226",
+  "center": [
+   111.98136,
+   23.12741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122651",
+  "name": "凤村镇",
+  "parentDistrictAdcode": "441226",
+  "center": [
+   112.1017,
+   23.23253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122652",
+  "name": "莫村镇",
+  "parentDistrictAdcode": "441226",
+  "center": [
+   112.11671,
+   23.40487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122653",
+  "name": "播植镇",
+  "parentDistrictAdcode": "441226",
+  "center": [
+   112.16247,
+   23.27808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122654",
+  "name": "官圩镇",
+  "parentDistrictAdcode": "441226",
+  "center": [
+   111.79383,
+   23.24647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122655",
+  "name": "马圩镇",
+  "parentDistrictAdcode": "441226",
+  "center": [
+   111.84479,
+   23.22888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122656",
+  "name": "永丰镇",
+  "parentDistrictAdcode": "441226",
+  "center": [
+   112.11892,
+   23.33626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122657",
+  "name": "悦城镇",
+  "parentDistrictAdcode": "441226",
+  "center": [
+   112.13235,
+   23.08853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122658",
+  "name": "高良镇",
+  "parentDistrictAdcode": "441226",
+  "center": [
+   111.94427,
+   23.27587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122659",
+  "name": "德城街道",
+  "parentDistrictAdcode": "441226",
+  "center": [
+   111.77584,
+   23.1394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122660",
+  "name": "回龙镇",
+  "parentDistrictAdcode": "441226",
+  "center": [
+   111.69458,
+   23.18867
+  ],
+  "radiusMeters": 3000
+ }
+]

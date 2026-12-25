@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "35043050",
+  "name": "黄坊乡",
+  "parentDistrictAdcode": "350430",
+  "center": [
+   116.88389,
+   26.97617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35043051",
+  "name": "里心镇",
+  "parentDistrictAdcode": "350430",
+  "center": [
+   116.67519,
+   26.82779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35043052",
+  "name": "溪口镇",
+  "parentDistrictAdcode": "350430",
+  "center": [
+   116.83707,
+   26.84208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35043053",
+  "name": "濉溪镇",
+  "parentDistrictAdcode": "350430",
+  "center": [
+   116.84295,
+   26.83009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35043054",
+  "name": "溪源乡",
+  "parentDistrictAdcode": "350430",
+  "center": [
+   116.99246,
+   27.01401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35043055",
+  "name": "金溪",
+  "parentDistrictAdcode": "350430",
+  "center": [
+   116.85161,
+   26.83238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35043056",
+  "name": "均口镇",
+  "parentDistrictAdcode": "350430",
+  "center": [
+   116.79946,
+   26.65471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35043057",
+  "name": "伊家乡",
+  "parentDistrictAdcode": "350430",
+  "center": [
+   116.75786,
+   26.68567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35043058",
+  "name": "黄埠乡",
+  "parentDistrictAdcode": "350430",
+  "center": [
+   116.65847,
+   26.73896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35043059",
+  "name": "客坊乡",
+  "parentDistrictAdcode": "350430",
+  "center": [
+   116.58922,
+   26.71528
+  ],
+  "radiusMeters": 3000
+ }
+]

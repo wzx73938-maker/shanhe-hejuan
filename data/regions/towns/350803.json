@@ -1,0 +1,252 @@
+[
+ {
+  "adcode": "35080301",
+  "name": "湖坑镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.9667,
+   24.5833
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "35080302",
+  "name": "高头乡",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   117,
+   24.6167
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "35080303",
+  "name": "下洋镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.9167,
+   24.55
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "35080350",
+  "name": "凤城街道",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.73179,
+   24.71904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080351",
+  "name": "峰市镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.62623,
+   24.6727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080352",
+  "name": "抚市镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.92322,
+   24.83375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080353",
+  "name": "高陂镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.87606,
+   24.97416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080354",
+  "name": "坎市镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.89288,
+   24.9156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080355",
+  "name": "培丰镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.94531,
+   24.90877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080356",
+  "name": "岐岭镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.88426,
+   24.66459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080357",
+  "name": "陈东乡",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.91675,
+   24.71487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080358",
+  "name": "大溪乡",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.91072,
+   24.63094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080359",
+  "name": "高头镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   117.01324,
+   24.66002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080360",
+  "name": "湖雷镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.82151,
+   24.79412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080361",
+  "name": "龙潭镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   117.0129,
+   24.84387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080362",
+  "name": "虎岗镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.79807,
+   24.99376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080363",
+  "name": "堂堡镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.81642,
+   24.87097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080364",
+  "name": "合溪乡",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.72905,
+   24.8753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080365",
+  "name": "西溪乡",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.73708,
+   24.77833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080366",
+  "name": "金砂镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.68952,
+   24.74524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080367",
+  "name": "洪山镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.51992,
+   24.7434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080368",
+  "name": "仙师镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.62962,
+   24.69275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080369",
+  "name": "城郊镇",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.70594,
+   24.70333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080370",
+  "name": "古竹乡",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.98759,
+   24.69782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080371",
+  "name": "湖山乡",
+  "parentDistrictAdcode": "350803",
+  "center": [
+   116.87809,
+   24.46725
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "44023350",
+  "name": "梅坑镇",
+  "parentDistrictAdcode": "440233",
+  "center": [
+   114.11354,
+   24.00612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023351",
+  "name": "黄磜镇",
+  "parentDistrictAdcode": "440233",
+  "center": [
+   114.22637,
+   24.16419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023352",
+  "name": "马头镇",
+  "parentDistrictAdcode": "440233",
+  "center": [
+   114.32513,
+   24.12346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023353",
+  "name": "丰城街道",
+  "parentDistrictAdcode": "440233",
+  "center": [
+   114.209,
+   24.05463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023354",
+  "name": "沙田镇",
+  "parentDistrictAdcode": "440233",
+  "center": [
+   113.92669,
+   23.99576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023355",
+  "name": "遥田镇",
+  "parentDistrictAdcode": "440233",
+  "center": [
+   113.82945,
+   23.98025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023356",
+  "name": "回龙镇",
+  "parentDistrictAdcode": "440233",
+  "center": [
+   113.92557,
+   24.15178
+  ],
+  "radiusMeters": 3000
+ }
+]

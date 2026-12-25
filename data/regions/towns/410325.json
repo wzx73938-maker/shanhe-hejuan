@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41032550",
+  "name": "白河镇",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   111.9506,
+   33.63374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032551",
+  "name": "车村镇",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   112.12196,
+   33.79559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032552",
+  "name": "大章镇",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   111.88791,
+   34.06908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032553",
+  "name": "旧县镇",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   111.85496,
+   34.02281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032554",
+  "name": "何村镇",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   112.05797,
+   34.12527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032555",
+  "name": "城关镇",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   112.08881,
+   34.13348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032556",
+  "name": "大坪乡",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   112.06328,
+   34.22575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032557",
+  "name": "德亭镇",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   111.92391,
+   34.13989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032558",
+  "name": "饭坡镇",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   112.22387,
+   34.18111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032559",
+  "name": "黄庄乡",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   112.27039,
+   34.07661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032560",
+  "name": "九皋镇",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   112.29804,
+   34.16445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032561",
+  "name": "陆浑镇",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   112.13628,
+   34.18456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032562",
+  "name": "木植街乡",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   112.16919,
+   33.95824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032563",
+  "name": "田湖镇",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   112.20214,
+   34.23406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032564",
+  "name": "闫庄镇",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   112.10132,
+   34.2403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032565",
+  "name": "纸房镇",
+  "parentDistrictAdcode": "410325",
+  "center": [
+   112.09881,
+   34.11042
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "13020250",
+  "name": "稻地镇",
+  "parentDistrictAdcode": "130202",
+  "center": [
+   118.19583,
+   39.54179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020251",
+  "name": "海北镇",
+  "parentDistrictAdcode": "130202",
+  "center": [
+   117.60946,
+   39.37436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020252",
+  "name": "新华路街道",
+  "parentDistrictAdcode": "130202",
+  "center": [
+   117.74442,
+   39.3812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020253",
+  "name": "唐山芦台经济开发区",
+  "parentDistrictAdcode": "130202",
+  "center": [
+   117.74761,
+   39.38057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020254",
+  "name": "广场街道",
+  "parentDistrictAdcode": "130202",
+  "center": [
+   118.18015,
+   39.62
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020255",
+  "name": "惠民道街道",
+  "parentDistrictAdcode": "130202",
+  "center": [
+   118.1357,
+   39.59794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020256",
+  "name": "女织寨镇",
+  "parentDistrictAdcode": "130202",
+  "center": [
+   118.20598,
+   39.59675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020257",
+  "name": "梁家屯路街道",
+  "parentDistrictAdcode": "130202",
+  "center": [
+   118.13932,
+   39.58376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020258",
+  "name": "文化北后街街道",
+  "parentDistrictAdcode": "130202",
+  "center": [
+   118.21414,
+   39.62041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020259",
+  "name": "小山街道",
+  "parentDistrictAdcode": "130202",
+  "center": [
+   118.20978,
+   39.62177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020260",
+  "name": "学院南路街道",
+  "parentDistrictAdcode": "130202",
+  "center": [
+   118.15362,
+   39.62317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020261",
+  "name": "永红桥街道",
+  "parentDistrictAdcode": "130202",
+  "center": [
+   118.19774,
+   39.61644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020262",
+  "name": "友谊街道",
+  "parentDistrictAdcode": "130202",
+  "center": [
+   118.13776,
+   39.62196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020263",
+  "name": "唐山城南经济开发区",
+  "parentDistrictAdcode": "130202",
+  "center": [
+   118.20089,
+   39.5393
+  ],
+  "radiusMeters": 3000
+ }
+]

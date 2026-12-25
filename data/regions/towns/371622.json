@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "37162250",
+  "name": "温店镇",
+  "parentDistrictAdcode": "371622",
+  "center": [
+   117.3784,
+   37.5967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162251",
+  "name": "商店镇",
+  "parentDistrictAdcode": "371622",
+  "center": [
+   117.6888,
+   37.55966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162252",
+  "name": "劳店镇",
+  "parentDistrictAdcode": "371622",
+  "center": [
+   117.68234,
+   37.65935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162253",
+  "name": "河流镇",
+  "parentDistrictAdcode": "371622",
+  "center": [
+   117.63091,
+   37.60979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162254",
+  "name": "信城街道",
+  "parentDistrictAdcode": "371622",
+  "center": [
+   117.59112,
+   37.6467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162255",
+  "name": "金阳街道",
+  "parentDistrictAdcode": "371622",
+  "center": [
+   117.56525,
+   37.64807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162256",
+  "name": "洋湖乡",
+  "parentDistrictAdcode": "371622",
+  "center": [
+   117.37507,
+   37.53674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162257",
+  "name": "水落坡镇",
+  "parentDistrictAdcode": "371622",
+  "center": [
+   117.76345,
+   37.58646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162258",
+  "name": "流坡坞镇",
+  "parentDistrictAdcode": "371622",
+  "center": [
+   117.44499,
+   37.63791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162259",
+  "name": "翟王镇",
+  "parentDistrictAdcode": "371622",
+  "center": [
+   117.55236,
+   37.58878
+  ],
+  "radiusMeters": 3000
+ }
+]

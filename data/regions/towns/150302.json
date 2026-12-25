@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "15030250",
+  "name": "滨河街道",
+  "parentDistrictAdcode": "150302",
+  "center": [
+   106.79958,
+   39.69698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030251",
+  "name": "凤凰岭街道",
+  "parentDistrictAdcode": "150302",
+  "center": [
+   106.81819,
+   39.68345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030252",
+  "name": "海北街道",
+  "parentDistrictAdcode": "150302",
+  "center": [
+   106.83834,
+   39.6875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030253",
+  "name": "新华街道",
+  "parentDistrictAdcode": "150302",
+  "center": [
+   106.83455,
+   39.66673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030254",
+  "name": "新华西街道",
+  "parentDistrictAdcode": "150302",
+  "center": [
+   106.81358,
+   39.65097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030255",
+  "name": "千里山镇",
+  "parentDistrictAdcode": "150302",
+  "center": [
+   106.88739,
+   39.84864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030256",
+  "name": "林荫街道",
+  "parentDistrictAdcode": "150302",
+  "center": [
+   106.85,
+   39.69843
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,292 @@
+[
+ {
+  "adcode": "22010250",
+  "name": "新湖镇",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.38228,
+   43.6143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010251",
+  "name": "长通街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.35603,
+   43.90163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010252",
+  "name": "富裕街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.36046,
+   43.81512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010253",
+  "name": "鸿城街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.35132,
+   43.85042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010254",
+  "name": "会展街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.39518,
+   43.85012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010255",
+  "name": "净月街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.44266,
+   43.83575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010256",
+  "name": "临河街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.37042,
+   43.86179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010257",
+  "name": "明珠街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.31764,
+   43.82302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010258",
+  "name": "民康街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.33435,
+   43.88163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010259",
+  "name": "南岭街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.33639,
+   43.85585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010260",
+  "name": "全安街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.34478,
+   43.8869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010261",
+  "name": "曙光街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.33303,
+   43.87198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010262",
+  "name": "桃源街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.35477,
+   43.89174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010263",
+  "name": "新春街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.33752,
+   43.8963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010264",
+  "name": "幸福乡",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.31668,
+   43.79711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010265",
+  "name": "新立城镇",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.39157,
+   43.77069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010266",
+  "name": "永吉街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.34806,
+   43.87251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010267",
+  "name": "永兴街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.44292,
+   43.77591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010268",
+  "name": "自强街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.32989,
+   43.88999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010269",
+  "name": "盛世街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.30354,
+   43.79958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010270",
+  "name": "德馨街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.36693,
+   43.78375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010271",
+  "name": "博硕街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.42791,
+   43.83029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010272",
+  "name": "彩织街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.37268,
+   43.82568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010273",
+  "name": "德容街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.38038,
+   43.77681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010274",
+  "name": "福祉街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.4055,
+   43.78844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010275",
+  "name": "德正街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.37953,
+   43.80213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010276",
+  "name": "永顺街道",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.43009,
+   43.76113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010277",
+  "name": "长春净月高新技术产业开发区",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.4239,
+   43.78211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010278",
+  "name": "南部新城",
+  "parentDistrictAdcode": "220102",
+  "center": [
+   125.29569,
+   43.78821
+  ],
+  "radiusMeters": 3000
+ }
+]

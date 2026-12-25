@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "36072450",
+  "name": "陡水镇",
+  "parentDistrictAdcode": "360724",
+  "center": [
+   114.42112,
+   25.81422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072451",
+  "name": "梅水乡",
+  "parentDistrictAdcode": "360724",
+  "center": [
+   114.47172,
+   25.84627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072452",
+  "name": "水岩乡",
+  "parentDistrictAdcode": "360724",
+  "center": [
+   114.33683,
+   25.96475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072453",
+  "name": "营前镇",
+  "parentDistrictAdcode": "360724",
+  "center": [
+   114.28362,
+   25.92977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072454",
+  "name": "五指峰乡",
+  "parentDistrictAdcode": "360724",
+  "center": [
+   114.08787,
+   25.95502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072455",
+  "name": "平富乡",
+  "parentDistrictAdcode": "360724",
+  "center": [
+   114.25718,
+   25.91253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072456",
+  "name": "双溪乡",
+  "parentDistrictAdcode": "360724",
+  "center": [
+   114.38206,
+   26.01813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072457",
+  "name": "寺下镇",
+  "parentDistrictAdcode": "360724",
+  "center": [
+   114.4407,
+   25.99157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072458",
+  "name": "安和乡",
+  "parentDistrictAdcode": "360724",
+  "center": [
+   114.51461,
+   25.97981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072459",
+  "name": "社溪镇",
+  "parentDistrictAdcode": "360724",
+  "center": [
+   114.60114,
+   25.93704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072460",
+  "name": "紫阳乡",
+  "parentDistrictAdcode": "360724",
+  "center": [
+   114.49986,
+   26.08047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072461",
+  "name": "油石乡",
+  "parentDistrictAdcode": "360724",
+  "center": [
+   114.53566,
+   25.87888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072462",
+  "name": "黄埠镇",
+  "parentDistrictAdcode": "360724",
+  "center": [
+   114.59166,
+   25.77812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072463",
+  "name": "东山镇",
+  "parentDistrictAdcode": "360724",
+  "center": [
+   114.53886,
+   25.79638
+  ],
+  "radiusMeters": 3000
+ }
+]

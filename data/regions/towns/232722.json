@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "23272250",
+  "name": "十八站乡",
+  "parentDistrictAdcode": "232722",
+  "center": [
+   125.43492,
+   52.42511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23272251",
+  "name": "盘古镇",
+  "parentDistrictAdcode": "232722",
+  "center": [
+   123.87598,
+   52.70509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23272252",
+  "name": "瓦拉干镇",
+  "parentDistrictAdcode": "232722",
+  "center": [
+   124.54586,
+   52.58571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23272253",
+  "name": "开库康镇",
+  "parentDistrictAdcode": "232722",
+  "center": [
+   124.82139,
+   53.13161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23272254",
+  "name": "古驿镇",
+  "parentDistrictAdcode": "232722",
+  "center": [
+   125.39208,
+   52.42901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23272255",
+  "name": "塔河镇",
+  "parentDistrictAdcode": "232722",
+  "center": [
+   124.71363,
+   52.34388
+  ],
+  "radiusMeters": 3000
+ }
+]

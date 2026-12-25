@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "44060750",
+  "name": "西南街道",
+  "parentDistrictAdcode": "440607",
+  "center": [
+   112.88812,
+   23.15487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060751",
+  "name": "芦苞镇",
+  "parentDistrictAdcode": "440607",
+  "center": [
+   112.90698,
+   23.35439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060752",
+  "name": "乐平镇",
+  "parentDistrictAdcode": "440607",
+  "center": [
+   113.02193,
+   23.26695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060753",
+  "name": "大塘镇",
+  "parentDistrictAdcode": "440607",
+  "center": [
+   112.91045,
+   23.4256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060754",
+  "name": "云东海街道",
+  "parentDistrictAdcode": "440607",
+  "center": [
+   112.87724,
+   23.21268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060755",
+  "name": "白坭镇",
+  "parentDistrictAdcode": "440607",
+  "center": [
+   112.83634,
+   23.06355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060756",
+  "name": "南山镇",
+  "parentDistrictAdcode": "440607",
+  "center": [
+   112.85857,
+   23.50555
+  ],
+  "radiusMeters": 3000
+ }
+]

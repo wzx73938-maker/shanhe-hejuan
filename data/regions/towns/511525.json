@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "51152550",
+  "name": "庆符镇",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.5243,
+   28.4358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152551",
+  "name": "大窝镇",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.62305,
+   28.60414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152552",
+  "name": "来复",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.56315,
+   28.56147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152553",
+  "name": "沙河镇",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.7506,
+   28.55338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152554",
+  "name": "文江镇",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.56638,
+   28.39339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152555",
+  "name": "胜天镇",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.79912,
+   28.6833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152556",
+  "name": "月江镇",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.68876,
+   28.66838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152557",
+  "name": "嘉乐镇",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.57235,
+   28.32013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152558",
+  "name": "双河",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.5664,
+   28.6211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152559",
+  "name": "复兴镇",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.66223,
+   28.52522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152560",
+  "name": "趱滩",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.63561,
+   28.31801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152561",
+  "name": "罗场镇",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.49681,
+   28.28347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152562",
+  "name": "蕉村镇",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.56422,
+   28.22743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152563",
+  "name": "可久镇",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.40891,
+   28.35145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152564",
+  "name": "羊田",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.46636,
+   28.22994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152565",
+  "name": "落润镇",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.51653,
+   28.3224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152566",
+  "name": "潆溪",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.47514,
+   28.55997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152567",
+  "name": "庆岭镇",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.56433,
+   28.51471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152568",
+  "name": "四烈",
+  "parentDistrictAdcode": "511525",
+  "center": [
+   104.43059,
+   28.42172
+  ],
+  "radiusMeters": 3000
+ }
+]

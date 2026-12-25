@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "45110250",
+  "name": "大宁镇",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.89654,
+   24.54447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110251",
+  "name": "桂岭镇",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.81037,
+   24.67042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110252",
+  "name": "里松镇",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.6518,
+   24.59986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110253",
+  "name": "南乡镇",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.97591,
+   24.37614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110254",
+  "name": "步头镇",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.6917,
+   24.21765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110255",
+  "name": "贺街镇",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.661,
+   24.32858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110256",
+  "name": "莲塘镇",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.63016,
+   24.40718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110257",
+  "name": "开山镇",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.71215,
+   24.77683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110258",
+  "name": "信都镇",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.72657,
+   23.99146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110259",
+  "name": "江南街道",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.54662,
+   24.40499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110260",
+  "name": "黄洞乡",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.7716,
+   24.43438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110261",
+  "name": "铺门镇",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.77048,
+   23.89007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110262",
+  "name": "灵峰镇",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.9373,
+   23.98389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110263",
+  "name": "仁义镇",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.6709,
+   24.00194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110264",
+  "name": "城东街道",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.57389,
+   24.41117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110265",
+  "name": "八步街道",
+  "parentDistrictAdcode": "451102",
+  "center": [
+   111.52614,
+   24.41155
+  ],
+  "radiusMeters": 3000
+ }
+]

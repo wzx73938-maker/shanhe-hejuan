@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "37030650",
+  "name": "王村镇",
+  "parentDistrictAdcode": "370306",
+  "center": [
+   117.72706,
+   36.67978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030651",
+  "name": "城北路街道",
+  "parentDistrictAdcode": "370306",
+  "center": [
+   117.85085,
+   36.84267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030652",
+  "name": "大街街道",
+  "parentDistrictAdcode": "370306",
+  "center": [
+   117.8508,
+   36.79776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030653",
+  "name": "青年路街道",
+  "parentDistrictAdcode": "370306",
+  "center": [
+   117.87166,
+   36.80736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030654",
+  "name": "丝绸路街道",
+  "parentDistrictAdcode": "370306",
+  "center": [
+   117.87264,
+   36.79872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030655",
+  "name": "永安街道",
+  "parentDistrictAdcode": "370306",
+  "center": [
+   117.84887,
+   36.81311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030656",
+  "name": "商家镇",
+  "parentDistrictAdcode": "370306",
+  "center": [
+   117.87,
+   36.66018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030657",
+  "name": "萌水镇",
+  "parentDistrictAdcode": "370306",
+  "center": [
+   117.91923,
+   36.73231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030658",
+  "name": "南郊镇",
+  "parentDistrictAdcode": "370306",
+  "center": [
+   117.91138,
+   36.78577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030659",
+  "name": "北郊镇",
+  "parentDistrictAdcode": "370306",
+  "center": [
+   117.92607,
+   36.83523
+  ],
+  "radiusMeters": 3000
+ }
+]

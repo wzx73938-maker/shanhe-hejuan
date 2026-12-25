@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61072950",
+  "name": "留侯镇",
+  "parentDistrictAdcode": "610729",
+  "center": [
+   106.85509,
+   33.69063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072951",
+  "name": "马道镇",
+  "parentDistrictAdcode": "610729",
+  "center": [
+   106.99442,
+   33.42366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072952",
+  "name": "火烧店镇",
+  "parentDistrictAdcode": "610729",
+  "center": [
+   106.91669,
+   33.53843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072953",
+  "name": "武关驿镇",
+  "parentDistrictAdcode": "610729",
+  "center": [
+   106.9847,
+   33.55021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072954",
+  "name": "江口镇",
+  "parentDistrictAdcode": "610729",
+  "center": [
+   107.05836,
+   33.72474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072955",
+  "name": "玉皇庙镇",
+  "parentDistrictAdcode": "610729",
+  "center": [
+   106.95465,
+   33.72243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072956",
+  "name": "青桥驿镇",
+  "parentDistrictAdcode": "610729",
+  "center": [
+   106.96996,
+   33.33265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072957",
+  "name": "紫柏街道",
+  "parentDistrictAdcode": "610729",
+  "center": [
+   106.92754,
+   33.61329
+  ],
+  "radiusMeters": 3000
+ }
+]

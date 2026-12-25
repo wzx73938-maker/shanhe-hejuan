@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "54022301",
+  "name": "协格尔镇",
+  "parentDistrictAdcode": "540223",
+  "center": [
+   87.1167,
+   28.65
+  ],
+  "radiusMeters": 6000
+ },
+ {
+  "adcode": "54022302",
+  "name": "扎西宗乡",
+  "parentDistrictAdcode": "540223",
+  "center": [
+   86.95,
+   28.25
+  ],
+  "radiusMeters": 8000
+ },
+ {
+  "adcode": "54022303",
+  "name": "岗嘎镇",
+  "parentDistrictAdcode": "540223",
+  "center": [
+   86.6167,
+   28.4167
+  ],
+  "radiusMeters": 7000
+ },
+ {
+  "adcode": "54022350",
+  "name": "扎西宗镇",
+  "parentDistrictAdcode": "540223",
+  "center": [
+   87.02488,
+   28.41875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022351",
+  "name": "加措乡",
+  "parentDistrictAdcode": "540223",
+  "center": [
+   87.2521,
+   28.77704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022352",
+  "name": "措果乡",
+  "parentDistrictAdcode": "540223",
+  "center": [
+   87.47797,
+   28.49282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022353",
+  "name": "曲当镇",
+  "parentDistrictAdcode": "540223",
+  "center": [
+   87.34378,
+   28.11375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022354",
+  "name": "曲洛乡",
+  "parentDistrictAdcode": "540223",
+  "center": [
+   87.35561,
+   28.59223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022355",
+  "name": "长所乡",
+  "parentDistrictAdcode": "540223",
+  "center": [
+   87.51945,
+   28.62835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022356",
+  "name": "盆吉乡",
+  "parentDistrictAdcode": "540223",
+  "center": [
+   86.97422,
+   29.0883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022357",
+  "name": "尼辖乡",
+  "parentDistrictAdcode": "540223",
+  "center": [
+   87.64922,
+   28.58099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022358",
+  "name": "克玛乡",
+  "parentDistrictAdcode": "540223",
+  "center": [
+   86.61828,
+   28.68979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022359",
+  "name": "扎果镇",
+  "parentDistrictAdcode": "540223",
+  "center": [
+   86.91874,
+   28.58676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022360",
+  "name": "绒辖镇",
+  "parentDistrictAdcode": "540223",
+  "center": [
+   86.28951,
+   28.03875
+  ],
+  "radiusMeters": 3000
+ }
+]

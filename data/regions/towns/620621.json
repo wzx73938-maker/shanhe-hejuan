@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "62062150",
+  "name": "西渠镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   103.54328,
+   38.97879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062151",
+  "name": "重兴镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   102.86015,
+   38.34616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062152",
+  "name": "泉山镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   103.30901,
+   38.86094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062153",
+  "name": "东湖镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   103.67596,
+   38.95031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062154",
+  "name": "东坝镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   103.27188,
+   38.65578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062155",
+  "name": "红砂岗镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   102.46669,
+   38.94334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062156",
+  "name": "昌宁镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   102.50253,
+   38.61941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062157",
+  "name": "薛百镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   103.02202,
+   38.54731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062158",
+  "name": "大坝镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   103.03414,
+   38.6467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062159",
+  "name": "苏武镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   103.11816,
+   38.61916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062160",
+  "name": "大滩镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   103.24889,
+   38.76716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062161",
+  "name": "双茨科镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   103.29108,
+   38.74767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062162",
+  "name": "红沙梁镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   103.39874,
+   38.97782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062163",
+  "name": "蔡旗镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   102.74829,
+   38.22104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062164",
+  "name": "收成镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   103.60559,
+   38.90053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062165",
+  "name": "夹河镇",
+  "parentDistrictAdcode": "620621",
+  "center": [
+   103.30166,
+   38.59468
+  ],
+  "radiusMeters": 3000
+ }
+]

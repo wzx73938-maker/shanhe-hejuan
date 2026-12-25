@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "63022350",
+  "name": "巴扎藏族乡",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   102.40098,
+   37.02585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022351",
+  "name": "东山乡",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   101.96041,
+   36.76195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022352",
+  "name": "五峰镇",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   101.85341,
+   36.87651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022353",
+  "name": "西山乡",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   101.8485,
+   36.78365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022354",
+  "name": "丹麻镇",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   102.11394,
+   36.80206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022355",
+  "name": "加定镇",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   102.49543,
+   36.95221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022356",
+  "name": "东沟乡",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   102.05467,
+   36.845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022357",
+  "name": "南门峡镇",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   101.90397,
+   36.98938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022358",
+  "name": "松多藏族乡",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   102.18315,
+   36.71101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022359",
+  "name": "东和乡",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   102.05629,
+   36.90946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022360",
+  "name": "林川乡",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   101.98939,
+   36.92575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022361",
+  "name": "台子乡",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   101.93617,
+   36.9154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022362",
+  "name": "蔡家堡乡",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   101.82538,
+   36.71157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022363",
+  "name": "哈拉直沟乡",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   102.01232,
+   36.64417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022364",
+  "name": "红崖子沟乡",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   102.09437,
+   36.6104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022365",
+  "name": "塘川镇",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   101.88041,
+   36.69815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022366",
+  "name": "五十镇",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   102.1363,
+   36.71239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022367",
+  "name": "威远镇",
+  "parentDistrictAdcode": "630223",
+  "center": [
+   101.9572,
+   36.84124
+  ],
+  "radiusMeters": 3000
+ }
+]

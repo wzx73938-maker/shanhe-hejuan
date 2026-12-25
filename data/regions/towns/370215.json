@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "37021550",
+  "name": "灵山街道",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.4558,
+   36.53851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021551",
+  "name": "龙泉街道",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.5278,
+   36.45445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021552",
+  "name": "温泉街道",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.65923,
+   36.44379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021553",
+  "name": "蓝村街道",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.18031,
+   36.40965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021554",
+  "name": "金口镇",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.72384,
+   36.56962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021555",
+  "name": "段泊岚镇",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.36812,
+   36.53949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021556",
+  "name": "移风店镇",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.20979,
+   36.58309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021557",
+  "name": "大信街道",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.33338,
+   36.38274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021558",
+  "name": "北安街道",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.47528,
+   36.4375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021559",
+  "name": "通济街道",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.42144,
+   36.39214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021560",
+  "name": "环秀街道",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.44947,
+   36.3723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021561",
+  "name": "龙山街道",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.52259,
+   36.38682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021562",
+  "name": "潮海街道",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.50641,
+   36.40472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021563",
+  "name": "鳌山卫街道",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.66998,
+   36.36739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021564",
+  "name": "青岛蓝谷高新技术产业开发区",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.67616,
+   36.34868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021565",
+  "name": "田横镇",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.85225,
+   36.51331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021566",
+  "name": "通济新经济区",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.38216,
+   36.33611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021567",
+  "name": "即墨经济开发区",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.53771,
+   36.40663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021568",
+  "name": "田横岛省级旅游度假区",
+  "parentDistrictAdcode": "370215",
+  "center": [
+   120.87848,
+   36.46683
+  ],
+  "radiusMeters": 3000
+ }
+]

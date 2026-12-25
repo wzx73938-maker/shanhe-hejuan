@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "36073550",
+  "name": "琴江镇",
+  "parentDistrictAdcode": "360735",
+  "center": [
+   116.3424,
+   26.32605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073551",
+  "name": "大由乡",
+  "parentDistrictAdcode": "360735",
+  "center": [
+   116.18688,
+   26.14189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073552",
+  "name": "龙岗乡",
+  "parentDistrictAdcode": "360735",
+  "center": [
+   116.26477,
+   26.10556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073553",
+  "name": "木兰乡",
+  "parentDistrictAdcode": "360735",
+  "center": [
+   116.39512,
+   26.49283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073554",
+  "name": "屏山镇",
+  "parentDistrictAdcode": "360735",
+  "center": [
+   116.28801,
+   26.21491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073555",
+  "name": "小松镇",
+  "parentDistrictAdcode": "360735",
+  "center": [
+   116.31029,
+   26.43911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073556",
+  "name": "珠坑乡",
+  "parentDistrictAdcode": "360735",
+  "center": [
+   116.36607,
+   26.2125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073557",
+  "name": "丰山乡",
+  "parentDistrictAdcode": "360735",
+  "center": [
+   116.44645,
+   26.42324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073558",
+  "name": "赣江源镇",
+  "parentDistrictAdcode": "360735",
+  "center": [
+   116.30925,
+   26.12905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073559",
+  "name": "横江镇",
+  "parentDistrictAdcode": "360735",
+  "center": [
+   116.35193,
+   26.14073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073560",
+  "name": "高田镇",
+  "parentDistrictAdcode": "360735",
+  "center": [
+   116.47532,
+   26.46641
+  ],
+  "radiusMeters": 3000
+ }
+]

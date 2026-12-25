@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "33010250",
+  "name": "紫阳街道",
+  "parentDistrictAdcode": "330102",
+  "center": [
+   120.17649,
+   30.2191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010251",
+  "name": "湖滨街道",
+  "parentDistrictAdcode": "330102",
+  "center": [
+   120.17059,
+   30.25557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010252",
+  "name": "小营街道",
+  "parentDistrictAdcode": "330102",
+  "center": [
+   120.17676,
+   30.23972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010253",
+  "name": "南星街道",
+  "parentDistrictAdcode": "330102",
+  "center": [
+   120.16236,
+   30.20738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010254",
+  "name": "望江街道",
+  "parentDistrictAdcode": "330102",
+  "center": [
+   120.19842,
+   30.23535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010255",
+  "name": "清波街道",
+  "parentDistrictAdcode": "330102",
+  "center": [
+   120.16111,
+   30.23867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010256",
+  "name": "九堡街道",
+  "parentDistrictAdcode": "330102",
+  "center": [
+   120.2724,
+   30.31132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010257",
+  "name": "凯旋街道",
+  "parentDistrictAdcode": "330102",
+  "center": [
+   120.20399,
+   30.26755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010258",
+  "name": "采荷街道",
+  "parentDistrictAdcode": "330102",
+  "center": [
+   120.19853,
+   30.25545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010259",
+  "name": "四季青街道",
+  "parentDistrictAdcode": "330102",
+  "center": [
+   120.20279,
+   30.25241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010260",
+  "name": "闸弄口街道",
+  "parentDistrictAdcode": "330102",
+  "center": [
+   120.19113,
+   30.28911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010261",
+  "name": "彭埠街道",
+  "parentDistrictAdcode": "330102",
+  "center": [
+   120.22886,
+   30.2885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010262",
+  "name": "笕桥街道",
+  "parentDistrictAdcode": "330102",
+  "center": [
+   120.21852,
+   30.31599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010263",
+  "name": "丁兰街道",
+  "parentDistrictAdcode": "330102",
+  "center": [
+   120.21765,
+   30.35788
+  ],
+  "radiusMeters": 3000
+ }
+]

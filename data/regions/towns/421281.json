@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "42128150",
+  "name": "蒲圻街道",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   113.88539,
+   29.71842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42128151",
+  "name": "中伙铺镇",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   114.00773,
+   29.75484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42128152",
+  "name": "神山镇",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   114.02702,
+   29.88802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42128153",
+  "name": "官塘驿镇",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   114.09147,
+   29.77528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42128154",
+  "name": "赤马港街道",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   113.92381,
+   29.72765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42128155",
+  "name": "余家桥乡",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   113.63012,
+   29.71857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42128156",
+  "name": "赤壁镇",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   113.63241,
+   29.8713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42128157",
+  "name": "黄盖湖镇",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   113.58663,
+   29.80581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42128158",
+  "name": "陆水湖街道",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   113.90475,
+   29.65546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42128159",
+  "name": "新店镇",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   113.68273,
+   29.64071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42128160",
+  "name": "车埠镇",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   113.76208,
+   29.76466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42128161",
+  "name": "茶庵岭镇",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   113.78829,
+   29.62832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42128162",
+  "name": "赵李桥镇",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   113.72311,
+   29.56277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42128163",
+  "name": "柳山湖镇",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   113.66038,
+   29.85816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42128164",
+  "name": "羊楼洞茶场",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   113.74344,
+   29.54473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42128165",
+  "name": "蒲纺工业园",
+  "parentDistrictAdcode": "421281",
+  "center": [
+   113.91588,
+   29.6385
+  ],
+  "radiusMeters": 3000
+ }
+]

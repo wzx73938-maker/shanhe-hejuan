@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "41152150",
+  "name": "周党镇",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.52334,
+   31.89828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152151",
+  "name": "潘新镇",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.43926,
+   31.92834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152152",
+  "name": "庙仙乡",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.5683,
+   32.11665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152153",
+  "name": "竹竿镇",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.65701,
+   32.16752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152154",
+  "name": "莽张镇",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.50879,
+   32.05577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152155",
+  "name": "尤店乡",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.49346,
+   32.23639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152156",
+  "name": "楠杆镇",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.4139,
+   32.15843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152157",
+  "name": "子路镇",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.46088,
+   32.09242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152158",
+  "name": "青山镇",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.29986,
+   32.06337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152159",
+  "name": "朱堂乡",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.23688,
+   31.98389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152160",
+  "name": "灵山镇",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.31533,
+   31.97027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152161",
+  "name": "定远乡",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.51208,
+   31.79419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152162",
+  "name": "宝城街道",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.54071,
+   32.20412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152163",
+  "name": "东铺镇",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.5922,
+   32.27538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152164",
+  "name": "高店乡",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.37869,
+   32.23043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152165",
+  "name": "丽水街道",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.51296,
+   32.20344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152166",
+  "name": "龙山街道",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.53333,
+   32.18619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152167",
+  "name": "彭新镇",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.34762,
+   31.89805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152168",
+  "name": "山店乡",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.43363,
+   31.79802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152169",
+  "name": "铁铺镇",
+  "parentDistrictAdcode": "411521",
+  "center": [
+   114.27779,
+   31.81935
+  ],
+  "radiusMeters": 3000
+ }
+]

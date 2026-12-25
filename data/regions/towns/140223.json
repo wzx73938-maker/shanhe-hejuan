@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "14022350",
+  "name": "宜兴乡",
+  "parentDistrictAdcode": "140223",
+  "center": [
+   114.28136,
+   39.71054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022351",
+  "name": "一斗泉乡",
+  "parentDistrictAdcode": "140223",
+  "center": [
+   114.21676,
+   39.83939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022352",
+  "name": "梁庄镇",
+  "parentDistrictAdcode": "140223",
+  "center": [
+   114.10807,
+   39.82145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022353",
+  "name": "作疃镇",
+  "parentDistrictAdcode": "140223",
+  "center": [
+   114.20817,
+   39.74648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022354",
+  "name": "南村镇",
+  "parentDistrictAdcode": "140223",
+  "center": [
+   114.09928,
+   39.75495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022355",
+  "name": "加斗镇",
+  "parentDistrictAdcode": "140223",
+  "center": [
+   114.36806,
+   39.75293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022356",
+  "name": "蕉山乡",
+  "parentDistrictAdcode": "140223",
+  "center": [
+   114.34135,
+   39.79136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022357",
+  "name": "壶泉镇",
+  "parentDistrictAdcode": "140223",
+  "center": [
+   114.28991,
+   39.76164
+  ],
+  "radiusMeters": 3000
+ }
+]

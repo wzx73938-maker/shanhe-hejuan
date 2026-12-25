@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "41162450",
+  "name": "白集镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.10267,
+   33.46983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162451",
+  "name": "北城街道",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.07976,
+   33.41178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162452",
+  "name": "北杨集镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.22461,
+   33.41713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162453",
+  "name": "卞路口乡",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.16273,
+   33.45625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162454",
+  "name": "东城街道",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.12756,
+   33.40069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162455",
+  "name": "范营乡",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.13275,
+   33.23146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162456",
+  "name": "冯营镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.24857,
+   33.17486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162457",
+  "name": "付井镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.27459,
+   33.26262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162458",
+  "name": "洪山镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.27159,
+   33.38199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162459",
+  "name": "槐店镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.08679,
+   33.38605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162460",
+  "name": "老城镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.14872,
+   33.1742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162461",
+  "name": "莲池镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.06974,
+   33.31421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162462",
+  "name": "李老庄乡",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.01355,
+   33.13965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162463",
+  "name": "留福镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.14073,
+   33.09686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162464",
+  "name": "刘湾镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.3337,
+   33.27202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162465",
+  "name": "刘庄店镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.06671,
+   33.14549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162466",
+  "name": "石槽集乡",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.12177,
+   33.32403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162467",
+  "name": "新安集镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.19365,
+   33.35314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162468",
+  "name": "邢庄镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.20561,
+   33.15319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162469",
+  "name": "赵德营镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.20761,
+   33.24244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162470",
+  "name": "纸店镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.27109,
+   33.31399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162471",
+  "name": "周营镇",
+  "parentDistrictAdcode": "411624",
+  "center": [
+   115.21461,
+   33.31408
+  ],
+  "radiusMeters": 3000
+ }
+]

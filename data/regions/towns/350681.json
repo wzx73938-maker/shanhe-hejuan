@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "35068150",
+  "name": "白水镇",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   117.87274,
+   24.32926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068151",
+  "name": "榜山街道",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   117.79036,
+   24.4391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068152",
+  "name": "程溪镇",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   117.59054,
+   24.39104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068153",
+  "name": "东泗乡",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   117.77993,
+   24.3619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068154",
+  "name": "东园镇",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   117.86942,
+   24.35315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068155",
+  "name": "港尾镇",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   118.01118,
+   24.3133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068156",
+  "name": "海澄镇",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   117.85528,
+   24.40927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068157",
+  "name": "九湖镇",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   117.65114,
+   24.48132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068158",
+  "name": "隆教乡",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   118.06334,
+   24.25634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068159",
+  "name": "颜厝镇",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   117.67799,
+   24.46384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068160",
+  "name": "角美街道",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   117.9005,
+   24.52337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068161",
+  "name": "石码街道",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   117.8173,
+   24.44556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068162",
+  "name": "招商局漳州开发区",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   118.05165,
+   24.38444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068163",
+  "name": "紫泥镇",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   117.837,
+   24.46457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068164",
+  "name": "浮宫镇",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   117.90965,
+   24.36812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068165",
+  "name": "漳州台商投资区",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   117.88161,
+   24.52248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35068166",
+  "name": "双第华侨农场",
+  "parentDistrictAdcode": "350681",
+  "center": [
+   117.71788,
+   24.39907
+  ],
+  "radiusMeters": 3000
+ }
+]

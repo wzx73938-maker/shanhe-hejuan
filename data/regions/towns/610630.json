@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "61063050",
+  "name": "秋林镇",
+  "parentDistrictAdcode": "610630",
+  "center": [
+   110.26601,
+   36.08248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063051",
+  "name": "云岩镇",
+  "parentDistrictAdcode": "610630",
+  "center": [
+   110.12838,
+   36.28043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063052",
+  "name": "英旺乡",
+  "parentDistrictAdcode": "610630",
+  "center": [
+   109.91258,
+   36.08525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063053",
+  "name": "集义镇",
+  "parentDistrictAdcode": "610630",
+  "center": [
+   110.38213,
+   35.82761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063054",
+  "name": "壶口镇",
+  "parentDistrictAdcode": "610630",
+  "center": [
+   110.46414,
+   36.06995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063055",
+  "name": "丹州街道",
+  "parentDistrictAdcode": "610630",
+  "center": [
+   110.17291,
+   36.0439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063056",
+  "name": "交里乡",
+  "parentDistrictAdcode": "610630",
+  "center": [
+   110.14769,
+   36.12868
+  ],
+  "radiusMeters": 3000
+ }
+]

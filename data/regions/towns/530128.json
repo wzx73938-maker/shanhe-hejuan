@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "53012850",
+  "name": "屏山街道",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.46735,
+   25.55577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012851",
+  "name": "九龙镇",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.80043,
+   25.73938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012852",
+  "name": "转龙镇",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.85705,
+   25.90345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012853",
+  "name": "乌蒙乡",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.79225,
+   26.02331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012854",
+  "name": "雪山乡",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.80641,
+   26.13973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012855",
+  "name": "汤郎乡",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.27963,
+   26.18715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012856",
+  "name": "皎平渡镇",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.45058,
+   26.12389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012857",
+  "name": "乌东德镇",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.53493,
+   26.25546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012858",
+  "name": "撒营盘镇",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.52611,
+   25.99967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012859",
+  "name": "马鹿塘乡",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.55928,
+   26.14589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012860",
+  "name": "则黑乡",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.68336,
+   26.13068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012861",
+  "name": "团街镇",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.52827,
+   25.762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012862",
+  "name": "云龙乡",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.42713,
+   25.8437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012863",
+  "name": "茂山镇",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.50048,
+   25.66472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012864",
+  "name": "翠华镇",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.58593,
+   25.62837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012865",
+  "name": "中屏镇",
+  "parentDistrictAdcode": "530128",
+  "center": [
+   102.6198,
+   25.86392
+  ],
+  "radiusMeters": 3000
+ }
+]

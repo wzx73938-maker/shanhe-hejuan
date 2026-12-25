@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "22240250",
+  "name": "石岘镇 석현진",
+  "parentDistrictAdcode": "222402",
+  "center": [
+   129.78555,
+   43.08638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240251",
+  "name": "长安镇 장안진",
+  "parentDistrictAdcode": "222402",
+  "center": [
+   129.67498,
+   43.03055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240252",
+  "name": "凉水镇 량수진",
+  "parentDistrictAdcode": "222402",
+  "center": [
+   130.01004,
+   43.0018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240253",
+  "name": "月晴镇 월청진",
+  "parentDistrictAdcode": "222402",
+  "center": [
+   129.82976,
+   42.88556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240254",
+  "name": "向上街道 향상가두",
+  "parentDistrictAdcode": "222402",
+  "center": [
+   129.8527,
+   42.97105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240255",
+  "name": "新华街道 신화가두",
+  "parentDistrictAdcode": "222402",
+  "center": [
+   129.85407,
+   42.96925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240256",
+  "name": "月宫街道 월궁가두",
+  "parentDistrictAdcode": "222402",
+  "center": [
+   129.84082,
+   42.97252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240257",
+  "name": "图们边境经济合作区 도문변경경제합작구",
+  "parentDistrictAdcode": "222402",
+  "center": [
+   129.79479,
+   43.02401
+  ],
+  "radiusMeters": 3000
+ }
+]

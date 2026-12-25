@@ -1,0 +1,302 @@
+[
+ {
+  "adcode": "36082150",
+  "name": "敦厚镇",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.92451,
+   27.02541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082151",
+  "name": "高塘",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.87609,
+   27.01578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082152",
+  "name": "安塘乡",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.69069,
+   26.99941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082153",
+  "name": "敖城镇",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.57248,
+   26.9604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082154",
+  "name": "永阳镇",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.74042,
+   26.93792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082155",
+  "name": "永和镇",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   115.00352,
+   27.02565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082156",
+  "name": "万福镇",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.88543,
+   27.41914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082157",
+  "name": "北源乡",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.90477,
+   27.33722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082158",
+  "name": "桐坪镇",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.92627,
+   27.24971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082159",
+  "name": "油田镇",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.80661,
+   27.49546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082160",
+  "name": "凤凰镇",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.92438,
+   26.97041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082161",
+  "name": "前岭",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.52434,
+   26.8855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082162",
+  "name": "固江镇",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.79627,
+   27.1836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082163",
+  "name": "大冲乡",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.84941,
+   27.33727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082164",
+  "name": "天河镇",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.50749,
+   26.97761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082165",
+  "name": "官田乡",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.67419,
+   27.06072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082166",
+  "name": "指阳乡",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.60827,
+   26.89424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082167",
+  "name": "梅塘镇",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.81445,
+   27.09442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082168",
+  "name": "横江镇",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.88132,
+   26.97928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082169",
+  "name": "浬田镇",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.73525,
+   27.20617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082170",
+  "name": "登龙乡",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.75671,
+   27.00828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082171",
+  "name": "盘田",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.84109,
+   27.47861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082172",
+  "name": "高新街道",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.95264,
+   27.01706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082173",
+  "name": "金鸡湖街道",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.98949,
+   27.00661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082174",
+  "name": "万福",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.8911,
+   27.40885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082175",
+  "name": "油田",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.79679,
+   27.51084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082176",
+  "name": "天河",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.48792,
+   26.9853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082177",
+  "name": "永和",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   115.01955,
+   27.0277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082178",
+  "name": "井冈山经开区",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.98569,
+   27.00673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082179",
+  "name": "高新区",
+  "parentDistrictAdcode": "360821",
+  "center": [
+   114.9219,
+   26.95584
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13112150",
+  "name": "大营镇",
+  "parentDistrictAdcode": "131121",
+  "center": [
+   115.7299,
+   37.31119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112151",
+  "name": "恩察镇",
+  "parentDistrictAdcode": "131121",
+  "center": [
+   115.72202,
+   37.41344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112152",
+  "name": "唐林镇",
+  "parentDistrictAdcode": "131121",
+  "center": [
+   115.85216,
+   37.4367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112153",
+  "name": "王均乡",
+  "parentDistrictAdcode": "131121",
+  "center": [
+   115.80525,
+   37.44587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112154",
+  "name": "张秀屯镇",
+  "parentDistrictAdcode": "131121",
+  "center": [
+   115.64267,
+   37.42283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112155",
+  "name": "新屯镇",
+  "parentDistrictAdcode": "131121",
+  "center": [
+   115.73615,
+   37.35015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112156",
+  "name": "嘉会镇",
+  "parentDistrictAdcode": "131121",
+  "center": [
+   115.79071,
+   37.39569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112157",
+  "name": "马屯镇",
+  "parentDistrictAdcode": "131121",
+  "center": [
+   115.78617,
+   37.58095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112158",
+  "name": "肖张镇",
+  "parentDistrictAdcode": "131121",
+  "center": [
+   115.72702,
+   37.59561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112159",
+  "name": "王常乡",
+  "parentDistrictAdcode": "131121",
+  "center": [
+   115.8924,
+   37.54611
+  ],
+  "radiusMeters": 3000
+ }
+]

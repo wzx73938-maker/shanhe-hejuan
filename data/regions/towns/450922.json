@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "45092250",
+  "name": "良田镇",
+  "parentDistrictAdcode": "450922",
+  "center": [
+   110.22853,
+   22.0436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092251",
+  "name": "马坡镇",
+  "parentDistrictAdcode": "450922",
+  "center": [
+   110.22218,
+   22.49041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092252",
+  "name": "平乐镇",
+  "parentDistrictAdcode": "450922",
+  "center": [
+   110.27867,
+   22.54229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092253",
+  "name": "沙坡镇",
+  "parentDistrictAdcode": "450922",
+  "center": [
+   110.38164,
+   22.33036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092254",
+  "name": "乌石镇",
+  "parentDistrictAdcode": "450922",
+  "center": [
+   110.23353,
+   22.1631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092255",
+  "name": "清湖镇",
+  "parentDistrictAdcode": "450922",
+  "center": [
+   110.347,
+   22.03181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092256",
+  "name": "滩面镇",
+  "parentDistrictAdcode": "450922",
+  "center": [
+   110.21662,
+   22.10372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092257",
+  "name": "古城镇",
+  "parentDistrictAdcode": "450922",
+  "center": [
+   110.34507,
+   21.93705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092258",
+  "name": "横山镇",
+  "parentDistrictAdcode": "450922",
+  "center": [
+   110.1519,
+   22.20843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092259",
+  "name": "大桥镇",
+  "parentDistrictAdcode": "450922",
+  "center": [
+   110.2325,
+   22.24704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092260",
+  "name": "沙湖镇",
+  "parentDistrictAdcode": "450922",
+  "center": [
+   110.17998,
+   22.35598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092261",
+  "name": "米场镇",
+  "parentDistrictAdcode": "450922",
+  "center": [
+   110.25887,
+   22.40257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092262",
+  "name": "珊罗镇",
+  "parentDistrictAdcode": "450922",
+  "center": [
+   110.23056,
+   22.55806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092263",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "450922",
+  "center": [
+   110.26107,
+   22.30142
+  ],
+  "radiusMeters": 3000
+ }
+]

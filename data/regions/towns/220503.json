@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "22050350",
+  "name": "五道江镇",
+  "parentDistrictAdcode": "220503",
+  "center": [
+   126.25481,
+   41.81495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22050351",
+  "name": "铁厂镇",
+  "parentDistrictAdcode": "220503",
+  "center": [
+   126.20126,
+   41.71746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22050352",
+  "name": "鸭园镇",
+  "parentDistrictAdcode": "220503",
+  "center": [
+   126.18425,
+   41.7608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22050353",
+  "name": "东通化街道",
+  "parentDistrictAdcode": "220503",
+  "center": [
+   126.04628,
+   41.78657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22050354",
+  "name": "桃园街道",
+  "parentDistrictAdcode": "220503",
+  "center": [
+   126.04562,
+   41.77244
+  ],
+  "radiusMeters": 3000
+ }
+]

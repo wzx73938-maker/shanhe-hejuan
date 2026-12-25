@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "41140350",
+  "name": "李口镇",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.57996,
+   34.24944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140351",
+  "name": "包公庙镇",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.58843,
+   34.10795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140352",
+  "name": "东方街道",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.64193,
+   34.41947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140353",
+  "name": "冯桥镇",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.67351,
+   34.21316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140354",
+  "name": "高辛镇",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.5535,
+   34.17492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140355",
+  "name": "古城街道",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.61883,
+   34.3829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140356",
+  "name": "郭村镇",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.45485,
+   34.34855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140357",
+  "name": "古宋街道",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.60325,
+   34.36792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140358",
+  "name": "勒马镇",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.37989,
+   34.26705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140359",
+  "name": "临河店镇",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.39291,
+   34.34289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140360",
+  "name": "娄店镇",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.51464,
+   34.21784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140361",
+  "name": "路河镇",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.55751,
+   34.33147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140362",
+  "name": "毛堌堆镇",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.51464,
+   34.27396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140363",
+  "name": "宋城街道",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.66483,
+   34.35232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140364",
+  "name": "宋集镇",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.69855,
+   34.07817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140365",
+  "name": "文化街道",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.6064,
+   34.41867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140366",
+  "name": "坞墙镇",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.69354,
+   34.14968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140367",
+  "name": "新城街道",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.63044,
+   34.39929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140368",
+  "name": "闫集镇",
+  "parentDistrictAdcode": "411403",
+  "center": [
+   115.65248,
+   34.27025
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,282 @@
+[
+ {
+  "adcode": "50010250",
+  "name": "蔺市街道",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.19963,
+   29.66071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010251",
+  "name": "龙桥街道",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.29893,
+   29.70942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010252",
+  "name": "龙潭镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.11014,
+   29.44396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010253",
+  "name": "马武镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.31836,
+   29.58972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010254",
+  "name": "南沱镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.53203,
+   29.8532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010255",
+  "name": "清溪镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.46724,
+   29.7967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010256",
+  "name": "白涛街道",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.50138,
+   29.55013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010257",
+  "name": "武陵山镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.56394,
+   29.52752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010258",
+  "name": "大木镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.67049,
+   29.62124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010259",
+  "name": "大顺镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.06441,
+   29.50122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010260",
+  "name": "焦石镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.60442,
+   29.71591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010261",
+  "name": "罗云镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.60215,
+   29.77676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010262",
+  "name": "珍溪镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.47208,
+   29.89854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010263",
+  "name": "百胜镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.39725,
+   29.81105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010264",
+  "name": "崇义街道",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.39172,
+   29.7101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010265",
+  "name": "敦仁街道",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.40287,
+   29.70341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010266",
+  "name": "荔枝街道",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.38708,
+   29.70294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010267",
+  "name": "江东街道",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.42077,
+   29.69794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010268",
+  "name": "青羊镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.20437,
+   29.52383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010269",
+  "name": "同乐镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.2008,
+   29.45804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010270",
+  "name": "增福镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   106.99221,
+   29.50896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010271",
+  "name": "新妙镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.05637,
+   29.65528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010272",
+  "name": "江北街道",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.39422,
+   29.72058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010273",
+  "name": "李渡街道",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.27664,
+   29.7895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010274",
+  "name": "石沱镇",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.14658,
+   29.70593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010275",
+  "name": "义和街道",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.22293,
+   29.72986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010276",
+  "name": "涪陵经济技术开发区",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.27437,
+   29.75454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010277",
+  "name": "马鞍街道",
+  "parentDistrictAdcode": "500102",
+  "center": [
+   107.28596,
+   29.74305
+  ],
+  "radiusMeters": 3000
+ }
+]

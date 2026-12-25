@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "65232450",
+  "name": "凉州户镇",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.18563,
+   44.26912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232451",
+  "name": "乐土驿镇",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.46078,
+   44.20064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232452",
+  "name": "包家店镇",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.31051,
+   44.25054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232453",
+  "name": "广东地乡",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.25898,
+   44.34462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232454",
+  "name": "兰州湾镇",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.18416,
+   44.32547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232455",
+  "name": "北五岔镇",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.32439,
+   44.53264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232456",
+  "name": "六户地镇",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.14324,
+   44.65342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232457",
+  "name": "旱卡子滩哈萨克族乡",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.11036,
+   44.09191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232458",
+  "name": "清水河子哈萨克族乡",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.04924,
+   43.92469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232459",
+  "name": "塔西河哈萨克族乡",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.30598,
+   43.95602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232460",
+  "name": "头工乡",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.24547,
+   44.29371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232461",
+  "name": "兵团一五零团",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.10926,
+   45.01296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232462",
+  "name": "兵团一四九团",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.2132,
+   44.95011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232463",
+  "name": "兵团一四八团",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.30905,
+   44.8582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232464",
+  "name": "兵团一四七团",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.10429,
+   44.59646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232465",
+  "name": "新湖总场",
+  "parentDistrictAdcode": "652324",
+  "center": [
+   86.4654,
+   44.56971
+  ],
+  "radiusMeters": 3000
+ }
+]

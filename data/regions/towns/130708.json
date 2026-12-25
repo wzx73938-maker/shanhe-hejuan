@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "13070850",
+  "name": "北沙城乡",
+  "parentDistrictAdcode": "130708",
+  "center": [
+   114.4687,
+   40.70737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070851",
+  "name": "旧堡乡",
+  "parentDistrictAdcode": "130708",
+  "center": [
+   114.46829,
+   40.77091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070852",
+  "name": "宣平堡镇",
+  "parentDistrictAdcode": "130708",
+  "center": [
+   114.77741,
+   40.81694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070853",
+  "name": "万全镇",
+  "parentDistrictAdcode": "130708",
+  "center": [
+   114.73811,
+   40.86123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070854",
+  "name": "孔家庄镇",
+  "parentDistrictAdcode": "130708",
+  "center": [
+   114.73196,
+   40.75559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070855",
+  "name": "洗马林镇",
+  "parentDistrictAdcode": "130708",
+  "center": [
+   114.47334,
+   40.81485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070856",
+  "name": "郭磊庄镇",
+  "parentDistrictAdcode": "130708",
+  "center": [
+   114.53788,
+   40.72335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070857",
+  "name": "膳房堡乡",
+  "parentDistrictAdcode": "130708",
+  "center": [
+   114.73256,
+   40.96103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070858",
+  "name": "北新屯乡",
+  "parentDistrictAdcode": "130708",
+  "center": [
+   114.63762,
+   40.89566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070859",
+  "name": "安家堡乡",
+  "parentDistrictAdcode": "130708",
+  "center": [
+   114.62827,
+   40.73354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070860",
+  "name": "高庙堡乡",
+  "parentDistrictAdcode": "130708",
+  "center": [
+   114.52427,
+   40.78761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070861",
+  "name": "孔家庄街道",
+  "parentDistrictAdcode": "130708",
+  "center": [
+   114.74714,
+   40.76429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070862",
+  "name": "宣平街道",
+  "parentDistrictAdcode": "130708",
+  "center": [
+   114.83052,
+   40.80292
+  ],
+  "radiusMeters": 3000
+ }
+]

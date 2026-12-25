@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "51333350",
+  "name": "色柯镇",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   100.33575,
+   32.2678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333351",
+  "name": "翁达镇",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   100.73232,
+   31.87367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333352",
+  "name": "杨各乡",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   100.69927,
+   31.9285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333353",
+  "name": "洛若镇",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   100.45549,
+   32.1339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333354",
+  "name": "年龙乡",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   100.54005,
+   32.57834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333355",
+  "name": "大则乡",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   100.14036,
+   32.22847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333356",
+  "name": "大章乡",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   100.06186,
+   32.7856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333357",
+  "name": "甲学镇",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   100.87013,
+   31.90486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333358",
+  "name": "霍西乡",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   100.51565,
+   32.02242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333359",
+  "name": "康勒乡",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   100.07119,
+   32.24101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333360",
+  "name": "克戈乡",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   99.96534,
+   32.36494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333361",
+  "name": "泥朵镇",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   99.72602,
+   32.63487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333362",
+  "name": "然充乡",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   99.94198,
+   32.09964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333363",
+  "name": "塔子乡",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   100.29368,
+   32.13802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333364",
+  "name": "旭日乡",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   100.68107,
+   31.99001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333365",
+  "name": "亚龙乡",
+  "parentDistrictAdcode": "513333",
+  "center": [
+   100.25967,
+   32.21089
+  ],
+  "radiusMeters": 3000
+ }
+]

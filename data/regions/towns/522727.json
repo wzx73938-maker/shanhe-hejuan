@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "52272750",
+  "name": "甲茶镇",
+  "parentDistrictAdcode": "522727",
+  "center": [
+   107.21911,
+   25.75246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272751",
+  "name": "大塘镇",
+  "parentDistrictAdcode": "522727",
+  "center": [
+   106.94476,
+   25.94317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272752",
+  "name": "牙舟镇",
+  "parentDistrictAdcode": "522727",
+  "center": [
+   107.13114,
+   25.86341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272753",
+  "name": "掌布镇",
+  "parentDistrictAdcode": "522727",
+  "center": [
+   107.07621,
+   26.02593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272754",
+  "name": "克度镇",
+  "parentDistrictAdcode": "522727",
+  "center": [
+   106.85801,
+   25.71776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272755",
+  "name": "通州镇",
+  "parentDistrictAdcode": "522727",
+  "center": [
+   106.97685,
+   25.76846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272756",
+  "name": "四寨镇",
+  "parentDistrictAdcode": "522727",
+  "center": [
+   107.31215,
+   25.55701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272757",
+  "name": "金盆街道",
+  "parentDistrictAdcode": "522727",
+  "center": [
+   107.32612,
+   25.83115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272758",
+  "name": "平舟镇",
+  "parentDistrictAdcode": "522727",
+  "center": [
+   107.3227,
+   25.82252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272759",
+  "name": "者密镇",
+  "parentDistrictAdcode": "522727",
+  "center": [
+   107.35605,
+   25.69181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272760",
+  "name": "卡蒲乡",
+  "parentDistrictAdcode": "522727",
+  "center": [
+   107.41383,
+   25.77807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272761",
+  "name": "塘边镇",
+  "parentDistrictAdcode": "522727",
+  "center": [
+   106.78314,
+   25.65218
+  ],
+  "radiusMeters": 3000
+ }
+]

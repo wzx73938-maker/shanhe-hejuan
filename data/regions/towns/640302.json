@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "64030250",
+  "name": "金积镇",
+  "parentDistrictAdcode": "640302",
+  "center": [
+   106.12795,
+   37.93069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030251",
+  "name": "金银滩镇",
+  "parentDistrictAdcode": "640302",
+  "center": [
+   106.27265,
+   37.91735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030252",
+  "name": "扁担沟镇",
+  "parentDistrictAdcode": "640302",
+  "center": [
+   106.23347,
+   37.79918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030253",
+  "name": "马莲渠乡",
+  "parentDistrictAdcode": "640302",
+  "center": [
+   106.17754,
+   37.91784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030254",
+  "name": "高闸镇",
+  "parentDistrictAdcode": "640302",
+  "center": [
+   106.18547,
+   37.86911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030255",
+  "name": "板桥乡",
+  "parentDistrictAdcode": "640302",
+  "center": [
+   106.16375,
+   37.95628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030256",
+  "name": "古城镇",
+  "parentDistrictAdcode": "640302",
+  "center": [
+   106.19182,
+   37.98975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030257",
+  "name": "上桥镇",
+  "parentDistrictAdcode": "640302",
+  "center": [
+   106.21338,
+   37.97383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030258",
+  "name": "东塔寺乡",
+  "parentDistrictAdcode": "640302",
+  "center": [
+   106.22544,
+   37.99416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030259",
+  "name": "胜利镇",
+  "parentDistrictAdcode": "640302",
+  "center": [
+   106.20047,
+   37.97997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030260",
+  "name": "郭家桥乡",
+  "parentDistrictAdcode": "640302",
+  "center": [
+   106.25943,
+   37.98265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030261",
+  "name": "金星镇",
+  "parentDistrictAdcode": "640302",
+  "center": [
+   106.2075,
+   37.98696
+  ],
+  "radiusMeters": 3000
+ }
+]

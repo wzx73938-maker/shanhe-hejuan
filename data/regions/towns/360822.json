@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "36082250",
+  "name": "文峰镇",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.12845,
+   27.19181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082251",
+  "name": "西沙",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   114.97742,
+   27.29092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082252",
+  "name": "八都镇",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.26666,
+   27.44761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082253",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.43726,
+   26.95279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082254",
+  "name": "白水镇",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.37052,
+   27.07507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082255",
+  "name": "丁江镇",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.31044,
+   27.16836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082256",
+  "name": "枫江镇",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.00362,
+   27.39673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082257",
+  "name": "阜田镇",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   114.93193,
+   27.42554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082258",
+  "name": "冠山乡",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.45616,
+   27.09421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082259",
+  "name": "黄桥镇",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.05021,
+   27.31404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082260",
+  "name": "金滩镇",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.10358,
+   27.24572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082261",
+  "name": "醪桥镇",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.15265,
+   27.3063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082262",
+  "name": "螺田镇",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.54467,
+   27.00515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082263",
+  "name": "盘谷镇",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.01196,
+   27.42888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082264",
+  "name": "尚贤乡",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   114.96496,
+   27.35618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082265",
+  "name": "水南镇",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.30442,
+   26.96593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082266",
+  "name": "水田乡",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.15285,
+   27.41895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082267",
+  "name": "乌江镇",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.27088,
+   27.2124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082268",
+  "name": "住歧",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.18727,
+   27.45969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082269",
+  "name": "双村镇",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.2225,
+   27.39041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082270",
+  "name": "吉水县工业园区",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.12061,
+   27.24657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082271",
+  "name": "文峰",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.13491,
+   27.20966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082272",
+  "name": "同江万亩稻渔产业园",
+  "parentDistrictAdcode": "360822",
+  "center": [
+   115.04341,
+   27.43025
+  ],
+  "radiusMeters": 3000
+ }
+]

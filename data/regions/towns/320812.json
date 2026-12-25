@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "32081250",
+  "name": "城南街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.02238,
+   33.55927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081251",
+  "name": "闸口街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.03045,
+   33.58889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081252",
+  "name": "长东街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.04068,
+   33.59323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081253",
+  "name": "长西街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.0261,
+   33.59183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081254",
+  "name": "清江街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.02394,
+   33.5888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081255",
+  "name": "浦楼街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.01319,
+   33.57576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081256",
+  "name": "钵池街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.09321,
+   33.57369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081257",
+  "name": "清河街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.10398,
+   33.61297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081258",
+  "name": "水渡口街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.07351,
+   33.60409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081259",
+  "name": "清浦街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.05015,
+   33.57299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081260",
+  "name": "府前街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.01188,
+   33.60654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081261",
+  "name": "淮海街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.02962,
+   33.60585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081262",
+  "name": "柳树湾街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.00027,
+   33.60691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081263",
+  "name": "南马厂街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.18815,
+   33.62783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081264",
+  "name": "徐杨街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.1548,
+   33.57421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081265",
+  "name": "枚乘街道",
+  "parentDistrictAdcode": "320812",
+  "center": [
+   119.05046,
+   33.55465
+  ],
+  "radiusMeters": 3000
+ }
+]

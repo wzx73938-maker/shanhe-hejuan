@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41022550",
+  "name": "东坝头镇",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   114.79378,
+   34.92704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022551",
+  "name": "堌阳镇",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   114.96254,
+   34.95702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022552",
+  "name": "谷营镇",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   114.88746,
+   34.94665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022553",
+  "name": "红庙镇",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   114.93026,
+   34.85796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022554",
+  "name": "考城镇",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   115.13391,
+   34.84899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022555",
+  "name": "兰阳街道",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   114.81903,
+   34.82574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022556",
+  "name": "孟寨乡",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   115.07191,
+   34.96861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022557",
+  "name": "南彰镇",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   115.14391,
+   34.93607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022558",
+  "name": "葡萄架乡",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   115.02275,
+   34.84426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022559",
+  "name": "三义寨乡",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   114.75565,
+   34.82409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022560",
+  "name": "桐乡街道",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   114.82043,
+   34.81081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022561",
+  "name": "小宋镇",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   115.07892,
+   34.91476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022562",
+  "name": "许河镇",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   115.22375,
+   34.87307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022563",
+  "name": "阎楼乡",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   115.00268,
+   34.89976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022564",
+  "name": "仪封镇",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   114.94749,
+   34.81413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022565",
+  "name": "爪营",
+  "parentDistrictAdcode": "410225",
+  "center": [
+   114.88546,
+   34.91571
+  ],
+  "radiusMeters": 3000
+ }
+]

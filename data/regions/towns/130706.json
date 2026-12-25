@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "13070650",
+  "name": "花园乡",
+  "parentDistrictAdcode": "130706",
+  "center": [
+   115.29039,
+   40.48453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070651",
+  "name": "城镇街道",
+  "parentDistrictAdcode": "130706",
+  "center": [
+   115.28557,
+   40.48473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070652",
+  "name": "煤矿街道",
+  "parentDistrictAdcode": "130706",
+  "center": [
+   115.27019,
+   40.47581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070653",
+  "name": "辛庄子乡",
+  "parentDistrictAdcode": "130706",
+  "center": [
+   115.18246,
+   40.51804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070654",
+  "name": "定方水乡",
+  "parentDistrictAdcode": "130706",
+  "center": [
+   115.31962,
+   40.53256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070655",
+  "name": "段家堡乡",
+  "parentDistrictAdcode": "130706",
+  "center": [
+   115.39562,
+   40.52976
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "43112950",
+  "name": "湘江乡",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.84329,
+   25.06643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112951",
+  "name": "大路铺镇",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.5359,
+   25.05104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112952",
+  "name": "桥市乡",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.59375,
+   25.06279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112953",
+  "name": "东田",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.65934,
+   25.14398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112954",
+  "name": "界牌乡",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.6274,
+   25.29031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112955",
+  "name": "大圩镇",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.70625,
+   24.86596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112956",
+  "name": "小圩乡",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.71281,
+   24.94608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112957",
+  "name": "河路口镇",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.49722,
+   24.7347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112958",
+  "name": "白芒营镇",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.51727,
+   24.94199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112959",
+  "name": "大石桥乡",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.51688,
+   24.87157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112960",
+  "name": "水口镇",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.74482,
+   24.95235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112961",
+  "name": "涛圩镇",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.51028,
+   24.82769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112962",
+  "name": "蔚竹口乡",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.82093,
+   24.86478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112963",
+  "name": "大锡乡",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.93022,
+   24.80056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112964",
+  "name": "码市镇",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   112.03141,
+   24.9132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112965",
+  "name": "涔天河镇",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.66343,
+   25.1439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112966",
+  "name": "沱江镇",
+  "parentDistrictAdcode": "431129",
+  "center": [
+   111.56739,
+   25.18485
+  ],
+  "radiusMeters": 3000
+ }
+]

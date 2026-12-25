@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "46010550",
+  "name": "石山镇",
+  "parentDistrictAdcode": "460105",
+  "center": [
+   110.20955,
+   19.93724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010551",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "460105",
+  "center": [
+   110.26745,
+   19.89157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010552",
+  "name": "东山镇",
+  "parentDistrictAdcode": "460105",
+  "center": [
+   110.23904,
+   19.74965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010553",
+  "name": "长流镇",
+  "parentDistrictAdcode": "460105",
+  "center": [
+   110.2065,
+   20.0124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010554",
+  "name": "美安科技新城",
+  "parentDistrictAdcode": "460105",
+  "center": [
+   110.17455,
+   19.91923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010555",
+  "name": "海秀镇",
+  "parentDistrictAdcode": "460105",
+  "center": [
+   110.28876,
+   19.99252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010556",
+  "name": "西秀镇",
+  "parentDistrictAdcode": "460105",
+  "center": [
+   110.17073,
+   20.00365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010557",
+  "name": "海秀街道",
+  "parentDistrictAdcode": "460105",
+  "center": [
+   110.26484,
+   20.01189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010558",
+  "name": "秀英街道",
+  "parentDistrictAdcode": "460105",
+  "center": [
+   110.26853,
+   20.0034
+  ],
+  "radiusMeters": 3000
+ }
+]

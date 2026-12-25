@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "44030550",
+  "name": "前海合作区",
+  "parentDistrictAdcode": "440305",
+  "center": [
+   113.89785,
+   22.52366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030551",
+  "name": "深圳大学城",
+  "parentDistrictAdcode": "440305",
+  "center": [
+   113.98438,
+   22.59105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030552",
+  "name": "南头街道",
+  "parentDistrictAdcode": "440305",
+  "center": [
+   113.9185,
+   22.53616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030553",
+  "name": "南山街道",
+  "parentDistrictAdcode": "440305",
+  "center": [
+   113.92112,
+   22.52499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030554",
+  "name": "沙河街道",
+  "parentDistrictAdcode": "440305",
+  "center": [
+   113.97944,
+   22.53662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030555",
+  "name": "蛇口街道",
+  "parentDistrictAdcode": "440305",
+  "center": [
+   113.92734,
+   22.48797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030556",
+  "name": "招商街道",
+  "parentDistrictAdcode": "440305",
+  "center": [
+   113.93183,
+   22.4977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030557",
+  "name": "粤海街道",
+  "parentDistrictAdcode": "440305",
+  "center": [
+   113.92801,
+   22.51372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030558",
+  "name": "桃源街道",
+  "parentDistrictAdcode": "440305",
+  "center": [
+   113.96467,
+   22.58888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030559",
+  "name": "西丽街道",
+  "parentDistrictAdcode": "440305",
+  "center": [
+   113.9527,
+   22.57994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030560",
+  "name": "华侨城",
+  "parentDistrictAdcode": "440305",
+  "center": [
+   113.98284,
+   22.53399
+  ],
+  "radiusMeters": 3000
+ }
+]

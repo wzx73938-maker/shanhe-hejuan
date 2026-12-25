@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "15022250",
+  "name": "西斗铺镇",
+  "parentDistrictAdcode": "150222",
+  "center": [
+   109.79934,
+   41.21963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022251",
+  "name": "兴顺西镇",
+  "parentDistrictAdcode": "150222",
+  "center": [
+   109.98897,
+   41.2768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022252",
+  "name": "金山镇",
+  "parentDistrictAdcode": "150222",
+  "center": [
+   110.06744,
+   41.02154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022253",
+  "name": "怀朔镇",
+  "parentDistrictAdcode": "150222",
+  "center": [
+   110.3206,
+   41.29339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022254",
+  "name": "下湿壕镇",
+  "parentDistrictAdcode": "150222",
+  "center": [
+   110.33025,
+   40.9147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022255",
+  "name": "银号镇",
+  "parentDistrictAdcode": "150222",
+  "center": [
+   110.32304,
+   41.11491
+  ],
+  "radiusMeters": 3000
+ }
+]

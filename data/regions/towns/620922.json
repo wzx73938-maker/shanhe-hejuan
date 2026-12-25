@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "62092250",
+  "name": "柳园镇",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   95.49902,
+   41.10527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092251",
+  "name": "布隆吉乡",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   96.52601,
+   40.53412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092252",
+  "name": "三道沟镇",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   96.86696,
+   40.43524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092253",
+  "name": "锁阳城镇",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   95.98101,
+   40.26334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092254",
+  "name": "瓜州镇",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   95.67203,
+   40.46501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092255",
+  "name": "南岔镇",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   95.66453,
+   40.41035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092256",
+  "name": "渊泉镇",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   95.78286,
+   40.5132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092257",
+  "name": "梁湖乡",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   96.00326,
+   40.49482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092258",
+  "name": "西湖镇",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   94.99234,
+   40.53951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092259",
+  "name": "河东镇",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   96.77179,
+   40.50495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092260",
+  "name": "腰站子镇",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   96.72681,
+   40.47385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092261",
+  "name": "双塔镇",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   96.50172,
+   40.46406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092262",
+  "name": "七墩乡",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   96.89542,
+   40.52513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092263",
+  "name": "沙河乡",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   96.64429,
+   40.46077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092264",
+  "name": "广至乡",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   95.57518,
+   40.41109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092265",
+  "name": "柳沟煤化工产业园",
+  "parentDistrictAdcode": "620922",
+  "center": [
+   96.48836,
+   40.67704
+  ],
+  "radiusMeters": 3000
+ }
+]

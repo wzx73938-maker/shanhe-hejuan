@@ -1,0 +1,292 @@
+[
+ {
+  "adcode": "50015601",
+  "name": "仙女山镇",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.7,
+   29.45
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "50015602",
+  "name": "巷口镇",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.75,
+   29.3167
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "50015603",
+  "name": "江口镇",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.8667,
+   29.2833
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "50015650",
+  "name": "白马镇",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.54276,
+   29.39297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015651",
+  "name": "土坎镇",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.68289,
+   29.37402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015652",
+  "name": "白云乡",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.42306,
+   29.31048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015653",
+  "name": "长坝镇",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.47947,
+   29.33192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015654",
+  "name": "凤来镇",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.30093,
+   29.39713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015655",
+  "name": "平桥镇",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.34244,
+   29.37108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015656",
+  "name": "大洞河乡",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.43308,
+   29.25282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015657",
+  "name": "赵家乡",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.55662,
+   29.26606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015658",
+  "name": "和顺镇",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.42813,
+   29.40971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015659",
+  "name": "庙垭乡",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.32398,
+   29.44326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015660",
+  "name": "鸭江镇",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.37828,
+   29.45219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015661",
+  "name": "浩口乡",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.83528,
+   29.08979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015662",
+  "name": "石桥乡",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.8275,
+   29.18225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015663",
+  "name": "双河镇",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.72242,
+   29.54708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015664",
+  "name": "羊角街道",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.60523,
+   29.39454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015665",
+  "name": "桐梓镇",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.95753,
+   29.55516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015666",
+  "name": "后坪乡",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   108.03547,
+   29.60011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015667",
+  "name": "接龙乡",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.8982,
+   29.59323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015668",
+  "name": "土地乡",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.90459,
+   29.50261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015669",
+  "name": "芙蓉街道",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.76189,
+   29.32602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015670",
+  "name": "沧沟乡",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.97477,
+   29.4406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015671",
+  "name": "黄莺乡",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.69225,
+   29.21277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015672",
+  "name": "火炉镇",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.8764,
+   29.39144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015673",
+  "name": "文复乡",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.95595,
+   29.27576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015674",
+  "name": "仙女山街道",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.76837,
+   29.42762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015675",
+  "name": "凤山街道",
+  "parentDistrictAdcode": "500156",
+  "center": [
+   107.74005,
+   29.32138
+  ],
+  "radiusMeters": 3000
+ }
+]

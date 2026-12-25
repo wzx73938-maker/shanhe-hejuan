@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "54252350",
+  "name": "狮泉河镇",
+  "parentDistrictAdcode": "542523",
+  "center": [
+   80.10264,
+   32.4926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252351",
+  "name": "门士乡",
+  "parentDistrictAdcode": "542523",
+  "center": [
+   80.76354,
+   31.17735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252352",
+  "name": "左左乡",
+  "parentDistrictAdcode": "542523",
+  "center": [
+   80.42972,
+   32.35651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252353",
+  "name": "昆莎乡",
+  "parentDistrictAdcode": "542523",
+  "center": [
+   80.07894,
+   32.06448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252354",
+  "name": "扎西岗镇",
+  "parentDistrictAdcode": "542523",
+  "center": [
+   79.67817,
+   32.50702
+  ],
+  "radiusMeters": 3000
+ }
+]

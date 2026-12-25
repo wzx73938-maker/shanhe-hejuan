@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "62110250",
+  "name": "西巩驿镇",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.85395,
+   35.65716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110251",
+  "name": "巉口镇",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.53217,
+   35.71505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110252",
+  "name": "内官营镇",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.41298,
+   35.51539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110253",
+  "name": "葛家岔镇",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.69108,
+   35.76964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110254",
+  "name": "宁远镇",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.89294,
+   35.45634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110255",
+  "name": "李家堡镇",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.73909,
+   35.46769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110256",
+  "name": "高峰乡",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.34263,
+   35.46399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110257",
+  "name": "石峡湾乡",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.71222,
+   35.89288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110258",
+  "name": "杏园乡",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.90888,
+   35.38675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110259",
+  "name": "青岚山乡",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.72459,
+   35.6354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110260",
+  "name": "新集乡",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.80389,
+   35.7589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110261",
+  "name": "香泉镇",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.51432,
+   35.42782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110262",
+  "name": "白碌乡",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.51723,
+   35.98236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110263",
+  "name": "称钩驿镇",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.41049,
+   35.67703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110264",
+  "name": "凤翔镇",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.60354,
+   35.56345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110265",
+  "name": "符家川镇",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.3424,
+   35.57834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110266",
+  "name": "鲁家沟镇",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.57389,
+   35.84614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110267",
+  "name": "石泉乡",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.89923,
+   35.5607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110268",
+  "name": "团结镇",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.58998,
+   35.46211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110269",
+  "name": "福台路街道",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.5937,
+   35.60176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110270",
+  "name": "永定路街道",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.62624,
+   35.57621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62110271",
+  "name": "中华路街道",
+  "parentDistrictAdcode": "621102",
+  "center": [
+   104.62421,
+   35.58556
+  ],
+  "radiusMeters": 3000
+ }
+]

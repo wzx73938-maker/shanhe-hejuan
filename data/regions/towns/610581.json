@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61058150",
+  "name": "龙门镇",
+  "parentDistrictAdcode": "610581",
+  "center": [
+   110.56152,
+   35.61496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61058151",
+  "name": "芝阳镇",
+  "parentDistrictAdcode": "610581",
+  "center": [
+   110.33946,
+   35.36834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61058152",
+  "name": "桑树坪镇",
+  "parentDistrictAdcode": "610581",
+  "center": [
+   110.55261,
+   35.6856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61058153",
+  "name": "新城街道",
+  "parentDistrictAdcode": "610581",
+  "center": [
+   110.43966,
+   35.4772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61058154",
+  "name": "西庄镇",
+  "parentDistrictAdcode": "610581",
+  "center": [
+   110.47129,
+   35.54634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61058155",
+  "name": "金城街道",
+  "parentDistrictAdcode": "610581",
+  "center": [
+   110.43514,
+   35.46368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61058156",
+  "name": "芝川镇",
+  "parentDistrictAdcode": "610581",
+  "center": [
+   110.4014,
+   35.37716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61058157",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "610581",
+  "center": [
+   110.38458,
+   35.4946
+  ],
+  "radiusMeters": 3000
+ }
+]

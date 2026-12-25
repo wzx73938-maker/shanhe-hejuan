@@ -1,0 +1,252 @@
+[
+ {
+  "adcode": "33021250",
+  "name": "东吴镇",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.72913,
+   29.80798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021251",
+  "name": "塘溪镇",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.71676,
+   29.66372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021252",
+  "name": "瞻岐镇",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.82153,
+   29.72756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021253",
+  "name": "白鹤街道",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.56933,
+   29.85614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021254",
+  "name": "东柳街道",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.58559,
+   29.85724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021255",
+  "name": "高新区",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.6293,
+   29.88762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021256",
+  "name": "聚贤街道",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.65242,
+   29.89172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021257",
+  "name": "梅墟街道",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.65692,
+   29.89599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021258",
+  "name": "福明街道",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.60277,
+   29.8638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021259",
+  "name": "明楼街道",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.57663,
+   29.88237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021260",
+  "name": "东胜街道",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.57679,
+   29.87041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021261",
+  "name": "东郊街道",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.55241,
+   29.84542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021262",
+  "name": "百丈街道",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.57162,
+   29.86462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021263",
+  "name": "下应街道",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.57633,
+   29.80138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021264",
+  "name": "邱隘镇",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.64051,
+   29.84701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021265",
+  "name": "潘火街道",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.60901,
+   29.82135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021266",
+  "name": "中河街道",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.58162,
+   29.82527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021267",
+  "name": "钟公庙街道",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.54128,
+   29.81592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021268",
+  "name": "首南街道",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.5508,
+   29.8085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021269",
+  "name": "咸祥镇",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.77828,
+   29.68891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021270",
+  "name": "五乡镇",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.69727,
+   29.84504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021271",
+  "name": "东钱湖镇",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.63449,
+   29.78952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021272",
+  "name": "云龙镇",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.60059,
+   29.77351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021273",
+  "name": "横溪镇",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.5951,
+   29.72916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021274",
+  "name": "姜山镇",
+  "parentDistrictAdcode": "330212",
+  "center": [
+   121.53046,
+   29.77099
+  ],
+  "radiusMeters": 3000
+ }
+]

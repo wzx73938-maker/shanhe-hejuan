@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "64020550",
+  "name": "红果子镇",
+  "parentDistrictAdcode": "640205",
+  "center": [
+   106.66355,
+   39.17011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64020551",
+  "name": "燕子墩乡",
+  "parentDistrictAdcode": "640205",
+  "center": [
+   106.59077,
+   39.06125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64020552",
+  "name": "尾闸镇",
+  "parentDistrictAdcode": "640205",
+  "center": [
+   106.74409,
+   39.16256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64020553",
+  "name": "园艺镇",
+  "parentDistrictAdcode": "640205",
+  "center": [
+   106.77889,
+   39.22509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64020554",
+  "name": "礼和乡",
+  "parentDistrictAdcode": "640205",
+  "center": [
+   106.80563,
+   39.07195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64020555",
+  "name": "庙台乡",
+  "parentDistrictAdcode": "640205",
+  "center": [
+   106.74692,
+   39.10895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64020556",
+  "name": "简泉农场",
+  "parentDistrictAdcode": "640205",
+  "center": [
+   106.48526,
+   39.06801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64020557",
+  "name": "南街街道",
+  "parentDistrictAdcode": "640205",
+  "center": [
+   106.77276,
+   39.22538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64020558",
+  "name": "育才路街道",
+  "parentDistrictAdcode": "640205",
+  "center": [
+   106.76309,
+   39.22001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64020559",
+  "name": "北街街道",
+  "parentDistrictAdcode": "640205",
+  "center": [
+   106.78424,
+   39.24077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64020560",
+  "name": "中街街道",
+  "parentDistrictAdcode": "640205",
+  "center": [
+   106.77992,
+   39.23715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64020561",
+  "name": "河滨街道",
+  "parentDistrictAdcode": "640205",
+  "center": [
+   106.77202,
+   39.3109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64020562",
+  "name": "火车站街道",
+  "parentDistrictAdcode": "640205",
+  "center": [
+   106.72662,
+   39.26133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64020563",
+  "name": "石嘴山市国营农林牧场",
+  "parentDistrictAdcode": "640205",
+  "center": [
+   106.79788,
+   39.16167
+  ],
+  "radiusMeters": 3000
+ }
+]

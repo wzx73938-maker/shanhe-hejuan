@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "41012250",
+  "name": "八岗镇",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   113.93351,
+   34.59336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012251",
+  "name": "张庄镇",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   113.88835,
+   34.56057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012252",
+  "name": "白沙街道",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   113.90151,
+   34.72965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012253",
+  "name": "三官庙镇",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   113.92185,
+   34.51059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012254",
+  "name": "九龙街道",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   113.85237,
+   34.68244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012255",
+  "name": "万滩镇",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   113.94305,
+   34.86368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012256",
+  "name": "姚家镇",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   114.02394,
+   34.6583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012257",
+  "name": "狼城岗镇",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   114.18995,
+   34.86134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012258",
+  "name": "雁鸣湖镇",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   114.07953,
+   34.86466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012259",
+  "name": "韩寺镇",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   114.10959,
+   34.65992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012260",
+  "name": "刁家乡",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   114.08513,
+   34.54509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012261",
+  "name": "东风路街道",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   114.02233,
+   34.70702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012262",
+  "name": "广惠街街道",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   113.95324,
+   34.72142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012263",
+  "name": "黄店镇",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   114.01099,
+   34.54853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012264",
+  "name": "青年路街道",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   114.02411,
+   34.73867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012265",
+  "name": "豫兴路街道",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   113.89993,
+   34.78065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012266",
+  "name": "郑庵镇",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   113.91784,
+   34.67391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012267",
+  "name": "祥云街道",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   113.83415,
+   34.63788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012268",
+  "name": "官渡镇",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   114.08983,
+   34.73292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012269",
+  "name": "刘集街道",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   113.92672,
+   34.80349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012270",
+  "name": "大孟街道",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   114.01889,
+   34.79095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41012271",
+  "name": "前程街道",
+  "parentDistrictAdcode": "410122",
+  "center": [
+   113.88575,
+   34.7061
+  ],
+  "radiusMeters": 3000
+ }
+]

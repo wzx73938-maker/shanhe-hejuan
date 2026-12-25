@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "33112650",
+  "name": "百山祖镇",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   119.18617,
+   27.73399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112651",
+  "name": "黄田镇",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   118.93775,
+   27.76217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112652",
+  "name": "贤良镇",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   119.23298,
+   27.64642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112653",
+  "name": "张村乡",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   119.30855,
+   27.67485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112654",
+  "name": "竹口镇",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   118.9178,
+   27.69505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112655",
+  "name": "屏都街道",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   118.96952,
+   27.60683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112656",
+  "name": "五大堡乡",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   119.1762,
+   27.60009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112657",
+  "name": "荷地镇",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   119.28575,
+   27.57351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112658",
+  "name": "江根乡",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   119.44683,
+   27.55526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112659",
+  "name": "濛洲街道",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   119.06788,
+   27.61997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112660",
+  "name": "举水乡",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   119.1795,
+   27.49279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112661",
+  "name": "龙溪乡",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   119.25262,
+   27.44346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112662",
+  "name": "安南乡",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   119.00384,
+   27.51116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112663",
+  "name": "官塘乡",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   119.46083,
+   27.67178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112664",
+  "name": "左溪镇",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   119.3829,
+   27.62574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112665",
+  "name": "岭头乡",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   119.25056,
+   27.54733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112666",
+  "name": "隆宫乡",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   118.95125,
+   27.48686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112667",
+  "name": "松源街道",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   119.05976,
+   27.62613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112668",
+  "name": "淤上乡",
+  "parentDistrictAdcode": "331126",
+  "center": [
+   118.99196,
+   27.57148
+  ],
+  "radiusMeters": 3000
+ }
+]

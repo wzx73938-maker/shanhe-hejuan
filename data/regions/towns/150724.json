@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "15072450",
+  "name": "巴彦托海镇",
+  "parentDistrictAdcode": "150724",
+  "center": [
+   119.75505,
+   49.13818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072451",
+  "name": "伊敏河镇",
+  "parentDistrictAdcode": "150724",
+  "center": [
+   119.78829,
+   48.59119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072452",
+  "name": "大雁镇",
+  "parentDistrictAdcode": "150724",
+  "center": [
+   120.57594,
+   49.24559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072453",
+  "name": "红花尔基镇",
+  "parentDistrictAdcode": "150724",
+  "center": [
+   119.9928,
+   48.27519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072454",
+  "name": "巴彦嵯岗苏木",
+  "parentDistrictAdcode": "150724",
+  "center": [
+   120.37545,
+   49.10579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072455",
+  "name": "巴彦塔拉乡",
+  "parentDistrictAdcode": "150724",
+  "center": [
+   119.73333,
+   49.01832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072456",
+  "name": "辉苏木",
+  "parentDistrictAdcode": "150724",
+  "center": [
+   119.17462,
+   48.3729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072457",
+  "name": "锡尼河东苏木",
+  "parentDistrictAdcode": "150724",
+  "center": [
+   120.28681,
+   48.85344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072458",
+  "name": "锡尼河西苏木",
+  "parentDistrictAdcode": "150724",
+  "center": [
+   119.78495,
+   48.94225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072459",
+  "name": "伊敏苏木",
+  "parentDistrictAdcode": "150724",
+  "center": [
+   119.7662,
+   48.4306
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "54252450",
+  "name": "日松乡",
+  "parentDistrictAdcode": "542524",
+  "center": [
+   79.82296,
+   33.19454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252451",
+  "name": "热帮乡",
+  "parentDistrictAdcode": "542524",
+  "center": [
+   80.37021,
+   33.08404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252452",
+  "name": "多玛乡 རྡོ་དམར",
+  "parentDistrictAdcode": "542524",
+  "center": [
+   80.37829,
+   33.70875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252453",
+  "name": "日土镇 རུ་ཐོག",
+  "parentDistrictAdcode": "542524",
+  "center": [
+   79.73254,
+   33.37762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252454",
+  "name": "东汝乡",
+  "parentDistrictAdcode": "542524",
+  "center": [
+   80.76282,
+   34.05694
+  ],
+  "radiusMeters": 3000
+ }
+]

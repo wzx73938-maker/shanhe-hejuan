@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "13030650",
+  "name": "大新寨镇",
+  "parentDistrictAdcode": "130306",
+  "center": [
+   119.28677,
+   40.06083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030651",
+  "name": "台营镇",
+  "parentDistrictAdcode": "130306",
+  "center": [
+   119.21982,
+   40.02991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030652",
+  "name": "茶棚乡",
+  "parentDistrictAdcode": "130306",
+  "center": [
+   119.12908,
+   39.91132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030653",
+  "name": "骊城街道",
+  "parentDistrictAdcode": "130306",
+  "center": [
+   119.24375,
+   39.88137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030654",
+  "name": "留守营镇",
+  "parentDistrictAdcode": "130306",
+  "center": [
+   119.30477,
+   39.78908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030655",
+  "name": "南戴河街道",
+  "parentDistrictAdcode": "130306",
+  "center": [
+   119.41505,
+   39.79582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030656",
+  "name": "榆关镇",
+  "parentDistrictAdcode": "130306",
+  "center": [
+   119.35609,
+   39.90657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030657",
+  "name": "坟坨镇",
+  "parentDistrictAdcode": "130306",
+  "center": [
+   119.20724,
+   39.84461
+  ],
+  "radiusMeters": 3000
+ }
+]

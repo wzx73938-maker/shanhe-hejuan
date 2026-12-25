@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "34122650",
+  "name": "南照镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.00194,
+   32.61195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122651",
+  "name": "五十铺乡",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   115.96093,
+   32.76898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122652",
+  "name": "六十铺镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.00794,
+   32.7417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122653",
+  "name": "西三十铺镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.11997,
+   32.70255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122654",
+  "name": "十八里铺镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.18276,
+   32.66537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122655",
+  "name": "半岗镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.20125,
+   32.49757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122656",
+  "name": "王岗镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.40276,
+   32.52182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122657",
+  "name": "杨湖镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.45951,
+   32.54021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122658",
+  "name": "润河镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.10425,
+   32.54053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122659",
+  "name": "红星乡",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.00307,
+   32.6803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122660",
+  "name": "陈桥镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.36422,
+   32.83816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122661",
+  "name": "迪沟镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.3723,
+   32.80844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122662",
+  "name": "谢桥镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.35941,
+   32.77355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122663",
+  "name": "黄桥镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.3056,
+   32.73782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122664",
+  "name": "江口镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.20403,
+   32.79182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122665",
+  "name": "新集镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.11022,
+   32.75728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122666",
+  "name": "鲁口镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.5606,
+   32.548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122667",
+  "name": "古城镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.28376,
+   32.78536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122668",
+  "name": "盛堂乡",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.17645,
+   32.59651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122669",
+  "name": "耿棚镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.1142,
+   32.64216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122670",
+  "name": "八里河镇",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.28562,
+   32.56817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122671",
+  "name": "垂岗乡",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.33283,
+   32.52374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122672",
+  "name": "刘集乡",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.38753,
+   32.56166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34122673",
+  "name": "黄坝乡",
+  "parentDistrictAdcode": "341226",
+  "center": [
+   116.51224,
+   32.59586
+  ],
+  "radiusMeters": 3000
+ }
+]

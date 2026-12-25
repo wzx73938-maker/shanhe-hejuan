@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "61062950",
+  "name": "交口河镇",
+  "parentDistrictAdcode": "610629",
+  "center": [
+   109.36134,
+   35.65495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062951",
+  "name": "菩提镇",
+  "parentDistrictAdcode": "610629",
+  "center": [
+   109.53755,
+   35.99796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062952",
+  "name": "土基镇",
+  "parentDistrictAdcode": "610629",
+  "center": [
+   109.60479,
+   35.59258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062953",
+  "name": "石头镇",
+  "parentDistrictAdcode": "610629",
+  "center": [
+   109.64233,
+   35.50971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062954",
+  "name": "老庙镇",
+  "parentDistrictAdcode": "610629",
+  "center": [
+   109.51017,
+   35.6886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062955",
+  "name": "永乡镇",
+  "parentDistrictAdcode": "610629",
+  "center": [
+   109.49654,
+   35.81444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062956",
+  "name": "槐柏镇",
+  "parentDistrictAdcode": "610629",
+  "center": [
+   109.59011,
+   35.70498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062957",
+  "name": "旧县镇",
+  "parentDistrictAdcode": "610629",
+  "center": [
+   109.56846,
+   35.85857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062958",
+  "name": "凤栖街道",
+  "parentDistrictAdcode": "610629",
+  "center": [
+   109.43988,
+   35.77231
+  ],
+  "radiusMeters": 3000
+ }
+]

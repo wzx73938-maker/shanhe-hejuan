@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "41122450",
+  "name": "杜关镇",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   111.01448,
+   34.24666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122451",
+  "name": "官道口镇",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   111.06018,
+   34.31104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122452",
+  "name": "范里镇",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   111.19773,
+   34.11125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122453",
+  "name": "五里川镇",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   111.05256,
+   33.76682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122454",
+  "name": "东明镇",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   111.0642,
+   34.06269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122455",
+  "name": "横涧乡",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   111.01639,
+   33.96263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122456",
+  "name": "沙河乡",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   110.95247,
+   34.0781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122457",
+  "name": "汤河乡",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   111.12182,
+   33.84008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122458",
+  "name": "文峪乡",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   111.13145,
+   34.04486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122459",
+  "name": "朱阳关镇",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   111.15476,
+   33.72498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122460",
+  "name": "瓦窑沟乡",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   111.05664,
+   33.66115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122461",
+  "name": "双龙湾镇",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   110.87351,
+   33.95781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122462",
+  "name": "双槐树乡",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   110.94943,
+   33.81744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122463",
+  "name": "城关镇",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   111.05278,
+   34.05212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122464",
+  "name": "官坡镇",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   110.73742,
+   33.88439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122465",
+  "name": "木桐乡",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   110.72742,
+   34.10973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122466",
+  "name": "潘河乡",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   110.83341,
+   34.08655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122467",
+  "name": "狮子坪乡",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   110.87534,
+   33.78981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122468",
+  "name": "徐家湾乡",
+  "parentDistrictAdcode": "411224",
+  "center": [
+   110.76646,
+   33.98981
+  ],
+  "radiusMeters": 3000
+ }
+]

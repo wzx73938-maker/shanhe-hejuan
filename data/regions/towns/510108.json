@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "51010850",
+  "name": "府青路街道",
+  "parentDistrictAdcode": "510108",
+  "center": [
+   104.10597,
+   30.68946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010851",
+  "name": "猛追湾街道",
+  "parentDistrictAdcode": "510108",
+  "center": [
+   104.09619,
+   30.6711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010852",
+  "name": "跳蹬河街道",
+  "parentDistrictAdcode": "510108",
+  "center": [
+   104.12395,
+   30.67095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010853",
+  "name": "二仙桥街道",
+  "parentDistrictAdcode": "510108",
+  "center": [
+   104.13718,
+   30.68984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010854",
+  "name": "双桥子街道",
+  "parentDistrictAdcode": "510108",
+  "center": [
+   104.10855,
+   30.65512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010855",
+  "name": "万年场街道",
+  "parentDistrictAdcode": "510108",
+  "center": [
+   104.12711,
+   30.65001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010856",
+  "name": "保和街道",
+  "parentDistrictAdcode": "510108",
+  "center": [
+   104.14904,
+   30.63401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010857",
+  "name": "双水碾街道",
+  "parentDistrictAdcode": "510108",
+  "center": [
+   104.07788,
+   30.70373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010858",
+  "name": "青龙街道",
+  "parentDistrictAdcode": "510108",
+  "center": [
+   104.11254,
+   30.70347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010859",
+  "name": "白莲池街道",
+  "parentDistrictAdcode": "510108",
+  "center": [
+   104.13484,
+   30.72287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010860",
+  "name": "龙潭街道",
+  "parentDistrictAdcode": "510108",
+  "center": [
+   104.1784,
+   30.69324
+  ],
+  "radiusMeters": 3000
+ }
+]

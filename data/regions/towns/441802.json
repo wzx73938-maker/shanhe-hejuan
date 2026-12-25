@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "44180250",
+  "name": "飞来峡镇",
+  "parentDistrictAdcode": "441802",
+  "center": [
+   113.2724,
+   23.81316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44180251",
+  "name": "龙塘镇",
+  "parentDistrictAdcode": "441802",
+  "center": [
+   113.07772,
+   23.60292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44180252",
+  "name": "源潭镇",
+  "parentDistrictAdcode": "441802",
+  "center": [
+   113.19903,
+   23.66388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44180253",
+  "name": "洲心街道",
+  "parentDistrictAdcode": "441802",
+  "center": [
+   113.08374,
+   23.6779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44180254",
+  "name": "东城街道",
+  "parentDistrictAdcode": "441802",
+  "center": [
+   113.05155,
+   23.72356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44180255",
+  "name": "凤城街道",
+  "parentDistrictAdcode": "441802",
+  "center": [
+   113.02904,
+   23.70772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44180256",
+  "name": "横荷街道",
+  "parentDistrictAdcode": "441802",
+  "center": [
+   113.0496,
+   23.65731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44180257",
+  "name": "石角镇",
+  "parentDistrictAdcode": "441802",
+  "center": [
+   112.96937,
+   23.55401
+  ],
+  "radiusMeters": 3000
+ }
+]

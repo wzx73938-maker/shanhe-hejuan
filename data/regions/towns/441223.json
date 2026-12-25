@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "44122350",
+  "name": "古水镇",
+  "parentDistrictAdcode": "441223",
+  "center": [
+   112.30505,
+   23.6704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122351",
+  "name": "北市镇",
+  "parentDistrictAdcode": "441223",
+  "center": [
+   112.58012,
+   23.83748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122352",
+  "name": "赤坑镇",
+  "parentDistrictAdcode": "441223",
+  "center": [
+   112.48271,
+   23.8674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122353",
+  "name": "坑口镇",
+  "parentDistrictAdcode": "441223",
+  "center": [
+   112.41399,
+   23.78899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122354",
+  "name": "潭布镇",
+  "parentDistrictAdcode": "441223",
+  "center": [
+   112.57334,
+   23.62225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122355",
+  "name": "木格镇",
+  "parentDistrictAdcode": "441223",
+  "center": [
+   112.17414,
+   23.5203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122356",
+  "name": "洲仔镇",
+  "parentDistrictAdcode": "441223",
+  "center": [
+   112.29742,
+   23.61605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122357",
+  "name": "五和镇",
+  "parentDistrictAdcode": "441223",
+  "center": [
+   112.35533,
+   23.46208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122358",
+  "name": "宾亨镇",
+  "parentDistrictAdcode": "441223",
+  "center": [
+   112.4312,
+   23.4735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122359",
+  "name": "横山镇",
+  "parentDistrictAdcode": "441223",
+  "center": [
+   112.37613,
+   23.5347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122360",
+  "name": "南街街道",
+  "parentDistrictAdcode": "441223",
+  "center": [
+   112.44014,
+   23.63169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122361",
+  "name": "排沙镇",
+  "parentDistrictAdcode": "441223",
+  "center": [
+   112.53063,
+   23.54249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122362",
+  "name": "江屯镇",
+  "parentDistrictAdcode": "441223",
+  "center": [
+   112.63106,
+   23.72392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122363",
+  "name": "石咀镇",
+  "parentDistrictAdcode": "441223",
+  "center": [
+   112.16947,
+   23.61793
+  ],
+  "radiusMeters": 3000
+ }
+]

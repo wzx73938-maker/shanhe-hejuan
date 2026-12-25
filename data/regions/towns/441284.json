@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "44128450",
+  "name": "城中街道",
+  "parentDistrictAdcode": "441284",
+  "center": [
+   112.68369,
+   23.36106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44128451",
+  "name": "迳口镇",
+  "parentDistrictAdcode": "441284",
+  "center": [
+   112.82773,
+   23.50215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44128452",
+  "name": "威整镇",
+  "parentDistrictAdcode": "441284",
+  "center": [
+   112.73615,
+   23.64571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44128453",
+  "name": "黄田镇",
+  "parentDistrictAdcode": "441284",
+  "center": [
+   112.53894,
+   23.41771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44128454",
+  "name": "江谷镇",
+  "parentDistrictAdcode": "441284",
+  "center": [
+   112.66129,
+   23.50315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44128455",
+  "name": "下茆镇",
+  "parentDistrictAdcode": "441284",
+  "center": [
+   112.66325,
+   23.42923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44128456",
+  "name": "地豆镇",
+  "parentDistrictAdcode": "441284",
+  "center": [
+   112.71654,
+   23.5651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44128457",
+  "name": "龙甫镇",
+  "parentDistrictAdcode": "441284",
+  "center": [
+   112.71853,
+   23.37219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44128458",
+  "name": "石狗镇",
+  "parentDistrictAdcode": "441284",
+  "center": [
+   112.58647,
+   23.37201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44128459",
+  "name": "贞山街道",
+  "parentDistrictAdcode": "441284",
+  "center": [
+   112.67403,
+   23.33787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44128460",
+  "name": "东城街道",
+  "parentDistrictAdcode": "441284",
+  "center": [
+   112.72107,
+   23.32932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44128461",
+  "name": "大沙镇",
+  "parentDistrictAdcode": "441284",
+  "center": [
+   112.76815,
+   23.24633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44128462",
+  "name": "邓村镇",
+  "parentDistrictAdcode": "441284",
+  "center": [
+   112.59078,
+   23.33088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44128463",
+  "name": "大旺街道",
+  "parentDistrictAdcode": "441284",
+  "center": [
+   112.81236,
+   23.30594
+  ],
+  "radiusMeters": 3000
+ }
+]

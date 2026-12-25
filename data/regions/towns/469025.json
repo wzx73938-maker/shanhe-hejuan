@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "46902550",
+  "name": "阜龙乡",
+  "parentDistrictAdcode": "469025",
+  "center": [
+   109.46061,
+   19.3229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902551",
+  "name": "打安镇",
+  "parentDistrictAdcode": "469025",
+  "center": [
+   109.37284,
+   19.28378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902552",
+  "name": "七坊镇",
+  "parentDistrictAdcode": "469025",
+  "center": [
+   109.23981,
+   19.2982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902553",
+  "name": "金波乡",
+  "parentDistrictAdcode": "469025",
+  "center": [
+   109.1762,
+   19.23647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902554",
+  "name": "邦溪镇",
+  "parentDistrictAdcode": "469025",
+  "center": [
+   109.10204,
+   19.36907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902555",
+  "name": "南开乡",
+  "parentDistrictAdcode": "469025",
+  "center": [
+   109.41431,
+   19.07788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902556",
+  "name": "元门乡",
+  "parentDistrictAdcode": "469025",
+  "center": [
+   109.48746,
+   19.15797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902557",
+  "name": "牙叉镇",
+  "parentDistrictAdcode": "469025",
+  "center": [
+   109.44518,
+   19.21285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902558",
+  "name": "青松乡",
+  "parentDistrictAdcode": "469025",
+  "center": [
+   109.2726,
+   19.15594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902559",
+  "name": "细水乡",
+  "parentDistrictAdcode": "469025",
+  "center": [
+   109.56448,
+   19.20971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902560",
+  "name": "荣邦乡",
+  "parentDistrictAdcode": "469025",
+  "center": [
+   109.17437,
+   19.41487
+  ],
+  "radiusMeters": 3000
+ }
+]

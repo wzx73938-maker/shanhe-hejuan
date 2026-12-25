@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "41060250",
+  "name": "鹤壁集镇",
+  "parentDistrictAdcode": "410602",
+  "center": [
+   114.15944,
+   35.97306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41060251",
+  "name": "姬家山乡",
+  "parentDistrictAdcode": "410602",
+  "center": [
+   114.13786,
+   35.97222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41060252",
+  "name": "鹤山街街道",
+  "parentDistrictAdcode": "410602",
+  "center": [
+   114.15198,
+   35.97834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41060253",
+  "name": "九矿广场街道",
+  "parentDistrictAdcode": "410602",
+  "center": [
+   114.14413,
+   36.02445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41060254",
+  "name": "新华街街道",
+  "parentDistrictAdcode": "410602",
+  "center": [
+   114.17117,
+   35.96824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41060255",
+  "name": "中山北路街道",
+  "parentDistrictAdcode": "410602",
+  "center": [
+   114.16534,
+   35.95129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41060256",
+  "name": "中山路街道",
+  "parentDistrictAdcode": "410602",
+  "center": [
+   114.1692,
+   35.93246
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "62072350",
+  "name": "新华镇",
+  "parentDistrictAdcode": "620723",
+  "center": [
+   100.01966,
+   39.19468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072351",
+  "name": "蓼泉镇",
+  "parentDistrictAdcode": "620723",
+  "center": [
+   100.06511,
+   39.31839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072352",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "620723",
+  "center": [
+   100.28531,
+   39.27732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072353",
+  "name": "平川镇",
+  "parentDistrictAdcode": "620723",
+  "center": [
+   100.09884,
+   39.33644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072354",
+  "name": "鸭暖镇",
+  "parentDistrictAdcode": "620723",
+  "center": [
+   100.23568,
+   39.27356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072355",
+  "name": "倪家营镇",
+  "parentDistrictAdcode": "620723",
+  "center": [
+   100.12715,
+   39.03146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072356",
+  "name": "沙河镇",
+  "parentDistrictAdcode": "620723",
+  "center": [
+   100.15484,
+   39.15483
+  ],
+  "radiusMeters": 3000
+ }
+]

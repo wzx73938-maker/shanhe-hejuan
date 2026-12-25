@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "41072550",
+  "name": "韩董庄镇",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   113.74254,
+   34.96886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072551",
+  "name": "桥北乡",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   113.68644,
+   34.96592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072552",
+  "name": "师寨镇",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   113.8396,
+   35.07302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072553",
+  "name": "祝楼乡",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   113.68391,
+   35.03772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072554",
+  "name": "平原示范区",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   113.75072,
+   35.01729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072555",
+  "name": "原武镇",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   113.78545,
+   34.99838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072556",
+  "name": "葛埠口乡",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   113.91862,
+   35.04005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072557",
+  "name": "蒋庄乡",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   113.82944,
+   34.93794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072558",
+  "name": "官厂镇",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   113.8892,
+   34.94489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072559",
+  "name": "大宾镇",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   114.03925,
+   35.01171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072560",
+  "name": "靳堂乡",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   113.99736,
+   35.04438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072561",
+  "name": "阳阿镇",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   114.04841,
+   35.09038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072562",
+  "name": "福宁集镇",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   113.94432,
+   35.14108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072563",
+  "name": "路寨镇",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   114.12421,
+   35.10047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072564",
+  "name": "陡门乡",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   114.15159,
+   34.96244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072565",
+  "name": "太平镇",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   114.10408,
+   35.03184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072566",
+  "name": "齐街镇",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   114.21625,
+   35.05242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072567",
+  "name": "原兴街道",
+  "parentDistrictAdcode": "410725",
+  "center": [
+   113.96517,
+   35.06051
+  ],
+  "radiusMeters": 3000
+ }
+]

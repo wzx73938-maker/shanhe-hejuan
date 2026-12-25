@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "42030450",
+  "name": "安阳镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   111.01634,
+   32.84379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030451",
+  "name": "茶店镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   110.841,
+   32.74039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030452",
+  "name": "青山镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   110.91893,
+   32.72882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030453",
+  "name": "杨溪铺镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   110.90581,
+   32.82417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030454",
+  "name": "谭家湾镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   110.83663,
+   32.85945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030455",
+  "name": "刘洞镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   111.12299,
+   33.15415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030456",
+  "name": "鲍峡镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   110.33714,
+   32.7096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030457",
+  "name": "胡家营镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   110.26574,
+   32.75399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030458",
+  "name": "谭山镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   111.13107,
+   33.02553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030459",
+  "name": "梅铺镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   111.19544,
+   33.01182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030460",
+  "name": "南化塘镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   110.91715,
+   33.11382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030461",
+  "name": "叶大乡",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   110.45844,
+   32.54003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030462",
+  "name": "柳陂镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   110.76131,
+   32.80485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030463",
+  "name": "青曲镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   110.63261,
+   32.87254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030464",
+  "name": "五峰乡",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   110.37462,
+   32.82548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030465",
+  "name": "白浪镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   111.00104,
+   33.23348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030466",
+  "name": "大柳乡",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   110.74437,
+   33.01287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030467",
+  "name": "白桑关镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   110.99714,
+   32.9596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030468",
+  "name": "城关镇",
+  "parentDistrictAdcode": "420304",
+  "center": [
+   110.81,
+   32.83855
+  ],
+  "radiusMeters": 3000
+ }
+]

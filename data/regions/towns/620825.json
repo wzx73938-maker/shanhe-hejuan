@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "62082550",
+  "name": "阳川镇",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   105.81806,
+   35.15639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082551",
+  "name": "南湖镇",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   105.96596,
+   35.33719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082552",
+  "name": "岳堡镇",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   106.03664,
+   35.41269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082553",
+  "name": "杨河乡",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   106.04602,
+   35.34379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082554",
+  "name": "韩店镇",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   106.22072,
+   35.21478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082555",
+  "name": "良邑镇",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   106.0976,
+   35.26941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082556",
+  "name": "柳梁镇",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   105.99057,
+   35.269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082557",
+  "name": "南坪镇",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   106.0916,
+   35.20337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082558",
+  "name": "盘安镇",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   106.12575,
+   35.15661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082559",
+  "name": "通化镇",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   106.12718,
+   35.34381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082560",
+  "name": "万泉镇",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   105.86035,
+   35.0863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082561",
+  "name": "卧龙镇",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   105.89551,
+   35.23099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082562",
+  "name": "永宁镇",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   106.16913,
+   35.30266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082563",
+  "name": "赵墩乡",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   105.94496,
+   35.3637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082564",
+  "name": "郑河乡",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   106.26191,
+   35.26299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082565",
+  "name": "朱店镇",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   105.95539,
+   35.11778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082566",
+  "name": "大庄镇",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   105.8641,
+   35.1489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082567",
+  "name": "水洛镇",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   106.04028,
+   35.20815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082568",
+  "name": "水洛街道",
+  "parentDistrictAdcode": "620825",
+  "center": [
+   106.03908,
+   35.20015
+  ],
+  "radiusMeters": 3000
+ }
+]

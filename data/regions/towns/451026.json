@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "45102650",
+  "name": "百合乡",
+  "parentDistrictAdcode": "451026",
+  "center": [
+   105.86114,
+   23.09554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102651",
+  "name": "百南乡",
+  "parentDistrictAdcode": "451026",
+  "center": [
+   105.81425,
+   23.05492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102652",
+  "name": "百省乡",
+  "parentDistrictAdcode": "451026",
+  "center": [
+   105.66394,
+   23.14484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102653",
+  "name": "城厢镇",
+  "parentDistrictAdcode": "451026",
+  "center": [
+   105.8405,
+   23.40534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102654",
+  "name": "德隆乡",
+  "parentDistrictAdcode": "451026",
+  "center": [
+   105.84375,
+   23.27975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102655",
+  "name": "龙合镇",
+  "parentDistrictAdcode": "451026",
+  "center": [
+   106.00333,
+   23.37436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102656",
+  "name": "坡荷乡",
+  "parentDistrictAdcode": "451026",
+  "center": [
+   105.91317,
+   23.33326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102657",
+  "name": "百都乡",
+  "parentDistrictAdcode": "451026",
+  "center": [
+   105.61873,
+   23.30563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102658",
+  "name": "平孟镇",
+  "parentDistrictAdcode": "451026",
+  "center": [
+   105.99613,
+   22.94406
+  ],
+  "radiusMeters": 3000
+ }
+]

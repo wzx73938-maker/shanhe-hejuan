@@ -1,0 +1,362 @@
+[
+ {
+  "adcode": "34130250",
+  "name": "时村镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.3353,
+   33.77922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130251",
+  "name": "桃园镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.01224,
+   33.52985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130252",
+  "name": "夹沟镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.06444,
+   33.89553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130253",
+  "name": "大营镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   116.97537,
+   33.3358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130254",
+  "name": "永镇镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.04264,
+   33.35621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130255",
+  "name": "大店镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.25349,
+   33.58918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130256",
+  "name": "朱仙庄镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.11585,
+   33.60531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130257",
+  "name": "符离镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   116.97752,
+   33.75255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130258",
+  "name": "西二铺镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   116.88464,
+   33.66444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130259",
+  "name": "曹村镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.12309,
+   34.00224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130260",
+  "name": "顺河镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.06648,
+   33.75507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130261",
+  "name": "三里湾街道",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   116.98819,
+   33.61951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130262",
+  "name": "埇桥街道",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   116.98548,
+   33.64329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130263",
+  "name": "北关街道",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   116.98158,
+   33.64797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130264",
+  "name": "西关街道",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   116.95459,
+   33.64142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130265",
+  "name": "南关街道",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   116.98046,
+   33.62795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130266",
+  "name": "东关街道",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   116.99072,
+   33.63526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130267",
+  "name": "道东街道",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.00244,
+   33.63674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130268",
+  "name": "沱河街道",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.01528,
+   33.62961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130269",
+  "name": "城东街道",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.03121,
+   33.6288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130270",
+  "name": "三八街道",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   116.94828,
+   33.64405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130271",
+  "name": "汴河街道",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   116.97984,
+   33.68803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130272",
+  "name": "栏杆镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.2694,
+   33.9285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130273",
+  "name": "灰古镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.14353,
+   33.73856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130274",
+  "name": "永安镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.17955,
+   33.78995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130275",
+  "name": "杨庄镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.23162,
+   34.01874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130276",
+  "name": "褚兰镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.33615,
+   34.02732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130277",
+  "name": "蒿沟镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.21011,
+   33.6848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130278",
+  "name": "苗庵镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.30031,
+   33.67842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130279",
+  "name": "芦岭镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.1812,
+   33.52092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130280",
+  "name": "大泽乡镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.09651,
+   33.51424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130281",
+  "name": "解集镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.32697,
+   33.90852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130282",
+  "name": "桃沟镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.25533,
+   33.7473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130283",
+  "name": "支河镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.17963,
+   33.88426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130284",
+  "name": "宿州马鞍山现代产业园区",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.23684,
+   33.67703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34130285",
+  "name": "蕲县镇",
+  "parentDistrictAdcode": "341302",
+  "center": [
+   117.02741,
+   33.44224
+  ],
+  "radiusMeters": 3000
+ }
+]

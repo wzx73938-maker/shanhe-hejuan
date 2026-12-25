@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "21021450",
+  "name": "四平街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   122.17998,
+   39.78487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021451",
+  "name": "沙包街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   122.20807,
+   39.67878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021452",
+  "name": "安波街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   122.31421,
+   39.83781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021453",
+  "name": "城子坦街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   122.49311,
+   39.51325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021454",
+  "name": "皮口街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   122.34147,
+   39.40249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021455",
+  "name": "杨树房街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   122.24773,
+   39.40204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021456",
+  "name": "大刘家街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   122.17669,
+   39.35334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021457",
+  "name": "唐家房街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   122.169,
+   39.39353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021458",
+  "name": "大谭街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   122.15124,
+   39.49732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021459",
+  "name": "同益街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   122.24152,
+   39.84592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021460",
+  "name": "乐甲街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   122.26555,
+   39.74312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021461",
+  "name": "双塔街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   122.4741,
+   39.76523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021462",
+  "name": "星台街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   122.39123,
+   39.60418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021463",
+  "name": "莲山街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   122.25157,
+   39.60108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021464",
+  "name": "墨盘乡",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   122.52514,
+   39.65807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021465",
+  "name": "南山街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   121.94299,
+   39.39748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021466",
+  "name": "丰荣街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   121.97412,
+   39.40745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021467",
+  "name": "太平街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   121.99855,
+   39.35326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021468",
+  "name": "铁西街道",
+  "parentDistrictAdcode": "210214",
+  "center": [
+   121.9611,
+   39.47481
+  ],
+  "radiusMeters": 3000
+ }
+]

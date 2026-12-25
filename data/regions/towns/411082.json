@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41108250",
+  "name": "古桥镇",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   114.02139,
+   34.23026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41108251",
+  "name": "金桥路街道",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   113.78661,
+   34.21594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41108252",
+  "name": "增福镇",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   113.76208,
+   34.27094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41108253",
+  "name": "南席镇",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   114.09907,
+   34.2161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41108254",
+  "name": "老城镇",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   113.84904,
+   34.2304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41108255",
+  "name": "建设路街道",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   113.77129,
+   34.2109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41108256",
+  "name": "和尚桥镇",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   113.77073,
+   34.22087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41108257",
+  "name": "石象镇",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   113.94131,
+   34.19281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41108258",
+  "name": "董村镇",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   113.93314,
+   34.22678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41108259",
+  "name": "后河镇",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   113.66938,
+   34.24389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41108260",
+  "name": "石固镇",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   113.67665,
+   34.16319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41108261",
+  "name": "长社路街道",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   113.75841,
+   34.22218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41108262",
+  "name": "佛耳湖镇",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   113.7697,
+   34.29204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41108263",
+  "name": "大周镇",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   113.87243,
+   34.27814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41108264",
+  "name": "长兴路街道",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   113.78294,
+   34.24651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41108265",
+  "name": "坡胡镇",
+  "parentDistrictAdcode": "411082",
+  "center": [
+   113.65992,
+   34.21475
+  ],
+  "radiusMeters": 3000
+ }
+]

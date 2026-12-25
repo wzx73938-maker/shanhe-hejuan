@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "51182650",
+  "name": "龙门镇",
+  "parentDistrictAdcode": "511826",
+  "center": [
+   103.01568,
+   30.25164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182651",
+  "name": "清仁",
+  "parentDistrictAdcode": "511826",
+  "center": [
+   102.93984,
+   30.2083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182652",
+  "name": "宝盛乡",
+  "parentDistrictAdcode": "511826",
+  "center": [
+   103.03639,
+   30.30971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182653",
+  "name": "大川镇",
+  "parentDistrictAdcode": "511826",
+  "center": [
+   103.10263,
+   30.4875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182654",
+  "name": "飞仙关镇",
+  "parentDistrictAdcode": "511826",
+  "center": [
+   102.89562,
+   30.02444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182655",
+  "name": "芦阳街道",
+  "parentDistrictAdcode": "511826",
+  "center": [
+   102.92592,
+   30.15642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182656",
+  "name": "双石镇",
+  "parentDistrictAdcode": "511826",
+  "center": [
+   102.92381,
+   30.25193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182657",
+  "name": "思延镇",
+  "parentDistrictAdcode": "511826",
+  "center": [
+   102.90803,
+   30.13008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182658",
+  "name": "太平镇",
+  "parentDistrictAdcode": "511826",
+  "center": [
+   102.99547,
+   30.33676
+  ],
+  "radiusMeters": 3000
+ }
+]

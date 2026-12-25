@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "54022150",
+  "name": "仁堆乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.10583,
+   30.07645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022151",
+  "name": "普当乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.11382,
+   29.90622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022152",
+  "name": "甲措乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.18951,
+   29.84394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022153",
+  "name": "南木林镇",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.10045,
+   29.68479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022154",
+  "name": "拉布普乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.38989,
+   29.9088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022155",
+  "name": "热当乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.36541,
+   29.7164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022156",
+  "name": "索金乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.57984,
+   29.63587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022157",
+  "name": "达那乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.2367,
+   29.70233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022158",
+  "name": "卡孜乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.07815,
+   29.57796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022159",
+  "name": "土布加乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.47008,
+   29.3922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022160",
+  "name": "多角乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.06293,
+   29.53135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022161",
+  "name": "秋木乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.01567,
+   29.62629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022162",
+  "name": "艾玛乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.1808,
+   29.39171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022163",
+  "name": "芒热乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.67916,
+   29.68919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022164",
+  "name": "茶尔乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.31651,
+   29.38593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022165",
+  "name": "达孜乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.6277,
+   29.59315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022166",
+  "name": "奴玛乡",
+  "parentDistrictAdcode": "540221",
+  "center": [
+   89.63596,
+   29.45665
+  ],
+  "radiusMeters": 3000
+ }
+]

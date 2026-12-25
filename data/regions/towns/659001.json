@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "65900150",
+  "name": "北泉镇",
+  "parentDistrictAdcode": "659001",
+  "center": [
+   86.01663,
+   44.33309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900151",
+  "name": "东城街道",
+  "parentDistrictAdcode": "659001",
+  "center": [
+   86.09578,
+   44.30043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900152",
+  "name": "红山街道",
+  "parentDistrictAdcode": "659001",
+  "center": [
+   86.05238,
+   44.28957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900153",
+  "name": "老街街道",
+  "parentDistrictAdcode": "659001",
+  "center": [
+   86.02831,
+   44.30837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900154",
+  "name": "石河子镇",
+  "parentDistrictAdcode": "659001",
+  "center": [
+   86.03557,
+   44.28636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900155",
+  "name": "向阳街道",
+  "parentDistrictAdcode": "659001",
+  "center": [
+   86.05381,
+   44.30729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900156",
+  "name": "新城街道",
+  "parentDistrictAdcode": "659001",
+  "center": [
+   86.0179,
+   44.2949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900157",
+  "name": "兵团一五二团",
+  "parentDistrictAdcode": "659001",
+  "center": [
+   86.04852,
+   44.29186
+  ],
+  "radiusMeters": 3000
+ }
+]

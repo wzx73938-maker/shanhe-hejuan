@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "65052250",
+  "name": "淖毛湖镇 نوم",
+  "parentDistrictAdcode": "650522",
+  "center": [
+   94.98649,
+   43.75338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052251",
+  "name": "下马崖乡 باي",
+  "parentDistrictAdcode": "650522",
+  "center": [
+   95.26584,
+   43.22447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052252",
+  "name": "盐池镇 تۇزكۆل",
+  "parentDistrictAdcode": "650522",
+  "center": [
+   94.29608,
+   43.33145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052253",
+  "name": "前山哈萨克族乡 نېرىنكىر / نارىنكىر",
+  "parentDistrictAdcode": "650522",
+  "center": [
+   93.923,
+   43.43618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052254",
+  "name": "苇子峡乡 ئاداق",
+  "parentDistrictAdcode": "650522",
+  "center": [
+   94.84895,
+   43.45895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052255",
+  "name": "兵团淖毛湖农场",
+  "parentDistrictAdcode": "650522",
+  "center": [
+   94.97373,
+   43.7612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052256",
+  "name": "伊吾镇 ئاراتۈرۈك بازىرى",
+  "parentDistrictAdcode": "650522",
+  "center": [
+   94.68016,
+   43.24556
+  ],
+  "radiusMeters": 3000
+ }
+]

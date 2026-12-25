@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51031150",
+  "name": "沿滩镇",
+  "parentDistrictAdcode": "510311",
+  "center": [
+   104.87537,
+   29.27547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51031151",
+  "name": "黄市镇",
+  "parentDistrictAdcode": "510311",
+  "center": [
+   104.83966,
+   29.22583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51031152",
+  "name": "仙市镇",
+  "parentDistrictAdcode": "510311",
+  "center": [
+   104.88124,
+   29.33328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51031153",
+  "name": "王井镇",
+  "parentDistrictAdcode": "510311",
+  "center": [
+   104.90644,
+   29.20158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51031154",
+  "name": "卫坪街道",
+  "parentDistrictAdcode": "510311",
+  "center": [
+   104.83373,
+   29.31063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51031155",
+  "name": "瓦市镇",
+  "parentDistrictAdcode": "510311",
+  "center": [
+   104.95797,
+   29.30114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51031156",
+  "name": "联络镇",
+  "parentDistrictAdcode": "510311",
+  "center": [
+   104.78594,
+   29.18301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51031157",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "510311",
+  "center": [
+   104.79087,
+   29.27178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51031158",
+  "name": "富全镇",
+  "parentDistrictAdcode": "510311",
+  "center": [
+   104.72442,
+   29.1791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51031159",
+  "name": "会仙桥社区",
+  "parentDistrictAdcode": "510311",
+  "center": [
+   104.93751,
+   29.15574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51031160",
+  "name": "盐业社区",
+  "parentDistrictAdcode": "510311",
+  "center": [
+   104.92289,
+   29.13258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51031161",
+  "name": "永安镇",
+  "parentDistrictAdcode": "510311",
+  "center": [
+   104.76208,
+   29.23546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51031162",
+  "name": "九洪乡",
+  "parentDistrictAdcode": "510311",
+  "center": [
+   104.85239,
+   29.17296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51031163",
+  "name": "邓关街道",
+  "parentDistrictAdcode": "510311",
+  "center": [
+   104.94007,
+   29.15662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51031164",
+  "name": "板仓街道",
+  "parentDistrictAdcode": "510311",
+  "center": [
+   104.80561,
+   29.32096
+  ],
+  "radiusMeters": 3000
+ }
+]

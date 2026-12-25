@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "33082401",
+  "name": "齐溪镇",
+  "parentDistrictAdcode": "330824",
+  "center": [
+   118.3023,
+   29.2683
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "33082402",
+  "name": "华埠镇",
+  "parentDistrictAdcode": "330824",
+  "center": [
+   118.3544,
+   29.057
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "33082450",
+  "name": "桐村镇",
+  "parentDistrictAdcode": "330824",
+  "center": [
+   118.25485,
+   29.00556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082451",
+  "name": "村头镇",
+  "parentDistrictAdcode": "330824",
+  "center": [
+   118.47185,
+   29.26427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082452",
+  "name": "马金镇",
+  "parentDistrictAdcode": "330824",
+  "center": [
+   118.41682,
+   29.2994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082453",
+  "name": "苏庄镇",
+  "parentDistrictAdcode": "330824",
+  "center": [
+   118.1239,
+   29.17405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082454",
+  "name": "池淮镇",
+  "parentDistrictAdcode": "330824",
+  "center": [
+   118.30626,
+   29.08002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082455",
+  "name": "杨林镇",
+  "parentDistrictAdcode": "330824",
+  "center": [
+   118.14736,
+   29.0546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082456",
+  "name": "音坑镇",
+  "parentDistrictAdcode": "330824",
+  "center": [
+   118.40408,
+   29.19729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082457",
+  "name": "何田乡",
+  "parentDistrictAdcode": "330824",
+  "center": [
+   118.31612,
+   29.32906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082458",
+  "name": "长虹乡",
+  "parentDistrictAdcode": "330824",
+  "center": [
+   118.23026,
+   29.23394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082459",
+  "name": "林山乡",
+  "parentDistrictAdcode": "330824",
+  "center": [
+   118.5102,
+   29.14082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082460",
+  "name": "星口",
+  "parentDistrictAdcode": "330824",
+  "center": [
+   118.30644,
+   29.07866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082461",
+  "name": "芹阳街道",
+  "parentDistrictAdcode": "330824",
+  "center": [
+   118.41649,
+   29.14058
+  ],
+  "radiusMeters": 3000
+ }
+]

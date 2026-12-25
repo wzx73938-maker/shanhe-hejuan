@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "51150250",
+  "name": "白花镇",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.61312,
+   29.09427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150251",
+  "name": "双谊镇",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.56399,
+   28.90601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150252",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.56187,
+   29.0227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150253",
+  "name": "宗场镇",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.56744,
+   28.85215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150254",
+  "name": "象鼻街道",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.67438,
+   28.85612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150255",
+  "name": "石鼓社区",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.83903,
+   28.849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150256",
+  "name": "金坪镇",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.75236,
+   28.90729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150257",
+  "name": "李端镇",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.86019,
+   28.59819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150258",
+  "name": "牟坪镇",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.87872,
+   28.65045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150259",
+  "name": "菜坝镇",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.5596,
+   28.79061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150260",
+  "name": "思坡镇",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.54006,
+   28.81656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150261",
+  "name": "邱场",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.7137,
+   28.98388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150262",
+  "name": "宋家镇",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.86241,
+   28.74681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150263",
+  "name": "合江门街道",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.61827,
+   28.76626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150264",
+  "name": "大观楼街道",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.62605,
+   28.76486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150265",
+  "name": "沙坪街道",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.68784,
+   28.7883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150266",
+  "name": "双城街道",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.81905,
+   28.89769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150267",
+  "name": "金秋湖镇",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.7146,
+   28.98459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150268",
+  "name": "白沙湾街道",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.65921,
+   28.76929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150269",
+  "name": "西郊街道",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.60373,
+   28.75364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150270",
+  "name": "安阜街道",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.60882,
+   28.78596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150271",
+  "name": "李庄镇",
+  "parentDistrictAdcode": "511502",
+  "center": [
+   104.80247,
+   28.80523
+  ],
+  "radiusMeters": 3000
+ }
+]

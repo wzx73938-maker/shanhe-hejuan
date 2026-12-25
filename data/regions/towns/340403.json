@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "34040350",
+  "name": "三和镇",
+  "parentDistrictAdcode": "340403",
+  "center": [
+   116.9867,
+   32.58455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040351",
+  "name": "史院乡",
+  "parentDistrictAdcode": "340403",
+  "center": [
+   117.02632,
+   32.45653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040352",
+  "name": "曹庵镇",
+  "parentDistrictAdcode": "340403",
+  "center": [
+   117.05372,
+   32.4768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040353",
+  "name": "山南新区",
+  "parentDistrictAdcode": "340403",
+  "center": [
+   117.01078,
+   32.58229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040354",
+  "name": "洞山",
+  "parentDistrictAdcode": "340403",
+  "center": [
+   117.01033,
+   32.62341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040355",
+  "name": "泉山",
+  "parentDistrictAdcode": "340403",
+  "center": [
+   116.97531,
+   32.62667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040356",
+  "name": "淮滨",
+  "parentDistrictAdcode": "340403",
+  "center": [
+   117.02374,
+   32.6626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040357",
+  "name": "新淮",
+  "parentDistrictAdcode": "340403",
+  "center": [
+   117.0271,
+   32.65791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040358",
+  "name": "公园",
+  "parentDistrictAdcode": "340403",
+  "center": [
+   117.01766,
+   32.64841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040359",
+  "name": "田东",
+  "parentDistrictAdcode": "340403",
+  "center": [
+   117.04772,
+   32.66624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040360",
+  "name": "国庆",
+  "parentDistrictAdcode": "340403",
+  "center": [
+   117.02742,
+   32.65236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040361",
+  "name": "龙泉",
+  "parentDistrictAdcode": "340403",
+  "center": [
+   116.99429,
+   32.62168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040362",
+  "name": "朝阳",
+  "parentDistrictAdcode": "340403",
+  "center": [
+   117.02136,
+   32.63889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040363",
+  "name": "舜耕镇",
+  "parentDistrictAdcode": "340403",
+  "center": [
+   117.01061,
+   32.64774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040364",
+  "name": "安成镇",
+  "parentDistrictAdcode": "340403",
+  "center": [
+   116.97621,
+   32.63707
+  ],
+  "radiusMeters": 3000
+ }
+]

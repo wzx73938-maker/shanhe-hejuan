@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "41160250",
+  "name": "搬口乡",
+  "parentDistrictAdcode": "411602",
+  "center": [
+   114.73253,
+   33.65874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160251",
+  "name": "李埠口",
+  "parentDistrictAdcode": "411602",
+  "center": [
+   114.73752,
+   33.58107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160252",
+  "name": "许湾",
+  "parentDistrictAdcode": "411602",
+  "center": [
+   114.80948,
+   33.63735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160253",
+  "name": "搬口街道",
+  "parentDistrictAdcode": "411602",
+  "center": [
+   114.73252,
+   33.65849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160254",
+  "name": "城北街道",
+  "parentDistrictAdcode": "411602",
+  "center": [
+   114.66189,
+   33.67526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160255",
+  "name": "城南街道",
+  "parentDistrictAdcode": "411602",
+  "center": [
+   114.6084,
+   33.60455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160256",
+  "name": "陈州街道",
+  "parentDistrictAdcode": "411602",
+  "center": [
+   114.6504,
+   33.61573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160257",
+  "name": "荷花街道",
+  "parentDistrictAdcode": "411602",
+  "center": [
+   114.62516,
+   33.61728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160258",
+  "name": "淮河路街道",
+  "parentDistrictAdcode": "411602",
+  "center": [
+   114.70306,
+   33.58048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160259",
+  "name": "金海路街道",
+  "parentDistrictAdcode": "411602",
+  "center": [
+   114.61644,
+   33.65533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160260",
+  "name": "七一路街道",
+  "parentDistrictAdcode": "411602",
+  "center": [
+   114.66967,
+   33.6145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160261",
+  "name": "人和街道",
+  "parentDistrictAdcode": "411602",
+  "center": [
+   114.65628,
+   33.631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160262",
+  "name": "太昊路街道",
+  "parentDistrictAdcode": "411602",
+  "center": [
+   114.65554,
+   33.59071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160263",
+  "name": "文昌街道",
+  "parentDistrictAdcode": "411602",
+  "center": [
+   114.70628,
+   33.62026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160264",
+  "name": "小桥街道",
+  "parentDistrictAdcode": "411602",
+  "center": [
+   114.66054,
+   33.64682
+  ],
+  "radiusMeters": 3000
+ }
+]

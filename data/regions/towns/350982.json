@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "35098250",
+  "name": "贯岭镇",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.23221,
+   27.38934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098251",
+  "name": "佳阳乡",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.35582,
+   27.27635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098252",
+  "name": "前岐镇",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.32269,
+   27.3096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098253",
+  "name": "白琳镇",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.17563,
+   27.17979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098254",
+  "name": "点头镇",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.18011,
+   27.23335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098255",
+  "name": "店下镇",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.32863,
+   27.15742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098256",
+  "name": "管阳镇",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.03376,
+   27.2527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098257",
+  "name": "磻溪镇",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.11767,
+   27.15265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098258",
+  "name": "太姥山镇",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.25235,
+   27.1009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098259",
+  "name": "嵛山镇",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.32663,
+   26.95449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098260",
+  "name": "山前街道",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.22309,
+   27.32524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098261",
+  "name": "桐城街道",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.21035,
+   27.3259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098262",
+  "name": "桐山街道",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.21417,
+   27.32986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098263",
+  "name": "沙埕镇",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.42094,
+   27.16341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098264",
+  "name": "硖门乡",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.22893,
+   27.03114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098265",
+  "name": "叠石乡",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.10916,
+   27.39061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098266",
+  "name": "龙安街道",
+  "parentDistrictAdcode": "350982",
+  "center": [
+   120.36252,
+   27.1834
+  ],
+  "radiusMeters": 3000
+ }
+]

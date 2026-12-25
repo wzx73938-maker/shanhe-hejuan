@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "35010550",
+  "name": "亭江镇",
+  "parentDistrictAdcode": "350105",
+  "center": [
+   119.51126,
+   26.06862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010551",
+  "name": "琅岐镇",
+  "parentDistrictAdcode": "350105",
+  "center": [
+   119.5777,
+   26.08285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010552",
+  "name": "罗星街道",
+  "parentDistrictAdcode": "350105",
+  "center": [
+   119.45907,
+   25.98371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010553",
+  "name": "马尾镇",
+  "parentDistrictAdcode": "350105",
+  "center": [
+   119.4289,
+   26.02029
+  ],
+  "radiusMeters": 3000
+ }
+]

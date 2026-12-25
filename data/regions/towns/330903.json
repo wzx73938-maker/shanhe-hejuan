@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "33090350",
+  "name": "展茅街道",
+  "parentDistrictAdcode": "330903",
+  "center": [
+   122.28563,
+   30.02739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090351",
+  "name": "桃花镇",
+  "parentDistrictAdcode": "330903",
+  "center": [
+   122.27989,
+   29.83267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090352",
+  "name": "六横镇",
+  "parentDistrictAdcode": "330903",
+  "center": [
+   122.12128,
+   29.74638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090353",
+  "name": "虾峙镇",
+  "parentDistrictAdcode": "330903",
+  "center": [
+   122.24118,
+   29.75616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090354",
+  "name": "沈家门街道",
+  "parentDistrictAdcode": "330903",
+  "center": [
+   122.28397,
+   29.94552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090355",
+  "name": "东极镇",
+  "parentDistrictAdcode": "330903",
+  "center": [
+   122.68456,
+   30.19281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090356",
+  "name": "千岛街道",
+  "parentDistrictAdcode": "330903",
+  "center": [
+   122.23532,
+   29.97453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090357",
+  "name": "东港街道",
+  "parentDistrictAdcode": "330903",
+  "center": [
+   122.25677,
+   29.97157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090358",
+  "name": "朱家尖街道",
+  "parentDistrictAdcode": "330903",
+  "center": [
+   122.39307,
+   29.91452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090359",
+  "name": "普陀山镇",
+  "parentDistrictAdcode": "330903",
+  "center": [
+   122.3823,
+   29.97535
+  ],
+  "radiusMeters": 3000
+ }
+]

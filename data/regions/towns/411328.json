@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "41132850",
+  "name": "上屯镇",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.76186,
+   32.56156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132851",
+  "name": "湖阳镇",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.75188,
+   32.40808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132852",
+  "name": "黑龙镇",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.74357,
+   32.49049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132853",
+  "name": "龙潭镇",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.65105,
+   32.42395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132854",
+  "name": "张店镇",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.69719,
+   32.67494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132855",
+  "name": "郭滩镇",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.60407,
+   32.52736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132856",
+  "name": "桐寨铺镇",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.72712,
+   32.79735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132857",
+  "name": "毕店镇",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   113.06022,
+   32.63673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132858",
+  "name": "滨河街道",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.81999,
+   32.6837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132859",
+  "name": "苍台镇",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.54376,
+   32.41602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132860",
+  "name": "城郊乡",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.83294,
+   32.71238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132861",
+  "name": "大河屯镇",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   113.06324,
+   32.73839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132862",
+  "name": "东王集乡",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   113.16722,
+   32.66282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132863",
+  "name": "东兴街道",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.63639,
+   32.65109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132864",
+  "name": "古城乡",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.9815,
+   32.67672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132865",
+  "name": "马振抚镇",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.95485,
+   32.51282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132866",
+  "name": "祁仪镇",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.88415,
+   32.48577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132867",
+  "name": "少拜寺镇",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   113.14328,
+   32.79933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132868",
+  "name": "桐河乡",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.77098,
+   32.89772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132869",
+  "name": "文峰街道",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.85344,
+   32.68292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132870",
+  "name": "源潭镇",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.9188,
+   32.77447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132871",
+  "name": "昝岗乡",
+  "parentDistrictAdcode": "411328",
+  "center": [
+   112.84783,
+   32.57795
+  ],
+  "radiusMeters": 3000
+ }
+]

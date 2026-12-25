@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "53030250",
+  "name": "三宝街道",
+  "parentDistrictAdcode": "530302",
+  "center": [
+   103.82897,
+   25.41956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030251",
+  "name": "潇湘街道",
+  "parentDistrictAdcode": "530302",
+  "center": [
+   103.75835,
+   25.42103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030252",
+  "name": "西城街道",
+  "parentDistrictAdcode": "530302",
+  "center": [
+   103.74159,
+   25.51624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030253",
+  "name": "白石江街道",
+  "parentDistrictAdcode": "530302",
+  "center": [
+   103.80283,
+   25.50334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030254",
+  "name": "茨营镇",
+  "parentDistrictAdcode": "530302",
+  "center": [
+   103.91388,
+   25.35558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030255",
+  "name": "东山镇",
+  "parentDistrictAdcode": "530302",
+  "center": [
+   104.066,
+   25.25283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030256",
+  "name": "建宁街道",
+  "parentDistrictAdcode": "530302",
+  "center": [
+   103.79283,
+   25.51673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030257",
+  "name": "寥廓街道",
+  "parentDistrictAdcode": "530302",
+  "center": [
+   103.78303,
+   25.49014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030258",
+  "name": "南宁街道",
+  "parentDistrictAdcode": "530302",
+  "center": [
+   103.80603,
+   25.49267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030259",
+  "name": "沿江街道",
+  "parentDistrictAdcode": "530302",
+  "center": [
+   103.84594,
+   25.46832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030260",
+  "name": "益宁街道",
+  "parentDistrictAdcode": "530302",
+  "center": [
+   103.81316,
+   25.44716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030261",
+  "name": "越州镇",
+  "parentDistrictAdcode": "530302",
+  "center": [
+   103.87089,
+   25.29931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030262",
+  "name": "珠街街道",
+  "parentDistrictAdcode": "530302",
+  "center": [
+   103.88289,
+   25.51515
+  ],
+  "radiusMeters": 3000
+ }
+]

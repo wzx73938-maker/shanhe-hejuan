@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "34022350",
+  "name": "三里镇",
+  "parentDistrictAdcode": "340223",
+  "center": [
+   118.26314,
+   30.77435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34022351",
+  "name": "工山镇",
+  "parentDistrictAdcode": "340223",
+  "center": [
+   118.25569,
+   30.93343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34022352",
+  "name": "何湾镇",
+  "parentDistrictAdcode": "340223",
+  "center": [
+   118.08648,
+   30.8142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34022353",
+  "name": "家发镇",
+  "parentDistrictAdcode": "340223",
+  "center": [
+   118.25624,
+   30.99082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34022354",
+  "name": "奎湖",
+  "parentDistrictAdcode": "340223",
+  "center": [
+   118.41388,
+   31.14785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34022355",
+  "name": "许镇",
+  "parentDistrictAdcode": "340223",
+  "center": [
+   118.4094,
+   31.06535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34022356",
+  "name": "烟墩镇",
+  "parentDistrictAdcode": "340223",
+  "center": [
+   118.16434,
+   30.71946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34022357",
+  "name": "弋江镇",
+  "parentDistrictAdcode": "340223",
+  "center": [
+   118.49072,
+   30.90502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34022358",
+  "name": "籍山镇",
+  "parentDistrictAdcode": "340223",
+  "center": [
+   118.32855,
+   30.91429
+  ],
+  "radiusMeters": 3000
+ }
+]

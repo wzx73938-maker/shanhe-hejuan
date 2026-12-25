@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41032401",
+  "name": "城关镇",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.6167,
+   33.7833
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "41032402",
+  "name": "栾川乡",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.6,
+   33.7667
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "41032403",
+  "name": "庙子镇",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.75,
+   33.7667
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "41032450",
+  "name": "耕莘街道",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.61738,
+   33.78479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032451",
+  "name": "冷水镇",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.46198,
+   33.91957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032452",
+  "name": "三川镇",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.39018,
+   33.93116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032453",
+  "name": "石庙镇",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.53984,
+   33.81092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032454",
+  "name": "陶湾镇",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.45666,
+   33.82863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032455",
+  "name": "秋扒乡",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.65657,
+   34.02768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032456",
+  "name": "叫河镇",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.30999,
+   33.85595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032457",
+  "name": "狮子庙镇",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.54141,
+   34.01456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032458",
+  "name": "白土镇",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.43224,
+   34.02801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032459",
+  "name": "赤土店镇",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.58886,
+   33.84372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032460",
+  "name": "合峪镇",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.89388,
+   33.84092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032461",
+  "name": "潭头镇",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.75312,
+   34.00354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032462",
+  "name": "重渡沟生态旅游建设示范区",
+  "parentDistrictAdcode": "410324",
+  "center": [
+   111.74608,
+   33.90234
+  ],
+  "radiusMeters": 3000
+ }
+]

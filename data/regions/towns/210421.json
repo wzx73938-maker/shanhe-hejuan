@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "21042150",
+  "name": "马圈子乡",
+  "parentDistrictAdcode": "210421",
+  "center": [
+   124.36891,
+   41.53039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042151",
+  "name": "后安镇",
+  "parentDistrictAdcode": "210421",
+  "center": [
+   124.22103,
+   41.70586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042152",
+  "name": "石文镇",
+  "parentDistrictAdcode": "210421",
+  "center": [
+   123.90407,
+   41.72933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042153",
+  "name": "海浪乡",
+  "parentDistrictAdcode": "210421",
+  "center": [
+   123.78139,
+   41.57882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042154",
+  "name": "峡河乡",
+  "parentDistrictAdcode": "210421",
+  "center": [
+   123.98496,
+   41.64949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042155",
+  "name": "救兵镇",
+  "parentDistrictAdcode": "210421",
+  "center": [
+   124.11601,
+   41.64446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042156",
+  "name": "上马镇",
+  "parentDistrictAdcode": "210421",
+  "center": [
+   124.18729,
+   41.73484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042157",
+  "name": "三块石林场",
+  "parentDistrictAdcode": "210421",
+  "center": [
+   124.36638,
+   41.7338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21042158",
+  "name": "汤图乡",
+  "parentDistrictAdcode": "210421",
+  "center": [
+   124.34498,
+   41.83236
+  ],
+  "radiusMeters": 3000
+ }
+]

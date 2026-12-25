@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "41010450",
+  "name": "十八里河街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.70115,
+   34.68211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010451",
+  "name": "北下街街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.66992,
+   34.75243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010452",
+  "name": "城东路街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.6981,
+   34.75131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010453",
+  "name": "东大街街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.68518,
+   34.74806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010454",
+  "name": "二里岗街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.69892,
+   34.74072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010455",
+  "name": "京航街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.84082,
+   34.71086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010456",
+  "name": "圃田街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.82287,
+   34.73856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010457",
+  "name": "明湖街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.7553,
+   34.71685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010458",
+  "name": "商都路街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.77797,
+   34.74946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010459",
+  "name": "西大街街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.67323,
+   34.74997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010460",
+  "name": "紫荆山南路街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.68538,
+   34.71237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010461",
+  "name": "潮河街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.79893,
+   34.70669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010462",
+  "name": "南曹街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.7538,
+   34.66846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010463",
+  "name": "南关街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.67543,
+   34.74273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010464",
+  "name": "陇海马路街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.68282,
+   34.73291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010465",
+  "name": "航海东路街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.69864,
+   34.71916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010466",
+  "name": "郑州经济技术开发区",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.76621,
+   34.71902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010467",
+  "name": "金岱街道",
+  "parentDistrictAdcode": "410104",
+  "center": [
+   113.71565,
+   34.70429
+  ],
+  "radiusMeters": 3000
+ }
+]

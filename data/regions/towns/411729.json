@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "41172950",
+  "name": "练村镇",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   115.13836,
+   32.65572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172951",
+  "name": "杨庄户乡",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   115.15232,
+   32.75929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172952",
+  "name": "涧头乡",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   115.09476,
+   32.76099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172953",
+  "name": "宋岗乡",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   115.04986,
+   32.68565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172954",
+  "name": "关津乡",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   114.99828,
+   32.69486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172955",
+  "name": "棠村镇",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   115.08596,
+   32.86405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172956",
+  "name": "栎城镇",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   115.01781,
+   32.82268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172957",
+  "name": "化庄乡",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   115.12307,
+   32.81929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172958",
+  "name": "顿岗乡",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   115.11891,
+   32.71563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172959",
+  "name": "黄楼镇",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   114.74999,
+   32.84472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172960",
+  "name": "韩集镇",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   114.99365,
+   32.88238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172961",
+  "name": "孙召镇",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   114.93669,
+   32.83499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172962",
+  "name": "龙口镇",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   114.94423,
+   32.91721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172963",
+  "name": "李桥镇",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   114.85661,
+   32.85142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172964",
+  "name": "弥陀寺乡",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   114.85275,
+   32.88952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172965",
+  "name": "砖店镇",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   114.80703,
+   32.81689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172966",
+  "name": "佛阁寺镇",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   114.78794,
+   32.70163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172967",
+  "name": "河坞乡",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   114.87696,
+   32.71455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172968",
+  "name": "陈店镇",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   114.82634,
+   32.74848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172969",
+  "name": "余店镇",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   114.73676,
+   32.75558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172970",
+  "name": "古吕街道",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   114.98489,
+   32.74896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172971",
+  "name": "今是街道",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   114.89783,
+   32.7972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172972",
+  "name": "月亮湾街道",
+  "parentDistrictAdcode": "411729",
+  "center": [
+   114.93194,
+   32.75617
+  ],
+  "radiusMeters": 3000
+ }
+]

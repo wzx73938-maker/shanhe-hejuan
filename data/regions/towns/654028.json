@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "65402850",
+  "name": "喀拉苏乡",
+  "parentDistrictAdcode": "654028",
+  "center": [
+   82.19593,
+   43.86104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402851",
+  "name": "木斯镇",
+  "parentDistrictAdcode": "654028",
+  "center": [
+   82.86719,
+   43.52777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402852",
+  "name": "喀拉托别乡",
+  "parentDistrictAdcode": "654028",
+  "center": [
+   82.63612,
+   43.75103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402853",
+  "name": "尼勒克马场",
+  "parentDistrictAdcode": "654028",
+  "center": [
+   82.6079,
+   43.76067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402854",
+  "name": "尼勒克镇",
+  "parentDistrictAdcode": "654028",
+  "center": [
+   82.51171,
+   43.78353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402855",
+  "name": "苏布台乡",
+  "parentDistrictAdcode": "654028",
+  "center": [
+   82.07774,
+   43.91293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402856",
+  "name": "克令镇",
+  "parentDistrictAdcode": "654028",
+  "center": [
+   82.35686,
+   43.80844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402857",
+  "name": "加哈乌拉斯台乡",
+  "parentDistrictAdcode": "654028",
+  "center": [
+   82.29958,
+   43.8385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402858",
+  "name": "乌赞镇",
+  "parentDistrictAdcode": "654028",
+  "center": [
+   82.49876,
+   43.79971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402859",
+  "name": "胡吉尔台乡",
+  "parentDistrictAdcode": "654028",
+  "center": [
+   82.70541,
+   43.79366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402860",
+  "name": "寨口镇",
+  "parentDistrictAdcode": "654028",
+  "center": [
+   83.26055,
+   43.7717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402861",
+  "name": "科克浩特浩尔蒙古民族乡 كوكعوتقىر ᠬᠥᠬᠡᠬᠣᠲᠣᠭᠣᠷ",
+  "parentDistrictAdcode": "654028",
+  "center": [
+   82.64282,
+   43.79083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402862",
+  "name": "乌拉斯台镇",
+  "parentDistrictAdcode": "654028",
+  "center": [
+   83.153,
+   43.81385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402863",
+  "name": "种蜂场",
+  "parentDistrictAdcode": "654028",
+  "center": [
+   83.43505,
+   43.73903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402864",
+  "name": "巩乃斯种羊场",
+  "parentDistrictAdcode": "654028",
+  "center": [
+   82.57247,
+   43.58024
+  ],
+  "radiusMeters": 3000
+ }
+]

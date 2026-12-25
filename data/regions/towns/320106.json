@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "32010650",
+  "name": "凤凰街道",
+  "parentDistrictAdcode": "320106",
+  "center": [
+   118.74789,
+   32.04765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010651",
+  "name": "江东街道",
+  "parentDistrictAdcode": "320106",
+  "center": [
+   118.73832,
+   32.04247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010652",
+  "name": "热河南路街道",
+  "parentDistrictAdcode": "320106",
+  "center": [
+   118.74008,
+   32.08089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010653",
+  "name": "下关街道",
+  "parentDistrictAdcode": "320106",
+  "center": [
+   118.74967,
+   32.09016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010654",
+  "name": "建宁路街道",
+  "parentDistrictAdcode": "320106",
+  "center": [
+   118.76458,
+   32.09139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010655",
+  "name": "华侨路街道",
+  "parentDistrictAdcode": "320106",
+  "center": [
+   118.77281,
+   32.04607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010656",
+  "name": "宁海路街道",
+  "parentDistrictAdcode": "320106",
+  "center": [
+   118.76429,
+   32.07194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010657",
+  "name": "挹江门街道",
+  "parentDistrictAdcode": "320106",
+  "center": [
+   118.75571,
+   32.08422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010658",
+  "name": "湖南路街道",
+  "parentDistrictAdcode": "320106",
+  "center": [
+   118.78023,
+   32.06603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010659",
+  "name": "中央门街道",
+  "parentDistrictAdcode": "320106",
+  "center": [
+   118.76483,
+   32.08109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010660",
+  "name": "宝塔桥街道",
+  "parentDistrictAdcode": "320106",
+  "center": [
+   118.75973,
+   32.11096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010661",
+  "name": "幕府山街道",
+  "parentDistrictAdcode": "320106",
+  "center": [
+   118.78202,
+   32.11087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010662",
+  "name": "小市街道",
+  "parentDistrictAdcode": "320106",
+  "center": [
+   118.79548,
+   32.09278
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "14062150",
+  "name": "安荣乡",
+  "parentDistrictAdcode": "140621",
+  "center": [
+   112.81727,
+   39.47292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062151",
+  "name": "北周庄镇",
+  "parentDistrictAdcode": "140621",
+  "center": [
+   112.82778,
+   39.60219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062152",
+  "name": "古城镇",
+  "parentDistrictAdcode": "140621",
+  "center": [
+   112.94258,
+   39.44212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062153",
+  "name": "合盛堡乡",
+  "parentDistrictAdcode": "140621",
+  "center": [
+   112.91091,
+   39.57673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062154",
+  "name": "马营庄乡",
+  "parentDistrictAdcode": "140621",
+  "center": [
+   112.99326,
+   39.36811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062155",
+  "name": "下喇叭乡",
+  "parentDistrictAdcode": "140621",
+  "center": [
+   112.6643,
+   39.59492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062156",
+  "name": "薛圐圙乡",
+  "parentDistrictAdcode": "140621",
+  "center": [
+   112.80239,
+   39.40685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062157",
+  "name": "马营乡",
+  "parentDistrictAdcode": "140621",
+  "center": [
+   112.72095,
+   39.71854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062158",
+  "name": "吴马营乡",
+  "parentDistrictAdcode": "140621",
+  "center": [
+   112.49073,
+   39.6458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062159",
+  "name": "玉井镇",
+  "parentDistrictAdcode": "140621",
+  "center": [
+   112.61534,
+   39.67284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062160",
+  "name": "岱岳镇",
+  "parentDistrictAdcode": "140621",
+  "center": [
+   112.82086,
+   39.52632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062161",
+  "name": "广武镇",
+  "parentDistrictAdcode": "140621",
+  "center": [
+   112.85537,
+   39.31016
+  ],
+  "radiusMeters": 3000
+ }
+]

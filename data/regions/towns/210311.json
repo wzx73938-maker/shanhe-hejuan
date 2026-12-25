@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "21031150",
+  "name": "大屯镇",
+  "parentDistrictAdcode": "210311",
+  "center": [
+   122.91799,
+   40.99372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21031151",
+  "name": "唐家房镇",
+  "parentDistrictAdcode": "210311",
+  "center": [
+   122.99576,
+   41.02719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21031152",
+  "name": "汤岗子街道",
+  "parentDistrictAdcode": "210311",
+  "center": [
+   122.91702,
+   41.01404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21031153",
+  "name": "东鞍山街道",
+  "parentDistrictAdcode": "210311",
+  "center": [
+   122.92293,
+   41.04375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21031154",
+  "name": "甘泉镇",
+  "parentDistrictAdcode": "210311",
+  "center": [
+   122.85791,
+   40.96443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21031155",
+  "name": "对桩石",
+  "parentDistrictAdcode": "210311",
+  "center": [
+   123.03587,
+   40.97936
+  ],
+  "radiusMeters": 3000
+ }
+]

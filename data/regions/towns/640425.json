@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "64042550",
+  "name": "古城镇",
+  "parentDistrictAdcode": "640425",
+  "center": [
+   106.46347,
+   35.85729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042551",
+  "name": "新集乡",
+  "parentDistrictAdcode": "640425",
+  "center": [
+   106.47992,
+   35.77846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042552",
+  "name": "白阳镇",
+  "parentDistrictAdcode": "640425",
+  "center": [
+   106.6109,
+   35.85241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042553",
+  "name": "草庙乡",
+  "parentDistrictAdcode": "640425",
+  "center": [
+   106.70216,
+   36.02837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042554",
+  "name": "红河镇",
+  "parentDistrictAdcode": "640425",
+  "center": [
+   106.68474,
+   35.77025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042555",
+  "name": "城阳乡",
+  "parentDistrictAdcode": "640425",
+  "center": [
+   106.7721,
+   35.81762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042556",
+  "name": "罗洼乡",
+  "parentDistrictAdcode": "640425",
+  "center": [
+   106.59486,
+   36.25687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042557",
+  "name": "交岔乡",
+  "parentDistrictAdcode": "640425",
+  "center": [
+   106.513,
+   36.14614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042558",
+  "name": "王洼镇",
+  "parentDistrictAdcode": "640425",
+  "center": [
+   106.61964,
+   36.15572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042559",
+  "name": "小岔乡",
+  "parentDistrictAdcode": "640425",
+  "center": [
+   106.76578,
+   36.15074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042560",
+  "name": "孟塬乡",
+  "parentDistrictAdcode": "640425",
+  "center": [
+   106.8218,
+   35.97886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042561",
+  "name": "冯庄乡",
+  "parentDistrictAdcode": "640425",
+  "center": [
+   106.82638,
+   36.06838
+  ],
+  "radiusMeters": 3000
+ }
+]

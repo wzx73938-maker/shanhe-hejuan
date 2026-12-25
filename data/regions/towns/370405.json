@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "37040550",
+  "name": "张山子镇",
+  "parentDistrictAdcode": "370405",
+  "center": [
+   117.44649,
+   34.54758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040551",
+  "name": "涧头集镇",
+  "parentDistrictAdcode": "370405",
+  "center": [
+   117.55725,
+   34.54882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040552",
+  "name": "邳庄镇",
+  "parentDistrictAdcode": "370405",
+  "center": [
+   117.75675,
+   34.58341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040553",
+  "name": "运河街道",
+  "parentDistrictAdcode": "370405",
+  "center": [
+   117.74147,
+   34.57121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040554",
+  "name": "马兰屯镇",
+  "parentDistrictAdcode": "370405",
+  "center": [
+   117.65213,
+   34.60506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040555",
+  "name": "泥沟镇",
+  "parentDistrictAdcode": "370405",
+  "center": [
+   117.67828,
+   34.67083
+  ],
+  "radiusMeters": 3000
+ }
+]

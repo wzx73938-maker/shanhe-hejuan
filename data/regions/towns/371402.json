@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37140250",
+  "name": "袁桥镇",
+  "parentDistrictAdcode": "371402",
+  "center": [
+   116.414,
+   37.44094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37140251",
+  "name": "赵虎镇",
+  "parentDistrictAdcode": "371402",
+  "center": [
+   116.49591,
+   37.50947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37140252",
+  "name": "天衢街道",
+  "parentDistrictAdcode": "371402",
+  "center": [
+   116.31224,
+   37.47233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37140253",
+  "name": "抬头寺镇",
+  "parentDistrictAdcode": "371402",
+  "center": [
+   116.40388,
+   37.36983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37140254",
+  "name": "黄河涯镇",
+  "parentDistrictAdcode": "371402",
+  "center": [
+   116.33337,
+   37.34508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37140255",
+  "name": "宋官屯街道",
+  "parentDistrictAdcode": "371402",
+  "center": [
+   116.38151,
+   37.45217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37140256",
+  "name": "长河街道",
+  "parentDistrictAdcode": "371402",
+  "center": [
+   116.36265,
+   37.44897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37140257",
+  "name": "新湖街道",
+  "parentDistrictAdcode": "371402",
+  "center": [
+   116.29417,
+   37.45943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37140258",
+  "name": "二屯镇",
+  "parentDistrictAdcode": "371402",
+  "center": [
+   116.33003,
+   37.53332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37140259",
+  "name": "广川街道",
+  "parentDistrictAdcode": "371402",
+  "center": [
+   116.31318,
+   37.44396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37140260",
+  "name": "运河街道",
+  "parentDistrictAdcode": "371402",
+  "center": [
+   116.26805,
+   37.45076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37140261",
+  "name": "新华街道",
+  "parentDistrictAdcode": "371402",
+  "center": [
+   116.30282,
+   37.42291
+  ],
+  "radiusMeters": 3000
+ }
+]

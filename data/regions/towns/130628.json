@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "13062850",
+  "name": "西演镇",
+  "parentDistrictAdcode": "130628",
+  "center": [
+   115.88007,
+   38.60431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062851",
+  "name": "小王果庄镇",
+  "parentDistrictAdcode": "130628",
+  "center": [
+   115.87777,
+   38.69008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062852",
+  "name": "晋庄镇",
+  "parentDistrictAdcode": "130628",
+  "center": [
+   115.69373,
+   38.69915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062853",
+  "name": "蒲口镇",
+  "parentDistrictAdcode": "130628",
+  "center": [
+   115.80671,
+   38.72399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062854",
+  "name": "庞口镇",
+  "parentDistrictAdcode": "130628",
+  "center": [
+   115.94973,
+   38.6468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062855",
+  "name": "邢家南镇",
+  "parentDistrictAdcode": "130628",
+  "center": [
+   115.71917,
+   38.68363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062856",
+  "name": "锦华街道",
+  "parentDistrictAdcode": "130628",
+  "center": [
+   115.76597,
+   38.68203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062857",
+  "name": "庞家佐镇",
+  "parentDistrictAdcode": "130628",
+  "center": [
+   115.87939,
+   38.55571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062858",
+  "name": "龙化乡",
+  "parentDistrictAdcode": "130628",
+  "center": [
+   115.92913,
+   38.72453
+  ],
+  "radiusMeters": 3000
+ }
+]

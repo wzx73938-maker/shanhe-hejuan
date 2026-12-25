@@ -1,0 +1,372 @@
+[
+ {
+  "adcode": "43018150",
+  "name": "镇头镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.33318,
+   28.00773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018151",
+  "name": "张坊镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   114.10876,
+   28.32418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018152",
+  "name": "大瑶镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.72372,
+   27.96769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018153",
+  "name": "太平桥",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.5533,
+   28.12377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018154",
+  "name": "永安镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.28899,
+   28.20811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018155",
+  "name": "永和镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.85025,
+   28.293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018156",
+  "name": "官渡镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.88565,
+   28.34684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018157",
+  "name": "达浒镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.92355,
+   28.41556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018158",
+  "name": "荷花街道",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.64138,
+   28.12131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018159",
+  "name": "官桥镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.35771,
+   27.93256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018160",
+  "name": "普迹镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.39796,
+   27.9754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018161",
+  "name": "金刚镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.69359,
+   27.91007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018162",
+  "name": "枨冲镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.50567,
+   28.03567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018163",
+  "name": "杨花",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.6608,
+   27.97246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018164",
+  "name": "澄潭江镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.7766,
+   27.99486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018165",
+  "name": "文家市镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.93025,
+   28.0451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018166",
+  "name": "中和镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.88302,
+   28.08062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018167",
+  "name": "溪江",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.68268,
+   28.24767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018168",
+  "name": "古港镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.74858,
+   28.27506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018169",
+  "name": "沿溪镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.82041,
+   28.32469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018170",
+  "name": "三口镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.78158,
+   28.34118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018171",
+  "name": "柏加镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.23466,
+   28.04911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018172",
+  "name": "沙市镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.43161,
+   28.34483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018173",
+  "name": "龙伏镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.52463,
+   28.42812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018174",
+  "name": "社港镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.55967,
+   28.4687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018175",
+  "name": "蕉溪镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.48184,
+   28.21641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018176",
+  "name": "北盛镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.41152,
+   28.25874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018177",
+  "name": "葛家镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.46555,
+   28.07349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018178",
+  "name": "洞阳镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.40537,
+   28.21078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018179",
+  "name": "淳口镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.50349,
+   28.29068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018180",
+  "name": "高坪镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.80072,
+   28.19975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018181",
+  "name": "小河乡",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   114.05561,
+   28.23937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018182",
+  "name": "七宝山",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.9112,
+   28.2777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018183",
+  "name": "大围山镇",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   114.01328,
+   28.45593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018184",
+  "name": "淮川街道",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.62621,
+   28.13796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018185",
+  "name": "关口街道",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.64164,
+   28.16862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43018186",
+  "name": "集里街道",
+  "parentDistrictAdcode": "430181",
+  "center": [
+   113.61748,
+   28.16558
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "14102550",
+  "name": "旧县镇",
+  "parentDistrictAdcode": "141025",
+  "center": [
+   112.00419,
+   36.16187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102551",
+  "name": "南垣乡",
+  "parentDistrictAdcode": "141025",
+  "center": [
+   111.94004,
+   36.101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102552",
+  "name": "古阳镇",
+  "parentDistrictAdcode": "141025",
+  "center": [
+   112.02647,
+   36.4152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102553",
+  "name": "北平镇",
+  "parentDistrictAdcode": "141025",
+  "center": [
+   112.07401,
+   36.53984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102554",
+  "name": "岳阳镇",
+  "parentDistrictAdcode": "141025",
+  "center": [
+   111.92255,
+   36.26834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102555",
+  "name": "三合镇",
+  "parentDistrictAdcode": "141025",
+  "center": [
+   111.98229,
+   36.22332
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "11010750",
+  "name": "五里坨街道",
+  "parentDistrictAdcode": "110107",
+  "center": [
+   116.12622,
+   39.95649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010751",
+  "name": "八宝山街道",
+  "parentDistrictAdcode": "110107",
+  "center": [
+   116.23632,
+   39.90146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010752",
+  "name": "老山街道",
+  "parentDistrictAdcode": "110107",
+  "center": [
+   116.22243,
+   39.91097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010753",
+  "name": "八角街道",
+  "parentDistrictAdcode": "110107",
+  "center": [
+   116.19632,
+   39.91571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010754",
+  "name": "古城街道",
+  "parentDistrictAdcode": "110107",
+  "center": [
+   116.19085,
+   39.91484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010755",
+  "name": "苹果园街道",
+  "parentDistrictAdcode": "110107",
+  "center": [
+   116.19506,
+   39.93025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010756",
+  "name": "金顶街街道",
+  "parentDistrictAdcode": "110107",
+  "center": [
+   116.16864,
+   39.92574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010757",
+  "name": "广宁街道",
+  "parentDistrictAdcode": "110107",
+  "center": [
+   116.1459,
+   39.92595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010758",
+  "name": "鲁谷街道",
+  "parentDistrictAdcode": "110107",
+  "center": [
+   116.22537,
+   39.89848
+  ],
+  "radiusMeters": 3000
+ }
+]

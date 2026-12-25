@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "53040250",
+  "name": "北城街道",
+  "parentDistrictAdcode": "530402",
+  "center": [
+   102.54875,
+   24.42807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040251",
+  "name": "凤凰街道",
+  "parentDistrictAdcode": "530402",
+  "center": [
+   102.55198,
+   24.33965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040252",
+  "name": "玉兴街道",
+  "parentDistrictAdcode": "530402",
+  "center": [
+   102.55006,
+   24.35318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040253",
+  "name": "小石桥彝族乡",
+  "parentDistrictAdcode": "530402",
+  "center": [
+   102.61612,
+   24.43981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040254",
+  "name": "春和街道",
+  "parentDistrictAdcode": "530402",
+  "center": [
+   102.5293,
+   24.39947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040255",
+  "name": "洛河彝族乡",
+  "parentDistrictAdcode": "530402",
+  "center": [
+   102.38957,
+   24.32635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040256",
+  "name": "研和街道",
+  "parentDistrictAdcode": "530402",
+  "center": [
+   102.4998,
+   24.25047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040257",
+  "name": "大营街街道",
+  "parentDistrictAdcode": "530402",
+  "center": [
+   102.4944,
+   24.33559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040258",
+  "name": "高仓街道",
+  "parentDistrictAdcode": "530402",
+  "center": [
+   102.5232,
+   24.319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040259",
+  "name": "玉带街道",
+  "parentDistrictAdcode": "530402",
+  "center": [
+   102.53102,
+   24.36195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040260",
+  "name": "李棋街道",
+  "parentDistrictAdcode": "530402",
+  "center": [
+   102.55416,
+   24.38669
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "23052450",
+  "name": "四排赫哲族乡",
+  "parentDistrictAdcode": "230524",
+  "center": [
+   134.0591,
+   46.96416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052451",
+  "name": "小佳河镇",
+  "parentDistrictAdcode": "230524",
+  "center": [
+   133.73856,
+   47.21258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052452",
+  "name": "大通河乡",
+  "parentDistrictAdcode": "230524",
+  "center": [
+   133.95738,
+   46.73173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052453",
+  "name": "红旗岭农场",
+  "parentDistrictAdcode": "230524",
+  "center": [
+   133.24745,
+   46.83954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052454",
+  "name": "山里乡",
+  "parentDistrictAdcode": "230524",
+  "center": [
+   133.4259,
+   47.12698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052455",
+  "name": "石场林场",
+  "parentDistrictAdcode": "230524",
+  "center": [
+   133.53231,
+   46.84818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052456",
+  "name": "五林洞镇",
+  "parentDistrictAdcode": "230524",
+  "center": [
+   133.66332,
+   46.55463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052457",
+  "name": "西丰镇",
+  "parentDistrictAdcode": "230524",
+  "center": [
+   133.30767,
+   47.07181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052458",
+  "name": "红卫农场",
+  "parentDistrictAdcode": "230524",
+  "center": [
+   133.45331,
+   47.3318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052459",
+  "name": "八五九农场",
+  "parentDistrictAdcode": "230524",
+  "center": [
+   134.05477,
+   47.42811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052460",
+  "name": "大佳河乡",
+  "parentDistrictAdcode": "230524",
+  "center": [
+   133.5754,
+   47.18597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052461",
+  "name": "胜利农场",
+  "parentDistrictAdcode": "230524",
+  "center": [
+   133.87402,
+   47.36958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052462",
+  "name": "西林子乡",
+  "parentDistrictAdcode": "230524",
+  "center": [
+   134.00844,
+   46.92441
+  ],
+  "radiusMeters": 3000
+ }
+]

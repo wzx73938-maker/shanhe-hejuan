@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "13102650",
+  "name": "左各庄镇",
+  "parentDistrictAdcode": "131026",
+  "center": [
+   116.62615,
+   39.00456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102651",
+  "name": "德归镇",
+  "parentDistrictAdcode": "131026",
+  "center": [
+   116.688,
+   38.89899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102652",
+  "name": "苏桥镇",
+  "parentDistrictAdcode": "131026",
+  "center": [
+   116.49243,
+   39.02894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102653",
+  "name": "兴隆宫镇",
+  "parentDistrictAdcode": "131026",
+  "center": [
+   116.23959,
+   38.89043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102654",
+  "name": "史各庄镇",
+  "parentDistrictAdcode": "131026",
+  "center": [
+   116.32257,
+   38.94664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102655",
+  "name": "大柳河镇",
+  "parentDistrictAdcode": "131026",
+  "center": [
+   116.54726,
+   38.96215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102656",
+  "name": "孙氏镇",
+  "parentDistrictAdcode": "131026",
+  "center": [
+   116.49388,
+   38.76377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102657",
+  "name": "滩里镇",
+  "parentDistrictAdcode": "131026",
+  "center": [
+   116.69392,
+   38.99008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102658",
+  "name": "赵各庄镇",
+  "parentDistrictAdcode": "131026",
+  "center": [
+   116.37678,
+   38.88419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102659",
+  "name": "新镇镇",
+  "parentDistrictAdcode": "131026",
+  "center": [
+   116.36228,
+   38.99713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102660",
+  "name": "大留镇镇",
+  "parentDistrictAdcode": "131026",
+  "center": [
+   116.33289,
+   38.85026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102661",
+  "name": "文安镇",
+  "parentDistrictAdcode": "131026",
+  "center": [
+   116.45856,
+   38.87055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102662",
+  "name": "大围河乡",
+  "parentDistrictAdcode": "131026",
+  "center": [
+   116.40072,
+   38.93505
+  ],
+  "radiusMeters": 3000
+ }
+]

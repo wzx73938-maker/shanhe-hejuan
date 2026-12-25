@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "13028350",
+  "name": "沙河驿镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.57357,
+   39.86715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028351",
+  "name": "蔡园镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.58211,
+   40.04966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028352",
+  "name": "大崔庄镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.62554,
+   40.16074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028353",
+  "name": "大五里镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.52671,
+   40.00678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028354",
+  "name": "建昌营镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.79979,
+   40.1324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028355",
+  "name": "扣庄镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.76908,
+   40.04786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028356",
+  "name": "马兰庄镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.60569,
+   40.12047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028357",
+  "name": "木厂口镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.60393,
+   39.94125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028358",
+  "name": "彭店子镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.83935,
+   39.91821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028359",
+  "name": "上射雁庄镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.75424,
+   40.09572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028360",
+  "name": "太平庄镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.47718,
+   39.87017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028361",
+  "name": "五重安镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.64919,
+   40.19086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028362",
+  "name": "夏官营镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.80964,
+   39.97338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028363",
+  "name": "杨店子街道",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.58542,
+   40.00666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028364",
+  "name": "杨各庄镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.8716,
+   40.09069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028365",
+  "name": "阎家店镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.69525,
+   40.11614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028366",
+  "name": "野鸡坨镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.67781,
+   39.86921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028367",
+  "name": "赵店子镇",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.66357,
+   39.93381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028368",
+  "name": "永顺街道",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.69258,
+   40.00334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028369",
+  "name": "兴安街道",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.71228,
+   40.01519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028370",
+  "name": "滨河街道",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.59517,
+   40.00115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028371",
+  "name": "迁安高新技术产业开发区",
+  "parentDistrictAdcode": "130283",
+  "center": [
+   118.7499,
+   40.01954
+  ],
+  "radiusMeters": 3000
+ }
+]

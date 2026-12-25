@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "23090250",
+  "name": "长兴乡",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.86243,
+   45.87304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090251",
+  "name": "罗泉乡",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.79921,
+   45.97703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090252",
+  "name": "北山街道",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.9285,
+   45.81976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090253",
+  "name": "缸窑沟街道",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.82571,
+   45.81083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090254",
+  "name": "河南街道",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.88526,
+   45.78931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090255",
+  "name": "红旗镇",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.89685,
+   45.80859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090256",
+  "name": "新安街道",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.91033,
+   45.80282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090257",
+  "name": "新城街道",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.86523,
+   45.82612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090258",
+  "name": "兴华街道",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.89545,
+   45.8032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090259",
+  "name": "新合街道",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.87664,
+   45.79866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090260",
+  "name": "新建街道",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.88612,
+   45.8096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090261",
+  "name": "新立街道",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.9129,
+   45.78317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090262",
+  "name": "越秀街道",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.92036,
+   45.804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090263",
+  "name": "龙湖街道",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   131.25443,
+   45.83572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090264",
+  "name": "兴安街道",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.94351,
+   45.8121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090265",
+  "name": "兴盛街道",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.95206,
+   45.80236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090266",
+  "name": "兴和街道",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   130.954,
+   45.80108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090267",
+  "name": "金沙街道",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   131.05683,
+   45.85715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090268",
+  "name": "兴北镇",
+  "parentDistrictAdcode": "230902",
+  "center": [
+   131.36546,
+   45.966
+  ],
+  "radiusMeters": 3000
+ }
+]

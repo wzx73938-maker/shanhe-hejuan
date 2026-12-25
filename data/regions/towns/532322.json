@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "53232250",
+  "name": "妥甸镇",
+  "parentDistrictAdcode": "532322",
+  "center": [
+   101.63784,
+   24.6882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232251",
+  "name": "法脿镇",
+  "parentDistrictAdcode": "532322",
+  "center": [
+   101.84896,
+   24.59901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232252",
+  "name": "𥔲嘉镇",
+  "parentDistrictAdcode": "532322",
+  "center": [
+   101.24534,
+   24.45381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232253",
+  "name": "爱尼山乡",
+  "parentDistrictAdcode": "532322",
+  "center": [
+   101.56038,
+   24.48987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232254",
+  "name": "安龙堡乡",
+  "parentDistrictAdcode": "532322",
+  "center": [
+   101.95967,
+   24.4088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232255",
+  "name": "大麦地镇",
+  "parentDistrictAdcode": "532322",
+  "center": [
+   101.77879,
+   24.29371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232256",
+  "name": "大庄镇",
+  "parentDistrictAdcode": "532322",
+  "center": [
+   101.8375,
+   24.73068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232257",
+  "name": "独田乡",
+  "parentDistrictAdcode": "532322",
+  "center": [
+   101.46864,
+   24.55171
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "43040550",
+  "name": "和平乡",
+  "parentDistrictAdcode": "430405",
+  "center": [
+   112.63367,
+   26.88211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040551",
+  "name": "东阳渡街道",
+  "parentDistrictAdcode": "430405",
+  "center": [
+   112.6696,
+   26.80972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040552",
+  "name": "茶山坳镇",
+  "parentDistrictAdcode": "430405",
+  "center": [
+   112.69633,
+   26.93118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040553",
+  "name": "酃湖乡",
+  "parentDistrictAdcode": "430405",
+  "center": [
+   112.68836,
+   26.87601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040554",
+  "name": "广东路街道",
+  "parentDistrictAdcode": "430405",
+  "center": [
+   112.62446,
+   26.88737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040555",
+  "name": "衡州路街道",
+  "parentDistrictAdcode": "430405",
+  "center": [
+   112.7065,
+   26.90094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040556",
+  "name": "苗圃街道",
+  "parentDistrictAdcode": "430405",
+  "center": [
+   112.64453,
+   26.88038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040557",
+  "name": "冶金街道",
+  "parentDistrictAdcode": "430405",
+  "center": [
+   112.63524,
+   26.87708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040558",
+  "name": "东风路街道",
+  "parentDistrictAdcode": "430405",
+  "center": [
+   112.63778,
+   26.87957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040559",
+  "name": "粤汉街道",
+  "parentDistrictAdcode": "430405",
+  "center": [
+   112.62721,
+   26.90038
+  ],
+  "radiusMeters": 3000
+ }
+]

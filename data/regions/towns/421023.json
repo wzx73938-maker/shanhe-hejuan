@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "42102350",
+  "name": "程集镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   112.64116,
+   29.93423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102351",
+  "name": "汪桥镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   112.71047,
+   29.97478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102352",
+  "name": "新沟镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   112.95856,
+   30.1291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102353",
+  "name": "周老嘴镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   112.98415,
+   30.03297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102354",
+  "name": "桥市镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   113.18,
+   29.70477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102355",
+  "name": "汴河镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   113.09116,
+   29.81085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102356",
+  "name": "龚场镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   113.10135,
+   30.05259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102357",
+  "name": "网市镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   113.11065,
+   30.10878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102358",
+  "name": "上车湾镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   113.01407,
+   29.80576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102359",
+  "name": "毛市镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   113.01222,
+   29.89751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102360",
+  "name": "福田寺镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   113.08674,
+   29.8962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102361",
+  "name": "人民大垸农场",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   112.7157,
+   29.83826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102362",
+  "name": "容城镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   112.89508,
+   29.816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102363",
+  "name": "尺八镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   113.01735,
+   29.58829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102364",
+  "name": "三洲镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   112.94567,
+   29.54316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102365",
+  "name": "白螺镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   113.20619,
+   29.54755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102366",
+  "name": "柘木乡",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   113.14456,
+   29.58678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102367",
+  "name": "朱河镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   113.12944,
+   29.73216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102368",
+  "name": "棋盘乡",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   113.15913,
+   29.74842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102369",
+  "name": "分盐镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   113.05661,
+   29.98109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102370",
+  "name": "黄歇口镇",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   112.85815,
+   30.03029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102371",
+  "name": "红城乡",
+  "parentDistrictAdcode": "421023",
+  "center": [
+   112.8971,
+   29.83761
+  ],
+  "radiusMeters": 3000
+ }
+]

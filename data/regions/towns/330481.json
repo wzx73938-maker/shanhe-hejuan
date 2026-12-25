@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "33048150",
+  "name": "黄湾镇",
+  "parentDistrictAdcode": "330481",
+  "center": [
+   120.79776,
+   30.36695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048151",
+  "name": "袁花镇",
+  "parentDistrictAdcode": "330481",
+  "center": [
+   120.77583,
+   30.41211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048152",
+  "name": "丁桥镇",
+  "parentDistrictAdcode": "330481",
+  "center": [
+   120.64406,
+   30.41963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048153",
+  "name": "周王庙镇",
+  "parentDistrictAdcode": "330481",
+  "center": [
+   120.5089,
+   30.45585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048154",
+  "name": "斜桥镇",
+  "parentDistrictAdcode": "330481",
+  "center": [
+   120.61529,
+   30.48125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048155",
+  "name": "盐官镇",
+  "parentDistrictAdcode": "330481",
+  "center": [
+   120.55544,
+   30.45076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048156",
+  "name": "硖石街道",
+  "parentDistrictAdcode": "330481",
+  "center": [
+   120.70828,
+   30.51354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048157",
+  "name": "尖山新区",
+  "parentDistrictAdcode": "330481",
+  "center": [
+   120.8074,
+   30.31122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048158",
+  "name": "海洲街道",
+  "parentDistrictAdcode": "330481",
+  "center": [
+   120.68279,
+   30.51404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048159",
+  "name": "海昌街道",
+  "parentDistrictAdcode": "330481",
+  "center": [
+   120.70028,
+   30.54028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048160",
+  "name": "长安镇",
+  "parentDistrictAdcode": "330481",
+  "center": [
+   120.43332,
+   30.41977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048161",
+  "name": "马桥街道",
+  "parentDistrictAdcode": "330481",
+  "center": [
+   120.70197,
+   30.45932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048162",
+  "name": "许村镇",
+  "parentDistrictAdcode": "330481",
+  "center": [
+   120.36085,
+   30.42447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048163",
+  "name": "杭海新区",
+  "parentDistrictAdcode": "330481",
+  "center": [
+   120.44629,
+   30.42126
+  ],
+  "radiusMeters": 3000
+ }
+]

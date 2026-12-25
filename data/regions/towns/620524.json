@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "62052450",
+  "name": "高楼镇",
+  "parentDistrictAdcode": "620524",
+  "center": [
+   104.67323,
+   34.76138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052451",
+  "name": "桦林镇",
+  "parentDistrictAdcode": "620524",
+  "center": [
+   104.75683,
+   34.82461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052452",
+  "name": "龙台镇",
+  "parentDistrictAdcode": "620524",
+  "center": [
+   104.89917,
+   34.59736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052453",
+  "name": "马力镇",
+  "parentDistrictAdcode": "620524",
+  "center": [
+   104.70159,
+   34.66305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052454",
+  "name": "山丹镇",
+  "parentDistrictAdcode": "620524",
+  "center": [
+   104.83428,
+   34.74979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052455",
+  "name": "滩歌镇",
+  "parentDistrictAdcode": "620524",
+  "center": [
+   104.84354,
+   34.62624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052456",
+  "name": "沿安乡",
+  "parentDistrictAdcode": "620524",
+  "center": [
+   104.92044,
+   34.45962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052457",
+  "name": "鸳鸯镇",
+  "parentDistrictAdcode": "620524",
+  "center": [
+   104.78333,
+   34.7948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052458",
+  "name": "榆盘镇",
+  "parentDistrictAdcode": "620524",
+  "center": [
+   104.91949,
+   34.91456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052459",
+  "name": "洛门镇",
+  "parentDistrictAdcode": "620524",
+  "center": [
+   105.024,
+   34.75651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052460",
+  "name": "四门镇",
+  "parentDistrictAdcode": "620524",
+  "center": [
+   105.01428,
+   34.62402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052461",
+  "name": "嘴头乡",
+  "parentDistrictAdcode": "620524",
+  "center": [
+   105.04114,
+   34.8197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052462",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "620524",
+  "center": [
+   105.05424,
+   34.65261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052463",
+  "name": "杨河镇",
+  "parentDistrictAdcode": "620524",
+  "center": [
+   105.00955,
+   34.51775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052464",
+  "name": "城关镇",
+  "parentDistrictAdcode": "620524",
+  "center": [
+   104.89086,
+   34.72193
+  ],
+  "radiusMeters": 3000
+ }
+]

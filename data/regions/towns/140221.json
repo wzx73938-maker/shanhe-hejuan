@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14022150",
+  "name": "友宰镇",
+  "parentDistrictAdcode": "140221",
+  "center": [
+   113.90028,
+   39.95543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022151",
+  "name": "狮子屯乡",
+  "parentDistrictAdcode": "140221",
+  "center": [
+   113.90427,
+   40.28036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022152",
+  "name": "古城镇",
+  "parentDistrictAdcode": "140221",
+  "center": [
+   113.96272,
+   40.1377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022153",
+  "name": "东小村镇",
+  "parentDistrictAdcode": "140221",
+  "center": [
+   113.89949,
+   40.05438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022154",
+  "name": "罗文皂镇",
+  "parentDistrictAdcode": "140221",
+  "center": [
+   113.897,
+   40.41185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022155",
+  "name": "长城乡",
+  "parentDistrictAdcode": "140221",
+  "center": [
+   113.58033,
+   40.35328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022156",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "140221",
+  "center": [
+   113.75495,
+   40.37177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022157",
+  "name": "鳌石乡",
+  "parentDistrictAdcode": "140221",
+  "center": [
+   113.97076,
+   39.9677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022158",
+  "name": "王官屯镇",
+  "parentDistrictAdcode": "140221",
+  "center": [
+   113.67184,
+   40.26056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022159",
+  "name": "大白登镇",
+  "parentDistrictAdcode": "140221",
+  "center": [
+   113.819,
+   40.27841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022160",
+  "name": "下深井乡",
+  "parentDistrictAdcode": "140221",
+  "center": [
+   113.74516,
+   40.13946
+  ],
+  "radiusMeters": 3000
+ }
+]

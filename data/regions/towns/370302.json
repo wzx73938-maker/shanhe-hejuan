@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "37030250",
+  "name": "岭子镇",
+  "parentDistrictAdcode": "370302",
+  "center": [
+   117.77826,
+   36.63694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030251",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "370302",
+  "center": [
+   117.97763,
+   36.58088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030252",
+  "name": "西河镇",
+  "parentDistrictAdcode": "370302",
+  "center": [
+   117.94514,
+   36.50469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030253",
+  "name": "昆仑镇",
+  "parentDistrictAdcode": "370302",
+  "center": [
+   117.91926,
+   36.58898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030254",
+  "name": "太河镇",
+  "parentDistrictAdcode": "370302",
+  "center": [
+   118.16197,
+   36.55665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030255",
+  "name": "双杨镇",
+  "parentDistrictAdcode": "370302",
+  "center": [
+   117.99395,
+   36.71505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030256",
+  "name": "寨里镇",
+  "parentDistrictAdcode": "370302",
+  "center": [
+   118.03904,
+   36.6484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030257",
+  "name": "罗村镇",
+  "parentDistrictAdcode": "370302",
+  "center": [
+   118.07168,
+   36.68457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030258",
+  "name": "洪山镇",
+  "parentDistrictAdcode": "370302",
+  "center": [
+   118.00055,
+   36.62315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030259",
+  "name": "将军路街道",
+  "parentDistrictAdcode": "370302",
+  "center": [
+   117.95846,
+   36.63258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030260",
+  "name": "般阳路街道",
+  "parentDistrictAdcode": "370302",
+  "center": [
+   117.97467,
+   36.64064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030261",
+  "name": "松龄路街道",
+  "parentDistrictAdcode": "370302",
+  "center": [
+   117.96844,
+   36.65396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030262",
+  "name": "钟楼街道",
+  "parentDistrictAdcode": "370302",
+  "center": [
+   117.9238,
+   36.66405
+  ],
+  "radiusMeters": 3000
+ }
+]

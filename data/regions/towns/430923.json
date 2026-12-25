@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "43092350",
+  "name": "奎溪镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   110.82086,
+   28.23008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092351",
+  "name": "高明乡",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.86911,
+   28.06341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092352",
+  "name": "清塘铺镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.76156,
+   28.05604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092353",
+  "name": "平口镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.10296,
+   28.03618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092354",
+  "name": "梅城镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.65152,
+   28.13856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092355",
+  "name": "乐安镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.58568,
+   28.10145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092356",
+  "name": "仙溪镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.71429,
+   28.24309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092357",
+  "name": "马路镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.03293,
+   28.36604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092358",
+  "name": "长塘镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.76944,
+   28.35985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092359",
+  "name": "渠江镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   110.95584,
+   28.07119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092360",
+  "name": "小淹镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.49668,
+   28.39584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092361",
+  "name": "羊角塘镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.6177,
+   28.53043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092362",
+  "name": "冷市镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.52858,
+   28.50736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092363",
+  "name": "龙塘镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.39629,
+   28.45162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092364",
+  "name": "江南镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.38964,
+   28.37943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092365",
+  "name": "东坪镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.22503,
+   28.37885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092366",
+  "name": "滔溪镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.56441,
+   28.37239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092367",
+  "name": "田庄乡",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.29426,
+   28.31677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092368",
+  "name": "大福镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.89539,
+   28.30616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092369",
+  "name": "柘溪镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.11699,
+   28.32531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092370",
+  "name": "烟溪镇",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   110.90279,
+   28.12794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092371",
+  "name": "南金乡",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.06714,
+   28.20301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092372",
+  "name": "古楼乡",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   111.07362,
+   28.15416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43092373",
+  "name": "渠江",
+  "parentDistrictAdcode": "430923",
+  "center": [
+   110.99739,
+   28.08778
+  ],
+  "radiusMeters": 3000
+ }
+]

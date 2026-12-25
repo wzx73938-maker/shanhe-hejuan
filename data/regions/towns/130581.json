@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "13058150",
+  "name": "大屯乡",
+  "parentDistrictAdcode": "130581",
+  "center": [
+   115.46529,
+   37.3538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058151",
+  "name": "王道寨乡",
+  "parentDistrictAdcode": "130581",
+  "center": [
+   115.42467,
+   37.29398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058152",
+  "name": "大村乡",
+  "parentDistrictAdcode": "130581",
+  "center": [
+   115.22423,
+   37.39684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058153",
+  "name": "南便村乡",
+  "parentDistrictAdcode": "130581",
+  "center": [
+   115.2413,
+   37.33762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058154",
+  "name": "苏村镇",
+  "parentDistrictAdcode": "130581",
+  "center": [
+   115.28098,
+   37.36531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058155",
+  "name": "南杜街道",
+  "parentDistrictAdcode": "130581",
+  "center": [
+   115.34281,
+   37.34225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058156",
+  "name": "西丁街道",
+  "parentDistrictAdcode": "130581",
+  "center": [
+   115.34525,
+   37.38103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058157",
+  "name": "大高村镇",
+  "parentDistrictAdcode": "130581",
+  "center": [
+   115.49322,
+   37.28289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058158",
+  "name": "明化镇",
+  "parentDistrictAdcode": "130581",
+  "center": [
+   115.57894,
+   37.30711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058159",
+  "name": "薛吴村乡",
+  "parentDistrictAdcode": "130581",
+  "center": [
+   115.48327,
+   37.19068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058160",
+  "name": "垂杨镇",
+  "parentDistrictAdcode": "130581",
+  "center": [
+   115.57529,
+   37.20616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058161",
+  "name": "紫冢镇",
+  "parentDistrictAdcode": "130581",
+  "center": [
+   115.68597,
+   37.22425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058162",
+  "name": "段芦头镇",
+  "parentDistrictAdcode": "130581",
+  "center": [
+   115.68705,
+   37.17115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058163",
+  "name": "凤岗街道",
+  "parentDistrictAdcode": "130581",
+  "center": [
+   115.39596,
+   37.35151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13058164",
+  "name": "北胡街道",
+  "parentDistrictAdcode": "130581",
+  "center": [
+   115.38505,
+   37.38688
+  ],
+  "radiusMeters": 3000
+ }
+]

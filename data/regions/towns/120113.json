@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "12011350",
+  "name": "双口镇",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.02692,
+   39.23612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011351",
+  "name": "青光镇",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.04758,
+   39.1931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011352",
+  "name": "大张庄镇",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.22854,
+   39.29109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011353",
+  "name": "集贤里街道",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.13245,
+   39.23059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011354",
+  "name": "果园新村街道",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.13837,
+   39.22138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011355",
+  "name": "青源街道",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.07709,
+   39.20973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011356",
+  "name": "广源街道",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.09051,
+   39.21246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011357",
+  "name": "瑞景街道",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.10645,
+   39.1953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011358",
+  "name": "佳荣里街道",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.12195,
+   39.19441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011359",
+  "name": "天穆镇",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.15034,
+   39.20162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011360",
+  "name": "普东街道",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.20138,
+   39.20625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011361",
+  "name": "宜兴埠镇",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.22415,
+   39.21629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011362",
+  "name": "小淀镇",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.23159,
+   39.24879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011363",
+  "name": "西堤头镇",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.35333,
+   39.2545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011364",
+  "name": "北仓镇",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.12229,
+   39.23742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011365",
+  "name": "双街镇",
+  "parentDistrictAdcode": "120113",
+  "center": [
+   117.11054,
+   39.26727
+  ],
+  "radiusMeters": 3000
+ }
+]

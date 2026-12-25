@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "51342850",
+  "name": "夹铁镇",
+  "parentDistrictAdcode": "513428",
+  "center": [
+   102.61659,
+   27.67887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342851",
+  "name": "荞窝镇",
+  "parentDistrictAdcode": "513428",
+  "center": [
+   102.48073,
+   27.48606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342852",
+  "name": "大槽乡",
+  "parentDistrictAdcode": "513428",
+  "center": [
+   102.49305,
+   27.55895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342853",
+  "name": "大坪乡",
+  "parentDistrictAdcode": "513428",
+  "center": [
+   102.5875,
+   27.29239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342854",
+  "name": "花山镇",
+  "parentDistrictAdcode": "513428",
+  "center": [
+   102.56448,
+   27.37764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342855",
+  "name": "黎安乡",
+  "parentDistrictAdcode": "513428",
+  "center": [
+   102.50629,
+   27.31927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342856",
+  "name": "螺髻山镇",
+  "parentDistrictAdcode": "513428",
+  "center": [
+   102.44435,
+   27.58873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342857",
+  "name": "西洛镇",
+  "parentDistrictAdcode": "513428",
+  "center": [
+   102.63063,
+   27.58147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342858",
+  "name": "普基镇",
+  "parentDistrictAdcode": "513428",
+  "center": [
+   102.54399,
+   27.37202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342859",
+  "name": "特兹乡",
+  "parentDistrictAdcode": "513428",
+  "center": [
+   102.67551,
+   27.6115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342860",
+  "name": "瓦洛乡",
+  "parentDistrictAdcode": "513428",
+  "center": [
+   102.6017,
+   27.71161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342861",
+  "name": "五道箐镇",
+  "parentDistrictAdcode": "513428",
+  "center": [
+   102.40847,
+   27.63719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342862",
+  "name": "日都迪萨镇",
+  "parentDistrictAdcode": "513428",
+  "center": [
+   102.61049,
+   27.50562
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "13072650",
+  "name": "暖泉镇",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.4377,
+   39.80566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072651",
+  "name": "白乐镇",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.87839,
+   39.95552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072652",
+  "name": "西合营镇",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.76656,
+   39.94734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072653",
+  "name": "杨庄窠乡",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.5969,
+   39.93849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072654",
+  "name": "南岭庄乡",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.67058,
+   39.98939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072655",
+  "name": "白草村乡",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.44092,
+   39.91985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072656",
+  "name": "涌泉庄乡",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.54412,
+   39.89516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072657",
+  "name": "南留庄镇",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.45302,
+   39.86087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072658",
+  "name": "常宁乡",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.94939,
+   40.00715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072659",
+  "name": "柏树乡",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.85114,
+   39.88221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072660",
+  "name": "北水泉镇",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.69586,
+   40.13245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072661",
+  "name": "草沟堡乡",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.82556,
+   39.67945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072662",
+  "name": "陈家洼乡",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.68344,
+   40.06544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072663",
+  "name": "代王城镇",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.67871,
+   39.89194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072664",
+  "name": "黄梅乡",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.75861,
+   40.05339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072665",
+  "name": "吉家庄镇",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.85637,
+   40.01864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072666",
+  "name": "南杨庄乡",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.72828,
+   39.88484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072667",
+  "name": "宋家庄镇",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.59078,
+   39.79966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072668",
+  "name": "桃花镇",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   115.00753,
+   40.06174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072669",
+  "name": "下宫村乡",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.47766,
+   39.7558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072670",
+  "name": "阳眷镇",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.31193,
+   39.90892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072671",
+  "name": "蔚州镇",
+  "parentDistrictAdcode": "130726",
+  "center": [
+   114.58358,
+   39.8435
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "44188150",
+  "name": "大站镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.43361,
+   24.16078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188151",
+  "name": "桥头镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.77497,
+   24.24531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188152",
+  "name": "东华镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.66343,
+   24.22768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188153",
+  "name": "波罗镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.02395,
+   24.4411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188154",
+  "name": "大湾镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   112.95275,
+   24.33695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188155",
+  "name": "浛洸镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.12995,
+   24.25987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188156",
+  "name": "石牯塘镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.15211,
+   24.35026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188157",
+  "name": "石灰铺镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.23476,
+   24.25801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188158",
+  "name": "黎溪镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.27261,
+   23.92756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188159",
+  "name": "下𱳪镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.42668,
+   24.01154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188160",
+  "name": "黄花镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   112.91552,
+   24.19593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188161",
+  "name": "九龙镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   112.92212,
+   24.1405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188162",
+  "name": "水边镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.17457,
+   24.09002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188163",
+  "name": "西牛镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.11261,
+   24.16276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188164",
+  "name": "英红镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.41118,
+   24.28616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188165",
+  "name": "沙口镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.52477,
+   24.41928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188166",
+  "name": "望埠镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.47606,
+   24.26574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188167",
+  "name": "横石塘镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.37229,
+   24.33923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188168",
+  "name": "英城街道",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.40345,
+   24.18328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188169",
+  "name": "青塘镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.84994,
+   24.21195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188170",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.76704,
+   24.08897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188171",
+  "name": "横石水镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.80595,
+   24.3617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188172",
+  "name": "大洞镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.07501,
+   24.02687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188173",
+  "name": "连江口镇",
+  "parentDistrictAdcode": "441881",
+  "center": [
+   113.31613,
+   24.03535
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,252 @@
+[
+ {
+  "adcode": "51190250",
+  "name": "光辉镇",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.71799,
+   31.79086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190251",
+  "name": "枣林镇",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.74797,
+   31.94085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190252",
+  "name": "梁永镇",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.81379,
+   31.71247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190253",
+  "name": "玉堂街道",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.7739,
+   31.86302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190254",
+  "name": "大茅坪镇",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.81129,
+   31.79328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190255",
+  "name": "平梁镇",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.70249,
+   31.87951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190256",
+  "name": "三江镇",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.78356,
+   31.75772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190257",
+  "name": "水宁寺镇",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   107.00998,
+   31.81664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190258",
+  "name": "曾口镇",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.87472,
+   31.76629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190259",
+  "name": "凤溪镇",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.81439,
+   31.55173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190260",
+  "name": "鼎山镇",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.82587,
+   31.60537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190261",
+  "name": "大和乡",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   107.03777,
+   31.87265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190262",
+  "name": "清江镇",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.97132,
+   31.8531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190263",
+  "name": "化成镇",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.89377,
+   31.90946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190264",
+  "name": "白庙乡",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   107.02105,
+   31.97529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190265",
+  "name": "回风街道",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.73544,
+   31.86436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190266",
+  "name": "宕梁街道",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.77873,
+   31.8492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190267",
+  "name": "江北街道",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.75856,
+   31.8589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190268",
+  "name": "西城街道",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.75864,
+   31.8503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190269",
+  "name": "东城街道",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.7674,
+   31.84236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190270",
+  "name": "兴文街道",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.88037,
+   31.84267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190271",
+  "name": "大罗镇",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.90123,
+   31.59647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190272",
+  "name": "天马山镇",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.89955,
+   31.98822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190273",
+  "name": "时新街道",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.8438,
+   31.85216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51190274",
+  "name": "奇章街道",
+  "parentDistrictAdcode": "511902",
+  "center": [
+   106.94515,
+   31.87188
+  ],
+  "radiusMeters": 3000
+ }
+]

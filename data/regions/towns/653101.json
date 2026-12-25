@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "65310150",
+  "name": "英吾斯坦乡 يىڭى ئۆستەڭ",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   76.2427,
+   39.44529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310151",
+  "name": "伯什克然木乡 بەشكىرەم",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   76.12144,
+   39.56183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310152",
+  "name": "恰萨街道 چاسا",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   75.99827,
+   39.45593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310153",
+  "name": "亚瓦格街道 ياۋاغ",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   75.99534,
+   39.47148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310154",
+  "name": "库木德尔瓦扎街道 قۇم دەرۋازاسى",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   75.98635,
+   39.46625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310155",
+  "name": "吾斯塘博依街道 ئۆستەڭ بويى",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   75.98389,
+   39.47068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310156",
+  "name": "色满乡 سەمەن",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   75.94379,
+   39.4799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310157",
+  "name": "夏马勒巴格镇 شامالباغ",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   75.96056,
+   39.45806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310158",
+  "name": "帕哈太克里乡 پاختەكلە",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   75.96692,
+   39.44608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310159",
+  "name": "多来特巴格乡 دۆلەتباغ",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   76.0339,
+   39.44975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310160",
+  "name": "浩罕乡 قوغان",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   76.0276,
+   39.48585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310161",
+  "name": "阿瓦提乡 ئاۋات",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   76.14861,
+   39.48928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310162",
+  "name": "荒地乡 خاڭدى",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   75.94621,
+   39.52095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310163",
+  "name": "乃则尔巴格镇 نەزەرباغ",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   76.0002,
+   39.50206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310164",
+  "name": "阿克喀什乡 ئاققاش",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   76.39561,
+   39.52461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310165",
+  "name": "东湖街道 شەرقىي كۆل",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   76.01037,
+   39.46422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310166",
+  "name": "西域大道街道 غەربىي يۇرت يولى",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   75.97457,
+   39.46806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310167",
+  "name": "西公园街道 غەربىي باغچاسى",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   75.9675,
+   39.47368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65310168",
+  "name": "迎宾大道街道 مەرھابا يولى",
+  "parentDistrictAdcode": "653101",
+  "center": [
+   75.99598,
+   39.48797
+  ],
+  "radiusMeters": 3000
+ }
+]

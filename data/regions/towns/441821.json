@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "44182150",
+  "name": "高岗镇",
+  "parentDistrictAdcode": "441821",
+  "center": [
+   113.58864,
+   24.02061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182151",
+  "name": "迳头镇",
+  "parentDistrictAdcode": "441821",
+  "center": [
+   113.68432,
+   23.96547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182152",
+  "name": "石角镇",
+  "parentDistrictAdcode": "441821",
+  "center": [
+   113.52731,
+   23.86892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182153",
+  "name": "水头镇",
+  "parentDistrictAdcode": "441821",
+  "center": [
+   113.64756,
+   23.87897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182154",
+  "name": "汤塘镇",
+  "parentDistrictAdcode": "441821",
+  "center": [
+   113.47625,
+   23.74035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182155",
+  "name": "龙山镇",
+  "parentDistrictAdcode": "441821",
+  "center": [
+   113.41105,
+   23.73737
+  ],
+  "radiusMeters": 3000
+ }
+]

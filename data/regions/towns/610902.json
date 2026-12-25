@@ -1,0 +1,282 @@
+[
+ {
+  "adcode": "61090250",
+  "name": "双龙镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.94327,
+   32.45524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090251",
+  "name": "坝河镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   109.30484,
+   32.62191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090252",
+  "name": "大竹园镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.73071,
+   32.56173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090253",
+  "name": "牛蹄镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.52455,
+   32.71603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090254",
+  "name": "流水镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.75267,
+   32.59161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090255",
+  "name": "沈坝镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.6467,
+   32.94286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090256",
+  "name": "大河镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.80517,
+   32.9322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090257",
+  "name": "晏坝镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.9548,
+   32.52708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090258",
+  "name": "建民街道",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.95488,
+   32.70511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090259",
+  "name": "谭坝镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.92236,
+   32.88148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090260",
+  "name": "江北街道",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   109.01759,
+   32.70524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090261",
+  "name": "中原镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.7886,
+   33.10175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090262",
+  "name": "石梯镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   109.11491,
+   32.75239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090263",
+  "name": "五里镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.8969,
+   32.72011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090264",
+  "name": "恒口镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.76842,
+   32.7378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090265",
+  "name": "瀛湖镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.89659,
+   32.62034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090266",
+  "name": "关庙镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   109.08443,
+   32.71586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090267",
+  "name": "茨沟镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.96579,
+   32.9284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090268",
+  "name": "吉河镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.99334,
+   32.64397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090269",
+  "name": "叶坪镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.72567,
+   33.15052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090270",
+  "name": "新城街道",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   109.03284,
+   32.68886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090271",
+  "name": "老城街道",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   109.02799,
+   32.69879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090272",
+  "name": "早阳镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   109.13065,
+   32.78062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090273",
+  "name": "县河镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   109.08357,
+   32.62763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090274",
+  "name": "关家镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   109.1763,
+   32.69278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090275",
+  "name": "洪山镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.65822,
+   32.64719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090276",
+  "name": "紫荆镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   108.84556,
+   33.0096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61090277",
+  "name": "张滩镇",
+  "parentDistrictAdcode": "610902",
+  "center": [
+   109.08916,
+   32.68355
+  ],
+  "radiusMeters": 3000
+ }
+]

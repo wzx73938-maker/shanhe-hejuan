@@ -1,0 +1,322 @@
+[
+ {
+  "adcode": "32130250",
+  "name": "郑楼",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.50645,
+   33.78824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130251",
+  "name": "洋河镇",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.38801,
+   33.78179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130252",
+  "name": "龙河镇",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.19948,
+   33.7636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130253",
+  "name": "洋北街道",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.38661,
+   33.83483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130254",
+  "name": "陈集镇",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.32152,
+   33.6916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130255",
+  "name": "屠园镇",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.40831,
+   33.70201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130256",
+  "name": "中扬镇",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.50484,
+   33.69623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130257",
+  "name": "蔡集镇",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.1568,
+   33.97803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130258",
+  "name": "王官集镇",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.09815,
+   33.99393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130259",
+  "name": "南蔡乡",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.31306,
+   33.84106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130260",
+  "name": "埠子镇",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.24201,
+   33.81511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130261",
+  "name": "耿车镇",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.19306,
+   33.9068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130262",
+  "name": "江苏宿城经济开发区（南片区）",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.30876,
+   33.90177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130263",
+  "name": "运河宿迁港产业园",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.34129,
+   33.85201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130264",
+  "name": "幸福街道",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.30074,
+   33.96926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130265",
+  "name": "项里街道",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.29785,
+   33.93678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130266",
+  "name": "宿迁经济技术开发区",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.26754,
+   33.89452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130267",
+  "name": "洋河新区",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.35082,
+   33.79497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130268",
+  "name": "古城街道",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.26746,
+   33.95141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130269",
+  "name": "河滨街道",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.27553,
+   33.97329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130270",
+  "name": "支口街道",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.21745,
+   33.98473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130271",
+  "name": "双庄街道",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.22474,
+   33.95485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130272",
+  "name": "江苏宿城经济开发区（西片区）",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.2054,
+   33.9209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130273",
+  "name": "三棵树街道",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.26561,
+   33.87646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130274",
+  "name": "黄河街道",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.26895,
+   33.9351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130275",
+  "name": "古楚街道",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.24186,
+   33.90511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130276",
+  "name": "苏州宿迁工业园区",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.23264,
+   33.94324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130277",
+  "name": "仓集",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.4871,
+   33.73751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130278",
+  "name": "耿车电子商务产业园",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.15516,
+   33.89754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130279",
+  "name": "宿城区龙河工业园",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.22046,
+   33.76414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130280",
+  "name": "宿城现代农业产业园区",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.25545,
+   33.81673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32130281",
+  "name": "埠子工业园",
+  "parentDistrictAdcode": "321302",
+  "center": [
+   118.25059,
+   33.83197
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "37020350",
+  "name": "兴隆路街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.34493,
+   36.11788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020351",
+  "name": "大港街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.35117,
+   36.09162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020352",
+  "name": "即墨路街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.31893,
+   36.07993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020353",
+  "name": "辽宁路街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.32965,
+   36.08266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020354",
+  "name": "海伦路街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.37724,
+   36.10547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020355",
+  "name": "河西街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.4039,
+   36.12496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020356",
+  "name": "延安路街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.34064,
+   36.072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020357",
+  "name": "登州路街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.34511,
+   36.0765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020358",
+  "name": "敦化路街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.36886,
+   36.08525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020359",
+  "name": "合肥路街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.39937,
+   36.11102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020360",
+  "name": "水清沟街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.38289,
+   36.13011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020361",
+  "name": "台东街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.35229,
+   36.0878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020362",
+  "name": "阜新路街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.36448,
+   36.10251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020363",
+  "name": "洛阳路街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.39049,
+   36.14373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020364",
+  "name": "浮山新区街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.42304,
+   36.09748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020365",
+  "name": "四方街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.36188,
+   36.11051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020366",
+  "name": "宁夏路街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.36646,
+   36.07557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020367",
+  "name": "镇江路街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.36399,
+   36.08249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020368",
+  "name": "辽源路街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.3978,
+   36.09903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020369",
+  "name": "双山街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.39319,
+   36.1136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020370",
+  "name": "湖岛街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.3499,
+   36.12264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020371",
+  "name": "开平路街道",
+  "parentDistrictAdcode": "370203",
+  "center": [
+   120.37592,
+   36.13766
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "22020250",
+  "name": "桦皮厂镇",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.2296,
+   43.9854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020251",
+  "name": "两家子乡",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.27625,
+   44.13593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020252",
+  "name": "土城子乡",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.41195,
+   44.09006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020253",
+  "name": "孤店子镇",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.37778,
+   43.98774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020254",
+  "name": "左家镇",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.14724,
+   44.0244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020255",
+  "name": "九站街道",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.51723,
+   43.91693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020256",
+  "name": "东局子街道",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.59142,
+   43.84482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020257",
+  "name": "哈达湾街道",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.54222,
+   43.88575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020258",
+  "name": "莲花街道",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.56219,
+   43.8723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020259",
+  "name": "民主街道",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.56847,
+   43.86411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020260",
+  "name": "双吉街道",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.41714,
+   44.00163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020261",
+  "name": "通江街道",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.58282,
+   43.88126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020262",
+  "name": "文庙街道",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.57101,
+   43.84288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020263",
+  "name": "新地号街道",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.58476,
+   43.85563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020264",
+  "name": "兴华街道",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.56826,
+   43.88599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020265",
+  "name": "新建街道",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.53097,
+   43.90253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020266",
+  "name": "延安街道",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.58687,
+   43.86736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020267",
+  "name": "延江街道",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.59301,
+   43.87989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020268",
+  "name": "站前街道",
+  "parentDistrictAdcode": "220202",
+  "center": [
+   126.57461,
+   43.85763
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "43020350",
+  "name": "大京",
+  "parentDistrictAdcode": "430203",
+  "center": [
+   113.26872,
+   27.84677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020351",
+  "name": "贺家土街道",
+  "parentDistrictAdcode": "430203",
+  "center": [
+   113.14896,
+   27.84617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020352",
+  "name": "董家塅街道",
+  "parentDistrictAdcode": "430203",
+  "center": [
+   113.18756,
+   27.79088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020353",
+  "name": "建宁街道",
+  "parentDistrictAdcode": "430203",
+  "center": [
+   113.15601,
+   27.82664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020354",
+  "name": "庆云街道",
+  "parentDistrictAdcode": "430203",
+  "center": [
+   113.16113,
+   27.80015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020355",
+  "name": "枫溪街道",
+  "parentDistrictAdcode": "430203",
+  "center": [
+   113.15169,
+   27.77571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020356",
+  "name": "白关镇",
+  "parentDistrictAdcode": "430203",
+  "center": [
+   113.24161,
+   27.81321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020357",
+  "name": "五里墩",
+  "parentDistrictAdcode": "430203",
+  "center": [
+   113.20785,
+   27.80902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020358",
+  "name": "建设街道",
+  "parentDistrictAdcode": "430203",
+  "center": [
+   113.14921,
+   27.84207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020359",
+  "name": "龙泉街道",
+  "parentDistrictAdcode": "430203",
+  "center": [
+   113.17148,
+   27.80476
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "54022450",
+  "name": "萨迦镇",
+  "parentDistrictAdcode": "540224",
+  "center": [
+   88.02281,
+   28.90236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022451",
+  "name": "吉定镇",
+  "parentDistrictAdcode": "540224",
+  "center": [
+   88.36051,
+   29.20964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022452",
+  "name": "扎西岗乡",
+  "parentDistrictAdcode": "540224",
+  "center": [
+   87.98399,
+   28.90415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022453",
+  "name": "雄美乡",
+  "parentDistrictAdcode": "540224",
+  "center": [
+   87.86472,
+   28.58164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022454",
+  "name": "麻布加乡",
+  "parentDistrictAdcode": "540224",
+  "center": [
+   87.85669,
+   28.66689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022455",
+  "name": "扯休乡",
+  "parentDistrictAdcode": "540224",
+  "center": [
+   88.44188,
+   29.17235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022456",
+  "name": "查荣乡",
+  "parentDistrictAdcode": "540224",
+  "center": [
+   88.39466,
+   28.98784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022457",
+  "name": "拉洛乡",
+  "parentDistrictAdcode": "540224",
+  "center": [
+   88.56034,
+   28.88537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022458",
+  "name": "木拉乡",
+  "parentDistrictAdcode": "540224",
+  "center": [
+   88.82394,
+   28.81398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022459",
+  "name": "赛乡",
+  "parentDistrictAdcode": "540224",
+  "center": [
+   88.74401,
+   28.89973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022460",
+  "name": "雄玛乡",
+  "parentDistrictAdcode": "540224",
+  "center": [
+   88.42796,
+   29.05719
+  ],
+  "radiusMeters": 3000
+ }
+]

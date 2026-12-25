@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "62012350",
+  "name": "夏官营镇",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.1757,
+   35.95485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012351",
+  "name": "高崖镇",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.28347,
+   35.69661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012352",
+  "name": "新营镇",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.18508,
+   35.70577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012353",
+  "name": "甘草店镇",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.29051,
+   35.80054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012354",
+  "name": "和平镇",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   103.96896,
+   36.00641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012355",
+  "name": "金崖镇",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.09883,
+   36.0187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012356",
+  "name": "贡井镇",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.37927,
+   36.0559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012357",
+  "name": "马坡乡",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   103.99847,
+   35.78235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012358",
+  "name": "青城镇",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.19212,
+   36.32888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012359",
+  "name": "哈岘乡",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.33144,
+   36.16907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012360",
+  "name": "连搭镇",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.06637,
+   35.91386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012361",
+  "name": "龙泉乡",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.26536,
+   35.62027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012362",
+  "name": "清水驿乡",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.23519,
+   35.87479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012363",
+  "name": "上花岔乡",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.39744,
+   36.20035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012364",
+  "name": "韦营乡",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.40864,
+   35.85171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012365",
+  "name": "小康营乡",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.15104,
+   35.78565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012366",
+  "name": "园子岔乡",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.43746,
+   36.25543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012367",
+  "name": "中连川乡",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.4161,
+   36.02356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012368",
+  "name": "定远镇",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.00661,
+   35.96351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012369",
+  "name": "和平经济开发区",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   103.9737,
+   36.00077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012370",
+  "name": "城关镇",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.11243,
+   35.84284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012371",
+  "name": "榆中生态创新城",
+  "parentDistrictAdcode": "620123",
+  "center": [
+   104.1645,
+   35.93205
+  ],
+  "radiusMeters": 3000
+ }
+]

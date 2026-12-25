@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "52020350",
+  "name": "梭戛乡",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.39464,
+   26.43646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020351",
+  "name": "新华镇",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.46909,
+   26.38417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020352",
+  "name": "龙河镇",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.47059,
+   26.32064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020353",
+  "name": "岩脚镇",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.39586,
+   26.33965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020354",
+  "name": "新场乡",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.2982,
+   26.41306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020355",
+  "name": "牛场乡",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.30623,
+   26.48685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020356",
+  "name": "牂牁镇",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.2362,
+   26.05763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020357",
+  "name": "郎岱镇",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.34533,
+   26.08722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020358",
+  "name": "木岗镇",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.67781,
+   26.17561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020359",
+  "name": "大用镇",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.54598,
+   26.19073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020360",
+  "name": "月亮河乡",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.42571,
+   26.10195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020361",
+  "name": "中寨乡",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.27323,
+   26.14657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020362",
+  "name": "新窑镇",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.37952,
+   26.22874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020363",
+  "name": "关寨镇",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.31108,
+   26.26432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020364",
+  "name": "落别乡",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.5912,
+   26.11583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020365",
+  "name": "塔山街道",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.43903,
+   26.23197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020366",
+  "name": "银壶街道",
+  "parentDistrictAdcode": "520203",
+  "center": [
+   105.46133,
+   26.21248
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "54010350",
+  "name": "柳梧街道",
+  "parentDistrictAdcode": "540103",
+  "center": [
+   91.03285,
+   29.565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010351",
+  "name": "德庆镇",
+  "parentDistrictAdcode": "540103",
+  "center": [
+   90.71358,
+   29.96465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010352",
+  "name": "马镇",
+  "parentDistrictAdcode": "540103",
+  "center": [
+   90.73335,
+   29.85762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010353",
+  "name": "古荣镇 རྒུ་རུམ།",
+  "parentDistrictAdcode": "540103",
+  "center": [
+   90.80032,
+   29.7459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010354",
+  "name": "羊达街道",
+  "parentDistrictAdcode": "540103",
+  "center": [
+   90.95196,
+   29.66339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010355",
+  "name": "乃琼街道",
+  "parentDistrictAdcode": "540103",
+  "center": [
+   90.98824,
+   29.6308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010356",
+  "name": "东嘎街道",
+  "parentDistrictAdcode": "540103",
+  "center": [
+   90.99921,
+   29.64996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010357",
+  "name": "加玛街道",
+  "parentDistrictAdcode": "540103",
+  "center": [
+   90.98366,
+   29.62282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010358",
+  "name": "热玛岗街道",
+  "parentDistrictAdcode": "540103",
+  "center": [
+   91.0874,
+   29.61591
+  ],
+  "radiusMeters": 3000
+ }
+]

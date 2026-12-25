@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "53011150",
+  "name": "官渡街道",
+  "parentDistrictAdcode": "530111",
+  "center": [
+   102.75696,
+   24.95698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011151",
+  "name": "阿拉街道",
+  "parentDistrictAdcode": "530111",
+  "center": [
+   102.77977,
+   24.99864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011152",
+  "name": "大板桥街道",
+  "parentDistrictAdcode": "530111",
+  "center": [
+   102.87837,
+   25.04688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011153",
+  "name": "小板桥街道",
+  "parentDistrictAdcode": "530111",
+  "center": [
+   102.77449,
+   24.97564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011154",
+  "name": "金马街道",
+  "parentDistrictAdcode": "530111",
+  "center": [
+   102.74649,
+   25.03785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011155",
+  "name": "关上街道",
+  "parentDistrictAdcode": "530111",
+  "center": [
+   102.74196,
+   25.01141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011156",
+  "name": "六甲街道",
+  "parentDistrictAdcode": "530111",
+  "center": [
+   102.71043,
+   24.96271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011157",
+  "name": "太和街道",
+  "parentDistrictAdcode": "530111",
+  "center": [
+   102.72088,
+   25.02315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011158",
+  "name": "吴井街道",
+  "parentDistrictAdcode": "530111",
+  "center": [
+   102.7367,
+   25.02633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011159",
+  "name": "矣六街道",
+  "parentDistrictAdcode": "530111",
+  "center": [
+   102.78948,
+   24.94102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011160",
+  "name": "长水航城",
+  "parentDistrictAdcode": "530111",
+  "center": [
+   102.9404,
+   25.07208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011161",
+  "name": "福保",
+  "parentDistrictAdcode": "530111",
+  "center": [
+   102.69501,
+   24.93406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011162",
+  "name": "长水街道",
+  "parentDistrictAdcode": "530111",
+  "center": [
+   102.92756,
+   25.0668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011163",
+  "name": "小哨街道",
+  "parentDistrictAdcode": "530111",
+  "center": [
+   102.95228,
+   25.19346
+  ],
+  "radiusMeters": 3000
+ }
+]

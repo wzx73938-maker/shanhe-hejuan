@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "14012250",
+  "name": "杨兴乡",
+  "parentDistrictAdcode": "140122",
+  "center": [
+   112.89542,
+   38.24885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012251",
+  "name": "大盂镇",
+  "parentDistrictAdcode": "140122",
+  "center": [
+   112.72092,
+   38.17716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012252",
+  "name": "泥屯镇",
+  "parentDistrictAdcode": "140122",
+  "center": [
+   112.54396,
+   38.08897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012253",
+  "name": "东黄水镇",
+  "parentDistrictAdcode": "140122",
+  "center": [
+   112.78712,
+   38.0719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012254",
+  "name": "侯村乡",
+  "parentDistrictAdcode": "140122",
+  "center": [
+   112.65979,
+   38.02564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012255",
+  "name": "高村乡",
+  "parentDistrictAdcode": "140122",
+  "center": [
+   112.68587,
+   38.16591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012256",
+  "name": "西凌井乡",
+  "parentDistrictAdcode": "140122",
+  "center": [
+   112.42217,
+   38.13593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012257",
+  "name": "凌井店乡",
+  "parentDistrictAdcode": "140122",
+  "center": [
+   112.9363,
+   38.05064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012258",
+  "name": "黄寨镇",
+  "parentDistrictAdcode": "140122",
+  "center": [
+   112.71919,
+   38.09766
+  ],
+  "radiusMeters": 3000
+ }
+]

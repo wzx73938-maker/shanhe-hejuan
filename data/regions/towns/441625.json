@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "44162550",
+  "name": "仙塘镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.76862,
+   23.82229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162551",
+  "name": "灯塔镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.79226,
+   24.01175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162552",
+  "name": "黄村镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   115.22589,
+   23.82686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162553",
+  "name": "涧头镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.70532,
+   24.04863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162554",
+  "name": "骆湖镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.87782,
+   24.04338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162555",
+  "name": "顺天镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.76746,
+   24.09993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162556",
+  "name": "黄田镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.98463,
+   23.87617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162557",
+  "name": "康禾镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   115.08028,
+   23.77867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162558",
+  "name": "蓝口镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   115.086,
+   23.94784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162559",
+  "name": "义合镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.8703,
+   23.84046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162560",
+  "name": "柳城镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   115.12443,
+   24.03029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162561",
+  "name": "上莞镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.99835,
+   24.09586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162562",
+  "name": "曾田镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.98629,
+   24.01977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162563",
+  "name": "锡场镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.45717,
+   23.92677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162564",
+  "name": "叶潭镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   115.18408,
+   23.90525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162565",
+  "name": "双江镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.71729,
+   23.94785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162566",
+  "name": "新港镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.64059,
+   23.77988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162567",
+  "name": "新回龙镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.38499,
+   23.75228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162568",
+  "name": "半江镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.55919,
+   24.03584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162569",
+  "name": "船塘镇",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.94529,
+   24.16238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162570",
+  "name": "漳溪乡",
+  "parentDistrictAdcode": "441625",
+  "center": [
+   114.92714,
+   24.09983
+  ],
+  "radiusMeters": 3000
+ }
+]

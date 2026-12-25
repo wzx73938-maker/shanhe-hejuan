@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "23030250",
+  "name": "红星乡",
+  "parentDistrictAdcode": "230302",
+  "center": [
+   130.96778,
+   45.27642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030251",
+  "name": "西郊乡",
+  "parentDistrictAdcode": "230302",
+  "center": [
+   130.95415,
+   45.32173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030252",
+  "name": "立新街道",
+  "parentDistrictAdcode": "230302",
+  "center": [
+   130.93385,
+   45.24056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030253",
+  "name": "东风街道",
+  "parentDistrictAdcode": "230302",
+  "center": [
+   130.99422,
+   45.29787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030254",
+  "name": "红军路街道",
+  "parentDistrictAdcode": "230302",
+  "center": [
+   130.97961,
+   45.3091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030255",
+  "name": "南山街道",
+  "parentDistrictAdcode": "230302",
+  "center": [
+   130.96521,
+   45.28849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030256",
+  "name": "向阳街道",
+  "parentDistrictAdcode": "230302",
+  "center": [
+   130.97662,
+   45.29854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030257",
+  "name": "西鸡西街道",
+  "parentDistrictAdcode": "230302",
+  "center": [
+   130.95707,
+   45.31265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030258",
+  "name": "西山街道",
+  "parentDistrictAdcode": "230302",
+  "center": [
+   130.96442,
+   45.30316
+  ],
+  "radiusMeters": 3000
+ }
+]

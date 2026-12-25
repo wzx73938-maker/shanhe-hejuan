@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "44152150",
+  "name": "公平镇",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.39543,
+   23.05915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152151",
+  "name": "黄羌镇",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.4207,
+   23.15345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152152",
+  "name": "赤坑镇",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.46275,
+   22.85188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152153",
+  "name": "可塘镇",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.46668,
+   22.95419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152154",
+  "name": "陶河镇",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.39797,
+   22.8965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152155",
+  "name": "平东镇",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.48217,
+   23.09872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152156",
+  "name": "鹅埠街道",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.00378,
+   22.82548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152157",
+  "name": "梅陇镇",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.21948,
+   22.89763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152158",
+  "name": "赤石街道",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.07348,
+   22.87464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152159",
+  "name": "联安镇",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.29793,
+   22.91315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152160",
+  "name": "城东镇",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.35148,
+   22.97505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152161",
+  "name": "鲘门街道",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.16248,
+   22.81182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152162",
+  "name": "小漠街道",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.0382,
+   22.77473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152163",
+  "name": "大湖镇",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.56456,
+   22.83122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152164",
+  "name": "附城镇",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.33503,
+   22.95772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152165",
+  "name": "海城镇",
+  "parentDistrictAdcode": "441521",
+  "center": [
+   115.32336,
+   22.96339
+  ],
+  "radiusMeters": 3000
+ }
+]

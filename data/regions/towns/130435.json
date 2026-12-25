@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13043550",
+  "name": "依庄乡",
+  "parentDistrictAdcode": "130435",
+  "center": [
+   115.16864,
+   36.62417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043551",
+  "name": "第四疃镇",
+  "parentDistrictAdcode": "130435",
+  "center": [
+   115.0058,
+   36.87353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043552",
+  "name": "河南疃镇",
+  "parentDistrictAdcode": "130435",
+  "center": [
+   115.02588,
+   36.93589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043553",
+  "name": "槐桥镇",
+  "parentDistrictAdcode": "130435",
+  "center": [
+   115.06228,
+   36.78422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043554",
+  "name": "白寨镇",
+  "parentDistrictAdcode": "130435",
+  "center": [
+   114.95358,
+   36.71475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043555",
+  "name": "南里岳镇",
+  "parentDistrictAdcode": "130435",
+  "center": [
+   115.0222,
+   36.72192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043556",
+  "name": "大河道乡",
+  "parentDistrictAdcode": "130435",
+  "center": [
+   114.92811,
+   36.67648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043557",
+  "name": "曲周镇",
+  "parentDistrictAdcode": "130435",
+  "center": [
+   114.95234,
+   36.7748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043558",
+  "name": "侯村镇",
+  "parentDistrictAdcode": "130435",
+  "center": [
+   115.12741,
+   36.63911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043559",
+  "name": "安寨镇",
+  "parentDistrictAdcode": "130435",
+  "center": [
+   114.98164,
+   36.67136
+  ],
+  "radiusMeters": 3000
+ }
+]

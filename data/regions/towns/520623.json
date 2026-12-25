@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "52062350",
+  "name": "汤山街道",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.23119,
+   27.51888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062351",
+  "name": "枫香乡",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.31408,
+   27.47957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062352",
+  "name": "甘溪乡",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.13538,
+   27.41382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062353",
+  "name": "国荣乡",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.13623,
+   27.47227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062354",
+  "name": "花桥镇",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.33628,
+   27.53157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062355",
+  "name": "坪山乡",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.2222,
+   27.39177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062356",
+  "name": "青阳乡",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.46082,
+   27.44037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062357",
+  "name": "五德镇",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.37334,
+   27.42622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062358",
+  "name": "中坝街道",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.18965,
+   27.45695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062359",
+  "name": "本庄镇",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   107.92007,
+   27.53928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062360",
+  "name": "河坝镇",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   107.82529,
+   27.37854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062361",
+  "name": "聚凤乡",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   107.96813,
+   27.37325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062362",
+  "name": "大沙坝乡",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.25639,
+   27.62368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062363",
+  "name": "龙井乡",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.14403,
+   27.56224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062364",
+  "name": "龙塘镇",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.16247,
+   27.60822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062365",
+  "name": "坪地场乡",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.32426,
+   27.64354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062366",
+  "name": "石固乡",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.44534,
+   27.56602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062367",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.03132,
+   27.48184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062368",
+  "name": "泉都街道",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.22077,
+   27.50694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062369",
+  "name": "龙川街道",
+  "parentDistrictAdcode": "520623",
+  "center": [
+   108.23718,
+   27.57859
+  ],
+  "radiusMeters": 3000
+ }
+]

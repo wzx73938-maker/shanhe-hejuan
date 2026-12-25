@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13092450",
+  "name": "小山乡",
+  "parentDistrictAdcode": "130924",
+  "center": [
+   117.58921,
+   38.1799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092451",
+  "name": "香坊乡",
+  "parentDistrictAdcode": "130924",
+  "center": [
+   117.65562,
+   38.08824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092452",
+  "name": "赵毛陶镇",
+  "parentDistrictAdcode": "130924",
+  "center": [
+   117.38349,
+   38.10793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092453",
+  "name": "青锋农场",
+  "parentDistrictAdcode": "130924",
+  "center": [
+   117.66343,
+   38.2587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092454",
+  "name": "海兴县农场",
+  "parentDistrictAdcode": "130924",
+  "center": [
+   117.41204,
+   38.07403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092455",
+  "name": "青先农场",
+  "parentDistrictAdcode": "130924",
+  "center": [
+   117.59165,
+   38.13078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092456",
+  "name": "高湾镇",
+  "parentDistrictAdcode": "130924",
+  "center": [
+   117.4743,
+   38.04014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092457",
+  "name": "张会亭镇",
+  "parentDistrictAdcode": "130924",
+  "center": [
+   117.50133,
+   37.96316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092458",
+  "name": "辛集镇",
+  "parentDistrictAdcode": "130924",
+  "center": [
+   117.58921,
+   38.08643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092459",
+  "name": "苏基镇",
+  "parentDistrictAdcode": "130924",
+  "center": [
+   117.50546,
+   38.14367
+  ],
+  "radiusMeters": 3000
+ }
+]

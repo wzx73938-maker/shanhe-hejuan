@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "65400450",
+  "name": "伊车嘎善乡",
+  "parentDistrictAdcode": "654004",
+  "center": [
+   80.6491,
+   44.24036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400451",
+  "name": "兵团六十一团",
+  "parentDistrictAdcode": "654004",
+  "center": [
+   80.55651,
+   44.2479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400452",
+  "name": "金边镇",
+  "parentDistrictAdcode": "654004",
+  "center": [
+   80.46718,
+   44.16691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400453",
+  "name": "兴城街道",
+  "parentDistrictAdcode": "654004",
+  "center": [
+   80.57035,
+   44.18676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400454",
+  "name": "格干沟牧场",
+  "parentDistrictAdcode": "654004",
+  "center": [
+   80.52372,
+   44.27689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400455",
+  "name": "工业园区街道",
+  "parentDistrictAdcode": "654004",
+  "center": [
+   80.42475,
+   44.17166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400456",
+  "name": "亚欧西路街道",
+  "parentDistrictAdcode": "654004",
+  "center": [
+   80.41027,
+   44.19511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400457",
+  "name": "亚欧东路街道",
+  "parentDistrictAdcode": "654004",
+  "center": [
+   80.42148,
+   44.20731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400458",
+  "name": "卡拉苏街道",
+  "parentDistrictAdcode": "654004",
+  "center": [
+   80.41129,
+   44.21312
+  ],
+  "radiusMeters": 3000
+ }
+]

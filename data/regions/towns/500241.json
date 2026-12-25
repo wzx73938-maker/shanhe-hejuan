@@ -1,0 +1,302 @@
+[
+ {
+  "adcode": "50024150",
+  "name": "龙池镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.05399,
+   28.60665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024151",
+  "name": "洪安镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.27102,
+   28.49764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024152",
+  "name": "兰桥镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   108.99753,
+   28.18326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024153",
+  "name": "隘口镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   108.80698,
+   28.32598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024154",
+  "name": "孝溪乡",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   108.91452,
+   28.37576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024155",
+  "name": "岑溪乡",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.11371,
+   28.34109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024156",
+  "name": "官庄街道",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.01448,
+   28.50538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024157",
+  "name": "梅江镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.03153,
+   28.26008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024158",
+  "name": "清溪场街道",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   108.91117,
+   28.40303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024159",
+  "name": "溶溪镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   108.8829,
+   28.51886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024160",
+  "name": "石耶镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.06164,
+   28.37826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024161",
+  "name": "雅江镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.1828,
+   28.45602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024162",
+  "name": "中平乡",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.13405,
+   28.41274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024163",
+  "name": "巴家乡",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.06664,
+   28.21456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024164",
+  "name": "膏田镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   108.84454,
+   28.48579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024165",
+  "name": "钟灵镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   108.96127,
+   28.29168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024166",
+  "name": "峨溶镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.29176,
+   28.56888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024167",
+  "name": "溪口镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   108.92233,
+   28.59688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024168",
+  "name": "里仁镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.18312,
+   28.67982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024169",
+  "name": "平凯街道",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.00533,
+   28.42964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024170",
+  "name": "石堤镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.19719,
+   28.74935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024171",
+  "name": "涌洞镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.12704,
+   28.6085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024172",
+  "name": "大溪镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.17346,
+   28.7975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024173",
+  "name": "海洋乡",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.12144,
+   28.73071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024174",
+  "name": "妙泉镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.00935,
+   28.64148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024175",
+  "name": "宋农镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   109.11027,
+   28.67314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024176",
+  "name": "乌杨街道",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   108.97516,
+   28.45266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024177",
+  "name": "龙凤坝镇",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   108.85125,
+   28.37433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024178",
+  "name": "龙凤村",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   108.85139,
+   28.37426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024179",
+  "name": "中和街道",
+  "parentDistrictAdcode": "500241",
+  "center": [
+   108.99539,
+   28.45169
+  ],
+  "radiusMeters": 3000
+ }
+]

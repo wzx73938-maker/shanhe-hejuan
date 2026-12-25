@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "41078250",
+  "name": "薄壁镇",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.52331,
+   35.44955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078251",
+  "name": "南寨镇",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.70727,
+   35.76995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078252",
+  "name": "沙窑乡",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.65512,
+   35.74229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078253",
+  "name": "西平罗乡",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.72328,
+   35.71115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078254",
+  "name": "百泉镇",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.78978,
+   35.48279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078255",
+  "name": "常村镇",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.87099,
+   35.48408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078256",
+  "name": "南村镇",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.74529,
+   35.67345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078257",
+  "name": "上八里镇",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.60712,
+   35.53548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078258",
+  "name": "吴村镇",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.48843,
+   35.36098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078259",
+  "name": "峪河镇",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.59711,
+   35.36095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078260",
+  "name": "张村乡",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.90693,
+   35.52338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078261",
+  "name": "洪洲乡",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.68759,
+   35.53597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078262",
+  "name": "高庄乡",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.75565,
+   35.55321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078263",
+  "name": "黄水乡",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.69369,
+   35.5952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078264",
+  "name": "冀屯镇",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.62152,
+   35.39084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078265",
+  "name": "拍石头乡",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.80839,
+   35.59649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078266",
+  "name": "孟庄镇",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.83429,
+   35.43052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078267",
+  "name": "北云门镇",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.74191,
+   35.43164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078268",
+  "name": "占城镇",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.69018,
+   35.37498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078269",
+  "name": "赵固镇",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.68215,
+   35.44187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078270",
+  "name": "胡桥街道",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.79064,
+   35.44468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078271",
+  "name": "城关街道",
+  "parentDistrictAdcode": "410782",
+  "center": [
+   113.80918,
+   35.45693
+  ],
+  "radiusMeters": 3000
+ }
+]

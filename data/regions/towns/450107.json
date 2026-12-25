@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "45010750",
+  "name": "双定镇",
+  "parentDistrictAdcode": "450107",
+  "center": [
+   108.11333,
+   22.99614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010751",
+  "name": "金陵镇",
+  "parentDistrictAdcode": "450107",
+  "center": [
+   108.04938,
+   22.92011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010752",
+  "name": "安吉街道",
+  "parentDistrictAdcode": "450107",
+  "center": [
+   108.29494,
+   22.88361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010753",
+  "name": "北湖街道",
+  "parentDistrictAdcode": "450107",
+  "center": [
+   108.31823,
+   22.85978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010754",
+  "name": "衡阳街道",
+  "parentDistrictAdcode": "450107",
+  "center": [
+   108.30216,
+   22.85148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010755",
+  "name": "上尧街道",
+  "parentDistrictAdcode": "450107",
+  "center": [
+   108.25174,
+   22.83792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010756",
+  "name": "心圩街道",
+  "parentDistrictAdcode": "450107",
+  "center": [
+   108.26092,
+   22.86637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010757",
+  "name": "西乡塘街道",
+  "parentDistrictAdcode": "450107",
+  "center": [
+   108.29247,
+   22.83273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010758",
+  "name": "安宁街道",
+  "parentDistrictAdcode": "450107",
+  "center": [
+   108.31343,
+   22.87689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010759",
+  "name": "华强街道",
+  "parentDistrictAdcode": "450107",
+  "center": [
+   108.31308,
+   22.81963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010760",
+  "name": "石埠街道",
+  "parentDistrictAdcode": "450107",
+  "center": [
+   108.1863,
+   22.82028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010761",
+  "name": "新阳街道",
+  "parentDistrictAdcode": "450107",
+  "center": [
+   108.30197,
+   22.81339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010762",
+  "name": "坛洛镇",
+  "parentDistrictAdcode": "450107",
+  "center": [
+   107.97804,
+   22.91982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010763",
+  "name": "南宁高新技术产业开发区",
+  "parentDistrictAdcode": "450107",
+  "center": [
+   108.27529,
+   22.85602
+  ],
+  "radiusMeters": 3000
+ }
+]

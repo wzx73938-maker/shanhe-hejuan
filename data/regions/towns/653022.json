@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "65302250",
+  "name": "克孜勒陶镇 قىزىلتو / قىزىلتوو",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   76.07212,
+   38.55357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302251",
+  "name": "恰尔隆镇 چارلۇڭ / چارلىڭ",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   75.9404,
+   38.03254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302252",
+  "name": "木吉乡 مۇجى / موجۇ",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   74.43537,
+   39.00298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302253",
+  "name": "布伦口乡 بۇلۇڭكۆل / بۇلۇڭكۅل",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   74.9571,
+   38.65788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302254",
+  "name": "巴仁乡 بارىن",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   75.78931,
+   39.09936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302255",
+  "name": "奥依塔克镇 ئويتاغ / ويتوو",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   75.55671,
+   39.00424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302256",
+  "name": "皮拉勒乡 پىلال",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   75.85606,
+   39.18793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302257",
+  "name": "喀热开其克乡 قاراكېچىك / قاراكەچۉۉ",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   75.68354,
+   39.28126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302258",
+  "name": "加马铁力克乡 جامالتېرەك / جامالتەرەك",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   76.09697,
+   39.20686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302259",
+  "name": "玉麦镇 ئۈجمە / ۉجمۉ",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   75.97365,
+   39.1273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302260",
+  "name": "阿克陶镇 ئاقتو بازىرى / ﺍﻗﺘﻮﻭ شاارچاسى",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   75.95477,
+   39.15205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302261",
+  "name": "塔尔塔吉克族乡 تار",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   76.0425,
+   37.84606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302262",
+  "name": "阿克达拉牧场 ئاقدالا / اقدالا",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   75.99998,
+   38.46039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302263",
+  "name": "克孜勒苏自治州林场 ۋىلايەتلىك ئورمانچىلىق مەيدانى / ايماقتىق توقوي چارباسى مايدانى",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   75.31949,
+   38.96578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302264",
+  "name": "托尔塔依农场 تۇرتاي",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   76.0011,
+   39.21562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302265",
+  "name": "阿克陶县原种场 ئەسلى ئۇرۇمچىلىق مەيدانى‎ / تۇپقۇ اسىل تۇقۇم مايدانى",
+  "parentDistrictAdcode": "653022",
+  "center": [
+   75.90433,
+   39.15397
+  ],
+  "radiusMeters": 3000
+ }
+]

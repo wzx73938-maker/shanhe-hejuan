@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "63262250",
+  "name": "多贡麻乡",
+  "parentDistrictAdcode": "632622",
+  "center": [
+   100.59644,
+   33.09374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262251",
+  "name": "玛柯河乡",
+  "parentDistrictAdcode": "632622",
+  "center": [
+   100.47916,
+   33.08163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262252",
+  "name": "江日堂乡",
+  "parentDistrictAdcode": "632622",
+  "center": [
+   100.77343,
+   32.91702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262253",
+  "name": "达卡乡",
+  "parentDistrictAdcode": "632622",
+  "center": [
+   100.06856,
+   32.99296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262254",
+  "name": "吉卡乡",
+  "parentDistrictAdcode": "632622",
+  "center": [
+   100.28213,
+   32.81673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262255",
+  "name": "知钦乡",
+  "parentDistrictAdcode": "632622",
+  "center": [
+   100.49578,
+   32.65835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262256",
+  "name": "亚尔堂乡",
+  "parentDistrictAdcode": "632622",
+  "center": [
+   100.7849,
+   32.76057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262257",
+  "name": "灯塔乡",
+  "parentDistrictAdcode": "632622",
+  "center": [
+   100.93499,
+   32.68505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262258",
+  "name": "赛来塘镇",
+  "parentDistrictAdcode": "632622",
+  "center": [
+   100.73757,
+   32.93436
+  ],
+  "radiusMeters": 3000
+ }
+]

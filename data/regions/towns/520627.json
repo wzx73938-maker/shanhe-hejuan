@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "52062750",
+  "name": "洪渡镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.30363,
+   29.01364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062751",
+  "name": "板场镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.37342,
+   28.42781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062752",
+  "name": "甘溪镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.42603,
+   28.39088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062753",
+  "name": "后坪乡",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.1474,
+   28.98479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062754",
+  "name": "官舟镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.34664,
+   28.55178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062755",
+  "name": "黑水镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.44415,
+   28.59118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062756",
+  "name": "黄土镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.26822,
+   28.70068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062757",
+  "name": "客田镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.25575,
+   28.88835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062758",
+  "name": "淇滩镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.46009,
+   28.47722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062759",
+  "name": "沙子街道",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.54197,
+   28.55369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062760",
+  "name": "思渠镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.34455,
+   28.67131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062761",
+  "name": "塘坝镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.23727,
+   29.00234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062762",
+  "name": "晓景乡",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.57771,
+   28.41898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062763",
+  "name": "新景镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.30347,
+   28.88385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062764",
+  "name": "中界镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.53943,
+   28.48699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062765",
+  "name": "夹石镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.33597,
+   28.32994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062766",
+  "name": "泉坝镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.19422,
+   28.51711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062767",
+  "name": "土地坳镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.21627,
+   28.45735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062768",
+  "name": "中寨镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.17205,
+   28.60111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062769",
+  "name": "谯家镇",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.45151,
+   28.30082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062770",
+  "name": "祐溪街道",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.49116,
+   28.51789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062771",
+  "name": "和平街道",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.49392,
+   28.55825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062772",
+  "name": "团结街道",
+  "parentDistrictAdcode": "520627",
+  "center": [
+   108.49869,
+   28.55745
+  ],
+  "radiusMeters": 3000
+ }
+]

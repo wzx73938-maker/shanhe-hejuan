@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "35062450",
+  "name": "南诏镇",
+  "parentDistrictAdcode": "350624",
+  "center": [
+   117.18667,
+   23.70641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062451",
+  "name": "秀篆镇",
+  "parentDistrictAdcode": "350624",
+  "center": [
+   116.96799,
+   24.09674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062452",
+  "name": "太平镇",
+  "parentDistrictAdcode": "350624",
+  "center": [
+   117.02259,
+   23.89824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062453",
+  "name": "桥东镇",
+  "parentDistrictAdcode": "350624",
+  "center": [
+   117.19558,
+   23.70246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062454",
+  "name": "梅岭镇",
+  "parentDistrictAdcode": "350624",
+  "center": [
+   117.26439,
+   23.65825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062455",
+  "name": "霞葛镇",
+  "parentDistrictAdcode": "350624",
+  "center": [
+   117.021,
+   23.98794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062456",
+  "name": "官陂镇",
+  "parentDistrictAdcode": "350624",
+  "center": [
+   117.07147,
+   24.01583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062457",
+  "name": "白洋乡",
+  "parentDistrictAdcode": "350624",
+  "center": [
+   117.10075,
+   23.73323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062458",
+  "name": "西潭镇",
+  "parentDistrictAdcode": "350624",
+  "center": [
+   117.12956,
+   23.75545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062459",
+  "name": "深桥镇",
+  "parentDistrictAdcode": "350624",
+  "center": [
+   117.15253,
+   23.72047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062460",
+  "name": "金星乡",
+  "parentDistrictAdcode": "350624",
+  "center": [
+   117.26017,
+   23.75799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062461",
+  "name": "四都镇",
+  "parentDistrictAdcode": "350624",
+  "center": [
+   117.27837,
+   23.78097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062462",
+  "name": "梅洲乡",
+  "parentDistrictAdcode": "350624",
+  "center": [
+   117.31825,
+   23.80602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062463",
+  "name": "红星乡",
+  "parentDistrictAdcode": "350624",
+  "center": [
+   117.10406,
+   23.86769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062464",
+  "name": "建设乡",
+  "parentDistrictAdcode": "350624",
+  "center": [
+   117.10579,
+   23.79854
+  ],
+  "radiusMeters": 3000
+ }
+]

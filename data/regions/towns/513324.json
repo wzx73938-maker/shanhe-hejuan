@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "51332450",
+  "name": "呷尔镇",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   101.50887,
+   28.99726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332451",
+  "name": "汤古镇",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   101.50703,
+   29.13306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332452",
+  "name": "朵洛彝族乡",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   101.82266,
+   28.62157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332453",
+  "name": "乃渠镇",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   101.67689,
+   28.75625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332454",
+  "name": "三垭镇",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   101.91007,
+   28.69747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332455",
+  "name": "雪洼龙镇",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   101.71942,
+   28.69045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332456",
+  "name": "乌拉溪镇",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   101.66432,
+   28.61731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332457",
+  "name": "小金彝族乡",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   101.92607,
+   28.65796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332458",
+  "name": "烟袋镇",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   101.74565,
+   28.4739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332459",
+  "name": "八窝龙乡",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   101.18629,
+   28.86042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332460",
+  "name": "洪坝乡",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   102.0388,
+   29.22855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332461",
+  "name": "魁多镇",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   101.7259,
+   28.44507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332462",
+  "name": "三岩龙乡",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   101.27702,
+   28.77875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332463",
+  "name": "上团乡",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   101.2361,
+   29.07056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332464",
+  "name": "湾坝镇",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   102.05331,
+   29.07139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332465",
+  "name": "子耳彝族乡",
+  "parentDistrictAdcode": "513324",
+  "center": [
+   101.64643,
+   28.3646
+  ],
+  "radiusMeters": 3000
+ }
+]

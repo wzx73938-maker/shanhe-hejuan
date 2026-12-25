@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "32011550",
+  "name": "禄口街道",
+  "parentDistrictAdcode": "320115",
+  "center": [
+   118.86502,
+   31.77425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011551",
+  "name": "江宁街道",
+  "parentDistrictAdcode": "320115",
+  "center": [
+   118.60856,
+   31.8685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011552",
+  "name": "谷里街道",
+  "parentDistrictAdcode": "320115",
+  "center": [
+   118.69487,
+   31.86173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011553",
+  "name": "汤山街道",
+  "parentDistrictAdcode": "320115",
+  "center": [
+   119.05869,
+   32.05845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011554",
+  "name": "横溪街道",
+  "parentDistrictAdcode": "320115",
+  "center": [
+   118.78219,
+   31.72096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011555",
+  "name": "秣陵街道",
+  "parentDistrictAdcode": "320115",
+  "center": [
+   118.84168,
+   31.83065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011556",
+  "name": "湖熟街道",
+  "parentDistrictAdcode": "320115",
+  "center": [
+   118.98482,
+   31.86022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011557",
+  "name": "麒麟街道",
+  "parentDistrictAdcode": "320115",
+  "center": [
+   118.92633,
+   32.05085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011558",
+  "name": "淳化街道",
+  "parentDistrictAdcode": "320115",
+  "center": [
+   119.06572,
+   31.93843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011559",
+  "name": "东山街道",
+  "parentDistrictAdcode": "320115",
+  "center": [
+   118.83073,
+   31.95323
+  ],
+  "radiusMeters": 3000
+ }
+]

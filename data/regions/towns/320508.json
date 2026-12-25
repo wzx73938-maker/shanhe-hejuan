@@ -1,0 +1,302 @@
+[
+ {
+  "adcode": "32050850",
+  "name": "沧浪街道",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.61926,
+   31.29691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050851",
+  "name": "双塔街道",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.62835,
+   31.30138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050852",
+  "name": "吴门桥街道",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.61463,
+   31.28459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050853",
+  "name": "平江街道",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.6339,
+   31.32036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050854",
+  "name": "苏锦街道",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.60599,
+   31.33503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050855",
+  "name": "金阊街道",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.57959,
+   31.30405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050856",
+  "name": "虎丘街道",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.58083,
+   31.32415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050857",
+  "name": "白洋湾街道",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.5475,
+   31.36313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050858",
+  "name": "沧浪新城",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.59747,
+   31.26883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050859",
+  "name": "平江新城",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.61332,
+   31.34129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050860",
+  "name": "金阊新城",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.55442,
+   31.34935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050861",
+  "name": "葑门",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.64602,
+   31.29803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050862",
+  "name": "府前",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.61759,
+   31.30049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050863",
+  "name": "公园",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.6269,
+   31.30603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050864",
+  "name": "南门",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.62332,
+   31.29002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050865",
+  "name": "胥江",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.6023,
+   31.29493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050866",
+  "name": "山塘",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.60161,
+   31.31878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050867",
+  "name": "桃坞",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.61315,
+   31.31987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050868",
+  "name": "金门",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.61486,
+   31.31466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050869",
+  "name": "彩香",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.59348,
+   31.30168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050870",
+  "name": "石路",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.60193,
+   31.31019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050871",
+  "name": "三元",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.58,
+   31.29974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050872",
+  "name": "留园",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.58966,
+   31.31598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050873",
+  "name": "观前",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.62617,
+   31.31137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050874",
+  "name": "皮市街",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.62437,
+   31.31819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050875",
+  "name": "娄门",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.6436,
+   31.3211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050876",
+  "name": "东北街",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.63454,
+   31.32409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050877",
+  "name": "北寺塔",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.62059,
+   31.32139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050878",
+  "name": "平江路",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.63388,
+   31.31277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050879",
+  "name": "长青",
+  "parentDistrictAdcode": "320508",
+  "center": [
+   120.56923,
+   31.34615
+  ],
+  "radiusMeters": 3000
+ }
+]

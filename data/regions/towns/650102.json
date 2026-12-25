@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "65010250",
+  "name": "大湾",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.63811,
+   43.77069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010251",
+  "name": "东门街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.63273,
+   43.79938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010252",
+  "name": "和平路街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.63332,
+   43.78602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010253",
+  "name": "红雁街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.64812,
+   43.74024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010254",
+  "name": "碱泉街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.6456,
+   43.80104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010255",
+  "name": "解放北路街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.62377,
+   43.79595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010256",
+  "name": "解放南路街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.61533,
+   43.7885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010257",
+  "name": "青年路街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.62489,
+   43.8063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010258",
+  "name": "胜利路街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.61846,
+   43.76695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010259",
+  "name": "团结路街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.61922,
+   43.77778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010260",
+  "name": "幸福路街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.65407,
+   43.78162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010261",
+  "name": "新华北路街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.61327,
+   43.79767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010262",
+  "name": "新华南路街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.60952,
+   43.7791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010263",
+  "name": "延安路街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.64651,
+   43.76417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010264",
+  "name": "燕儿窝街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.59795,
+   43.73913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010265",
+  "name": "东泉路街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.65282,
+   43.79705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010266",
+  "name": "黑甲山街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.63198,
+   43.77917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010267",
+  "name": "二道桥街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.621,
+   43.78537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010268",
+  "name": "赛马场街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.62066,
+   43.74944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010269",
+  "name": "大湾街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.64356,
+   43.75262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010270",
+  "name": "南湾街街道",
+  "parentDistrictAdcode": "650102",
+  "center": [
+   87.63415,
+   43.76745
+  ],
+  "radiusMeters": 3000
+ }
+]

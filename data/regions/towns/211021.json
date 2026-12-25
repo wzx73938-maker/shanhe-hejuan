@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "21102150",
+  "name": "刘二堡镇",
+  "parentDistrictAdcode": "211021",
+  "center": [
+   122.91625,
+   41.22497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21102151",
+  "name": "穆家镇",
+  "parentDistrictAdcode": "211021",
+  "center": [
+   122.79938,
+   41.1063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21102152",
+  "name": "唐马寨镇",
+  "parentDistrictAdcode": "211021",
+  "center": [
+   122.73621,
+   41.18266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21102153",
+  "name": "河栏镇",
+  "parentDistrictAdcode": "211021",
+  "center": [
+   123.42312,
+   40.98894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21102154",
+  "name": "甜水乡",
+  "parentDistrictAdcode": "211021",
+  "center": [
+   123.5712,
+   40.99273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21102155",
+  "name": "黄泥洼镇",
+  "parentDistrictAdcode": "211021",
+  "center": [
+   122.90967,
+   41.33763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21102156",
+  "name": "首山镇",
+  "parentDistrictAdcode": "211021",
+  "center": [
+   123.08019,
+   41.21404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21102157",
+  "name": "吉洞峪乡",
+  "parentDistrictAdcode": "211021",
+  "center": [
+   123.14851,
+   40.80967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21102158",
+  "name": "隆昌镇",
+  "parentDistrictAdcode": "211021",
+  "center": [
+   123.15259,
+   40.88475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21102159",
+  "name": "下达河乡",
+  "parentDistrictAdcode": "211021",
+  "center": [
+   123.28342,
+   41.00062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21102160",
+  "name": "八会镇",
+  "parentDistrictAdcode": "211021",
+  "center": [
+   123.20549,
+   40.9354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21102161",
+  "name": "柳壕镇",
+  "parentDistrictAdcode": "211021",
+  "center": [
+   122.87193,
+   41.25133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21102162",
+  "name": "寒岭镇",
+  "parentDistrictAdcode": "211021",
+  "center": [
+   123.55471,
+   41.18241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21102163",
+  "name": "小北河镇",
+  "parentDistrictAdcode": "211021",
+  "center": [
+   122.8457,
+   41.36199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21102164",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "211021",
+  "center": [
+   123.03204,
+   41.22398
+  ],
+  "radiusMeters": 3000
+ }
+]

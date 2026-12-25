@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "41100250",
+  "name": "半截河街道",
+  "parentDistrictAdcode": "411002",
+  "center": [
+   113.85089,
+   34.02315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100251",
+  "name": "北大街道",
+  "parentDistrictAdcode": "411002",
+  "center": [
+   113.82639,
+   34.0384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100252",
+  "name": "丁庄街道",
+  "parentDistrictAdcode": "411002",
+  "center": [
+   113.81899,
+   34.05062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100253",
+  "name": "东大街道",
+  "parentDistrictAdcode": "411002",
+  "center": [
+   113.83296,
+   34.0293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100254",
+  "name": "高桥营街道",
+  "parentDistrictAdcode": "411002",
+  "center": [
+   113.815,
+   34.06663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100255",
+  "name": "南关街道",
+  "parentDistrictAdcode": "411002",
+  "center": [
+   113.82916,
+   34.01684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100256",
+  "name": "颍昌街道",
+  "parentDistrictAdcode": "411002",
+  "center": [
+   113.78008,
+   34.03417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100257",
+  "name": "文峰街道",
+  "parentDistrictAdcode": "411002",
+  "center": [
+   113.84369,
+   34.02309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100258",
+  "name": "五一路街道",
+  "parentDistrictAdcode": "411002",
+  "center": [
+   113.81077,
+   34.0179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100259",
+  "name": "西大街道",
+  "parentDistrictAdcode": "411002",
+  "center": [
+   113.8248,
+   34.02977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100260",
+  "name": "西关街道",
+  "parentDistrictAdcode": "411002",
+  "center": [
+   113.80782,
+   34.03388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100261",
+  "name": "新兴街道",
+  "parentDistrictAdcode": "411002",
+  "center": [
+   113.82181,
+   34.00402
+  ],
+  "radiusMeters": 3000
+ }
+]

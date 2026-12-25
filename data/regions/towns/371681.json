@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "37168150",
+  "name": "魏桥镇",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.49574,
+   37.03112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37168151",
+  "name": "台子镇",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.51298,
+   37.09742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37168152",
+  "name": "长山镇",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.87221,
+   36.87736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37168153",
+  "name": "高新街道",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.82092,
+   36.87474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37168154",
+  "name": "好生街道",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.80297,
+   36.81564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37168155",
+  "name": "焦桥镇",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.83292,
+   37.00652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37168156",
+  "name": "临池镇",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.78489,
+   36.71112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37168157",
+  "name": "码头镇",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.39782,
+   37.02828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37168158",
+  "name": "青阳镇",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.61886,
+   36.86924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37168159",
+  "name": "黄山街道",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.75,
+   36.85893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37168160",
+  "name": "韩店镇",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.72165,
+   36.92167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37168161",
+  "name": "明集镇",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.63613,
+   36.92693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37168162",
+  "name": "九户镇",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.62188,
+   37.03997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37168163",
+  "name": "黛溪街道",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.7276,
+   36.88214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37168164",
+  "name": "西董街道",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.74483,
+   36.81336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37168165",
+  "name": "孙镇",
+  "parentDistrictAdcode": "371681",
+  "center": [
+   117.69941,
+   37.03149
+  ],
+  "radiusMeters": 3000
+ }
+]

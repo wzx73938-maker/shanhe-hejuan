@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "34080350",
+  "name": "海口镇",
+  "parentDistrictAdcode": "340803",
+  "center": [
+   116.95724,
+   30.47981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080351",
+  "name": "十里铺乡",
+  "parentDistrictAdcode": "340803",
+  "center": [
+   117.02192,
+   30.55689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080352",
+  "name": "山口乡",
+  "parentDistrictAdcode": "340803",
+  "center": [
+   116.93137,
+   30.53132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080353",
+  "name": "菱湖街道",
+  "parentDistrictAdcode": "340803",
+  "center": [
+   117.04834,
+   30.51716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080354",
+  "name": "龙山路街道",
+  "parentDistrictAdcode": "340803",
+  "center": [
+   117.03972,
+   30.51459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080355",
+  "name": "集贤路街道",
+  "parentDistrictAdcode": "340803",
+  "center": [
+   117.04411,
+   30.52784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080356",
+  "name": "花亭路街道",
+  "parentDistrictAdcode": "340803",
+  "center": [
+   117.04342,
+   30.53346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080357",
+  "name": "石化路街道",
+  "parentDistrictAdcode": "340803",
+  "center": [
+   117.03662,
+   30.52753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080358",
+  "name": "玉琳路街道",
+  "parentDistrictAdcode": "340803",
+  "center": [
+   117.03584,
+   30.50571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34080359",
+  "name": "德宽路街道",
+  "parentDistrictAdcode": "340803",
+  "center": [
+   117.03041,
+   30.50762
+  ],
+  "radiusMeters": 3000
+ }
+]

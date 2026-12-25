@@ -1,0 +1,262 @@
+[
+ {
+  "adcode": "34132250",
+  "name": "青龙集镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.63641,
+   34.03312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132251",
+  "name": "马井镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.81746,
+   34.27351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132252",
+  "name": "黄口镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.69522,
+   34.36422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132253",
+  "name": "庄里镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   117.02266,
+   33.9997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132254",
+  "name": "大屯镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.62485,
+   34.22304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132255",
+  "name": "官桥镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   117.12535,
+   34.08933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132256",
+  "name": "杜楼镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.84876,
+   34.1836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132257",
+  "name": "圣泉镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.932,
+   34.25754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132258",
+  "name": "龙城镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.94014,
+   34.17014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132259",
+  "name": "白土镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   117.04161,
+   34.09361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132260",
+  "name": "永堌镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.96655,
+   34.05703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132261",
+  "name": "丁里镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.87791,
+   34.09613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132262",
+  "name": "刘套镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.92437,
+   34.34033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132263",
+  "name": "杨楼镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.85674,
+   34.33465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132264",
+  "name": "新庄镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.73676,
+   34.43164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132265",
+  "name": "闫集镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.76605,
+   34.34494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132266",
+  "name": "王寨镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.76436,
+   34.12936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132267",
+  "name": "孙圩子镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.78733,
+   34.06632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132268",
+  "name": "祖楼镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.7154,
+   34.06055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132269",
+  "name": "石林乡",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.61438,
+   34.06641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132270",
+  "name": "张庄寨镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.60551,
+   34.13402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132271",
+  "name": "赵庄镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.70446,
+   34.21961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132272",
+  "name": "酒店镇",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.64934,
+   34.28502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132273",
+  "name": "锦屏街道",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   117.03468,
+   34.14951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132274",
+  "name": "龙河街道",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.94099,
+   34.19179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132275",
+  "name": "凤城街道",
+  "parentDistrictAdcode": "341322",
+  "center": [
+   116.9257,
+   34.2152
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "32032250",
+  "name": "大屯街道",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   116.90485,
+   34.80945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032251",
+  "name": "五段镇",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   117.10174,
+   34.5785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032252",
+  "name": "河口镇",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   116.81691,
+   34.57474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032253",
+  "name": "敬安镇",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   116.9291,
+   34.49335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032254",
+  "name": "张双楼街道",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   116.84282,
+   34.79152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032255",
+  "name": "安国镇",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   116.84125,
+   34.83506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032256",
+  "name": "龙固镇",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   116.80861,
+   34.90825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032257",
+  "name": "朱寨镇",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   116.82544,
+   34.75714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032258",
+  "name": "鹿楼镇",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   116.77855,
+   34.7174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032259",
+  "name": "栖山镇",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   116.81509,
+   34.62668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032260",
+  "name": "张寨镇",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   116.95916,
+   34.62485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032261",
+  "name": "胡寨镇",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   117.01119,
+   34.66984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032262",
+  "name": "张庄镇",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   117.00918,
+   34.5229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032263",
+  "name": "魏庙镇",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   117.06461,
+   34.59455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032264",
+  "name": "杨屯镇",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   116.90929,
+   34.87103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032265",
+  "name": "沛城街道",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   116.94979,
+   34.71498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032266",
+  "name": "汉兴街道",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   116.91262,
+   34.75234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032267",
+  "name": "汉源街道",
+  "parentDistrictAdcode": "320322",
+  "center": [
+   116.94371,
+   34.76028
+  ],
+  "radiusMeters": 3000
+ }
+]

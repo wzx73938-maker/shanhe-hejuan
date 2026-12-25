@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "34100450",
+  "name": "洽舍乡",
+  "parentDistrictAdcode": "341004",
+  "center": [
+   118.20922,
+   29.94228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100451",
+  "name": "杨村乡",
+  "parentDistrictAdcode": "341004",
+  "center": [
+   118.17711,
+   29.97821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100452",
+  "name": "潜口镇",
+  "parentDistrictAdcode": "341004",
+  "center": [
+   118.30711,
+   29.86345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100453",
+  "name": "西溪南镇",
+  "parentDistrictAdcode": "341004",
+  "center": [
+   118.28995,
+   29.83132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100454",
+  "name": "富溪乡",
+  "parentDistrictAdcode": "341004",
+  "center": [
+   118.22322,
+   29.99771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100455",
+  "name": "呈坎镇",
+  "parentDistrictAdcode": "341004",
+  "center": [
+   118.27912,
+   29.91526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100456",
+  "name": "岩寺镇",
+  "parentDistrictAdcode": "341004",
+  "center": [
+   118.33881,
+   29.82607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100457",
+  "name": "徽州经济开发区",
+  "parentDistrictAdcode": "341004",
+  "center": [
+   118.32476,
+   29.83361
+  ],
+  "radiusMeters": 3000
+ }
+]

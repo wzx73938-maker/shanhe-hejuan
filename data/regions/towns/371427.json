@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "37142750",
+  "name": "郑保屯镇",
+  "parentDistrictAdcode": "371427",
+  "center": [
+   115.82723,
+   36.98829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142751",
+  "name": "东李官屯镇",
+  "parentDistrictAdcode": "371427",
+  "center": [
+   116.14967,
+   36.98183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142752",
+  "name": "银城街道",
+  "parentDistrictAdcode": "371427",
+  "center": [
+   116.01242,
+   36.95986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142753",
+  "name": "宋楼镇",
+  "parentDistrictAdcode": "371427",
+  "center": [
+   115.94493,
+   36.90799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142754",
+  "name": "南城镇",
+  "parentDistrictAdcode": "371427",
+  "center": [
+   116.00798,
+   36.92106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142755",
+  "name": "双庙镇",
+  "parentDistrictAdcode": "371427",
+  "center": [
+   115.89809,
+   36.97913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142756",
+  "name": "苏留庄镇",
+  "parentDistrictAdcode": "371427",
+  "center": [
+   116.14121,
+   37.09248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142757",
+  "name": "新盛店镇",
+  "parentDistrictAdcode": "371427",
+  "center": [
+   116.03115,
+   37.08052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142758",
+  "name": "北城街道",
+  "parentDistrictAdcode": "371427",
+  "center": [
+   116.06455,
+   37.0159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142759",
+  "name": "渡口驿乡",
+  "parentDistrictAdcode": "371427",
+  "center": [
+   115.85223,
+   37.04493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142760",
+  "name": "香赵庄镇",
+  "parentDistrictAdcode": "371427",
+  "center": [
+   116.10872,
+   36.91569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142761",
+  "name": "雷集镇",
+  "parentDistrictAdcode": "371427",
+  "center": [
+   116.20408,
+   37.06755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142762",
+  "name": "白马湖镇",
+  "parentDistrictAdcode": "371427",
+  "center": [
+   115.82923,
+   36.95318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142763",
+  "name": "田庄乡",
+  "parentDistrictAdcode": "371427",
+  "center": [
+   115.97116,
+   37.03109
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "13092950",
+  "name": "高官镇",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   116.47531,
+   38.2111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092951",
+  "name": "垒头乡",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   116.31022,
+   38.28925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092952",
+  "name": "韩村镇",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   116.35926,
+   38.32012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092953",
+  "name": "淮镇",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   116.3684,
+   38.23079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092954",
+  "name": "郭庄镇",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   116.29691,
+   38.20562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092955",
+  "name": "河城街镇",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   116.20622,
+   38.17995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092956",
+  "name": "陈庄镇",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   116.12283,
+   38.10948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092957",
+  "name": "南河头镇",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   116.11287,
+   38.14126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092958",
+  "name": "张村乡",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   115.9914,
+   38.18377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092959",
+  "name": "小平王乡",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   115.99721,
+   38.14574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092960",
+  "name": "十五级镇",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   116.21223,
+   38.27316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092961",
+  "name": "本斋乡",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   116.23938,
+   38.33539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092962",
+  "name": "西城乡",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   116.20037,
+   38.33161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092963",
+  "name": "临河乡",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   115.92661,
+   38.19433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092964",
+  "name": "段村镇",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   116.00698,
+   38.2606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092965",
+  "name": "陌南镇",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   115.95628,
+   38.26401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092966",
+  "name": "乐寿镇",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   116.12821,
+   38.18856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092967",
+  "name": "商林镇",
+  "parentDistrictAdcode": "130929",
+  "center": [
+   116.09203,
+   38.30107
+  ],
+  "radiusMeters": 3000
+ }
+]

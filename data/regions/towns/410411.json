@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "41041150",
+  "name": "北渡街道",
+  "parentDistrictAdcode": "410411",
+  "center": [
+   113.30294,
+   33.70712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41041151",
+  "name": "曹镇乡",
+  "parentDistrictAdcode": "410411",
+  "center": [
+   113.22425,
+   33.7033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41041152",
+  "name": "九里山街道",
+  "parentDistrictAdcode": "410411",
+  "center": [
+   113.27995,
+   33.72418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41041153",
+  "name": "马庄街道",
+  "parentDistrictAdcode": "410411",
+  "center": [
+   113.31363,
+   33.71946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41041154",
+  "name": "南环路街道",
+  "parentDistrictAdcode": "410411",
+  "center": [
+   113.29933,
+   33.72276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41041155",
+  "name": "轻工路街道",
+  "parentDistrictAdcode": "410411",
+  "center": [
+   113.32875,
+   33.71959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41041156",
+  "name": "姚孟街道",
+  "parentDistrictAdcode": "410411",
+  "center": [
+   113.25365,
+   33.73472
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41162150",
+  "name": "江村镇",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.49788,
+   34.29246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162151",
+  "name": "包屯镇",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.45843,
+   34.16115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162152",
+  "name": "大新镇",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.58891,
+   34.03893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162153",
+  "name": "练寺镇",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.40899,
+   33.93303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162154",
+  "name": "固城乡",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.31427,
+   33.93704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162155",
+  "name": "韭园镇",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.29772,
+   34.0749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162156",
+  "name": "崔桥镇",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.5737,
+   34.21171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162157",
+  "name": "白潭镇",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.37989,
+   34.23792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162158",
+  "name": "汴岗镇",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.49265,
+   33.97872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162159",
+  "name": "曹里乡",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.34583,
+   34.17744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162160",
+  "name": "柴岗乡",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.34281,
+   34.0148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162161",
+  "name": "帛亭街道",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.39541,
+   34.05569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162162",
+  "name": "大李庄街道",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.40988,
+   34.1149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162163",
+  "name": "扶亭街道",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.40967,
+   34.08307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162164",
+  "name": "吕潭乡",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.50362,
+   34.10482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162165",
+  "name": "桐丘街道",
+  "parentDistrictAdcode": "411621",
+  "center": [
+   114.39555,
+   34.05911
+  ],
+  "radiusMeters": 3000
+ }
+]

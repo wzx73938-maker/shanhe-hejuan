@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "13093050",
+  "name": "辛店镇",
+  "parentDistrictAdcode": "130930",
+  "center": [
+   117.14089,
+   38.11067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13093051",
+  "name": "宋庄子乡",
+  "parentDistrictAdcode": "130930",
+  "center": [
+   117.06534,
+   38.05018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13093052",
+  "name": "孟村镇",
+  "parentDistrictAdcode": "130930",
+  "center": [
+   117.10367,
+   38.06005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13093053",
+  "name": "新县镇",
+  "parentDistrictAdcode": "130930",
+  "center": [
+   117.13063,
+   37.97484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13093054",
+  "name": "高寨镇",
+  "parentDistrictAdcode": "130930",
+  "center": [
+   117.26705,
+   38.13863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13093055",
+  "name": "牛进庄镇",
+  "parentDistrictAdcode": "130930",
+  "center": [
+   117.16191,
+   38.14633
+  ],
+  "radiusMeters": 3000
+ }
+]

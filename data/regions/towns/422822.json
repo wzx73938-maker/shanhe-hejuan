@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "42282250",
+  "name": "业州镇",
+  "parentDistrictAdcode": "422822",
+  "center": [
+   109.72759,
+   30.60065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282251",
+  "name": "景阳镇",
+  "parentDistrictAdcode": "422822",
+  "center": [
+   110.00826,
+   30.36495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282252",
+  "name": "龙坪乡",
+  "parentDistrictAdcode": "422822",
+  "center": [
+   110.15402,
+   30.8116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282253",
+  "name": "茅田乡",
+  "parentDistrictAdcode": "422822",
+  "center": [
+   109.88919,
+   30.80086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282254",
+  "name": "长梁镇",
+  "parentDistrictAdcode": "422822",
+  "center": [
+   109.78186,
+   30.69984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282255",
+  "name": "红岩寺镇",
+  "parentDistrictAdcode": "422822",
+  "center": [
+   109.90672,
+   30.54836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282256",
+  "name": "三里乡",
+  "parentDistrictAdcode": "422822",
+  "center": [
+   109.90961,
+   30.61756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282257",
+  "name": "官店镇",
+  "parentDistrictAdcode": "422822",
+  "center": [
+   110.04654,
+   30.23781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282258",
+  "name": "花坪镇",
+  "parentDistrictAdcode": "422822",
+  "center": [
+   110.00119,
+   30.44342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282259",
+  "name": "高坪镇",
+  "parentDistrictAdcode": "422822",
+  "center": [
+   110.08403,
+   30.66257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282260",
+  "name": "七里坪街道",
+  "parentDistrictAdcode": "422822",
+  "center": [
+   109.69886,
+   30.59943
+  ],
+  "radiusMeters": 3000
+ }
+]

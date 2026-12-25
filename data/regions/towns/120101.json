@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "12010150",
+  "name": "南市街道",
+  "parentDistrictAdcode": "120101",
+  "center": [
+   117.1846,
+   39.13201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010151",
+  "name": "劝业场街道",
+  "parentDistrictAdcode": "120101",
+  "center": [
+   117.19692,
+   39.12328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010152",
+  "name": "小白楼街道",
+  "parentDistrictAdcode": "120101",
+  "center": [
+   117.21197,
+   39.12045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010153",
+  "name": "南营门街道",
+  "parentDistrictAdcode": "120101",
+  "center": [
+   117.19162,
+   39.1159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010154",
+  "name": "五大道街道",
+  "parentDistrictAdcode": "120101",
+  "center": [
+   117.19664,
+   39.11221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010155",
+  "name": "新兴街道",
+  "parentDistrictAdcode": "120101",
+  "center": [
+   117.18864,
+   39.10301
+  ],
+  "radiusMeters": 3000
+ }
+]

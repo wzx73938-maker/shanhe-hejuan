@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "43020250",
+  "name": "月塘街道",
+  "parentDistrictAdcode": "430202",
+  "center": [
+   113.172,
+   27.84159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020251",
+  "name": "茨菇塘街道",
+  "parentDistrictAdcode": "430202",
+  "center": [
+   113.1603,
+   27.84552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020252",
+  "name": "桂花街道",
+  "parentDistrictAdcode": "430202",
+  "center": [
+   113.18923,
+   27.87513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020253",
+  "name": "宋家桥街道",
+  "parentDistrictAdcode": "430202",
+  "center": [
+   113.20155,
+   27.8788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020254",
+  "name": "金山街道",
+  "parentDistrictAdcode": "430202",
+  "center": [
+   113.17553,
+   27.85139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020255",
+  "name": "仙庾镇",
+  "parentDistrictAdcode": "430202",
+  "center": [
+   113.23691,
+   27.96054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020256",
+  "name": "明照",
+  "parentDistrictAdcode": "430202",
+  "center": [
+   113.22141,
+   27.90537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020257",
+  "name": "荷塘铺",
+  "parentDistrictAdcode": "430202",
+  "center": [
+   113.17776,
+   27.84459
+  ],
+  "radiusMeters": 3000
+ }
+]

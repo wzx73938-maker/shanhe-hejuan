@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "41130350",
+  "name": "潦河镇",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.41092,
+   32.927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130351",
+  "name": "蒲山镇",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.59989,
+   33.11397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130352",
+  "name": "安皋镇",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.39116,
+   33.10924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130353",
+  "name": "百里奚街道",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.49564,
+   33.01574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130354",
+  "name": "车站街道",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.51782,
+   32.99896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130355",
+  "name": "光武街道",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.5253,
+   33.0145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130356",
+  "name": "靳岗街道",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.49921,
+   33.00531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130357",
+  "name": "潦河坡镇",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.4136,
+   33.1955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130358",
+  "name": "陆营镇",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.4471,
+   32.83353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130359",
+  "name": "梅溪街道",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.52959,
+   32.99781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130360",
+  "name": "七里园街道",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.55109,
+   33.02934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130361",
+  "name": "龙王沟风景区街道",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.52689,
+   33.22088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130362",
+  "name": "青华镇",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.32703,
+   32.88739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130363",
+  "name": "七一街道",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.52385,
+   32.98531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130364",
+  "name": "石桥镇",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.62176,
+   33.18154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130365",
+  "name": "王村街道",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.42308,
+   33.01515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130366",
+  "name": "卧龙岗街道",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.5111,
+   32.97644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130367",
+  "name": "武侯街道",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.501,
+   32.98285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130368",
+  "name": "谢庄镇",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.44014,
+   33.14715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130369",
+  "name": "英庄镇",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.44809,
+   32.77119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41130370",
+  "name": "张衡街道",
+  "parentDistrictAdcode": "411303",
+  "center": [
+   112.55454,
+   33.03432
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "41032850",
+  "name": "上戈镇",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.26304,
+   34.34942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032851",
+  "name": "下峪镇",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.31918,
+   34.21783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032852",
+  "name": "东宋镇",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.71935,
+   34.45451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032853",
+  "name": "兴华镇",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.43824,
+   34.2602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032854",
+  "name": "底张乡",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.50526,
+   34.32006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032855",
+  "name": "故县镇",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.26934,
+   34.24095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032856",
+  "name": "罗岭乡",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.39163,
+   34.37229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032857",
+  "name": "长水镇",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.46249,
+   34.34396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032858",
+  "name": "马店镇",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.54128,
+   34.36507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032859",
+  "name": "景阳镇",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.57182,
+   34.27021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032860",
+  "name": "赵村镇",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.60187,
+   34.32141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032861",
+  "name": "凤翼镇",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.67484,
+   34.39024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032862",
+  "name": "陈吴乡",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.67402,
+   34.33454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032863",
+  "name": "河底镇",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.76517,
+   34.5795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032864",
+  "name": "涧口乡",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.72513,
+   34.37185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032865",
+  "name": "王范镇",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.63394,
+   34.383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032866",
+  "name": "小界镇",
+  "parentDistrictAdcode": "410328",
+  "center": [
+   111.57139,
+   34.47291
+  ],
+  "radiusMeters": 3000
+ }
+]

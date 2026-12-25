@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "41092750",
+  "name": "侯庙镇",
+  "parentDistrictAdcode": "410927",
+  "center": [
+   115.75141,
+   35.92173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092751",
+  "name": "城关镇",
+  "parentDistrictAdcode": "410927",
+  "center": [
+   115.8599,
+   35.99717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092752",
+  "name": "夹河乡",
+  "parentDistrictAdcode": "410927",
+  "center": [
+   116.01933,
+   36.02624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092753",
+  "name": "清水河乡",
+  "parentDistrictAdcode": "410927",
+  "center": [
+   115.7608,
+   35.88105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092754",
+  "name": "后方镇",
+  "parentDistrictAdcode": "410927",
+  "center": [
+   115.80768,
+   35.95561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092755",
+  "name": "吴坝镇",
+  "parentDistrictAdcode": "410927",
+  "center": [
+   116.05643,
+   36.06473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092756",
+  "name": "马楼镇",
+  "parentDistrictAdcode": "410927",
+  "center": [
+   115.81306,
+   35.91382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092757",
+  "name": "打渔陈镇",
+  "parentDistrictAdcode": "410927",
+  "center": [
+   115.94477,
+   35.99771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092758",
+  "name": "孙口镇",
+  "parentDistrictAdcode": "410927",
+  "center": [
+   115.88993,
+   35.95565
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "45012450",
+  "name": "百龙滩镇",
+  "parentDistrictAdcode": "450124",
+  "center": [
+   108.14884,
+   23.83748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012451",
+  "name": "林圩镇",
+  "parentDistrictAdcode": "450124",
+  "center": [
+   108.13521,
+   23.52086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012452",
+  "name": "古零镇",
+  "parentDistrictAdcode": "450124",
+  "center": [
+   108.31551,
+   23.63536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012453",
+  "name": "里当乡",
+  "parentDistrictAdcode": "450124",
+  "center": [
+   108.35393,
+   23.86843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012454",
+  "name": "加方乡",
+  "parentDistrictAdcode": "450124",
+  "center": [
+   108.43697,
+   23.72995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012455",
+  "name": "古寨乡",
+  "parentDistrictAdcode": "450124",
+  "center": [
+   108.30589,
+   23.71357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012456",
+  "name": "乔利乡",
+  "parentDistrictAdcode": "450124",
+  "center": [
+   108.1103,
+   23.63477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012457",
+  "name": "永州镇",
+  "parentDistrictAdcode": "450124",
+  "center": [
+   107.83673,
+   23.54754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012458",
+  "name": "周鹿镇",
+  "parentDistrictAdcode": "450124",
+  "center": [
+   108.00055,
+   23.55555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012459",
+  "name": "金钗镇",
+  "parentDistrictAdcode": "450124",
+  "center": [
+   108.43256,
+   24.00034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012460",
+  "name": "白山镇",
+  "parentDistrictAdcode": "450124",
+  "center": [
+   108.15888,
+   23.70638
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "15252650",
+  "name": "巴拉嘎尔高勒镇 ᠪᠠᠯᠭᠠᠷᠭᠣᠣᠯ",
+  "parentDistrictAdcode": "152526",
+  "center": [
+   117.61811,
+   44.58781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252651",
+  "name": "巴彦花镇 ᠪᠠᠶᠠᠨᠬᠤᠸᠠ",
+  "parentDistrictAdcode": "152526",
+  "center": [
+   118.40269,
+   44.71691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252652",
+  "name": "乌兰哈拉嘎苏木 ᠤᠯᠠᠭᠠᠨᠬᠠᠭᠠᠯᠭ᠎ᠠ",
+  "parentDistrictAdcode": "152526",
+  "center": [
+   117.858,
+   44.78297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252653",
+  "name": "巴彦胡舒苏木 ᠪᠠᠶᠠᠨᠬᠣᠰᠢᠭᠤ",
+  "parentDistrictAdcode": "152526",
+  "center": [
+   117.47197,
+   44.89162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252654",
+  "name": "高日罕镇 ᠭᠣᠷᠣᠬᠠᠨ",
+  "parentDistrictAdcode": "152526",
+  "center": [
+   118.2549,
+   45.12867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252655",
+  "name": "浩勒图高勒镇 ᠬᠣᠭᠣᠯᠲᠤ ᠶᠢᠨ ᠭᠣᠣᠯ",
+  "parentDistrictAdcode": "152526",
+  "center": [
+   117.664,
+   44.32433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252656",
+  "name": "吉仁高勒镇 ᠵᠢᠷ ᠦᠨ ᠭᠣᠣᠯ",
+  "parentDistrictAdcode": "152526",
+  "center": [
+   117.13075,
+   44.45955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252657",
+  "name": "林业总场 ᠣᠢ ᠶᠢᠨ ᠠᠵᠤ ᠠᠬᠤᠢ ᠶᠢᠨ ᠨᠡᠶᠢᠲᠡ ᠲᠠᠯᠠᠪᠠᠢ",
+  "parentDistrictAdcode": "152526",
+  "center": [
+   118.26838,
+   44.37992
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "adcode": "22028350",
+  "name": "水曲柳镇",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.05579,
+   44.49734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028351",
+  "name": "金马镇",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.42412,
+   44.61469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028352",
+  "name": "新安乡",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.36899,
+   44.26829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028353",
+  "name": "上营镇",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.25771,
+   44.14347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028354",
+  "name": "响水林场",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.5812,
+   44.0838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028355",
+  "name": "小城林场",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.16269,
+   44.109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028356",
+  "name": "柳树河林场",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.57644,
+   44.15465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028357",
+  "name": "桃源林场",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.37729,
+   44.1903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028358",
+  "name": "石砬林场",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.44745,
+   44.26502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028359",
+  "name": "长安林场",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.69221,
+   44.04062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028360",
+  "name": "马鞍岭林场",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.27489,
+   44.05231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028361",
+  "name": "前开原大队蚕场",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.25231,
+   44.41787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028362",
+  "name": "开原林场",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.16256,
+   44.39937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028363",
+  "name": "开原桥",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.22537,
+   44.4308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028364",
+  "name": "沙河水库管理局",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.02713,
+   44.40385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028365",
+  "name": "八里大队蜂场",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.4029,
+   44.44792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028366",
+  "name": "青松林场",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.53337,
+   44.32287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028367",
+  "name": "七里乡",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.2005,
+   44.5152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028368",
+  "name": "平安镇",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.17467,
+   44.58555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028369",
+  "name": "开原镇",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.2135,
+   44.42835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028370",
+  "name": "滨河街道",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   126.95721,
+   44.41234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028371",
+  "name": "亮甲山乡",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   126.6459,
+   44.40161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028372",
+  "name": "天德乡",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   126.88369,
+   44.47625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028373",
+  "name": "小城镇",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.15499,
+   44.23151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028374",
+  "name": "庆丰乡",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   126.79714,
+   44.46602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028375",
+  "name": "朝阳镇",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   126.82356,
+   44.36138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028376",
+  "name": "法特镇",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   126.52317,
+   44.48547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028377",
+  "name": "溪河镇",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   126.52593,
+   44.28284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028378",
+  "name": "白旗镇",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   126.52325,
+   44.3803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028379",
+  "name": "莲花乡",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   126.65496,
+   44.50388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028380",
+  "name": "检查站",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.73181,
+   44.0979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028381",
+  "name": "吉舒街道",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   126.79528,
+   44.29112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028382",
+  "name": "大北林场",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   126.81218,
+   44.25765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028383",
+  "name": "舒兰市大北林场",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   126.80875,
+   44.27989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028384",
+  "name": "北城街道",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   126.94182,
+   44.41548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028385",
+  "name": "环城街道",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   126.94451,
+   44.43622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028386",
+  "name": "南城街道",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   126.94957,
+   44.40187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028387",
+  "name": "舒兰市林场",
+  "parentDistrictAdcode": "220283",
+  "center": [
+   127.01691,
+   44.41005
+  ],
+  "radiusMeters": 3000
+ }
+]

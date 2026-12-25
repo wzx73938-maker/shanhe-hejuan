@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "34062150",
+  "name": "铁佛镇",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.5545,
+   33.8468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062151",
+  "name": "五沟镇",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.61097,
+   33.52494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062152",
+  "name": "陈集",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.8333,
+   33.30515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062153",
+  "name": "四铺镇",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.80342,
+   33.71103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062154",
+  "name": "南坪镇",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.87375,
+   33.49191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062155",
+  "name": "孙疃镇",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.76259,
+   33.56471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062156",
+  "name": "三堤口街道",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.76918,
+   33.93839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062157",
+  "name": "刘桥镇",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.70323,
+   33.9141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062158",
+  "name": "百善矿",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.66471,
+   33.81303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062159",
+  "name": "临涣矿",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.60552,
+   33.60742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062160",
+  "name": "任楼矿",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.74799,
+   33.4783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062161",
+  "name": "韩村镇",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.64593,
+   33.63363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062162",
+  "name": "祁集",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.63102,
+   33.68487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062163",
+  "name": "临涣镇",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.55661,
+   33.69053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062164",
+  "name": "百善镇",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.66803,
+   33.78564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062165",
+  "name": "任集",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.7419,
+   33.48036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062166",
+  "name": "双堆集镇",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.90141,
+   33.42346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062167",
+  "name": "界沟集",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.67785,
+   33.47888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062168",
+  "name": "芦沟",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.8383,
+   33.43992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34062169",
+  "name": "煤化工基地",
+  "parentDistrictAdcode": "340621",
+  "center": [
+   116.56102,
+   33.61392
+  ],
+  "radiusMeters": 3000
+ }
+]

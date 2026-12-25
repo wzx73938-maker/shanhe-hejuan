@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61062250",
+  "name": "关庄镇",
+  "parentDistrictAdcode": "610622",
+  "center": [
+   109.9399,
+   36.92165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062251",
+  "name": "贾家坪镇",
+  "parentDistrictAdcode": "610622",
+  "center": [
+   110.02074,
+   36.97836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062252",
+  "name": "乾坤湾镇",
+  "parentDistrictAdcode": "610622",
+  "center": [
+   110.3429,
+   36.70169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062253",
+  "name": "文安驿镇",
+  "parentDistrictAdcode": "610622",
+  "center": [
+   110.05461,
+   36.86452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062254",
+  "name": "延水关镇",
+  "parentDistrictAdcode": "610622",
+  "center": [
+   110.3605,
+   36.86624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062255",
+  "name": "永坪镇",
+  "parentDistrictAdcode": "610622",
+  "center": [
+   109.82323,
+   37.00962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062256",
+  "name": "杨家圪坮镇",
+  "parentDistrictAdcode": "610622",
+  "center": [
+   110.19473,
+   36.71201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062257",
+  "name": "大禹街道",
+  "parentDistrictAdcode": "610622",
+  "center": [
+   110.19144,
+   36.88061
+  ],
+  "radiusMeters": 3000
+ }
+]

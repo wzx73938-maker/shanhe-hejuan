@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "13073050",
+  "name": "桑园镇",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.54305,
+   40.28666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073051",
+  "name": "小南辛堡镇",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.72886,
+   40.31862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073052",
+  "name": "东花园镇",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.80262,
+   40.34076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073053",
+  "name": "官厅镇",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.58119,
+   40.25093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073054",
+  "name": "瑞云观乡",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.83349,
+   40.28855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073055",
+  "name": "狼山乡",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.68593,
+   40.3611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073056",
+  "name": "北辛堡镇",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.75373,
+   40.4117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073057",
+  "name": "鸡鸣驿乡",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.31507,
+   40.45544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073058",
+  "name": "土木镇",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.59782,
+   40.38866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073059",
+  "name": "孙庄子乡",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.51928,
+   40.17564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073060",
+  "name": "沙城镇",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.53426,
+   40.40897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073061",
+  "name": "东八里乡",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.46196,
+   40.42063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073062",
+  "name": "王家楼乡",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.59136,
+   40.49579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073063",
+  "name": "存瑞镇",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.56347,
+   40.47546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073064",
+  "name": "新保安镇",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.41494,
+   40.44228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073065",
+  "name": "大黄庄镇",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.38176,
+   40.4047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073066",
+  "name": "西八里镇",
+  "parentDistrictAdcode": "130730",
+  "center": [
+   115.35406,
+   40.45502
+  ],
+  "radiusMeters": 3000
+ }
+]

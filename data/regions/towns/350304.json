@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "35030450",
+  "name": "北高镇",
+  "parentDistrictAdcode": "350304",
+  "center": [
+   119.14128,
+   25.33768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030451",
+  "name": "黄石镇",
+  "parentDistrictAdcode": "350304",
+  "center": [
+   119.07732,
+   25.37524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030452",
+  "name": "新度镇",
+  "parentDistrictAdcode": "350304",
+  "center": [
+   119.04272,
+   25.39643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030453",
+  "name": "西天尾镇",
+  "parentDistrictAdcode": "350304",
+  "center": [
+   119.0457,
+   25.48703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030454",
+  "name": "拱辰街道",
+  "parentDistrictAdcode": "350304",
+  "center": [
+   119.04037,
+   25.44859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030455",
+  "name": "镇海街道",
+  "parentDistrictAdcode": "350304",
+  "center": [
+   119.02254,
+   25.42625
+  ],
+  "radiusMeters": 3000
+ }
+]

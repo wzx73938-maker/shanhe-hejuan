@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "45052150",
+  "name": "公馆镇",
+  "parentDistrictAdcode": "450521",
+  "center": [
+   109.60916,
+   21.79237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45052151",
+  "name": "石湾镇",
+  "parentDistrictAdcode": "450521",
+  "center": [
+   109.23699,
+   21.76599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45052152",
+  "name": "西场镇",
+  "parentDistrictAdcode": "450521",
+  "center": [
+   108.97187,
+   21.62987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45052153",
+  "name": "山口镇",
+  "parentDistrictAdcode": "450521",
+  "center": [
+   109.73655,
+   21.60717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45052154",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "450521",
+  "center": [
+   109.68848,
+   21.70372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45052155",
+  "name": "沙田镇",
+  "parentDistrictAdcode": "450521",
+  "center": [
+   109.65969,
+   21.51699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45052156",
+  "name": "闸口镇",
+  "parentDistrictAdcode": "450521",
+  "center": [
+   109.48241,
+   21.70508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45052157",
+  "name": "曲樟乡",
+  "parentDistrictAdcode": "450521",
+  "center": [
+   109.56713,
+   21.84949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45052158",
+  "name": "常乐镇",
+  "parentDistrictAdcode": "450521",
+  "center": [
+   109.42473,
+   21.83111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45052159",
+  "name": "石康镇",
+  "parentDistrictAdcode": "450521",
+  "center": [
+   109.33453,
+   21.75125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45052160",
+  "name": "党江镇",
+  "parentDistrictAdcode": "450521",
+  "center": [
+   109.12691,
+   21.64759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45052161",
+  "name": "沙岗镇",
+  "parentDistrictAdcode": "450521",
+  "center": [
+   109.04244,
+   21.67643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45052162",
+  "name": "星岛湖镇",
+  "parentDistrictAdcode": "450521",
+  "center": [
+   109.1365,
+   21.7124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45052163",
+  "name": "乌家镇",
+  "parentDistrictAdcode": "450521",
+  "center": [
+   109.03141,
+   21.77031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45052164",
+  "name": "廉州镇",
+  "parentDistrictAdcode": "450521",
+  "center": [
+   109.20084,
+   21.65929
+  ],
+  "radiusMeters": 3000
+ }
+]

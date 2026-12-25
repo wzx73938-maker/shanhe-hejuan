@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53011350",
+  "name": "汤丹镇",
+  "parentDistrictAdcode": "530113",
+  "center": [
+   103.06798,
+   26.17746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011351",
+  "name": "红土地镇",
+  "parentDistrictAdcode": "530113",
+  "center": [
+   103.01719,
+   26.02487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011352",
+  "name": "阿旺镇",
+  "parentDistrictAdcode": "530113",
+  "center": [
+   103.25354,
+   25.91678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011353",
+  "name": "乌龙镇",
+  "parentDistrictAdcode": "530113",
+  "center": [
+   103.09787,
+   26.02156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011354",
+  "name": "因民镇",
+  "parentDistrictAdcode": "530113",
+  "center": [
+   102.9437,
+   26.28276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011355",
+  "name": "铜都街道",
+  "parentDistrictAdcode": "530113",
+  "center": [
+   103.18219,
+   26.08224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011356",
+  "name": "拖布卡镇",
+  "parentDistrictAdcode": "530113",
+  "center": [
+   103.04284,
+   26.36514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011357",
+  "name": "大坪地",
+  "parentDistrictAdcode": "530113",
+  "center": [
+   103.06995,
+   26.18917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011358",
+  "name": "集义街道",
+  "parentDistrictAdcode": "530113",
+  "center": [
+   103.17089,
+   26.09
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011359",
+  "name": "碧谷街道",
+  "parentDistrictAdcode": "530113",
+  "center": [
+   103.17053,
+   26.11495
+  ],
+  "radiusMeters": 3000
+ }
+]

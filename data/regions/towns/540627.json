@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "54062750",
+  "name": "青龙乡",
+  "parentDistrictAdcode": "540627",
+  "center": [
+   90.66738,
+   31.16007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062751",
+  "name": "普保镇",
+  "parentDistrictAdcode": "540627",
+  "center": [
+   90.01028,
+   31.39535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062752",
+  "name": "佳琼镇",
+  "parentDistrictAdcode": "540627",
+  "center": [
+   90.57738,
+   31.65483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062753",
+  "name": "门当乡",
+  "parentDistrictAdcode": "540627",
+  "center": [
+   89.75053,
+   31.41545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062754",
+  "name": "马前乡",
+  "parentDistrictAdcode": "540627",
+  "center": [
+   90.13672,
+   31.77417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062755",
+  "name": "保吉乡",
+  "parentDistrictAdcode": "540627",
+  "center": [
+   90.18314,
+   30.9905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062756",
+  "name": "德庆镇",
+  "parentDistrictAdcode": "540627",
+  "center": [
+   90.11271,
+   30.51921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062757",
+  "name": "尼玛乡",
+  "parentDistrictAdcode": "540627",
+  "center": [
+   91.05972,
+   31.07526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062758",
+  "name": "北拉镇",
+  "parentDistrictAdcode": "540627",
+  "center": [
+   90.83613,
+   31.40197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062759",
+  "name": "新吉乡",
+  "parentDistrictAdcode": "540627",
+  "center": [
+   89.83472,
+   30.59471
+  ],
+  "radiusMeters": 3000
+ }
+]

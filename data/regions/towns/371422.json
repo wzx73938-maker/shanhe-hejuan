@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37142250",
+  "name": "柴胡店镇",
+  "parentDistrictAdcode": "371422",
+  "center": [
+   116.89877,
+   37.65134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142251",
+  "name": "津城街道",
+  "parentDistrictAdcode": "371422",
+  "center": [
+   116.81522,
+   37.65034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142252",
+  "name": "刘营伍乡",
+  "parentDistrictAdcode": "371422",
+  "center": [
+   116.77925,
+   37.7534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142253",
+  "name": "相衙镇",
+  "parentDistrictAdcode": "371422",
+  "center": [
+   116.70446,
+   37.67373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142254",
+  "name": "时集镇",
+  "parentDistrictAdcode": "371422",
+  "center": [
+   116.78293,
+   37.68634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142255",
+  "name": "保店镇",
+  "parentDistrictAdcode": "371422",
+  "center": [
+   116.67246,
+   37.61922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142256",
+  "name": "张大庄镇",
+  "parentDistrictAdcode": "371422",
+  "center": [
+   116.80967,
+   37.8363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142257",
+  "name": "杜集镇",
+  "parentDistrictAdcode": "371422",
+  "center": [
+   116.95389,
+   37.70533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142258",
+  "name": "大柳镇",
+  "parentDistrictAdcode": "371422",
+  "center": [
+   116.83966,
+   37.72876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142259",
+  "name": "宁城街道",
+  "parentDistrictAdcode": "371422",
+  "center": [
+   116.78462,
+   37.65254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142260",
+  "name": "大曹镇",
+  "parentDistrictAdcode": "371422",
+  "center": [
+   116.60668,
+   37.61784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142261",
+  "name": "长官镇",
+  "parentDistrictAdcode": "371422",
+  "center": [
+   116.93677,
+   37.80837
+  ],
+  "radiusMeters": 3000
+ }
+]

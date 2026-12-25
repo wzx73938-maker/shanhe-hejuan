@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13092850",
+  "name": "铁城镇",
+  "parentDistrictAdcode": "130928",
+  "center": [
+   116.50829,
+   37.6101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092851",
+  "name": "杨家寺乡",
+  "parentDistrictAdcode": "130928",
+  "center": [
+   116.46993,
+   37.56385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092852",
+  "name": "沟店铺乡",
+  "parentDistrictAdcode": "130928",
+  "center": [
+   116.59055,
+   37.62587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092853",
+  "name": "何庄乡",
+  "parentDistrictAdcode": "130928",
+  "center": [
+   116.66136,
+   37.71008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092854",
+  "name": "宋门乡",
+  "parentDistrictAdcode": "130928",
+  "center": [
+   116.43552,
+   37.54627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092855",
+  "name": "梁集镇",
+  "parentDistrictAdcode": "130928",
+  "center": [
+   116.59042,
+   37.75853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092856",
+  "name": "桑园镇",
+  "parentDistrictAdcode": "130928",
+  "center": [
+   116.3971,
+   37.63094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092857",
+  "name": "曹家洼乡",
+  "parentDistrictAdcode": "130928",
+  "center": [
+   116.43552,
+   37.62329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092858",
+  "name": "于集镇",
+  "parentDistrictAdcode": "130928",
+  "center": [
+   116.53415,
+   37.69419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092859",
+  "name": "安陵镇",
+  "parentDistrictAdcode": "130928",
+  "center": [
+   116.40238,
+   37.69687
+  ],
+  "radiusMeters": 3000
+ }
+]

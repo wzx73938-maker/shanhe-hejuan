@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "22052450",
+  "name": "红石镇",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   125.68812,
+   41.98808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052451",
+  "name": "三源浦镇 삼원포진",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   125.75995,
+   42.05575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052452",
+  "name": "五道沟镇",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   125.88662,
+   42.14128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052453",
+  "name": "柳南乡",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   125.70775,
+   41.94714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052454",
+  "name": "驼腰岭镇",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   125.92184,
+   42.16927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052455",
+  "name": "安口镇",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   125.60839,
+   42.14131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052456",
+  "name": "凉水河子镇",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   126.25315,
+   42.23532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052457",
+  "name": "孤山子镇",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   126.01604,
+   42.22028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052458",
+  "name": "亨通镇",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   125.88754,
+   42.40058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052459",
+  "name": "姜家店乡 강가점향",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   126.11367,
+   42.26861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052460",
+  "name": "罗通山镇",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   126.06181,
+   42.33756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052461",
+  "name": "圣水镇",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   126.00093,
+   42.46999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052462",
+  "name": "时家店乡",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   125.97261,
+   42.28271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052463",
+  "name": "向阳镇",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   125.45901,
+   42.03857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052464",
+  "name": "导航街道",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   125.73103,
+   42.274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052465",
+  "name": "中岗街道",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   125.74714,
+   42.28668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052466",
+  "name": "采胜街道",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   125.75217,
+   42.29786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052467",
+  "name": "柳河镇",
+  "parentDistrictAdcode": "220524",
+  "center": [
+   125.73817,
+   42.29023
+  ],
+  "radiusMeters": 3000
+ }
+]

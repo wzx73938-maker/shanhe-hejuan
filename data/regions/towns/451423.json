@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "45142350",
+  "name": "龙州镇",
+  "parentDistrictAdcode": "451423",
+  "center": [
+   106.86339,
+   22.32748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142351",
+  "name": "水口镇",
+  "parentDistrictAdcode": "451423",
+  "center": [
+   106.58748,
+   22.4668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142352",
+  "name": "金龙镇",
+  "parentDistrictAdcode": "451423",
+  "center": [
+   106.82316,
+   22.64784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142353",
+  "name": "武德乡",
+  "parentDistrictAdcode": "451423",
+  "center": [
+   106.73108,
+   22.574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142354",
+  "name": "八角乡",
+  "parentDistrictAdcode": "451423",
+  "center": [
+   106.8945,
+   22.21066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142355",
+  "name": "上降乡",
+  "parentDistrictAdcode": "451423",
+  "center": [
+   106.84583,
+   22.1735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142356",
+  "name": "上龙乡",
+  "parentDistrictAdcode": "451423",
+  "center": [
+   106.85503,
+   22.41686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142357",
+  "name": "下冻镇",
+  "parentDistrictAdcode": "451423",
+  "center": [
+   106.70452,
+   22.39232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142358",
+  "name": "彬桥乡",
+  "parentDistrictAdcode": "451423",
+  "center": [
+   106.78092,
+   22.29797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142359",
+  "name": "响水镇",
+  "parentDistrictAdcode": "451423",
+  "center": [
+   107.11003,
+   22.4407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142360",
+  "name": "逐卜乡",
+  "parentDistrictAdcode": "451423",
+  "center": [
+   106.98486,
+   22.56938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142361",
+  "name": "上金乡",
+  "parentDistrictAdcode": "451423",
+  "center": [
+   107.0029,
+   22.32467
+  ],
+  "radiusMeters": 3000
+ }
+]

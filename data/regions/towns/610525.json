@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "61052550",
+  "name": "韦庄镇",
+  "parentDistrictAdcode": "610525",
+  "center": [
+   109.93141,
+   34.97644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052551",
+  "name": "寺前镇",
+  "parentDistrictAdcode": "610525",
+  "center": [
+   110.04899,
+   35.02904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052552",
+  "name": "交道镇",
+  "parentDistrictAdcode": "610525",
+  "center": [
+   109.93189,
+   35.08881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052553",
+  "name": "赵庄镇",
+  "parentDistrictAdcode": "610525",
+  "center": [
+   109.94941,
+   35.36101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052554",
+  "name": "王庄镇",
+  "parentDistrictAdcode": "610525",
+  "center": [
+   109.8491,
+   35.28503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052555",
+  "name": "冯原镇",
+  "parentDistrictAdcode": "610525",
+  "center": [
+   109.78668,
+   35.37746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052556",
+  "name": "尧头镇",
+  "parentDistrictAdcode": "610525",
+  "center": [
+   109.85601,
+   35.15581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052557",
+  "name": "城关街道",
+  "parentDistrictAdcode": "610525",
+  "center": [
+   109.9353,
+   35.18663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052558",
+  "name": "庄头镇",
+  "parentDistrictAdcode": "610525",
+  "center": [
+   109.95513,
+   35.19704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052559",
+  "name": "安里镇",
+  "parentDistrictAdcode": "610525",
+  "center": [
+   109.85033,
+   35.22066
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "37152550",
+  "name": "范寨镇",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.67791,
+   36.59339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152551",
+  "name": "辛集镇",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.66942,
+   36.56202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152552",
+  "name": "甘官屯镇",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.6097,
+   36.63844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152553",
+  "name": "柳林镇",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.69001,
+   36.65753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152554",
+  "name": "清水镇",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.53816,
+   36.6207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152555",
+  "name": "北馆陶镇",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.41631,
+   36.65529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152556",
+  "name": "万善镇",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.43355,
+   36.57631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152557",
+  "name": "兰沃乡",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.56057,
+   36.56651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152558",
+  "name": "店子镇",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.50412,
+   36.56791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152559",
+  "name": "定远寨镇",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.67076,
+   36.49867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152560",
+  "name": "贾镇",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.61295,
+   36.50777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152561",
+  "name": "桑阿镇",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.62149,
+   36.43501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152562",
+  "name": "梁堂镇",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.4683,
+   36.40753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152563",
+  "name": "斜店乡",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.35748,
+   36.41632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152564",
+  "name": "东古城镇",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.33312,
+   36.53396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152565",
+  "name": "烟庄街道",
+  "parentDistrictAdcode": "371525",
+  "center": [
+   115.52829,
+   36.4932
+  ],
+  "radiusMeters": 3000
+ }
+]

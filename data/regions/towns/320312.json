@@ -1,0 +1,262 @@
+[
+ {
+  "adcode": "32031250",
+  "name": "郑集镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.04935,
+   34.43506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031251",
+  "name": "黄集镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   116.98598,
+   34.43459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031252",
+  "name": "柳新镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.11947,
+   34.36477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031253",
+  "name": "利国镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.32947,
+   34.53754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031254",
+  "name": "柳泉镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.30791,
+   34.43472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031255",
+  "name": "茅村镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.25116,
+   34.36363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031256",
+  "name": "张集镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.38237,
+   34.14535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031257",
+  "name": "房村镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.48137,
+   34.09282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031258",
+  "name": "伊庄镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.59366,
+   34.15625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031259",
+  "name": "徐庄镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.45789,
+   34.29578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031260",
+  "name": "垞城街道",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.14837,
+   34.40059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031261",
+  "name": "沿湖街道",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.12633,
+   34.47241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031262",
+  "name": "大彭镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.07648,
+   34.28251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031263",
+  "name": "马坡镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.07294,
+   34.51245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031264",
+  "name": "大许镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.5563,
+   34.29533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031265",
+  "name": "单集镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.59387,
+   34.20738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031266",
+  "name": "棠张镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.26434,
+   34.14496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031267",
+  "name": "何桥镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   116.91163,
+   34.45053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031268",
+  "name": "汉王镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.08938,
+   34.19528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031269",
+  "name": "刘集镇",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.06552,
+   34.35656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031270",
+  "name": "张集街道",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.02998,
+   34.35739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031271",
+  "name": "铜山街道",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.1377,
+   34.15936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031272",
+  "name": "新区街道",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.21538,
+   34.17295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031273",
+  "name": "三堡街道",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.17513,
+   34.12862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031274",
+  "name": "电厂街道",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.26605,
+   34.38202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031275",
+  "name": "利国街道",
+  "parentDistrictAdcode": "320312",
+  "center": [
+   117.34301,
+   34.55515
+  ],
+  "radiusMeters": 3000
+ }
+]

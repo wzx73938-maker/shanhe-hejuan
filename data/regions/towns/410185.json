@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "41018501",
+  "name": "少林街道",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   112.9333,
+   34.5
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "41018502",
+  "name": "嵩阳街道",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   113.0333,
+   34.45
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018503",
+  "name": "中岳街道",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   113.0667,
+   34.4333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018550",
+  "name": "颍阳镇",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   112.75959,
+   34.41795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018551",
+  "name": "东华镇",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   113.05015,
+   34.37823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018552",
+  "name": "大金店镇",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   112.98139,
+   34.37355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018553",
+  "name": "卢店",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   113.15912,
+   34.45839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018554",
+  "name": "告成镇",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   113.14553,
+   34.39805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018555",
+  "name": "白坪镇",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   113.07443,
+   34.32503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018556",
+  "name": "大冶镇",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   113.26028,
+   34.43743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018557",
+  "name": "君召乡",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   112.82107,
+   34.41724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018558",
+  "name": "石道乡",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   112.88496,
+   34.36371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018559",
+  "name": "送表矿区",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   112.89395,
+   34.31137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018560",
+  "name": "唐庄镇",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   113.14046,
+   34.49402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018561",
+  "name": "宣化镇",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   113.26728,
+   34.36499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018562",
+  "name": "徐庄镇",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   113.16839,
+   34.31928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018563",
+  "name": "阳城工业区",
+  "parentDistrictAdcode": "410185",
+  "center": [
+   113.14417,
+   34.3841
+  ],
+  "radiusMeters": 3000
+ }
+]

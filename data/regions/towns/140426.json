@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "14042650",
+  "name": "东阳关镇",
+  "parentDistrictAdcode": "140426",
+  "center": [
+   113.47887,
+   36.54116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042651",
+  "name": "黄崖洞镇",
+  "parentDistrictAdcode": "140426",
+  "center": [
+   113.44855,
+   36.80241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042652",
+  "name": "西井镇",
+  "parentDistrictAdcode": "140426",
+  "center": [
+   113.41233,
+   36.74229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042653",
+  "name": "程家山镇",
+  "parentDistrictAdcode": "140426",
+  "center": [
+   113.42572,
+   36.44185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042654",
+  "name": "西仵镇",
+  "parentDistrictAdcode": "140426",
+  "center": [
+   113.3677,
+   36.46584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042655",
+  "name": "上遥镇",
+  "parentDistrictAdcode": "140426",
+  "center": [
+   113.25951,
+   36.51811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042656",
+  "name": "洪井镇",
+  "parentDistrictAdcode": "140426",
+  "center": [
+   113.39029,
+   36.57713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042657",
+  "name": "黎侯镇",
+  "parentDistrictAdcode": "140426",
+  "center": [
+   113.38675,
+   36.49967
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "45030550",
+  "name": "东江街道",
+  "parentDistrictAdcode": "450305",
+  "center": [
+   110.32099,
+   25.28481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45030551",
+  "name": "七星区街道",
+  "parentDistrictAdcode": "450305",
+  "center": [
+   110.31317,
+   25.26585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45030552",
+  "name": "穿山街道",
+  "parentDistrictAdcode": "450305",
+  "center": [
+   110.30485,
+   25.26967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45030553",
+  "name": "漓东街道",
+  "parentDistrictAdcode": "450305",
+  "center": [
+   110.3207,
+   25.25212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45030554",
+  "name": "朝阳乡",
+  "parentDistrictAdcode": "450305",
+  "center": [
+   110.33154,
+   25.26632
+  ],
+  "radiusMeters": 3000
+ }
+]

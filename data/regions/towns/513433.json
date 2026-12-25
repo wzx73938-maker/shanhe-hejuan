@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "51343350",
+  "name": "泸沽镇",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.19445,
+   28.29014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343351",
+  "name": "棉沙镇",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   101.87151,
+   28.45289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343352",
+  "name": "高阳街道",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.17069,
+   28.54931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343353",
+  "name": "漫水湾镇",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.17011,
+   28.20626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343354",
+  "name": "锦屏镇",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   101.85324,
+   28.46589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343355",
+  "name": "和爱藏族乡",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   101.92677,
+   28.59027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343356",
+  "name": "磨房沟镇",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   101.79935,
+   28.18337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343357",
+  "name": "里庄镇",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   101.85841,
+   28.22445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343358",
+  "name": "沙坝社区",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.10121,
+   28.19356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343359",
+  "name": "泽远镇",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.07167,
+   28.20458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343360",
+  "name": "新兴乡",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   101.76293,
+   28.44515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343361",
+  "name": "大桥镇",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.15072,
+   28.75099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343362",
+  "name": "复兴镇",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.17064,
+   28.42763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343363",
+  "name": "哈哈",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.09502,
+   28.50935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343364",
+  "name": "河边镇",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.11127,
+   28.31464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343365",
+  "name": "宏模镇",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.17343,
+   28.37424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343366",
+  "name": "惠安镇",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.18274,
+   28.61517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343367",
+  "name": "若水镇",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.06975,
+   28.45791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343368",
+  "name": "回坪",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.144,
+   28.52644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343369",
+  "name": "健美乡",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   101.6861,
+   28.34727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343370",
+  "name": "石龙镇",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.19208,
+   28.37071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343371",
+  "name": "铁厂",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.24729,
+   28.31361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343372",
+  "name": "彝海镇",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.25667,
+   28.74393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343373",
+  "name": "回龙",
+  "parentDistrictAdcode": "513433",
+  "center": [
+   102.07405,
+   28.45067
+  ],
+  "radiusMeters": 3000
+ }
+]

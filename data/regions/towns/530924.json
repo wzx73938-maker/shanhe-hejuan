@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "53092450",
+  "name": "南伞镇",
+  "parentDistrictAdcode": "530924",
+  "center": [
+   98.82593,
+   23.77102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092451",
+  "name": "军赛乡",
+  "parentDistrictAdcode": "530924",
+  "center": [
+   99.3252,
+   23.7284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092452",
+  "name": "忙丙乡",
+  "parentDistrictAdcode": "530924",
+  "center": [
+   99.15518,
+   23.93375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092453",
+  "name": "凤尾镇",
+  "parentDistrictAdcode": "530924",
+  "center": [
+   99.02158,
+   23.88502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092454",
+  "name": "勐堆乡",
+  "parentDistrictAdcode": "530924",
+  "center": [
+   98.89106,
+   23.91604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092455",
+  "name": "勐捧镇",
+  "parentDistrictAdcode": "530924",
+  "center": [
+   98.97244,
+   24.06056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092456",
+  "name": "木场乡",
+  "parentDistrictAdcode": "530924",
+  "center": [
+   99.1535,
+   23.7496
+  ],
+  "radiusMeters": 3000
+ }
+]

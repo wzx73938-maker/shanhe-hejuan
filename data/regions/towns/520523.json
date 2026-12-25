@@ -1,0 +1,262 @@
+[
+ {
+  "adcode": "52052350",
+  "name": "清池镇",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   105.95527,
+   27.70059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052351",
+  "name": "石场乡",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.0099,
+   27.59477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052352",
+  "name": "源村镇",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.66769,
+   27.45053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052353",
+  "name": "安底镇",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.43032,
+   27.39167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052354",
+  "name": "茶园镇",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.43267,
+   27.47145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052355",
+  "name": "岚头镇",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.50664,
+   27.40374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052356",
+  "name": "木孔镇",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.54462,
+   27.48173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052357",
+  "name": "沙土镇",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.59456,
+   27.38165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052358",
+  "name": "西洛街道",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.19255,
+   27.48844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052359",
+  "name": "禹谟镇",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.33076,
+   27.37302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052360",
+  "name": "大田乡",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.04785,
+   27.39564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052361",
+  "name": "新化乡",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.11457,
+   27.39937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052362",
+  "name": "安洛乡",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.09379,
+   27.33706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052363",
+  "name": "五龙街道",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.33879,
+   27.47425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052364",
+  "name": "岩孔街道",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.25265,
+   27.55194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052365",
+  "name": "平坝镇",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.15377,
+   27.50507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052366",
+  "name": "桂花乡",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.08909,
+   27.55817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052367",
+  "name": "马路乡",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   105.82761,
+   27.64635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052368",
+  "name": "太平乡",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   105.91606,
+   27.58968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052369",
+  "name": "高坪镇",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.4045,
+   27.24539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052370",
+  "name": "化觉镇",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.41769,
+   27.19327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052371",
+  "name": "后山镇",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.58156,
+   27.27174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052372",
+  "name": "长坝镇",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.47631,
+   27.30995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052373",
+  "name": "鼓场街道",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.21831,
+   27.45931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052374",
+  "name": "民兴街道",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.28306,
+   27.51422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52052375",
+  "name": "柳塘镇",
+  "parentDistrictAdcode": "520523",
+  "center": [
+   106.23919,
+   27.41448
+  ],
+  "radiusMeters": 3000
+ }
+]

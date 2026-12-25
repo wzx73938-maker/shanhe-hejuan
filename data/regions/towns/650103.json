@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "65010350",
+  "name": "北京路街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.57544,
+   43.83319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010351",
+  "name": "八一街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.58569,
+   43.8179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010352",
+  "name": "长江路街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.59514,
+   43.789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010353",
+  "name": "和田街街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.60288,
+   43.79182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010354",
+  "name": "红庙子街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.56566,
+   43.84081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010355",
+  "name": "炉院街街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.59383,
+   43.77648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010356",
+  "name": "西山街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.53834,
+   43.80266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010357",
+  "name": "雅玛里克山街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.58211,
+   43.78119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010358",
+  "name": "扬子江路街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.59853,
+   43.7999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010359",
+  "name": "友好北路街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.59495,
+   43.82246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010360",
+  "name": "友好南路街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.58928,
+   43.81203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010361",
+  "name": "南草滩街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.46046,
+   43.65718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010362",
+  "name": "火车南站片区",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.58751,
+   43.77933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010363",
+  "name": "仓房沟街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.56464,
+   43.74738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010364",
+  "name": "环卫路街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.55576,
+   43.79268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010365",
+  "name": "骑马山街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.549,
+   43.82565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010366",
+  "name": "平顶山街道",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.57468,
+   43.82702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010367",
+  "name": "西山农场",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.38254,
+   43.68682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010368",
+  "name": "一〇四团",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.52509,
+   43.80146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010369",
+  "name": "高铁片区",
+  "parentDistrictAdcode": "650103",
+  "center": [
+   87.5135,
+   43.83815
+  ],
+  "radiusMeters": 3000
+ }
+]

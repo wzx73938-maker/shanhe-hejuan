@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "53062650",
+  "name": "中城镇",
+  "parentDistrictAdcode": "530626",
+  "center": [
+   103.97384,
+   28.59339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062651",
+  "name": "南岸镇",
+  "parentDistrictAdcode": "530626",
+  "center": [
+   103.86634,
+   28.64961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062652",
+  "name": "新滩镇",
+  "parentDistrictAdcode": "530626",
+  "center": [
+   104.16833,
+   28.63314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062653",
+  "name": "会仪镇",
+  "parentDistrictAdcode": "530626",
+  "center": [
+   104.25182,
+   28.64752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062654",
+  "name": "板栗镇",
+  "parentDistrictAdcode": "530626",
+  "center": [
+   103.99131,
+   28.51659
+  ],
+  "radiusMeters": 3000
+ }
+]

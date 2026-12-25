@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "21010650",
+  "name": "长滩镇",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.04236,
+   41.55701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010651",
+  "name": "四方台镇",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   122.95233,
+   41.57342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010652",
+  "name": "高花街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.0807,
+   41.68953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010653",
+  "name": "大潘街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.13378,
+   41.69125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010654",
+  "name": "彰驿站街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.08697,
+   41.6551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010655",
+  "name": "大青中朝友谊街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.22786,
+   41.75421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010656",
+  "name": "翟家街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.24402,
+   41.71226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010657",
+  "name": "笃工街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.36813,
+   41.811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010658",
+  "name": "工人村街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.32864,
+   41.78617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010659",
+  "name": "霁虹街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.38901,
+   41.80402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010660",
+  "name": "昆明湖街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.29426,
+   41.7698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010661",
+  "name": "凌空街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.36984,
+   41.77126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010662",
+  "name": "启工街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.33557,
+   41.82224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010663",
+  "name": "七路街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.34123,
+   41.80048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010664",
+  "name": "兴华街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.36072,
+   41.78411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010665",
+  "name": "兴顺街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.35624,
+   41.79815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010666",
+  "name": "艳粉街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.34728,
+   41.77453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010667",
+  "name": "重工街道",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.32884,
+   41.80118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010668",
+  "name": "新民屯镇",
+  "parentDistrictAdcode": "210106",
+  "center": [
+   123.06338,
+   41.63011
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "44011750",
+  "name": "良口镇",
+  "parentDistrictAdcode": "440117",
+  "center": [
+   113.73468,
+   23.71851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011751",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "440117",
+  "center": [
+   113.6326,
+   23.61684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011752",
+  "name": "鳌头镇",
+  "parentDistrictAdcode": "440117",
+  "center": [
+   113.42816,
+   23.61743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011753",
+  "name": "吕田镇",
+  "parentDistrictAdcode": "440117",
+  "center": [
+   113.95328,
+   23.81257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011754",
+  "name": "太平镇",
+  "parentDistrictAdcode": "440117",
+  "center": [
+   113.48151,
+   23.43148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011755",
+  "name": "江埔街道",
+  "parentDistrictAdcode": "440117",
+  "center": [
+   113.59914,
+   23.54058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011756",
+  "name": "城郊街道",
+  "parentDistrictAdcode": "440117",
+  "center": [
+   113.58417,
+   23.55568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011757",
+  "name": "街口街道",
+  "parentDistrictAdcode": "440117",
+  "center": [
+   113.59122,
+   23.54479
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "54022250",
+  "name": "江孜镇",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.60311,
+   28.91629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022251",
+  "name": "加克西乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.20571,
+   28.5885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022252",
+  "name": "重孜乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.46359,
+   29.01904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022253",
+  "name": "江热乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.57602,
+   28.89903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022254",
+  "name": "康卓乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.49913,
+   28.88396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022255",
+  "name": "卡堆乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.57494,
+   29.12007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022256",
+  "name": "卡麦乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.49651,
+   29.13184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022257",
+  "name": "纳如乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.61877,
+   29.13964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022258",
+  "name": "藏改乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.52184,
+   28.99622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022259",
+  "name": "紫金乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.55632,
+   28.93324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022260",
+  "name": "车仁乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.69867,
+   28.85888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022261",
+  "name": "达孜乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.43706,
+   29.06874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022262",
+  "name": "金嘎乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.32631,
+   28.79729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022263",
+  "name": "龙马乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.94148,
+   28.85506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022264",
+  "name": "年堆乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.66197,
+   28.88508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022265",
+  "name": "热龙乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   90.0477,
+   28.81872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022266",
+  "name": "热索乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.41133,
+   29.04778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022267",
+  "name": "日朗乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.76321,
+   28.9682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022268",
+  "name": "日星乡",
+  "parentDistrictAdcode": "540222",
+  "center": [
+   89.27566,
+   28.89488
+  ],
+  "radiusMeters": 3000
+ }
+]

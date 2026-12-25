@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "34150350",
+  "name": "城南镇",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.46818,
+   31.68912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150351",
+  "name": "丁集镇",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.35087,
+   31.93197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150352",
+  "name": "分路口镇",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.32191,
+   31.74806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150353",
+  "name": "韩摆渡镇",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.33889,
+   31.68986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150354",
+  "name": "江家店镇",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.28602,
+   31.81883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150355",
+  "name": "石婆店镇",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.14427,
+   31.67259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150356",
+  "name": "顺河镇",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.48465,
+   31.92357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150357",
+  "name": "新安镇",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.49935,
+   31.86188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150358",
+  "name": "徐集镇",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.35707,
+   31.82848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150359",
+  "name": "苏埠镇",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.36003,
+   31.63203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150360",
+  "name": "独山镇",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.23176,
+   31.60769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150361",
+  "name": "固镇镇",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.32074,
+   32.0107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150362",
+  "name": "罗集乡",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.24511,
+   31.92429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150363",
+  "name": "西河口乡",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.27558,
+   31.55711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150364",
+  "name": "狮子岗乡",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.25698,
+   31.69328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150365",
+  "name": "小华山街道",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.51195,
+   31.72854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150366",
+  "name": "西市街道",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.48512,
+   31.74689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150367",
+  "name": "鼓楼街道",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.49454,
+   31.76429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150368",
+  "name": "平桥高新工业园",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.44011,
+   31.79305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150369",
+  "name": "单家埠",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.49706,
+   32.00639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150370",
+  "name": "平桥乡",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.47044,
+   31.74753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150371",
+  "name": "青山乡",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.39175,
+   31.56154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150372",
+  "name": "裕安经济开发区",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.46692,
+   31.68456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150373",
+  "name": "石板冲乡",
+  "parentDistrictAdcode": "341503",
+  "center": [
+   116.3278,
+   31.61422
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "44060850",
+  "name": "更合镇",
+  "parentDistrictAdcode": "440608",
+  "center": [
+   112.5463,
+   22.80691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060851",
+  "name": "明城镇",
+  "parentDistrictAdcode": "440608",
+  "center": [
+   112.71028,
+   22.85607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060852",
+  "name": "杨和镇",
+  "parentDistrictAdcode": "440608",
+  "center": [
+   112.785,
+   22.87148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060853",
+  "name": "荷城街道",
+  "parentDistrictAdcode": "440608",
+  "center": [
+   112.85743,
+   22.89739
+  ],
+  "radiusMeters": 3000
+ }
+]

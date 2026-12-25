@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51112450",
+  "name": "三江镇",
+  "parentDistrictAdcode": "511124",
+  "center": [
+   104.04173,
+   29.53715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112451",
+  "name": "竹园镇",
+  "parentDistrictAdcode": "511124",
+  "center": [
+   104.14376,
+   29.53854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112452",
+  "name": "马踏镇",
+  "parentDistrictAdcode": "511124",
+  "center": [
+   103.99878,
+   29.52236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112453",
+  "name": "周坡镇",
+  "parentDistrictAdcode": "511124",
+  "center": [
+   104.02261,
+   29.79258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112454",
+  "name": "宝五镇",
+  "parentDistrictAdcode": "511124",
+  "center": [
+   103.98811,
+   29.61803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112455",
+  "name": "研经镇",
+  "parentDistrictAdcode": "511124",
+  "center": [
+   104.15396,
+   29.68577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112456",
+  "name": "集益镇",
+  "parentDistrictAdcode": "511124",
+  "center": [
+   104.10108,
+   29.70938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112457",
+  "name": "纯复镇",
+  "parentDistrictAdcode": "511124",
+  "center": [
+   104.02013,
+   29.69568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112458",
+  "name": "东林镇",
+  "parentDistrictAdcode": "511124",
+  "center": [
+   104.15669,
+   29.62484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112459",
+  "name": "镇阳镇",
+  "parentDistrictAdcode": "511124",
+  "center": [
+   103.94909,
+   29.81518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112460",
+  "name": "高凤镇",
+  "parentDistrictAdcode": "511124",
+  "center": [
+   104.21192,
+   29.6548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112461",
+  "name": "研城街道",
+  "parentDistrictAdcode": "511124",
+  "center": [
+   104.06656,
+   29.65372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112462",
+  "name": "门坎镇",
+  "parentDistrictAdcode": "511124",
+  "center": [
+   104.10917,
+   29.58202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112463",
+  "name": "千佛镇",
+  "parentDistrictAdcode": "511124",
+  "center": [
+   104.05528,
+   29.58738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112464",
+  "name": "王村镇",
+  "parentDistrictAdcode": "511124",
+  "center": [
+   103.93928,
+   29.47965
+  ],
+  "radiusMeters": 3000
+ }
+]

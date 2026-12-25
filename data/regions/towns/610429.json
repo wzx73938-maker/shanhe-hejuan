@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "61042950",
+  "name": "城关街道",
+  "parentDistrictAdcode": "610429",
+  "center": [
+   108.32948,
+   35.10886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042951",
+  "name": "太村镇",
+  "parentDistrictAdcode": "610429",
+  "center": [
+   108.2829,
+   35.16884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042952",
+  "name": "湫坡头镇",
+  "parentDistrictAdcode": "610429",
+  "center": [
+   108.29582,
+   35.23729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042953",
+  "name": "底庙镇",
+  "parentDistrictAdcode": "610429",
+  "center": [
+   108.19029,
+   35.27086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042954",
+  "name": "职田镇",
+  "parentDistrictAdcode": "610429",
+  "center": [
+   108.38319,
+   35.22354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042955",
+  "name": "马栏镇",
+  "parentDistrictAdcode": "610429",
+  "center": [
+   108.45206,
+   35.24548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042956",
+  "name": "郑家镇",
+  "parentDistrictAdcode": "610429",
+  "center": [
+   108.24343,
+   35.11881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042957",
+  "name": "土桥镇",
+  "parentDistrictAdcode": "610429",
+  "center": [
+   108.42558,
+   35.0206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042958",
+  "name": "张洪镇",
+  "parentDistrictAdcode": "610429",
+  "center": [
+   108.25132,
+   35.04918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042959",
+  "name": "清塬镇",
+  "parentDistrictAdcode": "610429",
+  "center": [
+   108.41447,
+   35.08225
+  ],
+  "radiusMeters": 3000
+ }
+]

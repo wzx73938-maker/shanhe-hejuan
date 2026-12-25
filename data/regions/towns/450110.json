@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "45011050",
+  "name": "宁武镇",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   108.20887,
+   23.1076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45011051",
+  "name": "府城镇",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   108.20866,
+   23.4252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45011052",
+  "name": "两江镇",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   108.37568,
+   23.43443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45011053",
+  "name": "仙湖镇",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   108.09547,
+   23.35591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45011054",
+  "name": "双桥镇",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   108.30396,
+   23.09975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45011055",
+  "name": "太平镇",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   108.44,
+   23.11006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45011056",
+  "name": "罗波镇",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   108.42117,
+   23.27749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45011057",
+  "name": "陆斡镇",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   108.39767,
+   23.30751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45011058",
+  "name": "灵马镇",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   107.91166,
+   23.38575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45011059",
+  "name": "锣圩镇",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   108.0275,
+   23.25576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45011060",
+  "name": "甘圩镇",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   108.2305,
+   22.9746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45011061",
+  "name": "东风农场",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   108.25232,
+   23.32009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45011062",
+  "name": "广西-东盟经济技术开发区",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   108.1825,
+   23.19077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45011063",
+  "name": "马头镇",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   108.50393,
+   23.30174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45011064",
+  "name": "城厢镇",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   108.28347,
+   23.16382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45011065",
+  "name": "伊岭工业集中区",
+  "parentDistrictAdcode": "450110",
+  "center": [
+   108.29595,
+   23.07229
+  ],
+  "radiusMeters": 3000
+ }
+]

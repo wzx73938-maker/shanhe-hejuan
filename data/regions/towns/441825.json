@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "44182550",
+  "name": "上帅镇",
+  "parentDistrictAdcode": "441825",
+  "center": [
+   112.03801,
+   24.24462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182551",
+  "name": "太保镇",
+  "parentDistrictAdcode": "441825",
+  "center": [
+   112.18705,
+   24.69578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182552",
+  "name": "禾洞镇",
+  "parentDistrictAdcode": "441825",
+  "center": [
+   112.08615,
+   24.76236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182553",
+  "name": "永和镇",
+  "parentDistrictAdcode": "441825",
+  "center": [
+   112.03638,
+   24.62406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182554",
+  "name": "吉田镇",
+  "parentDistrictAdcode": "441825",
+  "center": [
+   112.08989,
+   24.56874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182555",
+  "name": "福堂镇",
+  "parentDistrictAdcode": "441825",
+  "center": [
+   112.09571,
+   24.40933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182556",
+  "name": "小三江镇",
+  "parentDistrictAdcode": "441825",
+  "center": [
+   112.13891,
+   24.27805
+  ],
+  "radiusMeters": 3000
+ }
+]

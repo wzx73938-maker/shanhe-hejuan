@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "43032150",
+  "name": "云湖桥镇",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.73429,
+   27.8462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032151",
+  "name": "谭家山镇",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.96013,
+   27.64501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032152",
+  "name": "花石镇",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.72712,
+   27.51067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032153",
+  "name": "茶恩寺镇",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.87201,
+   27.38313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032154",
+  "name": "白石镇",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.90128,
+   27.46509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032155",
+  "name": "中路铺镇",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.92978,
+   27.55258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032156",
+  "name": "锦石乡",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.74451,
+   27.59152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032157",
+  "name": "排头乡",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.71471,
+   27.55244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032158",
+  "name": "青山桥镇",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.57376,
+   27.49412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032159",
+  "name": "石鼓镇",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.508,
+   27.52275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032160",
+  "name": "分水乡",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.59347,
+   27.54999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032161",
+  "name": "乌石镇",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.66161,
+   27.66728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032162",
+  "name": "射埠镇",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.78922,
+   27.62807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032163",
+  "name": "石潭镇",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.71649,
+   27.75778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032164",
+  "name": "易俗河镇",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.9584,
+   27.77741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032165",
+  "name": "梅林桥",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.95847,
+   27.77705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032166",
+  "name": "河口镇",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.88054,
+   27.78623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43032167",
+  "name": "杨嘉桥镇",
+  "parentDistrictAdcode": "430321",
+  "center": [
+   112.78505,
+   27.77229
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "64038150",
+  "name": "青铜峡镇",
+  "parentDistrictAdcode": "640381",
+  "center": [
+   106.02098,
+   37.89384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64038151",
+  "name": "小坝镇",
+  "parentDistrictAdcode": "640381",
+  "center": [
+   106.08738,
+   38.01272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64038152",
+  "name": "峡口镇",
+  "parentDistrictAdcode": "640381",
+  "center": [
+   106.0825,
+   37.89308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64038153",
+  "name": "陈袁滩镇",
+  "parentDistrictAdcode": "640381",
+  "center": [
+   106.14452,
+   38.01204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64038154",
+  "name": "大坝镇",
+  "parentDistrictAdcode": "640381",
+  "center": [
+   106.02933,
+   37.98559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64038155",
+  "name": "树新林场",
+  "parentDistrictAdcode": "640381",
+  "center": [
+   105.95718,
+   38.02446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64038156",
+  "name": "瞿靖镇",
+  "parentDistrictAdcode": "640381",
+  "center": [
+   106.05148,
+   38.0815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64038157",
+  "name": "叶升镇",
+  "parentDistrictAdcode": "640381",
+  "center": [
+   106.17247,
+   38.10587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64038158",
+  "name": "连湖农场",
+  "parentDistrictAdcode": "640381",
+  "center": [
+   106.08647,
+   38.139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64038159",
+  "name": "邵岗镇",
+  "parentDistrictAdcode": "640381",
+  "center": [
+   106.06961,
+   38.15834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64038160",
+  "name": "裕民街道",
+  "parentDistrictAdcode": "640381",
+  "center": [
+   106.08131,
+   38.02253
+  ],
+  "radiusMeters": 3000
+ }
+]

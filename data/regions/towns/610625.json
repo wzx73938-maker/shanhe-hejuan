@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61062550",
+  "name": "旦八镇",
+  "parentDistrictAdcode": "610625",
+  "center": [
+   108.5007,
+   36.66711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062551",
+  "name": "杏河镇",
+  "parentDistrictAdcode": "610625",
+  "center": [
+   108.87928,
+   36.93046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062552",
+  "name": "永宁镇",
+  "parentDistrictAdcode": "610625",
+  "center": [
+   108.7738,
+   36.5538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062553",
+  "name": "双河镇",
+  "parentDistrictAdcode": "610625",
+  "center": [
+   108.77479,
+   36.73962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062554",
+  "name": "顺宁镇",
+  "parentDistrictAdcode": "610625",
+  "center": [
+   108.63655,
+   36.94337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062555",
+  "name": "金丁镇",
+  "parentDistrictAdcode": "610625",
+  "center": [
+   108.40852,
+   36.72625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062556",
+  "name": "义正镇",
+  "parentDistrictAdcode": "610625",
+  "center": [
+   108.46571,
+   36.58335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062557",
+  "name": "保安街道",
+  "parentDistrictAdcode": "610625",
+  "center": [
+   108.7652,
+   36.82743
+  ],
+  "radiusMeters": 3000
+ }
+]

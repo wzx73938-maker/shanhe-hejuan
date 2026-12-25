@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "45108250",
+  "name": "太平镇",
+  "parentDistrictAdcode": "451082",
+  "center": [
+   107.52043,
+   23.49085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108251",
+  "name": "新安镇",
+  "parentDistrictAdcode": "451082",
+  "center": [
+   107.53946,
+   23.29367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108252",
+  "name": "果化镇",
+  "parentDistrictAdcode": "451082",
+  "center": [
+   107.42275,
+   23.416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108253",
+  "name": "马头镇",
+  "parentDistrictAdcode": "451082",
+  "center": [
+   107.58169,
+   23.32536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108254",
+  "name": "坡造镇",
+  "parentDistrictAdcode": "451082",
+  "center": [
+   107.70966,
+   23.43981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108255",
+  "name": "黎明乡",
+  "parentDistrictAdcode": "451082",
+  "center": [
+   107.51974,
+   23.82298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108256",
+  "name": "榜圩镇",
+  "parentDistrictAdcode": "451082",
+  "center": [
+   107.62334,
+   23.74506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108257",
+  "name": "凤梧镇",
+  "parentDistrictAdcode": "451082",
+  "center": [
+   107.68924,
+   23.71693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108258",
+  "name": "海城乡",
+  "parentDistrictAdcode": "451082",
+  "center": [
+   107.49767,
+   23.65293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108259",
+  "name": "旧城镇",
+  "parentDistrictAdcode": "451082",
+  "center": [
+   107.68541,
+   23.56471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108260",
+  "name": "同老乡",
+  "parentDistrictAdcode": "451082",
+  "center": [
+   107.42505,
+   23.76384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108261",
+  "name": "四塘镇",
+  "parentDistrictAdcode": "451082",
+  "center": [
+   107.80618,
+   23.39413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108262",
+  "name": "堆圩",
+  "parentDistrictAdcode": "451082",
+  "center": [
+   107.74341,
+   23.67777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108263",
+  "name": "耶圩",
+  "parentDistrictAdcode": "451082",
+  "center": [
+   107.47118,
+   23.55626
+  ],
+  "radiusMeters": 3000
+ }
+]

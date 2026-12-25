@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "34012350",
+  "name": "三河镇",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   117.25189,
+   31.51523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012351",
+  "name": "官亭镇",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   116.86962,
+   31.80017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012352",
+  "name": "花岗镇",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   117.05582,
+   31.62964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012353",
+  "name": "山南镇",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   116.87376,
+   31.62742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012354",
+  "name": "铭传乡",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   116.81224,
+   31.75194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012355",
+  "name": "高店镇",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   116.83306,
+   31.90303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012356",
+  "name": "严店镇",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   117.20796,
+   31.63128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012357",
+  "name": "紫蓬镇",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   117.03068,
+   31.75481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012358",
+  "name": "丰乐镇",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   117.1755,
+   31.55408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012359",
+  "name": "柿树岗乡",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   116.94667,
+   31.59251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012360",
+  "name": "上派镇",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   117.16627,
+   31.73927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012361",
+  "name": "桃花镇",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   117.15977,
+   31.80241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012362",
+  "name": "长镇",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   116.89296,
+   31.8522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012363",
+  "name": "安徽肥西经济开发区",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   117.20714,
+   31.76488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012364",
+  "name": "紫蓬山旅游开发区",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   117.02013,
+   31.73979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012365",
+  "name": "柏堰科技园",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   117.1835,
+   31.79572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012366",
+  "name": "中派街道",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   117.17883,
+   31.70433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012367",
+  "name": "群英街道",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   117.10021,
+   31.66181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012368",
+  "name": "紫云街道",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   117.15377,
+   31.74004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012369",
+  "name": "幸福坝街道",
+  "parentDistrictAdcode": "340123",
+  "center": [
+   117.21916,
+   31.76453
+  ],
+  "radiusMeters": 3000
+ }
+]

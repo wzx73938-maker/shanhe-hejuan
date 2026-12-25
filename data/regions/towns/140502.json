@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "14050250",
+  "name": "北石店镇",
+  "parentDistrictAdcode": "140502",
+  "center": [
+   112.90107,
+   35.54671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14050251",
+  "name": "北街街道",
+  "parentDistrictAdcode": "140502",
+  "center": [
+   112.84478,
+   35.51557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14050252",
+  "name": "东街街道",
+  "parentDistrictAdcode": "140502",
+  "center": [
+   112.85374,
+   35.50096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14050253",
+  "name": "南街街道",
+  "parentDistrictAdcode": "140502",
+  "center": [
+   112.83936,
+   35.48802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14050254",
+  "name": "西街街道",
+  "parentDistrictAdcode": "140502",
+  "center": [
+   112.83258,
+   35.50314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14050255",
+  "name": "西上庄街道",
+  "parentDistrictAdcode": "140502",
+  "center": [
+   112.79932,
+   35.52738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14050256",
+  "name": "钟家庄街道",
+  "parentDistrictAdcode": "140502",
+  "center": [
+   112.86363,
+   35.47227
+  ],
+  "radiusMeters": 3000
+ }
+]

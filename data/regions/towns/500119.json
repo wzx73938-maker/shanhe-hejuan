@@ -1,0 +1,342 @@
+[
+ {
+  "adcode": "50011950",
+  "name": "黎香湖镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   106.97419,
+   29.35823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011951",
+  "name": "太平场镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   106.97724,
+   29.44536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011952",
+  "name": "峰岩乡",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.15665,
+   29.29563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011953",
+  "name": "福寿镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.08161,
+   29.2748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011954",
+  "name": "河图镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.03286,
+   29.30653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011955",
+  "name": "冷水关镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.14822,
+   29.37891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011956",
+  "name": "鸣玉镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.12328,
+   29.3052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011957",
+  "name": "民主镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.17307,
+   29.35917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011958",
+  "name": "木凉镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.02654,
+   29.21337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011959",
+  "name": "骑龙镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.22542,
+   29.3517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011960",
+  "name": "石墙镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.20847,
+   29.27149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011961",
+  "name": "石溪镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.0436,
+   29.33252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011962",
+  "name": "水江镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.2888,
+   29.24475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011963",
+  "name": "楠竹山镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.18618,
+   29.22941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011964",
+  "name": "中桥乡",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.28163,
+   29.32564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011965",
+  "name": "大有镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.33452,
+   28.98653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011966",
+  "name": "德隆镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.25185,
+   28.91516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011967",
+  "name": "古花镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.34137,
+   28.88673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011968",
+  "name": "合溪镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.31744,
+   28.82803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011969",
+  "name": "金山镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.1088,
+   28.92803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011970",
+  "name": "庆元镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.36159,
+   28.94688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011971",
+  "name": "头渡镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.18012,
+   28.93252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011972",
+  "name": "南平镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   106.98809,
+   29.08035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011973",
+  "name": "石莲镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   106.92604,
+   29.07068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011974",
+  "name": "乾丰镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.01005,
+   29.41401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011975",
+  "name": "大观镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   106.97949,
+   29.25464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011976",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.00705,
+   29.16802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011977",
+  "name": "神童镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   106.92492,
+   29.18117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011978",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   106.92462,
+   29.37469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011979",
+  "name": "东城街道",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.10833,
+   29.15025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011980",
+  "name": "南城街道",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.09839,
+   29.15378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011981",
+  "name": "西城街道",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.08287,
+   29.15441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011982",
+  "name": "三泉镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.20872,
+   29.12905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011983",
+  "name": "山王坪镇",
+  "parentDistrictAdcode": "500119",
+  "center": [
+   107.3124,
+   29.14592
+  ],
+  "radiusMeters": 3000
+ }
+]

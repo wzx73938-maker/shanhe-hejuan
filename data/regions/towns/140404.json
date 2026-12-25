@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14040450",
+  "name": "西火镇",
+  "parentDistrictAdcode": "140404",
+  "center": [
+   113.15048,
+   35.90876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040451",
+  "name": "八义镇",
+  "parentDistrictAdcode": "140404",
+  "center": [
+   113.02755,
+   35.96662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040452",
+  "name": "苏店镇",
+  "parentDistrictAdcode": "140404",
+  "center": [
+   113.09173,
+   36.12163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040453",
+  "name": "荫城镇",
+  "parentDistrictAdcode": "140404",
+  "center": [
+   113.12582,
+   35.95809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040454",
+  "name": "东和乡",
+  "parentDistrictAdcode": "140404",
+  "center": [
+   113.02973,
+   36.03149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040455",
+  "name": "南宋镇",
+  "parentDistrictAdcode": "140404",
+  "center": [
+   113.05968,
+   35.92015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040456",
+  "name": "西池乡",
+  "parentDistrictAdcode": "140404",
+  "center": [
+   113.12222,
+   36.01817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040457",
+  "name": "北呈乡",
+  "parentDistrictAdcode": "140404",
+  "center": [
+   113.00448,
+   36.07677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040458",
+  "name": "郝家庄镇",
+  "parentDistrictAdcode": "140404",
+  "center": [
+   113.061,
+   36.16595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040459",
+  "name": "韩店街道",
+  "parentDistrictAdcode": "140404",
+  "center": [
+   113.05966,
+   36.05211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040460",
+  "name": "振兴乡村生态文化旅游区",
+  "parentDistrictAdcode": "140404",
+  "center": [
+   113.12785,
+   35.89387
+  ],
+  "radiusMeters": 3000
+ }
+]

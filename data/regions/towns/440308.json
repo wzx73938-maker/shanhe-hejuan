@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "44030850",
+  "name": "盐田街道",
+  "parentDistrictAdcode": "440308",
+  "center": [
+   114.2534,
+   22.58892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030851",
+  "name": "梅沙街道",
+  "parentDistrictAdcode": "440308",
+  "center": [
+   114.31334,
+   22.59911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030852",
+  "name": "海山街道",
+  "parentDistrictAdcode": "440308",
+  "center": [
+   114.23583,
+   22.55917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030853",
+  "name": "沙头角街道",
+  "parentDistrictAdcode": "440308",
+  "center": [
+   114.2287,
+   22.55201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030854",
+  "name": "东部华侨城",
+  "parentDistrictAdcode": "440308",
+  "center": [
+   114.2883,
+   22.61992
+  ],
+  "radiusMeters": 3000
+ }
+]

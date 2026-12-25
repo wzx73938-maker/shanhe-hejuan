@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "52011550",
+  "name": "金华镇",
+  "parentDistrictAdcode": "520115",
+  "center": [
+   106.57453,
+   26.58123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011551",
+  "name": "百花湖镇",
+  "parentDistrictAdcode": "520115",
+  "center": [
+   106.52518,
+   26.68483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011552",
+  "name": "朱昌镇",
+  "parentDistrictAdcode": "520115",
+  "center": [
+   106.55136,
+   26.65622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011553",
+  "name": "金华园街道",
+  "parentDistrictAdcode": "520115",
+  "center": [
+   106.61254,
+   26.66058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011554",
+  "name": "云潭街道",
+  "parentDistrictAdcode": "520115",
+  "center": [
+   106.60881,
+   26.65213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011555",
+  "name": "世纪城街道",
+  "parentDistrictAdcode": "520115",
+  "center": [
+   106.63338,
+   26.60317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011556",
+  "name": "观山街道",
+  "parentDistrictAdcode": "520115",
+  "center": [
+   106.66622,
+   26.64165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011557",
+  "name": "长岭街道",
+  "parentDistrictAdcode": "520115",
+  "center": [
+   106.65547,
+   26.64115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011558",
+  "name": "宾阳街道",
+  "parentDistrictAdcode": "520115",
+  "center": [
+   106.61904,
+   26.60037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011559",
+  "name": "金阳街道",
+  "parentDistrictAdcode": "520115",
+  "center": [
+   106.61987,
+   26.62575
+  ],
+  "radiusMeters": 3000
+ }
+]

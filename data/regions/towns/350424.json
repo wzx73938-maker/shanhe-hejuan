@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "35042450",
+  "name": "翠江镇",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.65734,
+   26.26105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042451",
+  "name": "湖村镇",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.84494,
+   26.3502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042452",
+  "name": "泉上镇",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.96713,
+   26.41577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042453",
+  "name": "石壁镇",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.51887,
+   26.24527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042454",
+  "name": "治平乡",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.52155,
+   26.03582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042455",
+  "name": "城郊镇",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.65708,
+   26.2637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042456",
+  "name": "曹坊镇",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.62022,
+   26.06019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042457",
+  "name": "安乐镇",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.7368,
+   26.10858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042458",
+  "name": "城南镇",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.68274,
+   26.23443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042459",
+  "name": "方田乡",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.54536,
+   26.18153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042460",
+  "name": "淮土镇",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.4719,
+   26.18823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042461",
+  "name": "济村乡",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.55914,
+   26.33478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042462",
+  "name": "中沙乡",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.69685,
+   26.37098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042463",
+  "name": "河龙乡",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.65647,
+   26.44372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042464",
+  "name": "水茜镇",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.74794,
+   26.46323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042465",
+  "name": "安远镇",
+  "parentDistrictAdcode": "350424",
+  "center": [
+   116.67823,
+   26.57446
+  ],
+  "radiusMeters": 3000
+ }
+]

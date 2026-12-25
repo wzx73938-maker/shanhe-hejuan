@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "45082150",
+  "name": "大新镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.46323,
+   23.30849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082151",
+  "name": "大洲镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.59685,
+   23.26772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082152",
+  "name": "大安镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.51552,
+   23.38233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082153",
+  "name": "六陈镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.36017,
+   23.18985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082154",
+  "name": "寺面镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.45933,
+   23.15299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082155",
+  "name": "武林镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.53947,
+   23.41882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082156",
+  "name": "安怀镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.42779,
+   23.60319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082157",
+  "name": "大鹏镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.18122,
+   23.74608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082158",
+  "name": "平南街道",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.39678,
+   23.5445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082159",
+  "name": "平山镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.43675,
+   23.05628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082160",
+  "name": "上渡街道",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.39744,
+   23.51218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082161",
+  "name": "思界乡",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.30051,
+   23.57523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082162",
+  "name": "镇隆镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.41517,
+   23.40951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082163",
+  "name": "国安乡",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.25961,
+   23.84128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082164",
+  "name": "马练乡",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.32495,
+   23.92483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082165",
+  "name": "东华镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.54342,
+   23.57028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082166",
+  "name": "同和镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.46207,
+   23.79239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082167",
+  "name": "大坡镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.53344,
+   23.20507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082168",
+  "name": "丹竹镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.52658,
+   23.46881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082169",
+  "name": "官成镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.36628,
+   23.65229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45082170",
+  "name": "思旺镇",
+  "parentDistrictAdcode": "450821",
+  "center": [
+   110.31046,
+   23.67768
+  ],
+  "radiusMeters": 3000
+ }
+]

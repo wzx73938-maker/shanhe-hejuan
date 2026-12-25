@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "35060250",
+  "name": "石亭街道",
+  "parentDistrictAdcode": "350602",
+  "center": [
+   117.62106,
+   24.57842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35060251",
+  "name": "天宝镇",
+  "parentDistrictAdcode": "350602",
+  "center": [
+   117.56506,
+   24.58561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35060252",
+  "name": "芝山街道",
+  "parentDistrictAdcode": "350602",
+  "center": [
+   117.62121,
+   24.51971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35060253",
+  "name": "新桥街道",
+  "parentDistrictAdcode": "350602",
+  "center": [
+   117.66379,
+   24.50561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35060254",
+  "name": "巷口街道",
+  "parentDistrictAdcode": "350602",
+  "center": [
+   117.66386,
+   24.50902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35060255",
+  "name": "西桥街道",
+  "parentDistrictAdcode": "350602",
+  "center": [
+   117.65023,
+   24.503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35060256",
+  "name": "浦南镇",
+  "parentDistrictAdcode": "350602",
+  "center": [
+   117.68698,
+   24.63367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35060257",
+  "name": "通北街道",
+  "parentDistrictAdcode": "350602",
+  "center": [
+   117.65463,
+   24.52283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35060258",
+  "name": "东铺头街道",
+  "parentDistrictAdcode": "350602",
+  "center": [
+   117.64778,
+   24.51041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35060259",
+  "name": "南坑街道",
+  "parentDistrictAdcode": "350602",
+  "center": [
+   117.66958,
+   24.51754
+  ],
+  "radiusMeters": 3000
+ }
+]

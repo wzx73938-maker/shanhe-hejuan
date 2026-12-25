@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "51108350",
+  "name": "界市镇",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.28374,
+   29.45964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108351",
+  "name": "普润镇",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.29172,
+   29.41719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108352",
+  "name": "石碾镇",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.33468,
+   29.38918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108353",
+  "name": "天华",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.29349,
+   29.51777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108354",
+  "name": "山川",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.32187,
+   29.27655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108355",
+  "name": "石燕桥镇",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.34742,
+   29.30342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108356",
+  "name": "渔箭",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.41219,
+   29.39131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108357",
+  "name": "响石镇",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.15452,
+   29.28132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108358",
+  "name": "云顶镇",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.28337,
+   29.23555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108359",
+  "name": "金鹅街道",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.29382,
+   29.33261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108360",
+  "name": "古湖街道",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.27442,
+   29.33936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108361",
+  "name": "桂花井",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.05676,
+   29.39055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108362",
+  "name": "迎祥",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.21742,
+   29.38703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108363",
+  "name": "双凤镇",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.14706,
+   29.44471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108364",
+  "name": "周兴",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.34631,
+   29.43309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108365",
+  "name": "李市",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.39812,
+   29.31295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108366",
+  "name": "龙市镇",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.18937,
+   29.35748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108367",
+  "name": "黄家镇",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.11744,
+   29.38413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108368",
+  "name": "胡家镇",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.22594,
+   29.23591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108369",
+  "name": "圣灯镇",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.21885,
+   29.30279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51108370",
+  "name": "前锋",
+  "parentDistrictAdcode": "511083",
+  "center": [
+   105.13205,
+   29.3387
+  ],
+  "radiusMeters": 3000
+ }
+]

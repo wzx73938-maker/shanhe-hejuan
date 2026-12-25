@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "43040650",
+  "name": "湘江",
+  "parentDistrictAdcode": "430406",
+  "center": [
+   112.61923,
+   26.8725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040651",
+  "name": "岳屏镇",
+  "parentDistrictAdcode": "430406",
+  "center": [
+   112.61528,
+   26.87115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040652",
+  "name": "天马山街道",
+  "parentDistrictAdcode": "430406",
+  "center": [
+   112.60434,
+   26.88821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040653",
+  "name": "先锋街道",
+  "parentDistrictAdcode": "430406",
+  "center": [
+   112.61396,
+   26.89327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040654",
+  "name": "雁峰街道",
+  "parentDistrictAdcode": "430406",
+  "center": [
+   112.61347,
+   26.88385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040655",
+  "name": "白沙洲街道",
+  "parentDistrictAdcode": "430406",
+  "center": [
+   112.64985,
+   26.83586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040656",
+  "name": "金龙坪街道",
+  "parentDistrictAdcode": "430406",
+  "center": [
+   112.61751,
+   26.8227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43040657",
+  "name": "黄茶岭街道",
+  "parentDistrictAdcode": "430406",
+  "center": [
+   112.61771,
+   26.87155
+  ],
+  "radiusMeters": 3000
+ }
+]

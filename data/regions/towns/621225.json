@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "62122550",
+  "name": "长道镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.33689,
+   34.20595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122551",
+  "name": "石峡镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.38972,
+   33.7815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122552",
+  "name": "姜席镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.20589,
+   33.99669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122553",
+  "name": "何坝镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.23451,
+   33.93677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122554",
+  "name": "洛峪镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.2359,
+   33.83905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122555",
+  "name": "马元镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.5265,
+   34.05234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122556",
+  "name": "晒经乡",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.54381,
+   33.99303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122557",
+  "name": "六巷乡",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.45024,
+   33.79856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122558",
+  "name": "十里镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.30025,
+   33.95676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122559",
+  "name": "卢河镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.34912,
+   34.00544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122560",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.34544,
+   34.03469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122561",
+  "name": "西高山镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.39749,
+   33.73603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122562",
+  "name": "大桥镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.28325,
+   33.74272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122563",
+  "name": "蒿林乡",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.21695,
+   33.76631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122564",
+  "name": "稍峪镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.3712,
+   34.06182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122565",
+  "name": "石堡镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.31779,
+   34.10645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122566",
+  "name": "苏合镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.2309,
+   34.05613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122567",
+  "name": "太石河乡",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.18475,
+   33.7042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122568",
+  "name": "西峪镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.31281,
+   34.05101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122569",
+  "name": "汉源镇",
+  "parentDistrictAdcode": "621225",
+  "center": [
+   105.29971,
+   34.01476
+  ],
+  "radiusMeters": 3000
+ }
+]

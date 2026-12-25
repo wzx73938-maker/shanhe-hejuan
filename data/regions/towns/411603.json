@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "41160350",
+  "name": "大连乡",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   114.97647,
+   33.73305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160351",
+  "name": "四通镇",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   115.04568,
+   33.90084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160352",
+  "name": "安岭镇",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   114.8579,
+   33.85125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160353",
+  "name": "临蔡镇",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   114.96317,
+   33.82634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160354",
+  "name": "朱集乡",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   114.949,
+   33.52368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160355",
+  "name": "豆门乡",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   114.95298,
+   33.45752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160356",
+  "name": "齐老乡",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   114.7863,
+   33.83292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160357",
+  "name": "白楼街道",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   114.88366,
+   33.77811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160358",
+  "name": "淮宁街道",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   114.8882,
+   33.73053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160359",
+  "name": "曹河乡",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   114.73253,
+   33.74762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160360",
+  "name": "冯塘乡",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   114.99853,
+   33.59576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160361",
+  "name": "葛店乡",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   115.01662,
+   33.75927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160362",
+  "name": "黄集乡",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   115.02666,
+   33.82722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160363",
+  "name": "刘振屯镇",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   114.90933,
+   33.62111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160364",
+  "name": "鲁台镇",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   115.04369,
+   33.50065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160365",
+  "name": "王店",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   114.86037,
+   33.66887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160366",
+  "name": "新站镇",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   114.85138,
+   33.54584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160367",
+  "name": "郑集乡",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   114.79651,
+   33.7384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41160368",
+  "name": "柳湖街道",
+  "parentDistrictAdcode": "411603",
+  "center": [
+   114.83628,
+   33.70679
+  ],
+  "radiusMeters": 3000
+ }
+]

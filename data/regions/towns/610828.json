@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "61082850",
+  "name": "佳州街道",
+  "parentDistrictAdcode": "610828",
+  "center": [
+   110.49355,
+   38.01796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082851",
+  "name": "坑镇",
+  "parentDistrictAdcode": "610828",
+  "center": [
+   110.57696,
+   37.79129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082852",
+  "name": "螅镇",
+  "parentDistrictAdcode": "610828",
+  "center": [
+   110.69545,
+   37.71895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082853",
+  "name": "方塌镇",
+  "parentDistrictAdcode": "610828",
+  "center": [
+   110.10421,
+   38.27596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082854",
+  "name": "刘国具镇",
+  "parentDistrictAdcode": "610828",
+  "center": [
+   110.36207,
+   38.27262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082855",
+  "name": "通镇",
+  "parentDistrictAdcode": "610828",
+  "center": [
+   110.38633,
+   38.14124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082856",
+  "name": "王家砭镇",
+  "parentDistrictAdcode": "610828",
+  "center": [
+   110.24121,
+   38.24009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082857",
+  "name": "朱家坬镇",
+  "parentDistrictAdcode": "610828",
+  "center": [
+   110.40689,
+   38.22113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082858",
+  "name": "朱官寨镇",
+  "parentDistrictAdcode": "610828",
+  "center": [
+   110.28756,
+   38.11999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082859",
+  "name": "金明寺镇",
+  "parentDistrictAdcode": "610828",
+  "center": [
+   110.29903,
+   38.05232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082860",
+  "name": "乌镇",
+  "parentDistrictAdcode": "610828",
+  "center": [
+   110.36695,
+   37.93509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082861",
+  "name": "店镇",
+  "parentDistrictAdcode": "610828",
+  "center": [
+   110.49384,
+   37.85586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082862",
+  "name": "木头峪镇",
+  "parentDistrictAdcode": "610828",
+  "center": [
+   110.58919,
+   37.92044
+  ],
+  "radiusMeters": 3000
+ }
+]

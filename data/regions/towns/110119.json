@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "11011901",
+  "name": "八达岭镇",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   116.0069,
+   40.3592
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "11011902",
+  "name": "康庄镇",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   115.8956,
+   40.3836
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "11011903",
+  "name": "旧县镇",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   116.0536,
+   40.5439
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "11011950",
+  "name": "永宁镇",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   116.16291,
+   40.52912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011951",
+  "name": "张山营镇",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   115.84399,
+   40.47697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011952",
+  "name": "千家店镇",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   116.34697,
+   40.69376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011953",
+  "name": "大庄科乡",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   116.23559,
+   40.43182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011954",
+  "name": "沈家营镇",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   116.04538,
+   40.48163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011955",
+  "name": "四海镇",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   116.41335,
+   40.53141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011956",
+  "name": "刘斌堡乡",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   116.22609,
+   40.56772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011957",
+  "name": "延庆镇",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   115.98463,
+   40.45854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011958",
+  "name": "百泉街道",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   115.99116,
+   40.44852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011959",
+  "name": "香水园街道",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   115.97997,
+   40.45695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011960",
+  "name": "儒林街道",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   115.9707,
+   40.45594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011961",
+  "name": "大榆树镇",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   116.0292,
+   40.43593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011962",
+  "name": "井庄镇",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   116.09408,
+   40.47145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011963",
+  "name": "香营乡",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   116.1456,
+   40.57103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011964",
+  "name": "珍珠泉乡",
+  "parentDistrictAdcode": "110119",
+  "center": [
+   116.42554,
+   40.56047
+  ],
+  "radiusMeters": 3000
+ }
+]

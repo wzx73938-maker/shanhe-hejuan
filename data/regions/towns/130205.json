@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "13020550",
+  "name": "开平镇",
+  "parentDistrictAdcode": "130205",
+  "center": [
+   118.2638,
+   39.68304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020551",
+  "name": "马家沟街道",
+  "parentDistrictAdcode": "130205",
+  "center": [
+   118.24562,
+   39.70152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020552",
+  "name": "开平街道",
+  "parentDistrictAdcode": "130205",
+  "center": [
+   118.2605,
+   39.67466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020553",
+  "name": "税务庄街道",
+  "parentDistrictAdcode": "130205",
+  "center": [
+   118.23881,
+   39.641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020554",
+  "name": "陡电街道",
+  "parentDistrictAdcode": "130205",
+  "center": [
+   118.27892,
+   39.76678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020555",
+  "name": "荆各庄街道",
+  "parentDistrictAdcode": "130205",
+  "center": [
+   118.25383,
+   39.74975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020556",
+  "name": "栗园镇",
+  "parentDistrictAdcode": "130205",
+  "center": [
+   118.25596,
+   39.76422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020557",
+  "name": "双桥镇",
+  "parentDistrictAdcode": "130205",
+  "center": [
+   118.29052,
+   39.73344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020558",
+  "name": "洼里镇",
+  "parentDistrictAdcode": "130205",
+  "center": [
+   118.34069,
+   39.69735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020559",
+  "name": "越河镇",
+  "parentDistrictAdcode": "130205",
+  "center": [
+   118.2551,
+   39.62392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020560",
+  "name": "任各庄镇",
+  "parentDistrictAdcode": "130205",
+  "center": [
+   118.16666,
+   39.74027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020561",
+  "name": "唐山开平高新技术产业开发区",
+  "parentDistrictAdcode": "130205",
+  "center": [
+   118.28139,
+   39.63515
+  ],
+  "radiusMeters": 3000
+ }
+]

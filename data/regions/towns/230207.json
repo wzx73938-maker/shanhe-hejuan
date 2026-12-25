@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "23020750",
+  "name": "东安街道",
+  "parentDistrictAdcode": "230207",
+  "center": [
+   122.90271,
+   47.51205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020751",
+  "name": "华安镇",
+  "parentDistrictAdcode": "230207",
+  "center": [
+   122.88288,
+   47.51867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020752",
+  "name": "繁荣街道",
+  "parentDistrictAdcode": "230207",
+  "center": [
+   122.89421,
+   47.51785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020753",
+  "name": "跃进街道",
+  "parentDistrictAdcode": "230207",
+  "center": [
+   122.88219,
+   47.5091
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,262 @@
+[
+ {
+  "adcode": "51082150",
+  "name": "九龙镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.48252,
+   32.03716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082151",
+  "name": "水磨镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.56912,
+   32.45831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082152",
+  "name": "白水镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.02111,
+   32.25663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082153",
+  "name": "黄洋镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.37391,
+   32.23795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082154",
+  "name": "嘉川镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.23027,
+   32.21274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082155",
+  "name": "龙凤镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.41326,
+   32.17084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082156",
+  "name": "麻英乡",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.12618,
+   32.31794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082157",
+  "name": "木门镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.53052,
+   32.10768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082158",
+  "name": "普济镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.46714,
+   32.23877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082159",
+  "name": "三江镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.54501,
+   32.23526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082160",
+  "name": "五权镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.64676,
+   32.32981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082161",
+  "name": "张华镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.19171,
+   32.14593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082162",
+  "name": "盐河镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.34313,
+   32.54458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082163",
+  "name": "英萃镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.4558,
+   32.48347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082164",
+  "name": "米仓山镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.47,
+   32.60263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082165",
+  "name": "双汇镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.2951,
+   32.35989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082166",
+  "name": "国华镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.29666,
+   32.47752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082167",
+  "name": "高阳镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.25434,
+   32.3036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082168",
+  "name": "燕子乡",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.14946,
+   32.41202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082169",
+  "name": "檬子乡",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.54675,
+   32.56723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082170",
+  "name": "枣林乡",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.11528,
+   32.16802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082171",
+  "name": "大两镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.53384,
+   32.32744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082172",
+  "name": "天星镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.2363,
+   32.52497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082173",
+  "name": "大德镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.7464,
+   32.29183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082174",
+  "name": "东河镇",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.29184,
+   32.22763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082175",
+  "name": "柳溪乡",
+  "parentDistrictAdcode": "510821",
+  "center": [
+   106.31226,
+   32.16074
+  ],
+  "radiusMeters": 3000
+ }
+]

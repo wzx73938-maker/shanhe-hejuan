@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "45102950",
+  "name": "乐里镇",
+  "parentDistrictAdcode": "451029",
+  "center": [
+   106.24249,
+   24.2833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102951",
+  "name": "旧州镇",
+  "parentDistrictAdcode": "451029",
+  "center": [
+   105.80429,
+   24.65327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102952",
+  "name": "百乐乡",
+  "parentDistrictAdcode": "451029",
+  "center": [
+   106.19033,
+   24.65701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102953",
+  "name": "定安镇",
+  "parentDistrictAdcode": "451029",
+  "center": [
+   105.67129,
+   24.31179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102954",
+  "name": "高龙乡",
+  "parentDistrictAdcode": "451029",
+  "center": [
+   105.67423,
+   24.21374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102955",
+  "name": "那比乡",
+  "parentDistrictAdcode": "451029",
+  "center": [
+   105.80295,
+   24.12255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102956",
+  "name": "浪平镇",
+  "parentDistrictAdcode": "451029",
+  "center": [
+   106.36158,
+   24.48271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102957",
+  "name": "利周乡",
+  "parentDistrictAdcode": "451029",
+  "center": [
+   106.33411,
+   24.30432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102958",
+  "name": "八桂乡",
+  "parentDistrictAdcode": "451029",
+  "center": [
+   106.12624,
+   24.22564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102959",
+  "name": "八渡乡",
+  "parentDistrictAdcode": "451029",
+  "center": [
+   105.84929,
+   24.3519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102960",
+  "name": "六隆镇",
+  "parentDistrictAdcode": "451029",
+  "center": [
+   106.20381,
+   24.1819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102961",
+  "name": "潞城乡",
+  "parentDistrictAdcode": "451029",
+  "center": [
+   106.08854,
+   24.42308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102962",
+  "name": "平塘乡",
+  "parentDistrictAdcode": "451029",
+  "center": [
+   105.67915,
+   24.53545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102963",
+  "name": "者苗乡",
+  "parentDistrictAdcode": "451029",
+  "center": [
+   105.76685,
+   24.44597
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "62042150",
+  "name": "东湾镇",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   104.73937,
+   36.67188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042151",
+  "name": "三滩镇",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   104.67237,
+   36.68851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042152",
+  "name": "平堡镇",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   104.40334,
+   36.41971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042153",
+  "name": "若笠乡",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   104.58605,
+   36.26305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042154",
+  "name": "高湾镇",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   104.99942,
+   36.46247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042155",
+  "name": "大芦镇",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   104.81269,
+   36.34589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042156",
+  "name": "北湾镇",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   104.45492,
+   36.46757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042157",
+  "name": "刘川镇",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   104.45662,
+   36.64944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042158",
+  "name": "东升镇",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   104.97832,
+   37.01567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042159",
+  "name": "五合镇",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   105.11476,
+   36.96937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042160",
+  "name": "北滩镇",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   104.87627,
+   37.03094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042161",
+  "name": "靖安乡",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   105.23201,
+   36.87478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042162",
+  "name": "石门乡",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   104.37564,
+   37.05464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042163",
+  "name": "双龙镇",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   104.4665,
+   37.0539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042164",
+  "name": "兴隆乡",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   104.55864,
+   37.07721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042165",
+  "name": "永新乡",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   104.63783,
+   37.07145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042166",
+  "name": "糜滩镇",
+  "parentDistrictAdcode": "620421",
+  "center": [
+   104.67445,
+   36.59499
+  ],
+  "radiusMeters": 3000
+ }
+]

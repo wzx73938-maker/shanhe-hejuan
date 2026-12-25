@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "36073350",
+  "name": "白鹅乡",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.61446,
+   25.81544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073351",
+  "name": "清溪乡",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.61861,
+   25.2265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073352",
+  "name": "小密乡",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.71128,
+   25.87351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073353",
+  "name": "西江镇",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.78494,
+   25.83468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073354",
+  "name": "富城乡",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.8569,
+   25.50607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073355",
+  "name": "高排乡",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.61296,
+   25.48656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073356",
+  "name": "麻州镇",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.77692,
+   25.50705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073357",
+  "name": "文武坝镇",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.8041,
+   25.60096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073358",
+  "name": "晓龙乡",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.54963,
+   25.53839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073359",
+  "name": "右水乡",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.67654,
+   25.44077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073360",
+  "name": "筠门岭镇",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.74878,
+   25.2383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073361",
+  "name": "站塘乡",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.79698,
+   25.41329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073362",
+  "name": "中村乡",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.84029,
+   25.35681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073363",
+  "name": "周田镇",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.73806,
+   25.32584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073364",
+  "name": "庄埠乡",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.60108,
+   25.69564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073365",
+  "name": "庄口镇",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.66117,
+   25.73542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073366",
+  "name": "珠兰乡",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.71598,
+   25.62388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073367",
+  "name": "永隆乡",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.93573,
+   25.41726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073368",
+  "name": "洞头乡",
+  "parentDistrictAdcode": "360733",
+  "center": [
+   115.91554,
+   25.30568
+  ],
+  "radiusMeters": 3000
+ }
+]

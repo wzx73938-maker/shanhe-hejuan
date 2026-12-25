@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "51130250",
+  "name": "李家镇",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.14205,
+   31.06378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130251",
+  "name": "芦溪镇",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.12954,
+   30.95855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130252",
+  "name": "双桥镇",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.07278,
+   31.05497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130253",
+  "name": "荆溪街道",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.11421,
+   30.8549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130254",
+  "name": "金台镇",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.11434,
+   30.92585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130255",
+  "name": "潆溪街道",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.0672,
+   30.87409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130256",
+  "name": "搬罾街道",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.1676,
+   30.88614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130257",
+  "name": "新复乡",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.01736,
+   30.84967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130258",
+  "name": "渔溪镇",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.25611,
+   30.96636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130259",
+  "name": "共兴镇",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.01608,
+   30.9102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130260",
+  "name": "北城街道",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.09929,
+   30.80469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130261",
+  "name": "东南街道",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.08465,
+   30.77999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130262",
+  "name": "和平路街道",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.0856,
+   30.80424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130263",
+  "name": "华凤街道",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.07298,
+   30.81877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130264",
+  "name": "舞凤街道",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.1078,
+   30.81634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130265",
+  "name": "西城街道",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.08609,
+   30.78605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130266",
+  "name": "新建街道",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.07422,
+   30.79461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130267",
+  "name": "西山街道",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.07168,
+   30.78507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130268",
+  "name": "中城街道",
+  "parentDistrictAdcode": "511302",
+  "center": [
+   106.08771,
+   30.79388
+  ],
+  "radiusMeters": 3000
+ }
+]

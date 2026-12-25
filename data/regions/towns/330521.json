@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "33052150",
+  "name": "禹越镇",
+  "parentDistrictAdcode": "330521",
+  "center": [
+   120.26519,
+   30.51894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052151",
+  "name": "新市镇",
+  "parentDistrictAdcode": "330521",
+  "center": [
+   120.27759,
+   30.6152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052152",
+  "name": "武康街道",
+  "parentDistrictAdcode": "330521",
+  "center": [
+   119.97373,
+   30.53451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052153",
+  "name": "钟管镇",
+  "parentDistrictAdcode": "330521",
+  "center": [
+   120.1869,
+   30.64748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052154",
+  "name": "洛舍镇",
+  "parentDistrictAdcode": "330521",
+  "center": [
+   120.09506,
+   30.63272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052155",
+  "name": "新安镇",
+  "parentDistrictAdcode": "330521",
+  "center": [
+   120.22579,
+   30.53158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052156",
+  "name": "莫干山镇",
+  "parentDistrictAdcode": "330521",
+  "center": [
+   119.8997,
+   30.59776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052157",
+  "name": "下渚湖街道",
+  "parentDistrictAdcode": "330521",
+  "center": [
+   120.04137,
+   30.5222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052158",
+  "name": "舞阳街道",
+  "parentDistrictAdcode": "330521",
+  "center": [
+   119.96808,
+   30.5226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052159",
+  "name": "阜溪街道",
+  "parentDistrictAdcode": "330521",
+  "center": [
+   119.9741,
+   30.55477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052160",
+  "name": "乾元镇",
+  "parentDistrictAdcode": "330521",
+  "center": [
+   120.08456,
+   30.5505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052161",
+  "name": "雷甸镇",
+  "parentDistrictAdcode": "330521",
+  "center": [
+   120.14547,
+   30.52062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052162",
+  "name": "康乾街道",
+  "parentDistrictAdcode": "330521",
+  "center": [
+   120.05969,
+   30.54078
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "21070250",
+  "name": "保安街道",
+  "parentDistrictAdcode": "210702",
+  "center": [
+   121.121,
+   41.11848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070251",
+  "name": "敬业街道",
+  "parentDistrictAdcode": "210702",
+  "center": [
+   121.12392,
+   41.13756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070252",
+  "name": "古城街道",
+  "parentDistrictAdcode": "210702",
+  "center": [
+   121.12803,
+   41.11511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070253",
+  "name": "士英街道",
+  "parentDistrictAdcode": "210702",
+  "center": [
+   121.11816,
+   41.15376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070254",
+  "name": "石油街道",
+  "parentDistrictAdcode": "210702",
+  "center": [
+   121.1023,
+   41.13449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070255",
+  "name": "天安街道",
+  "parentDistrictAdcode": "210702",
+  "center": [
+   121.11865,
+   41.12389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070256",
+  "name": "站前街道",
+  "parentDistrictAdcode": "210702",
+  "center": [
+   121.13443,
+   41.11941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070257",
+  "name": "钟屯乡",
+  "parentDistrictAdcode": "210702",
+  "center": [
+   121.1088,
+   41.14969
+  ],
+  "radiusMeters": 3000
+ }
+]

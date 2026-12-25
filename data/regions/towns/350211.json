@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "35021150",
+  "name": "灌口镇",
+  "parentDistrictAdcode": "350211",
+  "center": [
+   117.99883,
+   24.62036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021151",
+  "name": "后溪镇",
+  "parentDistrictAdcode": "350211",
+  "center": [
+   118.041,
+   24.62983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021152",
+  "name": "集美街道",
+  "parentDistrictAdcode": "350211",
+  "center": [
+   118.0996,
+   24.57302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021153",
+  "name": "杏滨街道",
+  "parentDistrictAdcode": "350211",
+  "center": [
+   118.0408,
+   24.56336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021154",
+  "name": "侨英街道",
+  "parentDistrictAdcode": "350211",
+  "center": [
+   118.08434,
+   24.60754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021155",
+  "name": "杏林街道",
+  "parentDistrictAdcode": "350211",
+  "center": [
+   118.04152,
+   24.56048
+  ],
+  "radiusMeters": 3000
+ }
+]

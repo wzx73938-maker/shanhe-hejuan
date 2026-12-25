@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "63232450",
+  "name": "赛尔龙乡",
+  "parentDistrictAdcode": "632324",
+  "center": [
+   102.14111,
+   34.48509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232451",
+  "name": "优干宁镇",
+  "parentDistrictAdcode": "632324",
+  "center": [
+   101.60695,
+   34.73422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232452",
+  "name": "宁木特镇",
+  "parentDistrictAdcode": "632324",
+  "center": [
+   101.33906,
+   34.5916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232453",
+  "name": "多松乡",
+  "parentDistrictAdcode": "632324",
+  "center": [
+   101.32534,
+   34.3311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232454",
+  "name": "柯生乡",
+  "parentDistrictAdcode": "632324",
+  "center": [
+   101.55845,
+   34.20687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232455",
+  "name": "托叶玛乡",
+  "parentDistrictAdcode": "632324",
+  "center": [
+   101.5413,
+   34.59601
+  ],
+  "radiusMeters": 3000
+ }
+]

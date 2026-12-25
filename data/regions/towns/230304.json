@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "23030450",
+  "name": "兰岭乡",
+  "parentDistrictAdcode": "230304",
+  "center": [
+   130.70819,
+   45.29623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030451",
+  "name": "大通沟街道",
+  "parentDistrictAdcode": "230304",
+  "center": [
+   130.69135,
+   45.40961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030452",
+  "name": "滴道河乡",
+  "parentDistrictAdcode": "230304",
+  "center": [
+   130.84951,
+   45.35258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030453",
+  "name": "东兴街道",
+  "parentDistrictAdcode": "230304",
+  "center": [
+   130.83989,
+   45.35215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030454",
+  "name": "矿里街道",
+  "parentDistrictAdcode": "230304",
+  "center": [
+   130.81033,
+   45.3664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030455",
+  "name": "洗煤街道",
+  "parentDistrictAdcode": "230304",
+  "center": [
+   130.77448,
+   45.3731
+  ],
+  "radiusMeters": 3000
+ }
+]

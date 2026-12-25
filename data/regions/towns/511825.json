@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "51182550",
+  "name": "始阳镇",
+  "parentDistrictAdcode": "511825",
+  "center": [
+   102.83001,
+   30.01971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182551",
+  "name": "新华乡",
+  "parentDistrictAdcode": "511825",
+  "center": [
+   102.88555,
+   30.10811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182552",
+  "name": "城厢镇",
+  "parentDistrictAdcode": "511825",
+  "center": [
+   102.75827,
+   30.067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182553",
+  "name": "大坪",
+  "parentDistrictAdcode": "511825",
+  "center": [
+   102.8144,
+   30.03616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182554",
+  "name": "多功",
+  "parentDistrictAdcode": "511825",
+  "center": [
+   102.88885,
+   30.02226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182555",
+  "name": "老场乡",
+  "parentDistrictAdcode": "511825",
+  "center": [
+   102.8285,
+   30.12941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182556",
+  "name": "仁义镇",
+  "parentDistrictAdcode": "511825",
+  "center": [
+   102.81043,
+   30.1148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182557",
+  "name": "思经镇",
+  "parentDistrictAdcode": "511825",
+  "center": [
+   102.73376,
+   30.02427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182558",
+  "name": "小河镇",
+  "parentDistrictAdcode": "511825",
+  "center": [
+   102.73998,
+   30.11338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182559",
+  "name": "新场镇",
+  "parentDistrictAdcode": "511825",
+  "center": [
+   102.8364,
+   29.96272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182560",
+  "name": "兴业乡",
+  "parentDistrictAdcode": "511825",
+  "center": [
+   102.82482,
+   29.93659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182561",
+  "name": "鱼泉",
+  "parentDistrictAdcode": "511825",
+  "center": [
+   102.7042,
+   29.96965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182562",
+  "name": "乐英乡",
+  "parentDistrictAdcode": "511825",
+  "center": [
+   102.85566,
+   29.99806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182563",
+  "name": "喇叭河镇",
+  "parentDistrictAdcode": "511825",
+  "center": [
+   102.60401,
+   30.04701
+  ],
+  "radiusMeters": 3000
+ }
+]

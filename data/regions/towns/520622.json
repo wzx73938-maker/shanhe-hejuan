@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "52062250",
+  "name": "平溪街道",
+  "parentDistrictAdcode": "520622",
+  "center": [
+   108.91884,
+   27.23397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062251",
+  "name": "大龙街道",
+  "parentDistrictAdcode": "520622",
+  "center": [
+   109.01328,
+   27.28805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062252",
+  "name": "林冲镇",
+  "parentDistrictAdcode": "520622",
+  "center": [
+   109.02244,
+   27.2808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062253",
+  "name": "田坪镇",
+  "parentDistrictAdcode": "520622",
+  "center": [
+   109.11928,
+   27.43869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062254",
+  "name": "亚鱼乡",
+  "parentDistrictAdcode": "520622",
+  "center": [
+   109.13877,
+   27.50232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062255",
+  "name": "朱家场镇",
+  "parentDistrictAdcode": "520622",
+  "center": [
+   108.94335,
+   27.35705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062256",
+  "name": "新店镇",
+  "parentDistrictAdcode": "520622",
+  "center": [
+   108.8516,
+   27.19074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062257",
+  "name": "麻音塘街道",
+  "parentDistrictAdcode": "520622",
+  "center": [
+   109.00069,
+   27.30832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062258",
+  "name": "皂角坪街道",
+  "parentDistrictAdcode": "520622",
+  "center": [
+   108.89591,
+   27.22645
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "14010650",
+  "name": "郝庄镇",
+  "parentDistrictAdcode": "140106",
+  "center": [
+   112.59903,
+   37.85459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010651",
+  "name": "老军营街道",
+  "parentDistrictAdcode": "140106",
+  "center": [
+   112.54411,
+   37.84963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010652",
+  "name": "柳巷街道",
+  "parentDistrictAdcode": "140106",
+  "center": [
+   112.5665,
+   37.86542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010653",
+  "name": "庙前街道",
+  "parentDistrictAdcode": "140106",
+  "center": [
+   112.54747,
+   37.86394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010654",
+  "name": "桥东街道",
+  "parentDistrictAdcode": "140106",
+  "center": [
+   112.58,
+   37.85161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010655",
+  "name": "文庙街道",
+  "parentDistrictAdcode": "140106",
+  "center": [
+   112.58915,
+   37.86266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010656",
+  "name": "迎泽街道",
+  "parentDistrictAdcode": "140106",
+  "center": [
+   112.56217,
+   37.85038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010657",
+  "name": "双塔街道",
+  "parentDistrictAdcode": "140106",
+  "center": [
+   112.59586,
+   37.82048
+  ],
+  "radiusMeters": 3000
+ }
+]

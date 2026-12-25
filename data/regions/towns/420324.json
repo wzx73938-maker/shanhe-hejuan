@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "42032450",
+  "name": "城关镇",
+  "parentDistrictAdcode": "420324",
+  "center": [
+   109.7181,
+   32.31685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032451",
+  "name": "水坪镇",
+  "parentDistrictAdcode": "420324",
+  "center": [
+   109.81818,
+   32.30121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032452",
+  "name": "县河镇",
+  "parentDistrictAdcode": "420324",
+  "center": [
+   109.90101,
+   32.31053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032453",
+  "name": "兵营镇",
+  "parentDistrictAdcode": "420324",
+  "center": [
+   109.9432,
+   32.12277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032454",
+  "name": "新洲镇",
+  "parentDistrictAdcode": "420324",
+  "center": [
+   109.9767,
+   32.17713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032455",
+  "name": "丰溪镇",
+  "parentDistrictAdcode": "420324",
+  "center": [
+   109.70944,
+   31.87158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032456",
+  "name": "天宝乡",
+  "parentDistrictAdcode": "420324",
+  "center": [
+   109.84928,
+   32.01138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032457",
+  "name": "泉溪镇",
+  "parentDistrictAdcode": "420324",
+  "center": [
+   109.69745,
+   32.03181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032458",
+  "name": "汇湾镇",
+  "parentDistrictAdcode": "420324",
+  "center": [
+   109.81727,
+   32.1406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032459",
+  "name": "蒋家堰镇",
+  "parentDistrictAdcode": "420324",
+  "center": [
+   109.5878,
+   32.32354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032460",
+  "name": "龙坝镇",
+  "parentDistrictAdcode": "420324",
+  "center": [
+   109.66043,
+   32.35289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032461",
+  "name": "中峰镇",
+  "parentDistrictAdcode": "420324",
+  "center": [
+   109.65096,
+   32.32325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032462",
+  "name": "桃源乡",
+  "parentDistrictAdcode": "420324",
+  "center": [
+   109.82353,
+   31.73124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032463",
+  "name": "鄂坪乡",
+  "parentDistrictAdcode": "420324",
+  "center": [
+   109.71043,
+   32.20655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032464",
+  "name": "向坝乡",
+  "parentDistrictAdcode": "420324",
+  "center": [
+   109.92954,
+   31.70406
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "13062350",
+  "name": "赵各庄镇",
+  "parentDistrictAdcode": "130623",
+  "center": [
+   115.28838,
+   39.64463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062351",
+  "name": "石亭镇",
+  "parentDistrictAdcode": "130623",
+  "center": [
+   115.72485,
+   39.51562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062352",
+  "name": "王村镇",
+  "parentDistrictAdcode": "130623",
+  "center": [
+   115.75391,
+   39.42858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062353",
+  "name": "胡家庄乡",
+  "parentDistrictAdcode": "130623",
+  "center": [
+   115.70628,
+   39.33085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062354",
+  "name": "娄村镇",
+  "parentDistrictAdcode": "130623",
+  "center": [
+   115.65494,
+   39.48502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062355",
+  "name": "三坡镇",
+  "parentDistrictAdcode": "130623",
+  "center": [
+   115.45654,
+   39.67119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062356",
+  "name": "涞水镇",
+  "parentDistrictAdcode": "130623",
+  "center": [
+   115.71556,
+   39.38877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062357",
+  "name": "其中口乡",
+  "parentDistrictAdcode": "130623",
+  "center": [
+   115.12211,
+   39.6633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062358",
+  "name": "东文山镇",
+  "parentDistrictAdcode": "130623",
+  "center": [
+   115.67263,
+   39.40854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062359",
+  "name": "永阳镇",
+  "parentDistrictAdcode": "130623",
+  "center": [
+   115.60251,
+   39.4013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062360",
+  "name": "一渡镇",
+  "parentDistrictAdcode": "130623",
+  "center": [
+   115.67018,
+   39.57224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062361",
+  "name": "义安镇",
+  "parentDistrictAdcode": "130623",
+  "center": [
+   115.77183,
+   39.38365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062362",
+  "name": "九龙镇",
+  "parentDistrictAdcode": "130623",
+  "center": [
+   115.41575,
+   39.80194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062363",
+  "name": "明义镇",
+  "parentDistrictAdcode": "130623",
+  "center": [
+   115.64751,
+   39.34068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062364",
+  "name": "龙门乡",
+  "parentDistrictAdcode": "130623",
+  "center": [
+   115.23557,
+   39.59281
+  ],
+  "radiusMeters": 3000
+ }
+]

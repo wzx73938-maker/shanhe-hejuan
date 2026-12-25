@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "42100250",
+  "name": "岑河镇",
+  "parentDistrictAdcode": "421002",
+  "center": [
+   112.37637,
+   30.26869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100251",
+  "name": "锣场镇",
+  "parentDistrictAdcode": "421002",
+  "center": [
+   112.34053,
+   30.35726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100252",
+  "name": "联合街道",
+  "parentDistrictAdcode": "421002",
+  "center": [
+   112.28843,
+   30.29683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100253",
+  "name": "崇文街道",
+  "parentDistrictAdcode": "421002",
+  "center": [
+   112.25536,
+   30.31918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100254",
+  "name": "关沮镇",
+  "parentDistrictAdcode": "421002",
+  "center": [
+   112.28462,
+   30.34872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100255",
+  "name": "鱼农桥街道",
+  "parentDistrictAdcode": "421002",
+  "center": [
+   112.31369,
+   30.26154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42100256",
+  "name": "观音垱镇",
+  "parentDistrictAdcode": "421002",
+  "center": [
+   112.38828,
+   30.36201
+  ],
+  "radiusMeters": 3000
+ }
+]

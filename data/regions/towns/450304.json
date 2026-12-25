@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "45030450",
+  "name": "二塘乡",
+  "parentDistrictAdcode": "450304",
+  "center": [
+   110.29206,
+   25.18603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45030451",
+  "name": "南门街道",
+  "parentDistrictAdcode": "450304",
+  "center": [
+   110.28305,
+   25.26563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45030452",
+  "name": "象山街道",
+  "parentDistrictAdcode": "450304",
+  "center": [
+   110.29076,
+   25.26807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45030453",
+  "name": "平山街道",
+  "parentDistrictAdcode": "450304",
+  "center": [
+   110.29316,
+   25.23408
+  ],
+  "radiusMeters": 3000
+ }
+]

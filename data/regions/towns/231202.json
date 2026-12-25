@@ -1,0 +1,252 @@
+[
+ {
+  "adcode": "23120250",
+  "name": "宝山镇",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   126.90813,
+   46.52697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120251",
+  "name": "东富镇",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   126.97669,
+   46.67592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120252",
+  "name": "绥胜镇 ᠰᡠᡳ ᡧᡝᠩ",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   126.77933,
+   46.53825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120253",
+  "name": "太平川镇",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   126.74434,
+   46.62987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120254",
+  "name": "东津镇",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   127.21665,
+   46.74226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120255",
+  "name": "津河镇",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   127.16133,
+   46.73701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120256",
+  "name": "兴福镇",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   127.1248,
+   46.68058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120257",
+  "name": "四方台镇",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   126.98826,
+   46.92335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120258",
+  "name": "张维镇",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   127.00956,
+   47.06319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120259",
+  "name": "三井镇",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   127.03167,
+   47.11168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120260",
+  "name": "兴和乡 흥화향",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   127.10484,
+   46.88828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120261",
+  "name": "爱路街道",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   126.99841,
+   46.64506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120262",
+  "name": "北林街道",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   126.95365,
+   46.62488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120263",
+  "name": "大有街道",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   126.97704,
+   46.64301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120264",
+  "name": "东兴街道",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   127.02124,
+   46.62655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120265",
+  "name": "红旗乡 ᡥᡠᠩᡴᡳ",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   126.57705,
+   46.50378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120266",
+  "name": "连岗乡",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   126.51641,
+   46.59693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120267",
+  "name": "秦家镇",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   127.00897,
+   46.80016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120268",
+  "name": "三河镇",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   127.27269,
+   47.00136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120269",
+  "name": "双河镇",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   127.17276,
+   46.8855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120270",
+  "name": "五营乡",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   127.23167,
+   46.94094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120271",
+  "name": "西长发镇",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   126.70022,
+   46.42659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120272",
+  "name": "紫来街道",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   127.01149,
+   46.63799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120273",
+  "name": "永安镇",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   126.66279,
+   46.55164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23120274",
+  "name": "新华乡",
+  "parentDistrictAdcode": "231202",
+  "center": [
+   126.84849,
+   46.64517
+  ],
+  "radiusMeters": 3000
+ }
+]

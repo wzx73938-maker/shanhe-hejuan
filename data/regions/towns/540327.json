@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "54032750",
+  "name": "碧土乡",
+  "parentDistrictAdcode": "540327",
+  "center": [
+   98.46567,
+   28.8253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032751",
+  "name": "扎玉镇",
+  "parentDistrictAdcode": "540327",
+  "center": [
+   98.10217,
+   29.21245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032752",
+  "name": "旺达镇",
+  "parentDistrictAdcode": "540327",
+  "center": [
+   97.80007,
+   29.70206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032753",
+  "name": "美玉乡",
+  "parentDistrictAdcode": "540327",
+  "center": [
+   97.41847,
+   30.15576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032754",
+  "name": "田妥镇",
+  "parentDistrictAdcode": "540327",
+  "center": [
+   97.63108,
+   29.89494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032755",
+  "name": "东坝乡",
+  "parentDistrictAdcode": "540327",
+  "center": [
+   97.42817,
+   29.85542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032756",
+  "name": "中林卡乡",
+  "parentDistrictAdcode": "540327",
+  "center": [
+   97.53778,
+   29.56816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032757",
+  "name": "仁果乡",
+  "parentDistrictAdcode": "540327",
+  "center": [
+   98.08591,
+   29.93307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032758",
+  "name": "绕金乡",
+  "parentDistrictAdcode": "540327",
+  "center": [
+   97.90833,
+   29.26158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032759",
+  "name": "下林卡乡",
+  "parentDistrictAdcode": "540327",
+  "center": [
+   97.75184,
+   29.41001
+  ],
+  "radiusMeters": 3000
+ }
+]

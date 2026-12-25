@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "13040750",
+  "name": "西吕营镇",
+  "parentDistrictAdcode": "130407",
+  "center": [
+   114.90765,
+   36.5573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040751",
+  "name": "毛演堡镇",
+  "parentDistrictAdcode": "130407",
+  "center": [
+   114.78523,
+   36.63934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040752",
+  "name": "辛安镇镇",
+  "parentDistrictAdcode": "130407",
+  "center": [
+   114.68794,
+   36.57763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040753",
+  "name": "天台山镇",
+  "parentDistrictAdcode": "130407",
+  "center": [
+   114.72738,
+   36.53876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040754",
+  "name": "东漳堡镇",
+  "parentDistrictAdcode": "130407",
+  "center": [
+   114.98399,
+   36.55715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040755",
+  "name": "北高镇",
+  "parentDistrictAdcode": "130407",
+  "center": [
+   114.91743,
+   36.62845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040756",
+  "name": "元固镇",
+  "parentDistrictAdcode": "130407",
+  "center": [
+   114.87582,
+   36.51837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040757",
+  "name": "大寺上镇",
+  "parentDistrictAdcode": "130407",
+  "center": [
+   114.6756,
+   36.5502
+  ],
+  "radiusMeters": 3000
+ }
+]

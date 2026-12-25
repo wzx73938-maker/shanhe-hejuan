@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "51111350",
+  "name": "共安彝族乡",
+  "parentDistrictAdcode": "511113",
+  "center": [
+   103.0199,
+   29.1929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111351",
+  "name": "和平彝族乡",
+  "parentDistrictAdcode": "511113",
+  "center": [
+   103.07993,
+   29.24022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111352",
+  "name": "吉星",
+  "parentDistrictAdcode": "511113",
+  "center": [
+   103.19144,
+   29.26794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111353",
+  "name": "永胜乡",
+  "parentDistrictAdcode": "511113",
+  "center": [
+   103.06688,
+   29.37273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111354",
+  "name": "金河镇",
+  "parentDistrictAdcode": "511113",
+  "center": [
+   103.11601,
+   29.30561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111355",
+  "name": "永和镇",
+  "parentDistrictAdcode": "511113",
+  "center": [
+   103.07759,
+   29.24657
+  ],
+  "radiusMeters": 3000
+ }
+]

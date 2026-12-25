@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "53262650",
+  "name": "锦屏镇",
+  "parentDistrictAdcode": "532626",
+  "center": [
+   104.19557,
+   24.03986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262651",
+  "name": "八道哨彝族乡",
+  "parentDistrictAdcode": "532626",
+  "center": [
+   104.08727,
+   24.09735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262652",
+  "name": "双龙营镇",
+  "parentDistrictAdcode": "532626",
+  "center": [
+   104.1959,
+   24.19621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262653",
+  "name": "树皮彝族乡",
+  "parentDistrictAdcode": "532626",
+  "center": [
+   104.10447,
+   23.87897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262654",
+  "name": "腻脚彝族乡",
+  "parentDistrictAdcode": "532626",
+  "center": [
+   103.8562,
+   24.03888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262655",
+  "name": "平寨乡",
+  "parentDistrictAdcode": "532626",
+  "center": [
+   104.37031,
+   24.0563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262656",
+  "name": "温浏乡",
+  "parentDistrictAdcode": "532626",
+  "center": [
+   104.42387,
+   24.2842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262657",
+  "name": "官寨乡",
+  "parentDistrictAdcode": "532626",
+  "center": [
+   104.0452,
+   24.29711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262658",
+  "name": "曰者镇",
+  "parentDistrictAdcode": "532626",
+  "center": [
+   104.01008,
+   24.16556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262659",
+  "name": "舍得彝族乡",
+  "parentDistrictAdcode": "532626",
+  "center": [
+   103.86666,
+   24.23632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262660",
+  "name": "天星乡",
+  "parentDistrictAdcode": "532626",
+  "center": [
+   104.30218,
+   23.94038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262661",
+  "name": "新店彝族乡",
+  "parentDistrictAdcode": "532626",
+  "center": [
+   103.742,
+   24.02679
+  ],
+  "radiusMeters": 3000
+ }
+]

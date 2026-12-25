@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "44122450",
+  "name": "凤岗镇",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   112.35755,
+   23.99621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122451",
+  "name": "甘洒镇",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   112.33526,
+   23.95101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122452",
+  "name": "怀城街道",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   112.19068,
+   23.91354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122453",
+  "name": "岗坪镇",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   111.97559,
+   23.98825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122454",
+  "name": "蓝钟镇",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   111.96079,
+   24.07473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122455",
+  "name": "马宁镇",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   111.98502,
+   24.02685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122456",
+  "name": "大岗镇",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   112.04403,
+   23.88661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122457",
+  "name": "桥头镇",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   111.97023,
+   23.75019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122458",
+  "name": "永固镇",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   112.07576,
+   23.71642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122459",
+  "name": "幸福街道",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   112.10697,
+   23.83745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122460",
+  "name": "梁村镇",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   112.02067,
+   23.95479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122461",
+  "name": "冷坑镇",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   112.04607,
+   24.03463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122462",
+  "name": "连麦镇",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   112.15988,
+   24.04621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122463",
+  "name": "中洲镇",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   112.16577,
+   24.11222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122464",
+  "name": "下帅乡",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   112.09071,
+   24.21155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122465",
+  "name": "坳仔镇",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   112.29907,
+   23.78997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122466",
+  "name": "洽水镇",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   112.33772,
+   24.08515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122467",
+  "name": "诗洞镇",
+  "parentDistrictAdcode": "441224",
+  "center": [
+   112.07251,
+   23.61671
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "53072150",
+  "name": "石鼓镇",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   99.95529,
+   26.8639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072151",
+  "name": "龙蟠乡",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   100.07115,
+   27.09231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072152",
+  "name": "大具乡",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   100.2514,
+   27.29955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072153",
+  "name": "黄山街道",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   100.21534,
+   26.85414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072154",
+  "name": "巨甸镇",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   99.65086,
+   27.29694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072155",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   100.21835,
+   26.95368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072156",
+  "name": "塔城乡",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   99.56222,
+   27.48088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072157",
+  "name": "黎明傈僳族乡",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   99.80581,
+   27.15216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072158",
+  "name": "石头乡",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   99.84751,
+   26.79653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072159",
+  "name": "九河白族乡",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   99.99282,
+   26.76261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072160",
+  "name": "宝山乡",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   100.40988,
+   27.41816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072161",
+  "name": "奉科镇",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   100.4213,
+   27.58016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072162",
+  "name": "太安乡",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   100.08395,
+   26.77883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072163",
+  "name": "鲁甸乡",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   99.46132,
+   27.18969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072164",
+  "name": "拉市镇",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   100.14815,
+   26.84836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072165",
+  "name": "鸣音镇",
+  "parentDistrictAdcode": "530721",
+  "center": [
+   100.37575,
+   27.27772
+  ],
+  "radiusMeters": 3000
+ }
+]

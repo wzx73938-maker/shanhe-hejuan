@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "34050650",
+  "name": "新市镇",
+  "parentDistrictAdcode": "340506",
+  "center": [
+   118.73768,
+   31.57584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050651",
+  "name": "博望镇",
+  "parentDistrictAdcode": "340506",
+  "center": [
+   118.84189,
+   31.55821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34050652",
+  "name": "丹阳镇",
+  "parentDistrictAdcode": "340506",
+  "center": [
+   118.71708,
+   31.62484
+  ],
+  "radiusMeters": 3000
+ }
+]

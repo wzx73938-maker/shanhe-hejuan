@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53012550",
+  "name": "竹山镇",
+  "parentDistrictAdcode": "530125",
+  "center": [
+   103.11707,
+   24.57248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012551",
+  "name": "草甸社区",
+  "parentDistrictAdcode": "530125",
+  "center": [
+   103.04947,
+   24.86668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012552",
+  "name": "汤池街道",
+  "parentDistrictAdcode": "530125",
+  "center": [
+   103.03878,
+   24.95935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012553",
+  "name": "九乡彝族回族乡",
+  "parentDistrictAdcode": "530125",
+  "center": [
+   103.38109,
+   25.09834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012554",
+  "name": "耿家营乡",
+  "parentDistrictAdcode": "530125",
+  "center": [
+   103.23229,
+   25.02929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012555",
+  "name": "北古城镇",
+  "parentDistrictAdcode": "530125",
+  "center": [
+   103.18618,
+   24.97069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012556",
+  "name": "匡远街道",
+  "parentDistrictAdcode": "530125",
+  "center": [
+   103.1411,
+   24.91707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012557",
+  "name": "狗街镇",
+  "parentDistrictAdcode": "530125",
+  "center": [
+   103.1419,
+   24.78938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012558",
+  "name": "马街镇",
+  "parentDistrictAdcode": "530125",
+  "center": [
+   103.21483,
+   25.20009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012559",
+  "name": "南羊街道",
+  "parentDistrictAdcode": "530125",
+  "center": [
+   103.16702,
+   24.90982
+  ],
+  "radiusMeters": 3000
+ }
+]

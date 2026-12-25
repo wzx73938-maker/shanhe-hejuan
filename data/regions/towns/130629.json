@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "13062950",
+  "name": "贾光乡",
+  "parentDistrictAdcode": "130629",
+  "center": [
+   115.87541,
+   39.10578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062951",
+  "name": "小里镇",
+  "parentDistrictAdcode": "130629",
+  "center": [
+   115.80705,
+   39.00445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062952",
+  "name": "容城镇",
+  "parentDistrictAdcode": "130629",
+  "center": [
+   115.88916,
+   39.03482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062953",
+  "name": "大河镇",
+  "parentDistrictAdcode": "130629",
+  "center": [
+   115.93018,
+   39.07158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062954",
+  "name": "南张镇",
+  "parentDistrictAdcode": "130629",
+  "center": [
+   115.79044,
+   39.0569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062955",
+  "name": "平王乡",
+  "parentDistrictAdcode": "130629",
+  "center": [
+   116.04756,
+   39.0236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062956",
+  "name": "晾马台镇",
+  "parentDistrictAdcode": "130629",
+  "center": [
+   116.00547,
+   39.09204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062957",
+  "name": "雄安启动区",
+  "parentDistrictAdcode": "130629",
+  "center": [
+   115.96196,
+   39.01903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062958",
+  "name": "容东片区",
+  "parentDistrictAdcode": "130629",
+  "center": [
+   115.93044,
+   39.05882
+  ],
+  "radiusMeters": 3000
+ }
+]

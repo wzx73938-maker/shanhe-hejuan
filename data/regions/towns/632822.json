@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "63282250",
+  "name": "香日德镇",
+  "parentDistrictAdcode": "632822",
+  "center": [
+   97.88828,
+   35.99414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282251",
+  "name": "夏日哈镇",
+  "parentDistrictAdcode": "632822",
+  "center": [
+   98.15029,
+   36.42395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282252",
+  "name": "热水乡",
+  "parentDistrictAdcode": "632822",
+  "center": [
+   98.16775,
+   36.21987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282253",
+  "name": "沟里乡",
+  "parentDistrictAdcode": "632822",
+  "center": [
+   98.40989,
+   35.6595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282254",
+  "name": "香加乡",
+  "parentDistrictAdcode": "632822",
+  "center": [
+   97.92947,
+   35.93909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282255",
+  "name": "巴隆乡",
+  "parentDistrictAdcode": "632822",
+  "center": [
+   97.50636,
+   36.04452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282256",
+  "name": "宗加镇",
+  "parentDistrictAdcode": "632822",
+  "center": [
+   96.45693,
+   36.43417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282257",
+  "name": "察汗乌苏镇",
+  "parentDistrictAdcode": "632822",
+  "center": [
+   98.09059,
+   36.30679
+  ],
+  "radiusMeters": 3000
+ }
+]

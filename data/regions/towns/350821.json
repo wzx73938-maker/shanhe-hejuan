@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "35082150",
+  "name": "汀州镇",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.3634,
+   25.8355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082151",
+  "name": "庵杰乡",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.4667,
+   25.9549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082152",
+  "name": "馆前镇",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.54761,
+   25.93382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082153",
+  "name": "古城镇",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.17283,
+   25.86157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082154",
+  "name": "铁长乡",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.40036,
+   25.92887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082155",
+  "name": "新桥镇",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.45647,
+   25.87805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082156",
+  "name": "策武镇",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.35274,
+   25.72562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082157",
+  "name": "大同镇",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.3637,
+   25.83945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082158",
+  "name": "河田镇",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.4253,
+   25.66407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082159",
+  "name": "童坊镇",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.55686,
+   25.80336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082160",
+  "name": "南山镇",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.50078,
+   25.59618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082161",
+  "name": "涂坊镇",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.4629,
+   25.46851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082162",
+  "name": "红山乡",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.1076,
+   25.4924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082163",
+  "name": "四都镇",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.20347,
+   25.65232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082164",
+  "name": "宣成乡",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.38894,
+   25.40685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082165",
+  "name": "羊牯乡",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.32102,
+   25.38331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082166",
+  "name": "濯田镇",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.28037,
+   25.55537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082167",
+  "name": "三洲镇",
+  "parentDistrictAdcode": "350821",
+  "center": [
+   116.38353,
+   25.58991
+  ],
+  "radiusMeters": 3000
+ }
+]

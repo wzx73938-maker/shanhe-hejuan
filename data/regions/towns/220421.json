@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "22042150",
+  "name": "横道河镇",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.29575,
+   42.41004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042151",
+  "name": "三合乡",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.60921,
+   42.60563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042152",
+  "name": "沙河镇",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.62577,
+   42.99144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042153",
+  "name": "黄河镇",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.69806,
+   42.8785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042154",
+  "name": "那丹伯镇",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.48726,
+   43.18228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042155",
+  "name": "小四平镇",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.14167,
+   42.54136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042156",
+  "name": "大阳镇",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.41852,
+   42.50562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042157",
+  "name": "南屯基镇",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.51487,
+   42.61807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042158",
+  "name": "大兴镇",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.38594,
+   42.74508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042159",
+  "name": "二龙山乡",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.60749,
+   42.7961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042160",
+  "name": "猴石镇",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.32368,
+   42.64107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042161",
+  "name": "拉拉河镇",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.39611,
+   42.66559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042162",
+  "name": "杨木林镇",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.14512,
+   42.63844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042163",
+  "name": "吉鹿街道",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.53303,
+   42.6765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042164",
+  "name": "祥鹿街道",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.52003,
+   42.67591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042165",
+  "name": "福鹿街道",
+  "parentDistrictAdcode": "220421",
+  "center": [
+   125.53974,
+   42.66754
+  ],
+  "radiusMeters": 3000
+ }
+]

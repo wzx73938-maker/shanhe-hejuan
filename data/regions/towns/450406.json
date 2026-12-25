@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "45040650",
+  "name": "新地镇",
+  "parentDistrictAdcode": "450406",
+  "center": [
+   111.18595,
+   23.23713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45040651",
+  "name": "龙圩镇",
+  "parentDistrictAdcode": "450406",
+  "center": [
+   111.24059,
+   23.40726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45040652",
+  "name": "广平镇",
+  "parentDistrictAdcode": "450406",
+  "center": [
+   111.31167,
+   23.0934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45040653",
+  "name": "大坡镇",
+  "parentDistrictAdcode": "450406",
+  "center": [
+   111.30419,
+   23.27279
+  ],
+  "radiusMeters": 3000
+ }
+]

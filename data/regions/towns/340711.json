@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "34071150",
+  "name": "铜山镇",
+  "parentDistrictAdcode": "340711",
+  "center": [
+   117.28261,
+   30.45338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34071151",
+  "name": "老洲镇",
+  "parentDistrictAdcode": "340711",
+  "center": [
+   117.71923,
+   30.8543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34071152",
+  "name": "周潭镇",
+  "parentDistrictAdcode": "340711",
+  "center": [
+   117.56732,
+   30.91124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34071153",
+  "name": "陈瑶湖镇",
+  "parentDistrictAdcode": "340711",
+  "center": [
+   117.63161,
+   30.86218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34071154",
+  "name": "灰河乡",
+  "parentDistrictAdcode": "340711",
+  "center": [
+   117.68609,
+   30.97592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34071155",
+  "name": "大通镇",
+  "parentDistrictAdcode": "340711",
+  "center": [
+   117.75717,
+   30.81343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34071156",
+  "name": "桥南街道",
+  "parentDistrictAdcode": "340711",
+  "center": [
+   117.79926,
+   30.9067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34071157",
+  "name": "安庆矿区街道",
+  "parentDistrictAdcode": "340711",
+  "center": [
+   116.95071,
+   30.6409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34071158",
+  "name": "普济圩",
+  "parentDistrictAdcode": "340711",
+  "center": [
+   117.69188,
+   30.85824
+  ],
+  "radiusMeters": 3000
+ }
+]

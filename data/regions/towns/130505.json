@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "13050550",
+  "name": "骆庄乡",
+  "parentDistrictAdcode": "130505",
+  "center": [
+   114.81389,
+   37.11439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050551",
+  "name": "大屯乡",
+  "parentDistrictAdcode": "130505",
+  "center": [
+   114.66634,
+   37.17423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050552",
+  "name": "永福庄乡",
+  "parentDistrictAdcode": "130505",
+  "center": [
+   114.74275,
+   37.18586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050553",
+  "name": "西固城镇",
+  "parentDistrictAdcode": "130505",
+  "center": [
+   114.76682,
+   37.12753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050554",
+  "name": "天口镇",
+  "parentDistrictAdcode": "130505",
+  "center": [
+   114.85051,
+   37.18252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050555",
+  "name": "邢家湾镇",
+  "parentDistrictAdcode": "130505",
+  "center": [
+   114.82616,
+   37.25078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050556",
+  "name": "任城镇",
+  "parentDistrictAdcode": "130505",
+  "center": [
+   114.68306,
+   37.13138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050557",
+  "name": "辛店镇",
+  "parentDistrictAdcode": "130505",
+  "center": [
+   114.88204,
+   37.13411
+  ],
+  "radiusMeters": 3000
+ }
+]

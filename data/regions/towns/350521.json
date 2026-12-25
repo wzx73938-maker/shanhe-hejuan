@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "35052150",
+  "name": "东岭镇",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.90199,
+   24.98216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052151",
+  "name": "东桥镇",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.90898,
+   25.01139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052152",
+  "name": "小岞镇",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.99606,
+   24.95155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052153",
+  "name": "东园镇",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.75474,
+   24.91634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052154",
+  "name": "洛阳镇",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.69116,
+   24.95751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052155",
+  "name": "百崎乡",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.721,
+   24.88136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052156",
+  "name": "张坂镇",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.80339,
+   24.90301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052157",
+  "name": "崇武镇",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.91743,
+   24.89644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052158",
+  "name": "山霞镇",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.88423,
+   24.93804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052159",
+  "name": "辋川镇",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.85653,
+   25.07503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052160",
+  "name": "涂寨镇",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.83372,
+   24.98411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052161",
+  "name": "螺阳镇",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.79206,
+   25.01117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052162",
+  "name": "净峰镇",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.97444,
+   24.97738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052163",
+  "name": "紫山镇",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.73115,
+   25.04673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052164",
+  "name": "黄塘镇",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.70978,
+   25.01288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052165",
+  "name": "螺城镇",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.804,
+   25.0372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052166",
+  "name": "泉州台商投资区",
+  "parentDistrictAdcode": "350521",
+  "center": [
+   118.75551,
+   24.88558
+  ],
+  "radiusMeters": 3000
+ }
+]

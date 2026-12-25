@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "54062450",
+  "name": "强玛镇",
+  "parentDistrictAdcode": "540624",
+  "center": [
+   90.84499,
+   31.9736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062451",
+  "name": "岗尼乡",
+  "parentDistrictAdcode": "540624",
+  "center": [
+   91.41096,
+   32.83595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062452",
+  "name": "帮爱乡",
+  "parentDistrictAdcode": "540624",
+  "center": [
+   92.0395,
+   32.46948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062453",
+  "name": "措玛乡",
+  "parentDistrictAdcode": "540624",
+  "center": [
+   91.45308,
+   32.1584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062454",
+  "name": "扎仁镇",
+  "parentDistrictAdcode": "540624",
+  "center": [
+   91.70947,
+   31.98336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062455",
+  "name": "扎曲乡",
+  "parentDistrictAdcode": "540624",
+  "center": [
+   90.6155,
+   32.46167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062456",
+  "name": "滩堆乡",
+  "parentDistrictAdcode": "540624",
+  "center": [
+   92.19627,
+   32.26816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062457",
+  "name": "帕那镇",
+  "parentDistrictAdcode": "540624",
+  "center": [
+   91.67964,
+   32.25921
+  ],
+  "radiusMeters": 3000
+ }
+]

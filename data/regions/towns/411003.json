@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41100350",
+  "name": "陈曹乡",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   114.00463,
+   34.10762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100351",
+  "name": "五女店镇",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   114.01296,
+   34.06542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100352",
+  "name": "蒋李集镇",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   113.84091,
+   33.93855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100353",
+  "name": "小召乡",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   113.90537,
+   34.15603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100354",
+  "name": "艾庄乡",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   113.65602,
+   34.14427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100355",
+  "name": "长村张",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   113.78606,
+   33.98435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100356",
+  "name": "邓庄街道",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   113.90378,
+   34.0431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100357",
+  "name": "桂村乡",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   113.70109,
+   34.11125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100358",
+  "name": "河街乡",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   113.7721,
+   34.06768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100359",
+  "name": "将官池镇",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   113.87483,
+   33.99901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100360",
+  "name": "灵井镇",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   113.69107,
+   34.06682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100361",
+  "name": "尚集镇",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   113.84292,
+   34.09248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100362",
+  "name": "椹涧乡",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   113.68204,
+   34.00078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100363",
+  "name": "苏桥镇",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   113.78508,
+   34.13859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100364",
+  "name": "榆林乡",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   113.7371,
+   33.92185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41100365",
+  "name": "张潘镇",
+  "parentDistrictAdcode": "411003",
+  "center": [
+   113.99589,
+   33.99124
+  ],
+  "radiusMeters": 3000
+ }
+]

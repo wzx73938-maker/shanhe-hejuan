@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "65300150",
+  "name": "吐古买提乡 تۈگۈرمىتى / تەگىرمەتى",
+  "parentDistrictAdcode": "653001",
+  "center": [
+   76.15173,
+   40.01514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65300151",
+  "name": "哈拉峻乡 قاراجول / قاراجۉل",
+  "parentDistrictAdcode": "653001",
+  "center": [
+   76.83999,
+   40.17331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65300152",
+  "name": "阿湖乡 ئاغۇ",
+  "parentDistrictAdcode": "653001",
+  "center": [
+   76.13123,
+   39.78736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65300153",
+  "name": "阿扎克镇 ئازاق",
+  "parentDistrictAdcode": "653001",
+  "center": [
+   76.15077,
+   39.67571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65300154",
+  "name": "松他克镇 سۇنتاغ / سۇنتاق",
+  "parentDistrictAdcode": "653001",
+  "center": [
+   76.19522,
+   39.68863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65300155",
+  "name": "幸福路街道 بەخت يولى / باقىت جولۇ",
+  "parentDistrictAdcode": "653001",
+  "center": [
+   76.15739,
+   39.71502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65300156",
+  "name": "光明路街道 نۇرلۇق يولى / نۇرلۇق جولۇ",
+  "parentDistrictAdcode": "653001",
+  "center": [
+   76.17845,
+   39.71987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65300157",
+  "name": "上阿图什镇 ئۈستۈن ئاتۇش / ۉستۉن ارتىش",
+  "parentDistrictAdcode": "653001",
+  "center": [
+   75.82708,
+   39.61963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65300158",
+  "name": "格达良乡 كاتتايلاق / كەتتئيلئك",
+  "parentDistrictAdcode": "653001",
+  "center": [
+   76.64112,
+   39.77038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65300159",
+  "name": "红石榴镇",
+  "parentDistrictAdcode": "653001",
+  "center": [
+   76.43346,
+   39.79989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65300160",
+  "name": "新城街道 ئاتۇش يېڭى شەھەر / ارتىش جاڭى شاار",
+  "parentDistrictAdcode": "653001",
+  "center": [
+   76.0929,
+   39.67182
+  ],
+  "radiusMeters": 3000
+ }
+]

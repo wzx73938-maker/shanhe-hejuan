@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13063650",
+  "name": "神南镇",
+  "parentDistrictAdcode": "130636",
+  "center": [
+   114.88847,
+   39.00104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063651",
+  "name": "蒲阳镇",
+  "parentDistrictAdcode": "130636",
+  "center": [
+   115.1318,
+   38.83912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063652",
+  "name": "河口乡",
+  "parentDistrictAdcode": "130636",
+  "center": [
+   115.0326,
+   38.89365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063653",
+  "name": "高于铺镇",
+  "parentDistrictAdcode": "130636",
+  "center": [
+   115.1911,
+   38.79127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063654",
+  "name": "台鱼乡",
+  "parentDistrictAdcode": "130636",
+  "center": [
+   115.11529,
+   38.97457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063655",
+  "name": "腰山镇",
+  "parentDistrictAdcode": "130636",
+  "center": [
+   115.21703,
+   38.89412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063656",
+  "name": "白云镇",
+  "parentDistrictAdcode": "130636",
+  "center": [
+   115.10146,
+   38.87273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063657",
+  "name": "安阳镇",
+  "parentDistrictAdcode": "130636",
+  "center": [
+   115.0634,
+   38.93959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063658",
+  "name": "蒲上镇",
+  "parentDistrictAdcode": "130636",
+  "center": [
+   115.1643,
+   38.88256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063659",
+  "name": "大悲乡",
+  "parentDistrictAdcode": "130636",
+  "center": [
+   114.92718,
+   38.97102
+  ],
+  "radiusMeters": 3000
+ }
+]

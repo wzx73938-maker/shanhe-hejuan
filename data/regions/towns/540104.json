@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "54010450",
+  "name": "塔杰乡",
+  "parentDistrictAdcode": "540104",
+  "center": [
+   91.44523,
+   29.74387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010451",
+  "name": "章多乡",
+  "parentDistrictAdcode": "540104",
+  "center": [
+   91.48832,
+   29.77805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010452",
+  "name": "唐嘎乡",
+  "parentDistrictAdcode": "540104",
+  "center": [
+   91.55366,
+   29.83737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010453",
+  "name": "德庆镇",
+  "parentDistrictAdcode": "540104",
+  "center": [
+   91.3588,
+   29.67018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010454",
+  "name": "帮堆乡",
+  "parentDistrictAdcode": "540104",
+  "center": [
+   91.37649,
+   29.69793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010455",
+  "name": "雪乡",
+  "parentDistrictAdcode": "540104",
+  "center": [
+   91.48797,
+   29.8238
+  ],
+  "radiusMeters": 3000
+ }
+]

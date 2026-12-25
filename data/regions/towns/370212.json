@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "37021250",
+  "name": "沙子口街道",
+  "parentDistrictAdcode": "370212",
+  "center": [
+   120.53845,
+   36.11214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021251",
+  "name": "中韩街道",
+  "parentDistrictAdcode": "370212",
+  "center": [
+   120.45398,
+   36.13521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021252",
+  "name": "金家岭街道",
+  "parentDistrictAdcode": "370212",
+  "center": [
+   120.45691,
+   36.10847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021253",
+  "name": "王哥庄街道",
+  "parentDistrictAdcode": "370212",
+  "center": [
+   120.64049,
+   36.27183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021254",
+  "name": "北宅街道",
+  "parentDistrictAdcode": "370212",
+  "center": [
+   120.51675,
+   36.18844
+  ],
+  "radiusMeters": 3000
+ }
+]

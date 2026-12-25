@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "21060450",
+  "name": "汤山城镇",
+  "parentDistrictAdcode": "210604",
+  "center": [
+   124.21232,
+   40.31217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060451",
+  "name": "五龙背镇",
+  "parentDistrictAdcode": "210604",
+  "center": [
+   124.27671,
+   40.26448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060452",
+  "name": "楼房镇",
+  "parentDistrictAdcode": "210604",
+  "center": [
+   124.39826,
+   40.22539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060453",
+  "name": "同兴镇",
+  "parentDistrictAdcode": "210604",
+  "center": [
+   124.30752,
+   40.11683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060454",
+  "name": "九连城镇",
+  "parentDistrictAdcode": "210604",
+  "center": [
+   124.45891,
+   40.19824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060455",
+  "name": "金矿街道",
+  "parentDistrictAdcode": "210604",
+  "center": [
+   124.17736,
+   40.12724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060456",
+  "name": "太平湾街道",
+  "parentDistrictAdcode": "210604",
+  "center": [
+   124.72768,
+   40.33688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060457",
+  "name": "鸭绿江街道",
+  "parentDistrictAdcode": "210604",
+  "center": [
+   124.42875,
+   40.16809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060458",
+  "name": "珍珠街道",
+  "parentDistrictAdcode": "210604",
+  "center": [
+   124.4185,
+   40.14981
+  ],
+  "radiusMeters": 3000
+ }
+]

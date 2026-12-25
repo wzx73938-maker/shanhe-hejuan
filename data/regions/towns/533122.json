@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53312250",
+  "name": "曩宋阿昌族乡",
+  "parentDistrictAdcode": "533122",
+  "center": [
+   98.36977,
+   24.87819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312251",
+  "name": "河西乡",
+  "parentDistrictAdcode": "533122",
+  "center": [
+   98.30704,
+   24.84985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312252",
+  "name": "九保阿昌族乡",
+  "parentDistrictAdcode": "533122",
+  "center": [
+   98.31387,
+   24.81847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312253",
+  "name": "大厂乡",
+  "parentDistrictAdcode": "533122",
+  "center": [
+   98.37524,
+   24.76169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312254",
+  "name": "遮岛镇",
+  "parentDistrictAdcode": "533122",
+  "center": [
+   98.29775,
+   24.80887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312255",
+  "name": "芒东镇",
+  "parentDistrictAdcode": "533122",
+  "center": [
+   98.22189,
+   24.6563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312256",
+  "name": "勐养镇",
+  "parentDistrictAdcode": "533122",
+  "center": [
+   98.27139,
+   24.5594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312257",
+  "name": "平山乡",
+  "parentDistrictAdcode": "533122",
+  "center": [
+   98.47051,
+   24.84008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312258",
+  "name": "小厂乡",
+  "parentDistrictAdcode": "533122",
+  "center": [
+   98.41879,
+   24.78367
+  ],
+  "radiusMeters": 3000
+ }
+]

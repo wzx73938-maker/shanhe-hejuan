@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "45033250",
+  "name": "嘉会镇",
+  "parentDistrictAdcode": "450332",
+  "center": [
+   110.86796,
+   24.99075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033251",
+  "name": "栗木镇",
+  "parentDistrictAdcode": "450332",
+  "center": [
+   110.90253,
+   25.12735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033252",
+  "name": "西岭镇",
+  "parentDistrictAdcode": "450332",
+  "center": [
+   110.79499,
+   24.9482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033253",
+  "name": "莲花镇",
+  "parentDistrictAdcode": "450332",
+  "center": [
+   110.87638,
+   24.73174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033254",
+  "name": "平安镇",
+  "parentDistrictAdcode": "450332",
+  "center": [
+   110.89054,
+   24.87775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033255",
+  "name": "龙虎乡",
+  "parentDistrictAdcode": "450332",
+  "center": [
+   110.9542,
+   25.07527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033256",
+  "name": "三江乡",
+  "parentDistrictAdcode": "450332",
+  "center": [
+   111.10479,
+   24.75961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033257",
+  "name": "观音乡",
+  "parentDistrictAdcode": "450332",
+  "center": [
+   110.97062,
+   25.1818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033258",
+  "name": "恭城镇",
+  "parentDistrictAdcode": "450332",
+  "center": [
+   110.83027,
+   24.82255
+  ],
+  "radiusMeters": 3000
+ }
+]

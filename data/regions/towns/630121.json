@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "63012150",
+  "name": "景阳镇",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.63873,
+   36.80432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012151",
+  "name": "长宁镇",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.76495,
+   36.81784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012152",
+  "name": "黄家寨镇",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.73619,
+   36.85952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012153",
+  "name": "塔尔镇",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.64063,
+   36.99712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012154",
+  "name": "新庄镇",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.58645,
+   37.06343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012155",
+  "name": "宝库乡",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.56769,
+   37.11181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012156",
+  "name": "东峡镇",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.80961,
+   37.03771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012157",
+  "name": "向化藏族乡",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.79961,
+   37.09256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012158",
+  "name": "城关镇",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.54369,
+   37.03272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012159",
+  "name": "多林镇",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.45964,
+   37.06118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012160",
+  "name": "桦林乡",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.7343,
+   37.03303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012161",
+  "name": "极乐乡",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.54363,
+   36.99391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012162",
+  "name": "良教乡",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.63594,
+   36.97533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012163",
+  "name": "青林乡",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.40317,
+   37.08469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012164",
+  "name": "青山乡",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.44543,
+   37.08937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012165",
+  "name": "石山乡",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.79274,
+   36.89393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012166",
+  "name": "朔北藏族乡",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.73298,
+   36.96627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012167",
+  "name": "逊让乡",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.46555,
+   37.01804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012168",
+  "name": "斜沟乡",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.5764,
+   36.97285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012169",
+  "name": "桥头镇",
+  "parentDistrictAdcode": "630121",
+  "center": [
+   101.68358,
+   36.92781
+  ],
+  "radiusMeters": 3000
+ }
+]

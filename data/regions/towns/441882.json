@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "44188250",
+  "name": "保安镇",
+  "parentDistrictAdcode": "441882",
+  "center": [
+   112.39571,
+   24.91189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188251",
+  "name": "大路边镇",
+  "parentDistrictAdcode": "441882",
+  "center": [
+   112.63543,
+   25.03654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188252",
+  "name": "丰阳镇",
+  "parentDistrictAdcode": "441882",
+  "center": [
+   112.28009,
+   25.0459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188253",
+  "name": "龙坪镇",
+  "parentDistrictAdcode": "441882",
+  "center": [
+   112.48993,
+   24.82306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188254",
+  "name": "西岸镇",
+  "parentDistrictAdcode": "441882",
+  "center": [
+   112.29171,
+   24.92
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188255",
+  "name": "西江镇",
+  "parentDistrictAdcode": "441882",
+  "center": [
+   112.60163,
+   24.75661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188256",
+  "name": "星子镇",
+  "parentDistrictAdcode": "441882",
+  "center": [
+   112.55941,
+   24.99716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188257",
+  "name": "东陂镇",
+  "parentDistrictAdcode": "441882",
+  "center": [
+   112.3013,
+   24.98913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188258",
+  "name": "三水乡",
+  "parentDistrictAdcode": "441882",
+  "center": [
+   112.2218,
+   25.12479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188259",
+  "name": "瑶安乡",
+  "parentDistrictAdcode": "441882",
+  "center": [
+   112.40937,
+   25.01705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188260",
+  "name": "连州镇",
+  "parentDistrictAdcode": "441882",
+  "center": [
+   112.37888,
+   24.78601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44188261",
+  "name": "九陂镇",
+  "parentDistrictAdcode": "441882",
+  "center": [
+   112.37154,
+   24.66671
+  ],
+  "radiusMeters": 3000
+ }
+]

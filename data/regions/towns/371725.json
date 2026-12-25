@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "37172550",
+  "name": "黄安镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.73067,
+   35.45852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172551",
+  "name": "郭屯镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.95138,
+   35.47969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172552",
+  "name": "双桥镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.87337,
+   35.53846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172553",
+  "name": "武安镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.84186,
+   35.48408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172554",
+  "name": "南赵楼镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.92544,
+   35.39492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172555",
+  "name": "唐庙镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.81962,
+   35.41675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172556",
+  "name": "唐塔街道",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.91623,
+   35.60106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172557",
+  "name": "郓州街道",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.91603,
+   35.58801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172558",
+  "name": "丁里长街道",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.99415,
+   35.53074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172559",
+  "name": "杨庄集镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   116.05247,
+   35.65897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172560",
+  "name": "张营街道",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   116.04294,
+   35.60449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172561",
+  "name": "侯咽集镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.84258,
+   35.72652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172562",
+  "name": "玉皇庙镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.81157,
+   35.63586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172563",
+  "name": "水堡乡",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.74535,
+   35.62943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172564",
+  "name": "程屯镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.97042,
+   35.72437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172565",
+  "name": "随官屯镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   116.02083,
+   35.47749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172566",
+  "name": "潘渡镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.90442,
+   35.67705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172567",
+  "name": "黄泥冈镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   116.09059,
+   35.54279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172568",
+  "name": "李集镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.78258,
+   35.80055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172569",
+  "name": "黄集镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.86907,
+   35.8029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172570",
+  "name": "张鲁集镇",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.75469,
+   35.70028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172571",
+  "name": "陈坡乡",
+  "parentDistrictAdcode": "371725",
+  "center": [
+   115.76336,
+   35.55165
+  ],
+  "radiusMeters": 3000
+ }
+]

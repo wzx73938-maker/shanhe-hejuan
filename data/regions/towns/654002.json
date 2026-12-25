@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "65400250",
+  "name": "萨依布依街道 سايبويى",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.3085,
+   43.92528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400251",
+  "name": "墩买里街道 دۆڭمەھەللە",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.30638,
+   43.91626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400252",
+  "name": "伊犁河路街道 ئىلى دەرياسى يولى",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.31482,
+   43.9054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400253",
+  "name": "喀赞其街道 قازانچى كوچا باشقارمىسى‎",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.32422,
+   43.90959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400254",
+  "name": "都来提巴格街道 دۆلەتباغ",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.33828,
+   43.90545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400255",
+  "name": "琼科瑞克街道 چوڭ كۆۋرۈك",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.35491,
+   43.92008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400256",
+  "name": "艾兰木巴格街道 ھەرەمباغ",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.33667,
+   43.92707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400257",
+  "name": "解放路街道 ئازادلىق يولى",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.31631,
+   43.94162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400258",
+  "name": "伊犁河南岸新区 جەنۇبىي قىرغىقى",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.27365,
+   43.86787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400259",
+  "name": "英也尔镇",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.15433,
+   43.96632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400260",
+  "name": "巴彦岱镇 بايانداي",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.24714,
+   43.96504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400261",
+  "name": "托格拉克乡 توغراق",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.41373,
+   43.86661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400262",
+  "name": "汉宾乡 خەنبىڭ",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.26127,
+   43.93946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400263",
+  "name": "克伯克圩孜乡 كېپەكيۈزى",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.40203,
+   43.95204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400264",
+  "name": "达达木图镇 دادامتۇ",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.32181,
+   43.97741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400265",
+  "name": "潘津镇 پەنجىم",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.42527,
+   44.00732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400266",
+  "name": "塔什科瑞克乡 تاش كۆۋرۈك",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.32353,
+   43.8871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400267",
+  "name": "喀尔墩乡 قارادۆڭ",
+  "parentDistrictAdcode": "654002",
+  "center": [
+   81.37286,
+   43.89118
+  ],
+  "radiusMeters": 3000
+ }
+]

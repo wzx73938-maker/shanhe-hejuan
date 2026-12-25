@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "13060850",
+  "name": "石桥镇",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.57027,
+   38.79979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060851",
+  "name": "大庄镇",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.61451,
+   38.69146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060852",
+  "name": "白团镇",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.41752,
+   38.75817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060853",
+  "name": "冉庄镇",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.36759,
+   38.67298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060854",
+  "name": "温仁镇",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.46043,
+   38.62063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060855",
+  "name": "魏村镇",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.34503,
+   38.7601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060856",
+  "name": "张登镇",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.47128,
+   38.64831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060857",
+  "name": "东闾镇",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.56953,
+   38.68669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060858",
+  "name": "李庄乡",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.35772,
+   38.63448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060859",
+  "name": "北王力乡",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.38435,
+   38.59327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060860",
+  "name": "清苑镇",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.50279,
+   38.76699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060861",
+  "name": "臧村镇",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.64694,
+   38.86841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060862",
+  "name": "何桥镇",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.62955,
+   38.7624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060863",
+  "name": "阳城镇",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.28283,
+   38.69406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060864",
+  "name": "孙村乡",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.59405,
+   38.84076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060865",
+  "name": "北店乡",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.47889,
+   38.69997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060866",
+  "name": "阎庄乡",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.60859,
+   38.8956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060867",
+  "name": "望亭镇",
+  "parentDistrictAdcode": "130608",
+  "center": [
+   115.66794,
+   38.82886
+  ],
+  "radiusMeters": 3000
+ }
+]

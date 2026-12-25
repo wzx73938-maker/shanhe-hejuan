@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "32118250",
+  "name": "三茅街道",
+  "parentDistrictAdcode": "321182",
+  "center": [
+   119.82386,
+   32.23804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118251",
+  "name": "八桥镇",
+  "parentDistrictAdcode": "321182",
+  "center": [
+   119.87343,
+   32.10283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118252",
+  "name": "新坝镇",
+  "parentDistrictAdcode": "321182",
+  "center": [
+   119.75392,
+   32.26501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118253",
+  "name": "油坊镇",
+  "parentDistrictAdcode": "321182",
+  "center": [
+   119.84659,
+   32.12922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118254",
+  "name": "西来桥镇",
+  "parentDistrictAdcode": "321182",
+  "center": [
+   119.91915,
+   32.03277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118255",
+  "name": "兴隆街道",
+  "parentDistrictAdcode": "321182",
+  "center": [
+   119.87037,
+   32.17493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118256",
+  "name": "联合",
+  "parentDistrictAdcode": "321182",
+  "center": [
+   119.78911,
+   32.2507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118257",
+  "name": "三㴭",
+  "parentDistrictAdcode": "321182",
+  "center": [
+   119.85698,
+   32.20564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118258",
+  "name": "丰裕",
+  "parentDistrictAdcode": "321182",
+  "center": [
+   119.80476,
+   32.26258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118259",
+  "name": "幸福",
+  "parentDistrictAdcode": "321182",
+  "center": [
+   119.91339,
+   32.03102
+  ],
+  "radiusMeters": 3000
+ }
+]

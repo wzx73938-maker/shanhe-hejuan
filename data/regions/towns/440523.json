@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "44052350",
+  "name": "后宅镇",
+  "parentDistrictAdcode": "440523",
+  "center": [
+   117.02526,
+   23.41776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44052351",
+  "name": "云澳镇",
+  "parentDistrictAdcode": "440523",
+  "center": [
+   117.1046,
+   23.40632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44052352",
+  "name": "深澳镇",
+  "parentDistrictAdcode": "440523",
+  "center": [
+   117.10176,
+   23.45238
+  ],
+  "radiusMeters": 3000
+ }
+]

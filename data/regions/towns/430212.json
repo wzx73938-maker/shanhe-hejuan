@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "43021250",
+  "name": "朱亭镇",
+  "parentDistrictAdcode": "430212",
+  "center": [
+   113.06768,
+   27.40066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43021251",
+  "name": "淦田镇",
+  "parentDistrictAdcode": "430212",
+  "center": [
+   113.14786,
+   27.49329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43021252",
+  "name": "龙潭镇",
+  "parentDistrictAdcode": "430212",
+  "center": [
+   113.16793,
+   27.43353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43021253",
+  "name": "古岳峰镇",
+  "parentDistrictAdcode": "430212",
+  "center": [
+   113.00355,
+   27.53284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43021254",
+  "name": "伏波街道",
+  "parentDistrictAdcode": "430212",
+  "center": [
+   113.14285,
+   27.70609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43021255",
+  "name": "南洲镇",
+  "parentDistrictAdcode": "430212",
+  "center": [
+   113.16613,
+   27.64818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43021256",
+  "name": "龙船镇",
+  "parentDistrictAdcode": "430212",
+  "center": [
+   113.0633,
+   27.46564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43021257",
+  "name": "漂沙井镇",
+  "parentDistrictAdcode": "430212",
+  "center": [
+   113.23034,
+   27.70237
+  ],
+  "radiusMeters": 3000
+ }
+]

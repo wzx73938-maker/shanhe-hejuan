@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "32098150",
+  "name": "弶港镇",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.84897,
+   32.73961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098151",
+  "name": "新街镇",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.7797,
+   32.67204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098152",
+  "name": "安丰镇",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.40269,
+   32.73499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098153",
+  "name": "梁垛镇",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.3728,
+   32.7734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098154",
+  "name": "时堰镇",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.19209,
+   32.71895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098155",
+  "name": "五烈镇",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.24858,
+   32.85499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098156",
+  "name": "东台镇",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.30431,
+   32.8514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098157",
+  "name": "三仓镇",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.67946,
+   32.76998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098158",
+  "name": "唐洋镇",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.69903,
+   32.63473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098159",
+  "name": "头灶镇",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.55613,
+   32.8895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098160",
+  "name": "溱东镇",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.15313,
+   32.6537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098161",
+  "name": "富安镇",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.48348,
+   32.67313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098162",
+  "name": "南沈灶镇",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.53206,
+   32.78183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098163",
+  "name": "新曹农场",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.73234,
+   32.91398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098164",
+  "name": "台东",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.35741,
+   32.87215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098165",
+  "name": "广山",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.22135,
+   32.8046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098166",
+  "name": "廉贻",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.24443,
+   32.89551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098167",
+  "name": "弶港农场",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.77144,
+   32.76636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32098168",
+  "name": "台南",
+  "parentDistrictAdcode": "320981",
+  "center": [
+   120.35497,
+   32.81761
+  ],
+  "radiusMeters": 3000
+ }
+]

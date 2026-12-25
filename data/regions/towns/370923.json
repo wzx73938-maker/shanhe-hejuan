@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "37092350",
+  "name": "戴庙镇",
+  "parentDistrictAdcode": "370923",
+  "center": [
+   116.10547,
+   35.96604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092351",
+  "name": "老湖镇",
+  "parentDistrictAdcode": "370923",
+  "center": [
+   116.26827,
+   35.99937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092352",
+  "name": "梯门镇",
+  "parentDistrictAdcode": "370923",
+  "center": [
+   116.3869,
+   36.03072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092353",
+  "name": "银山镇",
+  "parentDistrictAdcode": "370923",
+  "center": [
+   116.13272,
+   36.05902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092354",
+  "name": "州城街道",
+  "parentDistrictAdcode": "370923",
+  "center": [
+   116.31018,
+   35.91583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092355",
+  "name": "彭集街道",
+  "parentDistrictAdcode": "370923",
+  "center": [
+   116.4672,
+   35.86206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092356",
+  "name": "接山镇",
+  "parentDistrictAdcode": "370923",
+  "center": [
+   116.57118,
+   35.94991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092357",
+  "name": "大羊镇",
+  "parentDistrictAdcode": "370923",
+  "center": [
+   116.48163,
+   36.04722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092358",
+  "name": "沙河站镇",
+  "parentDistrictAdcode": "370923",
+  "center": [
+   116.3981,
+   35.80653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092359",
+  "name": "商老庄乡",
+  "parentDistrictAdcode": "370923",
+  "center": [
+   116.12522,
+   35.91737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092360",
+  "name": "斑鸠店镇",
+  "parentDistrictAdcode": "370923",
+  "center": [
+   116.17567,
+   36.10852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092361",
+  "name": "新湖镇",
+  "parentDistrictAdcode": "370923",
+  "center": [
+   116.3088,
+   35.85179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092362",
+  "name": "旧县乡",
+  "parentDistrictAdcode": "370923",
+  "center": [
+   116.24479,
+   36.12779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092363",
+  "name": "东平街道",
+  "parentDistrictAdcode": "370923",
+  "center": [
+   116.43763,
+   35.92326
+  ],
+  "radiusMeters": 3000
+ }
+]

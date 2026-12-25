@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "41082250",
+  "name": "月山镇",
+  "parentDistrictAdcode": "410822",
+  "center": [
+   113.05987,
+   35.20899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082251",
+  "name": "寨豁乡",
+  "parentDistrictAdcode": "410822",
+  "center": [
+   113.05598,
+   35.27442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082252",
+  "name": "许良镇",
+  "parentDistrictAdcode": "410822",
+  "center": [
+   113.01332,
+   35.17897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082253",
+  "name": "柏山镇",
+  "parentDistrictAdcode": "410822",
+  "center": [
+   113.08754,
+   35.22197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082254",
+  "name": "金城乡",
+  "parentDistrictAdcode": "410822",
+  "center": [
+   113.11455,
+   35.10665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082255",
+  "name": "磨头镇",
+  "parentDistrictAdcode": "410822",
+  "center": [
+   113.00567,
+   35.13199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082256",
+  "name": "清化镇街道",
+  "parentDistrictAdcode": "410822",
+  "center": [
+   113.07019,
+   35.1663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082257",
+  "name": "孝敬镇",
+  "parentDistrictAdcode": "410822",
+  "center": [
+   113.01934,
+   35.07087
+  ],
+  "radiusMeters": 3000
+ }
+]

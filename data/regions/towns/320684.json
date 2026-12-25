@@ -1,0 +1,262 @@
+[
+ {
+  "adcode": "32068450",
+  "name": "海永镇",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.43098,
+   31.7871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068451",
+  "name": "包场镇",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.47211,
+   32.10616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068452",
+  "name": "正余镇",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.36856,
+   32.05879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068453",
+  "name": "余东镇",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.35993,
+   32.01357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068454",
+  "name": "四甲镇",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.28037,
+   32.00996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068455",
+  "name": "常乐镇",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.25206,
+   31.92974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068456",
+  "name": "三星镇",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.11522,
+   31.96614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068457",
+  "name": "临江镇",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.41963,
+   31.86261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068458",
+  "name": "悦来镇",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.43371,
+   31.93559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068459",
+  "name": "叠石桥",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.08803,
+   31.96389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068460",
+  "name": "天补",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.11348,
+   31.92556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068461",
+  "name": "万年",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.4264,
+   31.97869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068462",
+  "name": "德胜",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.16656,
+   31.95689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068463",
+  "name": "国强",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.23696,
+   32.02384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068464",
+  "name": "三和",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.11955,
+   31.8761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068465",
+  "name": "六匡",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.38206,
+   31.93284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068466",
+  "name": "瑞祥",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.19607,
+   31.96062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068467",
+  "name": "麒麟",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.35281,
+   31.93197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068468",
+  "name": "海门街道",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.15696,
+   31.88446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068469",
+  "name": "滨江街道",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.15223,
+   31.81747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068470",
+  "name": "三厂",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.25468,
+   31.892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068471",
+  "name": "江心沙",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.09552,
+   31.8151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068472",
+  "name": "茅镇街道",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.16653,
+   31.89416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068473",
+  "name": "南通国际家纺产业园区",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.07915,
+   31.96353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068474",
+  "name": "青龙港",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.2412,
+   31.86396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068475",
+  "name": "厂洪",
+  "parentDistrictAdcode": "320684",
+  "center": [
+   121.25959,
+   31.8915
+  ],
+  "radiusMeters": 3000
+ }
+]

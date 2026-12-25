@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "21011550",
+  "name": "满都户镇",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.63593,
+   41.60078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011551",
+  "name": "牛心坨镇",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.55576,
+   41.59297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011552",
+  "name": "老大房镇",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.65513,
+   41.6684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011553",
+  "name": "大黑岗子镇",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.63044,
+   41.72609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011554",
+  "name": "朱家房镇",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.66458,
+   41.33958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011555",
+  "name": "于家房镇",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.60832,
+   41.24813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011556",
+  "name": "六间房镇",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.70075,
+   41.45998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011557",
+  "name": "养士堡镇",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.76667,
+   41.62691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011558",
+  "name": "冷子堡镇",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.79774,
+   41.69356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011559",
+  "name": "茨榆坨街道",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.88777,
+   41.50811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011560",
+  "name": "肖寨门镇",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.86454,
+   41.46957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011561",
+  "name": "老观坨镇",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.78003,
+   41.41975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011562",
+  "name": "刘二堡镇",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.88207,
+   41.66212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011563",
+  "name": "杨士岗镇",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.99168,
+   41.69546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011564",
+  "name": "潘家堡镇",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.8452,
+   41.61071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011565",
+  "name": "城郊街道",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.70809,
+   41.5154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011566",
+  "name": "蒲东街道",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.77521,
+   41.50802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011567",
+  "name": "蒲西街道",
+  "parentDistrictAdcode": "210115",
+  "center": [
+   122.73481,
+   41.51248
+  ],
+  "radiusMeters": 3000
+ }
+]

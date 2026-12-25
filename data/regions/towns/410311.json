@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "41031150",
+  "name": "关林街道",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.48697,
+   34.61161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031151",
+  "name": "白马寺镇",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.5909,
+   34.71862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031152",
+  "name": "龙门街道",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.47309,
+   34.58069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031153",
+  "name": "定鼎门街道",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.47611,
+   34.65736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031154",
+  "name": "安乐街道",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.47023,
+   34.65879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031155",
+  "name": "佃庄镇",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.61687,
+   34.67446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031156",
+  "name": "丰李街道",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.37329,
+   34.54865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031157",
+  "name": "寇店镇",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.65496,
+   34.58169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031158",
+  "name": "古城街道",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.42567,
+   34.6207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031159",
+  "name": "开元路街道",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.4556,
+   34.62413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031160",
+  "name": "李村街道",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.59572,
+   34.60242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031161",
+  "name": "李楼街道",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.52542,
+   34.63644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031162",
+  "name": "龙门石窟街道",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.47448,
+   34.56727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031163",
+  "name": "庞村镇",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.65195,
+   34.63122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031164",
+  "name": "太康东路街道",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.49223,
+   34.62549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031165",
+  "name": "诸葛镇",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.53788,
+   34.55667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031166",
+  "name": "翠云路街道",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.44671,
+   34.61006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031167",
+  "name": "学府街道",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.42897,
+   34.59735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031168",
+  "name": "孝文街道",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.53412,
+   34.60085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41031169",
+  "name": "光武街道",
+  "parentDistrictAdcode": "410311",
+  "center": [
+   112.59371,
+   34.63691
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "34030450",
+  "name": "秦集镇",
+  "parentDistrictAdcode": "340304",
+  "center": [
+   117.2752,
+   32.89376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030451",
+  "name": "马城镇",
+  "parentDistrictAdcode": "340304",
+  "center": [
+   117.20774,
+   32.85932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030452",
+  "name": "朝阳",
+  "parentDistrictAdcode": "340304",
+  "center": [
+   117.35404,
+   32.93023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030453",
+  "name": "钓鱼台",
+  "parentDistrictAdcode": "340304",
+  "center": [
+   117.34801,
+   32.91191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030454",
+  "name": "大庆",
+  "parentDistrictAdcode": "340304",
+  "center": [
+   117.31844,
+   32.93451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030455",
+  "name": "张公山",
+  "parentDistrictAdcode": "340304",
+  "center": [
+   117.32487,
+   32.92256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030456",
+  "name": "蚌埠高新技术产业开发区",
+  "parentDistrictAdcode": "340304",
+  "center": [
+   117.32121,
+   32.90919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030457",
+  "name": "长青乡",
+  "parentDistrictAdcode": "340304",
+  "center": [
+   117.32125,
+   32.91853
+  ],
+  "radiusMeters": 3000
+ }
+]

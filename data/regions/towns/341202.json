@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "34120250",
+  "name": "王店镇",
+  "parentDistrictAdcode": "341202",
+  "center": [
+   115.79547,
+   32.82306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120251",
+  "name": "三塔集镇",
+  "parentDistrictAdcode": "341202",
+  "center": [
+   115.70241,
+   32.79296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120252",
+  "name": "程集镇",
+  "parentDistrictAdcode": "341202",
+  "center": [
+   115.70546,
+   32.90773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120253",
+  "name": "西湖镇",
+  "parentDistrictAdcode": "341202",
+  "center": [
+   115.63871,
+   32.92977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120254",
+  "name": "三十里铺镇",
+  "parentDistrictAdcode": "341202",
+  "center": [
+   115.8838,
+   32.82715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120255",
+  "name": "九龙镇",
+  "parentDistrictAdcode": "341202",
+  "center": [
+   115.51486,
+   32.96403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120256",
+  "name": "三合镇",
+  "parentDistrictAdcode": "341202",
+  "center": [
+   115.72113,
+   32.85575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120257",
+  "name": "鼓楼街道",
+  "parentDistrictAdcode": "341202",
+  "center": [
+   115.8147,
+   32.90711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120258",
+  "name": "文峰街道",
+  "parentDistrictAdcode": "341202",
+  "center": [
+   115.82784,
+   32.89068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120259",
+  "name": "清河街道",
+  "parentDistrictAdcode": "341202",
+  "center": [
+   115.80807,
+   32.88045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120260",
+  "name": "颍西街道",
+  "parentDistrictAdcode": "341202",
+  "center": [
+   115.79594,
+   32.89591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120261",
+  "name": "袁集镇",
+  "parentDistrictAdcode": "341202",
+  "center": [
+   115.89132,
+   32.79429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34120262",
+  "name": "马寨镇",
+  "parentDistrictAdcode": "341202",
+  "center": [
+   115.54666,
+   32.92393
+  ],
+  "radiusMeters": 3000
+ }
+]

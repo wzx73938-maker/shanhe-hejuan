@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "33020650",
+  "name": "白峰街道",
+  "parentDistrictAdcode": "330206",
+  "center": [
+   121.99476,
+   29.8777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020651",
+  "name": "柴桥街道",
+  "parentDistrictAdcode": "330206",
+  "center": [
+   121.91913,
+   29.87214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020652",
+  "name": "郭巨街道",
+  "parentDistrictAdcode": "330206",
+  "center": [
+   122.0373,
+   29.84802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020653",
+  "name": "霞浦街道",
+  "parentDistrictAdcode": "330206",
+  "center": [
+   121.88987,
+   29.88708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020654",
+  "name": "大碶街道",
+  "parentDistrictAdcode": "330206",
+  "center": [
+   121.80451,
+   29.89216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020655",
+  "name": "新碶街道",
+  "parentDistrictAdcode": "330206",
+  "center": [
+   121.83386,
+   29.9115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020656",
+  "name": "梅山",
+  "parentDistrictAdcode": "330206",
+  "center": [
+   121.99655,
+   29.79496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020657",
+  "name": "大榭街道",
+  "parentDistrictAdcode": "330206",
+  "center": [
+   121.96652,
+   29.90801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020658",
+  "name": "戚家山街道",
+  "parentDistrictAdcode": "330206",
+  "center": [
+   121.749,
+   29.94902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020659",
+  "name": "小港街道",
+  "parentDistrictAdcode": "330206",
+  "center": [
+   121.72389,
+   29.94151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020660",
+  "name": "春晓街道",
+  "parentDistrictAdcode": "330206",
+  "center": [
+   121.91378,
+   29.77545
+  ],
+  "radiusMeters": 3000
+ }
+]

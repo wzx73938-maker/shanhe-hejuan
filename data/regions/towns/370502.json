@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "37050250",
+  "name": "牛庄镇",
+  "parentDistrictAdcode": "370502",
+  "center": [
+   118.46694,
+   37.33936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050251",
+  "name": "龙居镇",
+  "parentDistrictAdcode": "370502",
+  "center": [
+   118.31764,
+   37.39274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050252",
+  "name": "六户镇",
+  "parentDistrictAdcode": "370502",
+  "center": [
+   118.58422,
+   37.37317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050253",
+  "name": "史口镇",
+  "parentDistrictAdcode": "370502",
+  "center": [
+   118.41174,
+   37.40491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050254",
+  "name": "胜园街道",
+  "parentDistrictAdcode": "370502",
+  "center": [
+   118.47707,
+   37.40776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050255",
+  "name": "文汇街道",
+  "parentDistrictAdcode": "370502",
+  "center": [
+   118.55088,
+   37.47477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050256",
+  "name": "黄河路街道",
+  "parentDistrictAdcode": "370502",
+  "center": [
+   118.5206,
+   37.42823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050257",
+  "name": "东城街道",
+  "parentDistrictAdcode": "370502",
+  "center": [
+   118.65982,
+   37.45005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050258",
+  "name": "辛店街道",
+  "parentDistrictAdcode": "370502",
+  "center": [
+   118.49084,
+   37.46851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050259",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "370502",
+  "center": [
+   118.63717,
+   37.46013
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,442 @@
+[
+ {
+  "adcode": "50023550",
+  "name": "龙角镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.86121,
+   30.81179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023551",
+  "name": "泥溪乡镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.88474,
+   30.74093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023552",
+  "name": "蔈草镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.95738,
+   30.78701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023553",
+  "name": "清水乡",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.97256,
+   30.70249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023554",
+  "name": "沙市镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.88783,
+   31.3346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023555",
+  "name": "宝坪镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.85436,
+   30.88117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023556",
+  "name": "巴阳镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.5922,
+   30.92744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023557",
+  "name": "大阳乡",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   109.00994,
+   31.15634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023558",
+  "name": "洞鹿乡",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   109.03776,
+   31.08352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023559",
+  "name": "凤鸣镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.75747,
+   30.86569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023560",
+  "name": "高阳镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.68502,
+   31.09696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023561",
+  "name": "故陵镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   109.08277,
+   30.93942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023562",
+  "name": "红狮镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   109.02771,
+   30.98623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023563",
+  "name": "黄石街道",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.72253,
+   30.9975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023564",
+  "name": "龙洞镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   109.1631,
+   30.96461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023565",
+  "name": "南溪镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.8434,
+   31.11972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023566",
+  "name": "盘龙街道",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.71406,
+   30.90412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023567",
+  "name": "普安乡",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.92836,
+   30.86672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023568",
+  "name": "青龙街道",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.70138,
+   30.93058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023569",
+  "name": "栖霞镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.85257,
+   31.00267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023570",
+  "name": "渠马镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.61735,
+   31.13338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023571",
+  "name": "人和街道",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.6646,
+   30.97884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023572",
+  "name": "盛堡",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.81618,
+   31.20152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023573",
+  "name": "石门乡",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   109.04077,
+   31.12985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023574",
+  "name": "双龙镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.62367,
+   31.16954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023575",
+  "name": "双土镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.93339,
+   31.15919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023576",
+  "name": "水口镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.76848,
+   31.00367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023577",
+  "name": "新津乡",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.9444,
+   30.93128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023578",
+  "name": "养鹿镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.55594,
+   31.08657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023579",
+  "name": "云安镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.85338,
+   31.06017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023580",
+  "name": "云阳镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.90672,
+   30.95552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023581",
+  "name": "平安镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.50777,
+   31.03436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023582",
+  "name": "路阳镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.69462,
+   31.23356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023583",
+  "name": "江口镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.79953,
+   31.21979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023584",
+  "name": "后叶镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.68072,
+   31.28735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023585",
+  "name": "上坝乡",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.90887,
+   31.36943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023586",
+  "name": "桑坪镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   109.04997,
+   31.21433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023587",
+  "name": "农坝镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.73709,
+   31.37319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023588",
+  "name": "双江街道",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.70382,
+   30.93626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023589",
+  "name": "外郎乡",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.76746,
+   30.78515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023590",
+  "name": "堰坪镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   109.0471,
+   30.82168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023591",
+  "name": "耀灵镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.90115,
+   30.65209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023592",
+  "name": "鱼泉镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   108.85123,
+   31.28397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023593",
+  "name": "羊市镇",
+  "parentDistrictAdcode": "500235",
+  "center": [
+   109.0478,
+   30.81928
+  ],
+  "radiusMeters": 3000
+ }
+]

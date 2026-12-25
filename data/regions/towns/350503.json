@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "35050350",
+  "name": "东海街道",
+  "parentDistrictAdcode": "350503",
+  "center": [
+   118.67574,
+   24.86011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050351",
+  "name": "丰泽街道",
+  "parentDistrictAdcode": "350503",
+  "center": [
+   118.60555,
+   24.8955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050352",
+  "name": "泉秀街道",
+  "parentDistrictAdcode": "350503",
+  "center": [
+   118.60117,
+   24.88125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050353",
+  "name": "北峰街道",
+  "parentDistrictAdcode": "350503",
+  "center": [
+   118.57534,
+   24.92955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050354",
+  "name": "清源街道",
+  "parentDistrictAdcode": "350503",
+  "center": [
+   118.59236,
+   24.9293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050355",
+  "name": "华大街道",
+  "parentDistrictAdcode": "350503",
+  "center": [
+   118.63164,
+   24.93788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050356",
+  "name": "城东街道",
+  "parentDistrictAdcode": "350503",
+  "center": [
+   118.64702,
+   24.92218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050357",
+  "name": "东湖街道",
+  "parentDistrictAdcode": "350503",
+  "center": [
+   118.60595,
+   24.91269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050358",
+  "name": "临海街道",
+  "parentDistrictAdcode": "350503",
+  "center": [
+   118.6243,
+   24.88004
+  ],
+  "radiusMeters": 3000
+ }
+]

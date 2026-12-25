@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "62292250",
+  "name": "莲麓镇",
+  "parentDistrictAdcode": "622922",
+  "center": [
+   103.74959,
+   35.01438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292251",
+  "name": "康丰乡",
+  "parentDistrictAdcode": "622922",
+  "center": [
+   103.7083,
+   35.3779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292252",
+  "name": "上湾乡",
+  "parentDistrictAdcode": "622922",
+  "center": [
+   103.62007,
+   35.28255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292253",
+  "name": "八丹乡",
+  "parentDistrictAdcode": "622922",
+  "center": [
+   103.60988,
+   35.30944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292254",
+  "name": "白王乡",
+  "parentDistrictAdcode": "622922",
+  "center": [
+   103.58369,
+   35.41508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292255",
+  "name": "八松乡",
+  "parentDistrictAdcode": "622922",
+  "center": [
+   103.48718,
+   35.31007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292256",
+  "name": "草滩乡",
+  "parentDistrictAdcode": "622922",
+  "center": [
+   103.65956,
+   35.21607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292257",
+  "name": "虎关乡",
+  "parentDistrictAdcode": "622922",
+  "center": [
+   103.75127,
+   35.41905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292258",
+  "name": "景古镇",
+  "parentDistrictAdcode": "622922",
+  "center": [
+   103.69243,
+   35.13255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292259",
+  "name": "流川乡",
+  "parentDistrictAdcode": "622922",
+  "center": [
+   103.66803,
+   35.43746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292260",
+  "name": "鸣鹿乡",
+  "parentDistrictAdcode": "622922",
+  "center": [
+   103.55544,
+   35.29338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292261",
+  "name": "苏集镇",
+  "parentDistrictAdcode": "622922",
+  "center": [
+   103.57854,
+   35.34527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292262",
+  "name": "五户乡",
+  "parentDistrictAdcode": "622922",
+  "center": [
+   103.69906,
+   35.17543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292263",
+  "name": "胭脂镇",
+  "parentDistrictAdcode": "622922",
+  "center": [
+   103.70934,
+   35.2919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292264",
+  "name": "附城镇",
+  "parentDistrictAdcode": "622922",
+  "center": [
+   103.70296,
+   35.36915
+  ],
+  "radiusMeters": 3000
+ }
+]

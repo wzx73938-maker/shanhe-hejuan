@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "50015350",
+  "name": "双河街道",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.57235,
+   29.3165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015351",
+  "name": "仁义镇",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.48399,
+   29.50442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015352",
+  "name": "吴家镇",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.39516,
+   29.62887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015353",
+  "name": "安富街道",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.4706,
+   29.35644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015354",
+  "name": "观胜镇",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.4403,
+   29.57616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015355",
+  "name": "荣隆镇",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.45187,
+   29.4334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015356",
+  "name": "清流镇",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.3383,
+   29.59187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015357",
+  "name": "远觉镇",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.32203,
+   29.55743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015358",
+  "name": "铜鼓镇",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.46832,
+   29.60251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015359",
+  "name": "万灵镇",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.64967,
+   29.48794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015360",
+  "name": "昌元街道",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.59235,
+   29.40402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015361",
+  "name": "昌州街道",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.60757,
+   29.41031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015362",
+  "name": "峰高街道",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.6775,
+   29.42373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015363",
+  "name": "广顺街道",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.52743,
+   29.37272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015364",
+  "name": "古昌镇",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.59321,
+   29.48418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015365",
+  "name": "河包镇",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.5478,
+   29.5629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015366",
+  "name": "龙集镇",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.4107,
+   29.45796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015367",
+  "name": "盘龙镇",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.37158,
+   29.50181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015368",
+  "name": "清江镇",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.47698,
+   29.28101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015369",
+  "name": "清升镇",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.51346,
+   29.31562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015370",
+  "name": "直升镇",
+  "parentDistrictAdcode": "500153",
+  "center": [
+   105.65544,
+   29.37096
+  ],
+  "radiusMeters": 3000
+ }
+]

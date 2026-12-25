@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "62052150",
+  "name": "金集镇",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   105.89822,
+   34.65229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052151",
+  "name": "郭川镇",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   105.80783,
+   34.68375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052152",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   106.26153,
+   34.71262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052153",
+  "name": "草川铺镇",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   106.06633,
+   34.64958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052154",
+  "name": "白驼镇",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   106.00769,
+   34.85103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052155",
+  "name": "丰望乡",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   105.99305,
+   34.63708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052156",
+  "name": "红堡镇",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   106.06713,
+   34.75375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052157",
+  "name": "黄门镇",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   106.17709,
+   34.84435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052158",
+  "name": "贾川乡",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   105.93519,
+   34.69522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052159",
+  "name": "陇东镇",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   106.18836,
+   34.62089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052160",
+  "name": "秦亭镇",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   106.35989,
+   34.73653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052161",
+  "name": "山门镇",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   106.36239,
+   34.68811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052162",
+  "name": "松树镇",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   106.05506,
+   34.93078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052163",
+  "name": "土门镇",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   105.87905,
+   34.77193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052164",
+  "name": "王河镇",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   105.9527,
+   34.90034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052165",
+  "name": "新城乡",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   106.22343,
+   34.85643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052166",
+  "name": "远门镇",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   105.89987,
+   34.79946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052167",
+  "name": "永清镇",
+  "parentDistrictAdcode": "620521",
+  "center": [
+   106.13574,
+   34.75124
+  ],
+  "radiusMeters": 3000
+ }
+]

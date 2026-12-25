@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "33082250",
+  "name": "芳村镇",
+  "parentDistrictAdcode": "330822",
+  "center": [
+   118.61522,
+   29.04993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082251",
+  "name": "球川镇",
+  "parentDistrictAdcode": "330822",
+  "center": [
+   118.3596,
+   28.8312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082252",
+  "name": "白石镇",
+  "parentDistrictAdcode": "330822",
+  "center": [
+   118.4073,
+   28.81923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082253",
+  "name": "同弓乡",
+  "parentDistrictAdcode": "330822",
+  "center": [
+   118.42867,
+   28.89486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082254",
+  "name": "招贤镇",
+  "parentDistrictAdcode": "330822",
+  "center": [
+   118.68368,
+   28.93364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082255",
+  "name": "新昌乡",
+  "parentDistrictAdcode": "330822",
+  "center": [
+   118.59504,
+   29.06844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082256",
+  "name": "何家乡",
+  "parentDistrictAdcode": "330822",
+  "center": [
+   118.4361,
+   28.94699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082257",
+  "name": "大桥头乡",
+  "parentDistrictAdcode": "330822",
+  "center": [
+   118.63048,
+   28.96844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082258",
+  "name": "东案乡",
+  "parentDistrictAdcode": "330822",
+  "center": [
+   118.66457,
+   28.9807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082259",
+  "name": "青石镇",
+  "parentDistrictAdcode": "330822",
+  "center": [
+   118.59489,
+   28.90055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082260",
+  "name": "辉埠镇",
+  "parentDistrictAdcode": "330822",
+  "center": [
+   118.46802,
+   28.96744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082261",
+  "name": "天马街道",
+  "parentDistrictAdcode": "330822",
+  "center": [
+   118.51033,
+   28.90069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082262",
+  "name": "紫港街道",
+  "parentDistrictAdcode": "330822",
+  "center": [
+   118.52777,
+   28.91098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082263",
+  "name": "金川街道",
+  "parentDistrictAdcode": "330822",
+  "center": [
+   118.49513,
+   28.91008
+  ],
+  "radiusMeters": 3000
+ }
+]

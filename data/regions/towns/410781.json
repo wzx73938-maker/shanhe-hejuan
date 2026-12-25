@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "41078150",
+  "name": "上乐村镇",
+  "parentDistrictAdcode": "410781",
+  "center": [
+   114.21218,
+   35.46795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078151",
+  "name": "唐庄镇",
+  "parentDistrictAdcode": "410781",
+  "center": [
+   113.99083,
+   35.41792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078152",
+  "name": "后河镇",
+  "parentDistrictAdcode": "410781",
+  "center": [
+   114.15045,
+   35.40754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078153",
+  "name": "太公镇",
+  "parentDistrictAdcode": "410781",
+  "center": [
+   114.01325,
+   35.50404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078154",
+  "name": "庞寨乡",
+  "parentDistrictAdcode": "410781",
+  "center": [
+   114.27742,
+   35.4256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078155",
+  "name": "柳庄乡",
+  "parentDistrictAdcode": "410781",
+  "center": [
+   114.09321,
+   35.36102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078156",
+  "name": "顿坊店乡",
+  "parentDistrictAdcode": "410781",
+  "center": [
+   114.0929,
+   35.48211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078157",
+  "name": "孙杏村镇",
+  "parentDistrictAdcode": "410781",
+  "center": [
+   114.00093,
+   35.35164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078158",
+  "name": "李源屯镇",
+  "parentDistrictAdcode": "410781",
+  "center": [
+   114.21438,
+   35.41653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078159",
+  "name": "安都乡",
+  "parentDistrictAdcode": "410781",
+  "center": [
+   114.06225,
+   35.50663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078160",
+  "name": "狮豹头乡",
+  "parentDistrictAdcode": "410781",
+  "center": [
+   114.00837,
+   35.63061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078161",
+  "name": "汲水镇",
+  "parentDistrictAdcode": "410781",
+  "center": [
+   114.06823,
+   35.4146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41078162",
+  "name": "城郊乡",
+  "parentDistrictAdcode": "410781",
+  "center": [
+   114.08686,
+   35.39919
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "61042350",
+  "name": "永乐镇",
+  "parentDistrictAdcode": "610423",
+  "center": [
+   108.93725,
+   34.52548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042351",
+  "name": "云阳镇",
+  "parentDistrictAdcode": "610423",
+  "center": [
+   108.81251,
+   34.6354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042352",
+  "name": "高庄镇",
+  "parentDistrictAdcode": "610423",
+  "center": [
+   108.80536,
+   34.4815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042353",
+  "name": "王桥镇",
+  "parentDistrictAdcode": "610423",
+  "center": [
+   108.64501,
+   34.61257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042354",
+  "name": "桥底镇",
+  "parentDistrictAdcode": "610423",
+  "center": [
+   108.71758,
+   34.60118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042355",
+  "name": "口镇",
+  "parentDistrictAdcode": "610423",
+  "center": [
+   108.70232,
+   34.70547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042356",
+  "name": "崇文镇",
+  "parentDistrictAdcode": "610423",
+  "center": [
+   108.93985,
+   34.49954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042357",
+  "name": "三渠镇",
+  "parentDistrictAdcode": "610423",
+  "center": [
+   108.89732,
+   34.57398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042358",
+  "name": "太平镇",
+  "parentDistrictAdcode": "610423",
+  "center": [
+   108.73872,
+   34.50275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042359",
+  "name": "泾河新城",
+  "parentDistrictAdcode": "610423",
+  "center": [
+   108.93527,
+   34.49867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042360",
+  "name": "泾干街道",
+  "parentDistrictAdcode": "610423",
+  "center": [
+   108.82971,
+   34.54201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042361",
+  "name": "安吴镇",
+  "parentDistrictAdcode": "610423",
+  "center": [
+   108.87364,
+   34.6697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042362",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "610423",
+  "center": [
+   108.69904,
+   34.64797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042363",
+  "name": "中张镇",
+  "parentDistrictAdcode": "610423",
+  "center": [
+   108.77688,
+   34.54467
+  ],
+  "radiusMeters": 3000
+ }
+]

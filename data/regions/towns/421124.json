@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "42112450",
+  "name": "草盘地镇",
+  "parentDistrictAdcode": "421124",
+  "center": [
+   115.90616,
+   31.00209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112451",
+  "name": "方家咀乡",
+  "parentDistrictAdcode": "421124",
+  "center": [
+   115.61267,
+   30.6432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112452",
+  "name": "红山镇",
+  "parentDistrictAdcode": "421124",
+  "center": [
+   115.65522,
+   30.76749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112453",
+  "name": "孔家坊乡",
+  "parentDistrictAdcode": "421124",
+  "center": [
+   115.634,
+   30.83697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112454",
+  "name": "雷家店镇",
+  "parentDistrictAdcode": "421124",
+  "center": [
+   115.75711,
+   30.8847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112455",
+  "name": "南河镇",
+  "parentDistrictAdcode": "421124",
+  "center": [
+   115.63512,
+   30.59068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112456",
+  "name": "陶家河乡",
+  "parentDistrictAdcode": "421124",
+  "center": [
+   115.94329,
+   30.91014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112457",
+  "name": "杨柳湾镇",
+  "parentDistrictAdcode": "421124",
+  "center": [
+   115.77667,
+   30.81927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112458",
+  "name": "金家铺镇",
+  "parentDistrictAdcode": "421124",
+  "center": [
+   115.64205,
+   30.88852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112459",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "421124",
+  "center": [
+   115.67954,
+   30.7338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112460",
+  "name": "石头咀镇",
+  "parentDistrictAdcode": "421124",
+  "center": [
+   115.75808,
+   30.99032
+  ],
+  "radiusMeters": 3000
+ }
+]

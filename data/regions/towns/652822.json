@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "65282250",
+  "name": "阿克萨来乡 ئاقساراي يېزىسى",
+  "parentDistrictAdcode": "652822",
+  "center": [
+   84.21458,
+   41.86313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282251",
+  "name": "群巴克镇 چۇمپاق",
+  "parentDistrictAdcode": "652822",
+  "center": [
+   84.14189,
+   41.8593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282252",
+  "name": "轮南镇 جەنۇبىي بۈگۈر",
+  "parentDistrictAdcode": "652822",
+  "center": [
+   84.25567,
+   41.48228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282253",
+  "name": "哈尔巴克乡 قارىباغ",
+  "parentDistrictAdcode": "652822",
+  "center": [
+   84.22659,
+   41.75481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282254",
+  "name": "阳霞镇 يېڭىسار",
+  "parentDistrictAdcode": "652822",
+  "center": [
+   84.57879,
+   41.95146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282255",
+  "name": "野云沟乡 ئەشمە",
+  "parentDistrictAdcode": "652822",
+  "center": [
+   85.07937,
+   42.01311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282256",
+  "name": "铁热克巴扎乡 تېرەكبازار",
+  "parentDistrictAdcode": "652822",
+  "center": [
+   84.61043,
+   41.9559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282257",
+  "name": "草湖乡 سوخۇ",
+  "parentDistrictAdcode": "652822",
+  "center": [
+   84.32373,
+   41.67041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282258",
+  "name": "塔尔拉克乡 تارلاق",
+  "parentDistrictAdcode": "652822",
+  "center": [
+   84.18229,
+   41.92145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282259",
+  "name": "策达雅乡 چېدىر",
+  "parentDistrictAdcode": "652822",
+  "center": [
+   84.89806,
+   41.9872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282260",
+  "name": "轮台镇 بۈگۈر بازىرى",
+  "parentDistrictAdcode": "652822",
+  "center": [
+   84.25319,
+   41.76991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282261",
+  "name": "草湖",
+  "parentDistrictAdcode": "652822",
+  "center": [
+   84.7919,
+   41.39296
+  ],
+  "radiusMeters": 3000
+ }
+]

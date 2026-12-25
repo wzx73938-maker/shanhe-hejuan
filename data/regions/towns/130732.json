@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "13073250",
+  "name": "龙关镇",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   115.57831,
+   40.78606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073251",
+  "name": "雕鹗镇",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   115.82631,
+   40.72409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073252",
+  "name": "后城镇",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   116.07088,
+   40.69294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073253",
+  "name": "白草镇",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   116.08504,
+   41.12129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073254",
+  "name": "田家窑镇",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   115.5534,
+   40.69464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073255",
+  "name": "大海陀乡",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   115.73146,
+   40.67236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073256",
+  "name": "炮梁乡",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   115.65854,
+   40.86253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073257",
+  "name": "样田乡",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   115.94211,
+   40.82134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073258",
+  "name": "镇宁堡乡",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   115.66729,
+   40.97554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073259",
+  "name": "马营乡",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   115.65069,
+   41.15374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073260",
+  "name": "独石口镇",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   115.72059,
+   41.3126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073261",
+  "name": "云州乡",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   115.80068,
+   41.04717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073262",
+  "name": "三道川乡",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   116.06318,
+   41.20899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073263",
+  "name": "龙门所镇",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   115.9829,
+   40.93173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073264",
+  "name": "东万口乡",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   116.07588,
+   40.99328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073265",
+  "name": "茨营子乡",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   116.19348,
+   40.91602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073266",
+  "name": "东卯镇",
+  "parentDistrictAdcode": "130732",
+  "center": [
+   116.2651,
+   40.83982
+  ],
+  "radiusMeters": 3000
+ }
+]

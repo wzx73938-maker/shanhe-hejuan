@@ -1,0 +1,272 @@
+[
+ {
+  "adcode": "36110350",
+  "name": "大石街道",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.20244,
+   28.40578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110351",
+  "name": "河北",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.10921,
+   28.39017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110352",
+  "name": "霞峰镇",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.15109,
+   28.39312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110353",
+  "name": "下溪街道",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.19564,
+   28.45692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110354",
+  "name": "横山镇",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.20075,
+   28.31334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110355",
+  "name": "五都镇",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.25902,
+   28.37759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110356",
+  "name": "沙田镇",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.28699,
+   28.33946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110357",
+  "name": "洋口镇",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.10971,
+   28.38605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110358",
+  "name": "湖丰镇",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.15107,
+   28.59694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110359",
+  "name": "枧底镇",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.11739,
+   28.32273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110360",
+  "name": "吴村镇",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.27816,
+   28.50104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110361",
+  "name": "大南镇",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.22897,
+   28.5616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110362",
+  "name": "排山镇",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.28815,
+   28.46147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110363",
+  "name": "嵩峰乡",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.40063,
+   28.36356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110364",
+  "name": "毛村镇",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.36975,
+   28.37939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110365",
+  "name": "泉波镇",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.34138,
+   28.37955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110366",
+  "name": "东阳乡",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.43139,
+   28.50812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110367",
+  "name": "塘墀",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.20986,
+   28.41889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110368",
+  "name": "丰溪街道",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.18157,
+   28.4298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110369",
+  "name": "芦林街道",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.15817,
+   28.43098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110370",
+  "name": "西坛",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.15184,
+   28.43782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110371",
+  "name": "永丰街道",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.19819,
+   28.42844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110372",
+  "name": "桐畈镇",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.31386,
+   28.30316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110373",
+  "name": "壶峤镇",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.15897,
+   28.54413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110374",
+  "name": "铜钹山镇",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.30606,
+   28.20419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110375",
+  "name": "少阳乡",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.18132,
+   28.35026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110376",
+  "name": "城北",
+  "parentDistrictAdcode": "361103",
+  "center": [
+   118.19035,
+   28.44226
+  ],
+  "radiusMeters": 3000
+ }
+]

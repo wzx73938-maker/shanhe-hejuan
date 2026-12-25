@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "36011150",
+  "name": "蛟桥街道",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.84473,
+   28.7369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011151",
+  "name": "塘山镇",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.9502,
+   28.70974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011152",
+  "name": "京东镇",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.96788,
+   28.68361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011153",
+  "name": "罗家镇",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.98813,
+   28.62545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011154",
+  "name": "湖坊镇",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.934,
+   28.66361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011155",
+  "name": "上海路街道",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.93766,
+   28.65724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011156",
+  "name": "南钢街道",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.98816,
+   28.65428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011157",
+  "name": "青山路街道",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.93647,
+   28.71893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011158",
+  "name": "扬子洲农场",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.91801,
+   28.75663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011159",
+  "name": "昌东管理处",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.96969,
+   28.63813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011160",
+  "name": "白水湖管理处",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.87795,
+   28.74377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011161",
+  "name": "冠山管理处",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.85942,
+   28.76635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011162",
+  "name": "高新区",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.99358,
+   28.68975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011163",
+  "name": "南昌经开区",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.84069,
+   28.73481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011164",
+  "name": "艾溪湖管理处",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.9913,
+   28.66771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011165",
+  "name": "站东街道",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.92302,
+   28.65877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011166",
+  "name": "罗家集",
+  "parentDistrictAdcode": "360111",
+  "center": [
+   115.99569,
+   28.62912
+  ],
+  "radiusMeters": 3000
+ }
+]

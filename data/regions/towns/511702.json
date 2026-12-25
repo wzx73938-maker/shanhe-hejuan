@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "51170250",
+  "name": "江陵镇",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.23948,
+   31.41147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170251",
+  "name": "罗江镇",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.53806,
+   31.30399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170252",
+  "name": "蒲家镇",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.51871,
+   31.37519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170253",
+  "name": "双龙镇",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.44944,
+   31.28517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170254",
+  "name": "碑庙镇",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.39891,
+   31.47463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170255",
+  "name": "梓桐镇",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.35744,
+   31.51478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170256",
+  "name": "安云乡",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.48243,
+   31.47026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170257",
+  "name": "金石镇",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.37941,
+   31.40153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170258",
+  "name": "北山镇",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.30566,
+   31.47395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170259",
+  "name": "磐石镇",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.59904,
+   31.22872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170260",
+  "name": "青宁镇",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.4426,
+   31.49681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170261",
+  "name": "凤西街道",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.45535,
+   31.21779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170262",
+  "name": "复兴镇",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.42995,
+   31.22648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170263",
+  "name": "凤北街道",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.52657,
+   31.25927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170264",
+  "name": "魏兴镇",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.52194,
+   31.34564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170265",
+  "name": "东岳镇",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.48862,
+   31.3175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170266",
+  "name": "新村乡",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.42615,
+   31.36342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170267",
+  "name": "檬双乡",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.37094,
+   31.30688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170268",
+  "name": "龙滩乡",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.374,
+   31.35086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170269",
+  "name": "朝阳街道",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.46812,
+   31.21515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170270",
+  "name": "西城街道",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.49666,
+   31.21364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51170271",
+  "name": "东城街道",
+  "parentDistrictAdcode": "511702",
+  "center": [
+   107.51001,
+   31.21668
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "65322550",
+  "name": "博斯坦乡 بوستان",
+  "parentDistrictAdcode": "653225",
+  "center": [
+   81.25269,
+   36.29981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322551",
+  "name": "恰哈乡 چاقا",
+  "parentDistrictAdcode": "653225",
+  "center": [
+   80.73418,
+   36.50085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322552",
+  "name": "奴尔乡 نۇرى",
+  "parentDistrictAdcode": "653225",
+  "center": [
+   81.01045,
+   36.2902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322553",
+  "name": "乌鲁克萨依乡 ئۇلۇغساي",
+  "parentDistrictAdcode": "653225",
+  "center": [
+   80.82208,
+   36.2915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322554",
+  "name": "固拉合玛镇 گۇلاخما",
+  "parentDistrictAdcode": "653225",
+  "center": [
+   81.00595,
+   37.00577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322555",
+  "name": "达玛沟乡 دامىكۇ",
+  "parentDistrictAdcode": "653225",
+  "center": [
+   81.07493,
+   36.98664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322556",
+  "name": "策勒镇 چىرا بازىرى",
+  "parentDistrictAdcode": "653225",
+  "center": [
+   80.79929,
+   37.00126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322557",
+  "name": "策勒乡 چىرا يېزىسى",
+  "parentDistrictAdcode": "653225",
+  "center": [
+   80.80478,
+   37.01441
+  ],
+  "radiusMeters": 3000
+ }
+]

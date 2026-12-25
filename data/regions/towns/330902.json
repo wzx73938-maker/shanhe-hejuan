@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "33090250",
+  "name": "干𬒗镇",
+  "parentDistrictAdcode": "330902",
+  "center": [
+   122.1414,
+   30.11061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090251",
+  "name": "白泉镇",
+  "parentDistrictAdcode": "330902",
+  "center": [
+   122.15541,
+   30.06944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090252",
+  "name": "小沙街道",
+  "parentDistrictAdcode": "330902",
+  "center": [
+   122.06207,
+   30.11184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090253",
+  "name": "马岙街道",
+  "parentDistrictAdcode": "330902",
+  "center": [
+   122.09838,
+   30.11666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090254",
+  "name": "临城街道",
+  "parentDistrictAdcode": "330902",
+  "center": [
+   122.1955,
+   29.98193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090255",
+  "name": "金塘镇",
+  "parentDistrictAdcode": "330902",
+  "center": [
+   121.87061,
+   30.00685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090256",
+  "name": "城东街道",
+  "parentDistrictAdcode": "330902",
+  "center": [
+   122.13059,
+   30.02001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090257",
+  "name": "昌国街道",
+  "parentDistrictAdcode": "330902",
+  "center": [
+   122.11446,
+   30.02156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090258",
+  "name": "环南街道",
+  "parentDistrictAdcode": "330902",
+  "center": [
+   122.09651,
+   30.01426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090259",
+  "name": "盐仓街道",
+  "parentDistrictAdcode": "330902",
+  "center": [
+   122.0644,
+   30.01152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090260",
+  "name": "岑港街道",
+  "parentDistrictAdcode": "330902",
+  "center": [
+   121.99437,
+   30.07587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33090261",
+  "name": "双桥街道",
+  "parentDistrictAdcode": "330902",
+  "center": [
+   122.04292,
+   30.04692
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "37132450",
+  "name": "卞庄街道",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   118.04717,
+   34.85417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132451",
+  "name": "新兴镇",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   117.82333,
+   34.802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132452",
+  "name": "芦柞镇",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   118.08073,
+   34.76038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132453",
+  "name": "向城镇",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   117.94335,
+   34.84868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132454",
+  "name": "尚岩镇",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   117.89327,
+   34.87904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132455",
+  "name": "长城镇",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   118.07369,
+   34.69198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132456",
+  "name": "南桥镇",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   117.99797,
+   34.71298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132457",
+  "name": "磨山镇",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   118.14969,
+   34.79658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132458",
+  "name": "兰陵镇",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   117.85936,
+   34.73729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132459",
+  "name": "神山镇",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   118.17134,
+   34.89385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132460",
+  "name": "苍山街道",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   118.05463,
+   34.91678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132461",
+  "name": "矿坑镇",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   118.07914,
+   35.03714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132462",
+  "name": "庄坞镇",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   118.26215,
+   34.76285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132463",
+  "name": "大仲村镇",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   118.06651,
+   34.98666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132464",
+  "name": "鲁城镇",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   117.76415,
+   34.87753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132465",
+  "name": "下村乡",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   117.80212,
+   34.95506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132466",
+  "name": "车辋镇",
+  "parentDistrictAdcode": "371324",
+  "center": [
+   117.90913,
+   34.94727
+  ],
+  "radiusMeters": 3000
+ }
+]

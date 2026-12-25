@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "41040450",
+  "name": "龙兴街道",
+  "parentDistrictAdcode": "410404",
+  "center": [
+   112.90085,
+   33.86989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040451",
+  "name": "高庄街道",
+  "parentDistrictAdcode": "410404",
+  "center": [
+   112.86304,
+   33.88413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040452",
+  "name": "龙河街道",
+  "parentDistrictAdcode": "410404",
+  "center": [
+   112.88995,
+   33.88238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040453",
+  "name": "人民路街道",
+  "parentDistrictAdcode": "410404",
+  "center": [
+   112.90445,
+   33.90343
+  ],
+  "radiusMeters": 3000
+ }
+]

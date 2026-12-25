@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61062150",
+  "name": "交口镇",
+  "parentDistrictAdcode": "610621",
+  "center": [
+   110.1943,
+   36.70504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062151",
+  "name": "安沟镇",
+  "parentDistrictAdcode": "610621",
+  "center": [
+   110.08832,
+   36.4987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062152",
+  "name": "张家滩镇",
+  "parentDistrictAdcode": "610621",
+  "center": [
+   110.19081,
+   36.51261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062153",
+  "name": "罗子山镇",
+  "parentDistrictAdcode": "610621",
+  "center": [
+   110.40597,
+   36.51291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062154",
+  "name": "郑庄镇",
+  "parentDistrictAdcode": "610621",
+  "center": [
+   109.82593,
+   36.54981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062155",
+  "name": "雷赤镇",
+  "parentDistrictAdcode": "610621",
+  "center": [
+   110.26639,
+   36.33458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062156",
+  "name": "黑家堡镇",
+  "parentDistrictAdcode": "610621",
+  "center": [
+   109.89381,
+   36.65442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062157",
+  "name": "七里桥街道",
+  "parentDistrictAdcode": "610621",
+  "center": [
+   110.00023,
+   36.58203
+  ],
+  "radiusMeters": 3000
+ }
+]

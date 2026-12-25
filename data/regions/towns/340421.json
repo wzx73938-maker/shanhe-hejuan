@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "34042150",
+  "name": "古店乡",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.53848,
+   32.88131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042151",
+  "name": "李冲乡",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.73748,
+   32.67563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042152",
+  "name": "刘集乡",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.66957,
+   32.70974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042153",
+  "name": "城北乡",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.72332,
+   32.75652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042154",
+  "name": "桂集镇",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.60934,
+   32.77306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042155",
+  "name": "顾桥镇",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.54546,
+   32.83097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042156",
+  "name": "丁集镇",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.64714,
+   32.83297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042157",
+  "name": "关店乡",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.63237,
+   32.88189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042158",
+  "name": "大兴镇",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.60181,
+   32.93993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042159",
+  "name": "尚塘镇",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.42807,
+   32.94685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042160",
+  "name": "朱马店镇",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.4559,
+   32.91475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042161",
+  "name": "杨村镇",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.41636,
+   32.87443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042162",
+  "name": "钱庙乡",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.48666,
+   32.82012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042163",
+  "name": "岳张集镇",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.52254,
+   32.7513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042164",
+  "name": "新集镇",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.53766,
+   32.69227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042165",
+  "name": "夏集镇",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.55287,
+   32.65393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042166",
+  "name": "毛集镇",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.62358,
+   32.64926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042167",
+  "name": "焦岗湖镇",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.64983,
+   32.62107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34042168",
+  "name": "大山",
+  "parentDistrictAdcode": "340421",
+  "center": [
+   116.75063,
+   32.70715
+  ],
+  "radiusMeters": 3000
+ }
+]

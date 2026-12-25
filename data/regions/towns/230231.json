@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "23023150",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   125.97126,
+   47.41761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023151",
+  "name": "兴华乡",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   126.06293,
+   47.69926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023152",
+  "name": "爱农乡",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   125.72856,
+   47.37967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023153",
+  "name": "永勤乡",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   125.80736,
+   47.54273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023154",
+  "name": "富强镇",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   125.80101,
+   47.47675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023155",
+  "name": "丰产乡",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   125.85288,
+   47.63099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023156",
+  "name": "时中乡",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   125.96719,
+   47.52839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023157",
+  "name": "长春镇",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   125.66861,
+   47.73253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023158",
+  "name": "三道镇",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   126.40532,
+   47.4215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023159",
+  "name": "大众乡",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   125.87465,
+   47.79582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023160",
+  "name": "国富镇",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   126.39927,
+   47.65063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023161",
+  "name": "上升乡",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   126.23462,
+   47.64653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023162",
+  "name": "兴国乡",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   126.1932,
+   47.54458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023163",
+  "name": "兴农镇",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   125.96566,
+   47.80137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023164",
+  "name": "新建乡",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   125.66885,
+   47.80366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023165",
+  "name": "新生乡",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   126.1618,
+   47.44113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023166",
+  "name": "拜泉镇",
+  "parentDistrictAdcode": "230231",
+  "center": [
+   126.08906,
+   47.6076
+  ],
+  "radiusMeters": 3000
+ }
+]

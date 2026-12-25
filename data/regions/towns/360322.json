@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "36032250",
+  "name": "福田镇",
+  "parentDistrictAdcode": "360322",
+  "center": [
+   113.82971,
+   27.69985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032251",
+  "name": "杨岐乡",
+  "parentDistrictAdcode": "360322",
+  "center": [
+   113.84473,
+   27.82587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032252",
+  "name": "东源乡",
+  "parentDistrictAdcode": "360322",
+  "center": [
+   113.9025,
+   27.76272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032253",
+  "name": "赤山镇",
+  "parentDistrictAdcode": "360322",
+  "center": [
+   113.90992,
+   27.70593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032254",
+  "name": "彭高镇",
+  "parentDistrictAdcode": "360322",
+  "center": [
+   113.86777,
+   27.68808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032255",
+  "name": "桐木镇",
+  "parentDistrictAdcode": "360322",
+  "center": [
+   113.93236,
+   27.95876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032256",
+  "name": "鸡冠山乡",
+  "parentDistrictAdcode": "360322",
+  "center": [
+   113.85759,
+   27.87741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032257",
+  "name": "长平乡",
+  "parentDistrictAdcode": "360322",
+  "center": [
+   113.77879,
+   27.73567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032258",
+  "name": "上栗镇",
+  "parentDistrictAdcode": "360322",
+  "center": [
+   113.80184,
+   27.8697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032259",
+  "name": "金山镇",
+  "parentDistrictAdcode": "360322",
+  "center": [
+   113.7897,
+   27.88826
+  ],
+  "radiusMeters": 3000
+ }
+]

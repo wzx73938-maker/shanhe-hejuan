@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "13053350",
+  "name": "七级镇",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.35531,
+   37.26538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053351",
+  "name": "侯贯镇",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.49571,
+   37.11069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053352",
+  "name": "梨园屯镇",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.45923,
+   36.97427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053353",
+  "name": "常庄镇",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.53551,
+   37.05832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053354",
+  "name": "枣园镇",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.48012,
+   36.92719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053355",
+  "name": "洺州镇",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.27351,
+   36.97954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053356",
+  "name": "常屯乡",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.4789,
+   37.06878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053357",
+  "name": "贺钊镇",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.35399,
+   37.08597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053358",
+  "name": "贺营镇",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.30996,
+   37.08437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053359",
+  "name": "赵村镇",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.40395,
+   37.21875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053360",
+  "name": "高公庄乡",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.35376,
+   37.21802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053361",
+  "name": "章台镇",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.33825,
+   37.15771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053362",
+  "name": "张家营乡",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.28894,
+   37.1659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053363",
+  "name": "方家营镇",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.34798,
+   36.97167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053364",
+  "name": "固献镇",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.39067,
+   36.96392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053365",
+  "name": "第什营镇",
+  "parentDistrictAdcode": "130533",
+  "center": [
+   115.27205,
+   36.9096
+  ],
+  "radiusMeters": 3000
+ }
+]

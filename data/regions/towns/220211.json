@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "22021150",
+  "name": "丰满街道",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.67535,
+   43.72815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22021151",
+  "name": "前二道乡",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.49364,
+   43.75778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22021152",
+  "name": "小白山乡",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.62791,
+   43.75009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22021153",
+  "name": "旺起镇",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.72586,
+   43.57705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22021154",
+  "name": "江南乡",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.59014,
+   43.81701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22021155",
+  "name": "村头大榆树",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.63985,
+   43.49025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22021156",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.55161,
+   43.79327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22021157",
+  "name": "高新街道",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.57795,
+   43.80501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22021158",
+  "name": "江南街道",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.57285,
+   43.82782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22021159",
+  "name": "石井街道",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.63764,
+   43.78989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22021160",
+  "name": "泰山街道",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.55559,
+   43.83011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22021161",
+  "name": "沿丰街道",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.5934,
+   43.79606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22021162",
+  "name": "建华街道",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.59671,
+   43.81893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22021163",
+  "name": "南部新城",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.55315,
+   43.7921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22021164",
+  "name": "吉林丰满经济开发区",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.5521,
+   43.79375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22021165",
+  "name": "紫金江尚二期",
+  "parentDistrictAdcode": "220211",
+  "center": [
+   126.57195,
+   43.81024
+  ],
+  "radiusMeters": 3000
+ }
+]

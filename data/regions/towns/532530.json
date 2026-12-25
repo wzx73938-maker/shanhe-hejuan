@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "53253050",
+  "name": "老勐镇",
+  "parentDistrictAdcode": "532530",
+  "center": [
+   102.80375,
+   22.92577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253051",
+  "name": "金水河镇",
+  "parentDistrictAdcode": "532530",
+  "center": [
+   103.16405,
+   22.60237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253052",
+  "name": "勐拉镇",
+  "parentDistrictAdcode": "532530",
+  "center": [
+   103.08282,
+   22.66155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253053",
+  "name": "马鞍底乡",
+  "parentDistrictAdcode": "532530",
+  "center": [
+   103.52032,
+   22.76654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253054",
+  "name": "勐桥乡",
+  "parentDistrictAdcode": "532530",
+  "center": [
+   103.43278,
+   22.90264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253055",
+  "name": "者米拉祜族乡",
+  "parentDistrictAdcode": "532530",
+  "center": [
+   102.69799,
+   22.77413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253056",
+  "name": "铜厂乡",
+  "parentDistrictAdcode": "532530",
+  "center": [
+   103.04913,
+   22.79771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253057",
+  "name": "阿得博乡",
+  "parentDistrictAdcode": "532530",
+  "center": [
+   103.22122,
+   22.90664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253058",
+  "name": "大寨乡",
+  "parentDistrictAdcode": "532530",
+  "center": [
+   103.32239,
+   22.91073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253059",
+  "name": "沙依坡乡",
+  "parentDistrictAdcode": "532530",
+  "center": [
+   103.21414,
+   22.96464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253060",
+  "name": "营盘乡",
+  "parentDistrictAdcode": "532530",
+  "center": [
+   102.94289,
+   22.88096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253061",
+  "name": "金河镇",
+  "parentDistrictAdcode": "532530",
+  "center": [
+   103.23027,
+   22.78259
+  ],
+  "radiusMeters": 3000
+ }
+]

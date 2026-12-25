@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "44510350",
+  "name": "凤凰镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.70296,
+   23.90352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510351",
+  "name": "归湖镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.58274,
+   23.76007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510352",
+  "name": "文祠镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.6771,
+   23.75603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510353",
+  "name": "庵埠镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.68235,
+   23.44963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510354",
+  "name": "彩塘镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.65411,
+   23.49017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510355",
+  "name": "金石镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.61972,
+   23.52593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510356",
+  "name": "沙溪镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.58661,
+   23.53237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510357",
+  "name": "东凤镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.6829,
+   23.53614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510358",
+  "name": "江东镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.65704,
+   23.58221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510359",
+  "name": "龙湖镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.64845,
+   23.55794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510360",
+  "name": "浮洋镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.59602,
+   23.58778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510361",
+  "name": "凤塘镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.5704,
+   23.6226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510362",
+  "name": "古巷镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.57427,
+   23.66184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510363",
+  "name": "枫溪镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.6049,
+   23.64807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510364",
+  "name": "赤凤镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.54103,
+   23.81611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510365",
+  "name": "登塘镇",
+  "parentDistrictAdcode": "445103",
+  "center": [
+   116.52805,
+   23.68409
+  ],
+  "radiusMeters": 3000
+ }
+]

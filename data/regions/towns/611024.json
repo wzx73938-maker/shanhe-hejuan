@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "61102450",
+  "name": "漫川关镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   110.06197,
+   33.23247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102451",
+  "name": "板岩镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   109.77989,
+   33.38926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102452",
+  "name": "南宽坪镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   109.90525,
+   33.28994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102453",
+  "name": "色河铺镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   109.7465,
+   33.49868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102454",
+  "name": "高坝店镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   110.07007,
+   33.48462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102455",
+  "name": "中村镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   110.21212,
+   33.45844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102456",
+  "name": "户家塬镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   109.62666,
+   33.4121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102457",
+  "name": "杨地镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   109.61226,
+   33.31545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102458",
+  "name": "延坪镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   110.11599,
+   33.29675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102459",
+  "name": "法官镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   110.08977,
+   33.26671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102460",
+  "name": "银花镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   110.2574,
+   33.45185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102461",
+  "name": "天竺山镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   109.93901,
+   33.40661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102462",
+  "name": "西照川镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   110.35431,
+   33.20281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102463",
+  "name": "两岭镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   110.12963,
+   33.54713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102464",
+  "name": "十里铺街道",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   109.94519,
+   33.5226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102465",
+  "name": "小河口镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   109.67244,
+   33.58114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102466",
+  "name": "王阎镇",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   110.36413,
+   33.33116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102467",
+  "name": "城关街道",
+  "parentDistrictAdcode": "611024",
+  "center": [
+   109.88153,
+   33.52969
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "22050250",
+  "name": "金厂镇",
+  "parentDistrictAdcode": "220502",
+  "center": [
+   125.95389,
+   41.67188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22050251",
+  "name": "东昌街道",
+  "parentDistrictAdcode": "220502",
+  "center": [
+   125.93938,
+   41.72507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22050252",
+  "name": "光明街道",
+  "parentDistrictAdcode": "220502",
+  "center": [
+   125.92435,
+   41.71852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22050253",
+  "name": "环通乡",
+  "parentDistrictAdcode": "220502",
+  "center": [
+   125.91603,
+   41.71057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22050254",
+  "name": "老站街道",
+  "parentDistrictAdcode": "220502",
+  "center": [
+   125.98386,
+   41.75663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22050255",
+  "name": "龙泉街道",
+  "parentDistrictAdcode": "220502",
+  "center": [
+   125.93615,
+   41.73312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22050256",
+  "name": "民主街道",
+  "parentDistrictAdcode": "220502",
+  "center": [
+   125.93759,
+   41.71596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22050257",
+  "name": "团结街道",
+  "parentDistrictAdcode": "220502",
+  "center": [
+   125.96778,
+   41.74069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22050258",
+  "name": "新站街道",
+  "parentDistrictAdcode": "220502",
+  "center": [
+   125.94969,
+   41.72635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22050259",
+  "name": "滨江街道",
+  "parentDistrictAdcode": "220502",
+  "center": [
+   125.93092,
+   41.70262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22050260",
+  "name": "江东乡",
+  "parentDistrictAdcode": "220502",
+  "center": [
+   125.983,
+   41.73837
+  ],
+  "radiusMeters": 3000
+ }
+]

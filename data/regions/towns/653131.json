@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "65313150",
+  "name": "科克亚尔柯尔克孜族乡 كۆكيار / كۅكجار",
+  "parentDistrictAdcode": "653131",
+  "center": [
+   75.08393,
+   38.02112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313151",
+  "name": "大同乡 داتۇڭ",
+  "parentDistrictAdcode": "653131",
+  "center": [
+   76.1642,
+   37.66653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313152",
+  "name": "库科西鲁格乡 قوغۇشلۇق",
+  "parentDistrictAdcode": "653131",
+  "center": [
+   75.77681,
+   37.84404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313153",
+  "name": "提孜那甫乡 تىزناپ",
+  "parentDistrictAdcode": "653131",
+  "center": [
+   75.2127,
+   37.82791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313154",
+  "name": "达布达尔乡 دەفتەر",
+  "parentDistrictAdcode": "653131",
+  "center": [
+   75.40961,
+   37.34283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313155",
+  "name": "马尔洋乡 مارياڭ",
+  "parentDistrictAdcode": "653131",
+  "center": [
+   75.73548,
+   37.34425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313156",
+  "name": "瓦恰乡 ۋەچە",
+  "parentDistrictAdcode": "653131",
+  "center": [
+   75.62383,
+   37.62002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313157",
+  "name": "班迪尔乡 بەلدىر",
+  "parentDistrictAdcode": "653131",
+  "center": [
+   75.33587,
+   37.66193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313158",
+  "name": "塔合曼乡 تاغارما",
+  "parentDistrictAdcode": "653131",
+  "center": [
+   75.13896,
+   37.99335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313159",
+  "name": "塔吉克阿巴提镇 تاجىكئاباد",
+  "parentDistrictAdcode": "653131",
+  "center": [
+   77.26878,
+   39.00551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313160",
+  "name": "塔什库尔干镇 تاشقۇرغان بازىرى",
+  "parentDistrictAdcode": "653131",
+  "center": [
+   75.23113,
+   37.77074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313161",
+  "name": "塔什库尔干乡 تاشقورغان يېزىسى",
+  "parentDistrictAdcode": "653131",
+  "center": [
+   75.25678,
+   37.73343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313162",
+  "name": "新华镇",
+  "parentDistrictAdcode": "653131",
+  "center": [
+   76.662,
+   36.39811
+  ],
+  "radiusMeters": 3000
+ }
+]

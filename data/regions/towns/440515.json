@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "44051550",
+  "name": "东里镇",
+  "parentDistrictAdcode": "440515",
+  "center": [
+   116.82291,
+   23.5552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051551",
+  "name": "莲下镇",
+  "parentDistrictAdcode": "440515",
+  "center": [
+   116.77937,
+   23.49388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051552",
+  "name": "凤翔街道",
+  "parentDistrictAdcode": "440515",
+  "center": [
+   116.78787,
+   23.45061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051553",
+  "name": "盐鸿镇",
+  "parentDistrictAdcode": "440515",
+  "center": [
+   116.86737,
+   23.59969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051554",
+  "name": "莲华镇",
+  "parentDistrictAdcode": "440515",
+  "center": [
+   116.80511,
+   23.57016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051555",
+  "name": "隆都镇",
+  "parentDistrictAdcode": "440515",
+  "center": [
+   116.72478,
+   23.57778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051556",
+  "name": "广益街道",
+  "parentDistrictAdcode": "440515",
+  "center": [
+   116.76219,
+   23.48514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051557",
+  "name": "莲上镇",
+  "parentDistrictAdcode": "440515",
+  "center": [
+   116.79357,
+   23.51592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051558",
+  "name": "溪南镇",
+  "parentDistrictAdcode": "440515",
+  "center": [
+   116.8138,
+   23.54544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051559",
+  "name": "上华镇",
+  "parentDistrictAdcode": "440515",
+  "center": [
+   116.71808,
+   23.52024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051560",
+  "name": "澄华街道",
+  "parentDistrictAdcode": "440515",
+  "center": [
+   116.74989,
+   23.46956
+  ],
+  "radiusMeters": 3000
+ }
+]

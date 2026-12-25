@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "21100350",
+  "name": "东京陵街道",
+  "parentDistrictAdcode": "211003",
+  "center": [
+   123.23117,
+   41.28317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100351",
+  "name": "罗大台镇",
+  "parentDistrictAdcode": "211003",
+  "center": [
+   123.29062,
+   41.32622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100352",
+  "name": "小屯镇",
+  "parentDistrictAdcode": "211003",
+  "center": [
+   123.35058,
+   41.23992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100353",
+  "name": "庆阳街道",
+  "parentDistrictAdcode": "211003",
+  "center": [
+   123.29282,
+   41.27209
+  ],
+  "radiusMeters": 3000
+ }
+]

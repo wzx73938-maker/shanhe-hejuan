@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "45048150",
+  "name": "岑城镇",
+  "parentDistrictAdcode": "450481",
+  "center": [
+   111.00029,
+   22.9163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45048151",
+  "name": "三堡镇",
+  "parentDistrictAdcode": "450481",
+  "center": [
+   110.92152,
+   23.10701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45048152",
+  "name": "安平镇",
+  "parentDistrictAdcode": "450481",
+  "center": [
+   111.09059,
+   23.10857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45048153",
+  "name": "波塘镇",
+  "parentDistrictAdcode": "450481",
+  "center": [
+   110.85624,
+   23.01365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45048154",
+  "name": "糯垌镇",
+  "parentDistrictAdcode": "450481",
+  "center": [
+   111.05313,
+   23.04658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45048155",
+  "name": "南渡镇",
+  "parentDistrictAdcode": "450481",
+  "center": [
+   110.83375,
+   22.85107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45048156",
+  "name": "大隆镇",
+  "parentDistrictAdcode": "450481",
+  "center": [
+   111.00467,
+   22.76196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45048157",
+  "name": "水汶镇",
+  "parentDistrictAdcode": "450481",
+  "center": [
+   110.98721,
+   22.68158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45048158",
+  "name": "马路镇",
+  "parentDistrictAdcode": "450481",
+  "center": [
+   110.90172,
+   22.89869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45048159",
+  "name": "归义镇",
+  "parentDistrictAdcode": "450481",
+  "center": [
+   111.09092,
+   22.90213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45048160",
+  "name": "大业镇",
+  "parentDistrictAdcode": "450481",
+  "center": [
+   111.19722,
+   22.90149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45048161",
+  "name": "筋竹镇",
+  "parentDistrictAdcode": "450481",
+  "center": [
+   111.28776,
+   22.89958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45048162",
+  "name": "诚谏镇",
+  "parentDistrictAdcode": "450481",
+  "center": [
+   111.24099,
+   23.01507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45048163",
+  "name": "梨木镇",
+  "parentDistrictAdcode": "450481",
+  "center": [
+   111.1235,
+   22.79599
+  ],
+  "radiusMeters": 3000
+ }
+]

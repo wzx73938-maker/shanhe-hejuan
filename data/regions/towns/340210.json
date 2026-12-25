@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "34021050",
+  "name": "红杨镇",
+  "parentDistrictAdcode": "340210",
+  "center": [
+   118.55743,
+   31.06467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34021051",
+  "name": "六郎镇",
+  "parentDistrictAdcode": "340210",
+  "center": [
+   118.54552,
+   31.24068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34021052",
+  "name": "陶辛镇",
+  "parentDistrictAdcode": "340210",
+  "center": [
+   118.49036,
+   31.15862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34021053",
+  "name": "花桥镇",
+  "parentDistrictAdcode": "340210",
+  "center": [
+   118.68101,
+   31.16824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34021054",
+  "name": "湾沚镇",
+  "parentDistrictAdcode": "340210",
+  "center": [
+   118.57413,
+   31.12317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34021055",
+  "name": "安徽新芜经济开发区",
+  "parentDistrictAdcode": "340210",
+  "center": [
+   118.63437,
+   31.14411
+  ],
+  "radiusMeters": 3000
+ }
+]

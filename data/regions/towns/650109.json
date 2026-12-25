@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "65010950",
+  "name": "长山子镇",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.59307,
+   44.06454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010951",
+  "name": "柏杨河乡",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.78421,
+   44.02807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010952",
+  "name": "地磅街道",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.6726,
+   43.95909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010953",
+  "name": "古牧地东路街道",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.66522,
+   43.96267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010954",
+  "name": "古牧地西路街道",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.64835,
+   43.96825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010955",
+  "name": "古牧地镇",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.63306,
+   43.96493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010956",
+  "name": "芦草沟乡",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.67905,
+   43.95647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010957",
+  "name": "卡子湾街道",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.63376,
+   43.92303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010958",
+  "name": "三道坝镇",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.62711,
+   44.10939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010959",
+  "name": "石化街道",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.69272,
+   43.96068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010960",
+  "name": "铁厂沟镇",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.72195,
+   43.98614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010961",
+  "name": "羊毛工镇",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.59055,
+   44.13999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010962",
+  "name": "米东南路街道",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.64744,
+   43.93777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010963",
+  "name": "永祥街街道",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.62673,
+   43.91672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010964",
+  "name": "铁厂沟",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.76847,
+   43.94653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010965",
+  "name": "甘泉堡",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.733,
+   44.15548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010966",
+  "name": "广兴街街道",
+  "parentDistrictAdcode": "650109",
+  "center": [
+   87.64682,
+   43.95914
+  ],
+  "radiusMeters": 3000
+ }
+]

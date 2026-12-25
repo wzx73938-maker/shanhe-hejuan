@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "22058150",
+  "name": "山城镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.43303,
+   42.36931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058151",
+  "name": "曙光镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.69845,
+   42.4789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058152",
+  "name": "进化镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.78176,
+   42.38307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058153",
+  "name": "海龙镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.85462,
+   42.65054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058154",
+  "name": "牛心顶镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.91135,
+   42.72331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058155",
+  "name": "湾龙镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.76097,
+   42.61325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058156",
+  "name": "水道镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.55025,
+   42.31405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058157",
+  "name": "黑山头镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.65738,
+   42.48052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058158",
+  "name": "红梅镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.60123,
+   42.41954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058159",
+  "name": "吉乐乡",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.48652,
+   42.24603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058160",
+  "name": "康大营镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.7559,
+   42.9139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058161",
+  "name": "李炉乡",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.74118,
+   42.53249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058162",
+  "name": "双兴镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.78463,
+   42.67392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058163",
+  "name": "小杨乡",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.42495,
+   42.31495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058164",
+  "name": "兴华镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.86985,
+   42.86928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058165",
+  "name": "杏岭镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.81181,
+   42.45001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058166",
+  "name": "新合镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.93183,
+   42.55218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058167",
+  "name": "一座营镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.79152,
+   42.81961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058168",
+  "name": "中和镇",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.53467,
+   42.39028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058169",
+  "name": "和平街道",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.67411,
+   42.54446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058170",
+  "name": "新华街道",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.68054,
+   42.52478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058171",
+  "name": "光明街道",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.69691,
+   42.52344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058172",
+  "name": "福民街道",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.67799,
+   42.51421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22058173",
+  "name": "解放街道",
+  "parentDistrictAdcode": "220581",
+  "center": [
+   125.69755,
+   42.53748
+  ],
+  "radiusMeters": 3000
+ }
+]

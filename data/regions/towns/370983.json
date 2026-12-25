@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "37098350",
+  "name": "潮泉镇",
+  "parentDistrictAdcode": "370983",
+  "center": [
+   116.83458,
+   36.21687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098351",
+  "name": "老城街道",
+  "parentDistrictAdcode": "370983",
+  "center": [
+   116.77488,
+   36.22809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098352",
+  "name": "安驾庄镇",
+  "parentDistrictAdcode": "370983",
+  "center": [
+   116.77366,
+   35.9641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098353",
+  "name": "安临站镇",
+  "parentDistrictAdcode": "370983",
+  "center": [
+   116.77195,
+   36.07174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098354",
+  "name": "桃园镇",
+  "parentDistrictAdcode": "370983",
+  "center": [
+   116.63475,
+   36.14067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098355",
+  "name": "王庄镇",
+  "parentDistrictAdcode": "370983",
+  "center": [
+   116.6075,
+   36.06817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098356",
+  "name": "石横镇",
+  "parentDistrictAdcode": "370983",
+  "center": [
+   116.525,
+   36.20429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098357",
+  "name": "汶阳镇",
+  "parentDistrictAdcode": "370983",
+  "center": [
+   116.88497,
+   35.95685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098358",
+  "name": "孙伯镇",
+  "parentDistrictAdcode": "370983",
+  "center": [
+   116.69067,
+   35.96105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098359",
+  "name": "边院镇",
+  "parentDistrictAdcode": "370983",
+  "center": [
+   116.87567,
+   36.00743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098360",
+  "name": "新城街道",
+  "parentDistrictAdcode": "370983",
+  "center": [
+   116.79297,
+   36.18603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098361",
+  "name": "仪阳街道",
+  "parentDistrictAdcode": "370983",
+  "center": [
+   116.79362,
+   36.15622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098362",
+  "name": "王瓜店街道",
+  "parentDistrictAdcode": "370983",
+  "center": [
+   116.70024,
+   36.2
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37098363",
+  "name": "湖屯镇",
+  "parentDistrictAdcode": "370983",
+  "center": [
+   116.6031,
+   36.20527
+  ],
+  "radiusMeters": 3000
+ }
+]

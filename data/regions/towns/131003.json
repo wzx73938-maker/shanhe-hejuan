@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "13100350",
+  "name": "新开路街道",
+  "parentDistrictAdcode": "131003",
+  "center": [
+   116.72944,
+   39.52575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100351",
+  "name": "九州镇",
+  "parentDistrictAdcode": "131003",
+  "center": [
+   116.59023,
+   39.508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100352",
+  "name": "解放道街道",
+  "parentDistrictAdcode": "131003",
+  "center": [
+   116.71178,
+   39.51538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100353",
+  "name": "银河北路街道",
+  "parentDistrictAdcode": "131003",
+  "center": [
+   116.69987,
+   39.52023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100354",
+  "name": "南尖塔镇",
+  "parentDistrictAdcode": "131003",
+  "center": [
+   116.69885,
+   39.5657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100355",
+  "name": "新源道街道",
+  "parentDistrictAdcode": "131003",
+  "center": [
+   116.72874,
+   39.54992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100356",
+  "name": "爱民东道街道",
+  "parentDistrictAdcode": "131003",
+  "center": [
+   116.67313,
+   39.53331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100357",
+  "name": "万庄镇",
+  "parentDistrictAdcode": "131003",
+  "center": [
+   116.59275,
+   39.57784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100358",
+  "name": "云鹏道街道",
+  "parentDistrictAdcode": "131003",
+  "center": [
+   116.76076,
+   39.58156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100359",
+  "name": "耀华道街道",
+  "parentDistrictAdcode": "131003",
+  "center": [
+   116.76698,
+   39.57193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100360",
+  "name": "北旺镇",
+  "parentDistrictAdcode": "131003",
+  "center": [
+   116.76969,
+   39.5179
+  ],
+  "radiusMeters": 3000
+ }
+]

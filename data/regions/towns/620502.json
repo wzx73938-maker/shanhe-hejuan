@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "62050250",
+  "name": "杨家寺镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.35978,
+   34.44857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050251",
+  "name": "天水镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.60248,
+   34.3078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050252",
+  "name": "平南镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.68251,
+   34.35144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050253",
+  "name": "太京镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.55322,
+   34.56305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050254",
+  "name": "七里墩街道",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.7597,
+   34.57408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050255",
+  "name": "皂郊镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.71059,
+   34.47189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050256",
+  "name": "关子镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.37859,
+   34.62948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050257",
+  "name": "藉口镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.49053,
+   34.55733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050258",
+  "name": "大门镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.68705,
+   34.23338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050259",
+  "name": "汪川镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.58302,
+   34.2231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050260",
+  "name": "中梁镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.64852,
+   34.60286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050261",
+  "name": "齐寿镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.75902,
+   34.35529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050262",
+  "name": "娘娘坝镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.82573,
+   34.30466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050263",
+  "name": "华岐镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.5647,
+   34.36197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050264",
+  "name": "牡丹镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.50192,
+   34.43917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050265",
+  "name": "秦岭镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.44194,
+   34.4704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050266",
+  "name": "玉泉镇",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.70967,
+   34.5763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050267",
+  "name": "大城街道",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.72713,
+   34.58029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050268",
+  "name": "东关街道",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.73206,
+   34.57999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050269",
+  "name": "石马坪街道",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.71904,
+   34.56872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050270",
+  "name": "天水郡街道",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.68869,
+   34.56337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050271",
+  "name": "西关街道",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.71228,
+   34.57886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62050272",
+  "name": "中城街道",
+  "parentDistrictAdcode": "620502",
+  "center": [
+   105.72087,
+   34.58275
+  ],
+  "radiusMeters": 3000
+ }
+]

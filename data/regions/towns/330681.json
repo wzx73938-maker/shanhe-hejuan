@@ -1,0 +1,312 @@
+[
+ {
+  "adcode": "33068150",
+  "name": "店口镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.32222,
+   29.92488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068151",
+  "name": "枫桥镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.41973,
+   29.78809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068152",
+  "name": "江藻",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.31896,
+   29.83677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068153",
+  "name": "街亭",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.2755,
+   29.64179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068154",
+  "name": "阮市",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.39246,
+   29.87181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068155",
+  "name": "山下湖镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.35342,
+   29.83783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068156",
+  "name": "赵家镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.46084,
+   29.75403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068157",
+  "name": "陈宅镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.34285,
+   29.4992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068158",
+  "name": "岭北镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.30826,
+   29.39425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068159",
+  "name": "草塔",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.13804,
+   29.681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068160",
+  "name": "大唐街道",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.16851,
+   29.68984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068161",
+  "name": "牌头镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.15543,
+   29.60386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068162",
+  "name": "同山镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.06587,
+   29.58016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068163",
+  "name": "五泄镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.08977,
+   29.6856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068164",
+  "name": "应店街镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.11864,
+   29.81493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068165",
+  "name": "直埠",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.25063,
+   29.82796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068166",
+  "name": "安华镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.11886,
+   29.55609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068167",
+  "name": "次坞镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.15937,
+   29.88798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068168",
+  "name": "三都",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.17358,
+   29.75834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068169",
+  "name": "璜山镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.33054,
+   29.57051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068170",
+  "name": "浬浦镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.34972,
+   29.61155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068171",
+  "name": "东白湖镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.38409,
+   29.58143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068172",
+  "name": "暨阳街道",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.24478,
+   29.7189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068173",
+  "name": "马剑镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   119.99168,
+   29.72414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068174",
+  "name": "姚江镇",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.2913,
+   29.83694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068175",
+  "name": "湄池",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.30162,
+   29.91168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068176",
+  "name": "王家井",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.21339,
+   29.63224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068177",
+  "name": "陶朱街道",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.21197,
+   29.73407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068178",
+  "name": "东和乡",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.42934,
+   29.68888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068179",
+  "name": "浣东街道",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.27807,
+   29.71376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33068180",
+  "name": "暨南街道",
+  "parentDistrictAdcode": "330681",
+  "center": [
+   120.24876,
+   29.67779
+  ],
+  "radiusMeters": 3000
+ }
+]

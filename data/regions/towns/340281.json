@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "34028150",
+  "name": "昆山镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.59328,
+   31.02542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028151",
+  "name": "牛埠镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.65531,
+   31.04769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028152",
+  "name": "严桥镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.72931,
+   31.40383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028153",
+  "name": "刘渡镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.81104,
+   31.14348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028154",
+  "name": "姚沟镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.89739,
+   31.14928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028155",
+  "name": "开城镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.73975,
+   31.28789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028156",
+  "name": "泉塘镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.69173,
+   31.18902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028157",
+  "name": "蜀山镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.62056,
+   31.18067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028158",
+  "name": "襄安镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.77869,
+   31.19072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028159",
+  "name": "鹤毛镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.56507,
+   31.12061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028160",
+  "name": "洪巷镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.64805,
+   31.12236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028161",
+  "name": "十里墩镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.88302,
+   31.2592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028162",
+  "name": "高沟镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.9429,
+   31.11498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028163",
+  "name": "泥汊镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.98722,
+   31.17923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028164",
+  "name": "福渡镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.95053,
+   31.29195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028165",
+  "name": "陡沟镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   118.01762,
+   31.35572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028166",
+  "name": "石涧镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.8866,
+   31.42969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028167",
+  "name": "红庙镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.76917,
+   31.36846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028168",
+  "name": "无城镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.9098,
+   31.29923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34028169",
+  "name": "赫店镇",
+  "parentDistrictAdcode": "340281",
+  "center": [
+   117.82943,
+   31.2963
+  ],
+  "radiusMeters": 3000
+ }
+]

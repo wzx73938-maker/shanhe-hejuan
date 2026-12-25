@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "51052550",
+  "name": "彰德街道",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   105.78804,
+   28.04821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052551",
+  "name": "龙山镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   105.9396,
+   27.96925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052552",
+  "name": "永乐街道",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   105.95243,
+   28.09612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052553",
+  "name": "马蹄镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   105.76314,
+   27.73835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052554",
+  "name": "白沙场镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   105.756,
+   27.83121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052555",
+  "name": "德耀镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   105.70181,
+   28.04191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052556",
+  "name": "茅溪镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   106.2404,
+   27.84059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052557",
+  "name": "大村镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   106.14721,
+   28.01531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052558",
+  "name": "石宝镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   106.16477,
+   27.89305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052559",
+  "name": "皇华镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   106.05785,
+   27.90497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052560",
+  "name": "白泥镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   105.98389,
+   27.80701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052561",
+  "name": "丹桂镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   106.24038,
+   27.93186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052562",
+  "name": "东新镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   106.11235,
+   28.06369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052563",
+  "name": "二郎镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   106.17463,
+   28.14544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052564",
+  "name": "观文镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   105.91356,
+   27.84666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052565",
+  "name": "金兰街道",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   105.88428,
+   28.04797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052566",
+  "name": "马嘶乡",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   105.84929,
+   27.81218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052567",
+  "name": "太平镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   106.04104,
+   28.1359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052568",
+  "name": "椒园镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   105.99977,
+   27.76537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052569",
+  "name": "黄荆镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   105.77151,
+   28.23021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052570",
+  "name": "大寨乡",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   105.6472,
+   28.13087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052571",
+  "name": "箭竹乡",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   105.61772,
+   28.03333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052572",
+  "name": "石屏镇",
+  "parentDistrictAdcode": "510525",
+  "center": [
+   106.03778,
+   28.03742
+  ],
+  "radiusMeters": 3000
+ }
+]

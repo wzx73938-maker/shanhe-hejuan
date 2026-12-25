@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "33102450",
+  "name": "安岭乡",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.35206,
+   28.56158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102451",
+  "name": "皤滩乡",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.54104,
+   28.74006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102452",
+  "name": "白塔镇",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.60073,
+   28.75079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102453",
+  "name": "埠头镇",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.5238,
+   28.75281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102454",
+  "name": "横溪镇",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.47912,
+   28.73721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102455",
+  "name": "淡竹乡",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.57499,
+   28.6686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102456",
+  "name": "溪港乡",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.40178,
+   28.56974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102457",
+  "name": "湫山乡",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.4214,
+   28.69566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102458",
+  "name": "福应街道",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.7448,
+   28.85757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102459",
+  "name": "上张乡",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.73051,
+   28.66377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102460",
+  "name": "朱溪镇",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.83927,
+   28.72274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102461",
+  "name": "下各镇",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.8569,
+   28.85471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102462",
+  "name": "广度乡",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.74764,
+   28.94898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102463",
+  "name": "步路乡",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.71738,
+   28.79794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102464",
+  "name": "官路镇",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.66289,
+   28.83073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102465",
+  "name": "田市镇",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.63397,
+   28.77673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102466",
+  "name": "双庙乡",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.85088,
+   28.79095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102467",
+  "name": "大战乡",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.81831,
+   28.81883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102468",
+  "name": "安洲街道",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.72508,
+   28.85979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102469",
+  "name": "南峰街道",
+  "parentDistrictAdcode": "331024",
+  "center": [
+   120.7265,
+   28.83637
+  ],
+  "radiusMeters": 3000
+ }
+]

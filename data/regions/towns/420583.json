@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "42058350",
+  "name": "安福寺镇",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.59105,
+   30.52235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058351",
+  "name": "百里洲镇",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.80861,
+   30.40208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058352",
+  "name": "白洋镇",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.51444,
+   30.42019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058353",
+  "name": "董市镇",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.70768,
+   30.40741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058354",
+  "name": "顾家店镇",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.56937,
+   30.33517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058355",
+  "name": "七星台镇",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.89295,
+   30.41082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058356",
+  "name": "问安镇",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.82842,
+   30.52174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058357",
+  "name": "仙女镇",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.74571,
+   30.52441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058358",
+  "name": "仙女新城",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.76181,
+   30.47364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058359",
+  "name": "仙女新经济产业园",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.75502,
+   30.47724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058360",
+  "name": "马家店街道",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.74138,
+   30.42884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058361",
+  "name": "紫荆岭",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.58255,
+   30.46212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058362",
+  "name": "宜昌经济技术开发区",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.52998,
+   30.42778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058363",
+  "name": "姚家港化工园",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.63755,
+   30.38386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058364",
+  "name": "马家店创业园",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.77379,
+   30.44414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058365",
+  "name": "宜昌东部未来城",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.52462,
+   30.4432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058366",
+  "name": "宁德时代邦普一体化新能源产业园",
+  "parentDistrictAdcode": "420583",
+  "center": [
+   111.55416,
+   30.36531
+  ],
+  "radiusMeters": 3000
+ }
+]

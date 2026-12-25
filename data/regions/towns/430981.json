@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "43098150",
+  "name": "南大膳镇",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.71346,
+   29.01221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43098151",
+  "name": "茶盘洲镇",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.76842,
+   28.95199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43098152",
+  "name": "草尾镇",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.3747,
+   29.03992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43098153",
+  "name": "南嘴镇",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.30285,
+   29.05379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43098154",
+  "name": "新湾镇",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.31405,
+   28.92916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43098155",
+  "name": "千山红镇",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.44513,
+   29.13899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43098156",
+  "name": "四季红镇",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.5683,
+   29.11624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43098157",
+  "name": "南湾湖街道办事处",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.51036,
+   29.15978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43098158",
+  "name": "阳罗洲镇",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.57486,
+   29.04866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43098159",
+  "name": "泗湖山镇",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.63741,
+   28.96992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43098160",
+  "name": "黄茅洲镇",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.49974,
+   28.97434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43098161",
+  "name": "琼湖街道",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.37111,
+   28.85539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43098162",
+  "name": "胭脂湖街道",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.35304,
+   28.76394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43098163",
+  "name": "共华镇",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.46271,
+   28.92096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43098164",
+  "name": "庆云山街道",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.38585,
+   28.83709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43098165",
+  "name": "益阳两湖新区",
+  "parentDistrictAdcode": "430981",
+  "center": [
+   112.33402,
+   28.81745
+  ],
+  "radiusMeters": 3000
+ }
+]

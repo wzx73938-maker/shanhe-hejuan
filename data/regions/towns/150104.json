@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "15010450",
+  "name": "大南街街道",
+  "parentDistrictAdcode": "150104",
+  "center": [
+   111.65345,
+   40.79386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010451",
+  "name": "鄂尔多斯路街道",
+  "parentDistrictAdcode": "150104",
+  "center": [
+   111.62898,
+   40.79502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010452",
+  "name": "石东路街道",
+  "parentDistrictAdcode": "150104",
+  "center": [
+   111.6799,
+   40.78356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010453",
+  "name": "小黑河镇",
+  "parentDistrictAdcode": "150104",
+  "center": [
+   111.6256,
+   40.76809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010454",
+  "name": "小召前街街道",
+  "parentDistrictAdcode": "150104",
+  "center": [
+   111.65962,
+   40.80079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010455",
+  "name": "西菜园街道",
+  "parentDistrictAdcode": "150104",
+  "center": [
+   111.63292,
+   40.78508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010456",
+  "name": "兴隆巷街道",
+  "parentDistrictAdcode": "150104",
+  "center": [
+   111.6614,
+   40.7966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010457",
+  "name": "昭君路街道",
+  "parentDistrictAdcode": "150104",
+  "center": [
+   111.67567,
+   40.77584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010458",
+  "name": "银河南街街道",
+  "parentDistrictAdcode": "150104",
+  "center": [
+   111.68999,
+   40.76133
+  ],
+  "radiusMeters": 3000
+ }
+]

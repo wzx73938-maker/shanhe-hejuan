@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "31010450",
+  "name": "斜土路街道",
+  "parentDistrictAdcode": "310104",
+  "center": [
+   121.46359,
+   31.20089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010451",
+  "name": "长桥",
+  "parentDistrictAdcode": "310104",
+  "center": [
+   121.44343,
+   31.13253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010452",
+  "name": "天平路街道",
+  "parentDistrictAdcode": "310104",
+  "center": [
+   121.43877,
+   31.20301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010453",
+  "name": "湖南路街道",
+  "parentDistrictAdcode": "310104",
+  "center": [
+   121.44222,
+   31.2116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010454",
+  "name": "枫林路街道",
+  "parentDistrictAdcode": "310104",
+  "center": [
+   121.46287,
+   31.18967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010455",
+  "name": "徐家汇街道",
+  "parentDistrictAdcode": "310104",
+  "center": [
+   121.44582,
+   31.19128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010456",
+  "name": "康健新村街道",
+  "parentDistrictAdcode": "310104",
+  "center": [
+   121.42283,
+   31.15584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010457",
+  "name": "虹梅路街道",
+  "parentDistrictAdcode": "310104",
+  "center": [
+   121.3961,
+   31.17244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010458",
+  "name": "田林街道",
+  "parentDistrictAdcode": "310104",
+  "center": [
+   121.42291,
+   31.17418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010459",
+  "name": "漕河泾街道",
+  "parentDistrictAdcode": "310104",
+  "center": [
+   121.42966,
+   31.16576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010460",
+  "name": "龙华街道",
+  "parentDistrictAdcode": "310104",
+  "center": [
+   121.45064,
+   31.16874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010461",
+  "name": "凌云路街道",
+  "parentDistrictAdcode": "310104",
+  "center": [
+   121.41427,
+   31.13858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010462",
+  "name": "长桥街道",
+  "parentDistrictAdcode": "310104",
+  "center": [
+   121.43667,
+   31.13201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010463",
+  "name": "华泾镇",
+  "parentDistrictAdcode": "310104",
+  "center": [
+   121.45576,
+   31.11766
+  ],
+  "radiusMeters": 3000
+ }
+]

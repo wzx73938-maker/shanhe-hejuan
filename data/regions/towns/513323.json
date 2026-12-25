@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "51332350",
+  "name": "章谷镇",
+  "parentDistrictAdcode": "513323",
+  "center": [
+   101.87797,
+   30.87603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332351",
+  "name": "半扇门镇",
+  "parentDistrictAdcode": "513323",
+  "center": [
+   102.05408,
+   30.99471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332352",
+  "name": "丹东镇",
+  "parentDistrictAdcode": "513323",
+  "center": [
+   101.51084,
+   31.22641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332353",
+  "name": "东谷镇",
+  "parentDistrictAdcode": "513323",
+  "center": [
+   101.75277,
+   30.78807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332354",
+  "name": "格宗镇",
+  "parentDistrictAdcode": "513323",
+  "center": [
+   101.94402,
+   30.78983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332355",
+  "name": "梭坡乡",
+  "parentDistrictAdcode": "513323",
+  "center": [
+   101.9334,
+   30.84827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332356",
+  "name": "太平桥乡",
+  "parentDistrictAdcode": "513323",
+  "center": [
+   102.13346,
+   31.01606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332357",
+  "name": "巴旺乡",
+  "parentDistrictAdcode": "513323",
+  "center": [
+   101.8693,
+   30.99161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332358",
+  "name": "墨尔多山镇",
+  "parentDistrictAdcode": "513323",
+  "center": [
+   101.95563,
+   30.93812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332359",
+  "name": "巴底镇",
+  "parentDistrictAdcode": "513323",
+  "center": [
+   101.87747,
+   31.10598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332360",
+  "name": "革什扎镇",
+  "parentDistrictAdcode": "513323",
+  "center": [
+   101.78337,
+   30.90768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332361",
+  "name": "甲居镇",
+  "parentDistrictAdcode": "513323",
+  "center": [
+   101.86488,
+   30.94739
+  ],
+  "radiusMeters": 3000
+ }
+]

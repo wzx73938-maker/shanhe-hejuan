@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37078150",
+  "name": "高柳镇",
+  "parentDistrictAdcode": "370781",
+  "center": [
+   118.51469,
+   36.87888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078151",
+  "name": "何官镇",
+  "parentDistrictAdcode": "370781",
+  "center": [
+   118.58307,
+   36.89027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078152",
+  "name": "庙子镇",
+  "parentDistrictAdcode": "370781",
+  "center": [
+   118.23075,
+   36.63844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078153",
+  "name": "邵庄镇",
+  "parentDistrictAdcode": "370781",
+  "center": [
+   118.31844,
+   36.74825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078154",
+  "name": "东夏镇",
+  "parentDistrictAdcode": "370781",
+  "center": [
+   118.58432,
+   36.74959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078155",
+  "name": "益都街道",
+  "parentDistrictAdcode": "370781",
+  "center": [
+   118.43433,
+   36.77209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078156",
+  "name": "王府街道",
+  "parentDistrictAdcode": "370781",
+  "center": [
+   118.42542,
+   36.67799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078157",
+  "name": "黄楼街道",
+  "parentDistrictAdcode": "370781",
+  "center": [
+   118.60693,
+   36.64772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078158",
+  "name": "弥河镇",
+  "parentDistrictAdcode": "370781",
+  "center": [
+   118.52907,
+   36.62156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078159",
+  "name": "谭坊镇",
+  "parentDistrictAdcode": "370781",
+  "center": [
+   118.6705,
+   36.70046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078160",
+  "name": "王坟镇",
+  "parentDistrictAdcode": "370781",
+  "center": [
+   118.40266,
+   36.55478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078161",
+  "name": "云门山街道",
+  "parentDistrictAdcode": "370781",
+  "center": [
+   118.48467,
+   36.66171
+  ],
+  "radiusMeters": 3000
+ }
+]

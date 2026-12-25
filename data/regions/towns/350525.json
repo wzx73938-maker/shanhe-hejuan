@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "35052550",
+  "name": "蓬壶镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.16459,
+   25.38002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052551",
+  "name": "桃城镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.29702,
+   25.32258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052552",
+  "name": "东关镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.37631,
+   25.28799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052553",
+  "name": "五里街镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.27394,
+   25.32977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052554",
+  "name": "达埔镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.16708,
+   25.30795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052555",
+  "name": "仙夹镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.21432,
+   25.26177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052556",
+  "name": "岵山镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.25904,
+   25.28086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052557",
+  "name": "东平镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.3384,
+   25.30482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052558",
+  "name": "苏坑镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.21616,
+   25.43433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052559",
+  "name": "湖洋镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.4303,
+   25.40189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052560",
+  "name": "石鼓镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.25177,
+   25.33636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052561",
+  "name": "吾峰镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.24533,
+   25.3897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052562",
+  "name": "外山乡",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.4773,
+   25.31815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052563",
+  "name": "玉斗镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.03957,
+   25.39116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052564",
+  "name": "一都镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   117.81174,
+   25.45452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052565",
+  "name": "横口乡",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   117.90031,
+   25.3927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052566",
+  "name": "下洋镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.00322,
+   25.49272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052567",
+  "name": "坑仔口镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.02231,
+   25.41938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052568",
+  "name": "桂洋镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.0773,
+   25.4791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052569",
+  "name": "锦斗镇",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.10675,
+   25.42975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052570",
+  "name": "呈祥乡",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.14527,
+   25.44484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052571",
+  "name": "介福乡",
+  "parentDistrictAdcode": "350525",
+  "center": [
+   118.31528,
+   25.42818
+  ],
+  "radiusMeters": 3000
+ }
+]

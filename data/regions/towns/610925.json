@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "61092550",
+  "name": "民主镇",
+  "parentDistrictAdcode": "610925",
+  "center": [
+   108.72514,
+   32.40778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092551",
+  "name": "石门镇",
+  "parentDistrictAdcode": "610925",
+  "center": [
+   108.77757,
+   32.31665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092552",
+  "name": "南宫山镇",
+  "parentDistrictAdcode": "610925",
+  "center": [
+   109.02033,
+   32.21093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092553",
+  "name": "蔺河镇",
+  "parentDistrictAdcode": "610925",
+  "center": [
+   108.95073,
+   32.31307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092554",
+  "name": "孟石岭镇",
+  "parentDistrictAdcode": "610925",
+  "center": [
+   109.07423,
+   32.16996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092555",
+  "name": "滔河镇",
+  "parentDistrictAdcode": "610925",
+  "center": [
+   108.92456,
+   32.18154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092556",
+  "name": "四季镇",
+  "parentDistrictAdcode": "610925",
+  "center": [
+   108.87537,
+   32.27325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092557",
+  "name": "官元镇",
+  "parentDistrictAdcode": "610925",
+  "center": [
+   108.72236,
+   32.24597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092558",
+  "name": "堰门镇",
+  "parentDistrictAdcode": "610925",
+  "center": [
+   108.66847,
+   32.41686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092559",
+  "name": "大道河镇",
+  "parentDistrictAdcode": "610925",
+  "center": [
+   108.67351,
+   32.50811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092560",
+  "name": "佐龙镇",
+  "parentDistrictAdcode": "610925",
+  "center": [
+   108.88297,
+   32.48452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092561",
+  "name": "城关镇",
+  "parentDistrictAdcode": "610925",
+  "center": [
+   108.90458,
+   32.30753
+  ],
+  "radiusMeters": 3000
+ }
+]

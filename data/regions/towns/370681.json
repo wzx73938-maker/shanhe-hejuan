@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "37068150",
+  "name": "黄山馆镇",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.28195,
+   37.54838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068151",
+  "name": "北马镇",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.39796,
+   37.61892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068152",
+  "name": "徐福街道",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.48934,
+   37.67809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068153",
+  "name": "兰高镇",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.58191,
+   37.6446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068154",
+  "name": "石良镇",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.66532,
+   37.57721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068155",
+  "name": "七甲镇",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.61045,
+   37.49174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068156",
+  "name": "下丁家镇",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.50665,
+   37.54623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068157",
+  "name": "诸由观镇",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.58957,
+   37.68789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068158",
+  "name": "芦头镇",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.4652,
+   37.60678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068159",
+  "name": "龙港街道",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.32861,
+   37.63256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068160",
+  "name": "东江街道",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.51664,
+   37.63003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068161",
+  "name": "东莱街道",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.51633,
+   37.65021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068162",
+  "name": "新嘉街道",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.48927,
+   37.6577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068163",
+  "name": "龙口滨海旅游度假区",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.52205,
+   37.73
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068164",
+  "name": "龙口开发区",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.32839,
+   37.63256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068165",
+  "name": "龙口市高新区",
+  "parentDistrictAdcode": "370681",
+  "center": [
+   120.51889,
+   37.60426
+  ],
+  "radiusMeters": 3000
+ }
+]

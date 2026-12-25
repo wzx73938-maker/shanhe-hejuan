@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "45030350",
+  "name": "大河乡",
+  "parentDistrictAdcode": "450303",
+  "center": [
+   110.32732,
+   25.3188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45030351",
+  "name": "叠彩街道",
+  "parentDistrictAdcode": "450303",
+  "center": [
+   110.28646,
+   25.29874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45030352",
+  "name": "北门街道",
+  "parentDistrictAdcode": "450303",
+  "center": [
+   110.30599,
+   25.32046
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "33078250",
+  "name": "稠江街道",
+  "parentDistrictAdcode": "330782",
+  "center": [
+   120.03223,
+   29.28079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078251",
+  "name": "上溪镇",
+  "parentDistrictAdcode": "330782",
+  "center": [
+   119.93497,
+   29.28033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078252",
+  "name": "义亭镇",
+  "parentDistrictAdcode": "330782",
+  "center": [
+   119.95651,
+   29.23378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078253",
+  "name": "佛堂镇",
+  "parentDistrictAdcode": "330782",
+  "center": [
+   120.01722,
+   29.19638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078254",
+  "name": "赤岸镇",
+  "parentDistrictAdcode": "330782",
+  "center": [
+   120.03473,
+   29.14384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078255",
+  "name": "大陈镇",
+  "parentDistrictAdcode": "330782",
+  "center": [
+   120.12852,
+   29.45264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078256",
+  "name": "苏溪镇",
+  "parentDistrictAdcode": "330782",
+  "center": [
+   120.13391,
+   29.40822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078257",
+  "name": "福田街道",
+  "parentDistrictAdcode": "330782",
+  "center": [
+   120.10834,
+   29.33052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078258",
+  "name": "稠城街道",
+  "parentDistrictAdcode": "330782",
+  "center": [
+   120.09516,
+   29.31221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078259",
+  "name": "江东街道",
+  "parentDistrictAdcode": "330782",
+  "center": [
+   120.10307,
+   29.30477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078260",
+  "name": "北苑街道",
+  "parentDistrictAdcode": "330782",
+  "center": [
+   120.05396,
+   29.32794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078261",
+  "name": "后宅街道",
+  "parentDistrictAdcode": "330782",
+  "center": [
+   120.05652,
+   29.37072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078262",
+  "name": "城西街道",
+  "parentDistrictAdcode": "330782",
+  "center": [
+   119.98702,
+   29.2965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078263",
+  "name": "廿三里街道",
+  "parentDistrictAdcode": "330782",
+  "center": [
+   120.17075,
+   29.32641
+  ],
+  "radiusMeters": 3000
+ }
+]

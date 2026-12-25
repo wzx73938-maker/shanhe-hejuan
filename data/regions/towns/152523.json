@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "15252350",
+  "name": "满都拉图镇 ᠮᠠᠨᠳᠠᠯᠲᠤ",
+  "parentDistrictAdcode": "152523",
+  "center": [
+   113.64982,
+   43.85316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252351",
+  "name": "赛罕高毕苏木 ᠰᠠᠢᠬᠠᠨᠭᠣᠪᠢ",
+  "parentDistrictAdcode": "152523",
+  "center": [
+   112.66316,
+   43.75474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252352",
+  "name": "巴彦乌拉苏木 ᠪᠠᠶᠠᠨ᠌ᠠ᠋ᠭᠤᠯᠠ",
+  "parentDistrictAdcode": "152523",
+  "center": [
+   113.35253,
+   44.29544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252353",
+  "name": "巴彦淖尔镇 ᠪᠠᠶᠠᠨᠨᠠᠭᠤᠷ",
+  "parentDistrictAdcode": "152523",
+  "center": [
+   114.49207,
+   43.12418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252354",
+  "name": "达来苏木 ᠳᠠᠯᠠᠢ",
+  "parentDistrictAdcode": "152523",
+  "center": [
+   113.09277,
+   44.48858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252355",
+  "name": "查干敖包镇 ᠴᠠᠭᠠᠨᠣ᠋ᠪᠣᠭ᠎ᠠ",
+  "parentDistrictAdcode": "152523",
+  "center": [
+   112.0926,
+   44.30875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252356",
+  "name": "洪格尔苏木 ᠬᠣᠩᠭᠣᠷ",
+  "parentDistrictAdcode": "152523",
+  "center": [
+   112.2476,
+   44.67962
+  ],
+  "radiusMeters": 3000
+ }
+]

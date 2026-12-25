@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "42070350",
+  "name": "葛店镇",
+  "parentDistrictAdcode": "420703",
+  "center": [
+   114.64857,
+   30.53659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070351",
+  "name": "庙岭镇",
+  "parentDistrictAdcode": "420703",
+  "center": [
+   114.6212,
+   30.44294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070352",
+  "name": "临江乡",
+  "parentDistrictAdcode": "420703",
+  "center": [
+   114.81814,
+   30.48834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070353",
+  "name": "华容镇",
+  "parentDistrictAdcode": "420703",
+  "center": [
+   114.73633,
+   30.53526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070354",
+  "name": "段店镇",
+  "parentDistrictAdcode": "420703",
+  "center": [
+   114.78538,
+   30.53668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070355",
+  "name": "蒲团乡",
+  "parentDistrictAdcode": "420703",
+  "center": [
+   114.73804,
+   30.40616
+  ],
+  "radiusMeters": 3000
+ }
+]

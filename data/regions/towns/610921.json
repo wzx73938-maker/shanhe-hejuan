@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "61092150",
+  "name": "双河口镇",
+  "parentDistrictAdcode": "610921",
+  "center": [
+   108.53362,
+   32.93912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092151",
+  "name": "涧池镇",
+  "parentDistrictAdcode": "610921",
+  "center": [
+   108.59474,
+   32.84172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092152",
+  "name": "蒲溪镇",
+  "parentDistrictAdcode": "610921",
+  "center": [
+   108.64326,
+   32.80824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092153",
+  "name": "汉阳镇",
+  "parentDistrictAdcode": "610921",
+  "center": [
+   108.28205,
+   32.8026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092154",
+  "name": "城关镇",
+  "parentDistrictAdcode": "610921",
+  "center": [
+   108.49242,
+   32.89705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092155",
+  "name": "漩涡镇",
+  "parentDistrictAdcode": "610921",
+  "center": [
+   108.37207,
+   32.74452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092156",
+  "name": "平梁镇",
+  "parentDistrictAdcode": "610921",
+  "center": [
+   108.45182,
+   32.9155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092157",
+  "name": "双乳镇",
+  "parentDistrictAdcode": "610921",
+  "center": [
+   108.66713,
+   32.78662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092158",
+  "name": "观音河镇",
+  "parentDistrictAdcode": "610921",
+  "center": [
+   108.50507,
+   32.99281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092159",
+  "name": "铁佛寺镇",
+  "parentDistrictAdcode": "610921",
+  "center": [
+   108.62565,
+   33.02085
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "22010650",
+  "name": "春城街道",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.27103,
+   43.87889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010651",
+  "name": "东风街道",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.25598,
+   43.86591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010652",
+  "name": "合心镇",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.14918,
+   43.94915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010653",
+  "name": "锦程街道",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.22564,
+   43.85362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010654",
+  "name": "林园街道",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.27863,
+   43.91698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010655",
+  "name": "青年路街道",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.2906,
+   43.90422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010656",
+  "name": "同心街道",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.18568,
+   43.85757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010657",
+  "name": "西新镇",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.13737,
+   43.89528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010658",
+  "name": "正阳街道",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.25662,
+   43.89407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010659",
+  "name": "长春绿园经济开发区",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.2667,
+   43.97128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010660",
+  "name": "普阳街道",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.2872,
+   43.88855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010661",
+  "name": "锦绣街道",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.23166,
+   43.84865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010662",
+  "name": "广兴街道",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.25446,
+   43.87859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010663",
+  "name": "自立街道",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.21321,
+   43.86135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010664",
+  "name": "铁西街道",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.30964,
+   43.91399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010665",
+  "name": "迎宾街道",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.24305,
+   43.89922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010666",
+  "name": "长春汽车经济技术开发区",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.17839,
+   43.83265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010667",
+  "name": "前程街道",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.12233,
+   43.76386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010668",
+  "name": "富民街道",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.17971,
+   43.85086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010669",
+  "name": "西部新城",
+  "parentDistrictAdcode": "220106",
+  "center": [
+   125.1994,
+   43.85951
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "65422450",
+  "name": "铁厂沟镇 تەمىرتام",
+  "parentDistrictAdcode": "654224",
+  "center": [
+   84.43138,
+   46.16827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422451",
+  "name": "多拉特乡 دولاتى",
+  "parentDistrictAdcode": "654224",
+  "center": [
+   83.62101,
+   46.10002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422452",
+  "name": "库普乡 كۇپ",
+  "parentDistrictAdcode": "654224",
+  "center": [
+   83.31793,
+   45.82736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422453",
+  "name": "阿克别里斗乡 اقبەلدەۋ",
+  "parentDistrictAdcode": "654224",
+  "center": [
+   83.43915,
+   46.21535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422454",
+  "name": "白杨河林场 تەرەكتى ورمان الاڭىنداعى",
+  "parentDistrictAdcode": "654224",
+  "center": [
+   85.2299,
+   46.17224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422455",
+  "name": "老风口林场 سارعۋسىن ورمان الاڭىنداعى",
+  "parentDistrictAdcode": "654224",
+  "center": [
+   83.61165,
+   46.18118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422456",
+  "name": "庙尔沟镇 ۇتى",
+  "parentDistrictAdcode": "654224",
+  "center": [
+   83.87026,
+   45.51601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422457",
+  "name": "乌雪特乡 وشەتى",
+  "parentDistrictAdcode": "654224",
+  "center": [
+   83.96925,
+   46.0898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422458",
+  "name": "托里镇 تولى قالاشىعى",
+  "parentDistrictAdcode": "654224",
+  "center": [
+   83.6064,
+   45.93388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422459",
+  "name": "巴尔鲁克山塔斯特林场 بارلىق تاۋى تاستى ورمان الاڭىنداعى",
+  "parentDistrictAdcode": "654224",
+  "center": [
+   82.99664,
+   45.80075
+  ],
+  "radiusMeters": 3000
+ }
+]

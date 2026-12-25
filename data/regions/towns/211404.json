@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "21140450",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   121.00171,
+   40.89998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140451",
+  "name": "台集屯镇",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.87887,
+   41.05909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140452",
+  "name": "南票区",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.75263,
+   41.09884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140453",
+  "name": "缸窑岭镇",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.55379,
+   41.06691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140454",
+  "name": "金星镇",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.9488,
+   41.03818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140455",
+  "name": "暖池塘镇",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.67206,
+   41.03007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140456",
+  "name": "虹螺岘镇",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.87395,
+   41.02147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140457",
+  "name": "黄土坎乡",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.80411,
+   41.07498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140458",
+  "name": "沙锅屯乡",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.69718,
+   41.13312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140459",
+  "name": "大兴乡",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.93495,
+   40.95849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140460",
+  "name": "九龙街道",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.75252,
+   41.10523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140461",
+  "name": "邱皮沟街道",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.78262,
+   41.1921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140462",
+  "name": "三家子街道",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.60461,
+   41.04382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140463",
+  "name": "沙锅屯街道",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.71093,
+   41.13034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140464",
+  "name": "苇子沟街道",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.62625,
+   41.05163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140465",
+  "name": "张相公屯乡",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.7628,
+   40.96926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21140466",
+  "name": "赵家屯街道",
+  "parentDistrictAdcode": "211404",
+  "center": [
+   120.73585,
+   41.15166
+  ],
+  "radiusMeters": 3000
+ }
+]

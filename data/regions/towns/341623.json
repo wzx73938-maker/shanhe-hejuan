@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "34162350",
+  "name": "张村镇",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.007,
+   33.31527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162351",
+  "name": "江集镇",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.16237,
+   33.29557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162352",
+  "name": "孙集镇",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.07868,
+   33.24754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162353",
+  "name": "旧城镇",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.25217,
+   33.30204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162354",
+  "name": "西潘楼镇",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.12359,
+   33.20218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162355",
+  "name": "程家集镇",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.2743,
+   33.08462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162356",
+  "name": "阚疃镇",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.31636,
+   33.01172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162357",
+  "name": "王市镇",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.08257,
+   33.17845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162358",
+  "name": "新张集乡",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.29599,
+   32.96117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162359",
+  "name": "双桥",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.22832,
+   33.13766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162360",
+  "name": "城关镇",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.19957,
+   33.14455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162361",
+  "name": "展沟镇",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.35322,
+   32.89969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162362",
+  "name": "利辛工业园区",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.17778,
+   33.15858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162363",
+  "name": "大李集镇",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.11684,
+   33.01814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162364",
+  "name": "巩店镇",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   115.88634,
+   33.21192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162365",
+  "name": "城北镇",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.20635,
+   33.22349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162366",
+  "name": "望疃镇",
+  "parentDistrictAdcode": "341623",
+  "center": [
+   116.35822,
+   33.20066
+  ],
+  "radiusMeters": 3000
+ }
+]

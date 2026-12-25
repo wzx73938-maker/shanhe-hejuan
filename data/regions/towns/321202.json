@@ -1,0 +1,282 @@
+[
+ {
+  "adcode": "32120250",
+  "name": "塘湾",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.96435,
+   32.44041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120251",
+  "name": "泰东",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.967,
+   32.50107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120252",
+  "name": "苏陈镇",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   120.01864,
+   32.50351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120253",
+  "name": "华港镇",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.86494,
+   32.60058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120254",
+  "name": "凤凰街道",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.94212,
+   32.45057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120255",
+  "name": "寺巷街道",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.89856,
+   32.41248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120256",
+  "name": "明珠街道",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.89743,
+   32.45556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120257",
+  "name": "城东街道",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.93623,
+   32.48982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120258",
+  "name": "城西街道",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.89556,
+   32.48937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120259",
+  "name": "城南街道",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.92053,
+   32.47127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120260",
+  "name": "城中街道",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.90874,
+   32.47897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120261",
+  "name": "城北街道",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.91238,
+   32.50095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120262",
+  "name": "京泰路街道",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.97579,
+   32.49802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120263",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.98572,
+   32.54326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120264",
+  "name": "九龙镇",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.84851,
+   32.48281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120265",
+  "name": "罡杨镇",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.86278,
+   32.5396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120266",
+  "name": "海陵工业园区",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.96888,
+   32.48633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120267",
+  "name": "火车站街区",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.9757,
+   32.5272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120268",
+  "name": "海陵现代农业科技示范园区",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.90994,
+   32.53964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120269",
+  "name": "园林",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.91231,
+   32.48398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120270",
+  "name": "丰乐",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.95185,
+   32.54394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120271",
+  "name": "智堡",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.9351,
+   32.49742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120272",
+  "name": "头营",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.88459,
+   32.48965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120273",
+  "name": "泰西",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.83377,
+   32.48025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120274",
+  "name": "朱庄",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.91373,
+   32.54048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120275",
+  "name": "鲍徐",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.88713,
+   32.45094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120276",
+  "name": "西仓",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.90952,
+   32.49533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120277",
+  "name": "下坝",
+  "parentDistrictAdcode": "321202",
+  "center": [
+   119.91999,
+   32.50678
+  ],
+  "radiusMeters": 3000
+ }
+]

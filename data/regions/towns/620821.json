@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "62082150",
+  "name": "王村镇",
+  "parentDistrictAdcode": "620821",
+  "center": [
+   107.20849,
+   35.36955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082151",
+  "name": "玉都镇",
+  "parentDistrictAdcode": "620821",
+  "center": [
+   107.31101,
+   35.45208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082152",
+  "name": "党原镇",
+  "parentDistrictAdcode": "620821",
+  "center": [
+   107.23046,
+   35.45004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082153",
+  "name": "红河乡",
+  "parentDistrictAdcode": "620821",
+  "center": [
+   107.47231,
+   35.45479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082154",
+  "name": "荔堡镇",
+  "parentDistrictAdcode": "620821",
+  "center": [
+   107.56084,
+   35.46401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082155",
+  "name": "高平镇",
+  "parentDistrictAdcode": "620821",
+  "center": [
+   107.53204,
+   35.29599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082156",
+  "name": "窑店镇",
+  "parentDistrictAdcode": "620821",
+  "center": [
+   107.6875,
+   35.25912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082157",
+  "name": "飞云镇",
+  "parentDistrictAdcode": "620821",
+  "center": [
+   107.60482,
+   35.29894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082158",
+  "name": "丰台镇",
+  "parentDistrictAdcode": "620821",
+  "center": [
+   107.43592,
+   35.43016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082159",
+  "name": "汭丰镇",
+  "parentDistrictAdcode": "620821",
+  "center": [
+   107.25743,
+   35.3065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082160",
+  "name": "太平镇",
+  "parentDistrictAdcode": "620821",
+  "center": [
+   107.39117,
+   35.27366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082161",
+  "name": "罗汉洞乡",
+  "parentDistrictAdcode": "620821",
+  "center": [
+   107.49173,
+   35.35449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082162",
+  "name": "泾明乡",
+  "parentDistrictAdcode": "620821",
+  "center": [
+   107.63451,
+   35.36198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082163",
+  "name": "城市社区街道",
+  "parentDistrictAdcode": "620821",
+  "center": [
+   107.36662,
+   35.34344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082164",
+  "name": "城关镇",
+  "parentDistrictAdcode": "620821",
+  "center": [
+   107.3644,
+   35.3373
+  ],
+  "radiusMeters": 3000
+ }
+]

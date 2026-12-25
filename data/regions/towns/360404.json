@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "36040450",
+  "name": "港口街镇",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   115.78785,
+   29.72463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040451",
+  "name": "江洲镇",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   116.12967,
+   29.78515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040452",
+  "name": "沙河街道",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   115.88982,
+   29.61451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040453",
+  "name": "狮子街道",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   115.84285,
+   29.60012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040454",
+  "name": "城门街道",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   115.81983,
+   29.64018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040455",
+  "name": "马回岭镇",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   115.8093,
+   29.4447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040456",
+  "name": "城子镇",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   115.69457,
+   29.83536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040457",
+  "name": "新合镇",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   115.77749,
+   29.6137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040458",
+  "name": "新塘乡",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   115.72804,
+   29.61501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040459",
+  "name": "永安乡",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   115.79703,
+   29.76219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040460",
+  "name": "涌泉乡",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   115.67866,
+   29.61388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040461",
+  "name": "沙河经济技术开发区",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   115.91198,
+   29.61345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040462",
+  "name": "新洲垦殖场",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   116.22108,
+   29.76856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040463",
+  "name": "赛城湖水产场",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   115.90843,
+   29.70289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040464",
+  "name": "岷山乡",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   115.82481,
+   29.49765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040465",
+  "name": "黄老门",
+  "parentDistrictAdcode": "360404",
+  "center": [
+   115.83038,
+   29.49573
+  ],
+  "radiusMeters": 3000
+ }
+]

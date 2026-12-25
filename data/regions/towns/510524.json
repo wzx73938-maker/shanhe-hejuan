@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "51052450",
+  "name": "叙永镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.44642,
+   28.16654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052451",
+  "name": "马岭镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.37478,
+   28.37616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052452",
+  "name": "江门镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.3496,
+   28.44035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052453",
+  "name": "麻城镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.66704,
+   27.90917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052454",
+  "name": "后山镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.50312,
+   27.988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052455",
+  "name": "正东镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.54123,
+   28.07067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052456",
+  "name": "龙凤镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.41807,
+   28.21505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052457",
+  "name": "天池镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.43749,
+   28.33084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052458",
+  "name": "黄坭镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.34386,
+   27.99593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052459",
+  "name": "两河镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.38134,
+   28.08946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052460",
+  "name": "落卜镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.47921,
+   28.07245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052461",
+  "name": "白腊乡",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.32105,
+   28.11118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052462",
+  "name": "合乐乡",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.56051,
+   28.17384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052463",
+  "name": "枧槽乡",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.42924,
+   27.88539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052464",
+  "name": "向林镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.51887,
+   28.45593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052465",
+  "name": "大石镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.60937,
+   28.36237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052466",
+  "name": "分水镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.27368,
+   27.87081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052467",
+  "name": "观兴镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.47104,
+   27.84339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052468",
+  "name": "摩尼镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.60038,
+   27.84771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052469",
+  "name": "水潦乡",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.3302,
+   27.73931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052470",
+  "name": "水尾镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.538,
+   28.31111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052471",
+  "name": "赤水镇",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.58138,
+   27.72387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052472",
+  "name": "石厢子乡",
+  "parentDistrictAdcode": "510524",
+  "center": [
+   105.42582,
+   27.78872
+  ],
+  "radiusMeters": 3000
+ }
+]

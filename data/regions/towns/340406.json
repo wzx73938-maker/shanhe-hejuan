@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "34040650",
+  "name": "潘集镇",
+  "parentDistrictAdcode": "340406",
+  "center": [
+   116.78996,
+   32.8356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040651",
+  "name": "夹沟镇",
+  "parentDistrictAdcode": "340406",
+  "center": [
+   116.94951,
+   32.76193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040652",
+  "name": "高皇镇",
+  "parentDistrictAdcode": "340406",
+  "center": [
+   116.99444,
+   32.71003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040653",
+  "name": "平圩镇",
+  "parentDistrictAdcode": "340406",
+  "center": [
+   116.92466,
+   32.67652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040654",
+  "name": "古沟乡",
+  "parentDistrictAdcode": "340406",
+  "center": [
+   116.88035,
+   32.74577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040655",
+  "name": "祁集镇",
+  "parentDistrictAdcode": "340406",
+  "center": [
+   116.86737,
+   32.69334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040656",
+  "name": "架河镇",
+  "parentDistrictAdcode": "340406",
+  "center": [
+   116.77012,
+   32.74934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040657",
+  "name": "芦集镇",
+  "parentDistrictAdcode": "340406",
+  "center": [
+   116.71954,
+   32.80054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040658",
+  "name": "泥河镇",
+  "parentDistrictAdcode": "340406",
+  "center": [
+   116.9048,
+   32.81343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040659",
+  "name": "贺疃镇",
+  "parentDistrictAdcode": "340406",
+  "center": [
+   116.73923,
+   32.87719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040660",
+  "name": "田集",
+  "parentDistrictAdcode": "340406",
+  "center": [
+   116.81687,
+   32.78527
+  ],
+  "radiusMeters": 3000
+ }
+]

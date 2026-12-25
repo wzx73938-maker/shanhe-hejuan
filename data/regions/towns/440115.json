@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "44011550",
+  "name": "万顷沙镇",
+  "parentDistrictAdcode": "440115",
+  "center": [
+   113.55213,
+   22.70643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011551",
+  "name": "龙穴街道",
+  "parentDistrictAdcode": "440115",
+  "center": [
+   113.67326,
+   22.64211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011552",
+  "name": "珠江街道",
+  "parentDistrictAdcode": "440115",
+  "center": [
+   113.54245,
+   22.7019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011553",
+  "name": "横沥镇",
+  "parentDistrictAdcode": "440115",
+  "center": [
+   113.48632,
+   22.73194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011554",
+  "name": "南沙街道",
+  "parentDistrictAdcode": "440115",
+  "center": [
+   113.56664,
+   22.79959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011555",
+  "name": "黄阁镇",
+  "parentDistrictAdcode": "440115",
+  "center": [
+   113.51536,
+   22.82147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011556",
+  "name": "榄核镇",
+  "parentDistrictAdcode": "440115",
+  "center": [
+   113.34304,
+   22.83869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011557",
+  "name": "大岗镇",
+  "parentDistrictAdcode": "440115",
+  "center": [
+   113.39874,
+   22.80493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011558",
+  "name": "东涌镇",
+  "parentDistrictAdcode": "440115",
+  "center": [
+   113.45489,
+   22.88401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011559",
+  "name": "港湾街道",
+  "parentDistrictAdcode": "440115",
+  "center": [
+   113.60901,
+   22.77076
+  ],
+  "radiusMeters": 3000
+ }
+]

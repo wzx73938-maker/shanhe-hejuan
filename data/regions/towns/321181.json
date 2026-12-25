@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "32118150",
+  "name": "云阳街道",
+  "parentDistrictAdcode": "321181",
+  "center": [
+   119.58371,
+   31.98627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118151",
+  "name": "司徒镇",
+  "parentDistrictAdcode": "321181",
+  "center": [
+   119.50175,
+   32.00157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118152",
+  "name": "丹北镇",
+  "parentDistrictAdcode": "321181",
+  "center": [
+   119.76731,
+   32.07819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118153",
+  "name": "吕城镇",
+  "parentDistrictAdcode": "321181",
+  "center": [
+   119.74212,
+   31.89541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118154",
+  "name": "埤城",
+  "parentDistrictAdcode": "321181",
+  "center": [
+   119.70723,
+   32.11506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118155",
+  "name": "导墅镇",
+  "parentDistrictAdcode": "321181",
+  "center": [
+   119.69155,
+   31.83662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118156",
+  "name": "延陵镇",
+  "parentDistrictAdcode": "321181",
+  "center": [
+   119.4809,
+   31.88279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118157",
+  "name": "珥陵镇",
+  "parentDistrictAdcode": "321181",
+  "center": [
+   119.6006,
+   31.87676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118158",
+  "name": "界牌镇",
+  "parentDistrictAdcode": "321181",
+  "center": [
+   119.85879,
+   32.07132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118159",
+  "name": "皇塘镇",
+  "parentDistrictAdcode": "321181",
+  "center": [
+   119.69237,
+   31.78531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118160",
+  "name": "访仙镇",
+  "parentDistrictAdcode": "321181",
+  "center": [
+   119.73961,
+   31.99916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118161",
+  "name": "陵口镇",
+  "parentDistrictAdcode": "321181",
+  "center": [
+   119.66703,
+   31.95029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118162",
+  "name": "新桥",
+  "parentDistrictAdcode": "321181",
+  "center": [
+   119.81338,
+   32.0729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118163",
+  "name": "曲阿街道",
+  "parentDistrictAdcode": "321181",
+  "center": [
+   119.60517,
+   31.99814
+  ],
+  "radiusMeters": 3000
+ }
+]

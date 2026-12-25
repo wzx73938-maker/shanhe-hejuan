@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "42010350",
+  "name": "汉兴街道",
+  "parentDistrictAdcode": "420103",
+  "center": [
+   114.26299,
+   30.63227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010351",
+  "name": "武汉中央商务区",
+  "parentDistrictAdcode": "420103",
+  "center": [
+   114.24643,
+   30.59594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010352",
+  "name": "江汉经济开发区",
+  "parentDistrictAdcode": "420103",
+  "center": [
+   114.23363,
+   30.62128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010353",
+  "name": "新华街道",
+  "parentDistrictAdcode": "420103",
+  "center": [
+   114.27574,
+   30.58168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010354",
+  "name": "民族街道",
+  "parentDistrictAdcode": "420103",
+  "center": [
+   114.28648,
+   30.56979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010355",
+  "name": "花楼街道",
+  "parentDistrictAdcode": "420103",
+  "center": [
+   114.29064,
+   30.57694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010356",
+  "name": "水塔街道",
+  "parentDistrictAdcode": "420103",
+  "center": [
+   114.28854,
+   30.57874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010357",
+  "name": "民权街道",
+  "parentDistrictAdcode": "420103",
+  "center": [
+   114.28998,
+   30.57204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010358",
+  "name": "满春街道",
+  "parentDistrictAdcode": "420103",
+  "center": [
+   114.28336,
+   30.5728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010359",
+  "name": "民意街道",
+  "parentDistrictAdcode": "420103",
+  "center": [
+   114.28058,
+   30.57913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010360",
+  "name": "万松街道",
+  "parentDistrictAdcode": "420103",
+  "center": [
+   114.26586,
+   30.58919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010361",
+  "name": "唐家墩街道",
+  "parentDistrictAdcode": "420103",
+  "center": [
+   114.27105,
+   30.61828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010362",
+  "name": "北湖街道",
+  "parentDistrictAdcode": "420103",
+  "center": [
+   114.26781,
+   30.59832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010363",
+  "name": "前进街道",
+  "parentDistrictAdcode": "420103",
+  "center": [
+   114.28523,
+   30.5787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010364",
+  "name": "常青街道",
+  "parentDistrictAdcode": "420103",
+  "center": [
+   114.2451,
+   30.60442
+  ],
+  "radiusMeters": 3000
+ }
+]

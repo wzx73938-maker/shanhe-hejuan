@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "43120250",
+  "name": "凉亭坳乡",
+  "parentDistrictAdcode": "431202",
+  "center": [
+   109.9241,
+   27.73638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43120251",
+  "name": "黄金坳镇",
+  "parentDistrictAdcode": "431202",
+  "center": [
+   109.95279,
+   27.6481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43120252",
+  "name": "城中街道",
+  "parentDistrictAdcode": "431202",
+  "center": [
+   109.96727,
+   27.53913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43120253",
+  "name": "红星街道",
+  "parentDistrictAdcode": "431202",
+  "center": [
+   109.98131,
+   27.54167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43120254",
+  "name": "迎丰街道",
+  "parentDistrictAdcode": "431202",
+  "center": [
+   109.99493,
+   27.55545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43120255",
+  "name": "城北街道",
+  "parentDistrictAdcode": "431202",
+  "center": [
+   109.96806,
+   27.56463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43120256",
+  "name": "坨院街道",
+  "parentDistrictAdcode": "431202",
+  "center": [
+   110.01866,
+   27.57241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43120257",
+  "name": "河西街道",
+  "parentDistrictAdcode": "431202",
+  "center": [
+   109.95162,
+   27.53711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43120258",
+  "name": "城南街道",
+  "parentDistrictAdcode": "431202",
+  "center": [
+   110.00562,
+   27.53002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43120259",
+  "name": "盈口街道",
+  "parentDistrictAdcode": "431202",
+  "center": [
+   109.96768,
+   27.54508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43120260",
+  "name": "石门",
+  "parentDistrictAdcode": "431202",
+  "center": [
+   110.0287,
+   27.57854
+  ],
+  "radiusMeters": 3000
+ }
+]

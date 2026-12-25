@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "62040250",
+  "name": "水川镇",
+  "parentDistrictAdcode": "620402",
+  "center": [
+   104.23859,
+   36.36646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040251",
+  "name": "西湾",
+  "parentDistrictAdcode": "620402",
+  "center": [
+   104.04909,
+   36.62884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040252",
+  "name": "崖渠",
+  "parentDistrictAdcode": "620402",
+  "center": [
+   104.04885,
+   36.63645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040253",
+  "name": "强湾乡",
+  "parentDistrictAdcode": "620402",
+  "center": [
+   104.21432,
+   36.42456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040254",
+  "name": "四龙镇",
+  "parentDistrictAdcode": "620402",
+  "center": [
+   104.399,
+   36.4367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040255",
+  "name": "武川乡",
+  "parentDistrictAdcode": "620402",
+  "center": [
+   104.04997,
+   36.63253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040256",
+  "name": "银南工业园区",
+  "parentDistrictAdcode": "620402",
+  "center": [
+   104.19295,
+   36.50436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040257",
+  "name": "银西",
+  "parentDistrictAdcode": "620402",
+  "center": [
+   104.11795,
+   36.50385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040258",
+  "name": "银东工业园区",
+  "parentDistrictAdcode": "620402",
+  "center": [
+   104.2674,
+   36.54627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040259",
+  "name": "西区",
+  "parentDistrictAdcode": "620402",
+  "center": [
+   104.13886,
+   36.54306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040260",
+  "name": "银光",
+  "parentDistrictAdcode": "620402",
+  "center": [
+   104.18837,
+   36.53157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040261",
+  "name": "铜城",
+  "parentDistrictAdcode": "620402",
+  "center": [
+   104.17161,
+   36.54661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040262",
+  "name": "西铜",
+  "parentDistrictAdcode": "620402",
+  "center": [
+   104.13372,
+   36.58516
+  ],
+  "radiusMeters": 3000
+ }
+]

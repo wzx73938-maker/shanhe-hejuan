@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "44532250",
+  "name": "都城镇",
+  "parentDistrictAdcode": "445322",
+  "center": [
+   111.53977,
+   23.24228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532251",
+  "name": "平台镇",
+  "parentDistrictAdcode": "445322",
+  "center": [
+   111.41727,
+   23.24997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532252",
+  "name": "东坝镇",
+  "parentDistrictAdcode": "445322",
+  "center": [
+   111.74432,
+   22.92904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532253",
+  "name": "连滩镇",
+  "parentDistrictAdcode": "445322",
+  "center": [
+   111.73024,
+   22.92893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532254",
+  "name": "河口镇",
+  "parentDistrictAdcode": "445322",
+  "center": [
+   111.72629,
+   22.86702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532255",
+  "name": "南江口镇",
+  "parentDistrictAdcode": "445322",
+  "center": [
+   111.82422,
+   23.12474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532256",
+  "name": "大湾镇",
+  "parentDistrictAdcode": "445322",
+  "center": [
+   111.63648,
+   22.81903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532257",
+  "name": "通门镇",
+  "parentDistrictAdcode": "445322",
+  "center": [
+   111.47982,
+   22.99526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532258",
+  "name": "大方镇",
+  "parentDistrictAdcode": "445322",
+  "center": [
+   111.59048,
+   22.97542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532259",
+  "name": "历洞镇",
+  "parentDistrictAdcode": "445322",
+  "center": [
+   111.6647,
+   22.97337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532260",
+  "name": "千官镇",
+  "parentDistrictAdcode": "445322",
+  "center": [
+   111.59374,
+   22.87604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532261",
+  "name": "宋桂镇",
+  "parentDistrictAdcode": "445322",
+  "center": [
+   111.77423,
+   22.898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532262",
+  "name": "宝珠镇",
+  "parentDistrictAdcode": "445322",
+  "center": [
+   111.60916,
+   23.1162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532263",
+  "name": "建城镇",
+  "parentDistrictAdcode": "445322",
+  "center": [
+   111.54387,
+   23.13385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532264",
+  "name": "桂圩镇",
+  "parentDistrictAdcode": "445322",
+  "center": [
+   111.47458,
+   23.15049
+  ],
+  "radiusMeters": 3000
+ }
+]

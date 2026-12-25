@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "45080350",
+  "name": "木格镇",
+  "parentDistrictAdcode": "450803",
+  "center": [
+   109.72649,
+   22.84148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080351",
+  "name": "木梓镇",
+  "parentDistrictAdcode": "450803",
+  "center": [
+   109.63086,
+   22.77726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080352",
+  "name": "湛江镇",
+  "parentDistrictAdcode": "450803",
+  "center": [
+   109.79739,
+   22.90192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080353",
+  "name": "瓦塘镇",
+  "parentDistrictAdcode": "450803",
+  "center": [
+   109.64684,
+   22.91768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080354",
+  "name": "新塘镇",
+  "parentDistrictAdcode": "450803",
+  "center": [
+   109.60619,
+   22.99265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080355",
+  "name": "桥圩镇",
+  "parentDistrictAdcode": "450803",
+  "center": [
+   109.76921,
+   22.95133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080356",
+  "name": "八塘街道",
+  "parentDistrictAdcode": "450803",
+  "center": [
+   109.68791,
+   23.02645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080357",
+  "name": "东津镇",
+  "parentDistrictAdcode": "450803",
+  "center": [
+   109.81643,
+   23.06844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080358",
+  "name": "江南街道",
+  "parentDistrictAdcode": "450803",
+  "center": [
+   109.61943,
+   23.07177
+  ],
+  "radiusMeters": 3000
+ }
+]

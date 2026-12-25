@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "62122150",
+  "name": "抛沙镇",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.68022,
+   33.72112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122151",
+  "name": "小川镇",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.56646,
+   33.67624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122152",
+  "name": "陈院镇",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.68122,
+   33.76075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122153",
+  "name": "黄渚镇",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.68533,
+   33.96968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122154",
+  "name": "店村镇",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.83995,
+   33.75966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122155",
+  "name": "红川镇",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.89714,
+   33.75055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122156",
+  "name": "纸坊镇",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.48883,
+   33.72337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122157",
+  "name": "鸡峰镇",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.65861,
+   33.65573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122158",
+  "name": "索池镇",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.51869,
+   33.64356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122159",
+  "name": "苏园镇",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.45636,
+   33.67266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122160",
+  "name": "沙坝镇",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.5705,
+   33.73087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122161",
+  "name": "二郎乡",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.59976,
+   33.83482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122162",
+  "name": "王磨镇",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.68186,
+   33.84902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122163",
+  "name": "镡河乡",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.661,
+   33.53542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122164",
+  "name": "黄陈镇",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.60557,
+   33.5864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122165",
+  "name": "宋坪乡",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.91715,
+   33.60046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122166",
+  "name": "城关镇",
+  "parentDistrictAdcode": "621221",
+  "center": [
+   105.73356,
+   33.73826
+  ],
+  "radiusMeters": 3000
+ }
+]

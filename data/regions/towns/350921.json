@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "35092150",
+  "name": "长春镇",
+  "parentDistrictAdcode": "350921",
+  "center": [
+   120.04464,
+   26.72533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092151",
+  "name": "松城街道",
+  "parentDistrictAdcode": "350921",
+  "center": [
+   120.00606,
+   26.88442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092152",
+  "name": "北壁乡",
+  "parentDistrictAdcode": "350921",
+  "center": [
+   119.8628,
+   26.55787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092153",
+  "name": "柏洋乡",
+  "parentDistrictAdcode": "350921",
+  "center": [
+   119.86994,
+   27.0512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092154",
+  "name": "三沙镇",
+  "parentDistrictAdcode": "350921",
+  "center": [
+   120.2193,
+   26.92261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092155",
+  "name": "牙城镇",
+  "parentDistrictAdcode": "350921",
+  "center": [
+   120.19269,
+   26.98505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092156",
+  "name": "溪南镇",
+  "parentDistrictAdcode": "350921",
+  "center": [
+   119.86064,
+   26.72135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092157",
+  "name": "盐田乡",
+  "parentDistrictAdcode": "350921",
+  "center": [
+   119.86187,
+   26.84885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092158",
+  "name": "海岛乡",
+  "parentDistrictAdcode": "350921",
+  "center": [
+   120.05483,
+   26.50138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092159",
+  "name": "水门乡",
+  "parentDistrictAdcode": "350921",
+  "center": [
+   120.07351,
+   26.96859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092160",
+  "name": "崇儒乡",
+  "parentDistrictAdcode": "350921",
+  "center": [
+   119.93657,
+   26.94277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092161",
+  "name": "松山街道",
+  "parentDistrictAdcode": "350921",
+  "center": [
+   120.02874,
+   26.86878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092162",
+  "name": "松港街道",
+  "parentDistrictAdcode": "350921",
+  "center": [
+   120.00328,
+   26.88316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092163",
+  "name": "沙江镇",
+  "parentDistrictAdcode": "350921",
+  "center": [
+   119.96996,
+   26.77964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092164",
+  "name": "下浒镇",
+  "parentDistrictAdcode": "350921",
+  "center": [
+   119.95611,
+   26.61148
+  ],
+  "radiusMeters": 3000
+ }
+]

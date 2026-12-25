@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "13102850",
+  "name": "夏垫镇",
+  "parentDistrictAdcode": "131028",
+  "center": [
+   116.91738,
+   39.94456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102851",
+  "name": "陈府镇",
+  "parentDistrictAdcode": "131028",
+  "center": [
+   117.02608,
+   39.86816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102852",
+  "name": "邵府镇",
+  "parentDistrictAdcode": "131028",
+  "center": [
+   116.90275,
+   39.90227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102853",
+  "name": "北辰街道",
+  "parentDistrictAdcode": "131028",
+  "center": [
+   116.99226,
+   39.89321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102854",
+  "name": "大厂镇",
+  "parentDistrictAdcode": "131028",
+  "center": [
+   116.98171,
+   39.88211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102855",
+  "name": "祁各庄镇",
+  "parentDistrictAdcode": "131028",
+  "center": [
+   116.89713,
+   39.86924
+  ],
+  "radiusMeters": 3000
+ }
+]

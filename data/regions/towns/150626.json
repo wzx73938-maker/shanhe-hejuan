@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "15062650",
+  "name": "嘎鲁图镇",
+  "parentDistrictAdcode": "150626",
+  "center": [
+   108.84576,
+   38.5944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062651",
+  "name": "无定河镇",
+  "parentDistrictAdcode": "150626",
+  "center": [
+   108.82333,
+   38.14867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062652",
+  "name": "乌审召镇",
+  "parentDistrictAdcode": "150626",
+  "center": [
+   109.03427,
+   39.22917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062653",
+  "name": "乌审召化工园",
+  "parentDistrictAdcode": "150626",
+  "center": [
+   108.96998,
+   39.26002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062654",
+  "name": "图克镇",
+  "parentDistrictAdcode": "150626",
+  "center": [
+   109.39011,
+   39.0566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062655",
+  "name": "乌兰陶勒盖镇 ᠤᠯᠠᠭᠠᠨ ᠲᠣᠯᠣᠭᠠᠢ",
+  "parentDistrictAdcode": "150626",
+  "center": [
+   109.11169,
+   38.73726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062656",
+  "name": "苏力德苏木 ᠰᠦᠯᠳᠡ",
+  "parentDistrictAdcode": "150626",
+  "center": [
+   108.58261,
+   38.04431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062657",
+  "name": "乌审召",
+  "parentDistrictAdcode": "150626",
+  "center": [
+   109.04191,
+   39.09399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062658",
+  "name": "浩勒报吉",
+  "parentDistrictAdcode": "150626",
+  "center": [
+   109.03267,
+   39.34652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062659",
+  "name": "图克工业园区",
+  "parentDistrictAdcode": "150626",
+  "center": [
+   109.47838,
+   39.08028
+  ],
+  "radiusMeters": 3000
+ }
+]

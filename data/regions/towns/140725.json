@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "14072550",
+  "name": "松塔镇",
+  "parentDistrictAdcode": "140725",
+  "center": [
+   113.25526,
+   37.68035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072551",
+  "name": "景尚乡",
+  "parentDistrictAdcode": "140725",
+  "center": [
+   113.20618,
+   37.74946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072552",
+  "name": "羊头崖乡",
+  "parentDistrictAdcode": "140725",
+  "center": [
+   113.12202,
+   37.75548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072553",
+  "name": "西洛镇",
+  "parentDistrictAdcode": "140725",
+  "center": [
+   112.92343,
+   37.70686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072554",
+  "name": "尹灵芝镇",
+  "parentDistrictAdcode": "140725",
+  "center": [
+   113.28183,
+   37.86413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072555",
+  "name": "平头镇",
+  "parentDistrictAdcode": "140725",
+  "center": [
+   112.91157,
+   37.94592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072556",
+  "name": "南燕竹镇",
+  "parentDistrictAdcode": "140725",
+  "center": [
+   113.06862,
+   37.90996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072557",
+  "name": "平舒乡",
+  "parentDistrictAdcode": "140725",
+  "center": [
+   113.0645,
+   37.95941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072558",
+  "name": "宗艾镇",
+  "parentDistrictAdcode": "140725",
+  "center": [
+   113.11789,
+   37.96973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072559",
+  "name": "解愁乡",
+  "parentDistrictAdcode": "140725",
+  "center": [
+   113.1717,
+   38.01692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072560",
+  "name": "温家庄乡",
+  "parentDistrictAdcode": "140725",
+  "center": [
+   113.20073,
+   37.96254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072561",
+  "name": "朝阳镇",
+  "parentDistrictAdcode": "140725",
+  "center": [
+   113.18053,
+   37.88451
+  ],
+  "radiusMeters": 3000
+ }
+]

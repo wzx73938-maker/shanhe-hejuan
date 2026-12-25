@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "64052150",
+  "name": "白马乡",
+  "parentDistrictAdcode": "640521",
+  "center": [
+   105.93586,
+   37.62976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052151",
+  "name": "鸣沙镇",
+  "parentDistrictAdcode": "640521",
+  "center": [
+   105.86982,
+   37.55318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052152",
+  "name": "石空镇",
+  "parentDistrictAdcode": "640521",
+  "center": [
+   105.6692,
+   37.55279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052153",
+  "name": "新堡镇",
+  "parentDistrictAdcode": "640521",
+  "center": [
+   105.69028,
+   37.47403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052154",
+  "name": "恩和镇",
+  "parentDistrictAdcode": "640521",
+  "center": [
+   105.76392,
+   37.49282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052155",
+  "name": "喊叫水乡",
+  "parentDistrictAdcode": "640521",
+  "center": [
+   105.61084,
+   37.07843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052156",
+  "name": "大战场镇",
+  "parentDistrictAdcode": "640521",
+  "center": [
+   105.54657,
+   37.40546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052157",
+  "name": "舟塔乡",
+  "parentDistrictAdcode": "640521",
+  "center": [
+   105.62743,
+   37.48175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052158",
+  "name": "宁安镇",
+  "parentDistrictAdcode": "640521",
+  "center": [
+   105.66964,
+   37.48576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052159",
+  "name": "余丁乡",
+  "parentDistrictAdcode": "640521",
+  "center": [
+   105.56688,
+   37.51266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052160",
+  "name": "徐套乡",
+  "parentDistrictAdcode": "640521",
+  "center": [
+   105.57486,
+   36.93673
+  ],
+  "radiusMeters": 3000
+ }
+]

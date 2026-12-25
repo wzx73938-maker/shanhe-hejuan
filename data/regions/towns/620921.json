@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "62092150",
+  "name": "古城乡",
+  "parentDistrictAdcode": "620921",
+  "center": [
+   98.86247,
+   40.13932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092151",
+  "name": "中东镇",
+  "parentDistrictAdcode": "620921",
+  "center": [
+   98.81791,
+   40.11975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092152",
+  "name": "三合乡",
+  "parentDistrictAdcode": "620921",
+  "center": [
+   98.94324,
+   40.10566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092153",
+  "name": "西坝镇",
+  "parentDistrictAdcode": "620921",
+  "center": [
+   98.75392,
+   40.16543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092154",
+  "name": "羊井子湾乡",
+  "parentDistrictAdcode": "620921",
+  "center": [
+   98.99745,
+   40.02301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092155",
+  "name": "大庄子镇",
+  "parentDistrictAdcode": "620921",
+  "center": [
+   99.05572,
+   40.23358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092156",
+  "name": "航天镇",
+  "parentDistrictAdcode": "620921",
+  "center": [
+   99.63481,
+   40.37161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092157",
+  "name": "东坝镇",
+  "parentDistrictAdcode": "620921",
+  "center": [
+   99.00497,
+   40.17336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092158",
+  "name": "鼎新镇",
+  "parentDistrictAdcode": "620921",
+  "center": [
+   99.51009,
+   40.3086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092159",
+  "name": "金塔镇",
+  "parentDistrictAdcode": "620921",
+  "center": [
+   98.90283,
+   39.99059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092160",
+  "name": "酒泉核技术产业园",
+  "parentDistrictAdcode": "620921",
+  "center": [
+   98.59651,
+   40.29685
+  ],
+  "radiusMeters": 3000
+ }
+]

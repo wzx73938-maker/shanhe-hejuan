@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "42080250",
+  "name": "牌楼镇",
+  "parentDistrictAdcode": "420802",
+  "center": [
+   112.28786,
+   31.05225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42080251",
+  "name": "仙居乡",
+  "parentDistrictAdcode": "420802",
+  "center": [
+   112.0413,
+   31.39881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42080252",
+  "name": "马河镇",
+  "parentDistrictAdcode": "420802",
+  "center": [
+   111.94307,
+   31.1344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42080253",
+  "name": "龙泉街道",
+  "parentDistrictAdcode": "420802",
+  "center": [
+   112.20281,
+   31.0149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42080254",
+  "name": "泉口街道",
+  "parentDistrictAdcode": "420802",
+  "center": [
+   112.20717,
+   31.05859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42080255",
+  "name": "栗溪镇",
+  "parentDistrictAdcode": "420802",
+  "center": [
+   111.98998,
+   31.26885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42080256",
+  "name": "子陵铺镇",
+  "parentDistrictAdcode": "420802",
+  "center": [
+   112.22353,
+   31.12612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42080257",
+  "name": "漳河镇",
+  "parentDistrictAdcode": "420802",
+  "center": [
+   112.07909,
+   30.95435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42080258",
+  "name": "石桥驿镇",
+  "parentDistrictAdcode": "420802",
+  "center": [
+   112.22856,
+   31.25651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42080259",
+  "name": "东宝工业园区",
+  "parentDistrictAdcode": "420802",
+  "center": [
+   112.22522,
+   31.09415
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "63262150",
+  "name": "大武镇",
+  "parentDistrictAdcode": "632621",
+  "center": [
+   100.24638,
+   34.47405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262151",
+  "name": "优云乡",
+  "parentDistrictAdcode": "632621",
+  "center": [
+   99.1943,
+   34.27107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262152",
+  "name": "大武乡",
+  "parentDistrictAdcode": "632621",
+  "center": [
+   100.22084,
+   34.4916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262153",
+  "name": "拉加镇",
+  "parentDistrictAdcode": "632621",
+  "center": [
+   100.63906,
+   34.67988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262154",
+  "name": "东倾沟乡",
+  "parentDistrictAdcode": "632621",
+  "center": [
+   99.97019,
+   34.52472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262155",
+  "name": "雪山乡",
+  "parentDistrictAdcode": "632621",
+  "center": [
+   99.72753,
+   34.79348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262156",
+  "name": "当洛乡",
+  "parentDistrictAdcode": "632621",
+  "center": [
+   99.45123,
+   33.99571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262157",
+  "name": "下大武乡",
+  "parentDistrictAdcode": "632621",
+  "center": [
+   99.26164,
+   35.00281
+  ],
+  "radiusMeters": 3000
+ }
+]

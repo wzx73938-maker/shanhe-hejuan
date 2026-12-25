@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "61072450",
+  "name": "茶镇",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   108.10304,
+   33.01194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072451",
+  "name": "白龙塘镇",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   107.83421,
+   33.06714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072452",
+  "name": "桑园镇",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   107.63078,
+   33.04182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072453",
+  "name": "私渡镇",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   107.43336,
+   32.92019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072454",
+  "name": "两河口镇",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   108.1345,
+   32.74144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072455",
+  "name": "白勉峡镇",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   107.97585,
+   33.01725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072456",
+  "name": "堰口镇",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   107.84998,
+   32.96377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072457",
+  "name": "高川镇",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   108.0627,
+   32.81138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072458",
+  "name": "杨河镇",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   107.75127,
+   32.93247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072459",
+  "name": "大河镇",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   107.44028,
+   32.62854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072460",
+  "name": "骆家坝镇",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   107.43099,
+   32.81253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072461",
+  "name": "沙河镇",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   107.51488,
+   32.96431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072462",
+  "name": "城南街道",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   107.79111,
+   32.98845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072463",
+  "name": "柳树镇",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   107.64498,
+   32.90202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072464",
+  "name": "峡口镇",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   107.58678,
+   32.86545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072465",
+  "name": "子午镇",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   107.96723,
+   33.10011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072466",
+  "name": "城北街道",
+  "parentDistrictAdcode": "610724",
+  "center": [
+   107.76547,
+   32.99227
+  ],
+  "radiusMeters": 3000
+ }
+]

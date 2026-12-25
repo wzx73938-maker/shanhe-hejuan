@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "21080350",
+  "name": "沿海街道",
+  "parentDistrictAdcode": "210803",
+  "center": [
+   122.29271,
+   40.58246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080351",
+  "name": "滨海街道",
+  "parentDistrictAdcode": "210803",
+  "center": [
+   122.20265,
+   40.6517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080352",
+  "name": "得胜街道",
+  "parentDistrictAdcode": "210803",
+  "center": [
+   122.20262,
+   40.67197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080353",
+  "name": "清华街道",
+  "parentDistrictAdcode": "210803",
+  "center": [
+   122.22078,
+   40.66991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080354",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "210803",
+  "center": [
+   122.22491,
+   40.67908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080355",
+  "name": "五台子街道",
+  "parentDistrictAdcode": "210803",
+  "center": [
+   122.22553,
+   40.65671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080356",
+  "name": "渔市街道",
+  "parentDistrictAdcode": "210803",
+  "center": [
+   122.2043,
+   40.68269
+  ],
+  "radiusMeters": 3000
+ }
+]

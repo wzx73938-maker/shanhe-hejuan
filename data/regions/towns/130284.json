@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "13028450",
+  "name": "茨榆坨镇",
+  "parentDistrictAdcode": "130284",
+  "center": [
+   118.49115,
+   39.61047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028451",
+  "name": "东安各庄镇",
+  "parentDistrictAdcode": "130284",
+  "center": [
+   118.6699,
+   39.79563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028452",
+  "name": "古城街道",
+  "parentDistrictAdcode": "130284",
+  "center": [
+   118.75507,
+   39.75112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028453",
+  "name": "古马镇",
+  "parentDistrictAdcode": "130284",
+  "center": [
+   118.65619,
+   39.6607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028454",
+  "name": "九百户镇",
+  "parentDistrictAdcode": "130284",
+  "center": [
+   118.52416,
+   39.78403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028455",
+  "name": "雷庄镇",
+  "parentDistrictAdcode": "130284",
+  "center": [
+   118.58662,
+   39.75526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028456",
+  "name": "滦城路街道",
+  "parentDistrictAdcode": "130284",
+  "center": [
+   118.6897,
+   39.74082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028457",
+  "name": "滦河街道",
+  "parentDistrictAdcode": "130284",
+  "center": [
+   118.70566,
+   39.74959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028458",
+  "name": "王店子镇",
+  "parentDistrictAdcode": "130284",
+  "center": [
+   118.41775,
+   39.86369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028459",
+  "name": "响嘡街道",
+  "parentDistrictAdcode": "130284",
+  "center": [
+   118.74484,
+   39.69412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028460",
+  "name": "小马庄镇",
+  "parentDistrictAdcode": "130284",
+  "center": [
+   118.55748,
+   39.64327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028461",
+  "name": "杨柳庄镇",
+  "parentDistrictAdcode": "130284",
+  "center": [
+   118.38249,
+   39.91226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028462",
+  "name": "油榨镇",
+  "parentDistrictAdcode": "130284",
+  "center": [
+   118.77092,
+   39.86098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028463",
+  "name": "榛子镇",
+  "parentDistrictAdcode": "130284",
+  "center": [
+   118.3407,
+   39.83129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13028464",
+  "name": "滦州装备制造产业园区",
+  "parentDistrictAdcode": "130284",
+  "center": [
+   118.48935,
+   39.6096
+  ],
+  "radiusMeters": 3000
+ }
+]

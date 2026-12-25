@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "65272250",
+  "name": "茫丁乡 ماندانبۇلاق ᠮᠠᠨᠳᠠᠨᠪᠤᠯᠠᠭ",
+  "parentDistrictAdcode": "652722",
+  "center": [
+   82.88875,
+   44.61097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272251",
+  "name": "大河沿子镇 داخېيەنزە ᠳ᠋ᠠᠠᠾᠧᠶᠠᠩᠽᠢ",
+  "parentDistrictAdcode": "652722",
+  "center": [
+   82.31723,
+   44.58276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272252",
+  "name": "托里镇 تولى ᠲᠣᠯᠢ",
+  "parentDistrictAdcode": "652722",
+  "center": [
+   82.64293,
+   44.54345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272253",
+  "name": "托托镇 تودوگ ᠲᠣᠭᠣᠳᠠᠭ",
+  "parentDistrictAdcode": "652722",
+  "center": [
+   83.55526,
+   44.54852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272254",
+  "name": "兵团八十三团 83-تۇەن مەيدانى",
+  "parentDistrictAdcode": "652722",
+  "center": [
+   82.57428,
+   44.53729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272255",
+  "name": "精河镇 جىڭ بازىرى ᠵᠢᠩ ᠪᠠᠯᠭᠠᠰᠤ",
+  "parentDistrictAdcode": "652722",
+  "center": [
+   82.88795,
+   44.60354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272256",
+  "name": "阿合其农场 ئاقچى ᠠᠬᠠᠴᠢ",
+  "parentDistrictAdcode": "652722",
+  "center": [
+   82.29686,
+   44.60356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272257",
+  "name": "八家户农场 باجاخۇ ᠪᠠᠵᠠᠬᠤ",
+  "parentDistrictAdcode": "652722",
+  "center": [
+   82.75775,
+   44.54965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272258",
+  "name": "兵团八十二团 82-تۇەن مەيدانى",
+  "parentDistrictAdcode": "652722",
+  "center": [
+   82.81266,
+   44.69367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272259",
+  "name": "兵团九十一团 91-تۇەن مەيدانى",
+  "parentDistrictAdcode": "652722",
+  "center": [
+   83.57989,
+   44.54464
+  ],
+  "radiusMeters": 3000
+ }
+]

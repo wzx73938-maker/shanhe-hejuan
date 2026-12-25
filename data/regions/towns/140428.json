@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14042850",
+  "name": "石哲镇",
+  "parentDistrictAdcode": "140428",
+  "center": [
+   112.77496,
+   36.09668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042851",
+  "name": "鲍店镇",
+  "parentDistrictAdcode": "140428",
+  "center": [
+   112.86119,
+   36.24835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042852",
+  "name": "碾张乡",
+  "parentDistrictAdcode": "140428",
+  "center": [
+   112.77432,
+   36.21428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042853",
+  "name": "色头镇",
+  "parentDistrictAdcode": "140428",
+  "center": [
+   112.94116,
+   35.94347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042854",
+  "name": "慈林镇",
+  "parentDistrictAdcode": "140428",
+  "center": [
+   112.89087,
+   35.98351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042855",
+  "name": "常张乡",
+  "parentDistrictAdcode": "140428",
+  "center": [
+   112.83921,
+   36.14127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042856",
+  "name": "大堡头镇",
+  "parentDistrictAdcode": "140428",
+  "center": [
+   112.87914,
+   36.07039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042857",
+  "name": "宋村镇",
+  "parentDistrictAdcode": "140428",
+  "center": [
+   112.96525,
+   36.14196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042858",
+  "name": "南漳镇",
+  "parentDistrictAdcode": "140428",
+  "center": [
+   112.99234,
+   36.11353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042859",
+  "name": "南陈镇",
+  "parentDistrictAdcode": "140428",
+  "center": [
+   112.81725,
+   36.05649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042860",
+  "name": "丹朱镇",
+  "parentDistrictAdcode": "140428",
+  "center": [
+   112.89074,
+   36.11885
+  ],
+  "radiusMeters": 3000
+ }
+]

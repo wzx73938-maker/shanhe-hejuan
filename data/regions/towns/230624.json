@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "23062450",
+  "name": "敖林西伯乡",
+  "parentDistrictAdcode": "230624",
+  "center": [
+   124.25213,
+   46.3639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062451",
+  "name": "连环湖镇",
+  "parentDistrictAdcode": "230624",
+  "center": [
+   124.22712,
+   46.75777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062452",
+  "name": "巴彦查干乡",
+  "parentDistrictAdcode": "230624",
+  "center": [
+   124.05738,
+   46.34221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062453",
+  "name": "一心乡",
+  "parentDistrictAdcode": "230624",
+  "center": [
+   124.40255,
+   46.81354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062454",
+  "name": "克尔台乡",
+  "parentDistrictAdcode": "230624",
+  "center": [
+   124.20906,
+   46.9017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062455",
+  "name": "他拉哈镇",
+  "parentDistrictAdcode": "230624",
+  "center": [
+   124.14374,
+   46.16023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062456",
+  "name": "胡吉吐莫镇",
+  "parentDistrictAdcode": "230624",
+  "center": [
+   124.14456,
+   46.45144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062457",
+  "name": "烟筒屯镇",
+  "parentDistrictAdcode": "230624",
+  "center": [
+   124.16552,
+   47.00424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062458",
+  "name": "腰新乡",
+  "parentDistrictAdcode": "230624",
+  "center": [
+   124.07157,
+   45.97253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062459",
+  "name": "大山种羊场",
+  "parentDistrictAdcode": "230624",
+  "center": [
+   123.83609,
+   46.71596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062460",
+  "name": "江湾乡",
+  "parentDistrictAdcode": "230624",
+  "center": [
+   123.91075,
+   46.57853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062461",
+  "name": "绿色草原牧场",
+  "parentDistrictAdcode": "230624",
+  "center": [
+   124.53716,
+   46.48743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062462",
+  "name": "杜尔伯特镇",
+  "parentDistrictAdcode": "230624",
+  "center": [
+   124.44649,
+   46.86619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062463",
+  "name": "道东",
+  "parentDistrictAdcode": "230624",
+  "center": [
+   124.44965,
+   46.87214
+  ],
+  "radiusMeters": 3000
+ }
+]

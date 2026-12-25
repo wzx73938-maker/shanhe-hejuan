@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "15222350",
+  "name": "八一牧场",
+  "parentDistrictAdcode": "152223",
+  "center": [
+   122.45383,
+   46.43044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222351",
+  "name": "阿尔本格勒镇",
+  "parentDistrictAdcode": "152223",
+  "center": [
+   122.49475,
+   47.05793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222352",
+  "name": "巴达尔胡镇",
+  "parentDistrictAdcode": "152223",
+  "center": [
+   122.40716,
+   46.82815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222353",
+  "name": "音德尔镇",
+  "parentDistrictAdcode": "152223",
+  "center": [
+   122.90795,
+   46.72757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222354",
+  "name": "胡尔勒镇",
+  "parentDistrictAdcode": "152223",
+  "center": [
+   122.08425,
+   46.71302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222355",
+  "name": "新林镇",
+  "parentDistrictAdcode": "152223",
+  "center": [
+   122.47992,
+   47.24839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222356",
+  "name": "好力保镇",
+  "parentDistrictAdcode": "152223",
+  "center": [
+   123.27362,
+   46.71285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222357",
+  "name": "努文木仁乡",
+  "parentDistrictAdcode": "152223",
+  "center": [
+   123.60689,
+   46.7524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222358",
+  "name": "阿拉达尔吐苏木",
+  "parentDistrictAdcode": "152223",
+  "center": [
+   121.93589,
+   46.80674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222359",
+  "name": "宝力根花苏木",
+  "parentDistrictAdcode": "152223",
+  "center": [
+   122.03918,
+   46.49071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222360",
+  "name": "巴彦高勒镇",
+  "parentDistrictAdcode": "152223",
+  "center": [
+   122.54056,
+   46.53827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222361",
+  "name": "巴彦扎拉嘎乡",
+  "parentDistrictAdcode": "152223",
+  "center": [
+   122.74917,
+   46.93259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222362",
+  "name": "巴彦乌兰苏木",
+  "parentDistrictAdcode": "152223",
+  "center": [
+   121.93892,
+   46.94001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222363",
+  "name": "图牧吉镇",
+  "parentDistrictAdcode": "152223",
+  "center": [
+   123.00728,
+   46.28865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222364",
+  "name": "种畜场",
+  "parentDistrictAdcode": "152223",
+  "center": [
+   121.82585,
+   46.95301
+  ],
+  "radiusMeters": 3000
+ }
+]

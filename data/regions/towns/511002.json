@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "51100250",
+  "name": "壕子口街道",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   105.03871,
+   29.58479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100251",
+  "name": "玉溪街道",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   105.05456,
+   29.57755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100252",
+  "name": "牌楼街道",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   105.06209,
+   29.57148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100253",
+  "name": "城南街道",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   105.07053,
+   29.5769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100254",
+  "name": "城西街道",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   105.06085,
+   29.58618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100255",
+  "name": "城东街道",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   105.07036,
+   29.58545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100256",
+  "name": "乐贤",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   105.09017,
+   29.5433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100257",
+  "name": "史家镇",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   105.0019,
+   29.63865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100258",
+  "name": "靖民镇",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   104.96472,
+   29.57608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100259",
+  "name": "全安镇",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   104.90929,
+   29.58548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100260",
+  "name": "朝阳镇",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   104.90018,
+   29.54261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100261",
+  "name": "永安镇",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   104.93586,
+   29.5066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100262",
+  "name": "白马镇",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   104.99088,
+   29.52946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100263",
+  "name": "龙门镇",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   105.01898,
+   29.45466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100264",
+  "name": "伏龙",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   104.94455,
+   29.44379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100265",
+  "name": "凌家镇",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   104.90204,
+   29.47616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51100266",
+  "name": "交通街道",
+  "parentDistrictAdcode": "511002",
+  "center": [
+   105.0332,
+   29.57847
+  ],
+  "radiusMeters": 3000
+ }
+]

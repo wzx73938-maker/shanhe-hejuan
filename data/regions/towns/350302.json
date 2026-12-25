@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "35030250",
+  "name": "常太镇",
+  "parentDistrictAdcode": "350302",
+  "center": [
+   118.93616,
+   25.49472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030251",
+  "name": "龙桥街道",
+  "parentDistrictAdcode": "350302",
+  "center": [
+   119.00716,
+   25.46349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030252",
+  "name": "霞林街道",
+  "parentDistrictAdcode": "350302",
+  "center": [
+   118.99459,
+   25.41316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030253",
+  "name": "东海镇",
+  "parentDistrictAdcode": "350302",
+  "center": [
+   118.9264,
+   25.27301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030254",
+  "name": "华亭镇",
+  "parentDistrictAdcode": "350302",
+  "center": [
+   118.89238,
+   25.37865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030255",
+  "name": "灵川镇",
+  "parentDistrictAdcode": "350302",
+  "center": [
+   118.97128,
+   25.29001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030256",
+  "name": "凤凰山街道",
+  "parentDistrictAdcode": "350302",
+  "center": [
+   119.00092,
+   25.42382
+  ],
+  "radiusMeters": 3000
+ }
+]

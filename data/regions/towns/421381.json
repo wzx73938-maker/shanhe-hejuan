@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "42138150",
+  "name": "陈巷镇",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.77329,
+   31.47776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138151",
+  "name": "广水街道",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.99804,
+   31.61922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138152",
+  "name": "李店镇",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.95563,
+   31.51462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138153",
+  "name": "骆店镇",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.78521,
+   31.54524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138154",
+  "name": "太平镇",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.92642,
+   31.45297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138155",
+  "name": "吴店镇",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.65054,
+   31.92654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138156",
+  "name": "平林镇",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.61423,
+   31.41451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138157",
+  "name": "长岭镇",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.58692,
+   31.51164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138158",
+  "name": "马坪镇",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.55525,
+   31.5968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138159",
+  "name": "郝店镇",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.75135,
+   31.79098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138160",
+  "name": "蔡河镇",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.82354,
+   31.72414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138161",
+  "name": "武胜关镇",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   114.02141,
+   31.62194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138162",
+  "name": "十里街道",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.88903,
+   31.61214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138163",
+  "name": "应山街道",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.82487,
+   31.61472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138164",
+  "name": "关庙镇",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.71018,
+   31.70038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138165",
+  "name": "余店镇",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.64047,
+   31.78143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138166",
+  "name": "城郊街道",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   113.81435,
+   31.59531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42138167",
+  "name": "杨寨镇",
+  "parentDistrictAdcode": "421381",
+  "center": [
+   114.02142,
+   31.49119
+  ],
+  "radiusMeters": 3000
+ }
+]

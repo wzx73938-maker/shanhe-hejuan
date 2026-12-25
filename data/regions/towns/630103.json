@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "63010350",
+  "name": "总寨镇",
+  "parentDistrictAdcode": "630103",
+  "center": [
+   101.68691,
+   36.54041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010351",
+  "name": "仓门街街道",
+  "parentDistrictAdcode": "630103",
+  "center": [
+   101.78588,
+   36.61765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010352",
+  "name": "礼让街街道",
+  "parentDistrictAdcode": "630103",
+  "center": [
+   101.78082,
+   36.62648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010353",
+  "name": "南川东路街道",
+  "parentDistrictAdcode": "630103",
+  "center": [
+   101.76353,
+   36.58057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010354",
+  "name": "南川西路街道",
+  "parentDistrictAdcode": "630103",
+  "center": [
+   101.7391,
+   36.60253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010355",
+  "name": "南滩街道",
+  "parentDistrictAdcode": "630103",
+  "center": [
+   101.77944,
+   36.60622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010356",
+  "name": "人民街街道",
+  "parentDistrictAdcode": "630103",
+  "center": [
+   101.7774,
+   36.6187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010357",
+  "name": "饮马街街道",
+  "parentDistrictAdcode": "630103",
+  "center": [
+   101.78962,
+   36.62427
+  ],
+  "radiusMeters": 3000
+ }
+]

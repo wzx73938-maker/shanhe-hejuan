@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "44080250",
+  "name": "北桥街道",
+  "parentDistrictAdcode": "440802",
+  "center": [
+   110.37181,
+   21.30136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080251",
+  "name": "调顺街道",
+  "parentDistrictAdcode": "440802",
+  "center": [
+   110.40805,
+   21.29183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080252",
+  "name": "南桥街道",
+  "parentDistrictAdcode": "440802",
+  "center": [
+   110.37402,
+   21.25389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080253",
+  "name": "沙湾街道",
+  "parentDistrictAdcode": "440802",
+  "center": [
+   110.3884,
+   21.26638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080254",
+  "name": "民主街道",
+  "parentDistrictAdcode": "440802",
+  "center": [
+   110.37136,
+   21.27749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080255",
+  "name": "中山街道",
+  "parentDistrictAdcode": "440802",
+  "center": [
+   110.36207,
+   21.27763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080256",
+  "name": "寸金街道",
+  "parentDistrictAdcode": "440802",
+  "center": [
+   110.35137,
+   21.27286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080257",
+  "name": "中华街道",
+  "parentDistrictAdcode": "440802",
+  "center": [
+   110.35545,
+   21.26614
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "65010650",
+  "name": "北站西路街道",
+  "parentDistrictAdcode": "650106",
+  "center": [
+   87.47274,
+   43.87448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010651",
+  "name": "火车西站片区",
+  "parentDistrictAdcode": "650106",
+  "center": [
+   87.42421,
+   43.87002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010652",
+  "name": "钢城片区",
+  "parentDistrictAdcode": "650106",
+  "center": [
+   87.28877,
+   43.84783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010653",
+  "name": "王家沟街道",
+  "parentDistrictAdcode": "650106",
+  "center": [
+   87.35793,
+   43.87399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010654",
+  "name": "乌昌路街道",
+  "parentDistrictAdcode": "650106",
+  "center": [
+   87.35106,
+   43.9927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010655",
+  "name": "三坪农场",
+  "parentDistrictAdcode": "650106",
+  "center": [
+   87.34617,
+   43.94375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010656",
+  "name": "五一农场",
+  "parentDistrictAdcode": "650106",
+  "center": [
+   87.41654,
+   43.98814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010657",
+  "name": "头屯河农场",
+  "parentDistrictAdcode": "650106",
+  "center": [
+   87.30371,
+   43.87037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010658",
+  "name": "白鸟湖片区",
+  "parentDistrictAdcode": "650106",
+  "center": [
+   87.38975,
+   43.83877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010659",
+  "name": "西湖片区",
+  "parentDistrictAdcode": "650106",
+  "center": [
+   87.46446,
+   43.79161
+  ],
+  "radiusMeters": 3000
+ }
+]

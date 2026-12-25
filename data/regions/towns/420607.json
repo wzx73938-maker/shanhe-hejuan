@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "42060750",
+  "name": "石桥镇",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   111.97677,
+   32.35011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060751",
+  "name": "东津镇",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.23266,
+   32.02602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060752",
+  "name": "古驿镇",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.23816,
+   32.25944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060753",
+  "name": "龙王镇",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   111.97756,
+   32.21057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060754",
+  "name": "双沟镇",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.38429,
+   32.18311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060755",
+  "name": "黄龙镇",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.46351,
+   31.97109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060756",
+  "name": "程河镇",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.44045,
+   32.29107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060757",
+  "name": "朱集镇",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.37285,
+   32.30901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060758",
+  "name": "黄集镇",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.138,
+   32.30793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060759",
+  "name": "张家集镇",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.44265,
+   32.10225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060760",
+  "name": "峪山镇",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.37389,
+   31.98829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060761",
+  "name": "张湾街道",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.19574,
+   32.08329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060762",
+  "name": "刘集街道",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.26082,
+   32.11974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060763",
+  "name": "伙牌镇",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.1349,
+   32.17744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060764",
+  "name": "东津新区",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.22422,
+   32.07036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060765",
+  "name": "东津新镇",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.2745,
+   32.02447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060766",
+  "name": "肖湾街道",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.23519,
+   32.09433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060767",
+  "name": "六两河街道",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.25498,
+   32.08175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060768",
+  "name": "金华街道",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.16589,
+   32.07881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060769",
+  "name": "浩然街道",
+  "parentDistrictAdcode": "420607",
+  "center": [
+   112.21,
+   32.09874
+  ],
+  "radiusMeters": 3000
+ }
+]

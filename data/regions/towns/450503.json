@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "45050350",
+  "name": "福成镇",
+  "parentDistrictAdcode": "450503",
+  "center": [
+   109.3346,
+   21.56724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45050351",
+  "name": "平阳镇",
+  "parentDistrictAdcode": "450503",
+  "center": [
+   109.21269,
+   21.50937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45050352",
+  "name": "银滩镇",
+  "parentDistrictAdcode": "450503",
+  "center": [
+   109.15635,
+   21.41861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45050353",
+  "name": "侨港镇",
+  "parentDistrictAdcode": "450503",
+  "center": [
+   109.12271,
+   21.42265
+  ],
+  "radiusMeters": 3000
+ }
+]

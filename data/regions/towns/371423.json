@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "37142350",
+  "name": "尚堂镇",
+  "parentDistrictAdcode": "371423",
+  "center": [
+   117.42064,
+   37.70822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142351",
+  "name": "徐园子乡",
+  "parentDistrictAdcode": "371423",
+  "center": [
+   117.5593,
+   37.8363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142352",
+  "name": "中丁乡",
+  "parentDistrictAdcode": "371423",
+  "center": [
+   117.4872,
+   37.6941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142353",
+  "name": "严务乡",
+  "parentDistrictAdcode": "371423",
+  "center": [
+   117.47525,
+   37.88466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142354",
+  "name": "东辛店镇",
+  "parentDistrictAdcode": "371423",
+  "center": [
+   117.34698,
+   37.76704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142355",
+  "name": "崔口镇",
+  "parentDistrictAdcode": "371423",
+  "center": [
+   117.52774,
+   37.97419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142356",
+  "name": "常家镇",
+  "parentDistrictAdcode": "371423",
+  "center": [
+   117.49945,
+   37.77754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142357",
+  "name": "庆云镇",
+  "parentDistrictAdcode": "371423",
+  "center": [
+   117.3891,
+   37.78367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142358",
+  "name": "渤海路街道",
+  "parentDistrictAdcode": "371423",
+  "center": [
+   117.38511,
+   37.78506
+  ],
+  "radiusMeters": 3000
+ }
+]

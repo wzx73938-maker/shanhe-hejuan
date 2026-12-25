@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "54022550",
+  "name": "热萨乡",
+  "parentDistrictAdcode": "540225",
+  "center": [
+   88.04933,
+   29.0978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022551",
+  "name": "锡钦乡",
+  "parentDistrictAdcode": "540225",
+  "center": [
+   87.74423,
+   29.05948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022552",
+  "name": "曲下镇",
+  "parentDistrictAdcode": "540225",
+  "center": [
+   87.63438,
+   29.08452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022553",
+  "name": "查务乡",
+  "parentDistrictAdcode": "540225",
+  "center": [
+   87.58526,
+   29.10654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022554",
+  "name": "彭措林乡",
+  "parentDistrictAdcode": "540225",
+  "center": [
+   88.00576,
+   29.37556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022555",
+  "name": "拉孜镇",
+  "parentDistrictAdcode": "540225",
+  "center": [
+   87.6923,
+   29.15557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022556",
+  "name": "柳乡",
+  "parentDistrictAdcode": "540225",
+  "center": [
+   88.20105,
+   29.14654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022557",
+  "name": "曲玛乡",
+  "parentDistrictAdcode": "540225",
+  "center": [
+   87.73454,
+   29.27208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022558",
+  "name": "扎西宗乡",
+  "parentDistrictAdcode": "540225",
+  "center": [
+   87.86104,
+   29.32683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022559",
+  "name": "扎西岗乡",
+  "parentDistrictAdcode": "540225",
+  "center": [
+   88.13614,
+   29.29605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022560",
+  "name": "芒普乡",
+  "parentDistrictAdcode": "540225",
+  "center": [
+   87.63711,
+   28.96961
+  ],
+  "radiusMeters": 3000
+ }
+]

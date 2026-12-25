@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "23078150",
+  "name": "双丰镇",
+  "parentDistrictAdcode": "230781",
+  "center": [
+   127.76077,
+   46.96835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23078151",
+  "name": "桃山镇",
+  "parentDistrictAdcode": "230781",
+  "center": [
+   128.16495,
+   46.9273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23078152",
+  "name": "工农乡",
+  "parentDistrictAdcode": "230781",
+  "center": [
+   127.99743,
+   46.99035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23078153",
+  "name": "年丰乡 년풍향",
+  "parentDistrictAdcode": "230781",
+  "center": [
+   128.02898,
+   46.96554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23078154",
+  "name": "王杨乡",
+  "parentDistrictAdcode": "230781",
+  "center": [
+   127.92597,
+   46.96844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23078155",
+  "name": "铁力林业局",
+  "parentDistrictAdcode": "230781",
+  "center": [
+   128.37038,
+   47.18708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23078156",
+  "name": "铁力镇",
+  "parentDistrictAdcode": "230781",
+  "center": [
+   128.03837,
+   46.98549
+  ],
+  "radiusMeters": 3000
+ }
+]

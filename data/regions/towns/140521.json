@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "14052150",
+  "name": "嘉峰镇",
+  "parentDistrictAdcode": "140521",
+  "center": [
+   112.5287,
+   35.58841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052151",
+  "name": "龙港镇",
+  "parentDistrictAdcode": "140521",
+  "center": [
+   112.18323,
+   35.69235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052152",
+  "name": "端氏镇",
+  "parentDistrictAdcode": "140521",
+  "center": [
+   112.52288,
+   35.6753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052153",
+  "name": "固县乡",
+  "parentDistrictAdcode": "140521",
+  "center": [
+   112.60241,
+   35.79006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052154",
+  "name": "胡底乡",
+  "parentDistrictAdcode": "140521",
+  "center": [
+   112.60805,
+   35.70804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052155",
+  "name": "十里乡",
+  "parentDistrictAdcode": "140521",
+  "center": [
+   112.60154,
+   35.93139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052156",
+  "name": "柿庄镇",
+  "parentDistrictAdcode": "140521",
+  "center": [
+   112.70939,
+   35.87674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052157",
+  "name": "土沃乡",
+  "parentDistrictAdcode": "140521",
+  "center": [
+   112.11546,
+   35.55033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052158",
+  "name": "张村乡",
+  "parentDistrictAdcode": "140521",
+  "center": [
+   112.19789,
+   35.57888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052159",
+  "name": "郑村镇",
+  "parentDistrictAdcode": "140521",
+  "center": [
+   112.58801,
+   35.60953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052160",
+  "name": "郑庄镇",
+  "parentDistrictAdcode": "140521",
+  "center": [
+   112.39444,
+   35.73193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052161",
+  "name": "中村镇",
+  "parentDistrictAdcode": "140521",
+  "center": [
+   111.99221,
+   35.56451
+  ],
+  "radiusMeters": 3000
+ }
+]

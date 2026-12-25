@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "63252150",
+  "name": "倒淌河镇",
+  "parentDistrictAdcode": "632521",
+  "center": [
+   100.97102,
+   36.39758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63252151",
+  "name": "黑马河镇",
+  "parentDistrictAdcode": "632521",
+  "center": [
+   99.77879,
+   36.72964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63252152",
+  "name": "石乃亥镇",
+  "parentDistrictAdcode": "632521",
+  "center": [
+   99.59952,
+   36.99249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63252153",
+  "name": "江西沟镇",
+  "parentDistrictAdcode": "632521",
+  "center": [
+   100.27598,
+   36.61756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63252154",
+  "name": "龙羊峡镇",
+  "parentDistrictAdcode": "632521",
+  "center": [
+   100.91268,
+   36.13253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63252155",
+  "name": "铁盖乡",
+  "parentDistrictAdcode": "632521",
+  "center": [
+   100.68682,
+   36.18225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63252156",
+  "name": "廿地乡",
+  "parentDistrictAdcode": "632521",
+  "center": [
+   100.39241,
+   36.37579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63252157",
+  "name": "沙珠玉乡",
+  "parentDistrictAdcode": "632521",
+  "center": [
+   100.27549,
+   36.26221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63252158",
+  "name": "切吉乡",
+  "parentDistrictAdcode": "632521",
+  "center": [
+   99.68274,
+   36.31463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63252159",
+  "name": "塘格木农场",
+  "parentDistrictAdcode": "632521",
+  "center": [
+   100.10162,
+   36.08323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63252160",
+  "name": "恰卜恰镇 གསེར་ཆེན།",
+  "parentDistrictAdcode": "632521",
+  "center": [
+   100.61836,
+   36.29014
+  ],
+  "radiusMeters": 3000
+ }
+]

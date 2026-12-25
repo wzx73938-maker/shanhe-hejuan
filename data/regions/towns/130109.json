@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "13010950",
+  "name": "贾市庄镇",
+  "parentDistrictAdcode": "130109",
+  "center": [
+   114.94303,
+   37.87686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010951",
+  "name": "兴安镇",
+  "parentDistrictAdcode": "130109",
+  "center": [
+   114.90818,
+   38.03611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010952",
+  "name": "岗上镇",
+  "parentDistrictAdcode": "130109",
+  "center": [
+   114.69586,
+   38.04423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010953",
+  "name": "常安镇",
+  "parentDistrictAdcode": "130109",
+  "center": [
+   114.93435,
+   37.93805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010954",
+  "name": "南孟镇",
+  "parentDistrictAdcode": "130109",
+  "center": [
+   114.77982,
+   38.18135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010955",
+  "name": "廉州镇",
+  "parentDistrictAdcode": "130109",
+  "center": [
+   114.84453,
+   38.03708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010956",
+  "name": "石家庄经济技术开发区",
+  "parentDistrictAdcode": "130109",
+  "center": [
+   114.68342,
+   38.03685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010957",
+  "name": "丘头镇",
+  "parentDistrictAdcode": "130109",
+  "center": [
+   114.69291,
+   37.98753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010958",
+  "name": "九门乡",
+  "parentDistrictAdcode": "130109",
+  "center": [
+   114.73822,
+   38.11121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010959",
+  "name": "张家庄镇",
+  "parentDistrictAdcode": "130109",
+  "center": [
+   114.74253,
+   38.15435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010960",
+  "name": "南营镇",
+  "parentDistrictAdcode": "130109",
+  "center": [
+   114.81611,
+   37.95694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010961",
+  "name": "增村镇",
+  "parentDistrictAdcode": "130109",
+  "center": [
+   114.74474,
+   38.24227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010962",
+  "name": "西关镇",
+  "parentDistrictAdcode": "130109",
+  "center": [
+   114.8009,
+   38.26988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010963",
+  "name": "梅花镇",
+  "parentDistrictAdcode": "130109",
+  "center": [
+   114.82623,
+   37.88886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010964",
+  "name": "南董镇",
+  "parentDistrictAdcode": "130109",
+  "center": [
+   114.77323,
+   38.10259
+  ],
+  "radiusMeters": 3000
+ }
+]

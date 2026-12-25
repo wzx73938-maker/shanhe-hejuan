@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "33108350",
+  "name": "芦浦镇",
+  "parentDistrictAdcode": "331083",
+  "center": [
+   121.24061,
+   28.18886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108351",
+  "name": "龙溪镇",
+  "parentDistrictAdcode": "331083",
+  "center": [
+   121.3099,
+   28.19254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108352",
+  "name": "清港镇",
+  "parentDistrictAdcode": "331083",
+  "center": [
+   121.28846,
+   28.24877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108353",
+  "name": "楚门镇",
+  "parentDistrictAdcode": "331083",
+  "center": [
+   121.29747,
+   28.21658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108354",
+  "name": "大麦屿街道",
+  "parentDistrictAdcode": "331083",
+  "center": [
+   121.16708,
+   28.09341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108355",
+  "name": "玉城街道",
+  "parentDistrictAdcode": "331083",
+  "center": [
+   121.22992,
+   28.1326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108356",
+  "name": "坎门街道",
+  "parentDistrictAdcode": "331083",
+  "center": [
+   121.27298,
+   28.08068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108357",
+  "name": "海山乡",
+  "parentDistrictAdcode": "331083",
+  "center": [
+   121.17046,
+   28.22187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108358",
+  "name": "干江镇",
+  "parentDistrictAdcode": "331083",
+  "center": [
+   121.35067,
+   28.16448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108359",
+  "name": "沙门镇",
+  "parentDistrictAdcode": "331083",
+  "center": [
+   121.38198,
+   28.23719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108360",
+  "name": "鸡山乡",
+  "parentDistrictAdcode": "331083",
+  "center": [
+   121.37052,
+   28.10559
+  ],
+  "radiusMeters": 3000
+ }
+]

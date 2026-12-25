@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "52263401",
+  "name": "西江镇",
+  "parentDistrictAdcode": "522634",
+  "center": [
+   108.1833,
+   26.4833
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "52263402",
+  "name": "丹江镇",
+  "parentDistrictAdcode": "522634",
+  "center": [
+   108.0667,
+   26.3833
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "52263403",
+  "name": "郎德镇",
+  "parentDistrictAdcode": "522634",
+  "center": [
+   108.1333,
+   26.4167
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "52263450",
+  "name": "大塘镇",
+  "parentDistrictAdcode": "522634",
+  "center": [
+   108.06803,
+   26.3198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263451",
+  "name": "达地乡",
+  "parentDistrictAdcode": "522634",
+  "center": [
+   108.17802,
+   26.09952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263452",
+  "name": "桃江乡",
+  "parentDistrictAdcode": "522634",
+  "center": [
+   108.13471,
+   26.27321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263453",
+  "name": "望丰乡",
+  "parentDistrictAdcode": "522634",
+  "center": [
+   108.01357,
+   26.40073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263454",
+  "name": "方祥乡",
+  "parentDistrictAdcode": "522634",
+  "center": [
+   108.27916,
+   26.43785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263455",
+  "name": "永乐镇",
+  "parentDistrictAdcode": "522634",
+  "center": [
+   108.22213,
+   26.22687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263456",
+  "name": "龙头街道",
+  "parentDistrictAdcode": "522634",
+  "center": [
+   108.08993,
+   26.36683
+  ],
+  "radiusMeters": 3000
+ }
+]

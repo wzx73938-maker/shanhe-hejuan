@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "44011450",
+  "name": "梯面镇",
+  "parentDistrictAdcode": "440114",
+  "center": [
+   113.2952,
+   23.55053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011451",
+  "name": "花东镇",
+  "parentDistrictAdcode": "440114",
+  "center": [
+   113.32624,
+   23.43736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011452",
+  "name": "花山镇",
+  "parentDistrictAdcode": "440114",
+  "center": [
+   113.2736,
+   23.43603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011453",
+  "name": "新雅街道",
+  "parentDistrictAdcode": "440114",
+  "center": [
+   113.22086,
+   23.36182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011454",
+  "name": "炭步镇",
+  "parentDistrictAdcode": "440114",
+  "center": [
+   113.10559,
+   23.34202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011455",
+  "name": "新华街道",
+  "parentDistrictAdcode": "440114",
+  "center": [
+   113.21355,
+   23.37056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011456",
+  "name": "狮岭镇",
+  "parentDistrictAdcode": "440114",
+  "center": [
+   113.15385,
+   23.46237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011457",
+  "name": "赤坭镇",
+  "parentDistrictAdcode": "440114",
+  "center": [
+   113.08384,
+   23.38474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011458",
+  "name": "花城街道",
+  "parentDistrictAdcode": "440114",
+  "center": [
+   113.21734,
+   23.40538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011459",
+  "name": "秀全街道",
+  "parentDistrictAdcode": "440114",
+  "center": [
+   113.14495,
+   23.36027
+  ],
+  "radiusMeters": 3000
+ }
+]

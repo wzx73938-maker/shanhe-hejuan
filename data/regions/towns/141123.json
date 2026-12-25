@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "14112350",
+  "name": "蔡家会镇",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   111.03769,
+   38.47557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112351",
+  "name": "高家村镇",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   110.98593,
+   38.48842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112352",
+  "name": "康宁镇",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   111.07134,
+   38.31358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112353",
+  "name": "孟家坪乡",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   110.99812,
+   38.33467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112354",
+  "name": "固贤乡",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   111.1854,
+   38.28073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112355",
+  "name": "东会乡",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   111.26576,
+   38.18463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112356",
+  "name": "奥家湾乡",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   111.20173,
+   38.46684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112357",
+  "name": "恶虎滩乡",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   111.32579,
+   38.51996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112358",
+  "name": "交楼申乡",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   111.29945,
+   38.37649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112359",
+  "name": "魏家滩镇",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   111.12451,
+   38.67449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112360",
+  "name": "瓦塘镇",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   110.99823,
+   38.64738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112361",
+  "name": "圪垯上乡",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   110.6681,
+   38.23306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112362",
+  "name": "贺家会乡",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   110.92587,
+   38.22898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112363",
+  "name": "罗峪口镇",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   110.7592,
+   38.38709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112364",
+  "name": "赵家坪乡",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   110.87258,
+   38.35645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112365",
+  "name": "蔚汾镇",
+  "parentDistrictAdcode": "141123",
+  "center": [
+   111.12754,
+   38.46513
+  ],
+  "radiusMeters": 3000
+ }
+]

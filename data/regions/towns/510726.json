@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "51072650",
+  "name": "擂鼓镇",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.43772,
+   31.78511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072651",
+  "name": "永安镇",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.45412,
+   31.68978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072652",
+  "name": "桂溪镇",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.6409,
+   31.98118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072653",
+  "name": "禹里镇",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.3181,
+   31.85907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072654",
+  "name": "曲山镇",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.45202,
+   31.80621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072655",
+  "name": "永昌镇",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.46918,
+   31.60973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072656",
+  "name": "通泉镇",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.60077,
+   31.76782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072657",
+  "name": "漩坪乡",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.432,
+   31.90388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072658",
+  "name": "陈家坝镇",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.5885,
+   31.92712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072659",
+  "name": "白坭乡",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.41451,
+   31.94152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072660",
+  "name": "小坝镇",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.21198,
+   32.01362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072661",
+  "name": "开坪乡",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.27286,
+   31.94737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072662",
+  "name": "开坪",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.2739,
+   31.94635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072663",
+  "name": "片口乡",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.15189,
+   32.11357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072664",
+  "name": "坝底乡",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.15548,
+   31.84268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072665",
+  "name": "白什乡",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.07139,
+   31.94595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072666",
+  "name": "马槽乡",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.11043,
+   31.89712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072667",
+  "name": "墩上乡",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.16964,
+   31.80208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072668",
+  "name": "桃龙藏族乡",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.14299,
+   31.98647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072669",
+  "name": "都贯乡",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.50619,
+   32.01211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51072670",
+  "name": "青片乡",
+  "parentDistrictAdcode": "510726",
+  "center": [
+   104.01751,
+   32.02516
+  ],
+  "radiusMeters": 3000
+ }
+]

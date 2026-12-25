@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "50012050",
+  "name": "大路街道",
+  "parentDistrictAdcode": "500120",
+  "center": [
+   106.22368,
+   29.72407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50012051",
+  "name": "河边镇",
+  "parentDistrictAdcode": "500120",
+  "center": [
+   106.2012,
+   29.65353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50012052",
+  "name": "八塘镇",
+  "parentDistrictAdcode": "500120",
+  "center": [
+   106.29533,
+   29.83478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50012053",
+  "name": "七塘镇",
+  "parentDistrictAdcode": "500120",
+  "center": [
+   106.2828,
+   29.77795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50012054",
+  "name": "来凤街道",
+  "parentDistrictAdcode": "500120",
+  "center": [
+   106.21493,
+   29.43294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50012055",
+  "name": "丁家街道",
+  "parentDistrictAdcode": "500120",
+  "center": [
+   106.1477,
+   29.40835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50012056",
+  "name": "青杠街道",
+  "parentDistrictAdcode": "500120",
+  "center": [
+   106.23388,
+   29.46513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50012057",
+  "name": "大兴镇",
+  "parentDistrictAdcode": "500120",
+  "center": [
+   106.16314,
+   29.55318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50012058",
+  "name": "正兴镇",
+  "parentDistrictAdcode": "500120",
+  "center": [
+   106.13424,
+   29.45486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50012059",
+  "name": "福禄镇",
+  "parentDistrictAdcode": "500120",
+  "center": [
+   106.13792,
+   29.60526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50012060",
+  "name": "璧城街道",
+  "parentDistrictAdcode": "500120",
+  "center": [
+   106.22777,
+   29.59221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50012061",
+  "name": "璧泉街道",
+  "parentDistrictAdcode": "500120",
+  "center": [
+   106.23067,
+   29.56546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50012062",
+  "name": "广普镇",
+  "parentDistrictAdcode": "500120",
+  "center": [
+   106.14894,
+   29.33079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50012063",
+  "name": "健龙镇",
+  "parentDistrictAdcode": "500120",
+  "center": [
+   106.18916,
+   29.35763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50012064",
+  "name": "三合镇",
+  "parentDistrictAdcode": "500120",
+  "center": [
+   106.1019,
+   29.34503
+  ],
+  "radiusMeters": 3000
+ }
+]

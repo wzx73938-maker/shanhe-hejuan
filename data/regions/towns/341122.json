@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "34112250",
+  "name": "水口镇",
+  "parentDistrictAdcode": "341122",
+  "center": [
+   118.47661,
+   32.32448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112251",
+  "name": "汊河镇",
+  "parentDistrictAdcode": "341122",
+  "center": [
+   118.59382,
+   32.22306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112252",
+  "name": "半塔镇",
+  "parentDistrictAdcode": "341122",
+  "center": [
+   118.58847,
+   32.67549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112253",
+  "name": "三城镇",
+  "parentDistrictAdcode": "341122",
+  "center": [
+   118.44813,
+   32.25467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112254",
+  "name": "大英镇",
+  "parentDistrictAdcode": "341122",
+  "center": [
+   118.60565,
+   32.29873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112255",
+  "name": "雷官镇",
+  "parentDistrictAdcode": "341122",
+  "center": [
+   118.6221,
+   32.34509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112256",
+  "name": "裴集",
+  "parentDistrictAdcode": "341122",
+  "center": [
+   118.65096,
+   32.40445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112257",
+  "name": "施官镇",
+  "parentDistrictAdcode": "341122",
+  "center": [
+   118.57858,
+   32.45867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112258",
+  "name": "张山镇",
+  "parentDistrictAdcode": "341122",
+  "center": [
+   118.50026,
+   32.49499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112259",
+  "name": "舜山镇",
+  "parentDistrictAdcode": "341122",
+  "center": [
+   118.44128,
+   32.53579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112260",
+  "name": "杨郢乡",
+  "parentDistrictAdcode": "341122",
+  "center": [
+   118.46094,
+   32.64588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112261",
+  "name": "新安镇",
+  "parentDistrictAdcode": "341122",
+  "center": [
+   118.43661,
+   32.45231
+  ],
+  "radiusMeters": 3000
+ }
+]

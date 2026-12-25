@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "52263650",
+  "name": "扬武镇",
+  "parentDistrictAdcode": "522636",
+  "center": [
+   107.8743,
+   26.18426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263651",
+  "name": "长青乡",
+  "parentDistrictAdcode": "522636",
+  "center": [
+   107.83217,
+   26.22327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263652",
+  "name": "兴仁镇",
+  "parentDistrictAdcode": "522636",
+  "center": [
+   107.81184,
+   26.31708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263653",
+  "name": "排调镇",
+  "parentDistrictAdcode": "522636",
+  "center": [
+   108.02924,
+   26.18864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263654",
+  "name": "雅灰乡",
+  "parentDistrictAdcode": "522636",
+  "center": [
+   108.0533,
+   26.11348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263655",
+  "name": "南皋乡",
+  "parentDistrictAdcode": "522636",
+  "center": [
+   107.87803,
+   26.39569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263656",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "522636",
+  "center": [
+   107.7977,
+   26.198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263657",
+  "name": "金泉街道",
+  "parentDistrictAdcode": "522636",
+  "center": [
+   107.83081,
+   26.19083
+  ],
+  "radiusMeters": 3000
+ }
+]

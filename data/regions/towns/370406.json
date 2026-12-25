@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "37040650",
+  "name": "冯卯镇",
+  "parentDistrictAdcode": "370406",
+  "center": [
+   117.34134,
+   35.20198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040651",
+  "name": "店子镇",
+  "parentDistrictAdcode": "370406",
+  "center": [
+   117.36585,
+   35.27502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040652",
+  "name": "桑村镇",
+  "parentDistrictAdcode": "370406",
+  "center": [
+   117.32526,
+   35.10279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040653",
+  "name": "水泉镇",
+  "parentDistrictAdcode": "370406",
+  "center": [
+   117.48558,
+   35.17895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040654",
+  "name": "城头镇",
+  "parentDistrictAdcode": "370406",
+  "center": [
+   117.31485,
+   35.14265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040655",
+  "name": "山城街道",
+  "parentDistrictAdcode": "370406",
+  "center": [
+   117.46096,
+   35.08641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040656",
+  "name": "凫城镇",
+  "parentDistrictAdcode": "370406",
+  "center": [
+   117.5066,
+   34.95723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040657",
+  "name": "西集镇",
+  "parentDistrictAdcode": "370406",
+  "center": [
+   117.4363,
+   34.94417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040658",
+  "name": "北庄镇",
+  "parentDistrictAdcode": "370406",
+  "center": [
+   117.66509,
+   34.99153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040659",
+  "name": "徐庄镇",
+  "parentDistrictAdcode": "370406",
+  "center": [
+   117.58544,
+   35.05644
+  ],
+  "radiusMeters": 3000
+ }
+]

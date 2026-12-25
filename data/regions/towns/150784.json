@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "15078450",
+  "name": "黑山头镇",
+  "parentDistrictAdcode": "150784",
+  "center": [
+   119.5786,
+   50.21491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078451",
+  "name": "蒙兀室韦苏木",
+  "parentDistrictAdcode": "150784",
+  "center": [
+   119.90782,
+   51.33966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078452",
+  "name": "莫尔道嘎镇",
+  "parentDistrictAdcode": "150784",
+  "center": [
+   120.77855,
+   51.26717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078453",
+  "name": "恩和乡 Эньхэ",
+  "parentDistrictAdcode": "150784",
+  "center": [
+   119.9165,
+   50.82175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078454",
+  "name": "奇乾乡",
+  "parentDistrictAdcode": "150784",
+  "center": [
+   120.76693,
+   52.18744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078455",
+  "name": "三河乡",
+  "parentDistrictAdcode": "150784",
+  "center": [
+   120.10871,
+   50.45349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078456",
+  "name": "上库力街道",
+  "parentDistrictAdcode": "150784",
+  "center": [
+   120.46483,
+   50.25729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078457",
+  "name": "恩和哈达镇 ᠡᠩᠬᠡ ᠬᠠᠳᠠ",
+  "parentDistrictAdcode": "150784",
+  "center": [
+   121.50839,
+   53.30749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078458",
+  "name": "拉布达林街道",
+  "parentDistrictAdcode": "150784",
+  "center": [
+   120.18239,
+   50.23741
+  ],
+  "radiusMeters": 3000
+ }
+]

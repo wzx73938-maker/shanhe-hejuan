@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "51060450",
+  "name": "罗汉场社区",
+  "parentDistrictAdcode": "510604",
+  "center": [
+   104.64012,
+   31.23659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060451",
+  "name": "新盛镇",
+  "parentDistrictAdcode": "510604",
+  "center": [
+   104.64199,
+   31.26472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060452",
+  "name": "御营镇",
+  "parentDistrictAdcode": "510604",
+  "center": [
+   104.55938,
+   31.3188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060453",
+  "name": "鄢家镇",
+  "parentDistrictAdcode": "510604",
+  "center": [
+   104.56981,
+   31.28457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060454",
+  "name": "蟠龙",
+  "parentDistrictAdcode": "510604",
+  "center": [
+   104.51731,
+   31.2423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060455",
+  "name": "略坪镇",
+  "parentDistrictAdcode": "510604",
+  "center": [
+   104.40227,
+   31.32936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060456",
+  "name": "调元镇",
+  "parentDistrictAdcode": "510604",
+  "center": [
+   104.46504,
+   31.36927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060457",
+  "name": "慧觉",
+  "parentDistrictAdcode": "510604",
+  "center": [
+   104.63281,
+   31.33512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060458",
+  "name": "白马关镇",
+  "parentDistrictAdcode": "510604",
+  "center": [
+   104.45315,
+   31.29112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060459",
+  "name": "万安镇",
+  "parentDistrictAdcode": "510604",
+  "center": [
+   104.5034,
+   31.30198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060460",
+  "name": "金山镇",
+  "parentDistrictAdcode": "510604",
+  "center": [
+   104.54388,
+   31.38664
+  ],
+  "radiusMeters": 3000
+ }
+]

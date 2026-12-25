@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "33118150",
+  "name": "八都镇",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   118.93664,
+   27.97719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118151",
+  "name": "查田镇",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   118.99048,
+   27.87613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118152",
+  "name": "龙南乡",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   119.29717,
+   27.92993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118153",
+  "name": "屏南镇",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   119.08609,
+   27.8379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118154",
+  "name": "上垟镇",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   118.87054,
+   27.96131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118155",
+  "name": "小梅镇",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   118.97702,
+   27.82252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118156",
+  "name": "安仁镇",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   119.34284,
+   28.06205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118157",
+  "name": "兰巨乡",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   119.09641,
+   27.98686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118158",
+  "name": "宝溪乡",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   118.76432,
+   28.00469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118159",
+  "name": "城北乡",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   119.09703,
+   28.21031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118160",
+  "name": "岩樟乡",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   119.00692,
+   28.18923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118161",
+  "name": "住龙镇",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   118.8987,
+   28.17394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118162",
+  "name": "剑池街道",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   119.13158,
+   28.06381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118163",
+  "name": "西街街道",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   119.12678,
+   28.07279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118164",
+  "name": "龙渊街道",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   119.13439,
+   28.07297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118165",
+  "name": "锦溪镇",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   119.01863,
+   28.08277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118166",
+  "name": "鿎石街道",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   119.18941,
+   28.03856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118167",
+  "name": "竹垟乡",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   118.92849,
+   28.00423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33118168",
+  "name": "道太乡",
+  "parentDistrictAdcode": "331181",
+  "center": [
+   119.23811,
+   28.13885
+  ],
+  "radiusMeters": 3000
+ }
+]

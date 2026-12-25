@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "14092350",
+  "name": "峨口镇",
+  "parentDistrictAdcode": "140923",
+  "center": [
+   113.20122,
+   39.13418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092351",
+  "name": "聂营镇",
+  "parentDistrictAdcode": "140923",
+  "center": [
+   113.14387,
+   39.12865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092352",
+  "name": "上磨坊乡",
+  "parentDistrictAdcode": "140923",
+  "center": [
+   113.02665,
+   39.10454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092353",
+  "name": "新高乡",
+  "parentDistrictAdcode": "140923",
+  "center": [
+   112.97451,
+   39.02937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092354",
+  "name": "阳明堡镇",
+  "parentDistrictAdcode": "140923",
+  "center": [
+   112.88253,
+   39.01392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092355",
+  "name": "峪口镇",
+  "parentDistrictAdcode": "140923",
+  "center": [
+   113.05299,
+   39.0553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092356",
+  "name": "雁门关镇",
+  "parentDistrictAdcode": "140923",
+  "center": [
+   112.87751,
+   39.08478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092357",
+  "name": "枣林镇",
+  "parentDistrictAdcode": "140923",
+  "center": [
+   113.08696,
+   39.13223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092358",
+  "name": "上馆镇",
+  "parentDistrictAdcode": "140923",
+  "center": [
+   112.95588,
+   39.05751
+  ],
+  "radiusMeters": 3000
+ }
+]

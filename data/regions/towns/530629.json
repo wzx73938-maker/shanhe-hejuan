@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53062950",
+  "name": "水田镇",
+  "parentDistrictAdcode": "530629",
+  "center": [
+   105.25318,
+   27.75661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062951",
+  "name": "双河乡",
+  "parentDistrictAdcode": "530629",
+  "center": [
+   105.20659,
+   27.86047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062952",
+  "name": "旧城镇",
+  "parentDistrictAdcode": "530629",
+  "center": [
+   105.05514,
+   28.02103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062953",
+  "name": "长安镇",
+  "parentDistrictAdcode": "530629",
+  "center": [
+   104.82072,
+   27.83867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062954",
+  "name": "麟凤镇",
+  "parentDistrictAdcode": "530629",
+  "center": [
+   104.86869,
+   27.85411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062955",
+  "name": "罗布镇",
+  "parentDistrictAdcode": "530629",
+  "center": [
+   105.04835,
+   27.95372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062956",
+  "name": "高田乡",
+  "parentDistrictAdcode": "530629",
+  "center": [
+   105.16771,
+   27.94127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062957",
+  "name": "庙沟镇",
+  "parentDistrictAdcode": "530629",
+  "center": [
+   104.80124,
+   27.8009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062958",
+  "name": "三桃乡",
+  "parentDistrictAdcode": "530629",
+  "center": [
+   104.95228,
+   27.90675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062959",
+  "name": "扎西镇",
+  "parentDistrictAdcode": "530629",
+  "center": [
+   105.04734,
+   27.84337
+  ],
+  "radiusMeters": 3000
+ }
+]

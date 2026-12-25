@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "35092350",
+  "name": "寿山乡",
+  "parentDistrictAdcode": "350923",
+  "center": [
+   119.15698,
+   26.95205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092351",
+  "name": "岭下乡",
+  "parentDistrictAdcode": "350923",
+  "center": [
+   118.96629,
+   27.0745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092352",
+  "name": "双溪镇",
+  "parentDistrictAdcode": "350923",
+  "center": [
+   119.04689,
+   27.01876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092353",
+  "name": "棠口镇",
+  "parentDistrictAdcode": "350923",
+  "center": [
+   119.01707,
+   26.95357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092354",
+  "name": "长桥镇",
+  "parentDistrictAdcode": "350923",
+  "center": [
+   118.84795,
+   26.82111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092355",
+  "name": "甘棠乡",
+  "parentDistrictAdcode": "350923",
+  "center": [
+   118.94237,
+   26.79289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092356",
+  "name": "黛溪镇",
+  "parentDistrictAdcode": "350923",
+  "center": [
+   119.11924,
+   26.81146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092357",
+  "name": "路下乡",
+  "parentDistrictAdcode": "350923",
+  "center": [
+   118.81783,
+   26.92506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092358",
+  "name": "熙岭乡",
+  "parentDistrictAdcode": "350923",
+  "center": [
+   119.05504,
+   26.81154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092359",
+  "name": "屏城乡",
+  "parentDistrictAdcode": "350923",
+  "center": [
+   118.98585,
+   26.90298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092360",
+  "name": "古峰镇",
+  "parentDistrictAdcode": "350923",
+  "center": [
+   118.98779,
+   26.91013
+  ],
+  "radiusMeters": 3000
+ }
+]

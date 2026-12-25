@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "61100250",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   109.95914,
+   33.96839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100251",
+  "name": "大荆镇",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   109.86925,
+   34.05669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100252",
+  "name": "腰市镇",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   109.94159,
+   34.05631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100253",
+  "name": "麻街镇",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   109.83446,
+   33.94089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100254",
+  "name": "杨峪河镇",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   109.87873,
+   33.86044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100255",
+  "name": "杨斜镇",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   109.67743,
+   33.85667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100256",
+  "name": "三岔河镇",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   109.69224,
+   33.96539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100257",
+  "name": "刘湾街道",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   109.94868,
+   33.84608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100258",
+  "name": "夜村镇",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   110.13636,
+   33.76492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100259",
+  "name": "沙河子镇",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   110.03023,
+   33.82242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100260",
+  "name": "北宽坪镇",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   110.15099,
+   33.90372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100261",
+  "name": "城关街道",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   109.94437,
+   33.86402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100262",
+  "name": "陈塬街道",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   109.91356,
+   33.88713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100263",
+  "name": "大赵峪街道",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   109.9703,
+   33.86114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100264",
+  "name": "黑山镇",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   109.78818,
+   33.71818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100265",
+  "name": "闫村镇",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   109.82556,
+   33.7168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100266",
+  "name": "金陵寺镇",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   109.80252,
+   33.89024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61100267",
+  "name": "牧护关镇",
+  "parentDistrictAdcode": "611002",
+  "center": [
+   109.73564,
+   34.00809
+  ],
+  "radiusMeters": 3000
+ }
+]

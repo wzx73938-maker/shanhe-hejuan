@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "23082650",
+  "name": "悦来镇",
+  "parentDistrictAdcode": "230826",
+  "center": [
+   130.72347,
+   47.02246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082651",
+  "name": "东河乡",
+  "parentDistrictAdcode": "230826",
+  "center": [
+   131.30878,
+   47.12106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082652",
+  "name": "星火乡 성화향",
+  "parentDistrictAdcode": "230826",
+  "center": [
+   130.61014,
+   46.90928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082653",
+  "name": "新城镇",
+  "parentDistrictAdcode": "230826",
+  "center": [
+   131.11762,
+   47.12728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082654",
+  "name": "苏家店镇",
+  "parentDistrictAdcode": "230826",
+  "center": [
+   130.7908,
+   46.90513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082655",
+  "name": "四马架镇",
+  "parentDistrictAdcode": "230826",
+  "center": [
+   130.62532,
+   46.77179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082656",
+  "name": "梨丰乡",
+  "parentDistrictAdcode": "230826",
+  "center": [
+   131.17078,
+   47.06783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082657",
+  "name": "横头山镇",
+  "parentDistrictAdcode": "230826",
+  "center": [
+   130.59074,
+   46.67042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082658",
+  "name": "创业乡",
+  "parentDistrictAdcode": "230826",
+  "center": [
+   130.64987,
+   46.91753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082659",
+  "name": "宝山农场",
+  "parentDistrictAdcode": "230826",
+  "center": [
+   130.88053,
+   46.99098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082660",
+  "name": "江川农场",
+  "parentDistrictAdcode": "230826",
+  "center": [
+   130.93236,
+   47.12991
+  ],
+  "radiusMeters": 3000
+ }
+]

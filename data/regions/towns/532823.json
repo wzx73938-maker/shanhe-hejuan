@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "53282350",
+  "name": "勐仑镇 ᦵᦙᦲᧂ ᦓᦳᧃ ᦵᦈᦲᧃᧈ",
+  "parentDistrictAdcode": "532823",
+  "center": [
+   101.24894,
+   21.93487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282351",
+  "name": "易武镇 ᦀᦲᦰ ᦇᦴ ᦵᦈᦲᧃᧈ",
+  "parentDistrictAdcode": "532823",
+  "center": [
+   101.47096,
+   21.97846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282352",
+  "name": "磨憨镇 ᦢᦸᧈ ᦠᦱᧃ ᦵᦈᦲᧃᧈ",
+  "parentDistrictAdcode": "532823",
+  "center": [
+   101.6891,
+   21.18814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282353",
+  "name": "勐捧农场三分场",
+  "parentDistrictAdcode": "532823",
+  "center": [
+   101.28717,
+   21.60701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282354",
+  "name": "勐捧镇 ᦵᦙᦲᧂ ᦘᦳᧂ ᦵᦈᦲᧃᧈ",
+  "parentDistrictAdcode": "532823",
+  "center": [
+   101.30712,
+   21.45075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282355",
+  "name": "勐捧农场",
+  "parentDistrictAdcode": "532823",
+  "center": [
+   101.33984,
+   21.41015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282356",
+  "name": "勐满镇 ᦵᦙᦲᧂ ᦙᦱᧂ ᦵᦈᦲᧃᧈ",
+  "parentDistrictAdcode": "532823",
+  "center": [
+   101.30274,
+   21.29555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282357",
+  "name": "勐醒农场",
+  "parentDistrictAdcode": "532823",
+  "center": [
+   101.35347,
+   21.88441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282358",
+  "name": "关累镇 ᦂᦸᧃ ᦵᦟᧀ ᦵᦈᦲᧃᧈ",
+  "parentDistrictAdcode": "532823",
+  "center": [
+   101.28778,
+   21.69745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282359",
+  "name": "勐伴镇 ᦵᦙᦲᧂ ᦢᦱᧃᧈ ᦵᦈᦲᧃᧈ",
+  "parentDistrictAdcode": "532823",
+  "center": [
+   101.64699,
+   21.73296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282360",
+  "name": "勐腊农场",
+  "parentDistrictAdcode": "532823",
+  "center": [
+   101.56657,
+   21.47258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282361",
+  "name": "勐腊镇 ᦵᦙᦲᧂ ᦟᦱᧉ ᦵᦈᦲᧃᧈ",
+  "parentDistrictAdcode": "532823",
+  "center": [
+   101.57,
+   21.48517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282362",
+  "name": "勐满农场",
+  "parentDistrictAdcode": "532823",
+  "center": [
+   101.31659,
+   21.39281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282363",
+  "name": "象明彝族乡",
+  "parentDistrictAdcode": "532823",
+  "center": [
+   101.31103,
+   22.12564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282364",
+  "name": "瑶区瑶族乡",
+  "parentDistrictAdcode": "532823",
+  "center": [
+   101.54434,
+   21.7237
+  ],
+  "radiusMeters": 3000
+ }
+]

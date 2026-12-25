@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "37040250",
+  "name": "永安镇",
+  "parentDistrictAdcode": "370402",
+  "center": [
+   117.52368,
+   34.82111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040251",
+  "name": "西王庄镇",
+  "parentDistrictAdcode": "370402",
+  "center": [
+   117.6234,
+   34.81818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040252",
+  "name": "矿区街道",
+  "parentDistrictAdcode": "370402",
+  "center": [
+   117.57304,
+   34.86991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040253",
+  "name": "齐村镇",
+  "parentDistrictAdcode": "370402",
+  "center": [
+   117.55159,
+   34.8898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040254",
+  "name": "孟庄镇",
+  "parentDistrictAdcode": "370402",
+  "center": [
+   117.60586,
+   34.88657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040255",
+  "name": "税郭镇",
+  "parentDistrictAdcode": "370402",
+  "center": [
+   117.7093,
+   34.84223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040256",
+  "name": "龙山路街道",
+  "parentDistrictAdcode": "370402",
+  "center": [
+   117.55498,
+   34.85958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040257",
+  "name": "中心街街道",
+  "parentDistrictAdcode": "370402",
+  "center": [
+   117.5687,
+   34.86846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040258",
+  "name": "垎塔埠街道",
+  "parentDistrictAdcode": "370402",
+  "center": [
+   117.57197,
+   34.82007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040259",
+  "name": "光明路街道",
+  "parentDistrictAdcode": "370402",
+  "center": [
+   117.57325,
+   34.8428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040260",
+  "name": "文化路街道",
+  "parentDistrictAdcode": "370402",
+  "center": [
+   117.57331,
+   34.85256
+  ],
+  "radiusMeters": 3000
+ }
+]

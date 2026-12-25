@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "63010450",
+  "name": "彭家寨镇",
+  "parentDistrictAdcode": "630104",
+  "center": [
+   101.70359,
+   36.6401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010451",
+  "name": "古城台街道",
+  "parentDistrictAdcode": "630104",
+  "center": [
+   101.75666,
+   36.62632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010452",
+  "name": "虎台街道",
+  "parentDistrictAdcode": "630104",
+  "center": [
+   101.73925,
+   36.62964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010453",
+  "name": "胜利路街道",
+  "parentDistrictAdcode": "630104",
+  "center": [
+   101.76182,
+   36.63489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010454",
+  "name": "西关大街街道",
+  "parentDistrictAdcode": "630104",
+  "center": [
+   101.76634,
+   36.62164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010455",
+  "name": "兴海路街道",
+  "parentDistrictAdcode": "630104",
+  "center": [
+   101.77417,
+   36.63135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010456",
+  "name": "文汇路街道",
+  "parentDistrictAdcode": "630104",
+  "center": [
+   101.73447,
+   36.64658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010457",
+  "name": "通海路街道",
+  "parentDistrictAdcode": "630104",
+  "center": [
+   101.67666,
+   36.64934
+  ],
+  "radiusMeters": 3000
+ }
+]

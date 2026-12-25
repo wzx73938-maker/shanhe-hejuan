@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "35042750",
+  "name": "凤岗街道",
+  "parentDistrictAdcode": "350427",
+  "center": [
+   117.78198,
+   26.38983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042751",
+  "name": "高砂镇",
+  "parentDistrictAdcode": "350427",
+  "center": [
+   117.91089,
+   26.42493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042752",
+  "name": "青州镇",
+  "parentDistrictAdcode": "350427",
+  "center": [
+   117.98013,
+   26.53153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042753",
+  "name": "大洛镇",
+  "parentDistrictAdcode": "350427",
+  "center": [
+   117.79439,
+   26.2477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042754",
+  "name": "富口镇",
+  "parentDistrictAdcode": "350427",
+  "center": [
+   117.69528,
+   26.4456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042755",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "350427",
+  "center": [
+   117.78225,
+   26.55873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042756",
+  "name": "湖源乡",
+  "parentDistrictAdcode": "350427",
+  "center": [
+   117.77459,
+   26.12624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042757",
+  "name": "虬江街道",
+  "parentDistrictAdcode": "350427",
+  "center": [
+   117.80454,
+   26.38639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042758",
+  "name": "夏茂镇",
+  "parentDistrictAdcode": "350427",
+  "center": [
+   117.67078,
+   26.57306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042759",
+  "name": "南霞乡",
+  "parentDistrictAdcode": "350427",
+  "center": [
+   117.87927,
+   26.2774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042760",
+  "name": "南阳乡",
+  "parentDistrictAdcode": "350427",
+  "center": [
+   117.9743,
+   26.35325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042761",
+  "name": "郑湖乡",
+  "parentDistrictAdcode": "350427",
+  "center": [
+   118.02711,
+   26.36046
+  ],
+  "radiusMeters": 3000
+ }
+]

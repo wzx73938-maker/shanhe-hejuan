@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "51011350",
+  "name": "祥福",
+  "parentDistrictAdcode": "510113",
+  "center": [
+   104.28245,
+   30.82441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011351",
+  "name": "日新",
+  "parentDistrictAdcode": "510113",
+  "center": [
+   104.29649,
+   30.79892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011352",
+  "name": "大同街道",
+  "parentDistrictAdcode": "510113",
+  "center": [
+   104.29628,
+   30.86902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011353",
+  "name": "清泉镇",
+  "parentDistrictAdcode": "510113",
+  "center": [
+   104.39425,
+   30.74647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011354",
+  "name": "弥牟镇",
+  "parentDistrictAdcode": "510113",
+  "center": [
+   104.2031,
+   30.88152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011355",
+  "name": "姚渡镇",
+  "parentDistrictAdcode": "510113",
+  "center": [
+   104.35091,
+   30.82535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011356",
+  "name": "城厢镇",
+  "parentDistrictAdcode": "510113",
+  "center": [
+   104.31825,
+   30.85428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011357",
+  "name": "人和",
+  "parentDistrictAdcode": "510113",
+  "center": [
+   104.42975,
+   30.70035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011358",
+  "name": "龙王镇",
+  "parentDistrictAdcode": "510113",
+  "center": [
+   104.28783,
+   30.77141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011359",
+  "name": "福洪镇",
+  "parentDistrictAdcode": "510113",
+  "center": [
+   104.33421,
+   30.7368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011360",
+  "name": "大弯街道",
+  "parentDistrictAdcode": "510113",
+  "center": [
+   104.24623,
+   30.88588
+  ],
+  "radiusMeters": 3000
+ }
+]

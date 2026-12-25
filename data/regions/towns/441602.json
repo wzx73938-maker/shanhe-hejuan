@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "44160250",
+  "name": "高埔岗街道",
+  "parentDistrictAdcode": "441602",
+  "center": [
+   114.63424,
+   23.61716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44160251",
+  "name": "城东街道",
+  "parentDistrictAdcode": "441602",
+  "center": [
+   114.72284,
+   23.72043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44160252",
+  "name": "源西街道",
+  "parentDistrictAdcode": "441602",
+  "center": [
+   114.67152,
+   23.76095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44160253",
+  "name": "新江街道",
+  "parentDistrictAdcode": "441602",
+  "center": [
+   114.69178,
+   23.7355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44160254",
+  "name": "东埔街道",
+  "parentDistrictAdcode": "441602",
+  "center": [
+   114.70883,
+   23.75414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44160255",
+  "name": "源南镇",
+  "parentDistrictAdcode": "441602",
+  "center": [
+   114.63546,
+   23.68554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44160256",
+  "name": "上城街道",
+  "parentDistrictAdcode": "441602",
+  "center": [
+   114.69712,
+   23.73603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44160257",
+  "name": "埔前镇",
+  "parentDistrictAdcode": "441602",
+  "center": [
+   114.61515,
+   23.57027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44160258",
+  "name": "河源市高新技术开发区",
+  "parentDistrictAdcode": "441602",
+  "center": [
+   114.6645,
+   23.62119
+  ],
+  "radiusMeters": 3000
+ }
+]

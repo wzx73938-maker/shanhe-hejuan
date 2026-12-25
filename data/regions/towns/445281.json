@@ -1,0 +1,262 @@
+[
+ {
+  "adcode": "44528150",
+  "name": "梅林镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   115.99152,
+   23.24174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528151",
+  "name": "占陇镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.26402,
+   23.28537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528152",
+  "name": "高埔镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   115.96734,
+   23.15932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528153",
+  "name": "船埔镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   115.8912,
+   23.2225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528154",
+  "name": "大坪镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   115.84692,
+   23.17934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528155",
+  "name": "里湖镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.04374,
+   23.35678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528156",
+  "name": "云落镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.08388,
+   23.24732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528157",
+  "name": "大南山街道",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.1725,
+   23.27294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528158",
+  "name": "南径镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.29619,
+   23.34616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528159",
+  "name": "南溪镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.24776,
+   23.49483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528160",
+  "name": "广太镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.28496,
+   23.46212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528161",
+  "name": "麒麟镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.28474,
+   23.37721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528162",
+  "name": "洪阳镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.22271,
+   23.43497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528163",
+  "name": "赤岗镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.17812,
+   23.43255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528164",
+  "name": "大坝镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.18232,
+   23.36749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528165",
+  "name": "梅塘镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.08858,
+   23.35219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528166",
+  "name": "燎原街道",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.16057,
+   23.3338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528167",
+  "name": "池尾街道",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.1421,
+   23.31108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528168",
+  "name": "流沙东街道",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.19141,
+   23.30556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528169",
+  "name": "流沙南街道",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.17957,
+   23.28734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528170",
+  "name": "流沙北街道",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.1611,
+   23.30579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528171",
+  "name": "流沙西街道",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.15453,
+   23.29793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528172",
+  "name": "军埠镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.26561,
+   23.2579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528173",
+  "name": "下架山镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   116.24341,
+   23.25557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528174",
+  "name": "鲘溪乡",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   115.80278,
+   23.18566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44528175",
+  "name": "普侨镇",
+  "parentDistrictAdcode": "445281",
+  "center": [
+   115.98408,
+   23.33316
+  ],
+  "radiusMeters": 3000
+ }
+]

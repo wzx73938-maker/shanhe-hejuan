@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "23040350",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "230403",
+  "center": [
+   130.26916,
+   47.30789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040351",
+  "name": "湖滨街道",
+  "parentDistrictAdcode": "230403",
+  "center": [
+   130.27737,
+   47.34533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040352",
+  "name": "解放街道",
+  "parentDistrictAdcode": "230403",
+  "center": [
+   130.27169,
+   47.32851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040353",
+  "name": "团结街道",
+  "parentDistrictAdcode": "230403",
+  "center": [
+   130.2841,
+   47.33478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040354",
+  "name": "新南街道",
+  "parentDistrictAdcode": "230403",
+  "center": [
+   130.26675,
+   47.32141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040355",
+  "name": "育才街道",
+  "parentDistrictAdcode": "230403",
+  "center": [
+   130.28028,
+   47.32165
+  ],
+  "radiusMeters": 3000
+ }
+]

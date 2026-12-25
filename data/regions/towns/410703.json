@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "41070350",
+  "name": "平原乡",
+  "parentDistrictAdcode": "410703",
+  "center": [
+   113.84838,
+   35.25488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070351",
+  "name": "健康路街道",
+  "parentDistrictAdcode": "410703",
+  "center": [
+   113.8645,
+   35.29938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070352",
+  "name": "解放路街道",
+  "parentDistrictAdcode": "410703",
+  "center": [
+   113.86871,
+   35.30811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070353",
+  "name": "南桥街道",
+  "parentDistrictAdcode": "410703",
+  "center": [
+   113.86435,
+   35.28656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070354",
+  "name": "胜利路街道",
+  "parentDistrictAdcode": "410703",
+  "center": [
+   113.87341,
+   35.26821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070355",
+  "name": "铁西街道",
+  "parentDistrictAdcode": "410703",
+  "center": [
+   113.85087,
+   35.30166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070356",
+  "name": "中同街街道",
+  "parentDistrictAdcode": "410703",
+  "center": [
+   113.84645,
+   35.31011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070357",
+  "name": "自由路街道",
+  "parentDistrictAdcode": "410703",
+  "center": [
+   113.86211,
+   35.30847
+  ],
+  "radiusMeters": 3000
+ }
+]

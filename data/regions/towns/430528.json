@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "43052850",
+  "name": "一渡水镇",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   111.21058,
+   26.62835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052851",
+  "name": "靖位乡",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   111.1711,
+   26.51189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052852",
+  "name": "巡田乡",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   111.18932,
+   26.67902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052853",
+  "name": "回龙寺镇",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   111.11245,
+   26.74121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052854",
+  "name": "马头桥镇",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   111.04525,
+   26.76836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052855",
+  "name": "飞仙桥",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   110.79892,
+   26.43612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052856",
+  "name": "金石镇",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   110.85375,
+   26.43114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052857",
+  "name": "白沙",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   110.9226,
+   26.50443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052858",
+  "name": "崀山镇",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   110.79119,
+   26.29145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052859",
+  "name": "黄龙镇",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   110.9609,
+   26.53543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052860",
+  "name": "清江桥乡",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   110.99468,
+   26.60258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052861",
+  "name": "安山乡",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   110.92557,
+   26.69048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052862",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   110.90663,
+   26.63114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052863",
+  "name": "丰田乡",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   111.05063,
+   26.86776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052864",
+  "name": "水庙镇",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   110.72117,
+   26.46153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052865",
+  "name": "黄金乡",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   110.55597,
+   26.42349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052866",
+  "name": "麻林乡",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   110.6434,
+   26.4579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052867",
+  "name": "万塘乡",
+  "parentDistrictAdcode": "430528",
+  "center": [
+   110.75849,
+   26.54008
+  ],
+  "radiusMeters": 3000
+ }
+]

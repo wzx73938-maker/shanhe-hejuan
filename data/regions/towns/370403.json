@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "37040350",
+  "name": "陶庄镇",
+  "parentDistrictAdcode": "370403",
+  "center": [
+   117.35293,
+   34.87051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040351",
+  "name": "兴仁街道",
+  "parentDistrictAdcode": "370403",
+  "center": [
+   117.28013,
+   34.82612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040352",
+  "name": "临城街道",
+  "parentDistrictAdcode": "370403",
+  "center": [
+   117.26299,
+   34.8037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040353",
+  "name": "沙沟镇",
+  "parentDistrictAdcode": "370403",
+  "center": [
+   117.28527,
+   34.7321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040354",
+  "name": "周营镇",
+  "parentDistrictAdcode": "370403",
+  "center": [
+   117.39965,
+   34.67449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040355",
+  "name": "常庄街道",
+  "parentDistrictAdcode": "370403",
+  "center": [
+   117.26928,
+   34.77219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040356",
+  "name": "邹坞镇",
+  "parentDistrictAdcode": "370403",
+  "center": [
+   117.42546,
+   34.85546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040357",
+  "name": "兴城街道",
+  "parentDistrictAdcode": "370403",
+  "center": [
+   117.36085,
+   34.82612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040358",
+  "name": "张范街道",
+  "parentDistrictAdcode": "370403",
+  "center": [
+   117.43435,
+   34.8341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040359",
+  "name": "新城街道",
+  "parentDistrictAdcode": "370403",
+  "center": [
+   117.30536,
+   34.79544
+  ],
+  "radiusMeters": 3000
+ }
+]

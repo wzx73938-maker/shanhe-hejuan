@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "53250250",
+  "name": "乐白道街道",
+  "parentDistrictAdcode": "532502",
+  "center": [
+   103.27568,
+   23.70105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250251",
+  "name": "羊街乡",
+  "parentDistrictAdcode": "532502",
+  "center": [
+   103.36582,
+   23.58029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250252",
+  "name": "小龙潭镇",
+  "parentDistrictAdcode": "532502",
+  "center": [
+   103.16085,
+   23.7852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250253",
+  "name": "碑格乡",
+  "parentDistrictAdcode": "532502",
+  "center": [
+   103.57575,
+   23.67864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250254",
+  "name": "大庄回族乡",
+  "parentDistrictAdcode": "532502",
+  "center": [
+   103.37904,
+   23.601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250255",
+  "name": "灵泉街道",
+  "parentDistrictAdcode": "532502",
+  "center": [
+   103.24583,
+   23.70453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250256",
+  "name": "中和营镇",
+  "parentDistrictAdcode": "532502",
+  "center": [
+   103.61776,
+   23.76462
+  ],
+  "radiusMeters": 3000
+ }
+]

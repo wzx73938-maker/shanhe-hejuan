@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37060250",
+  "name": "黄务街道",
+  "parentDistrictAdcode": "370602",
+  "center": [
+   121.34605,
+   37.46821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37060251",
+  "name": "世回尧街道",
+  "parentDistrictAdcode": "370602",
+  "center": [
+   121.3698,
+   37.51291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37060252",
+  "name": "只楚街道",
+  "parentDistrictAdcode": "370602",
+  "center": [
+   121.30263,
+   37.53532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37060253",
+  "name": "芝罘岛街道",
+  "parentDistrictAdcode": "370602",
+  "center": [
+   121.3718,
+   37.61023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37060254",
+  "name": "幸福街道",
+  "parentDistrictAdcode": "370602",
+  "center": [
+   121.34737,
+   37.57833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37060255",
+  "name": "奇山街道",
+  "parentDistrictAdcode": "370602",
+  "center": [
+   121.40247,
+   37.52763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37060256",
+  "name": "东山街道",
+  "parentDistrictAdcode": "370602",
+  "center": [
+   121.40298,
+   37.53434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37060257",
+  "name": "向阳街道",
+  "parentDistrictAdcode": "370602",
+  "center": [
+   121.39961,
+   37.53479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37060258",
+  "name": "毓璜顶街道",
+  "parentDistrictAdcode": "370602",
+  "center": [
+   121.38381,
+   37.53909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37060259",
+  "name": "白石街道",
+  "parentDistrictAdcode": "370602",
+  "center": [
+   121.36559,
+   37.53294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37060260",
+  "name": "通伸街道",
+  "parentDistrictAdcode": "370602",
+  "center": [
+   121.36216,
+   37.54723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37060261",
+  "name": "凤凰台街道",
+  "parentDistrictAdcode": "370602",
+  "center": [
+   121.32713,
+   37.53961
+  ],
+  "radiusMeters": 3000
+ }
+]

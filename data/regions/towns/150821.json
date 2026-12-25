@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "15082150",
+  "name": "银定图镇",
+  "parentDistrictAdcode": "150821",
+  "center": [
+   107.74544,
+   41.1452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082151",
+  "name": "和胜乡",
+  "parentDistrictAdcode": "150821",
+  "center": [
+   108.45445,
+   41.09411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082152",
+  "name": "胜丰镇",
+  "parentDistrictAdcode": "150821",
+  "center": [
+   108.3875,
+   41.04141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082153",
+  "name": "塔尔湖镇",
+  "parentDistrictAdcode": "150821",
+  "center": [
+   107.88872,
+   41.08457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082154",
+  "name": "复兴镇",
+  "parentDistrictAdcode": "150821",
+  "center": [
+   107.94952,
+   40.93985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082155",
+  "name": "隆兴昌镇",
+  "parentDistrictAdcode": "150821",
+  "center": [
+   108.27142,
+   41.0989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082156",
+  "name": "天吉泰镇",
+  "parentDistrictAdcode": "150821",
+  "center": [
+   107.7066,
+   40.8874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082157",
+  "name": "巴彦套海镇",
+  "parentDistrictAdcode": "150821",
+  "center": [
+   108.05311,
+   40.91439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082158",
+  "name": "新公中镇",
+  "parentDistrictAdcode": "150821",
+  "center": [
+   108.0561,
+   41.08407
+  ],
+  "radiusMeters": 3000
+ }
+]

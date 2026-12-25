@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "65020450",
+  "name": "金龙镇街道",
+  "parentDistrictAdcode": "650204",
+  "center": [
+   84.998,
+   45.58231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65020451",
+  "name": "三平路街道",
+  "parentDistrictAdcode": "650204",
+  "center": [
+   85.04625,
+   45.62174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65020452",
+  "name": "中兴路街道",
+  "parentDistrictAdcode": "650204",
+  "center": [
+   85.11791,
+   45.68855
+  ],
+  "radiusMeters": 3000
+ }
+]

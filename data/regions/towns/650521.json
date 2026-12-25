@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "65052150",
+  "name": "奎苏镇 كۇيسۇ / كۇيسۋ",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   93.42553,
+   43.53448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052151",
+  "name": "博尔羌吉镇 بورچۇنجى / بورشونجى",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   92.47415,
+   44.11607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052152",
+  "name": "大河镇 داخې / داحى",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   93.10533,
+   43.71363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052153",
+  "name": "八墙子乡 باچاڭزى / باچياڭزى",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   93.36026,
+   43.70167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052154",
+  "name": "大红柳峡乡 چوڭ قۇلىنچەرى / ۇلكەن قۇلىنشارى",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   91.74083,
+   44.17674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052155",
+  "name": "海子沿乡 كۆلياقا / كولبويى",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   92.81148,
+   43.59355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052156",
+  "name": "花园乡 خۇايۈەن / حۋايۋان",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   93.00695,
+   43.60593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052157",
+  "name": "三塘湖镇 سەنتاڭخۇ / سانتاڭحۋ",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   93.33352,
+   44.24015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052158",
+  "name": "萨尔乔克乡 سارچوقا / سارشوقى",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   92.61036,
+   43.59054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052159",
+  "name": "石人子乡 شىرىنزا / شىرىنزى",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   93.17626,
+   43.6104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052160",
+  "name": "下涝坝乡 شيالوبا / شيالاۋبا",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   91.64568,
+   43.80643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052161",
+  "name": "良种繁育场",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   93.2384,
+   43.65051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052162",
+  "name": "黄土场开发区 خۇاڭتۇچاڭ تەرەققىيات رايونى / سارى دالا اشۋ رايونى",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   92.65401,
+   43.64114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052163",
+  "name": "兵团红山农场 قىزىلتاغ / قىزىلتاۋ",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   93.32215,
+   43.59428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052164",
+  "name": "红星一牧场（旧）",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   93.04198,
+   43.60595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65052165",
+  "name": "巴里坤镇 باركۆل بازىرى / باركول قالاشىعى",
+  "parentDistrictAdcode": "650521",
+  "center": [
+   93.01023,
+   43.60116
+  ],
+  "radiusMeters": 3000
+ }
+]

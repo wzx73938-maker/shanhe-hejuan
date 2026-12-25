@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61062850",
+  "name": "牛武镇",
+  "parentDistrictAdcode": "610628",
+  "center": [
+   109.50184,
+   36.07313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062851",
+  "name": "北道德乡",
+  "parentDistrictAdcode": "610628",
+  "center": [
+   109.15098,
+   35.98197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062852",
+  "name": "张村驿镇",
+  "parentDistrictAdcode": "610628",
+  "center": [
+   109.13683,
+   35.89224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062853",
+  "name": "寺仙镇",
+  "parentDistrictAdcode": "610628",
+  "center": [
+   109.18627,
+   35.79609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062854",
+  "name": "直罗镇",
+  "parentDistrictAdcode": "610628",
+  "center": [
+   109.00648,
+   35.95835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062855",
+  "name": "张家湾镇",
+  "parentDistrictAdcode": "610628",
+  "center": [
+   108.78497,
+   36.08407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062856",
+  "name": "羊泉镇",
+  "parentDistrictAdcode": "610628",
+  "center": [
+   109.26463,
+   35.93761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062857",
+  "name": "茶坊街道",
+  "parentDistrictAdcode": "610628",
+  "center": [
+   109.39555,
+   36.00159
+  ],
+  "radiusMeters": 3000
+ }
+]

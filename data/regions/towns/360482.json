@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "36048250",
+  "name": "江益镇",
+  "parentDistrictAdcode": "360482",
+  "center": [
+   115.77963,
+   29.20847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048251",
+  "name": "甘露镇",
+  "parentDistrictAdcode": "360482",
+  "center": [
+   115.76971,
+   29.25644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048252",
+  "name": "泽泉乡",
+  "parentDistrictAdcode": "360482",
+  "center": [
+   115.85172,
+   29.32019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048253",
+  "name": "苏家垱乡",
+  "parentDistrictAdcode": "360482",
+  "center": [
+   115.87547,
+   29.27726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048254",
+  "name": "茶山街道",
+  "parentDistrictAdcode": "360482",
+  "center": [
+   115.80841,
+   29.24785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048255",
+  "name": "金湖乡",
+  "parentDistrictAdcode": "360482",
+  "center": [
+   115.81882,
+   29.29543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048256",
+  "name": "南湖新区（科教城）",
+  "parentDistrictAdcode": "360482",
+  "center": [
+   115.81748,
+   29.16758
+  ],
+  "radiusMeters": 3000
+ }
+]

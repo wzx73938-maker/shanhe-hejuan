@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "34162150",
+  "name": "高公镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   115.90291,
+   33.40276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162151",
+  "name": "新兴镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.22444,
+   33.70265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162152",
+  "name": "龙山镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.31399,
+   33.58393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162153",
+  "name": "马店集镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.32948,
+   33.6629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162154",
+  "name": "丹城镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.34242,
+   33.74882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162155",
+  "name": "石弓镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.42518,
+   33.70427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162156",
+  "name": "楚店镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.11026,
+   33.38463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162157",
+  "name": "西阳镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.37487,
+   33.39316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162158",
+  "name": "店集镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   115.99002,
+   33.39469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162159",
+  "name": "曹市镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.48617,
+   33.47559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162160",
+  "name": "青疃镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.43826,
+   33.61999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162161",
+  "name": "高炉镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.32619,
+   33.46617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162162",
+  "name": "涡南镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.19339,
+   33.41548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162163",
+  "name": "临湖镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   115.99024,
+   33.43802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162164",
+  "name": "公吉寺镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.08147,
+   33.47376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162165",
+  "name": "花沟镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.05558,
+   33.51682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162166",
+  "name": "标里镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   115.98538,
+   33.53773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162167",
+  "name": "陈大镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.06358,
+   33.58415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162168",
+  "name": "义门镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.03552,
+   33.64011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162169",
+  "name": "星园",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.16929,
+   33.4925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162170",
+  "name": "天静宫",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.21774,
+   33.52081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162171",
+  "name": "城关",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.22261,
+   33.50283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162172",
+  "name": "牌坊镇",
+  "parentDistrictAdcode": "341621",
+  "center": [
+   116.13935,
+   33.67118
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "43138150",
+  "name": "毛易",
+  "parentDistrictAdcode": "431381",
+  "center": [
+   111.48338,
+   27.65096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138151",
+  "name": "三尖镇",
+  "parentDistrictAdcode": "431381",
+  "center": [
+   111.35292,
+   27.53946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138152",
+  "name": "禾青镇",
+  "parentDistrictAdcode": "431381",
+  "center": [
+   111.43678,
+   27.60826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138153",
+  "name": "中连乡",
+  "parentDistrictAdcode": "431381",
+  "center": [
+   111.45466,
+   27.71218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138154",
+  "name": "金竹山镇",
+  "parentDistrictAdcode": "431381",
+  "center": [
+   111.48456,
+   27.61907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138155",
+  "name": "布溪街道",
+  "parentDistrictAdcode": "431381",
+  "center": [
+   111.43033,
+   27.67725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138156",
+  "name": "冷水江街道",
+  "parentDistrictAdcode": "431381",
+  "center": [
+   111.43868,
+   27.69067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138157",
+  "name": "沙塘湾街道",
+  "parentDistrictAdcode": "431381",
+  "center": [
+   111.47917,
+   27.61694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138158",
+  "name": "同兴",
+  "parentDistrictAdcode": "431381",
+  "center": [
+   111.44565,
+   27.69395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138159",
+  "name": "锡矿山街道",
+  "parentDistrictAdcode": "431381",
+  "center": [
+   111.47392,
+   27.74155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138160",
+  "name": "矿山",
+  "parentDistrictAdcode": "431381",
+  "center": [
+   111.50252,
+   27.7804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138161",
+  "name": "渣渡镇",
+  "parentDistrictAdcode": "431381",
+  "center": [
+   111.57671,
+   27.71975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138162",
+  "name": "铎山镇",
+  "parentDistrictAdcode": "431381",
+  "center": [
+   111.59579,
+   27.66674
+  ],
+  "radiusMeters": 3000
+ }
+]

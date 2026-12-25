@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "35052450",
+  "name": "白濑乡",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   118.03304,
+   25.27441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052451",
+  "name": "湖头镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   118.0371,
+   25.23325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052452",
+  "name": "金谷镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   118.1212,
+   25.16788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052453",
+  "name": "大坪乡",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   117.97697,
+   24.89348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052454",
+  "name": "龙涓镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   117.73658,
+   24.95795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052455",
+  "name": "西坪镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   117.94817,
+   25.02062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052456",
+  "name": "凤城镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   118.18534,
+   25.05255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052457",
+  "name": "感德镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   117.85245,
+   25.29676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052458",
+  "name": "剑斗镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   117.93287,
+   25.3192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052459",
+  "name": "蓬莱镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   118.09761,
+   25.13529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052460",
+  "name": "官桥镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   118.0967,
+   25.02057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052461",
+  "name": "参内镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   118.2207,
+   25.07505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052462",
+  "name": "城厢镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   118.19551,
+   25.04609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052463",
+  "name": "龙门镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   118.09032,
+   24.95111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052464",
+  "name": "虎邱镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   118.00271,
+   25.01216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052465",
+  "name": "芦田镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   117.82978,
+   25.01879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052466",
+  "name": "蓝田镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   117.87867,
+   25.13138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052467",
+  "name": "长卿镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   117.87215,
+   25.19342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052468",
+  "name": "祥华乡",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   117.7395,
+   25.18535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052469",
+  "name": "福田乡",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   117.61798,
+   25.2617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052470",
+  "name": "桃舟乡",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   117.77474,
+   25.35119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052471",
+  "name": "湖上乡",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   117.96755,
+   25.24405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052472",
+  "name": "魁斗镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   118.15992,
+   25.13108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052473",
+  "name": "尚卿镇",
+  "parentDistrictAdcode": "350524",
+  "center": [
+   117.96984,
+   25.10538
+  ],
+  "radiusMeters": 3000
+ }
+]

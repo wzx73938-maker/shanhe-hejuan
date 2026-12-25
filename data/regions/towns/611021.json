@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "61102150",
+  "name": "城关街道",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   110.16083,
+   34.09953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102151",
+  "name": "保安镇",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   109.95928,
+   34.15343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102152",
+  "name": "洛源镇",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   109.8224,
+   34.19862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102153",
+  "name": "麻坪镇",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   110.09181,
+   34.2038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102154",
+  "name": "石门镇",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   110.16127,
+   34.20966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102155",
+  "name": "石坡镇",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   110.28708,
+   34.21287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102156",
+  "name": "三要镇",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   110.49558,
+   33.99314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102157",
+  "name": "古城镇",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   110.36678,
+   34.024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102158",
+  "name": "景村镇",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   110.25961,
+   34.04519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102159",
+  "name": "四皓街道",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   110.08076,
+   34.05312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102160",
+  "name": "高耀镇",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   110.53507,
+   33.95607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102161",
+  "name": "寺耳镇",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   110.38086,
+   34.33657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102162",
+  "name": "巡检镇",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   110.21726,
+   34.32638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102163",
+  "name": "永丰镇",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   110.02895,
+   34.08131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102164",
+  "name": "柏峪寺镇",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   110.3376,
+   34.11313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102165",
+  "name": "灵口镇",
+  "parentDistrictAdcode": "611021",
+  "center": [
+   110.48655,
+   34.08223
+  ],
+  "radiusMeters": 3000
+ }
+]

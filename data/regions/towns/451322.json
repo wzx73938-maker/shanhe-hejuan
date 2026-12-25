@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "45132250",
+  "name": "象州镇",
+  "parentDistrictAdcode": "451322",
+  "center": [
+   109.68738,
+   23.96071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132251",
+  "name": "运江镇",
+  "parentDistrictAdcode": "451322",
+  "center": [
+   109.73179,
+   24.13921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132252",
+  "name": "石龙镇",
+  "parentDistrictAdcode": "451322",
+  "center": [
+   109.52897,
+   23.84368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132253",
+  "name": "百丈乡",
+  "parentDistrictAdcode": "451322",
+  "center": [
+   109.91847,
+   23.94692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132254",
+  "name": "寺村镇",
+  "parentDistrictAdcode": "451322",
+  "center": [
+   109.83845,
+   23.96962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132255",
+  "name": "中平镇",
+  "parentDistrictAdcode": "451322",
+  "center": [
+   109.94928,
+   24.00962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132256",
+  "name": "大乐镇",
+  "parentDistrictAdcode": "451322",
+  "center": [
+   109.99439,
+   24.08924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132257",
+  "name": "罗秀镇",
+  "parentDistrictAdcode": "451322",
+  "center": [
+   109.88733,
+   24.07261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132258",
+  "name": "水晶乡",
+  "parentDistrictAdcode": "451322",
+  "center": [
+   109.86278,
+   24.19815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132259",
+  "name": "妙皇乡",
+  "parentDistrictAdcode": "451322",
+  "center": [
+   109.76278,
+   23.86754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132260",
+  "name": "马坪镇",
+  "parentDistrictAdcode": "451322",
+  "center": [
+   109.55962,
+   23.99935
+  ],
+  "radiusMeters": 3000
+ }
+]

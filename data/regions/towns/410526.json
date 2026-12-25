@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "41052650",
+  "name": "牛屯镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.41922,
+   35.27826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052651",
+  "name": "八里营镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.79569,
+   35.52455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052652",
+  "name": "万古镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.78458,
+   35.42282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052653",
+  "name": "留固镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.70366,
+   35.51673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052654",
+  "name": "上官镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.64204,
+   35.44177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052655",
+  "name": "白道口镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.74772,
+   35.63318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052656",
+  "name": "王庄镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.45014,
+   35.50721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052657",
+  "name": "赵营镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.91173,
+   35.55419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052658",
+  "name": "小铺镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.48915,
+   35.53167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052659",
+  "name": "半坡店镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.42837,
+   35.3646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052660",
+  "name": "焦虎镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.54082,
+   35.31845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052661",
+  "name": "老店镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.56846,
+   35.44826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052662",
+  "name": "高平镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.77175,
+   35.36864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052663",
+  "name": "慈周寨镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.63861,
+   35.35141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052664",
+  "name": "枣村乡",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.63255,
+   35.57984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052665",
+  "name": "四间房镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.80212,
+   35.63938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052666",
+  "name": "瓦岗寨乡",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.61333,
+   35.33446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052667",
+  "name": "桑村乡",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.94287,
+   35.4008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052668",
+  "name": "老爷庙乡",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.85298,
+   35.41383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052669",
+  "name": "大寨镇",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.91965,
+   35.50558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052670",
+  "name": "道口镇街道",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.51526,
+   35.57343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052671",
+  "name": "锦和街道",
+  "parentDistrictAdcode": "410526",
+  "center": [
+   114.547,
+   35.52854
+  ],
+  "radiusMeters": 3000
+ }
+]

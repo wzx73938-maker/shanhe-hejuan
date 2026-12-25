@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "37132350",
+  "name": "泉庄镇",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.4173,
+   35.93052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132351",
+  "name": "许家湖镇",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.6219,
+   35.725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132352",
+  "name": "马站镇",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.75233,
+   36.06123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132353",
+  "name": "高庄镇",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.24166,
+   35.81156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132354",
+  "name": "夏蔚镇",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.32173,
+   35.8227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132355",
+  "name": "四十里堡镇",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.72188,
+   35.68458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132356",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.71616,
+   35.95448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132357",
+  "name": "道托镇",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.68777,
+   35.89544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132358",
+  "name": "富官庄镇",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.94332,
+   36.07094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132359",
+  "name": "杨庄镇",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.8573,
+   36.01812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132360",
+  "name": "诸葛镇",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.56617,
+   35.98528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132361",
+  "name": "沂城街道",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.63725,
+   35.77916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132362",
+  "name": "院东头镇",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.4311,
+   35.71777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132363",
+  "name": "沙沟镇",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.65416,
+   36.04881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132364",
+  "name": "龙家圈街道",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.5973,
+   35.78482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132365",
+  "name": "崔家峪镇",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.44168,
+   35.83928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132366",
+  "name": "圈里乡",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.80873,
+   36.14767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132367",
+  "name": "黄山铺镇",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.53202,
+   35.80955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132368",
+  "name": "庐山化工产业园",
+  "parentDistrictAdcode": "371323",
+  "center": [
+   118.5787,
+   35.71382
+  ],
+  "radiusMeters": 3000
+ }
+]

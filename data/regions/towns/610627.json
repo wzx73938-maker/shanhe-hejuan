@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "61062750",
+  "name": "道镇",
+  "parentDistrictAdcode": "610627",
+  "center": [
+   109.37168,
+   36.13672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062751",
+  "name": "下寺湾镇",
+  "parentDistrictAdcode": "610627",
+  "center": [
+   109.08928,
+   36.43474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062752",
+  "name": "桥镇乡",
+  "parentDistrictAdcode": "610627",
+  "center": [
+   108.94306,
+   36.44131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062753",
+  "name": "石门镇",
+  "parentDistrictAdcode": "610627",
+  "center": [
+   109.23902,
+   36.37931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062754",
+  "name": "劳山乡",
+  "parentDistrictAdcode": "610627",
+  "center": [
+   109.39449,
+   36.35842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61062755",
+  "name": "美水街道",
+  "parentDistrictAdcode": "610627",
+  "center": [
+   109.3524,
+   36.27387
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "22072250",
+  "name": "新安镇",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   123.87151,
+   44.05383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072251",
+  "name": "太平川镇",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   123.19561,
+   44.40815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072252",
+  "name": "八十八乡",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   123.54731,
+   44.27955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072253",
+  "name": "北正镇",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   123.41555,
+   44.48976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072254",
+  "name": "大兴镇",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   123.46871,
+   44.1795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072255",
+  "name": "东岭乡",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   124.15312,
+   44.09878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072256",
+  "name": "光明乡",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   124.35353,
+   44.27045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072257",
+  "name": "海青乡",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   124.27938,
+   44.196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072258",
+  "name": "集体乡",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   124.22857,
+   44.3497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072259",
+  "name": "巨宝山镇",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   124.47497,
+   44.46186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072260",
+  "name": "利发盛镇",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   124.29676,
+   44.13206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072261",
+  "name": "流水镇",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   124.19258,
+   44.30359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072262",
+  "name": "前进乡",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   124.2759,
+   44.03571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072263",
+  "name": "前七号镇",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   123.71305,
+   44.20178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072264",
+  "name": "三青山镇",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   124.51676,
+   44.34659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072265",
+  "name": "三十号乡",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   123.35565,
+   44.60864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072266",
+  "name": "三团乡",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   123.6952,
+   44.43177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072267",
+  "name": "三县堡乡",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   124.38793,
+   44.06552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072268",
+  "name": "太平山镇",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   124.54747,
+   44.21442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072269",
+  "name": "腰坨子乡",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   124.01369,
+   44.06892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072270",
+  "name": "永久镇",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   124.64551,
+   44.16511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072271",
+  "name": "长盛街道",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   123.97334,
+   44.28359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072272",
+  "name": "长治街道",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   123.98186,
+   44.26463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072273",
+  "name": "长久街道",
+  "parentDistrictAdcode": "220722",
+  "center": [
+   123.98578,
+   44.26551
+  ],
+  "radiusMeters": 3000
+ }
+]

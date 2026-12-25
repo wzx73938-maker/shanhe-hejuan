@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37011350",
+  "name": "五峰山街道",
+  "parentDistrictAdcode": "370113",
+  "center": [
+   116.82474,
+   36.44158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011351",
+  "name": "万德街道",
+  "parentDistrictAdcode": "370113",
+  "center": [
+   116.92253,
+   36.33512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011352",
+  "name": "文昌街道",
+  "parentDistrictAdcode": "370113",
+  "center": [
+   116.75182,
+   36.56006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011353",
+  "name": "崮云湖街道",
+  "parentDistrictAdcode": "370113",
+  "center": [
+   116.77794,
+   36.53469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011354",
+  "name": "平安街道",
+  "parentDistrictAdcode": "370113",
+  "center": [
+   116.80141,
+   36.59659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011355",
+  "name": "创新谷街道",
+  "parentDistrictAdcode": "370113",
+  "center": [
+   116.80671,
+   36.50914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011356",
+  "name": "双泉镇",
+  "parentDistrictAdcode": "370113",
+  "center": [
+   116.71789,
+   36.34576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011357",
+  "name": "孝里街道",
+  "parentDistrictAdcode": "370113",
+  "center": [
+   116.63229,
+   36.39136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011358",
+  "name": "张夏街道",
+  "parentDistrictAdcode": "370113",
+  "center": [
+   116.9036,
+   36.45154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011359",
+  "name": "归德街道",
+  "parentDistrictAdcode": "370113",
+  "center": [
+   116.67538,
+   36.48982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011360",
+  "name": "马山镇",
+  "parentDistrictAdcode": "370113",
+  "center": [
+   116.77901,
+   36.38269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011361",
+  "name": "济南经济开发区",
+  "parentDistrictAdcode": "370113",
+  "center": [
+   116.77219,
+   36.58385
+  ],
+  "radiusMeters": 3000
+ }
+]

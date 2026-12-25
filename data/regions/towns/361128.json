@@ -1,0 +1,552 @@
+[
+ {
+  "adcode": "36112850",
+  "name": "鄱阳镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.70087,
+   28.99248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112851",
+  "name": "双港镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.6253,
+   29.06997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112852",
+  "name": "聂家",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.58098,
+   29.09046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112853",
+  "name": "白沙洲乡",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.63128,
+   29.16122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112854",
+  "name": "石门街镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.77209,
+   29.5749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112855",
+  "name": "谢家滩镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.7198,
+   29.48539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112856",
+  "name": "柘港乡",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.7424,
+   29.34452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112857",
+  "name": "金盘岭镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   117.00064,
+   29.33265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112858",
+  "name": "鸦鹊湖乡",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.63672,
+   29.32024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112859",
+  "name": "银宝湖",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.58609,
+   29.2881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112860",
+  "name": "响水滩乡",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.55678,
+   29.47013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112861",
+  "name": "三庙前",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.77446,
+   28.96837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112862",
+  "name": "东溪",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   117.01463,
+   29.14835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112863",
+  "name": "乐丰镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.78565,
+   28.85855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112864",
+  "name": "凰岗",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   117.01072,
+   29.1509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112865",
+  "name": "古南",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.87216,
+   29.07104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112866",
+  "name": "四十里街镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.765,
+   29.11096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112867",
+  "name": "团林",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.70216,
+   29.07201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112868",
+  "name": "太阳埠",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.99024,
+   29.08165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112869",
+  "name": "昌洲乡",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.80689,
+   29.01508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112870",
+  "name": "桐山",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.80145,
+   28.83772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112871",
+  "name": "游城乡",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.83426,
+   29.23418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112872",
+  "name": "珠湖乡",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.67714,
+   29.18403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112873",
+  "name": "磨刀石",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.73918,
+   29.00332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112874",
+  "name": "神山",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   117.0132,
+   29.0654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112875",
+  "name": "站前",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.77421,
+   29.158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112876",
+  "name": "芦田乡",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.93144,
+   28.94376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112877",
+  "name": "莲湖乡",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.54608,
+   28.99534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112878",
+  "name": "饶丰镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.82252,
+   28.95577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112879",
+  "name": "高家岭镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.78893,
+   29.16476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112880",
+  "name": "侯家岗乡",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.85267,
+   29.51881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112881",
+  "name": "枧田街乡",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.99107,
+   29.42036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112882",
+  "name": "田畈街镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.87467,
+   29.34995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112883",
+  "name": "碧山",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.80072,
+   29.35271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112884",
+  "name": "莲花山乡",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.99796,
+   29.61585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112885",
+  "name": "油墩街镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.64474,
+   29.37369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112886",
+  "name": "古县渡镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.87261,
+   29.07606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112887",
+  "name": "饶埠镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.95512,
+   28.87464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112888",
+  "name": "农科所",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.90028,
+   29.20229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112889",
+  "name": "饶洲监狱",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.76206,
+   28.79011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112890",
+  "name": "凰岗镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   117.0273,
+   29.15652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112891",
+  "name": "军民水库",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.91674,
+   29.57624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112892",
+  "name": "朱家集镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.5092,
+   28.98155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112893",
+  "name": "莲新集镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.53684,
+   28.98128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112894",
+  "name": "太白集镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.52625,
+   28.99826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112895",
+  "name": "饶州街道",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.68113,
+   28.98671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112896",
+  "name": "金康集镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   117.00598,
+   29.1381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112897",
+  "name": "三庙前乡",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.76304,
+   28.97695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112898",
+  "name": "团林乡",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.68225,
+   29.08212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112899",
+  "name": "银宝湖乡",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.58761,
+   29.29799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "361128100",
+  "name": "鸣山集镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.59887,
+   29.26975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "361128101",
+  "name": "朗埠集镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.76223,
+   29.2601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "361128102",
+  "name": "珠北集镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.7301,
+   29.22299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "361128103",
+  "name": "三潼集镇",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.66011,
+   29.46677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "361128104",
+  "name": "潼丰",
+  "parentDistrictAdcode": "361128",
+  "center": [
+   116.7623,
+   29.32798
+  ],
+  "radiusMeters": 3000
+ }
+]

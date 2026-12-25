@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "23022550",
+  "name": "兴隆乡",
+  "parentDistrictAdcode": "230225",
+  "center": [
+   123.66362,
+   48.03459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022551",
+  "name": "宝山乡",
+  "parentDistrictAdcode": "230225",
+  "center": [
+   123.95505,
+   48.1279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022552",
+  "name": "平阳镇",
+  "parentDistrictAdcode": "230225",
+  "center": [
+   124.35689,
+   48.27088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022553",
+  "name": "查哈阳农场",
+  "parentDistrictAdcode": "230225",
+  "center": [
+   124.30526,
+   48.24628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022554",
+  "name": "长山乡",
+  "parentDistrictAdcode": "230225",
+  "center": [
+   123.54915,
+   47.76854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022555",
+  "name": "中兴乡",
+  "parentDistrictAdcode": "230225",
+  "center": [
+   123.2408,
+   47.70444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022556",
+  "name": "兴十四镇",
+  "parentDistrictAdcode": "230225",
+  "center": [
+   123.7006,
+   47.86856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022557",
+  "name": "东阳镇",
+  "parentDistrictAdcode": "230225",
+  "center": [
+   124.25384,
+   48.01317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022558",
+  "name": "查哈阳乡",
+  "parentDistrictAdcode": "230225",
+  "center": [
+   124.29908,
+   48.42386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022559",
+  "name": "巨宝镇",
+  "parentDistrictAdcode": "230225",
+  "center": [
+   124.18994,
+   47.89678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022560",
+  "name": "双河农场",
+  "parentDistrictAdcode": "230225",
+  "center": [
+   123.7559,
+   47.86606
+  ],
+  "radiusMeters": 3000
+ }
+]

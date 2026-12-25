@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "14113050",
+  "name": "双池镇",
+  "parentDistrictAdcode": "141130",
+  "center": [
+   111.51214,
+   36.90983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14113051",
+  "name": "康城镇",
+  "parentDistrictAdcode": "141130",
+  "center": [
+   111.32735,
+   36.80222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14113052",
+  "name": "温泉乡",
+  "parentDistrictAdcode": "141130",
+  "center": [
+   111.45808,
+   37.05974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14113053",
+  "name": "回龙乡",
+  "parentDistrictAdcode": "141130",
+  "center": [
+   111.45352,
+   36.89445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14113054",
+  "name": "桃红坡镇",
+  "parentDistrictAdcode": "141130",
+  "center": [
+   111.47847,
+   36.98285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14113055",
+  "name": "石口乡",
+  "parentDistrictAdcode": "141130",
+  "center": [
+   111.14116,
+   36.8984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14113056",
+  "name": "水头镇",
+  "parentDistrictAdcode": "141130",
+  "center": [
+   111.1806,
+   36.98644
+  ],
+  "radiusMeters": 3000
+ }
+]

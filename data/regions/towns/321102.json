@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "32110250",
+  "name": "谏壁街道",
+  "parentDistrictAdcode": "321102",
+  "center": [
+   119.57484,
+   32.16724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32110251",
+  "name": "丁卯街道",
+  "parentDistrictAdcode": "321102",
+  "center": [
+   119.5028,
+   32.17679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32110252",
+  "name": "丁岗镇",
+  "parentDistrictAdcode": "321102",
+  "center": [
+   119.69416,
+   32.14107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32110253",
+  "name": "健康路街道",
+  "parentDistrictAdcode": "321102",
+  "center": [
+   119.44943,
+   32.20331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32110254",
+  "name": "四牌楼街道",
+  "parentDistrictAdcode": "321102",
+  "center": [
+   119.44984,
+   32.21064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32110255",
+  "name": "大市口街道",
+  "parentDistrictAdcode": "321102",
+  "center": [
+   119.45997,
+   32.20839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32110256",
+  "name": "大港街道",
+  "parentDistrictAdcode": "321102",
+  "center": [
+   119.66764,
+   32.18785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32110257",
+  "name": "大路镇",
+  "parentDistrictAdcode": "321102",
+  "center": [
+   119.73667,
+   32.21018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32110258",
+  "name": "姚桥镇",
+  "parentDistrictAdcode": "321102",
+  "center": [
+   119.77438,
+   32.16015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32110259",
+  "name": "正东路街道",
+  "parentDistrictAdcode": "321102",
+  "center": [
+   119.47445,
+   32.20024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32110260",
+  "name": "象山街道",
+  "parentDistrictAdcode": "321102",
+  "center": [
+   119.50957,
+   32.19659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32110261",
+  "name": "共青团农场",
+  "parentDistrictAdcode": "321102",
+  "center": [
+   119.55655,
+   32.26606
+  ],
+  "radiusMeters": 3000
+ }
+]

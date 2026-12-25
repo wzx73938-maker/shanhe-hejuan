@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "41110450",
+  "name": "青年镇",
+  "parentDistrictAdcode": "411104",
+  "center": [
+   114.25802,
+   33.57026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110451",
+  "name": "后谢镇",
+  "parentDistrictAdcode": "411104",
+  "center": [
+   114.04839,
+   33.54939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110452",
+  "name": "姬石镇",
+  "parentDistrictAdcode": "411104",
+  "center": [
+   114.11338,
+   33.61775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110453",
+  "name": "万金镇",
+  "parentDistrictAdcode": "411104",
+  "center": [
+   114.21145,
+   33.49744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110454",
+  "name": "邓襄镇",
+  "parentDistrictAdcode": "411104",
+  "center": [
+   114.13132,
+   33.52308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110455",
+  "name": "老窝镇",
+  "parentDistrictAdcode": "411104",
+  "center": [
+   114.20704,
+   33.64762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110456",
+  "name": "翟庄街道",
+  "parentDistrictAdcode": "411104",
+  "center": [
+   114.0639,
+   33.56769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110457",
+  "name": "召陵镇",
+  "parentDistrictAdcode": "411104",
+  "center": [
+   114.16166,
+   33.59098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110458",
+  "name": "天桥街街道",
+  "parentDistrictAdcode": "411104",
+  "center": [
+   114.04927,
+   33.57112
+  ],
+  "radiusMeters": 3000
+ }
+]

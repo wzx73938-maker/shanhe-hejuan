@@ -1,0 +1,282 @@
+[
+ {
+  "adcode": "34102101",
+  "name": "徽城镇",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.4333,
+   29.8667
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "34102102",
+  "name": "深渡镇",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.6,
+   29.85
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "34102103",
+  "name": "许村镇",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.35,
+   29.95
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "34102150",
+  "name": "金川乡",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.84864,
+   29.97925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102151",
+  "name": "上丰乡",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.35972,
+   29.99095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102152",
+  "name": "郑村镇",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.37247,
+   29.85705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102153",
+  "name": "桂林镇",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.47095,
+   29.91712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102154",
+  "name": "璜田乡",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.64926,
+   29.71844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102155",
+  "name": "岔口镇",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.70995,
+   29.88488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102156",
+  "name": "王村镇",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.39952,
+   29.75814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102157",
+  "name": "三阳镇",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.79364,
+   30.02262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102158",
+  "name": "绍濂乡",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.46864,
+   29.70308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102159",
+  "name": "小川乡",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.65525,
+   29.80115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102160",
+  "name": "溪头镇",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.47428,
+   30.00166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102161",
+  "name": "北岸镇",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.57147,
+   29.89912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102162",
+  "name": "新溪口乡",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.70319,
+   29.77253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102163",
+  "name": "街口镇",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.72736,
+   29.74764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102164",
+  "name": "昌溪乡",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.64951,
+   29.90908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102165",
+  "name": "森村乡",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.48546,
+   29.75469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102166",
+  "name": "长陔乡",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.52964,
+   29.65781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102167",
+  "name": "霞坑镇",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.677,
+   29.96069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102168",
+  "name": "富堨镇",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.38004,
+   29.90371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102169",
+  "name": "狮石乡",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.44503,
+   29.54208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102170",
+  "name": "坑口乡",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.53197,
+   29.80788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102171",
+  "name": "石门乡",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.43524,
+   29.62633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102172",
+  "name": "武阳乡",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.65769,
+   29.84674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102173",
+  "name": "杞梓里镇",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.74196,
+   29.99871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102174",
+  "name": "雄村镇",
+  "parentDistrictAdcode": "341021",
+  "center": [
+   118.44098,
+   29.81995
+  ],
+  "radiusMeters": 3000
+ }
+]

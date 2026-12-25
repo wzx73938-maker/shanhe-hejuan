@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "52020150",
+  "name": "保华镇",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.95022,
+   26.66534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020151",
+  "name": "大湾镇",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.64207,
+   26.77327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020152",
+  "name": "大河镇",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.84532,
+   26.63225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020153",
+  "name": "汪家寨镇",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.80196,
+   26.69316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020154",
+  "name": "月照街道",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.94911,
+   26.58492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020155",
+  "name": "南开乡",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   105.00385,
+   26.75188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020156",
+  "name": "青林乡",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   105.03108,
+   26.74265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020157",
+  "name": "木果镇",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.83815,
+   26.76777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020158",
+  "name": "金盆乡",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.95662,
+   26.84759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020159",
+  "name": "双戛街道",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.77024,
+   26.61856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020160",
+  "name": "石龙街道",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.86792,
+   26.54935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020161",
+  "name": "德坞街道",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.79597,
+   26.61013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020162",
+  "name": "凤凰街道",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.85298,
+   26.57052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020163",
+  "name": "杨柳街道",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.91789,
+   26.563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020164",
+  "name": "荷城街道",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.88554,
+   26.57301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020165",
+  "name": "荷泉街道",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.85445,
+   26.58469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020166",
+  "name": "红岩街道",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.85132,
+   26.59574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52020167",
+  "name": "黄土坡街道",
+  "parentDistrictAdcode": "520201",
+  "center": [
+   104.82419,
+   26.59143
+  ],
+  "radiusMeters": 3000
+ }
+]

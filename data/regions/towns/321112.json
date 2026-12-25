@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "32111250",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "321112",
+  "center": [
+   119.65263,
+   32.23077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111251",
+  "name": "宝堰镇",
+  "parentDistrictAdcode": "321112",
+  "center": [
+   119.365,
+   31.91836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111252",
+  "name": "江心洲生态农业园区",
+  "parentDistrictAdcode": "321112",
+  "center": [
+   119.58668,
+   32.20548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111253",
+  "name": "世业镇",
+  "parentDistrictAdcode": "321112",
+  "center": [
+   119.31223,
+   32.21335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111254",
+  "name": "宜城街道",
+  "parentDistrictAdcode": "321112",
+  "center": [
+   119.47161,
+   32.12261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111255",
+  "name": "谷阳镇",
+  "parentDistrictAdcode": "321112",
+  "center": [
+   119.44272,
+   32.1047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111256",
+  "name": "辛丰镇",
+  "parentDistrictAdcode": "321112",
+  "center": [
+   119.57321,
+   32.12346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111257",
+  "name": "高资街道",
+  "parentDistrictAdcode": "321112",
+  "center": [
+   119.31211,
+   32.16802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111258",
+  "name": "上党镇",
+  "parentDistrictAdcode": "321112",
+  "center": [
+   119.41992,
+   32.07207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111259",
+  "name": "荣炳盐资源区",
+  "parentDistrictAdcode": "321112",
+  "center": [
+   119.40943,
+   31.86843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111260",
+  "name": "上会",
+  "parentDistrictAdcode": "321112",
+  "center": [
+   119.39075,
+   32.00995
+  ],
+  "radiusMeters": 3000
+ }
+]

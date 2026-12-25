@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "62032150",
+  "name": "水源镇",
+  "parentDistrictAdcode": "620321",
+  "center": [
+   102.53018,
+   38.19013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62032151",
+  "name": "红山窑镇",
+  "parentDistrictAdcode": "620321",
+  "center": [
+   101.58547,
+   38.30893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62032152",
+  "name": "新城子镇",
+  "parentDistrictAdcode": "620321",
+  "center": [
+   101.59067,
+   38.19942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62032153",
+  "name": "河西堡镇",
+  "parentDistrictAdcode": "620321",
+  "center": [
+   102.08848,
+   38.38192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62032154",
+  "name": "朱王堡镇",
+  "parentDistrictAdcode": "620321",
+  "center": [
+   102.61436,
+   38.21421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62032155",
+  "name": "东寨镇",
+  "parentDistrictAdcode": "620321",
+  "center": [
+   102.06625,
+   38.21493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62032156",
+  "name": "焦家庄镇",
+  "parentDistrictAdcode": "620321",
+  "center": [
+   101.84078,
+   38.26359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62032157",
+  "name": "六坝镇",
+  "parentDistrictAdcode": "620321",
+  "center": [
+   102.15339,
+   38.16169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62032158",
+  "name": "南坝乡",
+  "parentDistrictAdcode": "620321",
+  "center": [
+   102.10382,
+   38.1081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62032159",
+  "name": "城关",
+  "parentDistrictAdcode": "620321",
+  "center": [
+   101.97148,
+   38.2472
+  ],
+  "radiusMeters": 3000
+ }
+]

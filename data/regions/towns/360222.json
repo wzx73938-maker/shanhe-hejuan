@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "36022250",
+  "name": "寿安镇",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.32286,
+   29.22746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022251",
+  "name": "兴田乡",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.45138,
+   29.6539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022252",
+  "name": "峙滩镇",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.30662,
+   29.63034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022253",
+  "name": "经公桥镇",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.22049,
+   29.74847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022254",
+  "name": "鹅湖镇",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.45634,
+   29.47466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022255",
+  "name": "西湖乡",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.18336,
+   29.8483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022256",
+  "name": "瑶里镇",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.5731,
+   29.52959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022257",
+  "name": "臧湾乡",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.3969,
+   29.46628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022258",
+  "name": "江村乡",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.36882,
+   29.77152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022259",
+  "name": "勒功乡",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.27541,
+   29.77271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022260",
+  "name": "黄坛乡",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.08495,
+   29.5225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022261",
+  "name": "罗家桥街道",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.17374,
+   29.34934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022262",
+  "name": "王港乡",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.31996,
+   29.38498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022263",
+  "name": "蛟潭镇",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.21599,
+   29.54415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022264",
+  "name": "湘湖镇",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.32119,
+   29.32269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022265",
+  "name": "三龙镇",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.15194,
+   29.38059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022266",
+  "name": "洪源镇",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.1492,
+   29.3261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022267",
+  "name": "新平街道",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.23328,
+   29.37209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36022268",
+  "name": "浮梁",
+  "parentDistrictAdcode": "360222",
+  "center": [
+   117.21672,
+   29.34795
+  ],
+  "radiusMeters": 3000
+ }
+]

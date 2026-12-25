@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "51111150",
+  "name": "福禄镇",
+  "parentDistrictAdcode": "511111",
+  "center": [
+   103.66325,
+   29.29568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111151",
+  "name": "牛石镇",
+  "parentDistrictAdcode": "511111",
+  "center": [
+   103.63794,
+   29.26464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111152",
+  "name": "龚嘴",
+  "parentDistrictAdcode": "511111",
+  "center": [
+   103.51742,
+   29.26859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111153",
+  "name": "葫芦镇",
+  "parentDistrictAdcode": "511111",
+  "center": [
+   103.60488,
+   29.3182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111154",
+  "name": "谭坝",
+  "parentDistrictAdcode": "511111",
+  "center": [
+   103.58348,
+   29.32844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111155",
+  "name": "轸溪镇",
+  "parentDistrictAdcode": "511111",
+  "center": [
+   103.56995,
+   29.31831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111156",
+  "name": "踏水镇",
+  "parentDistrictAdcode": "511111",
+  "center": [
+   103.66782,
+   29.3949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111157",
+  "name": "铜河街道",
+  "parentDistrictAdcode": "511111",
+  "center": [
+   103.54825,
+   29.41645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111158",
+  "name": "太平镇",
+  "parentDistrictAdcode": "511111",
+  "center": [
+   103.5888,
+   29.4409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111159",
+  "name": "嘉农镇",
+  "parentDistrictAdcode": "511111",
+  "center": [
+   103.6143,
+   29.49444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111160",
+  "name": "碧山",
+  "parentDistrictAdcode": "511111",
+  "center": [
+   103.63546,
+   29.42527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51111161",
+  "name": "沫江街道",
+  "parentDistrictAdcode": "511111",
+  "center": [
+   103.56744,
+   29.42749
+  ],
+  "radiusMeters": 3000
+ }
+]

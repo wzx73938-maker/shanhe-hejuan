@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "34182350",
+  "name": "蔡村镇",
+  "parentDistrictAdcode": "341823",
+  "center": [
+   118.55535,
+   30.71472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182351",
+  "name": "泾川镇",
+  "parentDistrictAdcode": "341823",
+  "center": [
+   118.41792,
+   30.68723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182352",
+  "name": "昌桥镇",
+  "parentDistrictAdcode": "341823",
+  "center": [
+   118.41344,
+   30.75745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182353",
+  "name": "丁家桥镇",
+  "parentDistrictAdcode": "341823",
+  "center": [
+   118.31365,
+   30.64317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182354",
+  "name": "黄村镇",
+  "parentDistrictAdcode": "341823",
+  "center": [
+   118.33228,
+   30.60637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182355",
+  "name": "琴溪镇",
+  "parentDistrictAdcode": "341823",
+  "center": [
+   118.49622,
+   30.72712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182356",
+  "name": "汀溪镇",
+  "parentDistrictAdcode": "341823",
+  "center": [
+   118.55106,
+   30.57925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182357",
+  "name": "云岭镇",
+  "parentDistrictAdcode": "341823",
+  "center": [
+   118.22931,
+   30.65095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182358",
+  "name": "茂林镇",
+  "parentDistrictAdcode": "341823",
+  "center": [
+   118.25399,
+   30.50637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182359",
+  "name": "榔桥镇",
+  "parentDistrictAdcode": "341823",
+  "center": [
+   118.4632,
+   30.47031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182360",
+  "name": "桃花潭镇",
+  "parentDistrictAdcode": "341823",
+  "center": [
+   118.15479,
+   30.48096
+  ],
+  "radiusMeters": 3000
+ }
+]

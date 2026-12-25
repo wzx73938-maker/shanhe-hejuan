@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "36012350",
+  "name": "龙津街道",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.56305,
+   28.84168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012351",
+  "name": "万埠镇",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.66663,
+   28.85094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012352",
+  "name": "石鼻镇",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.57413,
+   28.72659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012353",
+  "name": "鼎湖镇",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.54956,
+   28.83191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012354",
+  "name": "长埠镇",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.63181,
+   28.79482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012355",
+  "name": "东阳镇",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.64361,
+   28.86458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012356",
+  "name": "黄洲镇",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.49907,
+   28.73678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012357",
+  "name": "乔乐乡",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.56823,
+   28.64295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012358",
+  "name": "长均乡",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.72325,
+   28.8578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012359",
+  "name": "新民乡",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.56547,
+   28.93225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012360",
+  "name": "青湖",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.67975,
+   28.90615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012361",
+  "name": "峤崚",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.53812,
+   28.9792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012362",
+  "name": "安义工业园区",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.61203,
+   28.84819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012363",
+  "name": "万埠垦殖场",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.64253,
+   28.86949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012364",
+  "name": "峤岭垦殖场",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.53308,
+   28.99313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012365",
+  "name": "农牧渔良种场",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.48927,
+   28.81882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012366",
+  "name": "龙津",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.54876,
+   28.84102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36012367",
+  "name": "安义门窗特色产业小镇",
+  "parentDistrictAdcode": "360123",
+  "center": [
+   115.62568,
+   28.89049
+  ],
+  "radiusMeters": 3000
+ }
+]

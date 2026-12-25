@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14092450",
+  "name": "砂河镇",
+  "parentDistrictAdcode": "140924",
+  "center": [
+   113.5662,
+   39.26483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092451",
+  "name": "大营镇",
+  "parentDistrictAdcode": "140924",
+  "center": [
+   113.7712,
+   39.29609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092452",
+  "name": "光裕堡乡",
+  "parentDistrictAdcode": "140924",
+  "center": [
+   113.41654,
+   39.19233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092453",
+  "name": "平型关镇",
+  "parentDistrictAdcode": "140924",
+  "center": [
+   113.87944,
+   39.2746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092454",
+  "name": "金山铺乡",
+  "parentDistrictAdcode": "140924",
+  "center": [
+   113.68241,
+   39.29312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092455",
+  "name": "集义庄乡",
+  "parentDistrictAdcode": "140924",
+  "center": [
+   113.48991,
+   39.23884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092456",
+  "name": "神堂堡乡",
+  "parentDistrictAdcode": "140924",
+  "center": [
+   113.92745,
+   39.11926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092457",
+  "name": "下茹越乡",
+  "parentDistrictAdcode": "140924",
+  "center": [
+   113.36462,
+   39.21494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092458",
+  "name": "岩头乡",
+  "parentDistrictAdcode": "140924",
+  "center": [
+   113.33831,
+   39.059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092459",
+  "name": "东山乡",
+  "parentDistrictAdcode": "140924",
+  "center": [
+   113.59864,
+   39.21794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092460",
+  "name": "繁城镇",
+  "parentDistrictAdcode": "140924",
+  "center": [
+   113.2389,
+   39.1888
+  ],
+  "radiusMeters": 3000
+ }
+]

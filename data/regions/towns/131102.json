@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13110250",
+  "name": "邓庄镇",
+  "parentDistrictAdcode": "131102",
+  "center": [
+   115.78862,
+   37.70767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110251",
+  "name": "赵家圈镇",
+  "parentDistrictAdcode": "131102",
+  "center": [
+   115.51578,
+   37.74321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110252",
+  "name": "郑家河沿镇",
+  "parentDistrictAdcode": "131102",
+  "center": [
+   115.59663,
+   37.67549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110253",
+  "name": "何家庄乡",
+  "parentDistrictAdcode": "131102",
+  "center": [
+   115.67719,
+   37.7294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110254",
+  "name": "大麻森乡",
+  "parentDistrictAdcode": "131102",
+  "center": [
+   115.69077,
+   37.79699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110255",
+  "name": "彭杜村乡",
+  "parentDistrictAdcode": "131102",
+  "center": [
+   115.71231,
+   37.70012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110256",
+  "name": "河东街道",
+  "parentDistrictAdcode": "131102",
+  "center": [
+   115.73469,
+   37.72167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110257",
+  "name": "河西街道",
+  "parentDistrictAdcode": "131102",
+  "center": [
+   115.69716,
+   37.73145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110258",
+  "name": "路北街道",
+  "parentDistrictAdcode": "131102",
+  "center": [
+   115.69809,
+   37.7577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110259",
+  "name": "中华大街街道",
+  "parentDistrictAdcode": "131102",
+  "center": [
+   115.67168,
+   37.73463
+  ],
+  "radiusMeters": 3000
+ }
+]

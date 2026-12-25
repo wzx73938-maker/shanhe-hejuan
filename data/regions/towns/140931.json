@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "14093150",
+  "name": "东关镇",
+  "parentDistrictAdcode": "140931",
+  "center": [
+   111.07437,
+   39.01808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093151",
+  "name": "义门镇",
+  "parentDistrictAdcode": "140931",
+  "center": [
+   111.14735,
+   39.07202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093152",
+  "name": "腰庄乡",
+  "parentDistrictAdcode": "140931",
+  "center": [
+   111.15707,
+   39.00585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093153",
+  "name": "南河沟乡",
+  "parentDistrictAdcode": "140931",
+  "center": [
+   111.10852,
+   38.76323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093154",
+  "name": "桥头镇",
+  "parentDistrictAdcode": "140931",
+  "center": [
+   111.14554,
+   38.9419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093155",
+  "name": "孙家沟镇",
+  "parentDistrictAdcode": "140931",
+  "center": [
+   111.15751,
+   38.85132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093156",
+  "name": "尧圪台乡",
+  "parentDistrictAdcode": "140931",
+  "center": [
+   111.26578,
+   38.95139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093157",
+  "name": "窑洼乡",
+  "parentDistrictAdcode": "140931",
+  "center": [
+   111.2287,
+   38.90729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093158",
+  "name": "冯家川乡",
+  "parentDistrictAdcode": "140931",
+  "center": [
+   110.9574,
+   38.73447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093159",
+  "name": "林遮峪乡",
+  "parentDistrictAdcode": "140931",
+  "center": [
+   110.99555,
+   38.81537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093160",
+  "name": "韩家川乡",
+  "parentDistrictAdcode": "140931",
+  "center": [
+   111.02062,
+   38.88186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093161",
+  "name": "杨家湾镇",
+  "parentDistrictAdcode": "140931",
+  "center": [
+   111.05945,
+   38.96319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093162",
+  "name": "土崖塔乡",
+  "parentDistrictAdcode": "140931",
+  "center": [
+   111.03435,
+   38.71963
+  ],
+  "radiusMeters": 3000
+ }
+]

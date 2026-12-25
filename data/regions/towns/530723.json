@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "53072350",
+  "name": "荣将镇",
+  "parentDistrictAdcode": "530723",
+  "center": [
+   101.27736,
+   26.57374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072351",
+  "name": "石龙坝镇",
+  "parentDistrictAdcode": "530723",
+  "center": [
+   101.36345,
+   26.58142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072352",
+  "name": "兴泉镇",
+  "parentDistrictAdcode": "530723",
+  "center": [
+   101.43,
+   26.61121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072353",
+  "name": "船房傈僳族傣族乡",
+  "parentDistrictAdcode": "530723",
+  "center": [
+   101.32552,
+   26.8289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072354",
+  "name": "新庄乡",
+  "parentDistrictAdcode": "530723",
+  "center": [
+   101.19329,
+   26.58205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072355",
+  "name": "通达乡",
+  "parentDistrictAdcode": "530723",
+  "center": [
+   101.05804,
+   26.61104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072356",
+  "name": "永兴傈僳族乡",
+  "parentDistrictAdcode": "530723",
+  "center": [
+   101.22391,
+   26.84087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072357",
+  "name": "中心镇",
+  "parentDistrictAdcode": "530723",
+  "center": [
+   101.26395,
+   26.62721
+  ],
+  "radiusMeters": 3000
+ }
+]

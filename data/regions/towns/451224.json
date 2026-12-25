@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "45122450",
+  "name": "大同乡",
+  "parentDistrictAdcode": "451224",
+  "center": [
+   107.57729,
+   24.38563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122451",
+  "name": "三石镇",
+  "parentDistrictAdcode": "451224",
+  "center": [
+   107.39026,
+   24.34535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122452",
+  "name": "三弄乡",
+  "parentDistrictAdcode": "451224",
+  "center": [
+   107.50325,
+   24.4372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122453",
+  "name": "武篆镇",
+  "parentDistrictAdcode": "451224",
+  "center": [
+   107.31012,
+   24.34373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122454",
+  "name": "泗孟乡",
+  "parentDistrictAdcode": "451224",
+  "center": [
+   107.27251,
+   24.49282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122455",
+  "name": "兰木乡",
+  "parentDistrictAdcode": "451224",
+  "center": [
+   107.27409,
+   24.42701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122456",
+  "name": "长江镇",
+  "parentDistrictAdcode": "451224",
+  "center": [
+   107.2888,
+   24.66728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122457",
+  "name": "隘洞镇",
+  "parentDistrictAdcode": "451224",
+  "center": [
+   107.42148,
+   24.56989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122458",
+  "name": "巴畴乡",
+  "parentDistrictAdcode": "451224",
+  "center": [
+   107.27218,
+   24.73068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122459",
+  "name": "金谷乡",
+  "parentDistrictAdcode": "451224",
+  "center": [
+   107.19483,
+   24.79225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122460",
+  "name": "东兰镇",
+  "parentDistrictAdcode": "451224",
+  "center": [
+   107.37696,
+   24.51206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122461",
+  "name": "花香乡",
+  "parentDistrictAdcode": "451224",
+  "center": [
+   107.61088,
+   24.5073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122462",
+  "name": "切学乡",
+  "parentDistrictAdcode": "451224",
+  "center": [
+   107.46613,
+   24.71285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122463",
+  "name": "长乐镇",
+  "parentDistrictAdcode": "451224",
+  "center": [
+   107.4889,
+   24.49146
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "44060650",
+  "name": "龙江镇",
+  "parentDistrictAdcode": "440606",
+  "center": [
+   113.07796,
+   22.88908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060651",
+  "name": "大良街道",
+  "parentDistrictAdcode": "440606",
+  "center": [
+   113.25302,
+   22.84172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060652",
+  "name": "陈村镇",
+  "parentDistrictAdcode": "440606",
+  "center": [
+   113.23515,
+   22.95463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060653",
+  "name": "北滘镇",
+  "parentDistrictAdcode": "440606",
+  "center": [
+   113.20684,
+   22.92858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060654",
+  "name": "伦教街道",
+  "parentDistrictAdcode": "440606",
+  "center": [
+   113.22083,
+   22.86805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060655",
+  "name": "杏坛镇",
+  "parentDistrictAdcode": "440606",
+  "center": [
+   113.15199,
+   22.78915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060656",
+  "name": "勒流街道",
+  "parentDistrictAdcode": "440606",
+  "center": [
+   113.13778,
+   22.84965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060657",
+  "name": "均安镇",
+  "parentDistrictAdcode": "440606",
+  "center": [
+   113.14484,
+   22.71489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060658",
+  "name": "容桂街道",
+  "parentDistrictAdcode": "440606",
+  "center": [
+   113.25876,
+   22.76309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060659",
+  "name": "乐从镇",
+  "parentDistrictAdcode": "440606",
+  "center": [
+   113.08663,
+   22.95658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060660",
+  "name": "食品厂",
+  "parentDistrictAdcode": "440606",
+  "center": [
+   113.27019,
+   22.77891
+  ],
+  "radiusMeters": 3000
+ }
+]

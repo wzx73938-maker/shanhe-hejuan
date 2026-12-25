@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "63020350",
+  "name": "三合镇",
+  "parentDistrictAdcode": "630203",
+  "center": [
+   101.94864,
+   36.42762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020351",
+  "name": "石灰窑回族乡",
+  "parentDistrictAdcode": "630203",
+  "center": [
+   101.8938,
+   36.384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020352",
+  "name": "高寨街道",
+  "parentDistrictAdcode": "630203",
+  "center": [
+   102.06409,
+   36.50491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020353",
+  "name": "小峡街道",
+  "parentDistrictAdcode": "630203",
+  "center": [
+   102.04562,
+   36.50734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020354",
+  "name": "巴藏沟回族乡",
+  "parentDistrictAdcode": "630203",
+  "center": [
+   102.10896,
+   36.40594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020355",
+  "name": "古城回族乡",
+  "parentDistrictAdcode": "630203",
+  "center": [
+   102.00285,
+   36.35805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020356",
+  "name": "洪水泉回族乡",
+  "parentDistrictAdcode": "630203",
+  "center": [
+   101.88838,
+   36.46371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020357",
+  "name": "沙沟回族乡",
+  "parentDistrictAdcode": "630203",
+  "center": [
+   102.0444,
+   36.39493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020358",
+  "name": "平安街道",
+  "parentDistrictAdcode": "630203",
+  "center": [
+   102.10963,
+   36.50139
+  ],
+  "radiusMeters": 3000
+ }
+]

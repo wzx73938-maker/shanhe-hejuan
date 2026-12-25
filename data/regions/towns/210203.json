@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "21020350",
+  "name": "八一路街道",
+  "parentDistrictAdcode": "210203",
+  "center": [
+   121.63191,
+   38.88831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21020351",
+  "name": "白云街道",
+  "parentDistrictAdcode": "210203",
+  "center": [
+   121.6137,
+   38.89645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21020352",
+  "name": "人民广场街道",
+  "parentDistrictAdcode": "210203",
+  "center": [
+   121.61938,
+   38.90747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21020353",
+  "name": "日新街道",
+  "parentDistrictAdcode": "210203",
+  "center": [
+   121.62455,
+   38.9135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21020354",
+  "name": "香炉礁街道",
+  "parentDistrictAdcode": "210203",
+  "center": [
+   121.60487,
+   38.93845
+  ],
+  "radiusMeters": 3000
+ }
+]

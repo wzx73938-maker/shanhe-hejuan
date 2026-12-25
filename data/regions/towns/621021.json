@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "62102150",
+  "name": "玄马镇",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.89914,
+   36.0771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102151",
+  "name": "驿马镇",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.60544,
+   35.88674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102152",
+  "name": "赤城镇",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.81834,
+   35.82574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102153",
+  "name": "白马铺镇",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.75471,
+   35.89851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102154",
+  "name": "高楼镇",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.86568,
+   35.91456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102155",
+  "name": "马岭镇",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.64964,
+   36.21739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102156",
+  "name": "翟家河乡",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.64163,
+   36.13634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102157",
+  "name": "卅铺镇",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.71192,
+   36.17245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102158",
+  "name": "蔡口集乡",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.37416,
+   36.13647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102159",
+  "name": "桐川镇",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.52361,
+   36.01319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102160",
+  "name": "蔡家庙乡",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.72252,
+   36.0528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102161",
+  "name": "南庄乡",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.98868,
+   36.06811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102162",
+  "name": "太白梁乡",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.427,
+   35.975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102163",
+  "name": "土桥乡",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.44262,
+   36.10281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102164",
+  "name": "庆城镇",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.90415,
+   35.98146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102165",
+  "name": "安家寺乡",
+  "parentDistrictAdcode": "621021",
+  "center": [
+   107.56202,
+   35.95408
+  ],
+  "radiusMeters": 3000
+ }
+]

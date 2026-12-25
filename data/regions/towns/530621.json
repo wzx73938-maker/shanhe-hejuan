@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "53062150",
+  "name": "文屏镇",
+  "parentDistrictAdcode": "530621",
+  "center": [
+   103.55311,
+   27.1901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062151",
+  "name": "龙头山镇",
+  "parentDistrictAdcode": "530621",
+  "center": [
+   103.38335,
+   27.11201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062152",
+  "name": "江底镇",
+  "parentDistrictAdcode": "530621",
+  "center": [
+   103.60604,
+   27.00829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062153",
+  "name": "小寨镇",
+  "parentDistrictAdcode": "530621",
+  "center": [
+   103.48511,
+   27.18502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062154",
+  "name": "茨院回族乡",
+  "parentDistrictAdcode": "530621",
+  "center": [
+   103.60264,
+   27.21433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062155",
+  "name": "水磨镇",
+  "parentDistrictAdcode": "530621",
+  "center": [
+   103.4047,
+   27.23559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062156",
+  "name": "桃源回族乡",
+  "parentDistrictAdcode": "530621",
+  "center": [
+   103.58962,
+   27.15775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062157",
+  "name": "乐红镇",
+  "parentDistrictAdcode": "530621",
+  "center": [
+   103.28277,
+   27.17101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062158",
+  "name": "梭山镇",
+  "parentDistrictAdcode": "530621",
+  "center": [
+   103.2337,
+   27.30837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062159",
+  "name": "火德红镇",
+  "parentDistrictAdcode": "530621",
+  "center": [
+   103.46814,
+   27.03891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062160",
+  "name": "龙树镇",
+  "parentDistrictAdcode": "530621",
+  "center": [
+   103.4649,
+   27.31591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062161",
+  "name": "新街镇",
+  "parentDistrictAdcode": "530621",
+  "center": [
+   103.43994,
+   27.42743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062162",
+  "name": "文屏街道",
+  "parentDistrictAdcode": "530621",
+  "center": [
+   103.5494,
+   27.19318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062163",
+  "name": "砚池街道",
+  "parentDistrictAdcode": "530621",
+  "center": [
+   103.5687,
+   27.19766
+  ],
+  "radiusMeters": 3000
+ }
+]

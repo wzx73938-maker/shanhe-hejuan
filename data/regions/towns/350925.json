@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "35092550",
+  "name": "狮城镇",
+  "parentDistrictAdcode": "350925",
+  "center": [
+   119.33766,
+   27.10274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092551",
+  "name": "李墩镇",
+  "parentDistrictAdcode": "350925",
+  "center": [
+   119.28737,
+   27.0477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092552",
+  "name": "礼门乡",
+  "parentDistrictAdcode": "350925",
+  "center": [
+   119.21204,
+   27.04017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092553",
+  "name": "玛坑乡",
+  "parentDistrictAdcode": "350925",
+  "center": [
+   119.4309,
+   26.98141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092554",
+  "name": "浦源镇",
+  "parentDistrictAdcode": "350925",
+  "center": [
+   119.29932,
+   27.12009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092555",
+  "name": "七步镇",
+  "parentDistrictAdcode": "350925",
+  "center": [
+   119.34759,
+   27.07327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092556",
+  "name": "泗桥乡",
+  "parentDistrictAdcode": "350925",
+  "center": [
+   119.21962,
+   27.16327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092557",
+  "name": "咸村镇",
+  "parentDistrictAdcode": "350925",
+  "center": [
+   119.36658,
+   26.93599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092558",
+  "name": "纯池镇",
+  "parentDistrictAdcode": "350925",
+  "center": [
+   119.31883,
+   27.23988
+  ],
+  "radiusMeters": 3000
+ }
+]

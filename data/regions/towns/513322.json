@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "51332250",
+  "name": "磨西镇",
+  "parentDistrictAdcode": "513322",
+  "center": [
+   102.12563,
+   29.63996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332251",
+  "name": "德威镇",
+  "parentDistrictAdcode": "513322",
+  "center": [
+   102.19754,
+   29.70572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332252",
+  "name": "燕子沟镇",
+  "parentDistrictAdcode": "513322",
+  "center": [
+   102.08562,
+   29.69168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332253",
+  "name": "岚安乡",
+  "parentDistrictAdcode": "513322",
+  "center": [
+   102.22655,
+   30.02816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332254",
+  "name": "烹坝镇",
+  "parentDistrictAdcode": "513322",
+  "center": [
+   102.18725,
+   30.00926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332255",
+  "name": "泸桥镇",
+  "parentDistrictAdcode": "513322",
+  "center": [
+   102.21587,
+   29.88849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332256",
+  "name": "冷碛镇",
+  "parentDistrictAdcode": "513322",
+  "center": [
+   102.22753,
+   29.78625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332257",
+  "name": "得妥镇",
+  "parentDistrictAdcode": "513322",
+  "center": [
+   102.17892,
+   29.58442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332258",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "513322",
+  "center": [
+   102.24681,
+   29.75245
+  ],
+  "radiusMeters": 3000
+ }
+]

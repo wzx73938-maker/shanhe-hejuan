@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "41110350",
+  "name": "沙北街道",
+  "parentDistrictAdcode": "411103",
+  "center": [
+   114.04298,
+   33.58477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110351",
+  "name": "新店镇",
+  "parentDistrictAdcode": "411103",
+  "center": [
+   113.85829,
+   33.61724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110352",
+  "name": "孟庙镇",
+  "parentDistrictAdcode": "411103",
+  "center": [
+   114.0129,
+   33.63
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110353",
+  "name": "黑龙潭镇",
+  "parentDistrictAdcode": "411103",
+  "center": [
+   114.06802,
+   33.62214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110354",
+  "name": "龙城镇",
+  "parentDistrictAdcode": "411103",
+  "center": [
+   113.92073,
+   33.60549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110355",
+  "name": "龙塔街道",
+  "parentDistrictAdcode": "411103",
+  "center": [
+   113.99296,
+   33.59542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110356",
+  "name": "李集镇",
+  "parentDistrictAdcode": "411103",
+  "center": [
+   114.03397,
+   33.69178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110357",
+  "name": "裴城镇",
+  "parentDistrictAdcode": "411103",
+  "center": [
+   113.79524,
+   33.70586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41110358",
+  "name": "商桥镇",
+  "parentDistrictAdcode": "411103",
+  "center": [
+   113.96278,
+   33.70449
+  ],
+  "radiusMeters": 3000
+ }
+]

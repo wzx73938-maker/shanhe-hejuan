@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "13052250",
+  "name": "赵庄乡",
+  "parentDistrictAdcode": "130522",
+  "center": [
+   114.21734,
+   37.39562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052251",
+  "name": "石城乡",
+  "parentDistrictAdcode": "130522",
+  "center": [
+   114.33926,
+   37.39967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052252",
+  "name": "鸭鸽营乡",
+  "parentDistrictAdcode": "130522",
+  "center": [
+   114.59969,
+   37.53404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052253",
+  "name": "黑城镇",
+  "parentDistrictAdcode": "130522",
+  "center": [
+   114.48754,
+   37.51712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052254",
+  "name": "郝庄镇",
+  "parentDistrictAdcode": "130522",
+  "center": [
+   114.26144,
+   37.48183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052255",
+  "name": "西竖镇",
+  "parentDistrictAdcode": "130522",
+  "center": [
+   114.39791,
+   37.45629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052256",
+  "name": "东镇镇",
+  "parentDistrictAdcode": "130522",
+  "center": [
+   114.60204,
+   37.4561
+  ],
+  "radiusMeters": 3000
+ }
+]

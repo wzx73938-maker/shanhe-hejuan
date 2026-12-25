@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "32040250",
+  "name": "青龙街道",
+  "parentDistrictAdcode": "320402",
+  "center": [
+   120.01826,
+   31.81639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040251",
+  "name": "天宁街道",
+  "parentDistrictAdcode": "320402",
+  "center": [
+   119.96022,
+   31.78209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040252",
+  "name": "红梅街道",
+  "parentDistrictAdcode": "320402",
+  "center": [
+   119.98051,
+   31.78085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040253",
+  "name": "茶山街道",
+  "parentDistrictAdcode": "320402",
+  "center": [
+   119.97141,
+   31.76106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040254",
+  "name": "兰陵街道",
+  "parentDistrictAdcode": "320402",
+  "center": [
+   119.94834,
+   31.75129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040255",
+  "name": "雕庄街道",
+  "parentDistrictAdcode": "320402",
+  "center": [
+   120.01669,
+   31.73703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040256",
+  "name": "郑陆镇",
+  "parentDistrictAdcode": "320402",
+  "center": [
+   120.08463,
+   31.82176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040257",
+  "name": "江苏常州天宁经济开发区",
+  "parentDistrictAdcode": "320402",
+  "center": [
+   120.03639,
+   31.80487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040258",
+  "name": "焦溪",
+  "parentDistrictAdcode": "320402",
+  "center": [
+   120.16027,
+   31.82045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040259",
+  "name": "三河口",
+  "parentDistrictAdcode": "320402",
+  "center": [
+   120.13129,
+   31.8256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040260",
+  "name": "郑陆良种繁育场",
+  "parentDistrictAdcode": "320402",
+  "center": [
+   120.13297,
+   31.85688
+  ],
+  "radiusMeters": 3000
+ }
+]

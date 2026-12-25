@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "37160250",
+  "name": "里则街道",
+  "parentDistrictAdcode": "371602",
+  "center": [
+   117.84547,
+   37.35794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160251",
+  "name": "小营街道",
+  "parentDistrictAdcode": "371602",
+  "center": [
+   118.06469,
+   37.28487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160252",
+  "name": "市中街道",
+  "parentDistrictAdcode": "371602",
+  "center": [
+   118.02484,
+   37.38558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160253",
+  "name": "市西街道",
+  "parentDistrictAdcode": "371602",
+  "center": [
+   118.00173,
+   37.37593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160254",
+  "name": "北镇街道",
+  "parentDistrictAdcode": "371602",
+  "center": [
+   118.03364,
+   37.37706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160255",
+  "name": "市东街道",
+  "parentDistrictAdcode": "371602",
+  "center": [
+   118.0273,
+   37.42657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160256",
+  "name": "彭李街道",
+  "parentDistrictAdcode": "371602",
+  "center": [
+   118.00744,
+   37.38133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160257",
+  "name": "滨北街道",
+  "parentDistrictAdcode": "371602",
+  "center": [
+   118.01334,
+   37.46696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160258",
+  "name": "梁才街道",
+  "parentDistrictAdcode": "371602",
+  "center": [
+   118.09136,
+   37.39945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160259",
+  "name": "杜店街道",
+  "parentDistrictAdcode": "371602",
+  "center": [
+   117.95137,
+   37.37379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160260",
+  "name": "沙河街道",
+  "parentDistrictAdcode": "371602",
+  "center": [
+   117.88247,
+   37.36026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160261",
+  "name": "青田街道",
+  "parentDistrictAdcode": "371602",
+  "center": [
+   118.00106,
+   37.25501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160262",
+  "name": "三河湖镇",
+  "parentDistrictAdcode": "371602",
+  "center": [
+   117.87307,
+   37.504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160263",
+  "name": "杨柳雪镇",
+  "parentDistrictAdcode": "371602",
+  "center": [
+   117.89082,
+   37.41265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37160264",
+  "name": "秦皇台乡",
+  "parentDistrictAdcode": "371602",
+  "center": [
+   118.08628,
+   37.49099
+  ],
+  "radiusMeters": 3000
+ }
+]

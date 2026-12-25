@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "15080250",
+  "name": "城关镇",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.4459,
+   40.79495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080251",
+  "name": "东环街道",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.44038,
+   40.76925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080252",
+  "name": "曙光乡",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.42597,
+   40.77154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080253",
+  "name": "新华镇",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.59514,
+   41.05969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080254",
+  "name": "金川街道",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.39541,
+   40.73227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080255",
+  "name": "解放街道",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.40644,
+   40.76779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080256",
+  "name": "双河镇",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.54825,
+   40.79209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080257",
+  "name": "狼山镇",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.45209,
+   41.04327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080258",
+  "name": "团结街道",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.42478,
+   40.75344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080259",
+  "name": "汇丰街道",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.37093,
+   40.76524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080260",
+  "name": "干召庙镇",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.25329,
+   40.82793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080261",
+  "name": "新华街道",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.41746,
+   40.76617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080262",
+  "name": "西环街道",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.37745,
+   40.76159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080263",
+  "name": "铁南街道",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.4245,
+   40.73822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080264",
+  "name": "先锋街道",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.40413,
+   40.74687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080265",
+  "name": "乌兰图克镇",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.5812,
+   40.97979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080266",
+  "name": "八一乡",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.48661,
+   40.81221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080267",
+  "name": "白脑包镇",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.31028,
+   41.03795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080268",
+  "name": "北环街道",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.41271,
+   40.77732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15080269",
+  "name": "巴彦淖尔现代农畜产品物流园区",
+  "parentDistrictAdcode": "150802",
+  "center": [
+   107.57749,
+   40.86781
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "63010601",
+  "name": "鲁沙尔镇",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.5667,
+   36.5
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "63010602",
+  "name": "多巴镇",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.6333,
+   36.6333
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "63010603",
+  "name": "上新庄镇",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.6,
+   36.45
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "63010650",
+  "name": "田家寨镇",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.79853,
+   36.45217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010651",
+  "name": "群加藏族乡",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.69123,
+   36.25852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010652",
+  "name": "拦隆口镇",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.48598,
+   36.76622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010653",
+  "name": "李家山镇",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.55747,
+   36.80233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010654",
+  "name": "上五庄镇",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.41978,
+   36.82558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010655",
+  "name": "海子沟乡",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.65276,
+   36.71692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010656",
+  "name": "甘河滩镇",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.51576,
+   36.54609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010657",
+  "name": "大才乡",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.47612,
+   36.51367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010658",
+  "name": "汉东回族乡",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.49342,
+   36.56468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010659",
+  "name": "西堡镇",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.61548,
+   36.56781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010660",
+  "name": "共和镇",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.40566,
+   36.59627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010661",
+  "name": "土门关乡",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.72572,
+   36.44177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010662",
+  "name": "多巴新区",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.56702,
+   36.6462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010663",
+  "name": "康川街道",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.51144,
+   36.65203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010664",
+  "name": "汉东乡",
+  "parentDistrictAdcode": "630106",
+  "center": [
+   101.48235,
+   36.58641
+  ],
+  "radiusMeters": 3000
+ }
+]

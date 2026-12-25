@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "44182650",
+  "name": "大麦山镇",
+  "parentDistrictAdcode": "441826",
+  "center": [
+   112.28863,
+   24.49802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182651",
+  "name": "寨岗镇",
+  "parentDistrictAdcode": "441826",
+  "center": [
+   112.35254,
+   24.51893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182652",
+  "name": "三排镇",
+  "parentDistrictAdcode": "441826",
+  "center": [
+   112.29751,
+   24.66052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182653",
+  "name": "三江镇",
+  "parentDistrictAdcode": "441826",
+  "center": [
+   112.28956,
+   24.71566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182654",
+  "name": "大坪镇",
+  "parentDistrictAdcode": "441826",
+  "center": [
+   112.17837,
+   24.6496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182655",
+  "name": "香坪镇",
+  "parentDistrictAdcode": "441826",
+  "center": [
+   112.11965,
+   24.5843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44182656",
+  "name": "涡水镇",
+  "parentDistrictAdcode": "441826",
+  "center": [
+   112.22993,
+   24.56629
+  ],
+  "radiusMeters": 3000
+ }
+]

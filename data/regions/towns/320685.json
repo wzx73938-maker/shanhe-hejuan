@@ -1,0 +1,322 @@
+[
+ {
+  "adcode": "32068550",
+  "name": "曲塘镇",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.32636,
+   32.49918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068551",
+  "name": "南莫镇",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.28541,
+   32.58783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068552",
+  "name": "雅周镇",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.33016,
+   32.39535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068553",
+  "name": "白甸镇",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.25889,
+   32.67712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068554",
+  "name": "墩头镇",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.34847,
+   32.64525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068555",
+  "name": "大公镇",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.5189,
+   32.613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068556",
+  "name": "城东镇",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.49799,
+   32.54549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068557",
+  "name": "海安街道",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.44954,
+   32.53207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068558",
+  "name": "李堡镇",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.68151,
+   32.55695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068559",
+  "name": "角斜镇",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.84321,
+   32.5939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068560",
+  "name": "孙庄",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.39361,
+   32.43594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068561",
+  "name": "仁桥",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.44422,
+   32.46409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068562",
+  "name": "洋蛮河",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.54386,
+   32.52346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068563",
+  "name": "西场",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.59455,
+   32.52117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068564",
+  "name": "壮志",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.62361,
+   32.49459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068565",
+  "name": "王垛",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.36585,
+   32.38426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068566",
+  "name": "新生",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.55799,
+   32.50844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068567",
+  "name": "营溪",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.39474,
+   32.39666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068568",
+  "name": "丁所",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.64592,
+   32.51476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068569",
+  "name": "北凌",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.60589,
+   32.61247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068570",
+  "name": "立发",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.50785,
+   32.53133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068571",
+  "name": "南屏",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.49485,
+   32.5132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068572",
+  "name": "曹园",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.66334,
+   32.55407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068573",
+  "name": "胡集街道",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.43627,
+   32.5083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068574",
+  "name": "隆政街道",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.44889,
+   32.57125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068575",
+  "name": "孙庄街道",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.46366,
+   32.4863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068576",
+  "name": "海南",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.45675,
+   32.49007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068577",
+  "name": "海北",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.44421,
+   32.57845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068578",
+  "name": "韩洋",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.54104,
+   32.55215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068579",
+  "name": "海安农场",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.56878,
+   32.61375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068580",
+  "name": "田庄",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.4361,
+   32.50448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068581",
+  "name": "海安",
+  "parentDistrictAdcode": "320685",
+  "center": [
+   120.45995,
+   32.54586
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "52010350",
+  "name": "黔灵镇",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.72841,
+   26.61252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010351",
+  "name": "渔安街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.74213,
+   26.58603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010352",
+  "name": "水东路街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.75957,
+   26.60355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010353",
+  "name": "茶园路街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.62166,
+   26.59559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010354",
+  "name": "三桥路街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.66963,
+   26.58267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010355",
+  "name": "杨惠街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.61142,
+   26.58377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010356",
+  "name": "金关街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.64489,
+   26.57313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010357",
+  "name": "马王街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.65607,
+   26.59009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010358",
+  "name": "头桥街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.69026,
+   26.58328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010359",
+  "name": "市西河街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.70151,
+   26.57604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010360",
+  "name": "威清门街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.7023,
+   26.5847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010361",
+  "name": "毓秀路街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.71117,
+   26.58876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010362",
+  "name": "八鸽岩街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.70274,
+   26.59966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010363",
+  "name": "普陀路街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.70991,
+   26.59394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010364",
+  "name": "盐务街街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.71521,
+   26.6025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010365",
+  "name": "文昌阁街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.71507,
+   26.58074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010366",
+  "name": "黔灵东路街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.71702,
+   26.58661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010367",
+  "name": "大营路街道",
+  "parentDistrictAdcode": "520103",
+  "center": [
+   106.71868,
+   26.59775
+  ],
+  "radiusMeters": 3000
+ }
+]

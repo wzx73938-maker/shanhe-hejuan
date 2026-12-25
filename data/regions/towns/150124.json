@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "15012450",
+  "name": "喇嘛湾镇",
+  "parentDistrictAdcode": "150124",
+  "center": [
+   111.39166,
+   40.07514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012451",
+  "name": "城关镇",
+  "parentDistrictAdcode": "150124",
+  "center": [
+   111.67589,
+   39.9126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012452",
+  "name": "宏河镇",
+  "parentDistrictAdcode": "150124",
+  "center": [
+   111.63818,
+   40.06236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012453",
+  "name": "老牛湾镇",
+  "parentDistrictAdcode": "150124",
+  "center": [
+   111.47265,
+   39.69313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012454",
+  "name": "窑沟乡",
+  "parentDistrictAdcode": "150124",
+  "center": [
+   111.42366,
+   39.82869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012455",
+  "name": "韮菜庄乡",
+  "parentDistrictAdcode": "150124",
+  "center": [
+   111.91458,
+   39.84644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012456",
+  "name": "北堡乡",
+  "parentDistrictAdcode": "150124",
+  "center": [
+   111.84437,
+   39.65692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012457",
+  "name": "五良太乡",
+  "parentDistrictAdcode": "150124",
+  "center": [
+   111.78275,
+   40.05083
+  ],
+  "radiusMeters": 3000
+ }
+]

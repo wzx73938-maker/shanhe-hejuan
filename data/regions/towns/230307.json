@@ -1,0 +1,22 @@
+[
+ {
+  "adcode": "23030750",
+  "name": "麻山街道",
+  "parentDistrictAdcode": "230307",
+  "center": [
+   130.48121,
+   45.20807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030751",
+  "name": "麻山镇",
+  "parentDistrictAdcode": "230307",
+  "center": [
+   130.53773,
+   45.20862
+  ],
+  "radiusMeters": 3000
+ }
+]

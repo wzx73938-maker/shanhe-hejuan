@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "33100250",
+  "name": "大陈镇",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.90305,
+   28.44695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100251",
+  "name": "葭沚街道",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.40546,
+   28.66478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100252",
+  "name": "心海未来社区",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.4029,
+   28.63346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100253",
+  "name": "台州湾新区",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.53984,
+   28.59062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100254",
+  "name": "台州商贸核心区",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.40323,
+   28.6366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100255",
+  "name": "中央创新区",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.45526,
+   28.63983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100256",
+  "name": "高铁新区",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.37588,
+   28.6498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100257",
+  "name": "白云街道",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.43101,
+   28.67487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100258",
+  "name": "海门街道",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.44474,
+   28.67041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100259",
+  "name": "洪家街道",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.41224,
+   28.61436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100260",
+  "name": "章安街道",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.41954,
+   28.70695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100261",
+  "name": "前所街道",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.44662,
+   28.69875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100262",
+  "name": "三甲街道",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.47985,
+   28.60942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100263",
+  "name": "下陈街道",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.45254,
+   28.59223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100264",
+  "name": "一江两岸",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.4072,
+   28.6841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100265",
+  "name": "江北新区",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.41034,
+   28.70953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100266",
+  "name": "海虹街道",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.4687,
+   28.63316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100267",
+  "name": "中央商务区",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.40696,
+   28.65276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100268",
+  "name": "西商务区商圈",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.40646,
+   28.66005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100269",
+  "name": "万达商圈",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.41589,
+   28.63735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100270",
+  "name": "银泰商圈",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.39949,
+   28.62177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100271",
+  "name": "东商务区商圈",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.41458,
+   28.65221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100272",
+  "name": "江岸尚城",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.39257,
+   28.68278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100273",
+  "name": "葭沚水城",
+  "parentDistrictAdcode": "331002",
+  "center": [
+   121.4096,
+   28.68133
+  ],
+  "radiusMeters": 3000
+ }
+]

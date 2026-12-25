@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "37021450",
+  "name": "惜福镇街道",
+  "parentDistrictAdcode": "370214",
+  "center": [
+   120.48449,
+   36.30854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021451",
+  "name": "夏庄街道",
+  "parentDistrictAdcode": "370214",
+  "center": [
+   120.45793,
+   36.25911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021452",
+  "name": "城阳街道",
+  "parentDistrictAdcode": "370214",
+  "center": [
+   120.38149,
+   36.3017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021453",
+  "name": "红岛街道",
+  "parentDistrictAdcode": "370214",
+  "center": [
+   120.2631,
+   36.20957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021454",
+  "name": "上马街道",
+  "parentDistrictAdcode": "370214",
+  "center": [
+   120.238,
+   36.27589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021455",
+  "name": "棘洪滩街道",
+  "parentDistrictAdcode": "370214",
+  "center": [
+   120.26853,
+   36.33669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021456",
+  "name": "流亭街道",
+  "parentDistrictAdcode": "370214",
+  "center": [
+   120.40596,
+   36.26707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021457",
+  "name": "河套街道",
+  "parentDistrictAdcode": "370214",
+  "center": [
+   120.15936,
+   36.25216
+  ],
+  "radiusMeters": 3000
+ }
+]

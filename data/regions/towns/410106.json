@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "41010650",
+  "name": "工业路街道",
+  "parentDistrictAdcode": "410106",
+  "center": [
+   113.30245,
+   34.81986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010651",
+  "name": "济源路街道",
+  "parentDistrictAdcode": "410106",
+  "center": [
+   113.31469,
+   34.8102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010652",
+  "name": "峡窝镇",
+  "parentDistrictAdcode": "410106",
+  "center": [
+   113.30975,
+   34.78933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010653",
+  "name": "新安路街道",
+  "parentDistrictAdcode": "410106",
+  "center": [
+   113.29743,
+   34.81532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010654",
+  "name": "中心路街道",
+  "parentDistrictAdcode": "410106",
+  "center": [
+   113.28443,
+   34.80502
+  ],
+  "radiusMeters": 3000
+ }
+]

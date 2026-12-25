@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "14082650",
+  "name": "横水镇",
+  "parentDistrictAdcode": "140826",
+  "center": [
+   111.45246,
+   35.47319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082651",
+  "name": "郝庄乡",
+  "parentDistrictAdcode": "140826",
+  "center": [
+   111.41608,
+   35.51002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082652",
+  "name": "陈村镇",
+  "parentDistrictAdcode": "140826",
+  "center": [
+   111.6349,
+   35.47248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082653",
+  "name": "卫庄镇",
+  "parentDistrictAdcode": "140826",
+  "center": [
+   111.65182,
+   35.50452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082654",
+  "name": "磨里镇",
+  "parentDistrictAdcode": "140826",
+  "center": [
+   111.69973,
+   35.5254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082655",
+  "name": "冷口乡",
+  "parentDistrictAdcode": "140826",
+  "center": [
+   111.52175,
+   35.43891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082656",
+  "name": "安峪镇",
+  "parentDistrictAdcode": "140826",
+  "center": [
+   111.68825,
+   35.58289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082657",
+  "name": "南樊镇",
+  "parentDistrictAdcode": "140826",
+  "center": [
+   111.61192,
+   35.6059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082658",
+  "name": "大交镇",
+  "parentDistrictAdcode": "140826",
+  "center": [
+   111.66481,
+   35.6349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082659",
+  "name": "古绛镇",
+  "parentDistrictAdcode": "140826",
+  "center": [
+   111.57738,
+   35.49095
+  ],
+  "radiusMeters": 3000
+ }
+]

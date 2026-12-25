@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37088101",
+  "name": "鲁城街道",
+  "parentDistrictAdcode": "370881",
+  "center": [
+   116.9833,
+   35.6
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088102",
+  "name": "尼山镇",
+  "parentDistrictAdcode": "370881",
+  "center": [
+   117.0167,
+   35.5333
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "37088103",
+  "name": "小雪街道",
+  "parentDistrictAdcode": "370881",
+  "center": [
+   116.95,
+   35.5667
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "37088150",
+  "name": "时庄街道",
+  "parentDistrictAdcode": "370881",
+  "center": [
+   116.91822,
+   35.58326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088151",
+  "name": "防山镇",
+  "parentDistrictAdcode": "370881",
+  "center": [
+   117.08027,
+   35.58548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088152",
+  "name": "陵城镇",
+  "parentDistrictAdcode": "370881",
+  "center": [
+   116.92668,
+   35.53379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088153",
+  "name": "息陬镇",
+  "parentDistrictAdcode": "370881",
+  "center": [
+   117.05528,
+   35.55143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088154",
+  "name": "书院街道",
+  "parentDistrictAdcode": "370881",
+  "center": [
+   117.00408,
+   35.62144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088155",
+  "name": "王庄镇",
+  "parentDistrictAdcode": "370881",
+  "center": [
+   117.0367,
+   35.66024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088156",
+  "name": "石门山镇",
+  "parentDistrictAdcode": "370881",
+  "center": [
+   117.07147,
+   35.71065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088157",
+  "name": "吴村镇",
+  "parentDistrictAdcode": "370881",
+  "center": [
+   117.01254,
+   35.72887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088158",
+  "name": "姚村镇",
+  "parentDistrictAdcode": "370881",
+  "center": [
+   116.93034,
+   35.66333
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "51030250",
+  "name": "飞龙峡镇",
+  "parentDistrictAdcode": "510302",
+  "center": [
+   104.69727,
+   29.21761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030251",
+  "name": "和平街道",
+  "parentDistrictAdcode": "510302",
+  "center": [
+   104.79634,
+   29.34978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030252",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "510302",
+  "center": [
+   104.77873,
+   29.32211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030253",
+  "name": "高峰街道",
+  "parentDistrictAdcode": "510302",
+  "center": [
+   104.76086,
+   29.30525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030254",
+  "name": "舒坪街道",
+  "parentDistrictAdcode": "510302",
+  "center": [
+   104.7332,
+   29.30375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030255",
+  "name": "学苑街道",
+  "parentDistrictAdcode": "510302",
+  "center": [
+   104.76466,
+   29.34074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030256",
+  "name": "丹桂街道",
+  "parentDistrictAdcode": "510302",
+  "center": [
+   104.77568,
+   29.34088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030257",
+  "name": "东兴寺街道",
+  "parentDistrictAdcode": "510302",
+  "center": [
+   104.77668,
+   29.3538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030258",
+  "name": "郭家坳街道",
+  "parentDistrictAdcode": "510302",
+  "center": [
+   104.75403,
+   29.34797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030259",
+  "name": "五星街街道",
+  "parentDistrictAdcode": "510302",
+  "center": [
+   104.76905,
+   29.357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030260",
+  "name": "新街街道",
+  "parentDistrictAdcode": "510302",
+  "center": [
+   104.76649,
+   29.35082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030261",
+  "name": "仲权镇",
+  "parentDistrictAdcode": "510302",
+  "center": [
+   104.70523,
+   29.25941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030262",
+  "name": "荣边镇",
+  "parentDistrictAdcode": "510302",
+  "center": [
+   104.672,
+   29.29013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030263",
+  "name": "自贡高新区",
+  "parentDistrictAdcode": "510302",
+  "center": [
+   104.76213,
+   29.32095
+  ],
+  "radiusMeters": 3000
+ }
+]

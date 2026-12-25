@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "54052750",
+  "name": "色镇",
+  "parentDistrictAdcode": "540527",
+  "center": [
+   90.82555,
+   28.18262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052751",
+  "name": "拉康镇",
+  "parentDistrictAdcode": "540527",
+  "center": [
+   91.12295,
+   28.1091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052752",
+  "name": "扎热镇",
+  "parentDistrictAdcode": "540527",
+  "center": [
+   90.65476,
+   28.36636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052753",
+  "name": "生格乡",
+  "parentDistrictAdcode": "540527",
+  "center": [
+   91.01033,
+   28.18885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052754",
+  "name": "边巴乡",
+  "parentDistrictAdcode": "540527",
+  "center": [
+   91.27406,
+   28.18412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052755",
+  "name": "拉郊乡",
+  "parentDistrictAdcode": "540527",
+  "center": [
+   91.01161,
+   28.08785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052756",
+  "name": "洛扎镇",
+  "parentDistrictAdcode": "540527",
+  "center": [
+   90.86094,
+   28.38588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052757",
+  "name": "杰罗布镇",
+  "parentDistrictAdcode": "540527",
+  "center": [
+   90.89546,
+   27.97709
+  ],
+  "radiusMeters": 3000
+ }
+]

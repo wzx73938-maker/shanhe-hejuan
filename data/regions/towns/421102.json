@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "42110250",
+  "name": "堵城镇",
+  "parentDistrictAdcode": "421102",
+  "center": [
+   114.9009,
+   30.5361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42110251",
+  "name": "路口镇",
+  "parentDistrictAdcode": "421102",
+  "center": [
+   114.94208,
+   30.48679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42110252",
+  "name": "陈策楼镇",
+  "parentDistrictAdcode": "421102",
+  "center": [
+   115.03525,
+   30.59882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42110253",
+  "name": "陶店乡",
+  "parentDistrictAdcode": "421102",
+  "center": [
+   114.97391,
+   30.53633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42110254",
+  "name": "东湖街道",
+  "parentDistrictAdcode": "421102",
+  "center": [
+   114.90473,
+   30.46949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42110255",
+  "name": "南湖街道",
+  "parentDistrictAdcode": "421102",
+  "center": [
+   114.97494,
+   30.44335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42110256",
+  "name": "禹王街道",
+  "parentDistrictAdcode": "421102",
+  "center": [
+   114.88248,
+   30.47297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42110257",
+  "name": "赤壁街道",
+  "parentDistrictAdcode": "421102",
+  "center": [
+   114.88414,
+   30.44187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42110258",
+  "name": "西湖街道",
+  "parentDistrictAdcode": "421102",
+  "center": [
+   114.9113,
+   30.45726
+  ],
+  "radiusMeters": 3000
+ }
+]

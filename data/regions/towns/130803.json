@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "13080350",
+  "name": "陈栅子镇",
+  "parentDistrictAdcode": "130803",
+  "center": [
+   117.79753,
+   40.88782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080351",
+  "name": "偏桥子镇",
+  "parentDistrictAdcode": "130803",
+  "center": [
+   117.82738,
+   40.89828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080352",
+  "name": "双塔山镇",
+  "parentDistrictAdcode": "130803",
+  "center": [
+   117.82176,
+   40.97257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080353",
+  "name": "滦河镇",
+  "parentDistrictAdcode": "130803",
+  "center": [
+   117.75202,
+   40.95241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080354",
+  "name": "西地镇",
+  "parentDistrictAdcode": "130803",
+  "center": [
+   117.70172,
+   40.95245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080355",
+  "name": "大庙镇",
+  "parentDistrictAdcode": "130803",
+  "center": [
+   117.80425,
+   41.15899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080356",
+  "name": "钢城街道",
+  "parentDistrictAdcode": "130803",
+  "center": [
+   117.73303,
+   40.95413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080357",
+  "name": "元宝山街道",
+  "parentDistrictAdcode": "130803",
+  "center": [
+   117.8016,
+   40.96214
+  ],
+  "radiusMeters": 3000
+ }
+]

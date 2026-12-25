@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "13068150",
+  "name": "义和庄镇",
+  "parentDistrictAdcode": "130681",
+  "center": [
+   116.18265,
+   39.52531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068151",
+  "name": "高官庄镇",
+  "parentDistrictAdcode": "130681",
+  "center": [
+   116.04376,
+   39.38703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068152",
+  "name": "东仙坡镇",
+  "parentDistrictAdcode": "130681",
+  "center": [
+   115.99275,
+   39.56234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068153",
+  "name": "孙家庄乡",
+  "parentDistrictAdcode": "130681",
+  "center": [
+   115.78743,
+   39.45353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068154",
+  "name": "刁窝镇",
+  "parentDistrictAdcode": "130681",
+  "center": [
+   116.08271,
+   39.48287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068155",
+  "name": "林家屯镇",
+  "parentDistrictAdcode": "130681",
+  "center": [
+   115.96388,
+   39.39057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068156",
+  "name": "码头镇",
+  "parentDistrictAdcode": "130681",
+  "center": [
+   116.11281,
+   39.55191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068157",
+  "name": "百尺竿镇",
+  "parentDistrictAdcode": "130681",
+  "center": [
+   115.86235,
+   39.52915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068158",
+  "name": "桃园街道",
+  "parentDistrictAdcode": "130681",
+  "center": [
+   115.97139,
+   39.4734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068159",
+  "name": "东城坊镇",
+  "parentDistrictAdcode": "130681",
+  "center": [
+   115.84642,
+   39.47778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068160",
+  "name": "清凉寺街道",
+  "parentDistrictAdcode": "130681",
+  "center": [
+   116.02461,
+   39.49762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068161",
+  "name": "松林店镇",
+  "parentDistrictAdcode": "130681",
+  "center": [
+   115.9446,
+   39.41278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068162",
+  "name": "豆庄镇",
+  "parentDistrictAdcode": "130681",
+  "center": [
+   116.06825,
+   39.43391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068163",
+  "name": "双塔街道",
+  "parentDistrictAdcode": "130681",
+  "center": [
+   115.97325,
+   39.50165
+  ],
+  "radiusMeters": 3000
+ }
+]

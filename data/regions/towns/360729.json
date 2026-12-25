@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "36072950",
+  "name": "大吉山镇",
+  "parentDistrictAdcode": "360729",
+  "center": [
+   114.36776,
+   24.60254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072951",
+  "name": "金龙镇",
+  "parentDistrictAdcode": "360729",
+  "center": [
+   114.54607,
+   24.74962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072952",
+  "name": "南迳镇",
+  "parentDistrictAdcode": "360729",
+  "center": [
+   114.40637,
+   24.6836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072953",
+  "name": "中寨乡",
+  "parentDistrictAdcode": "360729",
+  "center": [
+   114.40358,
+   24.73972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072954",
+  "name": "龙源坝镇",
+  "parentDistrictAdcode": "360729",
+  "center": [
+   114.45522,
+   24.94048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072955",
+  "name": "陂头镇",
+  "parentDistrictAdcode": "360729",
+  "center": [
+   114.58885,
+   25.00823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072956",
+  "name": "龙下乡",
+  "parentDistrictAdcode": "360729",
+  "center": [
+   114.80341,
+   25.01327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072957",
+  "name": "城厢镇",
+  "parentDistrictAdcode": "360729",
+  "center": [
+   114.52121,
+   24.74662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072958",
+  "name": "社迳乡",
+  "parentDistrictAdcode": "360729",
+  "center": [
+   114.68771,
+   25.0773
+  ],
+  "radiusMeters": 3000
+ }
+]

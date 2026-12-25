@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "34110350",
+  "name": "乌衣镇",
+  "parentDistrictAdcode": "341103",
+  "center": [
+   118.42633,
+   32.20012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110351",
+  "name": "腰铺镇",
+  "parentDistrictAdcode": "341103",
+  "center": [
+   118.29892,
+   32.20309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110352",
+  "name": "章广镇",
+  "parentDistrictAdcode": "341103",
+  "center": [
+   117.91865,
+   32.2549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110353",
+  "name": "珠龙镇",
+  "parentDistrictAdcode": "341103",
+  "center": [
+   118.16872,
+   32.35359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110354",
+  "name": "大柳镇",
+  "parentDistrictAdcode": "341103",
+  "center": [
+   118.0804,
+   32.41899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110355",
+  "name": "施集镇",
+  "parentDistrictAdcode": "341103",
+  "center": [
+   118.12078,
+   32.28061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110356",
+  "name": "沙河镇",
+  "parentDistrictAdcode": "341103",
+  "center": [
+   118.25978,
+   32.42491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110357",
+  "name": "黄泥岗镇",
+  "parentDistrictAdcode": "341103",
+  "center": [
+   118.30462,
+   32.48948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110358",
+  "name": "龙蟠",
+  "parentDistrictAdcode": "341103",
+  "center": [
+   118.31414,
+   32.25436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110359",
+  "name": "大王街道",
+  "parentDistrictAdcode": "341103",
+  "center": [
+   118.4021,
+   32.31163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110360",
+  "name": "银花街道",
+  "parentDistrictAdcode": "341103",
+  "center": [
+   118.32495,
+   32.28916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110361",
+  "name": "同乐街道",
+  "parentDistrictAdcode": "341103",
+  "center": [
+   118.33887,
+   32.24283
+  ],
+  "radiusMeters": 3000
+ }
+]

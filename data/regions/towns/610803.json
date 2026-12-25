@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "61080350",
+  "name": "塔湾镇",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.18857,
+   37.77518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080351",
+  "name": "赵石畔镇",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.22656,
+   37.82868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080352",
+  "name": "殿市镇",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.49016,
+   37.9358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080353",
+  "name": "高镇",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.55632,
+   37.66223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080354",
+  "name": "韩岔镇",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.50116,
+   37.88419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080355",
+  "name": "石窑沟乡",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.63234,
+   37.7598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080356",
+  "name": "响水镇",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.68359,
+   38.03374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080357",
+  "name": "波罗镇",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.4415,
+   38.05948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080358",
+  "name": "党岔镇",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.83325,
+   37.96469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080359",
+  "name": "武镇",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.79995,
+   37.83529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080360",
+  "name": "魏家楼镇",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.53321,
+   37.5513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080361",
+  "name": "雷龙湾镇",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.1203,
+   38.03912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080362",
+  "name": "白界镇",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.68722,
+   38.06003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080363",
+  "name": "石湾镇",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.42739,
+   37.47936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080364",
+  "name": "城关街道",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.29511,
+   37.95835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080365",
+  "name": "怀远街道",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.2923,
+   37.94906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080366",
+  "name": "夏州街道",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.29355,
+   37.96418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080367",
+  "name": "怀仁路街道",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.71666,
+   38.23279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080368",
+  "name": "崇德路街道",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.70638,
+   38.21619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080369",
+  "name": "横山新区",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.64057,
+   38.15876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61080370",
+  "name": "科创新城",
+  "parentDistrictAdcode": "610803",
+  "center": [
+   109.69412,
+   38.21481
+  ],
+  "radiusMeters": 3000
+ }
+]

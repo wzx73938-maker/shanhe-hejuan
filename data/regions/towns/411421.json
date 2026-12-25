@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "41142150",
+  "name": "程庄镇",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   115.14378,
+   34.7592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142151",
+  "name": "龙塘镇",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   115.04947,
+   34.59781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142152",
+  "name": "老颜集镇",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   115.41049,
+   34.67048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142153",
+  "name": "林七镇",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   115.32936,
+   34.68573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142154",
+  "name": "王桥镇",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   115.26089,
+   34.71549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142155",
+  "name": "胡集乡",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   115.22256,
+   34.74073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142156",
+  "name": "王庄寨镇",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   115.38901,
+   34.62329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142157",
+  "name": "孙六镇",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   115.2827,
+   34.62166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142158",
+  "name": "北关镇",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   115.28752,
+   34.7949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142159",
+  "name": "庄子镇",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   115.40985,
+   34.78593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142160",
+  "name": "白云寺镇",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   114.93344,
+   34.62663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142161",
+  "name": "伯党乡",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   115.13588,
+   34.56021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142162",
+  "name": "褚庙镇",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   115.37893,
+   34.73848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142163",
+  "name": "花园乡",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   115.1089,
+   34.59816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142164",
+  "name": "绿洲街道",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   115.15153,
+   34.64503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142165",
+  "name": "人和镇",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   114.96352,
+   34.72037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142166",
+  "name": "双塔镇",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   114.91043,
+   34.7229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142167",
+  "name": "野岗镇",
+  "parentDistrictAdcode": "411421",
+  "center": [
+   115.05785,
+   34.6894
+  ],
+  "radiusMeters": 3000
+ }
+]

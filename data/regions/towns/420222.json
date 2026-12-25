@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "42022250",
+  "name": "三溪镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   114.94829,
+   29.82012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022251",
+  "name": "兴国镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.20783,
+   29.84053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022252",
+  "name": "半壁山农场",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.42537,
+   29.89488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022253",
+  "name": "原种场",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.23937,
+   29.90448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022254",
+  "name": "大王镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.12176,
+   30.03792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022255",
+  "name": "太子镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.17932,
+   30.02924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022256",
+  "name": "富池镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.44247,
+   29.8531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022257",
+  "name": "排市镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.06044,
+   29.72039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022258",
+  "name": "木港镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.25489,
+   29.71989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022259",
+  "name": "枫林镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.40275,
+   29.75799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022260",
+  "name": "洋港镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.14147,
+   29.57555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022261",
+  "name": "浮屠镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.08991,
+   29.90107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022262",
+  "name": "𣲗源口镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.24474,
+   30.1371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022263",
+  "name": "率洲管理区（军垦农场）",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.06714,
+   29.79551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022264",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.07044,
+   29.95576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022265",
+  "name": "城东新区",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.20712,
+   29.86959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022266",
+  "name": "荆头山管理区（荆头山农场）",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.12184,
+   29.8057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022267",
+  "name": "陶港镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.26692,
+   29.93671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022268",
+  "name": "黄颡口镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.33635,
+   30.00693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022269",
+  "name": "龙港镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   114.95883,
+   29.62688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022270",
+  "name": "金海开发区",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.20549,
+   30.07911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022271",
+  "name": "王英镇",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   114.83346,
+   29.80138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42022272",
+  "name": "阳新经济开发区",
+  "parentDistrictAdcode": "420222",
+  "center": [
+   115.1841,
+   29.8768
+  ],
+  "radiusMeters": 3000
+ }
+]

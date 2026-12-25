@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "45108150",
+  "name": "新靖镇",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.41426,
+   23.12771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108151",
+  "name": "武平镇",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.50966,
+   23.17547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108152",
+  "name": "同德乡",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.58434,
+   23.09202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108153",
+  "name": "安德镇",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.01832,
+   23.25592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108154",
+  "name": "安宁乡",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.27643,
+   22.96661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108155",
+  "name": "地州镇",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.36514,
+   23.00282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108156",
+  "name": "果乐乡",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.12814,
+   23.31924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108157",
+  "name": "魁圩乡",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.13916,
+   23.42694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108158",
+  "name": "龙临镇",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.17411,
+   23.23954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108159",
+  "name": "禄峒镇",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.30749,
+   23.13402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108160",
+  "name": "南坡乡",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.04211,
+   23.10542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108161",
+  "name": "吞盘乡",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.11466,
+   23.0643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108162",
+  "name": "化峒镇",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.50107,
+   23.04117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108163",
+  "name": "新甲乡",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.26246,
+   23.28587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108164",
+  "name": "岳圩镇",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.53851,
+   22.95503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108165",
+  "name": "龙邦镇",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.32874,
+   22.88529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108166",
+  "name": "壬庄乡",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.43243,
+   22.93485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108167",
+  "name": "湖润镇",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.70718,
+   22.95984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108168",
+  "name": "渠洋镇",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.32128,
+   23.30917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45108169",
+  "name": "新圩",
+  "parentDistrictAdcode": "451081",
+  "center": [
+   106.37053,
+   23.18567
+  ],
+  "radiusMeters": 3000
+ }
+]

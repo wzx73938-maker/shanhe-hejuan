@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41132550",
+  "name": "七里坪乡",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   111.8532,
+   33.323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132551",
+  "name": "板场乡",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   111.72152,
+   33.40198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132552",
+  "name": "夏馆镇",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   111.78987,
+   33.36461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132553",
+  "name": "师岗镇",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   111.7793,
+   32.92981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132554",
+  "name": "王店镇",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   111.95748,
+   33.13144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132555",
+  "name": "马山口镇",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   112.00871,
+   33.20641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132556",
+  "name": "桃溪镇",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   111.63596,
+   33.03546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132557",
+  "name": "城关镇",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   111.84949,
+   33.04465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132558",
+  "name": "赤眉镇",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   111.8,
+   33.19088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132559",
+  "name": "大桥乡",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   111.87582,
+   32.98981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132560",
+  "name": "灌涨镇",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   111.94217,
+   33.03755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132561",
+  "name": "湍东镇",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   111.85886,
+   33.06258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132562",
+  "name": "瓦亭镇",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   111.69693,
+   32.87674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132563",
+  "name": "余关镇",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   111.89881,
+   33.17382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132564",
+  "name": "赵店乡",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   111.79699,
+   33.12053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132565",
+  "name": "岞岖镇",
+  "parentDistrictAdcode": "411325",
+  "center": [
+   111.68712,
+   32.97376
+  ],
+  "radiusMeters": 3000
+ }
+]

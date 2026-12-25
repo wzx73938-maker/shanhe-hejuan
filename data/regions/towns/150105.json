@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "15010550",
+  "name": "黄合少镇",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   111.98532,
+   40.74199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010551",
+  "name": "榆林镇",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   112.03429,
+   40.87924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010552",
+  "name": "巴彦街道",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   111.84298,
+   40.88838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010553",
+  "name": "敕勒川路街道",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   111.7612,
+   40.81645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010554",
+  "name": "大学东路街道",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   111.70204,
+   40.81703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010555",
+  "name": "大学西路街道",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   111.70304,
+   40.80822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010556",
+  "name": "金河镇",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   111.75865,
+   40.74681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010557",
+  "name": "人民路街道",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   111.68495,
+   40.80424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010558",
+  "name": "乌兰察布东路街道",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   111.71555,
+   40.82419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010559",
+  "name": "昭乌达路街道",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   111.72208,
+   40.78933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010560",
+  "name": "中专路街道",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   111.72929,
+   40.81896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010561",
+  "name": "金桥",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   111.72193,
+   40.77022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010562",
+  "name": "如意",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   111.75692,
+   40.82999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010563",
+  "name": "科尔沁路街道",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   111.77696,
+   40.83559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010564",
+  "name": "兴安南路街道",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   111.71954,
+   40.78197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010565",
+  "name": "呼伦南路街道",
+  "parentDistrictAdcode": "150105",
+  "center": [
+   111.6928,
+   40.80003
+  ],
+  "radiusMeters": 3000
+ }
+]

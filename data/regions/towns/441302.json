@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "44130250",
+  "name": "横沥镇",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.61646,
+   23.16964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130251",
+  "name": "马安镇",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.49737,
+   23.0447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130252",
+  "name": "汝湖镇",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.45877,
+   23.17742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130253",
+  "name": "三栋镇",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.44722,
+   22.99159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130254",
+  "name": "潼湖镇",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.19651,
+   23.08257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130255",
+  "name": "沥林镇",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.23833,
+   22.97605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130256",
+  "name": "潼侨镇",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.30025,
+   23.03529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130257",
+  "name": "小金口街道",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.42014,
+   23.1704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130258",
+  "name": "陈江街道",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.31851,
+   23.00753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130259",
+  "name": "江南街道",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.38964,
+   23.1043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130260",
+  "name": "桥东街道",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.42422,
+   23.08417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130261",
+  "name": "桥西街道",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.4109,
+   23.07417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130262",
+  "name": "江北街道",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.41288,
+   23.11161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130263",
+  "name": "芦洲镇",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.52425,
+   23.36612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130264",
+  "name": "水口街道",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.46516,
+   23.10489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130265",
+  "name": "河南岸街道",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.4235,
+   23.07017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130266",
+  "name": "龙丰街道",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.39087,
+   23.07583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130267",
+  "name": "惠环街道",
+  "parentDistrictAdcode": "441302",
+  "center": [
+   114.37256,
+   23.03586
+  ],
+  "radiusMeters": 3000
+ }
+]

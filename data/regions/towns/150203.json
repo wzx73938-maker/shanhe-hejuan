@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "15020350",
+  "name": "鞍山道街道",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.82092,
+   40.67117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020351",
+  "name": "白云路街道",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.8109,
+   40.65305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020352",
+  "name": "卜尔汉图镇",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.68483,
+   40.67993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020353",
+  "name": "黄河西路街道",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.82804,
+   40.63504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020354",
+  "name": "昆北街道",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.84395,
+   40.69314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020355",
+  "name": "昆工路街道",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.80321,
+   40.63901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020356",
+  "name": "昆河镇",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.80354,
+   40.61932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020357",
+  "name": "林荫路街道",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.81955,
+   40.64938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020358",
+  "name": "前进道街道",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.81157,
+   40.66073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020359",
+  "name": "少先路街道",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.83346,
+   40.64956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020360",
+  "name": "市府东路街道",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.84663,
+   40.64907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020361",
+  "name": "团结大街街道",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.80034,
+   40.672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020362",
+  "name": "沼潭街道",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.83948,
+   40.60855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020363",
+  "name": "包头市金属深加工园区",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.66401,
+   40.64214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020364",
+  "name": "北沙梁",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.81479,
+   40.6933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020365",
+  "name": "植物园",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.84093,
+   40.66684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020366",
+  "name": "恰特",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.8128,
+   40.66692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020367",
+  "name": "南桥",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.79505,
+   40.64835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020368",
+  "name": "希望铝业",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.7948,
+   40.59057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020369",
+  "name": "西水泉",
+  "parentDistrictAdcode": "150203",
+  "center": [
+   109.77701,
+   40.71227
+  ],
+  "radiusMeters": 3000
+ }
+]

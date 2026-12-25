@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "53072450",
+  "name": "红桥镇",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   100.79682,
+   27.4286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072451",
+  "name": "战河镇",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   100.93055,
+   26.88595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072452",
+  "name": "永宁镇",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   100.66058,
+   27.75629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072453",
+  "name": "金棉乡",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   100.60671,
+   27.18081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072454",
+  "name": "宁利乡",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   100.75859,
+   27.2476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072455",
+  "name": "蝉战河乡",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   101.17529,
+   26.97651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072456",
+  "name": "跑马坪乡",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   100.98198,
+   26.99278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072457",
+  "name": "翠玉傈僳族普米族乡",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   100.66816,
+   27.44755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072458",
+  "name": "西川乡",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   100.66417,
+   27.06471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072459",
+  "name": "西布河乡",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   100.79084,
+   26.99878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072460",
+  "name": "烂泥箐乡",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   100.98047,
+   27.22003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072461",
+  "name": "新营盘乡",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   100.92017,
+   27.16405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072462",
+  "name": "永宁坪乡",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   101.00442,
+   26.70125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072463",
+  "name": "拉伯乡",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   100.44872,
+   27.74415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072464",
+  "name": "大兴街道",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   100.85211,
+   27.27475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072465",
+  "name": "紫玛街道",
+  "parentDistrictAdcode": "530724",
+  "center": [
+   100.8587,
+   27.30001
+  ],
+  "radiusMeters": 3000
+ }
+]

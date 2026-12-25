@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "42118250",
+  "name": "万丈湖街道",
+  "parentDistrictAdcode": "421182",
+  "center": [
+   115.69868,
+   29.88702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118251",
+  "name": "田家镇街道",
+  "parentDistrictAdcode": "421182",
+  "center": [
+   115.42423,
+   29.91204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118252",
+  "name": "余川镇",
+  "parentDistrictAdcode": "421182",
+  "center": [
+   115.73478,
+   30.08478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118253",
+  "name": "梅川镇",
+  "parentDistrictAdcode": "421182",
+  "center": [
+   115.60103,
+   30.12675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118254",
+  "name": "大金镇",
+  "parentDistrictAdcode": "421182",
+  "center": [
+   115.61715,
+   29.99515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118255",
+  "name": "四望镇",
+  "parentDistrictAdcode": "421182",
+  "center": [
+   115.55881,
+   30.02601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118256",
+  "name": "石佛寺镇",
+  "parentDistrictAdcode": "421182",
+  "center": [
+   115.6295,
+   29.94936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118257",
+  "name": "花桥镇",
+  "parentDistrictAdcode": "421182",
+  "center": [
+   115.7221,
+   30.01028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118258",
+  "name": "龙坪镇",
+  "parentDistrictAdcode": "421182",
+  "center": [
+   115.70237,
+   29.86687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118259",
+  "name": "刊江街道",
+  "parentDistrictAdcode": "421182",
+  "center": [
+   115.5691,
+   29.86367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118260",
+  "name": "大法寺镇",
+  "parentDistrictAdcode": "421182",
+  "center": [
+   115.48199,
+   29.94722
+  ],
+  "radiusMeters": 3000
+ }
+]

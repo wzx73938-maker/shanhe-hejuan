@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "15250150",
+  "name": "东城社区",
+  "parentDistrictAdcode": "152501",
+  "center": [
+   111.97264,
+   43.67051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15250151",
+  "name": "乌兰社区",
+  "parentDistrictAdcode": "152501",
+  "center": [
+   111.97352,
+   43.65494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15250152",
+  "name": "锡林社区",
+  "parentDistrictAdcode": "152501",
+  "center": [
+   111.99221,
+   43.64368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15250153",
+  "name": "格日勒敖都苏木 ᠭᠡᠷᠡᠯᠲᠦᠣ᠋ᠳᠣ",
+  "parentDistrictAdcode": "152501",
+  "center": [
+   112.12486,
+   43.47179
+  ],
+  "radiusMeters": 3000
+ }
+]

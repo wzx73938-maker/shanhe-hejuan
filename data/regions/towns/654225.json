@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "65422550",
+  "name": "哈拉布拉乡 قارابۋرا اۋىلى",
+  "parentDistrictAdcode": "654225",
+  "center": [
+   82.98118,
+   46.19459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422551",
+  "name": "哈拉布拉镇 قارابۋرا",
+  "parentDistrictAdcode": "654225",
+  "center": [
+   82.99194,
+   46.20515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422552",
+  "name": "察汗托海牧场 شاعانتوعاي مال شارۋاشىلىعى الاڭىنداعى",
+  "parentDistrictAdcode": "654225",
+  "center": [
+   82.88172,
+   46.1719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422553",
+  "name": "小白杨镇",
+  "parentDistrictAdcode": "654225",
+  "center": [
+   82.97288,
+   46.20174
+  ],
+  "radiusMeters": 3000
+ }
+]

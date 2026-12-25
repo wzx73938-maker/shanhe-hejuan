@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "52012150",
+  "name": "龙岗镇",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   107.11297,
+   26.87706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012151",
+  "name": "花梨镇",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   107.15725,
+   27.15032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012152",
+  "name": "龙水乡",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   107.22431,
+   27.23448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012153",
+  "name": "毛云乡",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   107.16826,
+   26.97695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012154",
+  "name": "米坪乡",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   107.12344,
+   27.20712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012155",
+  "name": "南龙乡",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   107.09345,
+   27.00727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012156",
+  "name": "宅吉乡",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   107.12832,
+   27.2929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012157",
+  "name": "南江乡",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   106.97146,
+   26.89608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012158",
+  "name": "高寨乡",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   107.2082,
+   26.85325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012159",
+  "name": "禾丰乡",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   106.922,
+   26.93453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012160",
+  "name": "永温镇",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   106.91796,
+   27.13336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012161",
+  "name": "金中镇",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   106.85277,
+   27.11425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012162",
+  "name": "双流镇",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   106.85377,
+   27.05233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012163",
+  "name": "冯三镇",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   107.00811,
+   27.1777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012164",
+  "name": "楠木渡镇",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   107.00048,
+   27.28738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012165",
+  "name": "紫兴街道",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   106.98355,
+   27.03348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012166",
+  "name": "云开街道",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   106.97715,
+   27.05436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012167",
+  "name": "硒城街道",
+  "parentDistrictAdcode": "520121",
+  "center": [
+   106.96274,
+   27.0682
+  ],
+  "radiusMeters": 3000
+ }
+]

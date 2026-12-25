@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "14072150",
+  "name": "社城镇",
+  "parentDistrictAdcode": "140721",
+  "center": [
+   112.94704,
+   37.19999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072151",
+  "name": "郝北镇",
+  "parentDistrictAdcode": "140721",
+  "center": [
+   112.96132,
+   36.93224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072152",
+  "name": "西马乡",
+  "parentDistrictAdcode": "140721",
+  "center": [
+   112.94245,
+   37.14145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072153",
+  "name": "北寨乡",
+  "parentDistrictAdcode": "140721",
+  "center": [
+   113.04133,
+   37.19793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072154",
+  "name": "云簇镇",
+  "parentDistrictAdcode": "140721",
+  "center": [
+   112.82251,
+   37.04768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072155",
+  "name": "河峪乡",
+  "parentDistrictAdcode": "140721",
+  "center": [
+   112.78444,
+   37.11212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072156",
+  "name": "箕城镇",
+  "parentDistrictAdcode": "140721",
+  "center": [
+   112.9855,
+   37.07733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072157",
+  "name": "城区",
+  "parentDistrictAdcode": "140721",
+  "center": [
+   112.97157,
+   37.07081
+  ],
+  "radiusMeters": 3000
+ }
+]

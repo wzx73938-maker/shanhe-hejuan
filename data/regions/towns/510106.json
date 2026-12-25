@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "51010650",
+  "name": "天回镇街道",
+  "parentDistrictAdcode": "510106",
+  "center": [
+   104.11599,
+   30.76134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010651",
+  "name": "西安路街道",
+  "parentDistrictAdcode": "510106",
+  "center": [
+   104.04452,
+   30.67132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010652",
+  "name": "荷花池街道",
+  "parentDistrictAdcode": "510106",
+  "center": [
+   104.07696,
+   30.68789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010653",
+  "name": "驷马桥街道",
+  "parentDistrictAdcode": "510106",
+  "center": [
+   104.08776,
+   30.68349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010654",
+  "name": "抚琴街道",
+  "parentDistrictAdcode": "510106",
+  "center": [
+   104.04714,
+   30.68812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010655",
+  "name": "茶店子街道",
+  "parentDistrictAdcode": "510106",
+  "center": [
+   104.02931,
+   30.69311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010656",
+  "name": "营门口街道",
+  "parentDistrictAdcode": "510106",
+  "center": [
+   104.03732,
+   30.70069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010657",
+  "name": "九里堤街道",
+  "parentDistrictAdcode": "510106",
+  "center": [
+   104.05075,
+   30.70219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010658",
+  "name": "五块石街道",
+  "parentDistrictAdcode": "510106",
+  "center": [
+   104.06692,
+   30.7074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010659",
+  "name": "沙河源街道",
+  "parentDistrictAdcode": "510106",
+  "center": [
+   104.05615,
+   30.71984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010660",
+  "name": "西华街道",
+  "parentDistrictAdcode": "510106",
+  "center": [
+   104.02449,
+   30.72622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010661",
+  "name": "金泉街道",
+  "parentDistrictAdcode": "510106",
+  "center": [
+   103.98648,
+   30.71787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010662",
+  "name": "凤凰山街道",
+  "parentDistrictAdcode": "510106",
+  "center": [
+   104.087,
+   30.73363
+  ],
+  "radiusMeters": 3000
+ }
+]

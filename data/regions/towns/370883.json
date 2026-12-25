@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "37088350",
+  "name": "太平镇",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   116.83946,
+   35.33606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088351",
+  "name": "石墙镇",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   116.91266,
+   35.26232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088352",
+  "name": "郭里镇",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   116.82109,
+   35.22523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088353",
+  "name": "唐村镇",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   116.9457,
+   35.32734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088354",
+  "name": "香城镇",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   117.1372,
+   35.2916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088355",
+  "name": "北宿镇",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   116.89641,
+   35.35741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088356",
+  "name": "张庄镇",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   117.24801,
+   35.36689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088357",
+  "name": "城前镇",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   117.4088,
+   35.33833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088358",
+  "name": "大束街道",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   117.08467,
+   35.40666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088359",
+  "name": "田黄镇",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   117.26611,
+   35.45292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088360",
+  "name": "中心店街道",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   116.97423,
+   35.44364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088361",
+  "name": "钢山街道",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   116.96961,
+   35.4088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088362",
+  "name": "千泉街道",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   116.98257,
+   35.38553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088363",
+  "name": "凫山街道",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   116.94829,
+   35.3994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088364",
+  "name": "看庄镇",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   117.03325,
+   35.25581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088365",
+  "name": "峄山镇",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   117.00117,
+   35.29988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37088366",
+  "name": "东滩煤矿",
+  "parentDistrictAdcode": "370883",
+  "center": [
+   116.914,
+   35.43934
+  ],
+  "radiusMeters": 3000
+ }
+]

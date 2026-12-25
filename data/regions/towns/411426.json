@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "41142650",
+  "name": "会亭镇",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.07846,
+   34.09577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142651",
+  "name": "济阳镇",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   115.97242,
+   34.16143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142652",
+  "name": "胡桥乡",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.20312,
+   34.16005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142653",
+  "name": "马头镇",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   115.96354,
+   34.06937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142654",
+  "name": "业庙镇",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.04472,
+   34.05004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142655",
+  "name": "郭店镇",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.09564,
+   34.1446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142656",
+  "name": "歧河乡",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.17451,
+   34.1053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142657",
+  "name": "罗庄镇",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   115.99241,
+   34.10526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142658",
+  "name": "桑堌乡",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   115.98955,
+   34.22866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142659",
+  "name": "中峰乡",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   115.92141,
+   34.1571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142660",
+  "name": "何营镇",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.07577,
+   34.21207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142661",
+  "name": "李集镇",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.05274,
+   34.31067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142662",
+  "name": "曹集街道",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.17963,
+   34.2132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142663",
+  "name": "刘店集乡",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.13375,
+   34.29181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142664",
+  "name": "杨集镇",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.17957,
+   34.4072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142665",
+  "name": "车站镇",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.03229,
+   34.40626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142666",
+  "name": "北岭镇",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.28541,
+   34.18138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142667",
+  "name": "栗城街道",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.13664,
+   34.23762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142668",
+  "name": "韩道口镇",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.37758,
+   34.26386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142669",
+  "name": "火店镇",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.39159,
+   34.18245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142670",
+  "name": "孔庄乡",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.34553,
+   34.24
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142671",
+  "name": "骆集乡",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.24842,
+   34.36104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142672",
+  "name": "太平镇",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.25041,
+   34.24989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142673",
+  "name": "王集乡",
+  "parentDistrictAdcode": "411426",
+  "center": [
+   116.13266,
+   34.3454
+  ],
+  "radiusMeters": 3000
+ }
+]

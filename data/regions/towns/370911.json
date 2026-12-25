@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "37091150",
+  "name": "范镇",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.38956,
+   36.21348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091151",
+  "name": "大汶口镇",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.10015,
+   35.95207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091152",
+  "name": "满庄镇",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.08096,
+   36.06632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091153",
+  "name": "良庄镇",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.25124,
+   35.95156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091154",
+  "name": "徂徕镇",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.28293,
+   36.10784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091155",
+  "name": "祝阳镇",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.34481,
+   36.25243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091156",
+  "name": "下港镇",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.28546,
+   36.35571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091157",
+  "name": "黄前镇",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.2519,
+   36.28924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091158",
+  "name": "山口镇",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.27307,
+   36.25689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091159",
+  "name": "粥店街道",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.06213,
+   36.18567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091160",
+  "name": "天平街道",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.03772,
+   36.18819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091161",
+  "name": "道朗镇",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   116.93238,
+   36.20624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091162",
+  "name": "夏张镇",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   116.96516,
+   36.0984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091163",
+  "name": "马庄镇",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.00035,
+   35.98089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091164",
+  "name": "房村镇",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.19732,
+   35.96123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091165",
+  "name": "化马湾乡",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.42718,
+   36.08103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091166",
+  "name": "角峪镇",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.43167,
+   36.16611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37091167",
+  "name": "北集坡街道",
+  "parentDistrictAdcode": "370911",
+  "center": [
+   117.15689,
+   36.07492
+  ],
+  "radiusMeters": 3000
+ }
+]

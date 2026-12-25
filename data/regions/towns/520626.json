@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "52062650",
+  "name": "潮砥镇",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.24494,
+   28.11252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062651",
+  "name": "枫香溪镇",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.3284,
+   28.12436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062652",
+  "name": "高山镇",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.16231,
+   28.47056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062653",
+  "name": "共和镇",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.22198,
+   28.18771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062654",
+  "name": "煎茶镇",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   107.97319,
+   28.148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062655",
+  "name": "荆角乡",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.16737,
+   28.35171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062656",
+  "name": "合兴镇",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.06735,
+   28.09758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062657",
+  "name": "钱家乡",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.08084,
+   28.29344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062658",
+  "name": "青龙街道",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.1143,
+   28.25472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062659",
+  "name": "泉口镇",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.15697,
+   28.55359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062660",
+  "name": "沙溪乡",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   107.99243,
+   28.31448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062661",
+  "name": "稳坪镇",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.22026,
+   28.31111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062662",
+  "name": "楠杆乡",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   107.88582,
+   28.27245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062663",
+  "name": "堰塘乡",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.10847,
+   28.22087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062664",
+  "name": "桶井乡",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.26895,
+   28.3278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062665",
+  "name": "长丰乡",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.08559,
+   28.41447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062666",
+  "name": "长堡镇",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.27242,
+   28.1929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062667",
+  "name": "龙泉乡",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.04569,
+   28.2523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062668",
+  "name": "复兴镇",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   107.89062,
+   28.08957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062669",
+  "name": "平原镇",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   107.85254,
+   28.15045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062670",
+  "name": "安化街道",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.13803,
+   28.28594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062671",
+  "name": "玉水街道",
+  "parentDistrictAdcode": "520626",
+  "center": [
+   108.11104,
+   28.28458
+  ],
+  "radiusMeters": 3000
+ }
+]

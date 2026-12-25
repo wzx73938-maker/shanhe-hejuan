@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "42280250",
+  "name": "建南镇",
+  "parentDistrictAdcode": "422802",
+  "center": [
+   108.53823,
+   30.4365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280251",
+  "name": "谋道镇",
+  "parentDistrictAdcode": "422802",
+  "center": [
+   108.68544,
+   30.43309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280252",
+  "name": "南坪乡",
+  "parentDistrictAdcode": "422802",
+  "center": [
+   108.79955,
+   30.4265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280253",
+  "name": "忠路镇",
+  "parentDistrictAdcode": "422802",
+  "center": [
+   108.72626,
+   30.01881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280254",
+  "name": "文斗镇",
+  "parentDistrictAdcode": "422802",
+  "center": [
+   108.59754,
+   29.88566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280255",
+  "name": "柏杨坝镇",
+  "parentDistrictAdcode": "422802",
+  "center": [
+   108.90647,
+   30.46599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280256",
+  "name": "凉雾乡",
+  "parentDistrictAdcode": "422802",
+  "center": [
+   108.82441,
+   30.26533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280257",
+  "name": "汪营镇",
+  "parentDistrictAdcode": "422802",
+  "center": [
+   108.70701,
+   30.26631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280258",
+  "name": "毛坝镇",
+  "parentDistrictAdcode": "422802",
+  "center": [
+   109.04948,
+   30.02102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280259",
+  "name": "沙溪乡",
+  "parentDistrictAdcode": "422802",
+  "center": [
+   108.73989,
+   29.90712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280260",
+  "name": "元堡乡",
+  "parentDistrictAdcode": "422802",
+  "center": [
+   109.00972,
+   30.23328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280261",
+  "name": "团堡镇",
+  "parentDistrictAdcode": "422802",
+  "center": [
+   109.14002,
+   30.33326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280262",
+  "name": "东城街道",
+  "parentDistrictAdcode": "422802",
+  "center": [
+   108.96809,
+   30.28145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280263",
+  "name": "都亭街道",
+  "parentDistrictAdcode": "422802",
+  "center": [
+   108.93892,
+   30.29525
+  ],
+  "radiusMeters": 3000
+ }
+]

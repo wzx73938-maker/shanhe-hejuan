@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "32120350",
+  "name": "大泗镇",
+  "parentDistrictAdcode": "321203",
+  "center": [
+   119.98164,
+   32.36414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120351",
+  "name": "永安洲镇",
+  "parentDistrictAdcode": "321203",
+  "center": [
+   119.92302,
+   32.23318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120352",
+  "name": "白马镇",
+  "parentDistrictAdcode": "321203",
+  "center": [
+   119.9748,
+   32.41446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120353",
+  "name": "胡庄镇",
+  "parentDistrictAdcode": "321203",
+  "center": [
+   120.02636,
+   32.34985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120354",
+  "name": "野徐镇",
+  "parentDistrictAdcode": "321203",
+  "center": [
+   119.93254,
+   32.3989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120355",
+  "name": "泰州医药高新区",
+  "parentDistrictAdcode": "321203",
+  "center": [
+   119.91627,
+   32.38965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120356",
+  "name": "口岸街道",
+  "parentDistrictAdcode": "321203",
+  "center": [
+   119.88745,
+   32.31109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120357",
+  "name": "刁铺街道",
+  "parentDistrictAdcode": "321203",
+  "center": [
+   119.88078,
+   32.34218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120358",
+  "name": "许庄街道",
+  "parentDistrictAdcode": "321203",
+  "center": [
+   119.90655,
+   32.35443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120359",
+  "name": "沿江街道",
+  "parentDistrictAdcode": "321203",
+  "center": [
+   119.85517,
+   32.30389
+  ],
+  "radiusMeters": 3000
+ }
+]

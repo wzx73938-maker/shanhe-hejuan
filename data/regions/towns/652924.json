@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "65292450",
+  "name": "红旗镇 قىزىلبايراق",
+  "parentDistrictAdcode": "652924",
+  "center": [
+   82.88314,
+   41.4377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292451",
+  "name": "托依堡勒迪镇 تويبولدى",
+  "parentDistrictAdcode": "652924",
+  "center": [
+   82.82711,
+   41.13785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292452",
+  "name": "海楼镇 قايلور",
+  "parentDistrictAdcode": "652924",
+  "center": [
+   82.71254,
+   41.28984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292453",
+  "name": "英买力镇 يېڭىمەھەلله",
+  "parentDistrictAdcode": "652924",
+  "center": [
+   82.63373,
+   41.35752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292454",
+  "name": "盖孜库木乡 گەزقۇم",
+  "parentDistrictAdcode": "652924",
+  "center": [
+   82.88065,
+   40.93328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292455",
+  "name": "古勒巴格镇 گۈلباغ",
+  "parentDistrictAdcode": "652924",
+  "center": [
+   82.81779,
+   41.20339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292456",
+  "name": "努尔巴格乡 نۇرباغ",
+  "parentDistrictAdcode": "652924",
+  "center": [
+   82.78897,
+   41.3221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292457",
+  "name": "塔里木乡 تارىم",
+  "parentDistrictAdcode": "652924",
+  "center": [
+   83.1931,
+   41.07017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292458",
+  "name": "哈德墩镇 خادادۆڭ",
+  "parentDistrictAdcode": "652924",
+  "center": [
+   83.03904,
+   41.02101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292459",
+  "name": "央塔克协海尔乡 يانتاقشەھەر",
+  "parentDistrictAdcode": "652924",
+  "center": [
+   82.55993,
+   41.28395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292460",
+  "name": "沙雅镇 شايار بازىرى",
+  "parentDistrictAdcode": "652924",
+  "center": [
+   82.78299,
+   41.22142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292461",
+  "name": "塔兴镇",
+  "parentDistrictAdcode": "652924",
+  "center": [
+   82.17185,
+   40.90551
+  ],
+  "radiusMeters": 3000
+ }
+]

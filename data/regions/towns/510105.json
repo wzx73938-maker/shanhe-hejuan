@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "51010550",
+  "name": "草市街街道",
+  "parentDistrictAdcode": "510105",
+  "center": [
+   104.0714,
+   30.67375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010551",
+  "name": "金沙街道",
+  "parentDistrictAdcode": "510105",
+  "center": [
+   104.003,
+   30.68408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010552",
+  "name": "府南街道",
+  "parentDistrictAdcode": "510105",
+  "center": [
+   104.02373,
+   30.67708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010553",
+  "name": "光华街道",
+  "parentDistrictAdcode": "510105",
+  "center": [
+   104.00785,
+   30.66546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010554",
+  "name": "苏坡街道",
+  "parentDistrictAdcode": "510105",
+  "center": [
+   103.98624,
+   30.67115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010555",
+  "name": "少城街道",
+  "parentDistrictAdcode": "510105",
+  "center": [
+   104.05613,
+   30.66337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010556",
+  "name": "西御河街道",
+  "parentDistrictAdcode": "510105",
+  "center": [
+   104.07037,
+   30.66356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010557",
+  "name": "草堂街道",
+  "parentDistrictAdcode": "510105",
+  "center": [
+   104.03483,
+   30.6586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010558",
+  "name": "蔡桥街道",
+  "parentDistrictAdcode": "510105",
+  "center": [
+   103.95375,
+   30.66786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010559",
+  "name": "黄田坝街道",
+  "parentDistrictAdcode": "510105",
+  "center": [
+   103.96417,
+   30.69032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010560",
+  "name": "文家街道",
+  "parentDistrictAdcode": "510105",
+  "center": [
+   103.92696,
+   30.69576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010561",
+  "name": "康河街道",
+  "parentDistrictAdcode": "510105",
+  "center": [
+   103.9204,
+   30.68942
+  ],
+  "radiusMeters": 3000
+ }
+]

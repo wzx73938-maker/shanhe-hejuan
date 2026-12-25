@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "37011650",
+  "name": "茶业口镇",
+  "parentDistrictAdcode": "370116",
+  "center": [
+   117.69998,
+   36.48747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011651",
+  "name": "雪野街道",
+  "parentDistrictAdcode": "370116",
+  "center": [
+   117.55504,
+   36.4673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011652",
+  "name": "寨里镇",
+  "parentDistrictAdcode": "370116",
+  "center": [
+   117.49317,
+   36.30509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011653",
+  "name": "大王庄镇",
+  "parentDistrictAdcode": "370116",
+  "center": [
+   117.48317,
+   36.36115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011654",
+  "name": "苗山镇",
+  "parentDistrictAdcode": "370116",
+  "center": [
+   117.80082,
+   36.31543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011655",
+  "name": "和庄镇",
+  "parentDistrictAdcode": "370116",
+  "center": [
+   117.8129,
+   36.40539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011656",
+  "name": "凤城街道",
+  "parentDistrictAdcode": "370116",
+  "center": [
+   117.67592,
+   36.20309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011657",
+  "name": "鹏泉街道",
+  "parentDistrictAdcode": "370116",
+  "center": [
+   117.70193,
+   36.20106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011658",
+  "name": "张家洼街道",
+  "parentDistrictAdcode": "370116",
+  "center": [
+   117.66175,
+   36.27029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011659",
+  "name": "高庄街道",
+  "parentDistrictAdcode": "370116",
+  "center": [
+   117.65023,
+   36.18275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011660",
+  "name": "杨庄镇",
+  "parentDistrictAdcode": "370116",
+  "center": [
+   117.44286,
+   36.24608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011661",
+  "name": "牛泉镇",
+  "parentDistrictAdcode": "370116",
+  "center": [
+   117.54454,
+   36.19307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011662",
+  "name": "方下街道",
+  "parentDistrictAdcode": "370116",
+  "center": [
+   117.56836,
+   36.23222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011663",
+  "name": "羊里街道",
+  "parentDistrictAdcode": "370116",
+  "center": [
+   117.54236,
+   36.32702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011664",
+  "name": "口镇街道",
+  "parentDistrictAdcode": "370116",
+  "center": [
+   117.62236,
+   36.30556
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "14060250",
+  "name": "神头镇",
+  "parentDistrictAdcode": "140602",
+  "center": [
+   112.57844,
+   39.38996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060251",
+  "name": "福善庄乡",
+  "parentDistrictAdcode": "140602",
+  "center": [
+   112.63199,
+   39.24773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060252",
+  "name": "贾庄乡",
+  "parentDistrictAdcode": "140602",
+  "center": [
+   112.53919,
+   39.24301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060253",
+  "name": "小平易乡",
+  "parentDistrictAdcode": "140602",
+  "center": [
+   112.48807,
+   39.38582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060254",
+  "name": "下团堡乡",
+  "parentDistrictAdcode": "140602",
+  "center": [
+   112.38353,
+   39.36146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060255",
+  "name": "张蔡庄乡",
+  "parentDistrictAdcode": "140602",
+  "center": [
+   112.33385,
+   39.28903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060256",
+  "name": "滋润乡",
+  "parentDistrictAdcode": "140602",
+  "center": [
+   112.69015,
+   39.30438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060257",
+  "name": "窑子头乡",
+  "parentDistrictAdcode": "140602",
+  "center": [
+   112.36451,
+   39.21044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060258",
+  "name": "南榆林乡",
+  "parentDistrictAdcode": "140602",
+  "center": [
+   112.69057,
+   39.21087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060259",
+  "name": "利民镇",
+  "parentDistrictAdcode": "140602",
+  "center": [
+   112.10991,
+   39.30196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060260",
+  "name": "沙塄河乡",
+  "parentDistrictAdcode": "140602",
+  "center": [
+   112.49467,
+   39.19826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060261",
+  "name": "神头街道",
+  "parentDistrictAdcode": "140602",
+  "center": [
+   112.55797,
+   39.37348
+  ],
+  "radiusMeters": 3000
+ }
+]

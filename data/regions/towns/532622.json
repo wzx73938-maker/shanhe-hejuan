@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "53262250",
+  "name": "八嘎乡",
+  "parentDistrictAdcode": "532622",
+  "center": [
+   104.50012,
+   23.4517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262251",
+  "name": "江那镇",
+  "parentDistrictAdcode": "532622",
+  "center": [
+   104.33918,
+   23.60903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262252",
+  "name": "平远镇",
+  "parentDistrictAdcode": "532622",
+  "center": [
+   103.76456,
+   23.74447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262253",
+  "name": "稼依镇",
+  "parentDistrictAdcode": "532622",
+  "center": [
+   103.94956,
+   23.71618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262254",
+  "name": "阿舍彝族乡",
+  "parentDistrictAdcode": "532622",
+  "center": [
+   103.7258,
+   23.64164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262255",
+  "name": "维摩乡",
+  "parentDistrictAdcode": "532622",
+  "center": [
+   104.18966,
+   23.73185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262256",
+  "name": "盘龙彝族乡",
+  "parentDistrictAdcode": "532622",
+  "center": [
+   104.3187,
+   23.53308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262257",
+  "name": "干河彝族乡",
+  "parentDistrictAdcode": "532622",
+  "center": [
+   104.43406,
+   23.70202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262258",
+  "name": "阿猛镇",
+  "parentDistrictAdcode": "532622",
+  "center": [
+   104.58657,
+   23.75378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262259",
+  "name": "蚌峨乡",
+  "parentDistrictAdcode": "532622",
+  "center": [
+   104.64737,
+   23.59579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262260",
+  "name": "者腊乡",
+  "parentDistrictAdcode": "532622",
+  "center": [
+   104.47723,
+   23.66422
+  ],
+  "radiusMeters": 3000
+ }
+]

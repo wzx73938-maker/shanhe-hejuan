@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "51342750",
+  "name": "松新镇",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.61306,
+   27.21561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342751",
+  "name": "华弹镇",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.86713,
+   26.91792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342752",
+  "name": "西瑶镇",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.81008,
+   26.89188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342753",
+  "name": "白鹤滩镇",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.89727,
+   27.1858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342754",
+  "name": "大同镇",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.83877,
+   26.9826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342755",
+  "name": "俱乐镇",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.67979,
+   27.04601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342756",
+  "name": "六铁镇",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.64418,
+   27.23581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342757",
+  "name": "跑马镇",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.83188,
+   27.23626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342758",
+  "name": "宁远镇",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.74802,
+   27.05992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342759",
+  "name": "骑骡沟镇",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.81469,
+   27.06049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342760",
+  "name": "石梨镇",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.65667,
+   26.90397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342761",
+  "name": "幸福镇",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.64256,
+   27.14541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342762",
+  "name": "竹寿镇",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.69848,
+   26.95934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342763",
+  "name": "三岔河社区",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.61389,
+   27.21354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342764",
+  "name": "城南社区",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.76185,
+   27.06516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342765",
+  "name": "城北社区",
+  "parentDistrictAdcode": "513427",
+  "center": [
+   102.75674,
+   27.06581
+  ],
+  "radiusMeters": 3000
+ }
+]

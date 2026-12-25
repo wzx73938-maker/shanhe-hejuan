@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "34152450",
+  "name": "梅山镇",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.88128,
+   31.67776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152451",
+  "name": "南溪镇",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.63234,
+   31.51194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152452",
+  "name": "青山镇",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.94139,
+   31.44558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152453",
+  "name": "双河镇",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.69546,
+   31.6095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152454",
+  "name": "长岭乡",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.90005,
+   31.17669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152455",
+  "name": "白塔畈镇",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   116.03332,
+   31.74364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152456",
+  "name": "全军乡",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.80891,
+   31.69945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152457",
+  "name": "铁冲乡",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.6851,
+   31.74568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152458",
+  "name": "汤家汇镇",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.59128,
+   31.60717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152459",
+  "name": "桃岭乡",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.73009,
+   31.59608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152460",
+  "name": "关庙乡",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.49809,
+   31.49805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152461",
+  "name": "斑竹园镇",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.55253,
+   31.3422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152462",
+  "name": "沙河乡",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.46099,
+   31.36443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152463",
+  "name": "果子园乡",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.61317,
+   31.34048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152464",
+  "name": "吴家店镇",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.57444,
+   31.28138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152465",
+  "name": "天堂寨镇",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.80476,
+   31.19841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152466",
+  "name": "燕子河镇",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.94993,
+   31.28372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152467",
+  "name": "古碑镇",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.79566,
+   31.46577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152468",
+  "name": "槐树湾乡",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.82263,
+   31.54962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152469",
+  "name": "油坊店乡",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.96054,
+   31.55033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152470",
+  "name": "流波䃥镇",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   116.0141,
+   31.43129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152471",
+  "name": "花石乡",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.71944,
+   31.4025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152472",
+  "name": "麻埠镇",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   116.07865,
+   31.58888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34152473",
+  "name": "金寨现代产业园",
+  "parentDistrictAdcode": "341524",
+  "center": [
+   115.98735,
+   31.76101
+  ],
+  "radiusMeters": 3000
+ }
+]

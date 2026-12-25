@@ -1,0 +1,512 @@
+[
+ {
+  "adcode": "51172250",
+  "name": "毛坝镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.74901,
+   31.61449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172251",
+  "name": "南坝镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.00874,
+   31.36248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172252",
+  "name": "大成镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.55891,
+   31.42528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172253",
+  "name": "胡家镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.66114,
+   31.56221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172254",
+  "name": "黄金镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.85117,
+   31.60979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172255",
+  "name": "樊哙镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.24503,
+   31.63533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172256",
+  "name": "上峡镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.02515,
+   31.30432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172257",
+  "name": "芭蕉镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.86941,
+   31.28355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172258",
+  "name": "三河乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.81287,
+   31.36056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172259",
+  "name": "下八镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.93341,
+   31.35603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172260",
+  "name": "柏树镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.65461,
+   31.16351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172261",
+  "name": "塔河镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.07719,
+   31.34951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172262",
+  "name": "天台乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.06906,
+   31.41916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172263",
+  "name": "五宝镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.06306,
+   31.47895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172264",
+  "name": "茶河镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.12145,
+   31.39031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172265",
+  "name": "桃花镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.95553,
+   31.47955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172266",
+  "name": "黄石乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.89192,
+   31.38783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172267",
+  "name": "峰城镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.97633,
+   31.5164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172268",
+  "name": "老君乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.84811,
+   31.51289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172269",
+  "name": "厂溪镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.94784,
+   31.68477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172270",
+  "name": "凤林乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.90876,
+   31.57461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172271",
+  "name": "观山乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.99851,
+   31.57767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172272",
+  "name": "华景镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.10667,
+   31.56077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172273",
+  "name": "南坪乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.96399,
+   31.60242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172274",
+  "name": "土黄镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.19295,
+   31.58528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172275",
+  "name": "白马镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.09956,
+   31.62251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172276",
+  "name": "新华镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.99414,
+   31.74099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172277",
+  "name": "石铁乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.09888,
+   31.75116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172278",
+  "name": "凉风乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.96833,
+   31.2746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172279",
+  "name": "三墩土家族乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.3137,
+   31.61542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172280",
+  "name": "天宝乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.67318,
+   31.21527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172281",
+  "name": "天生镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.75392,
+   31.25591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172282",
+  "name": "君塘镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.62862,
+   31.3393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172283",
+  "name": "红岭镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.59448,
+   31.38286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172284",
+  "name": "辽原社区",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.71308,
+   31.50883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172285",
+  "name": "清溪镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.79661,
+   31.42795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172286",
+  "name": "龙泉土家族乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.40225,
+   31.72362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172287",
+  "name": "渡口土家族乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.28477,
+   31.66418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172288",
+  "name": "漆树土家族乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.3767,
+   31.57236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172289",
+  "name": "漆碑社区",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   108.27678,
+   31.53706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172290",
+  "name": "凤鸣乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.59482,
+   31.63677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172291",
+  "name": "红峰镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.62619,
+   31.68436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172292",
+  "name": "花池乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.59156,
+   31.57382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172293",
+  "name": "隘口乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.53405,
+   31.54552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172294",
+  "name": "马渡关镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.4809,
+   31.59498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172295",
+  "name": "东林乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.69184,
+   31.28273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172296",
+  "name": "东乡街道",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.72071,
+   31.35585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172297",
+  "name": "庙安镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.63891,
+   31.2401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172298",
+  "name": "七里镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.72928,
+   31.20082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172299",
+  "name": "庆云乡",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.44094,
+   31.55034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "511722100",
+  "name": "普光镇",
+  "parentDistrictAdcode": "511722",
+  "center": [
+   107.71457,
+   31.51063
+  ],
+  "radiusMeters": 3000
+ }
+]

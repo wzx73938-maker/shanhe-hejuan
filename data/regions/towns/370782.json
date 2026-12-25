@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "37078250",
+  "name": "百尺河镇",
+  "parentDistrictAdcode": "370782",
+  "center": [
+   119.53997,
+   36.1171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078251",
+  "name": "皇华镇",
+  "parentDistrictAdcode": "370782",
+  "center": [
+   119.4573,
+   35.88713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078252",
+  "name": "龙都街道",
+  "parentDistrictAdcode": "370782",
+  "center": [
+   119.34123,
+   35.96529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078253",
+  "name": "桃林镇",
+  "parentDistrictAdcode": "370782",
+  "center": [
+   119.54026,
+   35.7971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078254",
+  "name": "密州街道",
+  "parentDistrictAdcode": "370782",
+  "center": [
+   119.51457,
+   35.96644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078255",
+  "name": "舜王街道",
+  "parentDistrictAdcode": "370782",
+  "center": [
+   119.40951,
+   36.11279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078256",
+  "name": "昌城镇",
+  "parentDistrictAdcode": "370782",
+  "center": [
+   119.46591,
+   36.09045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078257",
+  "name": "林家村镇",
+  "parentDistrictAdcode": "370782",
+  "center": [
+   119.65424,
+   35.99513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078258",
+  "name": "石桥子镇",
+  "parentDistrictAdcode": "370782",
+  "center": [
+   119.27235,
+   36.15773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078259",
+  "name": "辛兴镇",
+  "parentDistrictAdcode": "370782",
+  "center": [
+   119.55805,
+   36.04864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078260",
+  "name": "相州镇",
+  "parentDistrictAdcode": "370782",
+  "center": [
+   119.42019,
+   36.16092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078261",
+  "name": "枳沟镇",
+  "parentDistrictAdcode": "370782",
+  "center": [
+   119.22762,
+   35.91696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078262",
+  "name": "贾悦镇",
+  "parentDistrictAdcode": "370782",
+  "center": [
+   119.19063,
+   36.02487
+  ],
+  "radiusMeters": 3000
+ }
+]

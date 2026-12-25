@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "51342950",
+  "name": "拖觉镇",
+  "parentDistrictAdcode": "513429",
+  "center": [
+   102.84145,
+   27.54541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342951",
+  "name": "九都镇",
+  "parentDistrictAdcode": "513429",
+  "center": [
+   102.83135,
+   27.73131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342952",
+  "name": "俄里坪镇",
+  "parentDistrictAdcode": "513429",
+  "center": [
+   102.92585,
+   27.82752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342953",
+  "name": "补尔乡",
+  "parentDistrictAdcode": "513429",
+  "center": [
+   102.86435,
+   27.61565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342954",
+  "name": "乐安镇",
+  "parentDistrictAdcode": "513429",
+  "center": [
+   102.94386,
+   27.63365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342955",
+  "name": "地洛镇",
+  "parentDistrictAdcode": "513429",
+  "center": [
+   103.04894,
+   27.66527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342956",
+  "name": "基只乡",
+  "parentDistrictAdcode": "513429",
+  "center": [
+   102.99161,
+   27.77017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342957",
+  "name": "拉果乡",
+  "parentDistrictAdcode": "513429",
+  "center": [
+   102.89791,
+   27.47578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342958",
+  "name": "龙潭镇",
+  "parentDistrictAdcode": "513429",
+  "center": [
+   102.82143,
+   27.37732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342959",
+  "name": "牛角湾镇",
+  "parentDistrictAdcode": "513429",
+  "center": [
+   102.91685,
+   27.41324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342960",
+  "name": "特木里镇",
+  "parentDistrictAdcode": "513429",
+  "center": [
+   102.81122,
+   27.70646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342961",
+  "name": "委只洛乡",
+  "parentDistrictAdcode": "513429",
+  "center": [
+   102.97167,
+   27.88359
+  ],
+  "radiusMeters": 3000
+ }
+]

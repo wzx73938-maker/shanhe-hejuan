@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "23112450",
+  "name": "卧牛河乡",
+  "parentDistrictAdcode": "231124",
+  "center": [
+   127.14514,
+   49.55692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112451",
+  "name": "奋斗乡",
+  "parentDistrictAdcode": "231124",
+  "center": [
+   127.51816,
+   49.11024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112452",
+  "name": "正阳山乡",
+  "parentDistrictAdcode": "231124",
+  "center": [
+   126.99467,
+   49.24546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112453",
+  "name": "清溪乡",
+  "parentDistrictAdcode": "231124",
+  "center": [
+   127.13978,
+   49.32957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112454",
+  "name": "红旗乡",
+  "parentDistrictAdcode": "231124",
+  "center": [
+   127.17176,
+   49.06355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112455",
+  "name": "群山乡",
+  "parentDistrictAdcode": "231124",
+  "center": [
+   127.58486,
+   49.21249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112456",
+  "name": "腰屯乡",
+  "parentDistrictAdcode": "231124",
+  "center": [
+   127.50298,
+   49.43862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112457",
+  "name": "西兴乡",
+  "parentDistrictAdcode": "231124",
+  "center": [
+   127.25845,
+   49.43761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112458",
+  "name": "辰清镇",
+  "parentDistrictAdcode": "231124",
+  "center": [
+   127.2419,
+   49.14287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112459",
+  "name": "沿江乡",
+  "parentDistrictAdcode": "231124",
+  "center": [
+   127.7992,
+   49.57132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112460",
+  "name": "红色边疆农场",
+  "parentDistrictAdcode": "231124",
+  "center": [
+   127.54308,
+   49.78652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112461",
+  "name": "孙吴城区街道",
+  "parentDistrictAdcode": "231124",
+  "center": [
+   127.31197,
+   49.42238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112462",
+  "name": "孙吴镇",
+  "parentDistrictAdcode": "231124",
+  "center": [
+   127.36367,
+   49.44576
+  ],
+  "radiusMeters": 3000
+ }
+]

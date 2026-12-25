@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "43020450",
+  "name": "田心街道",
+  "parentDistrictAdcode": "430204",
+  "center": [
+   113.13326,
+   27.88008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020451",
+  "name": "响石岭街道",
+  "parentDistrictAdcode": "430204",
+  "center": [
+   113.11712,
+   27.86838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020452",
+  "name": "清水塘街道",
+  "parentDistrictAdcode": "430204",
+  "center": [
+   113.09128,
+   27.89325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020453",
+  "name": "铜塘湾街道",
+  "parentDistrictAdcode": "430204",
+  "center": [
+   113.09858,
+   27.86097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020454",
+  "name": "井龙街道",
+  "parentDistrictAdcode": "430204",
+  "center": [
+   113.1301,
+   27.89686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020455",
+  "name": "学林街道",
+  "parentDistrictAdcode": "430204",
+  "center": [
+   113.14289,
+   27.87908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020456",
+  "name": "龙头铺街道",
+  "parentDistrictAdcode": "430204",
+  "center": [
+   113.16892,
+   27.91835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43020457",
+  "name": "云田镇",
+  "parentDistrictAdcode": "430204",
+  "center": [
+   113.18835,
+   27.99544
+  ],
+  "radiusMeters": 3000
+ }
+]

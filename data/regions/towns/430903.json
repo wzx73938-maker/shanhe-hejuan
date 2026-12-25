@@ -1,0 +1,262 @@
+[
+ {
+  "adcode": "43090350",
+  "name": "白石塘乡",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.55339,
+   28.37143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090351",
+  "name": "新市渡镇",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.28564,
+   28.48007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090352",
+  "name": "谢林港镇",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.27227,
+   28.52805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090353",
+  "name": "会龙山街道",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.32725,
+   28.57838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090354",
+  "name": "龙光桥街道",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.40576,
+   28.55111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090355",
+  "name": "羊角乡",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.4567,
+   28.64299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090356",
+  "name": "上渡口乡",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.45303,
+   28.5912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090357",
+  "name": "兰溪镇",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.45458,
+   28.58254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090358",
+  "name": "石笋乡",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.33064,
+   28.46876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090359",
+  "name": "沧水铺镇",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.43541,
+   28.43996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090360",
+  "name": "益阳东部新区",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.41649,
+   28.39066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090361",
+  "name": "益阳衡龙新区",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.51022,
+   28.35415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090362",
+  "name": "泥江口镇",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.33029,
+   28.39427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090363",
+  "name": "岳家桥镇",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.41587,
+   28.32674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090364",
+  "name": "衡龙桥镇",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.46993,
+   28.36355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090365",
+  "name": "泉交河镇",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.52757,
+   28.47644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090366",
+  "name": "笔架山乡",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.4948,
+   28.51013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090367",
+  "name": "欧江岔镇",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.62258,
+   28.48826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090368",
+  "name": "八字哨镇",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.57509,
+   28.62235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090369",
+  "name": "牌口乡",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.70954,
+   28.55868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090370",
+  "name": "益阳高新区东部产业园",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.47058,
+   28.44355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090371",
+  "name": "金银山街道",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.3428,
+   28.58279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090372",
+  "name": "朝阳街道",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.34708,
+   28.54632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090373",
+  "name": "赫山街道",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.37726,
+   28.57906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090374",
+  "name": "桃花仑街道",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.35922,
+   28.57675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090375",
+  "name": "鱼形山街道",
+  "parentDistrictAdcode": "430903",
+  "center": [
+   112.44877,
+   28.42289
+  ],
+  "radiusMeters": 3000
+ }
+]

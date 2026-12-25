@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "32132350",
+  "name": "众兴街道",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.66085,
+   33.72694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132351",
+  "name": "三庄镇",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.61767,
+   33.84101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132352",
+  "name": "临河镇",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.54291,
+   33.72817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132353",
+  "name": "卢集镇",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.64446,
+   33.59865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132354",
+  "name": "庄圩乡",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.85079,
+   33.92374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132355",
+  "name": "新袁镇",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.75007,
+   33.54416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132356",
+  "name": "李口镇",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.72276,
+   33.6116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132357",
+  "name": "爱园镇",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.73028,
+   33.94603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132358",
+  "name": "王集镇",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.74118,
+   33.86762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132359",
+  "name": "穿城镇",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.6261,
+   33.90646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132360",
+  "name": "裴圩镇",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.71684,
+   33.50159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132361",
+  "name": "城厢街道",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.66049,
+   33.68473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132362",
+  "name": "来安街道",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.78583,
+   33.70888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132363",
+  "name": "江苏泗阳开发区",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.75772,
+   33.71938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132364",
+  "name": "泗阳农场",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.69292,
+   33.68465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132365",
+  "name": "棉花原种场",
+  "parentDistrictAdcode": "321323",
+  "center": [
+   118.67142,
+   33.69176
+  ],
+  "radiusMeters": 3000
+ }
+]

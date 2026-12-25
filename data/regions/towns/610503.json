@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "61050350",
+  "name": "赤水镇",
+  "parentDistrictAdcode": "610503",
+  "center": [
+   109.64747,
+   34.50579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61050351",
+  "name": "大明镇",
+  "parentDistrictAdcode": "610503",
+  "center": [
+   109.67739,
+   34.428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61050352",
+  "name": "高塘镇",
+  "parentDistrictAdcode": "610503",
+  "center": [
+   109.65708,
+   34.4051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61050353",
+  "name": "瓜坡镇",
+  "parentDistrictAdcode": "610503",
+  "center": [
+   109.71055,
+   34.47597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61050354",
+  "name": "金堆镇",
+  "parentDistrictAdcode": "610503",
+  "center": [
+   109.97257,
+   34.33254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61050355",
+  "name": "柳枝镇",
+  "parentDistrictAdcode": "610503",
+  "center": [
+   109.86378,
+   34.53793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61050356",
+  "name": "下庙镇",
+  "parentDistrictAdcode": "610503",
+  "center": [
+   109.77579,
+   34.57525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61050357",
+  "name": "杏林镇",
+  "parentDistrictAdcode": "610503",
+  "center": [
+   109.76944,
+   34.49367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61050358",
+  "name": "莲花寺镇",
+  "parentDistrictAdcode": "610503",
+  "center": [
+   109.83146,
+   34.52365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61050359",
+  "name": "华州街道",
+  "parentDistrictAdcode": "610503",
+  "center": [
+   109.75849,
+   34.51012
+  ],
+  "radiusMeters": 3000
+ }
+]

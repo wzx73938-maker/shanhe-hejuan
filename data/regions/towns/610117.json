@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61011750",
+  "name": "通远街道",
+  "parentDistrictAdcode": "610117",
+  "center": [
+   109.04545,
+   34.55238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011751",
+  "name": "泾渭街道",
+  "parentDistrictAdcode": "610117",
+  "center": [
+   109.00982,
+   34.44706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011752",
+  "name": "崇皇街道",
+  "parentDistrictAdcode": "610117",
+  "center": [
+   109.02071,
+   34.50368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011753",
+  "name": "张卜街道",
+  "parentDistrictAdcode": "610117",
+  "center": [
+   109.12301,
+   34.48206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011754",
+  "name": "耿镇街道",
+  "parentDistrictAdcode": "610117",
+  "center": [
+   109.10519,
+   34.43731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011755",
+  "name": "姬家街道",
+  "parentDistrictAdcode": "610117",
+  "center": [
+   109.01995,
+   34.47768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011756",
+  "name": "鹿苑街道",
+  "parentDistrictAdcode": "610117",
+  "center": [
+   109.08609,
+   34.53603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011757",
+  "name": "泾渭新城",
+  "parentDistrictAdcode": "610117",
+  "center": [
+   109.0045,
+   34.48146
+  ],
+  "radiusMeters": 3000
+ }
+]

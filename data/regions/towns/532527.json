@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "53252750",
+  "name": "永宁乡",
+  "parentDistrictAdcode": "532527",
+  "center": [
+   103.69155,
+   24.37186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252751",
+  "name": "中枢镇",
+  "parentDistrictAdcode": "532527",
+  "center": [
+   103.76325,
+   24.52855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252752",
+  "name": "白水镇",
+  "parentDistrictAdcode": "532527",
+  "center": [
+   103.85988,
+   24.63538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252753",
+  "name": "金马镇",
+  "parentDistrictAdcode": "532527",
+  "center": [
+   103.74202,
+   24.62733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252754",
+  "name": "旧城镇",
+  "parentDistrictAdcode": "532527",
+  "center": [
+   103.66989,
+   24.62542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252755",
+  "name": "三塘乡",
+  "parentDistrictAdcode": "532527",
+  "center": [
+   103.83991,
+   24.41924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252756",
+  "name": "午街铺镇",
+  "parentDistrictAdcode": "532527",
+  "center": [
+   103.59077,
+   24.51635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252757",
+  "name": "向阳乡",
+  "parentDistrictAdcode": "532527",
+  "center": [
+   103.89585,
+   24.49256
+  ],
+  "radiusMeters": 3000
+ }
+]

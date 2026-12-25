@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "52273050",
+  "name": "洗马镇",
+  "parentDistrictAdcode": "522730",
+  "center": [
+   107.08121,
+   26.70632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273051",
+  "name": "谷脚镇",
+  "parentDistrictAdcode": "522730",
+  "center": [
+   106.87896,
+   26.5104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273052",
+  "name": "龙山镇",
+  "parentDistrictAdcode": "522730",
+  "center": [
+   106.97689,
+   26.44885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273053",
+  "name": "民主乡",
+  "parentDistrictAdcode": "522730",
+  "center": [
+   106.89694,
+   26.33137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273054",
+  "name": "摆省乡",
+  "parentDistrictAdcode": "522730",
+  "center": [
+   106.88308,
+   26.24771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273055",
+  "name": "湾寨乡",
+  "parentDistrictAdcode": "522730",
+  "center": [
+   106.98007,
+   26.27008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273056",
+  "name": "湾滩河镇",
+  "parentDistrictAdcode": "522730",
+  "center": [
+   107.04414,
+   26.27922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273057",
+  "name": "冠山街道",
+  "parentDistrictAdcode": "522730",
+  "center": [
+   107.09226,
+   26.5035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52273058",
+  "name": "醒狮镇",
+  "parentDistrictAdcode": "522730",
+  "center": [
+   106.92275,
+   26.62762
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "14030250",
+  "name": "义井镇",
+  "parentDistrictAdcode": "140302",
+  "center": [
+   113.61677,
+   37.84513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14030251",
+  "name": "北大街街道",
+  "parentDistrictAdcode": "140302",
+  "center": [
+   113.57702,
+   37.86911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14030252",
+  "name": "南山路街道",
+  "parentDistrictAdcode": "140302",
+  "center": [
+   113.58547,
+   37.84841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14030253",
+  "name": "上站街道",
+  "parentDistrictAdcode": "140302",
+  "center": [
+   113.59083,
+   37.85275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14030254",
+  "name": "下站街道",
+  "parentDistrictAdcode": "140302",
+  "center": [
+   113.58481,
+   37.86008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14030255",
+  "name": "义井街道",
+  "parentDistrictAdcode": "140302",
+  "center": [
+   113.61512,
+   37.84428
+  ],
+  "radiusMeters": 3000
+ }
+]

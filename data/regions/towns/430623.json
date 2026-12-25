@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "43062350",
+  "name": "梅田湖镇",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.3582,
+   29.52555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062351",
+  "name": "东山镇",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.78034,
+   29.61495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062352",
+  "name": "章华镇",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.55205,
+   29.52719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062353",
+  "name": "三封寺镇",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.64948,
+   29.52978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062354",
+  "name": "治河渡镇",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.58407,
+   29.51537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062355",
+  "name": "禹山镇",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.60242,
+   29.39261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062356",
+  "name": "插旗镇",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.70412,
+   29.32131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062357",
+  "name": "幸福",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.72701,
+   29.30118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062358",
+  "name": "注滋口镇",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.70158,
+   29.3134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062359",
+  "name": "团洲乡",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.79572,
+   29.32936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062360",
+  "name": "北景港镇",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.49052,
+   29.34427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062361",
+  "name": "新河乡",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.51858,
+   29.43067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062362",
+  "name": "宋家嘴镇",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.47772,
+   29.48462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062363",
+  "name": "操军镇",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.42562,
+   29.38871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062364",
+  "name": "新建",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.37281,
+   29.52241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062365",
+  "name": "鲇鱼须镇",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.41194,
+   29.54912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062366",
+  "name": "万庾镇",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.5136,
+   29.57035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062367",
+  "name": "田家湖街道",
+  "parentDistrictAdcode": "430623",
+  "center": [
+   112.54345,
+   29.52402
+  ],
+  "radiusMeters": 3000
+ }
+]

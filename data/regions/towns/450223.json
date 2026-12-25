@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "45022350",
+  "name": "鹿寨镇",
+  "parentDistrictAdcode": "450223",
+  "center": [
+   109.75737,
+   24.48421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022351",
+  "name": "四排镇",
+  "parentDistrictAdcode": "450223",
+  "center": [
+   109.9992,
+   24.37291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022352",
+  "name": "寨沙镇",
+  "parentDistrictAdcode": "450223",
+  "center": [
+   109.96951,
+   24.48933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022353",
+  "name": "导江乡",
+  "parentDistrictAdcode": "450223",
+  "center": [
+   109.71576,
+   24.25039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022354",
+  "name": "江口乡",
+  "parentDistrictAdcode": "450223",
+  "center": [
+   109.61426,
+   24.25716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022355",
+  "name": "黄冕镇",
+  "parentDistrictAdcode": "450223",
+  "center": [
+   109.85471,
+   24.66923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022356",
+  "name": "中渡镇",
+  "parentDistrictAdcode": "450223",
+  "center": [
+   109.70193,
+   24.67625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022357",
+  "name": "平山镇",
+  "parentDistrictAdcode": "450223",
+  "center": [
+   109.56694,
+   24.66081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022358",
+  "name": "拉沟乡",
+  "parentDistrictAdcode": "450223",
+  "center": [
+   110.02857,
+   24.56226
+  ],
+  "radiusMeters": 3000
+ }
+]

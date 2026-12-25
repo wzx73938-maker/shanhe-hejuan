@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "37072450",
+  "name": "柳山镇",
+  "parentDistrictAdcode": "370724",
+  "center": [
+   118.76178,
+   36.44757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072451",
+  "name": "山旺镇",
+  "parentDistrictAdcode": "370724",
+  "center": [
+   118.69626,
+   36.5564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072452",
+  "name": "城关街道",
+  "parentDistrictAdcode": "370724",
+  "center": [
+   118.48077,
+   36.4954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072453",
+  "name": "东城街道",
+  "parentDistrictAdcode": "370724",
+  "center": [
+   118.57113,
+   36.51358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072454",
+  "name": "辛寨街道",
+  "parentDistrictAdcode": "370724",
+  "center": [
+   118.61814,
+   36.38194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072455",
+  "name": "五井镇",
+  "parentDistrictAdcode": "370724",
+  "center": [
+   118.41205,
+   36.44543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072456",
+  "name": "九山镇",
+  "parentDistrictAdcode": "370724",
+  "center": [
+   118.47814,
+   36.19314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072457",
+  "name": "寺头镇",
+  "parentDistrictAdcode": "370724",
+  "center": [
+   118.41094,
+   36.3139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072458",
+  "name": "蒋峪镇",
+  "parentDistrictAdcode": "370724",
+  "center": [
+   118.69692,
+   36.29887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072459",
+  "name": "冶源街道",
+  "parentDistrictAdcode": "370724",
+  "center": [
+   118.50174,
+   36.40112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072460",
+  "name": "嵩山生态旅游区",
+  "parentDistrictAdcode": "370724",
+  "center": [
+   118.30908,
+   36.37734
+  ],
+  "radiusMeters": 3000
+ }
+]

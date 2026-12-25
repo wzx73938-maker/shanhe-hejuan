@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14092950",
+  "name": "三井镇",
+  "parentDistrictAdcode": "140929",
+  "center": [
+   111.68631,
+   38.81698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092951",
+  "name": "高家会乡",
+  "parentDistrictAdcode": "140929",
+  "center": [
+   111.60174,
+   38.77989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092952",
+  "name": "水峪贯乡",
+  "parentDistrictAdcode": "140929",
+  "center": [
+   111.32665,
+   38.83637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092953",
+  "name": "温泉乡",
+  "parentDistrictAdcode": "140929",
+  "center": [
+   111.26842,
+   38.67411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092954",
+  "name": "大涧乡",
+  "parentDistrictAdcode": "140929",
+  "center": [
+   111.52351,
+   38.59954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092955",
+  "name": "阳坪乡",
+  "parentDistrictAdcode": "140929",
+  "center": [
+   111.42771,
+   38.65602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092956",
+  "name": "西豹峪乡",
+  "parentDistrictAdcode": "140929",
+  "center": [
+   111.40997,
+   38.75603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092957",
+  "name": "宋家沟镇",
+  "parentDistrictAdcode": "140929",
+  "center": [
+   111.68151,
+   38.64422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092958",
+  "name": "王家岔乡",
+  "parentDistrictAdcode": "140929",
+  "center": [
+   111.74814,
+   38.6692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092959",
+  "name": "李家沟乡",
+  "parentDistrictAdcode": "140929",
+  "center": [
+   111.51631,
+   38.90041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092960",
+  "name": "岚漪镇",
+  "parentDistrictAdcode": "140929",
+  "center": [
+   111.57251,
+   38.70127
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "61012250",
+  "name": "华胥镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.18618,
+   34.22474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012251",
+  "name": "普化镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.40188,
+   34.15401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012252",
+  "name": "前卫镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.22728,
+   34.1253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012253",
+  "name": "三里镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.30903,
+   34.17104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012254",
+  "name": "汤峪镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.2176,
+   34.02028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012255",
+  "name": "洩湖镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.2497,
+   34.20212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012256",
+  "name": "玉山镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.50649,
+   34.20549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012257",
+  "name": "厚镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.51312,
+   34.25834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012258",
+  "name": "葛牌镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.50686,
+   33.91093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012259",
+  "name": "孟村镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.21964,
+   34.16349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012260",
+  "name": "安村镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.28766,
+   34.12954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012261",
+  "name": "蓝桥镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.46334,
+   34.07266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012262",
+  "name": "焦岱镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.24882,
+   34.05992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012263",
+  "name": "九间房镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.51243,
+   34.18571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012264",
+  "name": "灞源镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.68761,
+   34.147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012265",
+  "name": "三官庙镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.42068,
+   34.25205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012266",
+  "name": "小寨镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.29079,
+   34.0453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012267",
+  "name": "辋川镇",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.36506,
+   34.05381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61012268",
+  "name": "蓝关街道",
+  "parentDistrictAdcode": "610122",
+  "center": [
+   109.32518,
+   34.14656
+  ],
+  "radiusMeters": 3000
+ }
+]

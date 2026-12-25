@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "34020250",
+  "name": "方村街道",
+  "parentDistrictAdcode": "340202",
+  "center": [
+   118.47558,
+   31.20794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020251",
+  "name": "范罗山街道",
+  "parentDistrictAdcode": "340202",
+  "center": [
+   118.36768,
+   31.33572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020252",
+  "name": "张家山街道",
+  "parentDistrictAdcode": "340202",
+  "center": [
+   118.38233,
+   31.33438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020253",
+  "name": "大砻坊街道",
+  "parentDistrictAdcode": "340202",
+  "center": [
+   118.39062,
+   31.32405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020254",
+  "name": "赭山街道",
+  "parentDistrictAdcode": "340202",
+  "center": [
+   118.37344,
+   31.34737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020255",
+  "name": "弋矶山街道",
+  "parentDistrictAdcode": "340202",
+  "center": [
+   118.36673,
+   31.36025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020256",
+  "name": "天门山街道",
+  "parentDistrictAdcode": "340202",
+  "center": [
+   118.3691,
+   31.37016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020257",
+  "name": "汀棠街道",
+  "parentDistrictAdcode": "340202",
+  "center": [
+   118.3761,
+   31.36878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020258",
+  "name": "荆山街道",
+  "parentDistrictAdcode": "340202",
+  "center": [
+   118.45226,
+   31.31308
+  ],
+  "radiusMeters": 3000
+ }
+]

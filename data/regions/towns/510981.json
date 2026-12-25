@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "51098150",
+  "name": "金华镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.28832,
+   30.98907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098151",
+  "name": "香山镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.19578,
+   31.03916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098152",
+  "name": "潼射镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.26544,
+   31.07398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098153",
+  "name": "复兴镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.33757,
+   31.07858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098154",
+  "name": "曹碑镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.63362,
+   30.92333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098155",
+  "name": "仁和镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.57439,
+   30.9601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098156",
+  "name": "涪西镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.23149,
+   30.69779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098157",
+  "name": "沱牌镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.41711,
+   30.72527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098158",
+  "name": "明星镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.35147,
+   30.68124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098159",
+  "name": "东岳镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.39618,
+   30.98179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098160",
+  "name": "天仙镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.44329,
+   31.01304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098161",
+  "name": "大榆镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.40346,
+   30.8595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098162",
+  "name": "官升镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.53271,
+   30.80712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098163",
+  "name": "广兴镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.35013,
+   30.91835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098164",
+  "name": "金家镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.24676,
+   30.8946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098165",
+  "name": "青岗镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.53481,
+   30.88503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098166",
+  "name": "瞿河镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.39679,
+   30.79144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098167",
+  "name": "太乙镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.31091,
+   30.75266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098168",
+  "name": "文升镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.46031,
+   30.9157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098169",
+  "name": "洋溪镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.45482,
+   30.77832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098170",
+  "name": "武安镇",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.30958,
+   30.8825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098171",
+  "name": "平安街道",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.38419,
+   30.87613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51098172",
+  "name": "太和街道",
+  "parentDistrictAdcode": "510981",
+  "center": [
+   105.38193,
+   30.86412
+  ],
+  "radiusMeters": 3000
+ }
+]

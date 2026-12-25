@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "14118250",
+  "name": "杏花村镇",
+  "parentDistrictAdcode": "141182",
+  "center": [
+   111.90847,
+   37.33547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118251",
+  "name": "贾家庄镇",
+  "parentDistrictAdcode": "141182",
+  "center": [
+   111.82139,
+   37.2942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118252",
+  "name": "石庄镇",
+  "parentDistrictAdcode": "141182",
+  "center": [
+   111.58304,
+   37.22221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118253",
+  "name": "阳城镇",
+  "parentDistrictAdcode": "141182",
+  "center": [
+   111.78557,
+   37.21847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118254",
+  "name": "文峰街道",
+  "parentDistrictAdcode": "141182",
+  "center": [
+   111.79444,
+   37.25653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118255",
+  "name": "三泉镇",
+  "parentDistrictAdcode": "141182",
+  "center": [
+   111.69939,
+   37.21047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118256",
+  "name": "太和桥街道",
+  "parentDistrictAdcode": "141182",
+  "center": [
+   111.78953,
+   37.26665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118257",
+  "name": "演武镇",
+  "parentDistrictAdcode": "141182",
+  "center": [
+   111.92523,
+   37.22536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118258",
+  "name": "肖家庄镇",
+  "parentDistrictAdcode": "141182",
+  "center": [
+   111.88286,
+   37.25721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118259",
+  "name": "冀村镇",
+  "parentDistrictAdcode": "141182",
+  "center": [
+   111.96469,
+   37.33419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118260",
+  "name": "西河街道",
+  "parentDistrictAdcode": "141182",
+  "center": [
+   111.77669,
+   37.27207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118261",
+  "name": "栗家庄镇",
+  "parentDistrictAdcode": "141182",
+  "center": [
+   111.74247,
+   37.28626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118262",
+  "name": "峪道河镇",
+  "parentDistrictAdcode": "141182",
+  "center": [
+   111.79944,
+   37.32245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118263",
+  "name": "杨家庄镇",
+  "parentDistrictAdcode": "141182",
+  "center": [
+   111.61871,
+   37.25924
+  ],
+  "radiusMeters": 3000
+ }
+]

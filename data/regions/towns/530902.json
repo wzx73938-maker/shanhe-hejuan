@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53090250",
+  "name": "南美拉祜族乡",
+  "parentDistrictAdcode": "530902",
+  "center": [
+   99.9073,
+   23.87475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53090251",
+  "name": "博尚镇",
+  "parentDistrictAdcode": "530902",
+  "center": [
+   100.05646,
+   23.7202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53090252",
+  "name": "圈内乡",
+  "parentDistrictAdcode": "530902",
+  "center": [
+   100.10423,
+   23.63054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53090253",
+  "name": "章驮乡",
+  "parentDistrictAdcode": "530902",
+  "center": [
+   99.94974,
+   23.97201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53090254",
+  "name": "平村彝族傣族乡",
+  "parentDistrictAdcode": "530902",
+  "center": [
+   100.3297,
+   23.65726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53090255",
+  "name": "马台乡",
+  "parentDistrictAdcode": "530902",
+  "center": [
+   100.27206,
+   23.79027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53090256",
+  "name": "邦东乡",
+  "parentDistrictAdcode": "530902",
+  "center": [
+   100.34759,
+   23.92043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53090257",
+  "name": "凤翔街道",
+  "parentDistrictAdcode": "530902",
+  "center": [
+   100.0968,
+   23.87527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53090258",
+  "name": "忙畔街道",
+  "parentDistrictAdcode": "530902",
+  "center": [
+   100.10525,
+   23.9155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53090259",
+  "name": "蚂蚁堆乡",
+  "parentDistrictAdcode": "530902",
+  "center": [
+   100.06824,
+   24.08691
+  ],
+  "radiusMeters": 3000
+ }
+]

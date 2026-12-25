@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "51342550",
+  "name": "城南街道",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.24607,
+   26.64775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342551",
+  "name": "鹿厂镇",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.20628,
+   26.55856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342552",
+  "name": "内东乡",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.34117,
+   26.64668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342553",
+  "name": "太平镇",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.46331,
+   26.74696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342554",
+  "name": "通安镇",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.3269,
+   26.34935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342555",
+  "name": "外北",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.26004,
+   26.74366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342556",
+  "name": "黎溪镇",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   101.99503,
+   26.32768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342557",
+  "name": "六华镇",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.36204,
+   27.07076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342558",
+  "name": "云甸镇",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.25895,
+   27.05539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342559",
+  "name": "绿水镇",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   101.97096,
+   26.174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342560",
+  "name": "树堡乡",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.024,
+   26.18563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342561",
+  "name": "新安傣族乡",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.10362,
+   26.16731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342562",
+  "name": "关河镇",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.07772,
+   26.40607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342563",
+  "name": "木古镇",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.18784,
+   26.39374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342564",
+  "name": "新发镇",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.24722,
+   26.28916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342565",
+  "name": "小黑箐镇",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.04353,
+   26.64521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342566",
+  "name": "彰冠镇",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.28735,
+   26.50576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342567",
+  "name": "益门镇",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.28602,
+   26.86477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342568",
+  "name": "白果湾",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.27927,
+   26.89325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342569",
+  "name": "槽元乡",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.54474,
+   26.7731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342570",
+  "name": "城北街道",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.24369,
+   26.6614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342571",
+  "name": "古城街道",
+  "parentDistrictAdcode": "513425",
+  "center": [
+   102.24675,
+   26.65916
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "61088150",
+  "name": "锦界镇",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.18584,
+   38.7566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088151",
+  "name": "大保当镇",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   109.99716,
+   38.63475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088152",
+  "name": "店塔镇",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.4539,
+   39.00208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088153",
+  "name": "中鸡镇",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.00573,
+   39.15307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088154",
+  "name": "栏杆堡镇",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.72389,
+   38.80604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088155",
+  "name": "高家堡镇",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.29424,
+   38.55206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088156",
+  "name": "花石崖镇",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.54622,
+   38.43006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088157",
+  "name": "万镇",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.56769,
+   38.28864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088158",
+  "name": "沙峁镇",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.75127,
+   38.55655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088159",
+  "name": "贺家川镇",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.81597,
+   38.45392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088160",
+  "name": "马镇",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.88651,
+   38.65546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088161",
+  "name": "孙家岔镇",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.35447,
+   39.14668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088162",
+  "name": "尔林兔镇",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   109.93525,
+   39.03944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088163",
+  "name": "大柳塔镇",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.23369,
+   39.27446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088164",
+  "name": "榆神工业区",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.07644,
+   38.65678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088165",
+  "name": "迎宾路街道",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.52644,
+   38.79607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088166",
+  "name": "西沟街道",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.49118,
+   38.8132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088167",
+  "name": "麟州街道",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.49911,
+   38.83128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088168",
+  "name": "西沙街道",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.47694,
+   38.86307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088169",
+  "name": "滨河新区街道",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.46685,
+   38.89976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61088170",
+  "name": "永兴街道",
+  "parentDistrictAdcode": "610881",
+  "center": [
+   110.60197,
+   38.97048
+  ],
+  "radiusMeters": 3000
+ }
+]

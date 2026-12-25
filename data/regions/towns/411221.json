@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "41122150",
+  "name": "天池镇",
+  "parentDistrictAdcode": "411221",
+  "center": [
+   111.86258,
+   34.66607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122151",
+  "name": "英豪镇",
+  "parentDistrictAdcode": "411221",
+  "center": [
+   111.65533,
+   34.73103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122152",
+  "name": "陈村乡",
+  "parentDistrictAdcode": "411221",
+  "center": [
+   111.66301,
+   34.81383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122153",
+  "name": "韶阳街道",
+  "parentDistrictAdcode": "411221",
+  "center": [
+   111.76654,
+   34.76206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122154",
+  "name": "段村乡",
+  "parentDistrictAdcode": "411221",
+  "center": [
+   111.83111,
+   34.97431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122155",
+  "name": "果园乡",
+  "parentDistrictAdcode": "411221",
+  "center": [
+   111.77192,
+   34.68977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122156",
+  "name": "洪阳镇",
+  "parentDistrictAdcode": "411221",
+  "center": [
+   111.99344,
+   34.75726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122157",
+  "name": "南村乡",
+  "parentDistrictAdcode": "411221",
+  "center": [
+   111.82527,
+   35.05322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122158",
+  "name": "坡头乡",
+  "parentDistrictAdcode": "411221",
+  "center": [
+   111.7392,
+   34.87919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122159",
+  "name": "仁村乡",
+  "parentDistrictAdcode": "411221",
+  "center": [
+   111.91897,
+   34.80213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122160",
+  "name": "仰韶镇",
+  "parentDistrictAdcode": "411221",
+  "center": [
+   111.80279,
+   34.78497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41122161",
+  "name": "张村镇",
+  "parentDistrictAdcode": "411221",
+  "center": [
+   111.64985,
+   34.78798
+  ],
+  "radiusMeters": 3000
+ }
+]

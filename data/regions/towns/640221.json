@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "64022150",
+  "name": "城关镇",
+  "parentDistrictAdcode": "640221",
+  "center": [
+   106.54504,
+   38.90707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64022151",
+  "name": "宝丰镇",
+  "parentDistrictAdcode": "640221",
+  "center": [
+   106.73291,
+   39.04966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64022152",
+  "name": "黄渠桥镇",
+  "parentDistrictAdcode": "640221",
+  "center": [
+   106.63424,
+   39.01532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64022153",
+  "name": "头闸镇",
+  "parentDistrictAdcode": "640221",
+  "center": [
+   106.67834,
+   38.93
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64022154",
+  "name": "高仁乡",
+  "parentDistrictAdcode": "640221",
+  "center": [
+   106.6431,
+   38.71676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64022155",
+  "name": "崇岗镇",
+  "parentDistrictAdcode": "640221",
+  "center": [
+   106.26252,
+   38.91454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64022156",
+  "name": "陶乐镇",
+  "parentDistrictAdcode": "640221",
+  "center": [
+   106.69321,
+   38.81182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64022157",
+  "name": "通伏乡",
+  "parentDistrictAdcode": "640221",
+  "center": [
+   106.53442,
+   38.73445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64022158",
+  "name": "姚伏镇",
+  "parentDistrictAdcode": "640221",
+  "center": [
+   106.4686,
+   38.74338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64022159",
+  "name": "高庄乡",
+  "parentDistrictAdcode": "640221",
+  "center": [
+   106.59617,
+   38.98483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64022160",
+  "name": "红崖子乡",
+  "parentDistrictAdcode": "640221",
+  "center": [
+   106.87661,
+   39.02006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64022161",
+  "name": "灵沙乡",
+  "parentDistrictAdcode": "640221",
+  "center": [
+   106.7499,
+   38.99602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64022162",
+  "name": "渠口乡",
+  "parentDistrictAdcode": "640221",
+  "center": [
+   106.62131,
+   38.87294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64022163",
+  "name": "前进农场",
+  "parentDistrictAdcode": "640221",
+  "center": [
+   106.37577,
+   38.84132
+  ],
+  "radiusMeters": 3000
+ }
+]

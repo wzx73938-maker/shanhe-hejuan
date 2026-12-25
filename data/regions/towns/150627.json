@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "15062701",
+  "name": "伊金霍洛镇",
+  "parentDistrictAdcode": "150627",
+  "center": [
+   109.75,
+   39.35
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "15062702",
+  "name": "阿勒腾席热镇",
+  "parentDistrictAdcode": "150627",
+  "center": [
+   109.7333,
+   39.5667
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "15062703",
+  "name": "札萨克镇",
+  "parentDistrictAdcode": "150627",
+  "center": [
+   109.5833,
+   39.4333
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "15062750",
+  "name": "乌兰木伦镇",
+  "parentDistrictAdcode": "150627",
+  "center": [
+   110.19279,
+   39.29259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062751",
+  "name": "苏布尔嘎镇",
+  "parentDistrictAdcode": "150627",
+  "center": [
+   109.448,
+   39.57802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062752",
+  "name": "纳林陶亥镇",
+  "parentDistrictAdcode": "150627",
+  "center": [
+   110.26975,
+   39.46794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062753",
+  "name": "红庆河镇",
+  "parentDistrictAdcode": "150627",
+  "center": [
+   109.29755,
+   39.42548
+  ],
+  "radiusMeters": 3000
+ }
+]

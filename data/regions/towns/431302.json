@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "43130250",
+  "name": "水洞底镇",
+  "parentDistrictAdcode": "431302",
+  "center": [
+   111.90395,
+   27.68103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43130251",
+  "name": "万宝镇",
+  "parentDistrictAdcode": "431302",
+  "center": [
+   112.00226,
+   27.6523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43130252",
+  "name": "杉山镇",
+  "parentDistrictAdcode": "431302",
+  "center": [
+   112.02239,
+   27.81648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43130253",
+  "name": "双江乡",
+  "parentDistrictAdcode": "431302",
+  "center": [
+   111.99073,
+   27.88747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43130254",
+  "name": "蛇形山镇",
+  "parentDistrictAdcode": "431302",
+  "center": [
+   112.08548,
+   27.58735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43130255",
+  "name": "百亩",
+  "parentDistrictAdcode": "431302",
+  "center": [
+   111.94508,
+   27.70747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43130256",
+  "name": "石井镇",
+  "parentDistrictAdcode": "431302",
+  "center": [
+   111.92523,
+   27.7599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43130257",
+  "name": "乐坪街道",
+  "parentDistrictAdcode": "431302",
+  "center": [
+   112.01618,
+   27.72387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43130258",
+  "name": "花山街道",
+  "parentDistrictAdcode": "431302",
+  "center": [
+   111.99543,
+   27.73894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43130259",
+  "name": "黄泥塘街道",
+  "parentDistrictAdcode": "431302",
+  "center": [
+   111.97148,
+   27.75718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43130260",
+  "name": "长青街道",
+  "parentDistrictAdcode": "431302",
+  "center": [
+   111.99542,
+   27.72576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43130261",
+  "name": "大科街道",
+  "parentDistrictAdcode": "431302",
+  "center": [
+   112.02264,
+   27.70553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43130262",
+  "name": "涟滨街道",
+  "parentDistrictAdcode": "431302",
+  "center": [
+   112.01462,
+   27.76834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43130263",
+  "name": "大埠桥街道",
+  "parentDistrictAdcode": "431302",
+  "center": [
+   112.08504,
+   27.74743
+  ],
+  "radiusMeters": 3000
+ }
+]

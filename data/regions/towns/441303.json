@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "44130350",
+  "name": "淡水街道",
+  "parentDistrictAdcode": "441303",
+  "center": [
+   114.46451,
+   22.79236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130351",
+  "name": "平潭镇",
+  "parentDistrictAdcode": "441303",
+  "center": [
+   114.5742,
+   23.04226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130352",
+  "name": "新圩镇",
+  "parentDistrictAdcode": "441303",
+  "center": [
+   114.33535,
+   22.86705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130353",
+  "name": "良井镇",
+  "parentDistrictAdcode": "441303",
+  "center": [
+   114.56479,
+   22.9921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130354",
+  "name": "沙田镇",
+  "parentDistrictAdcode": "441303",
+  "center": [
+   114.55098,
+   22.86651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130355",
+  "name": "永湖镇",
+  "parentDistrictAdcode": "441303",
+  "center": [
+   114.50012,
+   22.94159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130356",
+  "name": "镇隆镇",
+  "parentDistrictAdcode": "441303",
+  "center": [
+   114.31135,
+   22.93608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130357",
+  "name": "秋长街道",
+  "parentDistrictAdcode": "441303",
+  "center": [
+   114.43848,
+   22.81004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130358",
+  "name": "霞涌街道",
+  "parentDistrictAdcode": "441303",
+  "center": [
+   114.65539,
+   22.76946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130359",
+  "name": "澳头街道",
+  "parentDistrictAdcode": "441303",
+  "center": [
+   114.53407,
+   22.73024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130360",
+  "name": "西区街道",
+  "parentDistrictAdcode": "441303",
+  "center": [
+   114.49118,
+   22.75549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130361",
+  "name": "三和街道",
+  "parentDistrictAdcode": "441303",
+  "center": [
+   114.48925,
+   22.89067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44130362",
+  "name": "大亚湾经济技术开发区",
+  "parentDistrictAdcode": "441303",
+  "center": [
+   114.53678,
+   22.73904
+  ],
+  "radiusMeters": 3000
+ }
+]

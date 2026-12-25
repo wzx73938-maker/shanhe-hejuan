@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "32030350",
+  "name": "彭城街道",
+  "parentDistrictAdcode": "320303",
+  "center": [
+   117.18775,
+   34.24857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030351",
+  "name": "子房街道",
+  "parentDistrictAdcode": "320303",
+  "center": [
+   117.20717,
+   34.26024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030352",
+  "name": "翠屏山街道",
+  "parentDistrictAdcode": "320303",
+  "center": [
+   117.25015,
+   34.24038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030353",
+  "name": "骆驼山街道",
+  "parentDistrictAdcode": "320303",
+  "center": [
+   117.23221,
+   34.2416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030354",
+  "name": "黄山街道",
+  "parentDistrictAdcode": "320303",
+  "center": [
+   117.2412,
+   34.26238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030355",
+  "name": "大郭庄街道",
+  "parentDistrictAdcode": "320303",
+  "center": [
+   117.25322,
+   34.24027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030356",
+  "name": "汉风街道",
+  "parentDistrictAdcode": "320303",
+  "center": [
+   117.27365,
+   34.21416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030357",
+  "name": "大龙湖街道",
+  "parentDistrictAdcode": "320303",
+  "center": [
+   117.26989,
+   34.17863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030358",
+  "name": "潘塘街道",
+  "parentDistrictAdcode": "320303",
+  "center": [
+   117.32446,
+   34.162
+  ],
+  "radiusMeters": 3000
+ }
+]

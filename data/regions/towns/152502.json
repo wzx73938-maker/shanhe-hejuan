@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "15250250",
+  "name": "阿尔善宝拉格镇",
+  "parentDistrictAdcode": "152502",
+  "center": [
+   115.80905,
+   44.76065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15250251",
+  "name": "巴彦锡勒街道",
+  "parentDistrictAdcode": "152502",
+  "center": [
+   116.63762,
+   43.715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15250252",
+  "name": "巴彦宝拉格苏木",
+  "parentDistrictAdcode": "152502",
+  "center": [
+   115.95869,
+   44.28489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15250253",
+  "name": "朝克乌拉苏木",
+  "parentDistrictAdcode": "152502",
+  "center": [
+   116.37708,
+   44.8395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15250254",
+  "name": "宝力根苏木",
+  "parentDistrictAdcode": "152502",
+  "center": [
+   115.97372,
+   43.92978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15250255",
+  "name": "宝力根街道",
+  "parentDistrictAdcode": "152502",
+  "center": [
+   116.06928,
+   43.95098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15250256",
+  "name": "巴彦查干街道",
+  "parentDistrictAdcode": "152502",
+  "center": [
+   116.0548,
+   43.91731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15250257",
+  "name": "楚古兰街道",
+  "parentDistrictAdcode": "152502",
+  "center": [
+   116.08805,
+   43.94974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15250258",
+  "name": "额尔敦街道",
+  "parentDistrictAdcode": "152502",
+  "center": [
+   116.10427,
+   43.93711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15250259",
+  "name": "杭盖街道",
+  "parentDistrictAdcode": "152502",
+  "center": [
+   116.08773,
+   43.9554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15250260",
+  "name": "南郊街道",
+  "parentDistrictAdcode": "152502",
+  "center": [
+   116.19414,
+   43.89421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15250261",
+  "name": "希日塔拉街道",
+  "parentDistrictAdcode": "152502",
+  "center": [
+   116.07769,
+   43.93975
+  ],
+  "radiusMeters": 3000
+ }
+]

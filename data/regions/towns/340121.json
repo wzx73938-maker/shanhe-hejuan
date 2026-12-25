@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "34012150",
+  "name": "双墩镇",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.24496,
+   32.03509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012151",
+  "name": "北城新区",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.24633,
+   32.03081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012152",
+  "name": "埠里",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.32097,
+   32.16508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012153",
+  "name": "造甲镇",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.34016,
+   32.24536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012154",
+  "name": "岗集镇",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.18811,
+   31.94641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012155",
+  "name": "下塘镇",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.21574,
+   32.19287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012156",
+  "name": "吴山镇",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.06882,
+   32.06737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012157",
+  "name": "杨庙镇",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.08761,
+   32.19746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012158",
+  "name": "义井镇",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.10832,
+   32.2969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012159",
+  "name": "庄墓镇",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.12714,
+   32.34755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012160",
+  "name": "罗塘镇",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.14472,
+   32.38856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012161",
+  "name": "左店镇",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.23703,
+   32.4073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012162",
+  "name": "杜集镇",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.34711,
+   32.36362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012163",
+  "name": "双凤开发区",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.26609,
+   31.95984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012164",
+  "name": "朱巷镇",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.22068,
+   32.32259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012165",
+  "name": "陶楼镇",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.14521,
+   32.13057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012166",
+  "name": "水湖镇",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.16576,
+   32.478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012167",
+  "name": "北城世纪城",
+  "parentDistrictAdcode": "340121",
+  "center": [
+   117.2452,
+   32.00609
+  ],
+  "radiusMeters": 3000
+ }
+]

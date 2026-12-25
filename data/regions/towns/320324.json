@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "32032450",
+  "name": "观音镇",
+  "parentDistrictAdcode": "320324",
+  "center": [
+   117.59989,
+   34.03571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032451",
+  "name": "凌城镇",
+  "parentDistrictAdcode": "320324",
+  "center": [
+   118.12132,
+   33.82296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032452",
+  "name": "官山镇",
+  "parentDistrictAdcode": "320324",
+  "center": [
+   117.87896,
+   33.80328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032453",
+  "name": "李集镇",
+  "parentDistrictAdcode": "320324",
+  "center": [
+   117.79013,
+   33.76738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032454",
+  "name": "桃园镇",
+  "parentDistrictAdcode": "320324",
+  "center": [
+   117.78305,
+   33.85808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032455",
+  "name": "魏集镇",
+  "parentDistrictAdcode": "320324",
+  "center": [
+   117.96053,
+   34.02288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032456",
+  "name": "姚集镇",
+  "parentDistrictAdcode": "320324",
+  "center": [
+   117.82584,
+   34.06049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032457",
+  "name": "梁集镇",
+  "parentDistrictAdcode": "320324",
+  "center": [
+   117.97139,
+   33.96037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032458",
+  "name": "庆安镇",
+  "parentDistrictAdcode": "320324",
+  "center": [
+   117.88223,
+   33.96787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032459",
+  "name": "古邳镇",
+  "parentDistrictAdcode": "320324",
+  "center": [
+   117.88271,
+   34.11611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032460",
+  "name": "高作镇",
+  "parentDistrictAdcode": "320324",
+  "center": [
+   118.0466,
+   33.90974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032461",
+  "name": "沙集镇",
+  "parentDistrictAdcode": "320324",
+  "center": [
+   118.1469,
+   33.8875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032462",
+  "name": "邱集镇",
+  "parentDistrictAdcode": "320324",
+  "center": [
+   118.01464,
+   33.79717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032463",
+  "name": "王集镇",
+  "parentDistrictAdcode": "320324",
+  "center": [
+   117.75354,
+   33.99057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032464",
+  "name": "岚山镇",
+  "parentDistrictAdcode": "320324",
+  "center": [
+   117.73988,
+   33.93155
+  ],
+  "radiusMeters": 3000
+ }
+]

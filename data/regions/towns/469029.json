@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "46902950",
+  "name": "什玲镇",
+  "parentDistrictAdcode": "469029",
+  "center": [
+   109.78202,
+   18.66498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902951",
+  "name": "响水镇",
+  "parentDistrictAdcode": "469029",
+  "center": [
+   109.62201,
+   18.58427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902952",
+  "name": "新政镇",
+  "parentDistrictAdcode": "469029",
+  "center": [
+   109.62936,
+   18.54162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902953",
+  "name": "南林乡",
+  "parentDistrictAdcode": "469029",
+  "center": [
+   109.61724,
+   18.4057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902954",
+  "name": "保城镇",
+  "parentDistrictAdcode": "469029",
+  "center": [
+   109.70381,
+   18.64187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902955",
+  "name": "加茂镇",
+  "parentDistrictAdcode": "469029",
+  "center": [
+   109.70394,
+   18.54915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902956",
+  "name": "六弓乡",
+  "parentDistrictAdcode": "469029",
+  "center": [
+   109.7849,
+   18.53974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902957",
+  "name": "三道镇",
+  "parentDistrictAdcode": "469029",
+  "center": [
+   109.68437,
+   18.44041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902958",
+  "name": "毛感乡",
+  "parentDistrictAdcode": "469029",
+  "center": [
+   109.50893,
+   18.6131
+  ],
+  "radiusMeters": 3000
+ }
+]

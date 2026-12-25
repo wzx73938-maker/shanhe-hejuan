@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "21122150",
+  "name": "腰堡镇",
+  "parentDistrictAdcode": "211221",
+  "center": [
+   123.68551,
+   42.16828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122151",
+  "name": "新台子镇",
+  "parentDistrictAdcode": "211221",
+  "center": [
+   123.60679,
+   42.12921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122152",
+  "name": "李千户镇",
+  "parentDistrictAdcode": "211221",
+  "center": [
+   123.88377,
+   42.13605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122153",
+  "name": "横道河子镇",
+  "parentDistrictAdcode": "211221",
+  "center": [
+   123.86408,
+   42.03893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122154",
+  "name": "熊官屯镇",
+  "parentDistrictAdcode": "211221",
+  "center": [
+   123.92435,
+   42.28673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122155",
+  "name": "平顶堡镇",
+  "parentDistrictAdcode": "211221",
+  "center": [
+   123.92448,
+   42.36445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122156",
+  "name": "白旗寨乡",
+  "parentDistrictAdcode": "211221",
+  "center": [
+   124.31116,
+   42.05998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122157",
+  "name": "大甸子镇",
+  "parentDistrictAdcode": "211221",
+  "center": [
+   124.10522,
+   42.17835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122158",
+  "name": "阿吉镇",
+  "parentDistrictAdcode": "211221",
+  "center": [
+   123.55054,
+   42.25807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122159",
+  "name": "蔡牛镇",
+  "parentDistrictAdcode": "211221",
+  "center": [
+   123.62383,
+   42.33478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122160",
+  "name": "双井子镇",
+  "parentDistrictAdcode": "211221",
+  "center": [
+   123.70828,
+   42.4704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122161",
+  "name": "镇西堡镇",
+  "parentDistrictAdcode": "211221",
+  "center": [
+   123.76492,
+   42.3623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122162",
+  "name": "鸡冠山乡",
+  "parentDistrictAdcode": "211221",
+  "center": [
+   124.29969,
+   42.10595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122163",
+  "name": "凡河镇",
+  "parentDistrictAdcode": "211221",
+  "center": [
+   123.73218,
+   42.24036
+  ],
+  "radiusMeters": 3000
+ }
+]

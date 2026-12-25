@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "13072550",
+  "name": "大青沟镇",
+  "parentDistrictAdcode": "130725",
+  "center": [
+   114.1256,
+   41.33453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072551",
+  "name": "南壕堑镇",
+  "parentDistrictAdcode": "130725",
+  "center": [
+   113.98979,
+   41.08778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072552",
+  "name": "八道沟镇",
+  "parentDistrictAdcode": "130725",
+  "center": [
+   114.1296,
+   41.17318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072553",
+  "name": "大苏计乡",
+  "parentDistrictAdcode": "130725",
+  "center": [
+   114.16883,
+   41.47405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072554",
+  "name": "大营盘乡",
+  "parentDistrictAdcode": "130725",
+  "center": [
+   114.07465,
+   41.42663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072555",
+  "name": "红土梁镇",
+  "parentDistrictAdcode": "130725",
+  "center": [
+   114.14392,
+   40.98603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072556",
+  "name": "甲石河乡",
+  "parentDistrictAdcode": "130725",
+  "center": [
+   114.34169,
+   40.89456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072557",
+  "name": "满井镇",
+  "parentDistrictAdcode": "130725",
+  "center": [
+   114.25178,
+   41.10746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072558",
+  "name": "七甲乡",
+  "parentDistrictAdcode": "130725",
+  "center": [
+   114.03974,
+   41.17285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072559",
+  "name": "三工地镇",
+  "parentDistrictAdcode": "130725",
+  "center": [
+   113.96475,
+   41.3724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072560",
+  "name": "石井乡",
+  "parentDistrictAdcode": "130725",
+  "center": [
+   114.20849,
+   41.33488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072561",
+  "name": "套里庄乡",
+  "parentDistrictAdcode": "130725",
+  "center": [
+   114.29799,
+   41.05377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072562",
+  "name": "下马圈乡",
+  "parentDistrictAdcode": "130725",
+  "center": [
+   114.16565,
+   40.83012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072563",
+  "name": "小蒜沟镇",
+  "parentDistrictAdcode": "130725",
+  "center": [
+   114.25709,
+   40.87644
+  ],
+  "radiusMeters": 3000
+ }
+]

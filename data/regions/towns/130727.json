@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "13072750",
+  "name": "化稍营镇",
+  "parentDistrictAdcode": "130727",
+  "center": [
+   114.62647,
+   40.2532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072751",
+  "name": "西城镇",
+  "parentDistrictAdcode": "130727",
+  "center": [
+   114.16534,
+   40.11356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072752",
+  "name": "东城镇",
+  "parentDistrictAdcode": "130727",
+  "center": [
+   114.51296,
+   40.20181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072753",
+  "name": "三马坊乡",
+  "parentDistrictAdcode": "130727",
+  "center": [
+   114.57194,
+   40.24047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072754",
+  "name": "井儿沟乡",
+  "parentDistrictAdcode": "130727",
+  "center": [
+   114.35643,
+   40.14998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072755",
+  "name": "东坊城堡乡",
+  "parentDistrictAdcode": "130727",
+  "center": [
+   114.22903,
+   40.13222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072756",
+  "name": "东井集镇",
+  "parentDistrictAdcode": "130727",
+  "center": [
+   114.02044,
+   40.0459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072757",
+  "name": "揣骨疃镇",
+  "parentDistrictAdcode": "130727",
+  "center": [
+   114.254,
+   40.03046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072758",
+  "name": "大田洼乡",
+  "parentDistrictAdcode": "130727",
+  "center": [
+   114.7002,
+   40.22325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072759",
+  "name": "浮图讲乡",
+  "parentDistrictAdcode": "130727",
+  "center": [
+   114.36245,
+   40.08976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072760",
+  "name": "高墙乡",
+  "parentDistrictAdcode": "130727",
+  "center": [
+   114.61485,
+   40.28839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072761",
+  "name": "马圈堡乡",
+  "parentDistrictAdcode": "130727",
+  "center": [
+   114.49928,
+   40.13897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072762",
+  "name": "辛堡乡",
+  "parentDistrictAdcode": "130727",
+  "center": [
+   114.55473,
+   40.16291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072763",
+  "name": "要家庄乡",
+  "parentDistrictAdcode": "130727",
+  "center": [
+   114.12407,
+   40.07937
+  ],
+  "radiusMeters": 3000
+ }
+]

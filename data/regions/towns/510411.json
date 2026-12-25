@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51041150",
+  "name": "平地镇",
+  "parentDistrictAdcode": "510411",
+  "center": [
+   101.83143,
+   26.19794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51041151",
+  "name": "福田镇",
+  "parentDistrictAdcode": "510411",
+  "center": [
+   101.41163,
+   26.59049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51041152",
+  "name": "金江镇",
+  "parentDistrictAdcode": "510411",
+  "center": [
+   101.84885,
+   26.54869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51041153",
+  "name": "前进镇",
+  "parentDistrictAdcode": "510411",
+  "center": [
+   101.69899,
+   26.53891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51041154",
+  "name": "啊喇彝族乡",
+  "parentDistrictAdcode": "510411",
+  "center": [
+   101.69683,
+   26.27342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51041155",
+  "name": "布德镇",
+  "parentDistrictAdcode": "510411",
+  "center": [
+   101.57542,
+   26.65397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51041156",
+  "name": "大河中路街道",
+  "parentDistrictAdcode": "510411",
+  "center": [
+   101.72079,
+   26.51541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51041157",
+  "name": "大龙潭彝族乡",
+  "parentDistrictAdcode": "510411",
+  "center": [
+   101.85611,
+   26.35768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51041158",
+  "name": "大田镇",
+  "parentDistrictAdcode": "510411",
+  "center": [
+   101.7782,
+   26.31258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51041159",
+  "name": "仁和镇",
+  "parentDistrictAdcode": "510411",
+  "center": [
+   101.74019,
+   26.49573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51041160",
+  "name": "同德镇",
+  "parentDistrictAdcode": "510411",
+  "center": [
+   101.55707,
+   26.70744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51041161",
+  "name": "务本乡",
+  "parentDistrictAdcode": "510411",
+  "center": [
+   101.73144,
+   26.68069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51041162",
+  "name": "中坝乡",
+  "parentDistrictAdcode": "510411",
+  "center": [
+   101.68094,
+   26.43104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51041163",
+  "name": "大宝鼎街道",
+  "parentDistrictAdcode": "510411",
+  "center": [
+   101.60279,
+   26.57836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51041164",
+  "name": "陶家渡街道",
+  "parentDistrictAdcode": "510411",
+  "center": [
+   101.58371,
+   26.58728
+  ],
+  "radiusMeters": 3000
+ }
+]

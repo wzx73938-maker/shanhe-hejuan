@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "13053050",
+  "name": "寻寨镇",
+  "parentDistrictAdcode": "130530",
+  "center": [
+   115.18555,
+   37.45621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053051",
+  "name": "仁让里乡",
+  "parentDistrictAdcode": "130530",
+  "center": [
+   115.33046,
+   37.53257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053052",
+  "name": "西流乡",
+  "parentDistrictAdcode": "130530",
+  "center": [
+   115.33301,
+   37.45804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053053",
+  "name": "荆家庄乡",
+  "parentDistrictAdcode": "130530",
+  "center": [
+   115.12909,
+   37.51495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053054",
+  "name": "白神首乡",
+  "parentDistrictAdcode": "130530",
+  "center": [
+   115.20183,
+   37.52359
+  ],
+  "radiusMeters": 3000
+ }
+]

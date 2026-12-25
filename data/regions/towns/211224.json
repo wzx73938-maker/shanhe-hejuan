@@ -1,0 +1,342 @@
+[
+ {
+  "adcode": "21122450",
+  "name": "三江口镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.72169,
+   43.36758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122451",
+  "name": "大四家子镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.64499,
+   42.75772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122452",
+  "name": "两家子农场",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.67183,
+   42.68725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122453",
+  "name": "金家镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.71436,
+   42.80159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122454",
+  "name": "通江口镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.71568,
+   42.62723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122455",
+  "name": "老城镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.99935,
+   42.78706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122456",
+  "name": "十八家子镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.759,
+   42.66925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122457",
+  "name": "亮中桥镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.86412,
+   42.74053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122458",
+  "name": "马仲河镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   124.03652,
+   42.71434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122459",
+  "name": "古榆树镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.66558,
+   43.15244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122460",
+  "name": "傅家镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.8193,
+   43.28638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122461",
+  "name": "老四平镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   124.26837,
+   43.18619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122462",
+  "name": "平安堡镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   124.19139,
+   43.20037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122463",
+  "name": "八面城镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   124.05096,
+   43.20302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122464",
+  "name": "曲家店镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.93469,
+   43.22408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122465",
+  "name": "双庙子镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   124.20951,
+   42.95407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122466",
+  "name": "太平镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   124.05467,
+   42.876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122467",
+  "name": "泉头镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   124.17754,
+   42.86876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122468",
+  "name": "毛家店镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   124.29761,
+   43.04503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122469",
+  "name": "后窑镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.63887,
+   42.86787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122470",
+  "name": "宝力镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.80026,
+   42.92278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122471",
+  "name": "头道镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.85534,
+   42.86238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122472",
+  "name": "四合镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   124.06602,
+   43.04378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122473",
+  "name": "四面城镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.99953,
+   42.93351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122474",
+  "name": "大洼镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.94052,
+   43.09464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122475",
+  "name": "下二台镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   124.29828,
+   42.95164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122476",
+  "name": "鴜鹭树镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   124.14605,
+   43.01159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122477",
+  "name": "朝阳镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   124.07965,
+   43.11934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122478",
+  "name": "东嘎镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.87123,
+   42.99857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122479",
+  "name": "大兴镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.84936,
+   42.78977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122480",
+  "name": "长发镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.67835,
+   42.92325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122481",
+  "name": "前双井镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.82415,
+   43.07803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122482",
+  "name": "七家子镇",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   123.72323,
+   42.99753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122483",
+  "name": "昌图经济开发区",
+  "parentDistrictAdcode": "211224",
+  "center": [
+   124.31278,
+   43.13599
+  ],
+  "radiusMeters": 3000
+ }
+]

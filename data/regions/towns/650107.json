@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "65010750",
+  "name": "阿乐惠镇 ئالغۇي",
+  "parentDistrictAdcode": "650107",
+  "center": [
+   87.89402,
+   42.83258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010751",
+  "name": "阿克苏乡",
+  "parentDistrictAdcode": "650107",
+  "center": [
+   88.49532,
+   43.52671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010752",
+  "name": "东沟乡",
+  "parentDistrictAdcode": "650107",
+  "center": [
+   88.47484,
+   43.42813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010753",
+  "name": "西沟乡",
+  "parentDistrictAdcode": "650107",
+  "center": [
+   88.37191,
+   43.45882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010754",
+  "name": "艾维尔沟街道 ئېۋىرغول",
+  "parentDistrictAdcode": "650107",
+  "center": [
+   87.55762,
+   42.99363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010755",
+  "name": "乌拉泊街道",
+  "parentDistrictAdcode": "650107",
+  "center": [
+   87.71919,
+   43.58877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010756",
+  "name": "盐湖街道",
+  "parentDistrictAdcode": "650107",
+  "center": [
+   88.15249,
+   43.40041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010757",
+  "name": "达坂城镇",
+  "parentDistrictAdcode": "650107",
+  "center": [
+   88.30808,
+   43.35685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010758",
+  "name": "柴窝堡街道",
+  "parentDistrictAdcode": "650107",
+  "center": [
+   87.93935,
+   43.54028
+  ],
+  "radiusMeters": 3000
+ }
+]

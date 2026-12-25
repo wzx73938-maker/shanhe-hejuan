@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "13043250",
+  "name": "十里铺镇",
+  "parentDistrictAdcode": "130432",
+  "center": [
+   115.00255,
+   36.48515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043251",
+  "name": "胜营镇",
+  "parentDistrictAdcode": "130432",
+  "center": [
+   114.86962,
+   36.38584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043252",
+  "name": "平固店镇",
+  "parentDistrictAdcode": "130432",
+  "center": [
+   115.06446,
+   36.55143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043253",
+  "name": "东张孟镇",
+  "parentDistrictAdcode": "130432",
+  "center": [
+   115.14537,
+   36.5763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043254",
+  "name": "南韩镇",
+  "parentDistrictAdcode": "130432",
+  "center": [
+   115.05741,
+   36.50628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043255",
+  "name": "南阳堡镇",
+  "parentDistrictAdcode": "130432",
+  "center": [
+   115.01783,
+   36.52604
+  ],
+  "radiusMeters": 3000
+ }
+]

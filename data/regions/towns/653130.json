@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "65313050",
+  "name": "阿拉根乡 ئالاغىر",
+  "parentDistrictAdcode": "653130",
+  "center": [
+   77.90285,
+   39.34301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313051",
+  "name": "阿瓦提镇 ئاۋات",
+  "parentDistrictAdcode": "653130",
+  "center": [
+   77.57509,
+   39.07143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313052",
+  "name": "色力布亚镇 سىرىقبۇيا",
+  "parentDistrictAdcode": "653130",
+  "center": [
+   77.82229,
+   39.3036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313053",
+  "name": "琼库恰克乡 چوڭقۇرچاق",
+  "parentDistrictAdcode": "653130",
+  "center": [
+   77.65044,
+   39.27593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313054",
+  "name": "英吾斯坦乡 يىڭىئۆستەڭ",
+  "parentDistrictAdcode": "653130",
+  "center": [
+   77.62141,
+   39.16689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313055",
+  "name": "阿克萨克玛热勒乡 ئاقساقمارال",
+  "parentDistrictAdcode": "653130",
+  "center": [
+   78.20849,
+   39.49471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313056",
+  "name": "恰尔巴格乡 چارباغ",
+  "parentDistrictAdcode": "653130",
+  "center": [
+   78.83453,
+   39.86244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313057",
+  "name": "阿纳库勒乡 ئاناركۆل",
+  "parentDistrictAdcode": "653130",
+  "center": [
+   78.53258,
+   39.78966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313058",
+  "name": "多来提巴格乡 دۆلەتباغ",
+  "parentDistrictAdcode": "653130",
+  "center": [
+   78.57239,
+   39.79579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313059",
+  "name": "三岔口镇 سانساكو",
+  "parentDistrictAdcode": "653130",
+  "center": [
+   78.44194,
+   39.95362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313060",
+  "name": "夏马勒乡 شامال",
+  "parentDistrictAdcode": "653130",
+  "center": [
+   78.40315,
+   39.62876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313061",
+  "name": "河东镇",
+  "parentDistrictAdcode": "653130",
+  "center": [
+   78.20405,
+   39.4352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65313062",
+  "name": "巴楚镇 مارالبىشى بازىرى",
+  "parentDistrictAdcode": "653130",
+  "center": [
+   78.538,
+   39.7722
+  ],
+  "radiusMeters": 3000
+ }
+]

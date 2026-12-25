@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "13013250",
+  "name": "黑水河乡",
+  "parentDistrictAdcode": "130132",
+  "center": [
+   114.30595,
+   37.8292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013251",
+  "name": "马村镇",
+  "parentDistrictAdcode": "130132",
+  "center": [
+   114.51532,
+   37.85833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013252",
+  "name": "南佐镇",
+  "parentDistrictAdcode": "130132",
+  "center": [
+   114.36506,
+   37.83908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013253",
+  "name": "殷村镇",
+  "parentDistrictAdcode": "130132",
+  "center": [
+   114.47238,
+   37.8471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013254",
+  "name": "槐阳镇",
+  "parentDistrictAdcode": "130132",
+  "center": [
+   114.53728,
+   37.76982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013255",
+  "name": "北褚镇",
+  "parentDistrictAdcode": "130132",
+  "center": [
+   114.43991,
+   37.82057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013256",
+  "name": "南因镇",
+  "parentDistrictAdcode": "130132",
+  "center": [
+   114.61001,
+   37.7852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013257",
+  "name": "北正乡",
+  "parentDistrictAdcode": "130132",
+  "center": [
+   114.30483,
+   37.78785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013258",
+  "name": "姬村镇",
+  "parentDistrictAdcode": "130132",
+  "center": [
+   114.4041,
+   37.87105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013259",
+  "name": "赵同乡",
+  "parentDistrictAdcode": "130132",
+  "center": [
+   114.50302,
+   37.78122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013260",
+  "name": "东张乡",
+  "parentDistrictAdcode": "130132",
+  "center": [
+   114.54391,
+   37.70372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013261",
+  "name": "苏阳乡",
+  "parentDistrictAdcode": "130132",
+  "center": [
+   114.4606,
+   37.73946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013262",
+  "name": "前仙乡",
+  "parentDistrictAdcode": "130132",
+  "center": [
+   114.28478,
+   37.87044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013263",
+  "name": "苏村乡",
+  "parentDistrictAdcode": "130132",
+  "center": [
+   114.34842,
+   37.79237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013264",
+  "name": "宋曹镇",
+  "parentDistrictAdcode": "130132",
+  "center": [
+   114.61484,
+   37.72025
+  ],
+  "radiusMeters": 3000
+ }
+]

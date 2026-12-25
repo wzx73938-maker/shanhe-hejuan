@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "52032550",
+  "name": "大磏镇",
+  "parentDistrictAdcode": "520325",
+  "center": [
+   107.45185,
+   28.97306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032551",
+  "name": "河口镇",
+  "parentDistrictAdcode": "520325",
+  "center": [
+   107.64155,
+   28.96978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032552",
+  "name": "旧城镇",
+  "parentDistrictAdcode": "520325",
+  "center": [
+   107.68467,
+   28.73805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032553",
+  "name": "隆兴镇",
+  "parentDistrictAdcode": "520325",
+  "center": [
+   107.54981,
+   28.67104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032554",
+  "name": "洛龙镇",
+  "parentDistrictAdcode": "520325",
+  "center": [
+   107.71218,
+   29.06426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032555",
+  "name": "平模镇",
+  "parentDistrictAdcode": "520325",
+  "center": [
+   107.44751,
+   28.81216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032556",
+  "name": "三江镇",
+  "parentDistrictAdcode": "520325",
+  "center": [
+   107.48405,
+   28.67501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032557",
+  "name": "三桥镇",
+  "parentDistrictAdcode": "520325",
+  "center": [
+   107.50757,
+   29.05481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032558",
+  "name": "上坝乡",
+  "parentDistrictAdcode": "520325",
+  "center": [
+   107.58091,
+   28.82151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032559",
+  "name": "桃源乡",
+  "parentDistrictAdcode": "520325",
+  "center": [
+   107.76021,
+   28.88093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032560",
+  "name": "阳溪镇",
+  "parentDistrictAdcode": "520325",
+  "center": [
+   107.58613,
+   29.07944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032561",
+  "name": "忠信镇",
+  "parentDistrictAdcode": "520325",
+  "center": [
+   107.7121,
+   28.93615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032562",
+  "name": "棕坪乡",
+  "parentDistrictAdcode": "520325",
+  "center": [
+   107.6575,
+   28.66957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032563",
+  "name": "玉溪镇",
+  "parentDistrictAdcode": "520325",
+  "center": [
+   107.60327,
+   28.88046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032564",
+  "name": "尹珍街道",
+  "parentDistrictAdcode": "520325",
+  "center": [
+   107.60866,
+   28.88126
+  ],
+  "radiusMeters": 3000
+ }
+]

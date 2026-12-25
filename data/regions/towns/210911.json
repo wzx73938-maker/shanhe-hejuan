@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "21091150",
+  "name": "玉丰街道",
+  "parentDistrictAdcode": "210911",
+  "center": [
+   121.66983,
+   42.03198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21091151",
+  "name": "四合镇",
+  "parentDistrictAdcode": "210911",
+  "center": [
+   121.5812,
+   41.96156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21091152",
+  "name": "玉新街道",
+  "parentDistrictAdcode": "210911",
+  "center": [
+   121.60341,
+   42.00231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21091153",
+  "name": "玉龙街道",
+  "parentDistrictAdcode": "210911",
+  "center": [
+   121.6432,
+   42.01993
+  ],
+  "radiusMeters": 3000
+ }
+]

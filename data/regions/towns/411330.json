@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41133050",
+  "name": "吴城镇",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.51338,
+   32.42671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41133051",
+  "name": "月河镇",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.53999,
+   32.34828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41133052",
+  "name": "朱庄镇",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.46979,
+   32.51398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41133053",
+  "name": "大河镇",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.38097,
+   32.49842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41133054",
+  "name": "新集乡",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.1672,
+   32.48146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41133055",
+  "name": "安棚镇",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.17719,
+   32.57637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41133056",
+  "name": "埠江镇",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.04116,
+   32.57317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41133057",
+  "name": "清淮街道",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.40413,
+   32.36413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41133058",
+  "name": "城郊乡",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.4317,
+   32.37767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41133059",
+  "name": "程湾镇",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.09226,
+   32.48423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41133060",
+  "name": "固县镇",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.64183,
+   32.42349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41133061",
+  "name": "淮源镇",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.30012,
+   32.41378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41133062",
+  "name": "黄岗镇",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.60221,
+   32.57575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41133063",
+  "name": "回龙乡",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.72263,
+   32.61037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41133064",
+  "name": "毛集镇",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.6829,
+   32.52558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41133065",
+  "name": "平氏镇",
+  "parentDistrictAdcode": "411330",
+  "center": [
+   113.08526,
+   32.53043
+  ],
+  "radiusMeters": 3000
+ }
+]

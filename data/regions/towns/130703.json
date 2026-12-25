@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "13070350",
+  "name": "沙岭子镇",
+  "parentDistrictAdcode": "130703",
+  "center": [
+   114.9265,
+   40.68215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070351",
+  "name": "姚家房镇",
+  "parentDistrictAdcode": "130703",
+  "center": [
+   114.87773,
+   40.71696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070352",
+  "name": "东窑子镇",
+  "parentDistrictAdcode": "130703",
+  "center": [
+   114.89616,
+   40.85098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070353",
+  "name": "沈家屯镇",
+  "parentDistrictAdcode": "130703",
+  "center": [
+   114.86448,
+   40.77335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070354",
+  "name": "新华街街道",
+  "parentDistrictAdcode": "130703",
+  "center": [
+   114.87583,
+   40.82642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070355",
+  "name": "大境门街道",
+  "parentDistrictAdcode": "130703",
+  "center": [
+   114.88935,
+   40.83892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070356",
+  "name": "明德北街街道",
+  "parentDistrictAdcode": "130703",
+  "center": [
+   114.89145,
+   40.83176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070357",
+  "name": "明德南街街道",
+  "parentDistrictAdcode": "130703",
+  "center": [
+   114.88381,
+   40.82339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070358",
+  "name": "堡子里街道",
+  "parentDistrictAdcode": "130703",
+  "center": [
+   114.87727,
+   40.81943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070359",
+  "name": "南营坊街道",
+  "parentDistrictAdcode": "130703",
+  "center": [
+   114.87707,
+   40.8133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070360",
+  "name": "工人新村街道",
+  "parentDistrictAdcode": "130703",
+  "center": [
+   114.87784,
+   40.79915
+  ],
+  "radiusMeters": 3000
+ }
+]

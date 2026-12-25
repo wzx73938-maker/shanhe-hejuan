@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "64010501",
+  "name": "镇北堡镇",
+  "parentDistrictAdcode": "640105",
+  "center": [
+   106,
+   38.6667
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "64010502",
+  "name": "兴泾镇",
+  "parentDistrictAdcode": "640105",
+  "center": [
+   105.9833,
+   38.55
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "64010503",
+  "name": "贺兰山西路街道",
+  "parentDistrictAdcode": "640105",
+  "center": [
+   106.05,
+   38.55
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010550",
+  "name": "北京西路街道",
+  "parentDistrictAdcode": "640105",
+  "center": [
+   106.1287,
+   38.4859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010551",
+  "name": "怀远路街道",
+  "parentDistrictAdcode": "640105",
+  "center": [
+   106.14293,
+   38.53673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010552",
+  "name": "宁华路街道",
+  "parentDistrictAdcode": "640105",
+  "center": [
+   106.07589,
+   38.48737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010553",
+  "name": "朔方路街道",
+  "parentDistrictAdcode": "640105",
+  "center": [
+   106.13438,
+   38.4945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010554",
+  "name": "文昌路街道",
+  "parentDistrictAdcode": "640105",
+  "center": [
+   106.1128,
+   38.48796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64010555",
+  "name": "西花园街道",
+  "parentDistrictAdcode": "640105",
+  "center": [
+   106.16486,
+   38.4885
+  ],
+  "radiusMeters": 3000
+ }
+]

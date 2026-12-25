@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "44010550",
+  "name": "龙凤街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.25567,
+   23.0946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010551",
+  "name": "素社街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.27568,
+   23.10308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010552",
+  "name": "南石头街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.27298,
+   23.07543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010553",
+  "name": "华洲街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.34474,
+   23.07508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010554",
+  "name": "海幢街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.26108,
+   23.10441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010555",
+  "name": "沙园街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.26611,
+   23.08527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010556",
+  "name": "昌岗街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.28576,
+   23.08873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010557",
+  "name": "江海街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.33626,
+   23.08458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010558",
+  "name": "琶洲街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.34028,
+   23.09824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010559",
+  "name": "官洲街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.37109,
+   23.08307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010560",
+  "name": "南洲街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.30219,
+   23.06503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010561",
+  "name": "瑞宝街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.29667,
+   23.06687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010562",
+  "name": "凤阳街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.28794,
+   23.07647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010563",
+  "name": "江南中街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.27114,
+   23.09239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010564",
+  "name": "赤岗街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.30798,
+   23.09884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010565",
+  "name": "新港街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.29538,
+   23.10007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010566",
+  "name": "滨江街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.28282,
+   23.10726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010567",
+  "name": "南华西街道",
+  "parentDistrictAdcode": "440105",
+  "center": [
+   113.2521,
+   23.10443
+  ],
+  "radiusMeters": 3000
+ }
+]

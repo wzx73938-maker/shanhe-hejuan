@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "41152250",
+  "name": "寨河镇",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   114.85781,
+   32.12163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152251",
+  "name": "十里镇",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   114.89612,
+   32.05296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152252",
+  "name": "白雀园镇",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   115.09778,
+   31.78583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152253",
+  "name": "凉亭乡",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   115.01443,
+   31.77909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152254",
+  "name": "砖桥镇",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   115.00821,
+   31.84072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152255",
+  "name": "南向店乡",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   114.68598,
+   31.82674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152256",
+  "name": "殷棚乡",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   114.60716,
+   31.84416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152257",
+  "name": "北向店乡",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   114.73501,
+   32.00615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152258",
+  "name": "槐店乡",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   114.92618,
+   31.94055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152259",
+  "name": "斛山乡",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   115.01946,
+   31.90018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152260",
+  "name": "罗陈乡",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   114.68529,
+   31.96694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152261",
+  "name": "马畈镇",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   114.62117,
+   31.93545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152262",
+  "name": "泼陂河镇",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   114.91016,
+   31.81007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152263",
+  "name": "孙铁铺镇",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   114.71636,
+   32.14685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152264",
+  "name": "文殊乡",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   114.7724,
+   31.91998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152265",
+  "name": "仙居乡",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   114.66024,
+   32.07487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152266",
+  "name": "弦山街道",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   114.87134,
+   32.01721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152267",
+  "name": "晏河乡",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   114.82827,
+   31.80187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152268",
+  "name": "紫水街道",
+  "parentDistrictAdcode": "411522",
+  "center": [
+   114.93597,
+   32.01333
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "53253250",
+  "name": "南溪镇",
+  "parentDistrictAdcode": "532532",
+  "center": [
+   103.94835,
+   22.62639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253251",
+  "name": "瑶山乡",
+  "parentDistrictAdcode": "532532",
+  "center": [
+   103.74459,
+   22.79068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253252",
+  "name": "莲花滩乡",
+  "parentDistrictAdcode": "532532",
+  "center": [
+   103.55256,
+   22.88504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253253",
+  "name": "桥头苗族壮族乡",
+  "parentDistrictAdcode": "532532",
+  "center": [
+   104.1276,
+   22.86722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253254",
+  "name": "河口镇",
+  "parentDistrictAdcode": "532532",
+  "center": [
+   103.96134,
+   22.50775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253255",
+  "name": "老范寨乡",
+  "parentDistrictAdcode": "532532",
+  "center": [
+   103.89674,
+   22.75898
+  ],
+  "radiusMeters": 3000
+ }
+]

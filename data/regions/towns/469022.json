@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "46902250",
+  "name": "南坤镇",
+  "parentDistrictAdcode": "469022",
+  "center": [
+   109.95013,
+   19.31686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902251",
+  "name": "枫木镇",
+  "parentDistrictAdcode": "469022",
+  "center": [
+   110.01405,
+   19.20925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902252",
+  "name": "乌坡镇",
+  "parentDistrictAdcode": "469022",
+  "center": [
+   110.0751,
+   19.17974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902253",
+  "name": "新兴镇",
+  "parentDistrictAdcode": "469022",
+  "center": [
+   110.18203,
+   19.50935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902254",
+  "name": "屯城镇",
+  "parentDistrictAdcode": "469022",
+  "center": [
+   110.1002,
+   19.35623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902255",
+  "name": "西昌镇",
+  "parentDistrictAdcode": "469022",
+  "center": [
+   110.04527,
+   19.43357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902256",
+  "name": "南吕镇",
+  "parentDistrictAdcode": "469022",
+  "center": [
+   110.0813,
+   19.24944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902257",
+  "name": "坡心镇",
+  "parentDistrictAdcode": "469022",
+  "center": [
+   110.08988,
+   19.30715
+  ],
+  "radiusMeters": 3000
+ }
+]

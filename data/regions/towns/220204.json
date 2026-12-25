@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "22020450",
+  "name": "大绥河镇",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.31413,
+   43.87019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020451",
+  "name": "大东门",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.55989,
+   43.84554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020452",
+  "name": "北极街道",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.54402,
+   43.85091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020453",
+  "name": "北山街道",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.5228,
+   43.8316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020454",
+  "name": "长春路街道",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.49834,
+   43.82429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020455",
+  "name": "大东街道",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.5586,
+   43.84116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020456",
+  "name": "德胜街道",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.536,
+   43.8403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020457",
+  "name": "黄旗街道",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.51881,
+   43.81527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020458",
+  "name": "欢喜乡",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.44974,
+   43.81543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020459",
+  "name": "临江街道",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.53087,
+   43.82286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020460",
+  "name": "南京街道",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.56284,
+   43.84717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020461",
+  "name": "搜登站镇",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.23047,
+   43.84061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020462",
+  "name": "向阳街道",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.55838,
+   43.85014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020463",
+  "name": "越北镇",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.52175,
+   43.87418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020464",
+  "name": "致和街道",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.52346,
+   43.85315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020465",
+  "name": "德胜门",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.54004,
+   43.84207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020466",
+  "name": "新北街道",
+  "parentDistrictAdcode": "220204",
+  "center": [
+   126.39453,
+   43.93539
+  ],
+  "radiusMeters": 3000
+ }
+]

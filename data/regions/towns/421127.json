@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "42112750",
+  "name": "孔垄镇",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   115.91311,
+   29.88481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112751",
+  "name": "小池镇",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   115.99713,
+   29.75084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112752",
+  "name": "大河镇",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   115.84055,
+   30.08885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112753",
+  "name": "刘佐乡",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   116.10429,
+   29.82109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112754",
+  "name": "五祖镇",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   115.94092,
+   30.16998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112755",
+  "name": "柳林乡",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   115.96756,
+   30.26462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112756",
+  "name": "停前镇",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   115.98472,
+   30.2107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112757",
+  "name": "苦竹乡",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   115.89713,
+   30.13127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112758",
+  "name": "杉木乡",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   115.97955,
+   30.10412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112759",
+  "name": "独山镇",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   116.04728,
+   30.07087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112760",
+  "name": "下新镇",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   116.00694,
+   30.05083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112761",
+  "name": "濯港镇",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   115.8822,
+   30.00833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112762",
+  "name": "蔡山镇",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   115.79455,
+   29.88024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112763",
+  "name": "分路镇",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   115.91048,
+   29.78552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112764",
+  "name": "新开镇",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   115.81557,
+   29.80987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112765",
+  "name": "黄梅镇",
+  "parentDistrictAdcode": "421127",
+  "center": [
+   115.9406,
+   30.07279
+  ],
+  "radiusMeters": 3000
+ }
+]

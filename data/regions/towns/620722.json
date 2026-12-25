@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "62072250",
+  "name": "南丰镇",
+  "parentDistrictAdcode": "620722",
+  "center": [
+   100.90109,
+   38.30483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072251",
+  "name": "永固镇",
+  "parentDistrictAdcode": "620722",
+  "center": [
+   100.92905,
+   38.37034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072252",
+  "name": "南古镇",
+  "parentDistrictAdcode": "620722",
+  "center": [
+   100.49599,
+   38.53928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072253",
+  "name": "顺化镇",
+  "parentDistrictAdcode": "620722",
+  "center": [
+   100.71997,
+   38.46688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072254",
+  "name": "新天镇",
+  "parentDistrictAdcode": "620722",
+  "center": [
+   100.58529,
+   38.53561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072255",
+  "name": "六坝镇",
+  "parentDistrictAdcode": "620722",
+  "center": [
+   100.72302,
+   38.65274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072256",
+  "name": "三堡镇",
+  "parentDistrictAdcode": "620722",
+  "center": [
+   100.78293,
+   38.55811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072257",
+  "name": "丰乐镇",
+  "parentDistrictAdcode": "620722",
+  "center": [
+   100.65369,
+   38.49638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072258",
+  "name": "洪水镇",
+  "parentDistrictAdcode": "620722",
+  "center": [
+   100.82496,
+   38.44312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072259",
+  "name": "民联镇",
+  "parentDistrictAdcode": "620722",
+  "center": [
+   100.88257,
+   38.50815
+  ],
+  "radiusMeters": 3000
+ }
+]

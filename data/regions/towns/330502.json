@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "33050250",
+  "name": "八里店镇",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.16213,
+   30.84007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050251",
+  "name": "织里镇",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.26247,
+   30.8674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050252",
+  "name": "龙泉街道",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.11352,
+   30.88023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050253",
+  "name": "飞英街道",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.10728,
+   30.87075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050254",
+  "name": "爱山街道",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.08777,
+   30.86455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050255",
+  "name": "朝阳街道",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.09855,
+   30.86025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050256",
+  "name": "月河街道",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.10614,
+   30.86206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050257",
+  "name": "湖东街道",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.13502,
+   30.86293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050258",
+  "name": "环渚街道",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.12715,
+   30.88774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050259",
+  "name": "埭溪镇",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.01367,
+   30.66036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050260",
+  "name": "道场乡",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.10006,
+   30.84258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050261",
+  "name": "凤凰街道",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.09142,
+   30.87873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050262",
+  "name": "滨湖街道",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.08319,
+   30.94192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050263",
+  "name": "龙溪街道",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.06,
+   30.87118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050264",
+  "name": "仁皇山街道",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.08757,
+   30.90525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050265",
+  "name": "杨家埠街道",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   119.98021,
+   30.88863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050266",
+  "name": "康山街道",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.07506,
+   30.8594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050267",
+  "name": "东林镇",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.10506,
+   30.6798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050268",
+  "name": "妙西镇",
+  "parentDistrictAdcode": "330502",
+  "center": [
+   120.00909,
+   30.77943
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "21088250",
+  "name": "虎庄镇",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.54886,
+   40.71703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088251",
+  "name": "沟沿镇",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.24609,
+   40.82401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088252",
+  "name": "水源镇",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.15379,
+   40.80685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088253",
+  "name": "旗口镇",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.4323,
+   40.85896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088254",
+  "name": "高坎镇",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.38749,
+   40.77315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088255",
+  "name": "石佛镇",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.33652,
+   40.87864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088256",
+  "name": "官屯镇",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.56543,
+   40.69211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088257",
+  "name": "博洛铺镇",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.46797,
+   40.53115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088258",
+  "name": "永安镇",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.49347,
+   40.57362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088259",
+  "name": "周家镇",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.75046,
+   40.54691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088260",
+  "name": "汤池镇",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.63313,
+   40.52993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088261",
+  "name": "建一镇",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.8687,
+   40.48448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088262",
+  "name": "黄土岭镇",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.79724,
+   40.41503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088263",
+  "name": "新建街道",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.37546,
+   40.85306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088264",
+  "name": "钢都街道",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.51185,
+   40.61738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088265",
+  "name": "金桥街道",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.47465,
+   40.63918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088266",
+  "name": "南楼街道",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.56605,
+   40.60679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21088267",
+  "name": "镁都街道",
+  "parentDistrictAdcode": "210882",
+  "center": [
+   122.50671,
+   40.64249
+  ],
+  "radiusMeters": 3000
+ }
+]

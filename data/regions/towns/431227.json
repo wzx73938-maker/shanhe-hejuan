@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "43122750",
+  "name": "晃州镇",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.17431,
+   27.35987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122751",
+  "name": "扶罗镇",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.13962,
+   27.18818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122752",
+  "name": "贡溪镇",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.168,
+   27.1194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122753",
+  "name": "禾滩镇",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.23243,
+   27.27933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122754",
+  "name": "黄雷",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   108.94415,
+   27.18747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122755",
+  "name": "凉伞镇",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   108.95016,
+   27.08745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122756",
+  "name": "李树",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.17783,
+   27.23678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122757",
+  "name": "天堂",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.00813,
+   27.18877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122758",
+  "name": "新寨",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.07101,
+   27.14422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122759",
+  "name": "晏家",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.10463,
+   27.25332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122760",
+  "name": "鱼市镇",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.08302,
+   27.32695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122761",
+  "name": "中寨镇",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.26652,
+   27.19523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122762",
+  "name": "碧朗",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.35791,
+   27.18253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122763",
+  "name": "波洲镇",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.3002,
+   27.38412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122764",
+  "name": "步头降乡",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.36979,
+   27.29657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122765",
+  "name": "茶坪",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   108.87468,
+   27.07815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122766",
+  "name": "大湾罗",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.17259,
+   27.36666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122767",
+  "name": "凳寨",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   108.89612,
+   27.03463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122768",
+  "name": "洞坪",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.30308,
+   27.32305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122769",
+  "name": "方家屯",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.16685,
+   27.37054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122770",
+  "name": "米贝乡",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.38208,
+   27.20197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122771",
+  "name": "兴隆",
+  "parentDistrictAdcode": "431227",
+  "center": [
+   109.18018,
+   27.34732
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "44142350",
+  "name": "汤坑镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   116.18066,
+   23.76069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142351",
+  "name": "潭江镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   116.52437,
+   24.09416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142352",
+  "name": "𨻧隍镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   116.46482,
+   23.9134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142353",
+  "name": "汤南镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   116.2034,
+   23.72218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142354",
+  "name": "丰良镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   116.20681,
+   23.94951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142355",
+  "name": "砂田镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   116.45165,
+   24.13793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142356",
+  "name": "小胜镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   116.45907,
+   24.06441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142357",
+  "name": "大龙华镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   116.31771,
+   24.05999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142358",
+  "name": "龙岗镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   116.23949,
+   23.99563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142359",
+  "name": "黄金镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   116.38627,
+   23.98725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142360",
+  "name": "建桥镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   116.15208,
+   23.94465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142361",
+  "name": "北斗镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   116.13199,
+   23.82222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142362",
+  "name": "汤西镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   116.15732,
+   23.75522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142363",
+  "name": "八乡山镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   115.96718,
+   23.7603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142364",
+  "name": "埔寨镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   116.15093,
+   23.65222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142365",
+  "name": "潘田镇",
+  "parentDistrictAdcode": "441423",
+  "center": [
+   116.32765,
+   23.91593
+  ],
+  "radiusMeters": 3000
+ }
+]

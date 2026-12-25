@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "37131150",
+  "name": "罗庄街道",
+  "parentDistrictAdcode": "371311",
+  "center": [
+   118.29584,
+   34.98106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131151",
+  "name": "罗西街道",
+  "parentDistrictAdcode": "371311",
+  "center": [
+   118.23003,
+   35.00131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131152",
+  "name": "傅庄街道",
+  "parentDistrictAdcode": "371311",
+  "center": [
+   118.23795,
+   34.92303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131153",
+  "name": "册山街道",
+  "parentDistrictAdcode": "371311",
+  "center": [
+   118.33075,
+   34.91667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131154",
+  "name": "高都街道",
+  "parentDistrictAdcode": "371311",
+  "center": [
+   118.3564,
+   34.97215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131155",
+  "name": "黄山镇",
+  "parentDistrictAdcode": "371311",
+  "center": [
+   118.31473,
+   34.83475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131156",
+  "name": "褚墩镇",
+  "parentDistrictAdcode": "371311",
+  "center": [
+   118.24837,
+   34.81888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131157",
+  "name": "沂堂镇",
+  "parentDistrictAdcode": "371311",
+  "center": [
+   118.16807,
+   34.95272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131158",
+  "name": "盛庄街道",
+  "parentDistrictAdcode": "371311",
+  "center": [
+   118.32572,
+   35.02343
+  ],
+  "radiusMeters": 3000
+ }
+]

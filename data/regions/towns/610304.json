@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "61030450",
+  "name": "县功镇",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   107.07286,
+   34.52392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030451",
+  "name": "贾村镇",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   107.20895,
+   34.4504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030452",
+  "name": "阳平镇",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   107.49763,
+   34.33686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030453",
+  "name": "凤阁岭镇",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   106.44764,
+   34.53021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030454",
+  "name": "坪头镇",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   106.89968,
+   34.40304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030455",
+  "name": "拓石镇",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   106.53089,
+   34.49585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030456",
+  "name": "钓渭镇",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   107.54244,
+   34.29008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030457",
+  "name": "天王镇",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   107.47269,
+   34.30333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030458",
+  "name": "磻溪镇",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   107.40885,
+   34.32234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030459",
+  "name": "千渭街道",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   107.3604,
+   34.36084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030460",
+  "name": "千河镇",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   107.31123,
+   34.38699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030461",
+  "name": "周原镇",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   107.38096,
+   34.39234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030462",
+  "name": "周原工业园",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   107.38427,
+   34.38422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030463",
+  "name": "陈仓现代农业示范园",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   107.39147,
+   34.40536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030464",
+  "name": "虢镇街道",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   107.3805,
+   34.35377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030465",
+  "name": "慕仪镇",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   107.44156,
+   34.38762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030466",
+  "name": "东关街道",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   107.45898,
+   34.34717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030467",
+  "name": "赤沙镇",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   106.69429,
+   34.49744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030468",
+  "name": "香泉镇",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   106.77076,
+   34.52837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030469",
+  "name": "新街镇",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   106.96497,
+   34.64657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030470",
+  "name": "宝鸡科技新城",
+  "parentDistrictAdcode": "610304",
+  "center": [
+   107.46225,
+   34.31863
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "45138150",
+  "name": "河里镇",
+  "parentDistrictAdcode": "451381",
+  "center": [
+   108.95485,
+   23.71453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45138151",
+  "name": "岭南镇",
+  "parentDistrictAdcode": "451381",
+  "center": [
+   108.8887,
+   23.82493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45138152",
+  "name": "北泗镇",
+  "parentDistrictAdcode": "451381",
+  "center": [
+   108.93964,
+   23.82412
+  ],
+  "radiusMeters": 3000
+ }
+]

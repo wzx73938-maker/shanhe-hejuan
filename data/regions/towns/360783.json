@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "36078350",
+  "name": "关西镇",
+  "parentDistrictAdcode": "360783",
+  "center": [
+   114.94774,
+   24.83897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078351",
+  "name": "夹湖乡",
+  "parentDistrictAdcode": "360783",
+  "center": [
+   114.65883,
+   24.70868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078352",
+  "name": "临塘乡",
+  "parentDistrictAdcode": "360783",
+  "center": [
+   114.80313,
+   24.7889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078353",
+  "name": "里仁镇",
+  "parentDistrictAdcode": "360783",
+  "center": [
+   114.87604,
+   24.91345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078354",
+  "name": "南亨乡",
+  "parentDistrictAdcode": "360783",
+  "center": [
+   114.80276,
+   24.69911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078355",
+  "name": "桃江乡",
+  "parentDistrictAdcode": "360783",
+  "center": [
+   114.78478,
+   24.91405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078356",
+  "name": "汶龙镇",
+  "parentDistrictAdcode": "360783",
+  "center": [
+   114.90678,
+   24.77178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078357",
+  "name": "武当镇",
+  "parentDistrictAdcode": "360783",
+  "center": [
+   114.75697,
+   24.63706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078358",
+  "name": "杨村镇",
+  "parentDistrictAdcode": "360783",
+  "center": [
+   114.63262,
+   24.6343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078359",
+  "name": "渡江镇",
+  "parentDistrictAdcode": "360783",
+  "center": [
+   114.73533,
+   24.86096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078360",
+  "name": "程龙镇",
+  "parentDistrictAdcode": "360783",
+  "center": [
+   114.68396,
+   24.83124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078361",
+  "name": "东江镇",
+  "parentDistrictAdcode": "360783",
+  "center": [
+   114.80945,
+   24.86115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078362",
+  "name": "龙南镇",
+  "parentDistrictAdcode": "360783",
+  "center": [
+   114.78994,
+   24.91083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078363",
+  "name": "九连山镇",
+  "parentDistrictAdcode": "360783",
+  "center": [
+   114.56808,
+   24.62482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078364",
+  "name": "龙南经济技术开发区",
+  "parentDistrictAdcode": "360783",
+  "center": [
+   114.81429,
+   24.84396
+  ],
+  "radiusMeters": 3000
+ }
+]

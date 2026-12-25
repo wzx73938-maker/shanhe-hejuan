@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "43123050",
+  "name": "牙屯堡镇",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.62479,
+   26.13136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123051",
+  "name": "传素",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.84047,
+   26.06726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123052",
+  "name": "大高坪乡",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.55458,
+   26.15694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123053",
+  "name": "独坡镇",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.55341,
+   26.07143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123054",
+  "name": "甘溪",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.7423,
+   25.91208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123055",
+  "name": "黄土",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.72649,
+   26.10465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123056",
+  "name": "陇城镇",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.77258,
+   26.0098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123057",
+  "name": "马龙",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.80822,
+   26.09822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123058",
+  "name": "坪坦乡",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.71622,
+   26.04099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123059",
+  "name": "坪阳",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.7839,
+   25.95017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123060",
+  "name": "双江镇",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.78305,
+   26.15693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123061",
+  "name": "菁芜洲镇",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.73259,
+   26.26623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123062",
+  "name": "万佛山镇",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.86443,
+   26.2451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123063",
+  "name": "溪口镇",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.85569,
+   26.38958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123064",
+  "name": "县溪镇",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.63073,
+   26.3161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123065",
+  "name": "播阳镇",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.52312,
+   26.19531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123066",
+  "name": "杉木桥",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.89947,
+   26.4432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43123067",
+  "name": "木脚",
+  "parentDistrictAdcode": "431230",
+  "center": [
+   109.91686,
+   26.28847
+  ],
+  "radiusMeters": 3000
+ }
+]

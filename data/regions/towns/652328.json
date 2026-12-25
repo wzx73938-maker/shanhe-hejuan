@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "65232850",
+  "name": "西吉尔镇 شيجير",
+  "parentDistrictAdcode": "652328",
+  "center": [
+   90.03225,
+   43.80847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232851",
+  "name": "东城镇 دۇڭشىڭ",
+  "parentDistrictAdcode": "652328",
+  "center": [
+   90.16251,
+   43.78646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232852",
+  "name": "白杨河乡 اقتەرەك",
+  "parentDistrictAdcode": "652328",
+  "center": [
+   90.38326,
+   43.8085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232853",
+  "name": "博斯坦乡 بوستان",
+  "parentDistrictAdcode": "652328",
+  "center": [
+   90.61248,
+   43.71012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232854",
+  "name": "雀仁乡 چۆرىن ٴشورىن",
+  "parentDistrictAdcode": "652328",
+  "center": [
+   90.13323,
+   44.13174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232855",
+  "name": "大南沟乌孜别克族乡 دانەنگۇ",
+  "parentDistrictAdcode": "652328",
+  "center": [
+   90.34768,
+   43.94698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232856",
+  "name": "大石头乡 چوقبارتاش شوقپارتاس",
+  "parentDistrictAdcode": "652328",
+  "center": [
+   90.51399,
+   43.7993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232857",
+  "name": "克热克库都克牧场",
+  "parentDistrictAdcode": "652328",
+  "center": [
+   90.2922,
+   43.85125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232858",
+  "name": "木垒县良种繁育场",
+  "parentDistrictAdcode": "652328",
+  "center": [
+   90.29722,
+   43.84331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232859",
+  "name": "新户镇 شينحۋ",
+  "parentDistrictAdcode": "652328",
+  "center": [
+   90.29445,
+   43.86475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232860",
+  "name": "英格堡乡 ىنگىبۇلاق",
+  "parentDistrictAdcode": "652328",
+  "center": [
+   89.96691,
+   43.71965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232861",
+  "name": "照壁山乡 قالقانتاۋ",
+  "parentDistrictAdcode": "652328",
+  "center": [
+   90.27976,
+   43.81251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232862",
+  "name": "木垒镇 موري",
+  "parentDistrictAdcode": "652328",
+  "center": [
+   90.28159,
+   43.82964
+  ],
+  "radiusMeters": 3000
+ }
+]

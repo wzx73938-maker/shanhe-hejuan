@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "37172650",
+  "name": "什集镇",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.48464,
+   35.42876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172651",
+  "name": "旧城镇",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.51457,
+   35.6668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172652",
+  "name": "箕山镇",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.64765,
+   35.63063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172653",
+  "name": "红船镇",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.69182,
+   35.55122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172654",
+  "name": "引马镇",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.62515,
+   35.51897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172655",
+  "name": "李进士堂镇",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.55991,
+   35.6978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172656",
+  "name": "富春镇",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.48693,
+   35.49815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172657",
+  "name": "阎什镇",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.65333,
+   35.4442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172658",
+  "name": "凤凰镇",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.58367,
+   35.56116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172659",
+  "name": "左营镇",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.63082,
+   35.6913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172660",
+  "name": "古泉街道",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.50379,
+   35.55755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172661",
+  "name": "陈王街道",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.55791,
+   35.55979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172662",
+  "name": "临濮镇",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.38305,
+   35.46924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172663",
+  "name": "大埝镇",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.59226,
+   35.64333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172664",
+  "name": "郑营镇",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.54316,
+   35.4998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172665",
+  "name": "董口镇",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.41296,
+   35.55335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172666",
+  "name": "彭楼镇",
+  "parentDistrictAdcode": "371726",
+  "center": [
+   115.60278,
+   35.42209
+  ],
+  "radiusMeters": 3000
+ }
+]

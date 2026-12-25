@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "45122150",
+  "name": "城关镇",
+  "parentDistrictAdcode": "451221",
+  "center": [
+   107.57533,
+   25.02714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122151",
+  "name": "芒场镇",
+  "parentDistrictAdcode": "451221",
+  "center": [
+   107.51617,
+   25.15047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122152",
+  "name": "车河镇",
+  "parentDistrictAdcode": "451221",
+  "center": [
+   107.6516,
+   24.85297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122153",
+  "name": "月里镇",
+  "parentDistrictAdcode": "451221",
+  "center": [
+   107.23347,
+   25.46539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122154",
+  "name": "中堡乡",
+  "parentDistrictAdcode": "451221",
+  "center": [
+   107.09574,
+   25.48682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122155",
+  "name": "里湖乡",
+  "parentDistrictAdcode": "451221",
+  "center": [
+   107.66601,
+   25.10986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122156",
+  "name": "吾隘镇",
+  "parentDistrictAdcode": "451221",
+  "center": [
+   107.33613,
+   24.84356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122157",
+  "name": "罗富镇",
+  "parentDistrictAdcode": "451221",
+  "center": [
+   107.40524,
+   24.96615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122158",
+  "name": "大厂镇",
+  "parentDistrictAdcode": "451221",
+  "center": [
+   107.57897,
+   24.8291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122159",
+  "name": "八圩乡",
+  "parentDistrictAdcode": "451221",
+  "center": [
+   107.72078,
+   24.91924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122160",
+  "name": "六寨镇",
+  "parentDistrictAdcode": "451221",
+  "center": [
+   107.40436,
+   25.29729
+  ],
+  "radiusMeters": 3000
+ }
+]

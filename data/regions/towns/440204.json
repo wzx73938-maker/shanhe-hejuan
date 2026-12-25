@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "44020450",
+  "name": "风采街道",
+  "parentDistrictAdcode": "440204",
+  "center": [
+   113.6005,
+   24.80067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020451",
+  "name": "车站街道",
+  "parentDistrictAdcode": "440204",
+  "center": [
+   113.59796,
+   24.78674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020452",
+  "name": "东河街道",
+  "parentDistrictAdcode": "440204",
+  "center": [
+   113.60514,
+   24.80993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020453",
+  "name": "新韶镇",
+  "parentDistrictAdcode": "440204",
+  "center": [
+   113.60693,
+   24.80535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020454",
+  "name": "十里亭镇",
+  "parentDistrictAdcode": "440204",
+  "center": [
+   113.55957,
+   24.829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020455",
+  "name": "犁市镇",
+  "parentDistrictAdcode": "440204",
+  "center": [
+   113.53081,
+   24.89343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44020456",
+  "name": "乐园镇",
+  "parentDistrictAdcode": "440204",
+  "center": [
+   113.59218,
+   24.77666
+  ],
+  "radiusMeters": 3000
+ }
+]

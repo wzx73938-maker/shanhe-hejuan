@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "63022250",
+  "name": "官亭镇",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.80101,
+   35.87422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022251",
+  "name": "中川乡",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.84059,
+   35.87659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022252",
+  "name": "巴州镇",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.76144,
+   36.21317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022253",
+  "name": "古鄯镇",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.78211,
+   36.12025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022254",
+  "name": "总堡乡",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.85949,
+   36.14239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022255",
+  "name": "杏儿藏族乡",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.71309,
+   35.88373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022256",
+  "name": "甘沟乡",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.76665,
+   35.97799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022257",
+  "name": "前河乡",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.81241,
+   36.00604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022258",
+  "name": "转导乡",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.91278,
+   36.03257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022259",
+  "name": "满坪镇",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.77578,
+   36.02395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022260",
+  "name": "马营镇",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.83508,
+   36.04237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022261",
+  "name": "北山乡",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.79654,
+   36.34
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022262",
+  "name": "李二堡镇",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.68665,
+   36.24602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022263",
+  "name": "核桃庄乡",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.75714,
+   36.30095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022264",
+  "name": "隆治乡",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.91826,
+   36.18873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022265",
+  "name": "马场垣乡",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.91521,
+   36.29266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022266",
+  "name": "松树乡",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.70504,
+   36.32242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022267",
+  "name": "峡门镇",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.57218,
+   36.25944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022268",
+  "name": "西沟乡",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.71574,
+   36.15881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022269",
+  "name": "新民乡",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.60747,
+   36.2865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022270",
+  "name": "大庄乡",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.87419,
+   36.10206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022271",
+  "name": "川垣新区",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.83547,
+   36.32077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022272",
+  "name": "川口镇",
+  "parentDistrictAdcode": "630222",
+  "center": [
+   102.83153,
+   36.32489
+  ],
+  "radiusMeters": 3000
+ }
+]

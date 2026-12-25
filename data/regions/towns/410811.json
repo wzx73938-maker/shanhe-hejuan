@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41081150",
+  "name": "北山街道",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.32122,
+   35.28626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41081151",
+  "name": "苏家作乡",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.1544,
+   35.1267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41081152",
+  "name": "阳庙镇",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.14584,
+   35.15615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41081153",
+  "name": "百间房街道",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.28289,
+   35.26166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41081154",
+  "name": "定和街道",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.25056,
+   35.23056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41081155",
+  "name": "东方红街道",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.24464,
+   35.24466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41081156",
+  "name": "光亚街道",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.25953,
+   35.23285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41081157",
+  "name": "焦东街道",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.27104,
+   35.24551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41081158",
+  "name": "太行街道",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.2486,
+   35.25545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41081159",
+  "name": "新城街道",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.28416,
+   35.22477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41081160",
+  "name": "艺新街道",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.25718,
+   35.24619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41081161",
+  "name": "中星街道",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.2722,
+   35.26532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41081162",
+  "name": "宁郭镇",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.21033,
+   35.14644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41081163",
+  "name": "焦作城乡一体化示范区",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.25295,
+   35.18114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41081164",
+  "name": "李万街道",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.24806,
+   35.17905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41081165",
+  "name": "文苑街道",
+  "parentDistrictAdcode": "410811",
+  "center": [
+   113.26455,
+   35.17491
+  ],
+  "radiusMeters": 3000
+ }
+]

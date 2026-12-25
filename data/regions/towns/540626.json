@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "54062650",
+  "name": "亚拉镇",
+  "parentDistrictAdcode": "540626",
+  "center": [
+   93.78577,
+   31.88527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062651",
+  "name": "荣布镇",
+  "parentDistrictAdcode": "540626",
+  "center": [
+   94.65277,
+   31.55272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062652",
+  "name": "热瓦乡",
+  "parentDistrictAdcode": "540626",
+  "center": [
+   93.7985,
+   31.73042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062653",
+  "name": "若达乡",
+  "parentDistrictAdcode": "540626",
+  "center": [
+   93.8577,
+   31.67058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062654",
+  "name": "赤多乡",
+  "parentDistrictAdcode": "540626",
+  "center": [
+   94.05785,
+   31.51042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062655",
+  "name": "加勤乡",
+  "parentDistrictAdcode": "540626",
+  "center": [
+   94.29403,
+   31.64963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062656",
+  "name": "江达乡",
+  "parentDistrictAdcode": "540626",
+  "center": [
+   94.3975,
+   31.47978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062657",
+  "name": "嘎木乡",
+  "parentDistrictAdcode": "540626",
+  "center": [
+   94.915,
+   31.25506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062658",
+  "name": "西昌乡",
+  "parentDistrictAdcode": "540626",
+  "center": [
+   94.66669,
+   31.48432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062659",
+  "name": "嘎美乡",
+  "parentDistrictAdcode": "540626",
+  "center": [
+   94.30715,
+   31.74357
+  ],
+  "radiusMeters": 3000
+ }
+]

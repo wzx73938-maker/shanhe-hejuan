@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "44538150",
+  "name": "素龙街道",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.60192,
+   22.72563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538151",
+  "name": "罗城街道",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.56786,
+   22.76759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538152",
+  "name": "附城街道",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.56874,
+   22.78209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538153",
+  "name": "船步镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.62221,
+   22.59561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538154",
+  "name": "罗镜镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.4432,
+   22.54458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538155",
+  "name": "太平镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.50027,
+   22.52438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538156",
+  "name": "泗纶镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.32272,
+   22.71257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538157",
+  "name": "龙湾镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.19262,
+   22.69213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538158",
+  "name": "苹塘镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.75641,
+   22.75059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538159",
+  "name": "连州镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.43255,
+   22.63967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538160",
+  "name": "生江镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.52278,
+   22.72257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538161",
+  "name": "黎少镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.4643,
+   22.72078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538162",
+  "name": "榃滨镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.39978,
+   22.81573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538163",
+  "name": "加益镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.15578,
+   22.71875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538164",
+  "name": "双东街道",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.60872,
+   22.78212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538165",
+  "name": "华石镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.68678,
+   22.75546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538166",
+  "name": "𬜯塘镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.70333,
+   22.61996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538167",
+  "name": "围底镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.67136,
+   22.70186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538168",
+  "name": "金鸡镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.82744,
+   22.70629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538169",
+  "name": "罗平镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.56857,
+   22.62174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44538170",
+  "name": "分界镇",
+  "parentDistrictAdcode": "445381",
+  "center": [
+   111.34585,
+   22.52758
+  ],
+  "radiusMeters": 3000
+ }
+]

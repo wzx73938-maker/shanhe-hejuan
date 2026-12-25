@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "41020550",
+  "name": "汪屯乡",
+  "parentDistrictAdcode": "410205",
+  "center": [
+   114.41445,
+   34.74988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020551",
+  "name": "菜市街道",
+  "parentDistrictAdcode": "410205",
+  "center": [
+   114.34886,
+   34.77985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020552",
+  "name": "繁塔街道",
+  "parentDistrictAdcode": "410205",
+  "center": [
+   114.36247,
+   34.77078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020553",
+  "name": "官坊街道",
+  "parentDistrictAdcode": "410205",
+  "center": [
+   114.35159,
+   34.76983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020554",
+  "name": "南郊乡",
+  "parentDistrictAdcode": "410205",
+  "center": [
+   114.36088,
+   34.76234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020555",
+  "name": "三里堡街道",
+  "parentDistrictAdcode": "410205",
+  "center": [
+   114.34274,
+   34.77405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020556",
+  "name": "新门关街道",
+  "parentDistrictAdcode": "410205",
+  "center": [
+   114.36686,
+   34.77699
+  ],
+  "radiusMeters": 3000
+ }
+]

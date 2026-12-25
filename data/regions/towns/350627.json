@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "35062750",
+  "name": "船场镇",
+  "parentDistrictAdcode": "350627",
+  "center": [
+   117.24371,
+   24.62483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062751",
+  "name": "丰田镇",
+  "parentDistrictAdcode": "350627",
+  "center": [
+   117.4493,
+   24.60187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062752",
+  "name": "龙山镇",
+  "parentDistrictAdcode": "350627",
+  "center": [
+   117.36453,
+   24.6733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062753",
+  "name": "梅林镇",
+  "parentDistrictAdcode": "350627",
+  "center": [
+   117.06976,
+   24.69638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062754",
+  "name": "南坑镇",
+  "parentDistrictAdcode": "350627",
+  "center": [
+   117.3018,
+   24.55674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062755",
+  "name": "书洋镇",
+  "parentDistrictAdcode": "350627",
+  "center": [
+   117.11319,
+   24.6255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062756",
+  "name": "和溪镇",
+  "parentDistrictAdcode": "350627",
+  "center": [
+   117.23067,
+   24.87691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062757",
+  "name": "奎洋镇",
+  "parentDistrictAdcode": "350627",
+  "center": [
+   117.186,
+   24.82255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062758",
+  "name": "靖城镇",
+  "parentDistrictAdcode": "350627",
+  "center": [
+   117.5091,
+   24.57325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062759",
+  "name": "金山镇",
+  "parentDistrictAdcode": "350627",
+  "center": [
+   117.3415,
+   24.75636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062760",
+  "name": "山城镇",
+  "parentDistrictAdcode": "350627",
+  "center": [
+   117.36302,
+   24.51224
+  ],
+  "radiusMeters": 3000
+ }
+]

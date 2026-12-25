@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "51180250",
+  "name": "八步镇",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   102.91714,
+   29.9156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180251",
+  "name": "北郊",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.01061,
+   30.00534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180252",
+  "name": "碧峰峡镇",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.0164,
+   30.1055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180253",
+  "name": "草坝镇",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.11058,
+   29.95677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180254",
+  "name": "大兴街道",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.0666,
+   29.9979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180255",
+  "name": "对岩",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   102.95436,
+   29.97368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180256",
+  "name": "多营镇",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   102.95212,
+   29.98732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180257",
+  "name": "凤鸣",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.09761,
+   30.02958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180258",
+  "name": "观化",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   102.91093,
+   29.88475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180259",
+  "name": "孔坪",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.03337,
+   29.90203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180260",
+  "name": "南郊",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.005,
+   29.96318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180261",
+  "name": "沙坪",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.00522,
+   29.86923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180262",
+  "name": "望鱼镇",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.01862,
+   29.74151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180263",
+  "name": "晏场镇",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.11747,
+   29.73986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180264",
+  "name": "严桥",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.1179,
+   29.81723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180265",
+  "name": "中里",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.05438,
+   30.12854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180266",
+  "name": "上里镇",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.07166,
+   30.17592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180267",
+  "name": "青江街道",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.03129,
+   30.00499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180268",
+  "name": "河北街道",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.00542,
+   29.99097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180269",
+  "name": "西城街道",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   102.99802,
+   29.98706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180270",
+  "name": "东城街道",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.00548,
+   29.984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180271",
+  "name": "周公山镇",
+  "parentDistrictAdcode": "511802",
+  "center": [
+   103.00502,
+   29.95774
+  ],
+  "radiusMeters": 3000
+ }
+]

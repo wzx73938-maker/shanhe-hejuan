@@ -1,0 +1,292 @@
+[
+ {
+  "adcode": "33028250",
+  "name": "周巷镇",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.13558,
+   30.18741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028251",
+  "name": "庵东镇",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.21853,
+   30.26884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028252",
+  "name": "崇寿镇",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.27129,
+   30.26965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028253",
+  "name": "掌起镇",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.45556,
+   30.11693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028254",
+  "name": "新浦镇",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.3674,
+   30.24645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028255",
+  "name": "桥头镇",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.35811,
+   30.1595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028256",
+  "name": "胜山镇",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.32948,
+   30.23325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028257",
+  "name": "观海卫镇",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.4243,
+   30.16982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028258",
+  "name": "逍林镇",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.32221,
+   30.17542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028259",
+  "name": "附海镇",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.3995,
+   30.22189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028260",
+  "name": "龙山镇",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.48212,
+   30.10271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028261",
+  "name": "宗汉街道",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.2279,
+   30.18495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028262",
+  "name": "长河镇",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.18081,
+   30.22495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028263",
+  "name": "坎墩街道",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.25887,
+   30.21567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028264",
+  "name": "浒山街道",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.23783,
+   30.1659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028265",
+  "name": "匡堰镇",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.3048,
+   30.15726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028266",
+  "name": "古塘街道",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.26262,
+   30.17291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028267",
+  "name": "白沙路街道",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.28899,
+   30.16781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028268",
+  "name": "横河镇",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.24224,
+   30.13114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028269",
+  "name": "上横街",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.41722,
+   30.17863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028270",
+  "name": "卫东",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.41217,
+   30.17994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028271",
+  "name": "卫西",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.40211,
+   30.1803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028272",
+  "name": "卫南",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.40814,
+   30.16822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028273",
+  "name": "卫北",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.40658,
+   30.18004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028274",
+  "name": "新泽村",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.41841,
+   30.17043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028275",
+  "name": "泽山",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.41519,
+   30.16433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028276",
+  "name": "沈师桥",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.42177,
+   30.15142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028277",
+  "name": "鸣鹤",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.38281,
+   30.13297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028278",
+  "name": "陆中湾街道",
+  "parentDistrictAdcode": "330282",
+  "center": [
+   121.22773,
+   30.3178
+  ],
+  "radiusMeters": 3000
+ }
+]

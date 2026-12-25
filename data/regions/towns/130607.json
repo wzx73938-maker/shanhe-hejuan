@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "13060750",
+  "name": "白龙乡",
+  "parentDistrictAdcode": "130607",
+  "center": [
+   115.30043,
+   39.06691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060751",
+  "name": "满城镇",
+  "parentDistrictAdcode": "130607",
+  "center": [
+   115.30847,
+   38.96309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060752",
+  "name": "石井镇",
+  "parentDistrictAdcode": "130607",
+  "center": [
+   115.22028,
+   38.97192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060753",
+  "name": "于家庄镇",
+  "parentDistrictAdcode": "130607",
+  "center": [
+   115.35911,
+   38.80741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060754",
+  "name": "惠阳街道",
+  "parentDistrictAdcode": "130607",
+  "center": [
+   115.28045,
+   39.03899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060755",
+  "name": "南韩村镇",
+  "parentDistrictAdcode": "130607",
+  "center": [
+   115.30098,
+   38.87274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060756",
+  "name": "神星镇",
+  "parentDistrictAdcode": "130607",
+  "center": [
+   115.28844,
+   39.03216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060757",
+  "name": "要庄乡",
+  "parentDistrictAdcode": "130607",
+  "center": [
+   115.4105,
+   38.95355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060758",
+  "name": "方顺桥镇",
+  "parentDistrictAdcode": "130607",
+  "center": [
+   115.26741,
+   38.77432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060759",
+  "name": "刘家台乡",
+  "parentDistrictAdcode": "130607",
+  "center": [
+   115.01809,
+   39.03296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060760",
+  "name": "坨南乡",
+  "parentDistrictAdcode": "130607",
+  "center": [
+   115.14627,
+   39.01545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060761",
+  "name": "大册营镇",
+  "parentDistrictAdcode": "130607",
+  "center": [
+   115.36147,
+   39.01317
+  ],
+  "radiusMeters": 3000
+ }
+]

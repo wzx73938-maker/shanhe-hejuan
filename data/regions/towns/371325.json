@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37132550",
+  "name": "费城街道",
+  "parentDistrictAdcode": "371325",
+  "center": [
+   117.96896,
+   35.26814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132551",
+  "name": "胡阳镇",
+  "parentDistrictAdcode": "371325",
+  "center": [
+   118.1123,
+   35.28954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132552",
+  "name": "新庄镇",
+  "parentDistrictAdcode": "371325",
+  "center": [
+   117.87175,
+   35.09532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132553",
+  "name": "探沂镇",
+  "parentDistrictAdcode": "371325",
+  "center": [
+   118.12263,
+   35.20761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132554",
+  "name": "朱田镇",
+  "parentDistrictAdcode": "371325",
+  "center": [
+   117.83529,
+   35.26659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132555",
+  "name": "上冶镇",
+  "parentDistrictAdcode": "371325",
+  "center": [
+   117.95816,
+   35.39864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132556",
+  "name": "大田庄乡",
+  "parentDistrictAdcode": "371325",
+  "center": [
+   117.96388,
+   35.43607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132557",
+  "name": "东蒙镇",
+  "parentDistrictAdcode": "371325",
+  "center": [
+   118.00927,
+   35.38236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132558",
+  "name": "梁邱镇",
+  "parentDistrictAdcode": "371325",
+  "center": [
+   117.72958,
+   35.14621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132559",
+  "name": "石井镇",
+  "parentDistrictAdcode": "371325",
+  "center": [
+   117.75036,
+   35.07178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132560",
+  "name": "马庄镇",
+  "parentDistrictAdcode": "371325",
+  "center": [
+   118.0313,
+   35.12083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132561",
+  "name": "薛庄镇",
+  "parentDistrictAdcode": "371325",
+  "center": [
+   118.07488,
+   35.35343
+  ],
+  "radiusMeters": 3000
+ }
+]

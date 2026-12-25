@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "15092250",
+  "name": "德包图乡",
+  "parentDistrictAdcode": "150922",
+  "center": [
+   114.1714,
+   41.99585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092251",
+  "name": "公腊胡洞乡",
+  "parentDistrictAdcode": "150922",
+  "center": [
+   113.88958,
+   41.97882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092252",
+  "name": "白音特拉乡",
+  "parentDistrictAdcode": "150922",
+  "center": [
+   114.22345,
+   41.95649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092253",
+  "name": "朝阳镇",
+  "parentDistrictAdcode": "150922",
+  "center": [
+   114.05562,
+   41.83834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092254",
+  "name": "长顺镇",
+  "parentDistrictAdcode": "150922",
+  "center": [
+   113.99488,
+   41.89691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092255",
+  "name": "七号镇",
+  "parentDistrictAdcode": "150922",
+  "center": [
+   114.55982,
+   42.16128
+  ],
+  "radiusMeters": 3000
+ }
+]

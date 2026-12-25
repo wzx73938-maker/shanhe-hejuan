@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "53062250",
+  "name": "小河镇",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   103.19516,
+   27.22963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062251",
+  "name": "新店镇",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   103.2578,
+   27.10372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062252",
+  "name": "老店镇",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   103.28061,
+   26.92617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062253",
+  "name": "包谷垴乡",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   103.35174,
+   26.9813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062254",
+  "name": "崇溪镇",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   103.13262,
+   26.85655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062255",
+  "name": "药山镇",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   103.03975,
+   27.08443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062256",
+  "name": "金塘镇",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   103.00074,
+   26.75148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062257",
+  "name": "马树镇",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   103.24755,
+   26.75262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062258",
+  "name": "红山乡",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   103.14933,
+   27.35297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062259",
+  "name": "东坪镇",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   103.06047,
+   27.31849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062260",
+  "name": "茂租镇",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   102.9812,
+   27.35418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062261",
+  "name": "大寨镇",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   102.92216,
+   27.22519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062262",
+  "name": "中寨乡",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   103.03877,
+   26.93306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062263",
+  "name": "炉房乡",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   103.17917,
+   26.66489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062264",
+  "name": "蒙姑镇",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   103.029,
+   26.59078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062265",
+  "name": "玉屏街道",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   102.92508,
+   26.91258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062266",
+  "name": "白鹤滩街道",
+  "parentDistrictAdcode": "530622",
+  "center": [
+   102.91826,
+   26.94994
+  ],
+  "radiusMeters": 3000
+ }
+]

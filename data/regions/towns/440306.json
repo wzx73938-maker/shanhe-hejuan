@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "44030650",
+  "name": "沙井街道",
+  "parentDistrictAdcode": "440306",
+  "center": [
+   113.81168,
+   22.73332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030651",
+  "name": "松岗街道",
+  "parentDistrictAdcode": "440306",
+  "center": [
+   113.8484,
+   22.76457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030652",
+  "name": "石岩街道",
+  "parentDistrictAdcode": "440306",
+  "center": [
+   113.93651,
+   22.68275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030653",
+  "name": "新安街道",
+  "parentDistrictAdcode": "440306",
+  "center": [
+   113.89585,
+   22.56869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030654",
+  "name": "西乡街道",
+  "parentDistrictAdcode": "440306",
+  "center": [
+   113.8828,
+   22.57958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030655",
+  "name": "航城街道",
+  "parentDistrictAdcode": "440306",
+  "center": [
+   113.842,
+   22.62865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030656",
+  "name": "福永街道",
+  "parentDistrictAdcode": "440306",
+  "center": [
+   113.82277,
+   22.6713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030657",
+  "name": "福海街道",
+  "parentDistrictAdcode": "440306",
+  "center": [
+   113.8061,
+   22.68821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030658",
+  "name": "新桥街道",
+  "parentDistrictAdcode": "440306",
+  "center": [
+   113.82993,
+   22.74317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030659",
+  "name": "燕罗街道",
+  "parentDistrictAdcode": "440306",
+  "center": [
+   113.86619,
+   22.79855
+  ],
+  "radiusMeters": 3000
+ }
+]

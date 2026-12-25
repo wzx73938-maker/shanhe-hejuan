@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "43078150",
+  "name": "药山镇",
+  "parentDistrictAdcode": "430781",
+  "center": [
+   111.94335,
+   29.32076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43078151",
+  "name": "毛里湖镇",
+  "parentDistrictAdcode": "430781",
+  "center": [
+   111.99385,
+   29.3992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43078152",
+  "name": "白衣镇",
+  "parentDistrictAdcode": "430781",
+  "center": [
+   111.8788,
+   29.45357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43078153",
+  "name": "新洲镇",
+  "parentDistrictAdcode": "430781",
+  "center": [
+   111.88579,
+   29.55278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43078154",
+  "name": "嘉山街道",
+  "parentDistrictAdcode": "430781",
+  "center": [
+   111.87102,
+   29.57634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43078155",
+  "name": "金鱼岭街道",
+  "parentDistrictAdcode": "430781",
+  "center": [
+   111.87573,
+   29.59697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43078156",
+  "name": "襄阳街街道",
+  "parentDistrictAdcode": "430781",
+  "center": [
+   111.88136,
+   29.61335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43078157",
+  "name": "汪家桥街道",
+  "parentDistrictAdcode": "430781",
+  "center": [
+   111.88525,
+   29.63262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43078158",
+  "name": "三洲驿街道",
+  "parentDistrictAdcode": "430781",
+  "center": [
+   111.8777,
+   29.62719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43078159",
+  "name": "窑坡渡",
+  "parentDistrictAdcode": "430781",
+  "center": [
+   111.87409,
+   29.59317
+  ],
+  "radiusMeters": 3000
+ }
+]

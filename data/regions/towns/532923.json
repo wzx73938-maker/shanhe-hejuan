@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53292350",
+  "name": "祥城镇",
+  "parentDistrictAdcode": "532923",
+  "center": [
+   100.55698,
+   25.47585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292351",
+  "name": "云南驿镇",
+  "parentDistrictAdcode": "532923",
+  "center": [
+   100.68627,
+   25.38745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292352",
+  "name": "米甸镇",
+  "parentDistrictAdcode": "532923",
+  "center": [
+   100.75414,
+   25.68277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292353",
+  "name": "禾甸镇",
+  "parentDistrictAdcode": "532923",
+  "center": [
+   100.74043,
+   25.57004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292354",
+  "name": "沙龙镇",
+  "parentDistrictAdcode": "532923",
+  "center": [
+   100.60771,
+   25.45897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292355",
+  "name": "东山彝族乡",
+  "parentDistrictAdcode": "532923",
+  "center": [
+   100.89911,
+   25.58839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292356",
+  "name": "刘厂镇",
+  "parentDistrictAdcode": "532923",
+  "center": [
+   100.75757,
+   25.49038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292357",
+  "name": "普淜镇",
+  "parentDistrictAdcode": "532923",
+  "center": [
+   100.90984,
+   25.33733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292358",
+  "name": "鹿鸣乡",
+  "parentDistrictAdcode": "532923",
+  "center": [
+   100.7443,
+   25.29464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292359",
+  "name": "下庄镇",
+  "parentDistrictAdcode": "532923",
+  "center": [
+   100.78472,
+   25.43139
+  ],
+  "radiusMeters": 3000
+ }
+]

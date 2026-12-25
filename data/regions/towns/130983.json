@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "13098350",
+  "name": "吕桥镇",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.24938,
+   38.51615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098351",
+  "name": "国营中捷农场",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.47263,
+   38.38888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098352",
+  "name": "常郭镇",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.25626,
+   38.27927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098353",
+  "name": "滕庄子镇",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.17649,
+   38.3614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098354",
+  "name": "官庄乡",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.16944,
+   38.45634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098355",
+  "name": "齐家务镇",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.1661,
+   38.57021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098356",
+  "name": "羊三木乡",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.2915,
+   38.45173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098357",
+  "name": "南排河镇",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.62468,
+   38.49289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098358",
+  "name": "黄骅港经济开发区",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.77746,
+   38.27622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098359",
+  "name": "新村乡",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.78026,
+   38.27049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098360",
+  "name": "羊二庄镇",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.51026,
+   38.28475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098361",
+  "name": "旧城镇",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.31524,
+   38.19432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098362",
+  "name": "黄骅镇",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.36604,
+   38.36221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098363",
+  "name": "骅东街道",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.37341,
+   38.36897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098364",
+  "name": "骅西街道",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.32649,
+   38.36463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098365",
+  "name": "骅中街道",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.34875,
+   38.37564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098366",
+  "name": "南大港管理区",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.38015,
+   38.47731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098367",
+  "name": "中捷产业园区",
+  "parentDistrictAdcode": "130983",
+  "center": [
+   117.51742,
+   38.34542
+  ],
+  "radiusMeters": 3000
+ }
+]

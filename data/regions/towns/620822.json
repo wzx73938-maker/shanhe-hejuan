@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "62082250",
+  "name": "百里镇",
+  "parentDistrictAdcode": "620822",
+  "center": [
+   107.39474,
+   35.03248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082251",
+  "name": "梁原乡",
+  "parentDistrictAdcode": "620822",
+  "center": [
+   107.18051,
+   35.16556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082252",
+  "name": "蒲窝镇",
+  "parentDistrictAdcode": "620822",
+  "center": [
+   107.52656,
+   34.97284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082253",
+  "name": "什字镇",
+  "parentDistrictAdcode": "620822",
+  "center": [
+   107.41266,
+   35.14353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082254",
+  "name": "上良镇",
+  "parentDistrictAdcode": "620822",
+  "center": [
+   107.29241,
+   35.12348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082255",
+  "name": "朝那镇",
+  "parentDistrictAdcode": "620822",
+  "center": [
+   107.21792,
+   35.08888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082256",
+  "name": "邵寨镇",
+  "parentDistrictAdcode": "620822",
+  "center": [
+   107.81025,
+   34.99111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082257",
+  "name": "独店镇",
+  "parentDistrictAdcode": "620822",
+  "center": [
+   107.64364,
+   35.12902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082258",
+  "name": "新开乡",
+  "parentDistrictAdcode": "620822",
+  "center": [
+   107.65281,
+   35.01192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082259",
+  "name": "龙门乡",
+  "parentDistrictAdcode": "620822",
+  "center": [
+   107.10874,
+   35.11243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082260",
+  "name": "星火乡",
+  "parentDistrictAdcode": "620822",
+  "center": [
+   107.34929,
+   35.06526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082261",
+  "name": "西屯镇",
+  "parentDistrictAdcode": "620822",
+  "center": [
+   107.48922,
+   35.12617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082262",
+  "name": "万宝川农场",
+  "parentDistrictAdcode": "620822",
+  "center": [
+   107.23524,
+   34.96571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082263",
+  "name": "城市社区管理委员会地区",
+  "parentDistrictAdcode": "620822",
+  "center": [
+   107.61822,
+   35.06593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62082264",
+  "name": "中台镇",
+  "parentDistrictAdcode": "620822",
+  "center": [
+   107.61438,
+   35.06685
+  ],
+  "radiusMeters": 3000
+ }
+]

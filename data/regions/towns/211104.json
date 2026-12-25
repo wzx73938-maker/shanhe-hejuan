@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "21110450",
+  "name": "荣兴街道",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.09457,
+   40.78386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110451",
+  "name": "二界沟街道",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   121.96734,
+   40.80446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110452",
+  "name": "平安镇",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.16241,
+   40.88658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110453",
+  "name": "田庄台镇",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.12545,
+   40.83418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110454",
+  "name": "于楼街道",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.29773,
+   41.05214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110455",
+  "name": "西安镇",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.2391,
+   40.92418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110456",
+  "name": "东风镇",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.26695,
+   40.97611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110457",
+  "name": "王家街道",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.06793,
+   40.94989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110458",
+  "name": "赵圈河镇",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   121.9895,
+   40.97098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110459",
+  "name": "新兴镇",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   121.96156,
+   41.08385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110460",
+  "name": "唐家镇",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.15346,
+   41.03205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110461",
+  "name": "清水镇",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   121.98699,
+   41.04427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110462",
+  "name": "惠宾街道",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.07616,
+   40.81524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110463",
+  "name": "前进街道",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.06754,
+   41.08406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110464",
+  "name": "荣滨街道",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.19239,
+   40.7122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110465",
+  "name": "田家街道",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.06649,
+   41.06344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110466",
+  "name": "向海街道",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.11068,
+   40.94925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110467",
+  "name": "新开镇",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.25524,
+   41.07291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110468",
+  "name": "新立镇",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.1927,
+   41.11847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110469",
+  "name": "榆树街道",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.08593,
+   40.85388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110470",
+  "name": "辽东湾新区",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.11017,
+   40.70445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110471",
+  "name": "大洼街道",
+  "parentDistrictAdcode": "211104",
+  "center": [
+   122.06343,
+   41.01194
+  ],
+  "radiusMeters": 3000
+ }
+]

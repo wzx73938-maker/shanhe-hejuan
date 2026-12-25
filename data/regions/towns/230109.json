@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "23010950",
+  "name": "乐业镇",
+  "parentDistrictAdcode": "230109",
+  "center": [
+   126.51392,
+   45.9649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010951",
+  "name": "船口街道",
+  "parentDistrictAdcode": "230109",
+  "center": [
+   126.61183,
+   45.82655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010952",
+  "name": "对青山镇",
+  "parentDistrictAdcode": "230109",
+  "center": [
+   126.34842,
+   45.93156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010953",
+  "name": "松祥街道",
+  "parentDistrictAdcode": "230109",
+  "center": [
+   126.49125,
+   45.79645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010954",
+  "name": "太阳岛街道",
+  "parentDistrictAdcode": "230109",
+  "center": [
+   126.56354,
+   45.80843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010955",
+  "name": "万宝街道",
+  "parentDistrictAdcode": "230109",
+  "center": [
+   126.41248,
+   45.86454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010956",
+  "name": "松浦街道",
+  "parentDistrictAdcode": "230109",
+  "center": [
+   126.59894,
+   45.82611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010957",
+  "name": "松北街道",
+  "parentDistrictAdcode": "230109",
+  "center": [
+   126.5269,
+   45.81891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010958",
+  "name": "松安街道",
+  "parentDistrictAdcode": "230109",
+  "center": [
+   126.5451,
+   45.81072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010959",
+  "name": "李家乡",
+  "parentDistrictAdcode": "230109",
+  "center": [
+   126.27967,
+   46.0346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010960",
+  "name": "科技创新城",
+  "parentDistrictAdcode": "230109",
+  "center": [
+   126.50067,
+   45.79009
+  ],
+  "radiusMeters": 3000
+ }
+]

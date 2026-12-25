@@ -1,0 +1,282 @@
+[
+ {
+  "adcode": "51032250",
+  "name": "代寺镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.14401,
+   29.21478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032251",
+  "name": "怀德镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.22573,
+   29.00193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032252",
+  "name": "兜山镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   104.96068,
+   29.0676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032253",
+  "name": "永年镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   104.87209,
+   29.12846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032254",
+  "name": "童寺镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.16907,
+   29.12352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032255",
+  "name": "彭庙",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   104.87423,
+   29.06748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032256",
+  "name": "狮市镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.02345,
+   29.2512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032257",
+  "name": "骑龙镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.08843,
+   29.24085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032258",
+  "name": "赵化镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.12587,
+   29.0253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032259",
+  "name": "李桥镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   104.81827,
+   29.05302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032260",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   104.78747,
+   29.11712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032261",
+  "name": "福善镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   104.74258,
+   29.04308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032262",
+  "name": "长滩镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.25218,
+   28.94197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032263",
+  "name": "龙万乡",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.11385,
+   29.14767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032264",
+  "name": "琵琶镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.07439,
+   29.09788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032265",
+  "name": "宝庆",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.15184,
+   29.09283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032266",
+  "name": "古佛镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.23128,
+   29.13726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032267",
+  "name": "中石",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.20216,
+   29.17995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032268",
+  "name": "万寿",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.13173,
+   29.03109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032269",
+  "name": "石道",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.19122,
+   28.95156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032270",
+  "name": "飞龙镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.07663,
+   28.94481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032271",
+  "name": "柑坳",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.09515,
+   29.20645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032272",
+  "name": "永胜",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.10596,
+   29.28847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032273",
+  "name": "安溪镇",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.06693,
+   29.03424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032274",
+  "name": "邓井关街道",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   104.94779,
+   29.17668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032275",
+  "name": "富世街道",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   104.98765,
+   29.18521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032276",
+  "name": "东湖街道",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.01333,
+   29.17838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032277",
+  "name": "横溪",
+  "parentDistrictAdcode": "510322",
+  "center": [
+   105.02198,
+   29.07849
+  ],
+  "radiusMeters": 3000
+ }
+]

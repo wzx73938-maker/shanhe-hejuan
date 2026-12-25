@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "46902150",
+  "name": "定城镇",
+  "parentDistrictAdcode": "469021",
+  "center": [
+   110.32811,
+   19.69794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902151",
+  "name": "黄竹镇",
+  "parentDistrictAdcode": "469021",
+  "center": [
+   110.44573,
+   19.47501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902152",
+  "name": "富文镇",
+  "parentDistrictAdcode": "469021",
+  "center": [
+   110.2621,
+   19.55133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902153",
+  "name": "雷鸣镇",
+  "parentDistrictAdcode": "469021",
+  "center": [
+   110.326,
+   19.55437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902154",
+  "name": "新竹镇",
+  "parentDistrictAdcode": "469021",
+  "center": [
+   110.21076,
+   19.61977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902155",
+  "name": "翰林镇",
+  "parentDistrictAdcode": "469021",
+  "center": [
+   110.26276,
+   19.33175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902156",
+  "name": "龙湖镇",
+  "parentDistrictAdcode": "469021",
+  "center": [
+   110.39924,
+   19.57627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902157",
+  "name": "龙门镇",
+  "parentDistrictAdcode": "469021",
+  "center": [
+   110.33067,
+   19.44384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902158",
+  "name": "岭口镇",
+  "parentDistrictAdcode": "469021",
+  "center": [
+   110.30809,
+   19.34347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902159",
+  "name": "龙河镇",
+  "parentDistrictAdcode": "469021",
+  "center": [
+   110.2178,
+   19.38141
+  ],
+  "radiusMeters": 3000
+ }
+]

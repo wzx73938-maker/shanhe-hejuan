@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "36048301",
+  "name": "牯岭镇",
+  "parentDistrictAdcode": "360483",
+  "center": [
+   115.9833,
+   29.5667
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "36048302",
+  "name": "海会镇",
+  "parentDistrictAdcode": "360483",
+  "center": [
+   116.05,
+   29.55
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "36048303",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "360483",
+  "center": [
+   115.95,
+   29.4833
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "36048350",
+  "name": "温泉",
+  "parentDistrictAdcode": "360483",
+  "center": [
+   115.9557,
+   29.42491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048351",
+  "name": "隘口",
+  "parentDistrictAdcode": "360483",
+  "center": [
+   115.89517,
+   29.41232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048352",
+  "name": "白鹿镇",
+  "parentDistrictAdcode": "360483",
+  "center": [
+   116.04533,
+   29.4842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048353",
+  "name": "星子镇",
+  "parentDistrictAdcode": "360483",
+  "center": [
+   116.00109,
+   29.38844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048354",
+  "name": "南康镇",
+  "parentDistrictAdcode": "360483",
+  "center": [
+   116.04568,
+   29.44906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048355",
+  "name": "华林镇",
+  "parentDistrictAdcode": "360483",
+  "center": [
+   115.95758,
+   29.36608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048356",
+  "name": "新池",
+  "parentDistrictAdcode": "360483",
+  "center": [
+   116.00745,
+   29.3074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048357",
+  "name": "横塘镇",
+  "parentDistrictAdcode": "360483",
+  "center": [
+   115.89265,
+   29.34484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048358",
+  "name": "蓼南乡",
+  "parentDistrictAdcode": "360483",
+  "center": [
+   115.98093,
+   29.29954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048359",
+  "name": "蛟塘镇",
+  "parentDistrictAdcode": "360483",
+  "center": [
+   115.93018,
+   29.3088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048360",
+  "name": "农科所",
+  "parentDistrictAdcode": "360483",
+  "center": [
+   116.02677,
+   29.46031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048361",
+  "name": "水稻良种场",
+  "parentDistrictAdcode": "360483",
+  "center": [
+   115.95121,
+   29.43345
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "33078101",
+  "name": "诸葛镇",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.44,
+   29.225
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "33078102",
+  "name": "兰江街道",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.4633,
+   29.226
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "33078150",
+  "name": "水亭乡",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.27768,
+   29.1766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078151",
+  "name": "游埠镇",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.32903,
+   29.1186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078152",
+  "name": "赤溪街道",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.39771,
+   29.19368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078153",
+  "name": "永昌街道",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.35568,
+   29.22631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078154",
+  "name": "黄店镇",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.4181,
+   29.30152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078155",
+  "name": "女埠街道",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.465,
+   29.26058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078156",
+  "name": "上华街道",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.47839,
+   29.19385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078157",
+  "name": "灵洞乡",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.50771,
+   29.19084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078158",
+  "name": "香溪镇",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.53551,
+   29.28408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078159",
+  "name": "马涧镇",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.60131,
+   29.30981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078160",
+  "name": "柏社乡",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.65361,
+   29.33404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078161",
+  "name": "梅江镇",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.7598,
+   29.34646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078162",
+  "name": "横溪镇",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.81108,
+   29.36434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078163",
+  "name": "云山街道",
+  "parentDistrictAdcode": "330781",
+  "center": [
+   119.48493,
+   29.24165
+  ],
+  "radiusMeters": 3000
+ }
+]

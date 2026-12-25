@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "51332950",
+  "name": "如龙镇",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   100.31079,
+   30.94126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332951",
+  "name": "和平乡",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   100.30924,
+   30.57753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332952",
+  "name": "尤拉西镇",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   100.42854,
+   30.52321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332953",
+  "name": "洛古乡",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   100.27467,
+   30.6567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332954",
+  "name": "子拖西乡",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   100.56026,
+   30.48497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332955",
+  "name": "银多乡",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   99.88502,
+   31.39461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332956",
+  "name": "大盖镇",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   100.24041,
+   31.31086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332957",
+  "name": "博美乡",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   100.1699,
+   30.76685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332958",
+  "name": "拉日马镇",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   100.6899,
+   30.8235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332959",
+  "name": "麻日乡",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   100.17,
+   30.75336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332960",
+  "name": "绕鲁乡",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   100.31219,
+   31.1004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332961",
+  "name": "色威镇",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   100.31967,
+   31.09122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332962",
+  "name": "沙堆乡",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   100.10973,
+   31.46693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332963",
+  "name": "通宵镇",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   100.07494,
+   30.88699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332964",
+  "name": "雄龙西乡",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   100.19878,
+   30.95211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332965",
+  "name": "友谊乡",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   99.82423,
+   30.85722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332966",
+  "name": "城区社区",
+  "parentDistrictAdcode": "513329",
+  "center": [
+   100.31183,
+   30.94175
+  ],
+  "radiusMeters": 3000
+ }
+]

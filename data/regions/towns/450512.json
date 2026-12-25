@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "45051250",
+  "name": "兴港镇",
+  "parentDistrictAdcode": "450512",
+  "center": [
+   109.54179,
+   21.58052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45051251",
+  "name": "营盘镇",
+  "parentDistrictAdcode": "450512",
+  "center": [
+   109.44979,
+   21.45706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45051252",
+  "name": "南康镇",
+  "parentDistrictAdcode": "450512",
+  "center": [
+   109.45143,
+   21.59262
+  ],
+  "radiusMeters": 3000
+ }
+]

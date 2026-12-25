@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "35080250",
+  "name": "老城区",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   117.03503,
+   25.09973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080251",
+  "name": "大池镇",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   116.80583,
+   25.12438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080252",
+  "name": "江山镇",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   116.978,
+   25.17729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080253",
+  "name": "小池镇",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   116.89,
+   25.14136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080254",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   117.23241,
+   25.381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080255",
+  "name": "雁石镇",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   117.14823,
+   25.25177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080256",
+  "name": "万安镇",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   117.06668,
+   25.40802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080257",
+  "name": "红坊镇",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   116.96514,
+   25.02664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080258",
+  "name": "北城街道",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   116.99027,
+   25.10482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080259",
+  "name": "苏坂镇",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   117.27969,
+   25.31221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080260",
+  "name": "岩山镇",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   117.18633,
+   25.14875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080261",
+  "name": "铁山街道",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   117.06464,
+   25.13783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080262",
+  "name": "东城街道",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   117.05151,
+   25.11168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080263",
+  "name": "南城街道",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   117.05022,
+   25.08774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080264",
+  "name": "西城街道",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   117.02749,
+   25.08892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080265",
+  "name": "中城街道",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   117.02637,
+   25.1068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080266",
+  "name": "适中镇",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   117.10869,
+   24.87966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080267",
+  "name": "西陂街道",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   117.01541,
+   25.08889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080268",
+  "name": "曹溪街道",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   117.03646,
+   25.06773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080269",
+  "name": "东肖街道",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   117.01284,
+   25.02579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35080270",
+  "name": "龙门街道",
+  "parentDistrictAdcode": "350802",
+  "center": [
+   116.97251,
+   25.09407
+  ],
+  "radiusMeters": 3000
+ }
+]

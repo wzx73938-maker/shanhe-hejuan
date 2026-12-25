@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "53252950",
+  "name": "大羊街乡",
+  "parentDistrictAdcode": "532529",
+  "center": [
+   102.19107,
+   23.35698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252951",
+  "name": "石头寨乡",
+  "parentDistrictAdcode": "532529",
+  "center": [
+   102.49713,
+   23.23425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252952",
+  "name": "阿扎河乡",
+  "parentDistrictAdcode": "532529",
+  "center": [
+   102.47682,
+   23.18551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252953",
+  "name": "三村乡",
+  "parentDistrictAdcode": "532529",
+  "center": [
+   101.85971,
+   23.25714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252954",
+  "name": "乐育镇",
+  "parentDistrictAdcode": "532529",
+  "center": [
+   102.32963,
+   23.32434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252955",
+  "name": "浪堤镇",
+  "parentDistrictAdcode": "532529",
+  "center": [
+   102.22837,
+   23.31031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252956",
+  "name": "洛恩乡",
+  "parentDistrictAdcode": "532529",
+  "center": [
+   102.3116,
+   23.16725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252957",
+  "name": "架车乡",
+  "parentDistrictAdcode": "532529",
+  "center": [
+   102.18203,
+   23.20947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252958",
+  "name": "垤玛乡",
+  "parentDistrictAdcode": "532529",
+  "center": [
+   101.97399,
+   23.28088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252959",
+  "name": "甲寅镇",
+  "parentDistrictAdcode": "532529",
+  "center": [
+   102.42146,
+   23.2529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252960",
+  "name": "宝华镇",
+  "parentDistrictAdcode": "532529",
+  "center": [
+   102.34831,
+   23.27961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252961",
+  "name": "车古乡",
+  "parentDistrictAdcode": "532529",
+  "center": [
+   102.15489,
+   23.30037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252962",
+  "name": "迤萨镇",
+  "parentDistrictAdcode": "532529",
+  "center": [
+   102.40327,
+   23.36866
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "43041250",
+  "name": "南岳镇",
+  "parentDistrictAdcode": "430412",
+  "center": [
+   112.74324,
+   27.23133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43041251",
+  "name": "寿岳乡",
+  "parentDistrictAdcode": "430412",
+  "center": [
+   112.68579,
+   27.25785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43041252",
+  "name": "祝融街道",
+  "parentDistrictAdcode": "430412",
+  "center": [
+   112.73062,
+   27.24001
+  ],
+  "radiusMeters": 3000
+ }
+]

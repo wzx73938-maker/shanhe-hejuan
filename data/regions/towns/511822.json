@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "51182250",
+  "name": "严道街道",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.84314,
+   29.79657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182251",
+  "name": "青龙镇",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.87997,
+   29.79054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182252",
+  "name": "安靖乡",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.76344,
+   29.72785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182253",
+  "name": "宝峰彝族乡",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.81782,
+   29.86482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182254",
+  "name": "大田坝",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.85622,
+   29.80671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182255",
+  "name": "附城",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.85222,
+   29.76047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182256",
+  "name": "花滩镇",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.77657,
+   29.77958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182257",
+  "name": "烈太",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.80849,
+   29.79114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182258",
+  "name": "六合",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.80311,
+   29.7827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182259",
+  "name": "民建彝族乡",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.76516,
+   29.81985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182260",
+  "name": "牛背山镇",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.53366,
+   29.77454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182261",
+  "name": "泗坪乡",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.63498,
+   29.78237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182262",
+  "name": "荥河镇",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.71031,
+   29.83108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182263",
+  "name": "新庙",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.57092,
+   29.73882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182264",
+  "name": "五宪镇",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.83947,
+   29.76706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182265",
+  "name": "烟竹",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.86192,
+   29.76706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182266",
+  "name": "天凤",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.832,
+   29.87437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182267",
+  "name": "新添镇",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.84556,
+   29.84647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182268",
+  "name": "龙苍沟镇",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.84922,
+   29.70388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182269",
+  "name": "龙仓沟镇",
+  "parentDistrictAdcode": "511822",
+  "center": [
+   102.84201,
+   29.69558
+  ],
+  "radiusMeters": 3000
+ }
+]

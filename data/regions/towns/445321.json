@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "44532150",
+  "name": "稔村镇",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.3725,
+   22.65665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532151",
+  "name": "陇塘",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.22121,
+   22.68067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532152",
+  "name": "水台镇",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.47287,
+   22.61127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532153",
+  "name": "六祖镇",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.21886,
+   22.59414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532154",
+  "name": "新城镇",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.22709,
+   22.70103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532155",
+  "name": "太平镇",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.25978,
+   22.64012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532156",
+  "name": "簕竹镇",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.11955,
+   22.6958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532157",
+  "name": "里洞镇",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.19327,
+   22.47183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532158",
+  "name": "车岗镇",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.23763,
+   22.78402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532159",
+  "name": "东部新城",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.25157,
+   22.70703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532160",
+  "name": "东成镇",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.32832,
+   22.68763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532161",
+  "name": "大江镇",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.12381,
+   22.47889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532162",
+  "name": "河头镇",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.05842,
+   22.58103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532163",
+  "name": "天堂镇",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.01268,
+   22.55982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532164",
+  "name": "北大垌",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.22839,
+   22.70965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532165",
+  "name": "翔顺",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.23475,
+   22.68399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532166",
+  "name": "城南",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.22764,
+   22.68479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44532167",
+  "name": "旧城区",
+  "parentDistrictAdcode": "445321",
+  "center": [
+   112.22921,
+   22.6976
+  ],
+  "radiusMeters": 3000
+ }
+]

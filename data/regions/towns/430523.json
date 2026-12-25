@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "43052350",
+  "name": "金江乡",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.43199,
+   26.87735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052351",
+  "name": "下花桥镇",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.47563,
+   26.97668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052352",
+  "name": "黄荆乡",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.45261,
+   27.05922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052353",
+  "name": "五峰铺镇",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.4708,
+   26.88212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052354",
+  "name": "九公桥镇",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.37212,
+   27.12572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052355",
+  "name": "塘渡口镇",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.27611,
+   26.99166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052356",
+  "name": "罗城乡",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.56879,
+   26.91582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052357",
+  "name": "白仓镇",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.29637,
+   26.8779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052358",
+  "name": "蔡桥乡",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.08737,
+   26.92215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052359",
+  "name": "长乐乡",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.08882,
+   26.99324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052360",
+  "name": "黄亭市镇",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.14449,
+   26.98515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052361",
+  "name": "郦家坪镇",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.60328,
+   27.00822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052362",
+  "name": "诸甲亭乡",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.58229,
+   27.02883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052363",
+  "name": "谷洲镇",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.4925,
+   27.08446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052364",
+  "name": "小溪市镇",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.26883,
+   27.08344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052365",
+  "name": "金称市镇",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.14695,
+   26.84126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052366",
+  "name": "塘田市镇",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.23045,
+   26.84318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052367",
+  "name": "河伯乡",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.2509,
+   26.76235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052368",
+  "name": "岩口铺镇",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.24132,
+   27.21546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052369",
+  "name": "长阳铺镇",
+  "parentDistrictAdcode": "430523",
+  "center": [
+   111.32246,
+   27.23093
+  ],
+  "radiusMeters": 3000
+ }
+]

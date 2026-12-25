@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "45112250",
+  "name": "凤翔镇",
+  "parentDistrictAdcode": "451122",
+  "center": [
+   111.3666,
+   24.37333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112251",
+  "name": "公安镇",
+  "parentDistrictAdcode": "451122",
+  "center": [
+   111.19333,
+   24.47931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112252",
+  "name": "回龙镇",
+  "parentDistrictAdcode": "451122",
+  "center": [
+   111.29537,
+   24.43889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112253",
+  "name": "珊瑚镇",
+  "parentDistrictAdcode": "451122",
+  "center": [
+   111.36278,
+   24.32728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112254",
+  "name": "石龙镇",
+  "parentDistrictAdcode": "451122",
+  "center": [
+   111.32326,
+   24.4125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112255",
+  "name": "同古镇",
+  "parentDistrictAdcode": "451122",
+  "center": [
+   111.21546,
+   24.3745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112256",
+  "name": "钟山镇",
+  "parentDistrictAdcode": "451122",
+  "center": [
+   111.31356,
+   24.53176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112257",
+  "name": "清塘镇",
+  "parentDistrictAdcode": "451122",
+  "center": [
+   111.05765,
+   24.39296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112258",
+  "name": "红花镇",
+  "parentDistrictAdcode": "451122",
+  "center": [
+   111.17709,
+   24.59221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112259",
+  "name": "燕塘镇",
+  "parentDistrictAdcode": "451122",
+  "center": [
+   111.13367,
+   24.46593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45112260",
+  "name": "花山乡",
+  "parentDistrictAdcode": "451122",
+  "center": [
+   111.12847,
+   24.54348
+  ],
+  "radiusMeters": 3000
+ }
+]

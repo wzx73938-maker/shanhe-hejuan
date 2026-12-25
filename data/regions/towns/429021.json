@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "42902150",
+  "name": "木鱼镇",
+  "parentDistrictAdcode": "429021",
+  "center": [
+   110.39412,
+   31.47093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42902151",
+  "name": "红坪镇",
+  "parentDistrictAdcode": "429021",
+  "center": [
+   110.42983,
+   31.66754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42902152",
+  "name": "宋洛乡",
+  "parentDistrictAdcode": "429021",
+  "center": [
+   110.60858,
+   31.66134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42902153",
+  "name": "下谷坪乡",
+  "parentDistrictAdcode": "429021",
+  "center": [
+   110.2453,
+   31.36575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42902154",
+  "name": "新华镇",
+  "parentDistrictAdcode": "429021",
+  "center": [
+   110.89353,
+   31.59416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42902155",
+  "name": "阳日镇",
+  "parentDistrictAdcode": "429021",
+  "center": [
+   110.82229,
+   31.7336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42902156",
+  "name": "松柏镇",
+  "parentDistrictAdcode": "429021",
+  "center": [
+   110.6748,
+   31.74428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42902157",
+  "name": "大九湖镇",
+  "parentDistrictAdcode": "429021",
+  "center": [
+   110.13261,
+   31.45331
+  ],
+  "radiusMeters": 3000
+ }
+]

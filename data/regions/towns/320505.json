@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "32050550",
+  "name": "枫桥街道",
+  "parentDistrictAdcode": "320505",
+  "center": [
+   120.51586,
+   31.31885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050551",
+  "name": "浒墅关镇",
+  "parentDistrictAdcode": "320505",
+  "center": [
+   120.51596,
+   31.37538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050552",
+  "name": "通安镇",
+  "parentDistrictAdcode": "320505",
+  "center": [
+   120.4596,
+   31.37068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050553",
+  "name": "镇湖街道",
+  "parentDistrictAdcode": "320505",
+  "center": [
+   120.34742,
+   31.32993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050554",
+  "name": "东渚街道",
+  "parentDistrictAdcode": "320505",
+  "center": [
+   120.40144,
+   31.33509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050555",
+  "name": "横塘街道",
+  "parentDistrictAdcode": "320505",
+  "center": [
+   120.58113,
+   31.27116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050556",
+  "name": "狮山街道",
+  "parentDistrictAdcode": "320505",
+  "center": [
+   120.55479,
+   31.29952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050557",
+  "name": "苏州科技城",
+  "parentDistrictAdcode": "320505",
+  "center": [
+   120.41971,
+   31.33507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050558",
+  "name": "苏州高新区综合保税区",
+  "parentDistrictAdcode": "320505",
+  "center": [
+   120.51914,
+   31.35587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050559",
+  "name": "浒墅关经济技术开发区",
+  "parentDistrictAdcode": "320505",
+  "center": [
+   120.51031,
+   31.35186
+  ],
+  "radiusMeters": 3000
+ }
+]

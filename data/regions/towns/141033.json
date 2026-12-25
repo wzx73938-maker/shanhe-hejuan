@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "14103350",
+  "name": "薛关镇",
+  "parentDistrictAdcode": "141033",
+  "center": [
+   111.00905,
+   36.45119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103351",
+  "name": "黑龙关镇",
+  "parentDistrictAdcode": "141033",
+  "center": [
+   111.25886,
+   36.28209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103352",
+  "name": "克城镇",
+  "parentDistrictAdcode": "141033",
+  "center": [
+   111.29701,
+   36.56968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103353",
+  "name": "乔家湾镇",
+  "parentDistrictAdcode": "141033",
+  "center": [
+   111.33198,
+   36.39409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103354",
+  "name": "山中乡",
+  "parentDistrictAdcode": "141033",
+  "center": [
+   110.91003,
+   36.40545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103355",
+  "name": "古县乡",
+  "parentDistrictAdcode": "141033",
+  "center": [
+   111.05462,
+   36.53141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103356",
+  "name": "太林乡",
+  "parentDistrictAdcode": "141033",
+  "center": [
+   111.34571,
+   36.4801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103357",
+  "name": "蒲城镇",
+  "parentDistrictAdcode": "141033",
+  "center": [
+   111.09409,
+   36.41113
+  ],
+  "radiusMeters": 3000
+ }
+]

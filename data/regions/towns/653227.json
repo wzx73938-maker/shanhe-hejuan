@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "65322750",
+  "name": "萨勒吾则克乡 سالغوزەك",
+  "parentDistrictAdcode": "653227",
+  "center": [
+   82.99131,
+   37.1185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322751",
+  "name": "尼雅乡 نىيە يېزىسى",
+  "parentDistrictAdcode": "653227",
+  "center": [
+   82.68126,
+   37.06206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322752",
+  "name": "若克雅乡 رۇكىيا",
+  "parentDistrictAdcode": "653227",
+  "center": [
+   82.77133,
+   37.07032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322753",
+  "name": "亚瓦通古孜乡 ياۋا توڭگۇز",
+  "parentDistrictAdcode": "653227",
+  "center": [
+   83.24344,
+   37.90891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322754",
+  "name": "叶亦克乡 يېيىق",
+  "parentDistrictAdcode": "653227",
+  "center": [
+   82.997,
+   36.75578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322755",
+  "name": "尼雅镇 نىيە بازىرى",
+  "parentDistrictAdcode": "653227",
+  "center": [
+   82.69955,
+   37.06756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322756",
+  "name": "安迪尔乡 ئەندىر",
+  "parentDistrictAdcode": "653227",
+  "center": [
+   83.66109,
+   37.92728
+  ],
+  "radiusMeters": 3000
+ }
+]

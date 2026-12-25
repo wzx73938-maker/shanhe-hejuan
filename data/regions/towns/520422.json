@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "52042250",
+  "name": "化处镇",
+  "parentDistrictAdcode": "520422",
+  "center": [
+   105.63323,
+   26.21956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042251",
+  "name": "猫洞乡",
+  "parentDistrictAdcode": "520422",
+  "center": [
+   105.9112,
+   26.38688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042252",
+  "name": "坪上镇",
+  "parentDistrictAdcode": "520422",
+  "center": [
+   105.7296,
+   26.41064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042253",
+  "name": "补郎乡",
+  "parentDistrictAdcode": "520422",
+  "center": [
+   105.84238,
+   26.42072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042254",
+  "name": "猴场乡",
+  "parentDistrictAdcode": "520422",
+  "center": [
+   105.91418,
+   26.45921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042255",
+  "name": "白岩镇",
+  "parentDistrictAdcode": "520422",
+  "center": [
+   105.82472,
+   26.26026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042256",
+  "name": "鸡场坡镇",
+  "parentDistrictAdcode": "520422",
+  "center": [
+   105.63725,
+   26.40767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042257",
+  "name": "穿洞街道",
+  "parentDistrictAdcode": "520422",
+  "center": [
+   105.64526,
+   26.32191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042258",
+  "name": "马场镇",
+  "parentDistrictAdcode": "520422",
+  "center": [
+   105.55374,
+   26.31913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042259",
+  "name": "定南街道",
+  "parentDistrictAdcode": "520422",
+  "center": [
+   105.74544,
+   26.30891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042260",
+  "name": "黄桶街道",
+  "parentDistrictAdcode": "520422",
+  "center": [
+   105.7061,
+   26.22991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042261",
+  "name": "马官镇",
+  "parentDistrictAdcode": "520422",
+  "center": [
+   105.75487,
+   26.22133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042262",
+  "name": "玉秀街道",
+  "parentDistrictAdcode": "520422",
+  "center": [
+   105.7066,
+   26.30727
+  ],
+  "radiusMeters": 3000
+ }
+]

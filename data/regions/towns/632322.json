@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "63232250",
+  "name": "昂拉乡",
+  "parentDistrictAdcode": "632322",
+  "center": [
+   102.04155,
+   35.88898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232251",
+  "name": "当顺乡",
+  "parentDistrictAdcode": "632322",
+  "center": [
+   102.02848,
+   35.84621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232252",
+  "name": "能科乡",
+  "parentDistrictAdcode": "632322",
+  "center": [
+   101.96539,
+   35.87178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232253",
+  "name": "坎布拉镇",
+  "parentDistrictAdcode": "632322",
+  "center": [
+   101.85085,
+   36.11333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232254",
+  "name": "康杨镇",
+  "parentDistrictAdcode": "632322",
+  "center": [
+   101.92532,
+   36.06343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232255",
+  "name": "尖扎滩乡",
+  "parentDistrictAdcode": "632322",
+  "center": [
+   101.86883,
+   35.76619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232256",
+  "name": "措周乡",
+  "parentDistrictAdcode": "632322",
+  "center": [
+   101.92271,
+   35.95052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232257",
+  "name": "贾加乡",
+  "parentDistrictAdcode": "632322",
+  "center": [
+   101.86505,
+   35.98415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232258",
+  "name": "马克堂镇",
+  "parentDistrictAdcode": "632322",
+  "center": [
+   102.03719,
+   35.94384
+  ],
+  "radiusMeters": 3000
+ }
+]

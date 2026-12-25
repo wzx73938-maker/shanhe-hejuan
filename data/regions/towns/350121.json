@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "35012150",
+  "name": "青口镇",
+  "parentDistrictAdcode": "350121",
+  "center": [
+   119.37888,
+   25.89467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012151",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "350121",
+  "center": [
+   119.07316,
+   26.20654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012152",
+  "name": "鸿尾乡",
+  "parentDistrictAdcode": "350121",
+  "center": [
+   119.00101,
+   26.16584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012153",
+  "name": "竹岐乡",
+  "parentDistrictAdcode": "350121",
+  "center": [
+   119.10714,
+   26.14559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012154",
+  "name": "大湖乡",
+  "parentDistrictAdcode": "350121",
+  "center": [
+   119.09609,
+   26.36243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012155",
+  "name": "廷坪乡",
+  "parentDistrictAdcode": "350121",
+  "center": [
+   119.05828,
+   26.51721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012156",
+  "name": "洋里乡",
+  "parentDistrictAdcode": "350121",
+  "center": [
+   118.96015,
+   26.35869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012157",
+  "name": "南通镇",
+  "parentDistrictAdcode": "350121",
+  "center": [
+   119.26051,
+   25.93486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012158",
+  "name": "祥谦镇",
+  "parentDistrictAdcode": "350121",
+  "center": [
+   119.38397,
+   25.91251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012159",
+  "name": "尚干镇",
+  "parentDistrictAdcode": "350121",
+  "center": [
+   119.37305,
+   25.91919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012160",
+  "name": "南屿镇",
+  "parentDistrictAdcode": "350121",
+  "center": [
+   119.22268,
+   25.97464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012161",
+  "name": "上街镇",
+  "parentDistrictAdcode": "350121",
+  "center": [
+   119.20623,
+   26.07371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012162",
+  "name": "荆溪镇",
+  "parentDistrictAdcode": "350121",
+  "center": [
+   119.17851,
+   26.12808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012163",
+  "name": "小箬乡",
+  "parentDistrictAdcode": "350121",
+  "center": [
+   118.88027,
+   26.27458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012164",
+  "name": "甘蔗街道",
+  "parentDistrictAdcode": "350121",
+  "center": [
+   119.1428,
+   26.14733
+  ],
+  "radiusMeters": 3000
+ }
+]

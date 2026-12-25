@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "42010650",
+  "name": "石洞街道",
+  "parentDistrictAdcode": "420106",
+  "center": [
+   114.28834,
+   30.33801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010651",
+  "name": "中华路街道",
+  "parentDistrictAdcode": "420106",
+  "center": [
+   114.29852,
+   30.54962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010652",
+  "name": "粮道街道",
+  "parentDistrictAdcode": "420106",
+  "center": [
+   114.30867,
+   30.5477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010653",
+  "name": "首义路街道",
+  "parentDistrictAdcode": "420106",
+  "center": [
+   114.31241,
+   30.5332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010654",
+  "name": "南湖街道",
+  "parentDistrictAdcode": "420106",
+  "center": [
+   114.31686,
+   30.50908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010655",
+  "name": "积玉桥街道",
+  "parentDistrictAdcode": "420106",
+  "center": [
+   114.31119,
+   30.55941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010656",
+  "name": "黄鹤楼街道",
+  "parentDistrictAdcode": "420106",
+  "center": [
+   114.30152,
+   30.53984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010657",
+  "name": "白沙洲街道",
+  "parentDistrictAdcode": "420106",
+  "center": [
+   114.28777,
+   30.51177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010658",
+  "name": "紫阳街道",
+  "parentDistrictAdcode": "420106",
+  "center": [
+   114.30141,
+   30.53073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010659",
+  "name": "杨园街道",
+  "parentDistrictAdcode": "420106",
+  "center": [
+   114.34974,
+   30.60606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010660",
+  "name": "中南路街道",
+  "parentDistrictAdcode": "420106",
+  "center": [
+   114.33119,
+   30.53425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010661",
+  "name": "水果湖街道",
+  "parentDistrictAdcode": "420106",
+  "center": [
+   114.34138,
+   30.55385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010662",
+  "name": "徐家棚街道",
+  "parentDistrictAdcode": "420106",
+  "center": [
+   114.33167,
+   30.58871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010663",
+  "name": "梨园街道",
+  "parentDistrictAdcode": "420106",
+  "center": [
+   114.37251,
+   30.57437
+  ],
+  "radiusMeters": 3000
+ }
+]

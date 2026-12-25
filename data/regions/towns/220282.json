@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "22028250",
+  "name": "公吉乡",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   126.8918,
+   42.99562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028251",
+  "name": "红石砬子镇",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   127.11265,
+   42.95885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028252",
+  "name": "二道甸子镇",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   127.15175,
+   43.147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028253",
+  "name": "白山社区",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   127.24725,
+   42.74441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028254",
+  "name": "八道河子镇",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   126.5111,
+   43.20915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028255",
+  "name": "北台子",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   126.74506,
+   42.98585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028256",
+  "name": "夹皮沟镇",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   127.49631,
+   42.86939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028257",
+  "name": "常山镇",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   126.84763,
+   43.39637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028258",
+  "name": "桦郊乡",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   126.7462,
+   42.98236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028259",
+  "name": "榆木桥子社区",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   126.59447,
+   43.1454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028260",
+  "name": "横道河子乡",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   126.67585,
+   43.25847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028261",
+  "name": "老金厂社区",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   127.35723,
+   42.90832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028262",
+  "name": "金沙镇",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   126.7939,
+   43.15322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028263",
+  "name": "明桦街道",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   126.74051,
+   42.97118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028264",
+  "name": "启新街道",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   126.75012,
+   42.96823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028265",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   126.7533,
+   42.97105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028266",
+  "name": "新华街道",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   126.74903,
+   42.96302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028267",
+  "name": "永吉街道",
+  "parentDistrictAdcode": "220282",
+  "center": [
+   126.75311,
+   42.97454
+  ],
+  "radiusMeters": 3000
+ }
+]

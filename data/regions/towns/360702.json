@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "36070250",
+  "name": "潭东镇",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.86914,
+   25.75402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070251",
+  "name": "潭口镇",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.83915,
+   25.7411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070252",
+  "name": "水东镇",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.96571,
+   25.86121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070253",
+  "name": "东外街道",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.94202,
+   25.84889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070254",
+  "name": "南外街道",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.93729,
+   25.84318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070255",
+  "name": "解放街道",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.93541,
+   25.8633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070256",
+  "name": "赣江街道",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.94663,
+   25.85379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070257",
+  "name": "黄金岭街道",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.89903,
+   25.84046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070258",
+  "name": "水南街道",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.9281,
+   25.8276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070259",
+  "name": "沙石镇",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.94004,
+   25.78241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070260",
+  "name": "沙河镇",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.97315,
+   25.82492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070261",
+  "name": "水西镇",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.9245,
+   25.88988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070262",
+  "name": "湖边镇",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.91501,
+   25.86691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070263",
+  "name": "蟠龙镇",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.87179,
+   25.82262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070264",
+  "name": "西城区",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.87812,
+   25.85709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070265",
+  "name": "赣州经济技术开发区",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.89777,
+   25.83063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070266",
+  "name": "沙河工业园",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.97477,
+   25.81984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070267",
+  "name": "蓉江新区",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.87492,
+   25.77087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070268",
+  "name": "章江街道",
+  "parentDistrictAdcode": "360702",
+  "center": [
+   114.93693,
+   25.81889
+  ],
+  "radiusMeters": 3000
+ }
+]

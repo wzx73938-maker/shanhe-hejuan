@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "23022950",
+  "name": "双河镇",
+  "parentDistrictAdcode": "230229",
+  "center": [
+   125.89807,
+   47.9479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022951",
+  "name": "北兴镇",
+  "parentDistrictAdcode": "230229",
+  "center": [
+   125.66448,
+   48.48529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022952",
+  "name": "向华乡",
+  "parentDistrictAdcode": "230229",
+  "center": [
+   125.70193,
+   48.15983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022953",
+  "name": "北联镇",
+  "parentDistrictAdcode": "230229",
+  "center": [
+   125.66151,
+   48.24051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022954",
+  "name": "古北乡",
+  "parentDistrictAdcode": "230229",
+  "center": [
+   125.76795,
+   48.09391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022955",
+  "name": "西河镇",
+  "parentDistrictAdcode": "230229",
+  "center": [
+   125.56458,
+   48.07684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022956",
+  "name": "西城镇",
+  "parentDistrictAdcode": "230229",
+  "center": [
+   125.48776,
+   48.17204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022957",
+  "name": "西建乡",
+  "parentDistrictAdcode": "230229",
+  "center": [
+   125.5383,
+   48.26234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022958",
+  "name": "西联乡",
+  "parentDistrictAdcode": "230229",
+  "center": [
+   125.31369,
+   48.0879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022959",
+  "name": "发展乡",
+  "parentDistrictAdcode": "230229",
+  "center": [
+   125.3271,
+   48.18652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022960",
+  "name": "河南乡",
+  "parentDistrictAdcode": "230229",
+  "center": [
+   126.0269,
+   47.9671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022961",
+  "name": "古城镇",
+  "parentDistrictAdcode": "230229",
+  "center": [
+   125.6739,
+   47.96522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022962",
+  "name": "河北乡",
+  "parentDistrictAdcode": "230229",
+  "center": [
+   125.93766,
+   48.10842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022963",
+  "name": "曙光乡",
+  "parentDistrictAdcode": "230229",
+  "center": [
+   125.65795,
+   48.42115
+  ],
+  "radiusMeters": 3000
+ }
+]

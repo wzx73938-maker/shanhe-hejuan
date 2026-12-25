@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "44098350",
+  "name": "合水镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   111.41909,
+   22.36728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098351",
+  "name": "钱排镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   111.25529,
+   22.37109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098352",
+  "name": "新宝镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   111.45956,
+   22.37927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098353",
+  "name": "白石镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   111.09276,
+   22.35723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098354",
+  "name": "丁堡镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   110.98432,
+   22.30575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098355",
+  "name": "池洞镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   110.95215,
+   22.4266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098356",
+  "name": "大成镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   111.11162,
+   22.3028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098357",
+  "name": "洪冠镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   111.1209,
+   22.47528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098358",
+  "name": "怀乡镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   111.05888,
+   22.47853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098359",
+  "name": "平塘镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   111.36875,
+   22.47087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098360",
+  "name": "贵子镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   111.11559,
+   22.638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098361",
+  "name": "金垌镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   110.79179,
+   22.46887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098362",
+  "name": "北界镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   110.80096,
+   22.32006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098363",
+  "name": "朱砂镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   110.97727,
+   22.56861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098364",
+  "name": "茶山镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   111.14905,
+   22.55351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098365",
+  "name": "镇隆镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   110.87312,
+   22.20284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098366",
+  "name": "水口镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   110.92279,
+   22.24863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098367",
+  "name": "思贺镇",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   111.57703,
+   22.46891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098368",
+  "name": "玉都街道",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   110.95096,
+   22.33042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098369",
+  "name": "东镇街道",
+  "parentDistrictAdcode": "440983",
+  "center": [
+   110.94119,
+   22.35385
+  ],
+  "radiusMeters": 3000
+ }
+]

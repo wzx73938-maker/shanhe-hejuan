@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "37152250",
+  "name": "樱桃园镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.48151,
+   35.90388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152251",
+  "name": "大王寨镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.51887,
+   36.31367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152252",
+  "name": "燕店镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.61064,
+   36.30899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152253",
+  "name": "张鲁镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.5268,
+   36.24549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152254",
+  "name": "十八里铺镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.64903,
+   36.17184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152255",
+  "name": "古城镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.63748,
+   35.92684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152256",
+  "name": "朝城镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.58488,
+   36.05692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152257",
+  "name": "古云镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.3929,
+   35.82669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152258",
+  "name": "观城镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.39346,
+   35.9288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152259",
+  "name": "大张家镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.39877,
+   35.88648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152260",
+  "name": "俎店镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.53028,
+   36.19953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152261",
+  "name": "柿子园镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.54669,
+   35.98379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152262",
+  "name": "王庄集镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.48547,
+   35.97333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152263",
+  "name": "徐庄镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.63175,
+   36.07896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152264",
+  "name": "张寨镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.51113,
+   36.06071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152265",
+  "name": "魏庄镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.56075,
+   36.35359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152266",
+  "name": "妹冢镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.54966,
+   36.11092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152267",
+  "name": "河店镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.68784,
+   36.33022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152268",
+  "name": "王奉镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.44049,
+   36.31763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152269",
+  "name": "董杜庄镇",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.50754,
+   36.19152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152270",
+  "name": "东鲁街道",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.68757,
+   36.24075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152271",
+  "name": "莘州街道",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.67844,
+   36.22178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152272",
+  "name": "莘亭街道",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.68107,
+   36.2761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152273",
+  "name": "燕塔街道",
+  "parentDistrictAdcode": "371522",
+  "center": [
+   115.64883,
+   36.24396
+  ],
+  "radiusMeters": 3000
+ }
+]

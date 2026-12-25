@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "61070350",
+  "name": "大河坎镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   107.02891,
+   33.0426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070351",
+  "name": "梁山镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   106.98719,
+   33.0551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070352",
+  "name": "圣水镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   107.11369,
+   33.03634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070353",
+  "name": "阳春镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   106.90755,
+   33.03514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070354",
+  "name": "高台镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   106.85898,
+   33.01677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070355",
+  "name": "青树镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   106.90768,
+   32.93177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070356",
+  "name": "协税镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   106.91345,
+   33.00212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070357",
+  "name": "新集镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   106.82222,
+   33.00306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070358",
+  "name": "红庙镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   106.91848,
+   32.86185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070359",
+  "name": "湘水镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   107.08073,
+   32.94381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070360",
+  "name": "碑坝镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   107.14959,
+   32.60009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070361",
+  "name": "福成镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   107.24132,
+   32.47626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070362",
+  "name": "牟家坝镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   107.03787,
+   32.89317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070363",
+  "name": "小南海镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   107.01972,
+   32.85572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070364",
+  "name": "黄官镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   106.85329,
+   32.89649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070365",
+  "name": "濂水镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   106.83438,
+   32.93038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070366",
+  "name": "两河镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   106.81355,
+   32.94769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070367",
+  "name": "胡家营镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   107.05056,
+   33.02685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070368",
+  "name": "法镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   107.12246,
+   32.84738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070369",
+  "name": "黎坪镇",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   106.59046,
+   32.85378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070370",
+  "name": "汉山街道",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   106.94331,
+   32.99899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070371",
+  "name": "中所营街道",
+  "parentDistrictAdcode": "610703",
+  "center": [
+   107.01,
+   33.02678
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "32081350",
+  "name": "万集",
+  "parentDistrictAdcode": "320813",
+  "center": [
+   118.93318,
+   33.19369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081351",
+  "name": "三河镇",
+  "parentDistrictAdcode": "320813",
+  "center": [
+   118.89413,
+   33.10314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081352",
+  "name": "东双沟镇",
+  "parentDistrictAdcode": "320813",
+  "center": [
+   118.85865,
+   33.20139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081353",
+  "name": "仁和集",
+  "parentDistrictAdcode": "320813",
+  "center": [
+   118.98689,
+   33.18462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081354",
+  "name": "岔河镇",
+  "parentDistrictAdcode": "320813",
+  "center": [
+   119.03828,
+   33.26651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081355",
+  "name": "朱坝街道",
+  "parentDistrictAdcode": "320813",
+  "center": [
+   118.9229,
+   33.27451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081356",
+  "name": "老子山镇",
+  "parentDistrictAdcode": "320813",
+  "center": [
+   118.59566,
+   33.1838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081357",
+  "name": "蒋坝镇",
+  "parentDistrictAdcode": "320813",
+  "center": [
+   118.73614,
+   33.10389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081358",
+  "name": "西顺河镇",
+  "parentDistrictAdcode": "320813",
+  "center": [
+   118.89073,
+   33.38067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081359",
+  "name": "高良涧街道",
+  "parentDistrictAdcode": "320813",
+  "center": [
+   118.87346,
+   33.28576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32081360",
+  "name": "黄集街道",
+  "parentDistrictAdcode": "320813",
+  "center": [
+   118.98084,
+   33.34616
+  ],
+  "radiusMeters": 3000
+ }
+]

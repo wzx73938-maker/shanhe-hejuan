@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "45092150",
+  "name": "容州镇",
+  "parentDistrictAdcode": "450921",
+  "center": [
+   110.55611,
+   22.85667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092151",
+  "name": "黎村镇",
+  "parentDistrictAdcode": "450921",
+  "center": [
+   110.73361,
+   22.58153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092152",
+  "name": "杨梅镇",
+  "parentDistrictAdcode": "450921",
+  "center": [
+   110.66207,
+   22.70922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092153",
+  "name": "六王镇",
+  "parentDistrictAdcode": "450921",
+  "center": [
+   110.73934,
+   22.79534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092154",
+  "name": "浪水镇",
+  "parentDistrictAdcode": "450921",
+  "center": [
+   110.71503,
+   23.00396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092155",
+  "name": "石寨镇",
+  "parentDistrictAdcode": "450921",
+  "center": [
+   110.58518,
+   22.78863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092156",
+  "name": "自良镇",
+  "parentDistrictAdcode": "450921",
+  "center": [
+   110.66996,
+   23.05888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092157",
+  "name": "容西镇",
+  "parentDistrictAdcode": "450921",
+  "center": [
+   110.44999,
+   22.79313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092158",
+  "name": "石头镇",
+  "parentDistrictAdcode": "450921",
+  "center": [
+   110.34506,
+   22.99018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092159",
+  "name": "松山镇",
+  "parentDistrictAdcode": "450921",
+  "center": [
+   110.46247,
+   22.98206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092160",
+  "name": "灵山镇",
+  "parentDistrictAdcode": "450921",
+  "center": [
+   110.58883,
+   22.64779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092161",
+  "name": "杨村镇",
+  "parentDistrictAdcode": "450921",
+  "center": [
+   110.78802,
+   22.59898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092162",
+  "name": "罗江镇",
+  "parentDistrictAdcode": "450921",
+  "center": [
+   110.44047,
+   23.05373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092163",
+  "name": "十里镇",
+  "parentDistrictAdcode": "450921",
+  "center": [
+   110.60278,
+   22.88491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092164",
+  "name": "县底镇",
+  "parentDistrictAdcode": "450921",
+  "center": [
+   110.57284,
+   22.9752
+  ],
+  "radiusMeters": 3000
+ }
+]

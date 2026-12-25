@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "63012350",
+  "name": "日月藏族乡",
+  "parentDistrictAdcode": "630123",
+  "center": [
+   101.15576,
+   36.5176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012351",
+  "name": "巴燕乡",
+  "parentDistrictAdcode": "630123",
+  "center": [
+   101.13462,
+   36.76631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012352",
+  "name": "申中乡",
+  "parentDistrictAdcode": "630123",
+  "center": [
+   101.1934,
+   36.72576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012353",
+  "name": "波航乡",
+  "parentDistrictAdcode": "630123",
+  "center": [
+   101.21051,
+   36.66318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012354",
+  "name": "大华镇",
+  "parentDistrictAdcode": "630123",
+  "center": [
+   101.20975,
+   36.70132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012355",
+  "name": "东峡乡",
+  "parentDistrictAdcode": "630123",
+  "center": [
+   101.32829,
+   36.67433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012356",
+  "name": "和平乡",
+  "parentDistrictAdcode": "630123",
+  "center": [
+   101.2545,
+   36.62822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012357",
+  "name": "寺寨乡",
+  "parentDistrictAdcode": "630123",
+  "center": [
+   101.03087,
+   36.75115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63012358",
+  "name": "城关镇",
+  "parentDistrictAdcode": "630123",
+  "center": [
+   101.27424,
+   36.68497
+  ],
+  "radiusMeters": 3000
+ }
+]

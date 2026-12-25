@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "15092650",
+  "name": "三岔口乡",
+  "parentDistrictAdcode": "150926",
+  "center": [
+   113.03337,
+   41.12293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092651",
+  "name": "巴音塔拉镇",
+  "parentDistrictAdcode": "150926",
+  "center": [
+   113.32442,
+   40.96762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092652",
+  "name": "玫瑰营镇",
+  "parentDistrictAdcode": "150926",
+  "center": [
+   113.36426,
+   41.04005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092653",
+  "name": "平地泉镇",
+  "parentDistrictAdcode": "150926",
+  "center": [
+   113.13359,
+   40.94056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092654",
+  "name": "黄旗海镇",
+  "parentDistrictAdcode": "150926",
+  "center": [
+   113.21679,
+   40.9371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092655",
+  "name": "天皮山冶金化工工业园区",
+  "parentDistrictAdcode": "150926",
+  "center": [
+   113.28066,
+   40.78841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092656",
+  "name": "老圈沟乡",
+  "parentDistrictAdcode": "150926",
+  "center": [
+   112.93781,
+   40.87398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092657",
+  "name": "土贵乌拉镇",
+  "parentDistrictAdcode": "150926",
+  "center": [
+   113.21783,
+   40.78252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092658",
+  "name": "黄茂营乡",
+  "parentDistrictAdcode": "150926",
+  "center": [
+   113.57936,
+   41.05326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092659",
+  "name": "乌拉哈乌拉乡",
+  "parentDistrictAdcode": "150926",
+  "center": [
+   113.41405,
+   40.8345
+  ],
+  "radiusMeters": 3000
+ }
+]

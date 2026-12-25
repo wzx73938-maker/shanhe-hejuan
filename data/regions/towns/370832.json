@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "37083250",
+  "name": "馆驿镇",
+  "parentDistrictAdcode": "370832",
+  "center": [
+   116.24431,
+   35.79781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083251",
+  "name": "小安山镇",
+  "parentDistrictAdcode": "370832",
+  "center": [
+   116.1282,
+   35.86049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083252",
+  "name": "杨营镇",
+  "parentDistrictAdcode": "370832",
+  "center": [
+   115.94963,
+   35.81951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083253",
+  "name": "大路口镇",
+  "parentDistrictAdcode": "370832",
+  "center": [
+   116.03534,
+   35.89708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083254",
+  "name": "赵堌堆乡",
+  "parentDistrictAdcode": "370832",
+  "center": [
+   115.9183,
+   35.90845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083255",
+  "name": "小路口镇",
+  "parentDistrictAdcode": "370832",
+  "center": [
+   115.94981,
+   35.91282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083256",
+  "name": "黑虎庙镇",
+  "parentDistrictAdcode": "370832",
+  "center": [
+   115.93303,
+   35.85184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083257",
+  "name": "马营镇",
+  "parentDistrictAdcode": "370832",
+  "center": [
+   116.01864,
+   35.79246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083258",
+  "name": "寿张集镇",
+  "parentDistrictAdcode": "370832",
+  "center": [
+   116.05089,
+   35.86939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083259",
+  "name": "韩垓镇",
+  "parentDistrictAdcode": "370832",
+  "center": [
+   116.29772,
+   35.66361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083260",
+  "name": "韩岗镇",
+  "parentDistrictAdcode": "370832",
+  "center": [
+   116.26099,
+   35.73032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083261",
+  "name": "拳铺镇",
+  "parentDistrictAdcode": "370832",
+  "center": [
+   116.11936,
+   35.70027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083262",
+  "name": "水泊街道",
+  "parentDistrictAdcode": "370832",
+  "center": [
+   116.10155,
+   35.76444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083263",
+  "name": "梁山街道",
+  "parentDistrictAdcode": "370832",
+  "center": [
+   116.09143,
+   35.80493
+  ],
+  "radiusMeters": 3000
+ }
+]

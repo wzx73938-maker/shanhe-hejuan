@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "23102550",
+  "name": "奎山镇",
+  "parentDistrictAdcode": "231025",
+  "center": [
+   130.40476,
+   45.23092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23102551",
+  "name": "朱家镇",
+  "parentDistrictAdcode": "231025",
+  "center": [
+   129.85674,
+   44.8742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23102552",
+  "name": "刁翎镇",
+  "parentDistrictAdcode": "231025",
+  "center": [
+   129.99953,
+   45.77765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23102553",
+  "name": "古城镇",
+  "parentDistrictAdcode": "231025",
+  "center": [
+   130.29886,
+   45.35676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23102554",
+  "name": "建堂镇",
+  "parentDistrictAdcode": "231025",
+  "center": [
+   130.05604,
+   45.68002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23102555",
+  "name": "龙爪镇",
+  "parentDistrictAdcode": "231025",
+  "center": [
+   130.15322,
+   45.2491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23102556",
+  "name": "青山镇",
+  "parentDistrictAdcode": "231025",
+  "center": [
+   130.55196,
+   45.45696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23102557",
+  "name": "莲花镇",
+  "parentDistrictAdcode": "231025",
+  "center": [
+   129.80558,
+   45.47391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23102558",
+  "name": "柳树镇",
+  "parentDistrictAdcode": "231025",
+  "center": [
+   130.01461,
+   44.91022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23102559",
+  "name": "宝林乡",
+  "parentDistrictAdcode": "231025",
+  "center": [
+   129.97966,
+   45.03361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23102560",
+  "name": "三道通镇",
+  "parentDistrictAdcode": "231025",
+  "center": [
+   129.74252,
+   45.6824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23102561",
+  "name": "亚河乡",
+  "parentDistrictAdcode": "231025",
+  "center": [
+   130.43701,
+   45.39971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23102562",
+  "name": "林口林业局",
+  "parentDistrictAdcode": "231025",
+  "center": [
+   130.29147,
+   45.35695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23102563",
+  "name": "鸳鸯峰景区",
+  "parentDistrictAdcode": "231025",
+  "center": [
+   129.56214,
+   45.59555
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "51333450",
+  "name": "高城镇",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.26905,
+   29.99289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333451",
+  "name": "奔戈乡",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.31923,
+   29.89627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333452",
+  "name": "村戈乡",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.21861,
+   29.98607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333453",
+  "name": "德巫乡",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.58816,
+   29.45236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333454",
+  "name": "木拉镇",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.62715,
+   29.63302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333455",
+  "name": "曲登乡",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   99.82857,
+   30.44821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333456",
+  "name": "上木拉乡",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.50982,
+   29.72635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333457",
+  "name": "藏坝乡",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.4412,
+   29.64663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333458",
+  "name": "濯桑乡",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.3926,
+   29.6878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333459",
+  "name": "呷洼乡",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.59807,
+   30.27549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333460",
+  "name": "哈依乡",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.44305,
+   30.41399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333461",
+  "name": "觉吾镇",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.09705,
+   30.45893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333462",
+  "name": "君坝镇",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.30299,
+   30.47307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333463",
+  "name": "莫坝乡",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.05384,
+   30.53357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333464",
+  "name": "绒坝乡",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.52567,
+   30.42882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333465",
+  "name": "亚火乡",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.09354,
+   30.50354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333466",
+  "name": "禾尼乡",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   99.82398,
+   30.21913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333467",
+  "name": "拉波镇",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.59876,
+   29.12671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333468",
+  "name": "麦洼乡",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.69332,
+   29.06202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333469",
+  "name": "格木乡",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.45458,
+   29.35556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333470",
+  "name": "甲洼镇",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   100.37807,
+   29.75568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333471",
+  "name": "格聂镇",
+  "parentDistrictAdcode": "513334",
+  "center": [
+   99.81997,
+   29.82727
+  ],
+  "radiusMeters": 3000
+ }
+]

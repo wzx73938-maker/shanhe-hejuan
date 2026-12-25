@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "44530250",
+  "name": "南盛镇",
+  "parentDistrictAdcode": "445302",
+  "center": [
+   112.06974,
+   22.83243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44530251",
+  "name": "前锋镇",
+  "parentDistrictAdcode": "445302",
+  "center": [
+   112.11852,
+   22.81055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44530252",
+  "name": "腰古镇",
+  "parentDistrictAdcode": "445302",
+  "center": [
+   112.28826,
+   22.88392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44530253",
+  "name": "安塘街道",
+  "parentDistrictAdcode": "445302",
+  "center": [
+   112.19482,
+   22.93083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44530254",
+  "name": "思劳镇",
+  "parentDistrictAdcode": "445302",
+  "center": [
+   112.23033,
+   22.91961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44530255",
+  "name": "河口街道",
+  "parentDistrictAdcode": "445302",
+  "center": [
+   112.11765,
+   22.95564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44530256",
+  "name": "高峰街道",
+  "parentDistrictAdcode": "445302",
+  "center": [
+   112.04252,
+   22.95082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44530257",
+  "name": "云城街道",
+  "parentDistrictAdcode": "445302",
+  "center": [
+   112.03475,
+   22.92078
+  ],
+  "radiusMeters": 3000
+ }
+]

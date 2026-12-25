@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "23040550",
+  "name": "峻德路街道",
+  "parentDistrictAdcode": "230405",
+  "center": [
+   130.24047,
+   47.21361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040551",
+  "name": "光宇街道",
+  "parentDistrictAdcode": "230405",
+  "center": [
+   130.24895,
+   47.27676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040552",
+  "name": "河东路街道",
+  "parentDistrictAdcode": "230405",
+  "center": [
+   130.2561,
+   47.23404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040553",
+  "name": "红旗镇",
+  "parentDistrictAdcode": "230405",
+  "center": [
+   130.22671,
+   47.25163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040554",
+  "name": "兴安路街道",
+  "parentDistrictAdcode": "230405",
+  "center": [
+   130.23452,
+   47.24701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040555",
+  "name": "兴长路街道",
+  "parentDistrictAdcode": "230405",
+  "center": [
+   130.21907,
+   47.26573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040556",
+  "name": "兴建路街道",
+  "parentDistrictAdcode": "230405",
+  "center": [
+   130.24793,
+   47.25815
+  ],
+  "radiusMeters": 3000
+ }
+]

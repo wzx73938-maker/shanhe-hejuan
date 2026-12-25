@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "44170250",
+  "name": "岗列街道",
+  "parentDistrictAdcode": "441702",
+  "center": [
+   111.98691,
+   21.82713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170251",
+  "name": "双捷镇",
+  "parentDistrictAdcode": "441702",
+  "center": [
+   111.80997,
+   21.95165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170252",
+  "name": "白沙街道",
+  "parentDistrictAdcode": "441702",
+  "center": [
+   111.89105,
+   21.86632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170253",
+  "name": "白蒲墟",
+  "parentDistrictAdcode": "441702",
+  "center": [
+   111.93633,
+   21.63135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170254",
+  "name": "城东街道",
+  "parentDistrictAdcode": "441702",
+  "center": [
+   111.97264,
+   21.85363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170255",
+  "name": "平冈镇",
+  "parentDistrictAdcode": "441702",
+  "center": [
+   111.90339,
+   21.75936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170256",
+  "name": "闸坡",
+  "parentDistrictAdcode": "441702",
+  "center": [
+   111.83653,
+   21.56961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170257",
+  "name": "中洲街道",
+  "parentDistrictAdcode": "441702",
+  "center": [
+   111.93204,
+   21.85789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170258",
+  "name": "城北街道",
+  "parentDistrictAdcode": "441702",
+  "center": [
+   111.96856,
+   21.87273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170259",
+  "name": "城南街道",
+  "parentDistrictAdcode": "441702",
+  "center": [
+   111.9632,
+   21.84338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170260",
+  "name": "南恩街道",
+  "parentDistrictAdcode": "441702",
+  "center": [
+   111.95223,
+   21.86103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170261",
+  "name": "城西街道",
+  "parentDistrictAdcode": "441702",
+  "center": [
+   111.94629,
+   21.83161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170262",
+  "name": "埠场镇",
+  "parentDistrictAdcode": "441702",
+  "center": [
+   111.94086,
+   21.78847
+  ],
+  "radiusMeters": 3000
+ }
+]

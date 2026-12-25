@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "23122550",
+  "name": "双兴镇",
+  "parentDistrictAdcode": "231225",
+  "center": [
+   125.92812,
+   47.09612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122551",
+  "name": "通泉乡",
+  "parentDistrictAdcode": "231225",
+  "center": [
+   125.93505,
+   47.30295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122552",
+  "name": "树人乡",
+  "parentDistrictAdcode": "231225",
+  "center": [
+   126.22455,
+   47.16283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122553",
+  "name": "兴仁镇",
+  "parentDistrictAdcode": "231225",
+  "center": [
+   126.14797,
+   47.17751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122554",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "231225",
+  "center": [
+   126.08413,
+   47.26082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122555",
+  "name": "光荣乡",
+  "parentDistrictAdcode": "231225",
+  "center": [
+   126.32505,
+   47.31892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122556",
+  "name": "永久乡",
+  "parentDistrictAdcode": "231225",
+  "center": [
+   126.01646,
+   47.12925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122557",
+  "name": "繁荣乡",
+  "parentDistrictAdcode": "231225",
+  "center": [
+   126.24855,
+   47.3049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122558",
+  "name": "育林乡",
+  "parentDistrictAdcode": "231225",
+  "center": [
+   125.63722,
+   47.13173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122559",
+  "name": "崇德镇",
+  "parentDistrictAdcode": "231225",
+  "center": [
+   125.59998,
+   47.28018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122560",
+  "name": "通达镇",
+  "parentDistrictAdcode": "231225",
+  "center": [
+   125.63774,
+   47.17401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122561",
+  "name": "明阳街道",
+  "parentDistrictAdcode": "231225",
+  "center": [
+   125.91512,
+   47.18984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122562",
+  "name": "明源街道",
+  "parentDistrictAdcode": "231225",
+  "center": [
+   125.9012,
+   47.18843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122563",
+  "name": "明泉街道",
+  "parentDistrictAdcode": "231225",
+  "center": [
+   125.90031,
+   47.18138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122564",
+  "name": "明新街道",
+  "parentDistrictAdcode": "231225",
+  "center": [
+   125.92474,
+   47.17122
+  ],
+  "radiusMeters": 3000
+ }
+]

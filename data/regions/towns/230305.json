@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "23030550",
+  "name": "石磷街道",
+  "parentDistrictAdcode": "230305",
+  "center": [
+   130.6992,
+   45.16933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030551",
+  "name": "平岗街道",
+  "parentDistrictAdcode": "230305",
+  "center": [
+   130.76228,
+   45.15802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030552",
+  "name": "碱场街道",
+  "parentDistrictAdcode": "230305",
+  "center": [
+   130.60175,
+   45.09426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030553",
+  "name": "街里街道",
+  "parentDistrictAdcode": "230305",
+  "center": [
+   130.69862,
+   45.09187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030554",
+  "name": "穆棱街道",
+  "parentDistrictAdcode": "230305",
+  "center": [
+   130.71981,
+   45.11991
+  ],
+  "radiusMeters": 3000
+ }
+]

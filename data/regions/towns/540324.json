@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "54032450",
+  "name": "色扎乡",
+  "parentDistrictAdcode": "540324",
+  "center": [
+   95.27088,
+   31.53983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032451",
+  "name": "木塔乡",
+  "parentDistrictAdcode": "540324",
+  "center": [
+   95.06276,
+   32.33038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032452",
+  "name": "丁青镇",
+  "parentDistrictAdcode": "540324",
+  "center": [
+   95.5941,
+   31.41376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032453",
+  "name": "尺犊镇",
+  "parentDistrictAdcode": "540324",
+  "center": [
+   95.08683,
+   31.60304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032454",
+  "name": "嘎塔乡",
+  "parentDistrictAdcode": "540324",
+  "center": [
+   94.95174,
+   31.9112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032455",
+  "name": "甘岩乡",
+  "parentDistrictAdcode": "540324",
+  "center": [
+   95.04803,
+   31.77338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032456",
+  "name": "觉恩乡",
+  "parentDistrictAdcode": "540324",
+  "center": [
+   95.9183,
+   31.23864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032457",
+  "name": "桑多乡",
+  "parentDistrictAdcode": "540324",
+  "center": [
+   95.80671,
+   31.2137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032458",
+  "name": "沙贡乡",
+  "parentDistrictAdcode": "540324",
+  "center": [
+   95.79689,
+   31.28537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032459",
+  "name": "协雄乡",
+  "parentDistrictAdcode": "540324",
+  "center": [
+   95.627,
+   31.40757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032460",
+  "name": "巴达乡",
+  "parentDistrictAdcode": "540324",
+  "center": [
+   94.78227,
+   31.65003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032461",
+  "name": "布塔乡",
+  "parentDistrictAdcode": "540324",
+  "center": [
+   95.20624,
+   32.15067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032462",
+  "name": "当堆乡",
+  "parentDistrictAdcode": "540324",
+  "center": [
+   95.37382,
+   31.20616
+  ],
+  "radiusMeters": 3000
+ }
+]

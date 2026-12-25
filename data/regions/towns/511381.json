@@ -1,0 +1,282 @@
+[
+ {
+  "adcode": "51138150",
+  "name": "玉台镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.27081,
+   31.53014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138151",
+  "name": "洪山镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.09762,
+   31.42783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138152",
+  "name": "金垭镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.16173,
+   31.49711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138153",
+  "name": "水观镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.22301,
+   31.46011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138154",
+  "name": "文成镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.02435,
+   31.62348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138155",
+  "name": "千佛镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.27525,
+   31.7115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138156",
+  "name": "老观镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.18649,
+   31.76567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138157",
+  "name": "鹤峰乡",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.36088,
+   31.7569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138158",
+  "name": "思依镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   105.77229,
+   31.62831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138159",
+  "name": "柏垭镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   105.93157,
+   31.45466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138160",
+  "name": "飞凤镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   105.88621,
+   31.50621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138161",
+  "name": "峰占乡",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.34504,
+   31.8051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138162",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.29161,
+   31.80216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138163",
+  "name": "天宫镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   105.86336,
+   31.45561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138164",
+  "name": "木兰镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   105.74246,
+   31.58666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138165",
+  "name": "保宁街道",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   105.98002,
+   31.58782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138166",
+  "name": "博树乡",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.05595,
+   31.68403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138167",
+  "name": "二龙镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.16058,
+   31.66333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138168",
+  "name": "河溪街道",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.05873,
+   31.53825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138169",
+  "name": "江南街道",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   105.97749,
+   31.5615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138170",
+  "name": "妙高镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.158,
+   31.56519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138171",
+  "name": "彭城镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.01689,
+   31.46455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138172",
+  "name": "桥楼乡",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   105.74825,
+   31.70404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138173",
+  "name": "七里街道",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.0053,
+   31.54205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138174",
+  "name": "沙溪街道",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   105.96563,
+   31.60382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138175",
+  "name": "石滩镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.22379,
+   31.67296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138176",
+  "name": "望垭镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.34821,
+   31.67293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51138177",
+  "name": "五马镇",
+  "parentDistrictAdcode": "511381",
+  "center": [
+   106.07017,
+   31.57486
+  ],
+  "radiusMeters": 3000
+ }
+]

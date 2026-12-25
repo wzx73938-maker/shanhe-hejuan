@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "23030350",
+  "name": "柳毛乡",
+  "parentDistrictAdcode": "230303",
+  "center": [
+   130.79938,
+   45.26556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030351",
+  "name": "二道河子街道",
+  "parentDistrictAdcode": "230303",
+  "center": [
+   130.97586,
+   45.22612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030352",
+  "name": "张新街道",
+  "parentDistrictAdcode": "230303",
+  "center": [
+   131.05405,
+   45.21381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030353",
+  "name": "大恒山街道",
+  "parentDistrictAdcode": "230303",
+  "center": [
+   130.89448,
+   45.20036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030354",
+  "name": "小恒山街道",
+  "parentDistrictAdcode": "230303",
+  "center": [
+   130.93145,
+   45.21559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030355",
+  "name": "红旗乡",
+  "parentDistrictAdcode": "230303",
+  "center": [
+   130.87725,
+   45.20674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030356",
+  "name": "奋斗街道",
+  "parentDistrictAdcode": "230303",
+  "center": [
+   130.90831,
+   45.21206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030357",
+  "name": "桦木林街道",
+  "parentDistrictAdcode": "230303",
+  "center": [
+   130.89383,
+   45.19743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23030358",
+  "name": "柳毛街道",
+  "parentDistrictAdcode": "230303",
+  "center": [
+   130.82454,
+   45.24584
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "51068350",
+  "name": "麓棠镇",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.10116,
+   31.29105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068351",
+  "name": "玉泉镇",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.13691,
+   31.25128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068352",
+  "name": "什地镇",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.29886,
+   31.34687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068353",
+  "name": "绵远",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.31862,
+   31.41466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068354",
+  "name": "富新镇",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.2844,
+   31.37128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068355",
+  "name": "九龙镇",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.14427,
+   31.3946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068356",
+  "name": "新市镇",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.18283,
+   31.21872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068357",
+  "name": "广济镇",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.06266,
+   31.25776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068358",
+  "name": "金花",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.04731,
+   31.34517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068359",
+  "name": "汉旺镇",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.19003,
+   31.43236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068360",
+  "name": "剑南街道",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.1782,
+   31.33691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068361",
+  "name": "孝德镇",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.27348,
+   31.25387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068362",
+  "name": "清平镇",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.11627,
+   31.54363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068363",
+  "name": "兴隆",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.22578,
+   31.39892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068364",
+  "name": "拱星",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.25299,
+   31.45389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068365",
+  "name": "紫岩街道",
+  "parentDistrictAdcode": "510683",
+  "center": [
+   104.20708,
+   31.33957
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "43102450",
+  "name": "普满乡",
+  "parentDistrictAdcode": "431024",
+  "center": [
+   112.52156,
+   25.69144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102451",
+  "name": "行廊镇",
+  "parentDistrictAdcode": "431024",
+  "center": [
+   112.48291,
+   25.63308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102452",
+  "name": "龙潭镇",
+  "parentDistrictAdcode": "431024",
+  "center": [
+   112.48905,
+   25.58914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102453",
+  "name": "广发镇",
+  "parentDistrictAdcode": "431024",
+  "center": [
+   112.29565,
+   25.67754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102454",
+  "name": "塘村镇",
+  "parentDistrictAdcode": "431024",
+  "center": [
+   112.39883,
+   25.49418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102455",
+  "name": "车头",
+  "parentDistrictAdcode": "431024",
+  "center": [
+   112.37987,
+   25.55014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102456",
+  "name": "袁家镇",
+  "parentDistrictAdcode": "431024",
+  "center": [
+   112.42638,
+   25.57223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102457",
+  "name": "石羔",
+  "parentDistrictAdcode": "431024",
+  "center": [
+   112.34559,
+   25.57413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102458",
+  "name": "钟水",
+  "parentDistrictAdcode": "431024",
+  "center": [
+   112.3843,
+   25.59772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102459",
+  "name": "坦坪镇",
+  "parentDistrictAdcode": "431024",
+  "center": [
+   112.37582,
+   25.6695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102460",
+  "name": "晋屏镇",
+  "parentDistrictAdcode": "431024",
+  "center": [
+   112.3164,
+   25.61803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102461",
+  "name": "石桥镇",
+  "parentDistrictAdcode": "431024",
+  "center": [
+   112.40794,
+   25.73443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102462",
+  "name": "珠泉镇",
+  "parentDistrictAdcode": "431024",
+  "center": [
+   112.37349,
+   25.58522
+  ],
+  "radiusMeters": 3000
+ }
+]

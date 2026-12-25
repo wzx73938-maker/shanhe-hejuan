@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "51142450",
+  "name": "仁美镇",
+  "parentDistrictAdcode": "511424",
+  "center": [
+   103.44684,
+   29.96623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142451",
+  "name": "张场镇",
+  "parentDistrictAdcode": "511424",
+  "center": [
+   103.33535,
+   30.01811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142452",
+  "name": "杨场镇",
+  "parentDistrictAdcode": "511424",
+  "center": [
+   103.55223,
+   29.90869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142453",
+  "name": "顺龙乡",
+  "parentDistrictAdcode": "511424",
+  "center": [
+   103.41045,
+   30.06056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142454",
+  "name": "齐乐镇",
+  "parentDistrictAdcode": "511424",
+  "center": [
+   103.52076,
+   30.00861
+  ],
+  "radiusMeters": 3000
+ }
+]

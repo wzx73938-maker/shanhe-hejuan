@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14082750",
+  "name": "历山镇",
+  "parentDistrictAdcode": "140827",
+  "center": [
+   111.88511,
+   35.26802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082751",
+  "name": "长直乡",
+  "parentDistrictAdcode": "140827",
+  "center": [
+   111.74888,
+   35.20996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082752",
+  "name": "皋落乡",
+  "parentDistrictAdcode": "140827",
+  "center": [
+   111.68615,
+   35.25872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082753",
+  "name": "古城镇",
+  "parentDistrictAdcode": "140827",
+  "center": [
+   111.88706,
+   35.12682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082754",
+  "name": "华峰乡",
+  "parentDistrictAdcode": "140827",
+  "center": [
+   111.81824,
+   35.18871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082755",
+  "name": "解峪乡",
+  "parentDistrictAdcode": "140827",
+  "center": [
+   111.77855,
+   35.09825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082756",
+  "name": "毛家湾镇",
+  "parentDistrictAdcode": "140827",
+  "center": [
+   111.609,
+   35.20396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082757",
+  "name": "王茅镇",
+  "parentDistrictAdcode": "140827",
+  "center": [
+   111.79421,
+   35.16208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082758",
+  "name": "英言镇",
+  "parentDistrictAdcode": "140827",
+  "center": [
+   111.94804,
+   35.16526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082759",
+  "name": "蒲掌乡",
+  "parentDistrictAdcode": "140827",
+  "center": [
+   112.00922,
+   35.16072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082760",
+  "name": "新城镇",
+  "parentDistrictAdcode": "140827",
+  "center": [
+   111.6607,
+   35.29114
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "46010750",
+  "name": "甲子镇",
+  "parentDistrictAdcode": "460107",
+  "center": [
+   110.49858,
+   19.60696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010751",
+  "name": "大坡镇",
+  "parentDistrictAdcode": "460107",
+  "center": [
+   110.56843,
+   19.627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010752",
+  "name": "三门坡镇",
+  "parentDistrictAdcode": "460107",
+  "center": [
+   110.56223,
+   19.7145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010753",
+  "name": "云龙镇",
+  "parentDistrictAdcode": "460107",
+  "center": [
+   110.47231,
+   19.87345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010754",
+  "name": "红旗镇",
+  "parentDistrictAdcode": "460107",
+  "center": [
+   110.51202,
+   19.8184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010755",
+  "name": "龙塘镇",
+  "parentDistrictAdcode": "460107",
+  "center": [
+   110.41591,
+   19.88346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010756",
+  "name": "旧州镇",
+  "parentDistrictAdcode": "460107",
+  "center": [
+   110.41172,
+   19.76145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010757",
+  "name": "凤翔街道",
+  "parentDistrictAdcode": "460107",
+  "center": [
+   110.35146,
+   19.98765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010758",
+  "name": "滨江街道",
+  "parentDistrictAdcode": "460107",
+  "center": [
+   110.38411,
+   19.98861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010759",
+  "name": "府城街道",
+  "parentDistrictAdcode": "460107",
+  "center": [
+   110.35361,
+   20.00302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010760",
+  "name": "国兴街道",
+  "parentDistrictAdcode": "460107",
+  "center": [
+   110.3641,
+   20.01157
+  ],
+  "radiusMeters": 3000
+ }
+]

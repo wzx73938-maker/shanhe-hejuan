@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "42060250",
+  "name": "卧龙镇",
+  "parentDistrictAdcode": "420602",
+  "center": [
+   112.01703,
+   32.01841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060251",
+  "name": "欧庙镇",
+  "parentDistrictAdcode": "420602",
+  "center": [
+   112.16605,
+   31.85871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060252",
+  "name": "尹集乡",
+  "parentDistrictAdcode": "420602",
+  "center": [
+   112.0899,
+   31.94405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060253",
+  "name": "隆中街道",
+  "parentDistrictAdcode": "420602",
+  "center": [
+   112.0946,
+   32.00379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060254",
+  "name": "檀溪街道",
+  "parentDistrictAdcode": "420602",
+  "center": [
+   112.11605,
+   32.00806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060255",
+  "name": "庞公街道",
+  "parentDistrictAdcode": "420602",
+  "center": [
+   112.16148,
+   32.00656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060256",
+  "name": "古城街道",
+  "parentDistrictAdcode": "420602",
+  "center": [
+   112.14582,
+   32.0204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060257",
+  "name": "余家湖街道",
+  "parentDistrictAdcode": "420602",
+  "center": [
+   112.14118,
+   31.88937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060258",
+  "name": "鱼梁洲中央生态区",
+  "parentDistrictAdcode": "420602",
+  "center": [
+   112.19762,
+   32.04861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060259",
+  "name": "庞公新区",
+  "parentDistrictAdcode": "420602",
+  "center": [
+   112.17729,
+   32.01537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060260",
+  "name": "襄城经济技术开发区",
+  "parentDistrictAdcode": "420602",
+  "center": [
+   112.16137,
+   31.8871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060261",
+  "name": "真武山街道",
+  "parentDistrictAdcode": "420602",
+  "center": [
+   112.1536,
+   32.00397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060262",
+  "name": "鱼梁洲管委会",
+  "parentDistrictAdcode": "420602",
+  "center": [
+   112.18798,
+   32.04443
+  ],
+  "radiusMeters": 3000
+ }
+]

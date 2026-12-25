@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "53232950",
+  "name": "插甸镇",
+  "parentDistrictAdcode": "532329",
+  "center": [
+   102.28831,
+   25.64877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232951",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "532329",
+  "center": [
+   102.19038,
+   25.60382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232952",
+  "name": "猫街镇",
+  "parentDistrictAdcode": "532329",
+  "center": [
+   102.148,
+   25.52365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232953",
+  "name": "白路镇",
+  "parentDistrictAdcode": "532329",
+  "center": [
+   102.05287,
+   25.65476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232954",
+  "name": "东坡傣族乡",
+  "parentDistrictAdcode": "532329",
+  "center": [
+   102.08534,
+   25.90192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232955",
+  "name": "发窝乡",
+  "parentDistrictAdcode": "532329",
+  "center": [
+   102.28668,
+   25.88196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232956",
+  "name": "己衣镇",
+  "parentDistrictAdcode": "532329",
+  "center": [
+   102.25606,
+   26.09777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232957",
+  "name": "环州乡",
+  "parentDistrictAdcode": "532329",
+  "center": [
+   101.98746,
+   25.86687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232958",
+  "name": "田心乡",
+  "parentDistrictAdcode": "532329",
+  "center": [
+   102.19127,
+   25.81967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232959",
+  "name": "万德镇",
+  "parentDistrictAdcode": "532329",
+  "center": [
+   102.17383,
+   25.99983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232960",
+  "name": "狮山镇",
+  "parentDistrictAdcode": "532329",
+  "center": [
+   102.40834,
+   25.52778
+  ],
+  "radiusMeters": 3000
+ }
+]

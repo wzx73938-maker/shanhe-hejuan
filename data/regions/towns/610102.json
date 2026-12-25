@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "61010250",
+  "name": "太华路街道",
+  "parentDistrictAdcode": "610102",
+  "center": [
+   108.97546,
+   34.28795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010251",
+  "name": "西一路街道",
+  "parentDistrictAdcode": "610102",
+  "center": [
+   108.9593,
+   34.26207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010252",
+  "name": "韩森寨街道",
+  "parentDistrictAdcode": "610102",
+  "center": [
+   109.00919,
+   34.25571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010253",
+  "name": "胡家庙街道",
+  "parentDistrictAdcode": "610102",
+  "center": [
+   109.00172,
+   34.27631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010254",
+  "name": "长乐中路街道",
+  "parentDistrictAdcode": "610102",
+  "center": [
+   109.00244,
+   34.2706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010255",
+  "name": "长乐西路街道",
+  "parentDistrictAdcode": "610102",
+  "center": [
+   108.98241,
+   34.26761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010256",
+  "name": "解放门街道",
+  "parentDistrictAdcode": "610102",
+  "center": [
+   108.96641,
+   34.27396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010257",
+  "name": "中山门街道",
+  "parentDistrictAdcode": "610102",
+  "center": [
+   108.96854,
+   34.27174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010258",
+  "name": "北关街道",
+  "parentDistrictAdcode": "610102",
+  "center": [
+   108.94821,
+   34.28207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010259",
+  "name": "自强路街道",
+  "parentDistrictAdcode": "610102",
+  "center": [
+   108.95199,
+   34.28136
+  ],
+  "radiusMeters": 3000
+ }
+]

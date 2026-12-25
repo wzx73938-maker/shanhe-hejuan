@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "53250350",
+  "name": "草坝镇",
+  "parentDistrictAdcode": "532503",
+  "center": [
+   103.40507,
+   23.51344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250351",
+  "name": "新安所街道",
+  "parentDistrictAdcode": "532503",
+  "center": [
+   103.44028,
+   23.32217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250352",
+  "name": "冷泉镇",
+  "parentDistrictAdcode": "532503",
+  "center": [
+   103.3894,
+   23.20739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250353",
+  "name": "老寨苗族乡",
+  "parentDistrictAdcode": "532503",
+  "center": [
+   103.79601,
+   23.39346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250354",
+  "name": "鸣鹫镇",
+  "parentDistrictAdcode": "532503",
+  "center": [
+   103.65409,
+   23.45052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250355",
+  "name": "芷村镇",
+  "parentDistrictAdcode": "532503",
+  "center": [
+   103.53856,
+   23.34256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250356",
+  "name": "期路白苗族乡",
+  "parentDistrictAdcode": "532503",
+  "center": [
+   103.52533,
+   23.19645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250357",
+  "name": "雨过铺街道",
+  "parentDistrictAdcode": "532503",
+  "center": [
+   103.31488,
+   23.46019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250358",
+  "name": "文澜街道",
+  "parentDistrictAdcode": "532503",
+  "center": [
+   103.40248,
+   23.36705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250359",
+  "name": "水田乡",
+  "parentDistrictAdcode": "532503",
+  "center": [
+   103.38123,
+   23.13143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250360",
+  "name": "西北勒乡",
+  "parentDistrictAdcode": "532503",
+  "center": [
+   103.47225,
+   23.47839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250361",
+  "name": "小新寨",
+  "parentDistrictAdcode": "532503",
+  "center": [
+   103.39552,
+   23.32743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250362",
+  "name": "花坟",
+  "parentDistrictAdcode": "532503",
+  "center": [
+   103.36389,
+   23.31724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250363",
+  "name": "观澜街道",
+  "parentDistrictAdcode": "532503",
+  "center": [
+   103.41524,
+   23.44568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250364",
+  "name": "文萃街道",
+  "parentDistrictAdcode": "532503",
+  "center": [
+   103.37381,
+   23.34982
+  ],
+  "radiusMeters": 3000
+ }
+]

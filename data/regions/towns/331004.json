@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "33100450",
+  "name": "金清镇",
+  "parentDistrictAdcode": "331004",
+  "center": [
+   121.5186,
+   28.50725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100451",
+  "name": "路北街道",
+  "parentDistrictAdcode": "331004",
+  "center": [
+   121.35499,
+   28.59166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100452",
+  "name": "新桥镇",
+  "parentDistrictAdcode": "331004",
+  "center": [
+   121.41911,
+   28.52007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100453",
+  "name": "横街镇",
+  "parentDistrictAdcode": "331004",
+  "center": [
+   121.44295,
+   28.53192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100454",
+  "name": "蓬街镇",
+  "parentDistrictAdcode": "331004",
+  "center": [
+   121.48575,
+   28.55234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100455",
+  "name": "螺洋街道",
+  "parentDistrictAdcode": "331004",
+  "center": [
+   121.32992,
+   28.55823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100456",
+  "name": "桐屿街道",
+  "parentDistrictAdcode": "331004",
+  "center": [
+   121.32664,
+   28.59202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100457",
+  "name": "峰江街道",
+  "parentDistrictAdcode": "331004",
+  "center": [
+   121.38431,
+   28.53621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100458",
+  "name": "路桥街道",
+  "parentDistrictAdcode": "331004",
+  "center": [
+   121.36715,
+   28.56985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100459",
+  "name": "路南街道",
+  "parentDistrictAdcode": "331004",
+  "center": [
+   121.39721,
+   28.55896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100460",
+  "name": "飞龙湖区块",
+  "parentDistrictAdcode": "331004",
+  "center": [
+   121.3317,
+   28.59784
+  ],
+  "radiusMeters": 3000
+ }
+]

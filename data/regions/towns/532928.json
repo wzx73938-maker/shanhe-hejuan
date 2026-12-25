@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "53292850",
+  "name": "杉阳镇",
+  "parentDistrictAdcode": "532928",
+  "center": [
+   99.38895,
+   25.31845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292851",
+  "name": "厂街彝族乡",
+  "parentDistrictAdcode": "532928",
+  "center": [
+   99.57521,
+   25.25843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292852",
+  "name": "龙街镇",
+  "parentDistrictAdcode": "532928",
+  "center": [
+   99.77914,
+   25.3324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292853",
+  "name": "水泄彝族乡",
+  "parentDistrictAdcode": "532928",
+  "center": [
+   99.74119,
+   25.14101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292854",
+  "name": "北斗彝族乡",
+  "parentDistrictAdcode": "532928",
+  "center": [
+   99.69031,
+   25.53858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292855",
+  "name": "博南镇",
+  "parentDistrictAdcode": "532928",
+  "center": [
+   99.53254,
+   25.44426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292856",
+  "name": "龙门乡",
+  "parentDistrictAdcode": "532928",
+  "center": [
+   99.50809,
+   25.51892
+  ],
+  "radiusMeters": 3000
+ }
+]

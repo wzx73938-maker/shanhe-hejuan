@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "52232550",
+  "name": "沙坪镇",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.80039,
+   25.18085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232551",
+  "name": "白层镇",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.76853,
+   25.37844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232552",
+  "name": "连环乡",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.67742,
+   25.32508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232553",
+  "name": "龙场镇",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.50275,
+   25.46199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232554",
+  "name": "鲁容乡",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.79281,
+   25.42253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232555",
+  "name": "珉谷街道",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.63259,
+   25.39119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232556",
+  "name": "鲁贡镇",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.76551,
+   25.2943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232557",
+  "name": "北盘江镇",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.6362,
+   25.60371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232558",
+  "name": "长田镇",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.57147,
+   25.56198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232559",
+  "name": "者相镇",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.64462,
+   25.51936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232560",
+  "name": "小屯镇",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.55606,
+   25.49305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232561",
+  "name": "挽澜镇",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.57509,
+   25.38437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232562",
+  "name": "平街乡",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.56167,
+   25.63541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232563",
+  "name": "双峰街道",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.64958,
+   25.50658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232564",
+  "name": "龙兴街道",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.51501,
+   25.45939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232565",
+  "name": "永丰街道",
+  "parentDistrictAdcode": "522325",
+  "center": [
+   105.65189,
+   25.3836
+  ],
+  "radiusMeters": 3000
+ }
+]

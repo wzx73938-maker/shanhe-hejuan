@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "34100350",
+  "name": "汤口镇",
+  "parentDistrictAdcode": "341003",
+  "center": [
+   118.19206,
+   30.08209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100351",
+  "name": "焦村镇",
+  "parentDistrictAdcode": "341003",
+  "center": [
+   118.07172,
+   30.18545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100352",
+  "name": "谭家桥镇",
+  "parentDistrictAdcode": "341003",
+  "center": [
+   118.27113,
+   30.164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100353",
+  "name": "三口镇",
+  "parentDistrictAdcode": "341003",
+  "center": [
+   118.21886,
+   30.25687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100354",
+  "name": "龙门乡",
+  "parentDistrictAdcode": "341003",
+  "center": [
+   118.12108,
+   30.37125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100355",
+  "name": "仙源镇",
+  "parentDistrictAdcode": "341003",
+  "center": [
+   118.20666,
+   30.30297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100356",
+  "name": "耿城镇",
+  "parentDistrictAdcode": "341003",
+  "center": [
+   118.14824,
+   30.2382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100357",
+  "name": "新明乡",
+  "parentDistrictAdcode": "341003",
+  "center": [
+   118.24648,
+   30.29142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100358",
+  "name": "永丰乡",
+  "parentDistrictAdcode": "341003",
+  "center": [
+   117.96953,
+   30.42645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100359",
+  "name": "新华乡",
+  "parentDistrictAdcode": "341003",
+  "center": [
+   118.04656,
+   30.44206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100360",
+  "name": "新丰乡",
+  "parentDistrictAdcode": "341003",
+  "center": [
+   118.08419,
+   30.50104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100361",
+  "name": "乌石镇",
+  "parentDistrictAdcode": "341003",
+  "center": [
+   117.97126,
+   30.25206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100362",
+  "name": "甘棠镇",
+  "parentDistrictAdcode": "341003",
+  "center": [
+   118.12359,
+   30.29439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100363",
+  "name": "太平湖镇",
+  "parentDistrictAdcode": "341003",
+  "center": [
+   118.00484,
+   30.32556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100364",
+  "name": "新城街道",
+  "parentDistrictAdcode": "341003",
+  "center": [
+   118.13213,
+   30.2956
+  ],
+  "radiusMeters": 3000
+ }
+]

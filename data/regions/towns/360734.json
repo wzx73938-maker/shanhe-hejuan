@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "36073450",
+  "name": "菖蒲乡",
+  "parentDistrictAdcode": "360734",
+  "center": [
+   115.52758,
+   24.73884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073451",
+  "name": "澄江镇",
+  "parentDistrictAdcode": "360734",
+  "center": [
+   115.72631,
+   25.06101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073452",
+  "name": "晨光镇",
+  "parentDistrictAdcode": "360734",
+  "center": [
+   115.4823,
+   24.8048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073453",
+  "name": "桂竹帽镇",
+  "parentDistrictAdcode": "360734",
+  "center": [
+   115.53469,
+   24.9197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073454",
+  "name": "吉潭镇",
+  "parentDistrictAdcode": "360734",
+  "center": [
+   115.74841,
+   24.94612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073455",
+  "name": "留车镇",
+  "parentDistrictAdcode": "360734",
+  "center": [
+   115.6399,
+   24.72574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073456",
+  "name": "罗珊乡",
+  "parentDistrictAdcode": "360734",
+  "center": [
+   115.82119,
+   25.14187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073457",
+  "name": "南桥镇",
+  "parentDistrictAdcode": "360734",
+  "center": [
+   115.71959,
+   24.79153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073458",
+  "name": "三标乡",
+  "parentDistrictAdcode": "360734",
+  "center": [
+   115.5949,
+   25.03907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073459",
+  "name": "水源乡",
+  "parentDistrictAdcode": "360734",
+  "center": [
+   115.64234,
+   25.12317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073460",
+  "name": "文峰乡",
+  "parentDistrictAdcode": "360734",
+  "center": [
+   115.65112,
+   24.95795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073461",
+  "name": "项山乡",
+  "parentDistrictAdcode": "360734",
+  "center": [
+   115.81387,
+   24.93584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073462",
+  "name": "龙廷乡",
+  "parentDistrictAdcode": "360734",
+  "center": [
+   115.61286,
+   24.64838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073463",
+  "name": "长宁镇",
+  "parentDistrictAdcode": "360734",
+  "center": [
+   115.65038,
+   24.95219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36073464",
+  "name": "丹溪乡",
+  "parentDistrictAdcode": "360734",
+  "center": [
+   115.7845,
+   24.60531
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "42122250",
+  "name": "五里镇",
+  "parentDistrictAdcode": "421222",
+  "center": [
+   113.7914,
+   29.21763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122251",
+  "name": "关刀镇",
+  "parentDistrictAdcode": "421222",
+  "center": [
+   113.91015,
+   29.21403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122252",
+  "name": "北港镇",
+  "parentDistrictAdcode": "421222",
+  "center": [
+   113.65631,
+   29.29787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122253",
+  "name": "四庄乡",
+  "parentDistrictAdcode": "421222",
+  "center": [
+   113.95392,
+   29.32091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122254",
+  "name": "塘湖镇",
+  "parentDistrictAdcode": "421222",
+  "center": [
+   113.98247,
+   29.206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122255",
+  "name": "大坪乡",
+  "parentDistrictAdcode": "421222",
+  "center": [
+   113.69891,
+   29.32596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122256",
+  "name": "沙堆镇",
+  "parentDistrictAdcode": "421222",
+  "center": [
+   113.90645,
+   29.29986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122257",
+  "name": "石南镇",
+  "parentDistrictAdcode": "421222",
+  "center": [
+   113.71931,
+   29.27949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122258",
+  "name": "药姑林场",
+  "parentDistrictAdcode": "421222",
+  "center": [
+   113.74394,
+   29.37684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122259",
+  "name": "隽水镇",
+  "parentDistrictAdcode": "421222",
+  "center": [
+   113.81364,
+   29.2471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122260",
+  "name": "马港镇",
+  "parentDistrictAdcode": "421222",
+  "center": [
+   113.78302,
+   29.1756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122261",
+  "name": "鹿角山林场",
+  "parentDistrictAdcode": "421222",
+  "center": [
+   114.01023,
+   29.2816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122262",
+  "name": "麦市镇",
+  "parentDistrictAdcode": "421222",
+  "center": [
+   113.96423,
+   29.16481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122263",
+  "name": "黄袍林场",
+  "parentDistrictAdcode": "421222",
+  "center": [
+   114.02244,
+   29.19044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122264",
+  "name": "黄龙林场",
+  "parentDistrictAdcode": "421222",
+  "center": [
+   113.85188,
+   29.07612
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "37070450",
+  "name": "岞山街道",
+  "parentDistrictAdcode": "370704",
+  "center": [
+   119.41157,
+   36.57753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070451",
+  "name": "郑公街道",
+  "parentDistrictAdcode": "370704",
+  "center": [
+   119.47721,
+   36.37611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070452",
+  "name": "坊子地理产业园",
+  "parentDistrictAdcode": "370704",
+  "center": [
+   119.19896,
+   36.63384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070453",
+  "name": "坊城街道",
+  "parentDistrictAdcode": "370704",
+  "center": [
+   119.12781,
+   36.59705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070454",
+  "name": "太保庄街道",
+  "parentDistrictAdcode": "370704",
+  "center": [
+   119.45059,
+   36.53196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070455",
+  "name": "王家庄街道",
+  "parentDistrictAdcode": "370704",
+  "center": [
+   119.40007,
+   36.3955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070456",
+  "name": "黄旗堡街道",
+  "parentDistrictAdcode": "370704",
+  "center": [
+   119.35144,
+   36.5736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070457",
+  "name": "坊安街道",
+  "parentDistrictAdcode": "370704",
+  "center": [
+   119.30556,
+   36.59767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070458",
+  "name": "凤凰街道",
+  "parentDistrictAdcode": "370704",
+  "center": [
+   119.162,
+   36.65243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070459",
+  "name": "九龙街道",
+  "parentDistrictAdcode": "370704",
+  "center": [
+   119.35482,
+   36.65768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070460",
+  "name": "坊子工业发展区",
+  "parentDistrictAdcode": "370704",
+  "center": [
+   119.35521,
+   36.71409
+  ],
+  "radiusMeters": 3000
+ }
+]

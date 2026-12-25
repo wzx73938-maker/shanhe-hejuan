@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "41062250",
+  "name": "高村镇",
+  "parentDistrictAdcode": "410622",
+  "center": [
+   114.22856,
+   35.69727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062251",
+  "name": "庙口镇",
+  "parentDistrictAdcode": "410622",
+  "center": [
+   114.17024,
+   35.71498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062252",
+  "name": "黄洞乡",
+  "parentDistrictAdcode": "410622",
+  "center": [
+   114.09935,
+   35.73358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062253",
+  "name": "西岗镇",
+  "parentDistrictAdcode": "410622",
+  "center": [
+   114.24835,
+   35.56821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062254",
+  "name": "北阳镇",
+  "parentDistrictAdcode": "410622",
+  "center": [
+   114.15304,
+   35.5837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062255",
+  "name": "灵山街道",
+  "parentDistrictAdcode": "410622",
+  "center": [
+   114.15044,
+   35.65493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062256",
+  "name": "桥盟街道",
+  "parentDistrictAdcode": "410622",
+  "center": [
+   114.2165,
+   35.63567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062257",
+  "name": "卫都街道",
+  "parentDistrictAdcode": "410622",
+  "center": [
+   114.18567,
+   35.62094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062258",
+  "name": "朝歌街道",
+  "parentDistrictAdcode": "410622",
+  "center": [
+   114.20299,
+   35.61307
+  ],
+  "radiusMeters": 3000
+ }
+]

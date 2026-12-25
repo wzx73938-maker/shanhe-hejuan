@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "45068150",
+  "name": "马路镇",
+  "parentDistrictAdcode": "450681",
+  "center": [
+   107.96508,
+   21.65297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45068151",
+  "name": "江平镇",
+  "parentDistrictAdcode": "450681",
+  "center": [
+   108.13392,
+   21.58646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45068152",
+  "name": "东兴镇",
+  "parentDistrictAdcode": "450681",
+  "center": [
+   107.97035,
+   21.53974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45068153",
+  "name": "江平工业园",
+  "parentDistrictAdcode": "450681",
+  "center": [
+   108.13178,
+   21.56862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45068154",
+  "name": "冲榄工业园",
+  "parentDistrictAdcode": "450681",
+  "center": [
+   107.99854,
+   21.60722
+  ],
+  "radiusMeters": 3000
+ }
+]

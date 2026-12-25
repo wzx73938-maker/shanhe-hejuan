@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "65292550",
+  "name": "尤鲁都斯巴格镇 يۇلتۇزباغ",
+  "parentDistrictAdcode": "652925",
+  "center": [
+   82.43148,
+   41.54872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292551",
+  "name": "依其艾日克镇 ئىچئېرىق",
+  "parentDistrictAdcode": "652925",
+  "center": [
+   82.62476,
+   41.54844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292552",
+  "name": "排先拜巴扎镇 پەيشەنبەبازار",
+  "parentDistrictAdcode": "652925",
+  "center": [
+   82.5784,
+   41.47657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292553",
+  "name": "塔木托格拉克乡 تامتوغراق",
+  "parentDistrictAdcode": "652925",
+  "center": [
+   82.4627,
+   41.32128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292554",
+  "name": "桑塔木农场",
+  "parentDistrictAdcode": "652925",
+  "center": [
+   82.28003,
+   41.41439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292555",
+  "name": "塔什艾日克镇 تاشئېرىق",
+  "parentDistrictAdcode": "652925",
+  "center": [
+   82.57717,
+   41.54616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292556",
+  "name": "渭干乡 ئۆگەن",
+  "parentDistrictAdcode": "652925",
+  "center": [
+   82.50862,
+   41.53699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292557",
+  "name": "玉奇喀特镇",
+  "parentDistrictAdcode": "652925",
+  "center": [
+   82.41662,
+   41.50234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292558",
+  "name": "永和镇",
+  "parentDistrictAdcode": "652925",
+  "center": [
+   82.24383,
+   41.52212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292559",
+  "name": "新和镇 توقسۇ بازىرى",
+  "parentDistrictAdcode": "652925",
+  "center": [
+   82.60731,
+   41.54778
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "62040350",
+  "name": "宝积镇",
+  "parentDistrictAdcode": "620403",
+  "center": [
+   104.81458,
+   36.71663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040351",
+  "name": "红会路街道",
+  "parentDistrictAdcode": "620403",
+  "center": [
+   105.03684,
+   36.66837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040352",
+  "name": "黄峤镇",
+  "parentDistrictAdcode": "620403",
+  "center": [
+   105.18189,
+   36.63024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040353",
+  "name": "共和镇",
+  "parentDistrictAdcode": "620403",
+  "center": [
+   105.02046,
+   36.64044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040354",
+  "name": "水泉镇",
+  "parentDistrictAdcode": "620403",
+  "center": [
+   104.69879,
+   36.77595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040355",
+  "name": "复兴乡",
+  "parentDistrictAdcode": "620403",
+  "center": [
+   105.36648,
+   36.39064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040356",
+  "name": "种田乡",
+  "parentDistrictAdcode": "620403",
+  "center": [
+   105.33091,
+   36.44696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62040357",
+  "name": "王家山镇",
+  "parentDistrictAdcode": "620403",
+  "center": [
+   104.82535,
+   36.90305
+  ],
+  "radiusMeters": 3000
+ }
+]

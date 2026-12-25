@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "44142450",
+  "name": "安流镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.67945,
+   23.69928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142451",
+  "name": "华城镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.61771,
+   24.06413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142452",
+  "name": "岐岭镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.44949,
+   24.08494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142453",
+  "name": "水寨镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.77019,
+   23.92717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142454",
+  "name": "转水镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.70322,
+   23.99324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142455",
+  "name": "河东镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.78483,
+   23.91693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142456",
+  "name": "横陂镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.73545,
+   23.87525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142457",
+  "name": "棉洋镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.71435,
+   23.62933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142458",
+  "name": "周江镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.57988,
+   23.76213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142459",
+  "name": "长布镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.44207,
+   23.79518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142460",
+  "name": "梅林镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.61753,
+   23.6361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142461",
+  "name": "龙村镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.53933,
+   23.55267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142462",
+  "name": "华阳镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.49025,
+   23.61544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142463",
+  "name": "郭田镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.92301,
+   23.83822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142464",
+  "name": "潭下镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.54087,
+   23.94472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142465",
+  "name": "双华镇",
+  "parentDistrictAdcode": "441424",
+  "center": [
+   115.82037,
+   23.72735
+  ],
+  "radiusMeters": 3000
+ }
+]

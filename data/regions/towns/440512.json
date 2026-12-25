@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "44051250",
+  "name": "河浦街道",
+  "parentDistrictAdcode": "440512",
+  "center": [
+   116.65843,
+   23.27209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051251",
+  "name": "玉新街道",
+  "parentDistrictAdcode": "440512",
+  "center": [
+   116.67252,
+   23.26666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051252",
+  "name": "滨海街道",
+  "parentDistrictAdcode": "440512",
+  "center": [
+   116.68984,
+   23.24978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051253",
+  "name": "马滘街道",
+  "parentDistrictAdcode": "440512",
+  "center": [
+   116.72432,
+   23.2593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051254",
+  "name": "礐石街道",
+  "parentDistrictAdcode": "440512",
+  "center": [
+   116.69029,
+   23.29126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051255",
+  "name": "达濠街道",
+  "parentDistrictAdcode": "440512",
+  "center": [
+   116.73601,
+   23.27953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051256",
+  "name": "广澳街道",
+  "parentDistrictAdcode": "440512",
+  "center": [
+   116.76081,
+   23.26977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051257",
+  "name": "汕头保税区",
+  "parentDistrictAdcode": "440512",
+  "center": [
+   116.7753,
+   23.24675
+  ],
+  "radiusMeters": 3000
+ }
+]

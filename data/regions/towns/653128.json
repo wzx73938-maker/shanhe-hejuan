@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "65312850",
+  "name": "铁热木镇 تېرىم",
+  "parentDistrictAdcode": "653128",
+  "center": [
+   76.99857,
+   39.11778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312851",
+  "name": "阿其克乡 ئاچچىق",
+  "parentDistrictAdcode": "653128",
+  "center": [
+   76.58134,
+   39.11893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312852",
+  "name": "色也克乡 سىيەك",
+  "parentDistrictAdcode": "653128",
+  "center": [
+   76.67173,
+   39.20408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312853",
+  "name": "也克先拜巴扎镇 يەكشەنبە بازار",
+  "parentDistrictAdcode": "653128",
+  "center": [
+   76.58947,
+   39.26625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312854",
+  "name": "阿洪鲁库木乡 ئاخۇنلۇقۇم",
+  "parentDistrictAdcode": "653128",
+  "center": [
+   77.32899,
+   39.19391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312855",
+  "name": "艾西曼镇 ئەشمە",
+  "parentDistrictAdcode": "653128",
+  "center": [
+   76.51904,
+   39.27081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312856",
+  "name": "巴依阿瓦提乡 بايئاۋات",
+  "parentDistrictAdcode": "653128",
+  "center": [
+   77.09239,
+   39.08931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312857",
+  "name": "龙口镇",
+  "parentDistrictAdcode": "653128",
+  "center": [
+   77.07166,
+   39.15728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312858",
+  "name": "岳普湖镇",
+  "parentDistrictAdcode": "653128",
+  "center": [
+   76.77572,
+   39.22706
+  ],
+  "radiusMeters": 3000
+ }
+]

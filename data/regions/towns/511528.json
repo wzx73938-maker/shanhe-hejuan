@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51152850",
+  "name": "玉屏",
+  "parentDistrictAdcode": "511528",
+  "center": [
+   105.05115,
+   28.42426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152851",
+  "name": "仙峰乡",
+  "parentDistrictAdcode": "511528",
+  "center": [
+   105.05084,
+   28.23202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152852",
+  "name": "麒麟乡",
+  "parentDistrictAdcode": "511528",
+  "center": [
+   105.1926,
+   28.22249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152853",
+  "name": "古宋镇",
+  "parentDistrictAdcode": "511528",
+  "center": [
+   105.2412,
+   28.30369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152854",
+  "name": "大坝乡",
+  "parentDistrictAdcode": "511528",
+  "center": [
+   105.16218,
+   28.12774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152855",
+  "name": "周家镇",
+  "parentDistrictAdcode": "511528",
+  "center": [
+   104.94017,
+   28.248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152856",
+  "name": "莲花镇",
+  "parentDistrictAdcode": "511528",
+  "center": [
+   105.3007,
+   28.407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152857",
+  "name": "共乐镇",
+  "parentDistrictAdcode": "511528",
+  "center": [
+   105.1564,
+   28.37136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152858",
+  "name": "太平",
+  "parentDistrictAdcode": "511528",
+  "center": [
+   105.25861,
+   28.35559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152859",
+  "name": "僰王山镇",
+  "parentDistrictAdcode": "511528",
+  "center": [
+   105.09896,
+   28.33407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152860",
+  "name": "五星镇",
+  "parentDistrictAdcode": "511528",
+  "center": [
+   105.1438,
+   28.4049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152861",
+  "name": "九丝城镇",
+  "parentDistrictAdcode": "511528",
+  "center": [
+   104.9661,
+   28.1432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152862",
+  "name": "毓秀",
+  "parentDistrictAdcode": "511528",
+  "center": [
+   104.92366,
+   28.20082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152863",
+  "name": "石海镇",
+  "parentDistrictAdcode": "511528",
+  "center": [
+   105.15593,
+   28.17338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152864",
+  "name": "大河乡",
+  "parentDistrictAdcode": "511528",
+  "center": [
+   105.30885,
+   28.17468
+  ],
+  "radiusMeters": 3000
+ }
+]

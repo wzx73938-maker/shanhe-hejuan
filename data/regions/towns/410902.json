@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "41090250",
+  "name": "岳村镇",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.20162,
+   35.78338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090251",
+  "name": "王助镇",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   114.9428,
+   35.71807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090252",
+  "name": "胡村乡",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.01009,
+   35.84091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090253",
+  "name": "濮东街道",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.12485,
+   35.7702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090254",
+  "name": "孟轲乡",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.09753,
+   35.78977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090255",
+  "name": "中原路街道",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.07668,
+   35.78034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090256",
+  "name": "胜利路街道",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.07074,
+   35.75984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090257",
+  "name": "开州街道",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.02978,
+   35.78048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090258",
+  "name": "濮上街道",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.01548,
+   35.78393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090259",
+  "name": "任丘路街道",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.08896,
+   35.76757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090260",
+  "name": "黄河路街道",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.03421,
+   35.77179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090261",
+  "name": "长庆路街道",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.05913,
+   35.77453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090262",
+  "name": "大庆路街道",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.07882,
+   35.7586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090263",
+  "name": "建设路街道",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.03734,
+   35.75735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090264",
+  "name": "人民路街道",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.01841,
+   35.76238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090265",
+  "name": "城乡一体化示范区",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.0599,
+   35.80205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090266",
+  "name": "昆吾街道",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.00884,
+   35.76189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090267",
+  "name": "皇甫街道",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   114.96243,
+   35.77317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090268",
+  "name": "经济技术开发区",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   115.01357,
+   35.78271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41090269",
+  "name": "濮水街道",
+  "parentDistrictAdcode": "410902",
+  "center": [
+   114.99748,
+   35.77524
+  ],
+  "radiusMeters": 3000
+ }
+]

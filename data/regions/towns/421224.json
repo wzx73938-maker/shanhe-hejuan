@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "42122450",
+  "name": "九宫山镇",
+  "parentDistrictAdcode": "421224",
+  "center": [
+   114.69032,
+   29.51574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122451",
+  "name": "南林桥镇",
+  "parentDistrictAdcode": "421224",
+  "center": [
+   114.35589,
+   29.56881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122452",
+  "name": "厦铺镇",
+  "parentDistrictAdcode": "421224",
+  "center": [
+   114.47248,
+   29.51126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122453",
+  "name": "大畈镇",
+  "parentDistrictAdcode": "421224",
+  "center": [
+   114.66775,
+   29.6563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122454",
+  "name": "大路乡",
+  "parentDistrictAdcode": "421224",
+  "center": [
+   114.44705,
+   29.595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122455",
+  "name": "慈口乡",
+  "parentDistrictAdcode": "421224",
+  "center": [
+   114.79979,
+   29.68575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122456",
+  "name": "杨芳林乡",
+  "parentDistrictAdcode": "421224",
+  "center": [
+   114.36978,
+   29.48065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122457",
+  "name": "洪港镇",
+  "parentDistrictAdcode": "421224",
+  "center": [
+   114.87263,
+   29.51095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122458",
+  "name": "燕厦乡",
+  "parentDistrictAdcode": "421224",
+  "center": [
+   114.8703,
+   29.56663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122459",
+  "name": "通山县经济开发区",
+  "parentDistrictAdcode": "421224",
+  "center": [
+   114.4668,
+   29.61015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122460",
+  "name": "通羊镇",
+  "parentDistrictAdcode": "421224",
+  "center": [
+   114.4884,
+   29.60432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122461",
+  "name": "闯王镇",
+  "parentDistrictAdcode": "421224",
+  "center": [
+   114.62538,
+   29.50304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122462",
+  "name": "黄沙铺镇",
+  "parentDistrictAdcode": "421224",
+  "center": [
+   114.6898,
+   29.73285
+  ],
+  "radiusMeters": 3000
+ }
+]

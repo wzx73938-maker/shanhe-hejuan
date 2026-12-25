@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "14103450",
+  "name": "对竹镇",
+  "parentDistrictAdcode": "141034",
+  "center": [
+   111.50603,
+   36.75894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103451",
+  "name": "佃坪乡",
+  "parentDistrictAdcode": "141034",
+  "center": [
+   111.37508,
+   36.62757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103452",
+  "name": "勍香镇",
+  "parentDistrictAdcode": "141034",
+  "center": [
+   111.36464,
+   36.70196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103453",
+  "name": "和平镇",
+  "parentDistrictAdcode": "141034",
+  "center": [
+   111.55026,
+   36.52587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103454",
+  "name": "团柏乡",
+  "parentDistrictAdcode": "141034",
+  "center": [
+   111.64711,
+   36.52379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103455",
+  "name": "僧念镇",
+  "parentDistrictAdcode": "141034",
+  "center": [
+   111.61277,
+   36.60128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14103456",
+  "name": "永安镇",
+  "parentDistrictAdcode": "141034",
+  "center": [
+   111.55371,
+   36.65541
+  ],
+  "radiusMeters": 3000
+ }
+]

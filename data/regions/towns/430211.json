@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "43021150",
+  "name": "嵩山路街道",
+  "parentDistrictAdcode": "430211",
+  "center": [
+   113.1299,
+   27.83428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43021151",
+  "name": "泰山路街道",
+  "parentDistrictAdcode": "430211",
+  "center": [
+   113.13618,
+   27.82188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43021152",
+  "name": "栗雨街道",
+  "parentDistrictAdcode": "430211",
+  "center": [
+   113.0851,
+   27.82101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43021153",
+  "name": "雷打石镇",
+  "parentDistrictAdcode": "430211",
+  "center": [
+   113.07327,
+   27.67624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43021154",
+  "name": "马家河街道",
+  "parentDistrictAdcode": "430211",
+  "center": [
+   113.04655,
+   27.80804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43021155",
+  "name": "群丰镇",
+  "parentDistrictAdcode": "430211",
+  "center": [
+   113.08772,
+   27.78378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43021156",
+  "name": "三门镇",
+  "parentDistrictAdcode": "430211",
+  "center": [
+   113.10861,
+   27.6011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43021157",
+  "name": "马家河",
+  "parentDistrictAdcode": "430211",
+  "center": [
+   113.03474,
+   27.82964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43021158",
+  "name": "群丰",
+  "parentDistrictAdcode": "430211",
+  "center": [
+   113.10855,
+   27.75192
+  ],
+  "radiusMeters": 3000
+ }
+]

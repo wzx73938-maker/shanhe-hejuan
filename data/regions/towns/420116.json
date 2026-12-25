@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "42011650",
+  "name": "罗汉寺街道",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.30724,
+   30.95185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011651",
+  "name": "武湖街道",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.42381,
+   30.69839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011652",
+  "name": "祁家湾街道",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.23474,
+   30.88044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011653",
+  "name": "蔡店街道",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.29757,
+   31.28758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011654",
+  "name": "长轩岭街道",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.35203,
+   31.09824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011655",
+  "name": "天河街道",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.22491,
+   30.80199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011656",
+  "name": "大潭办事处",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.40575,
+   30.79693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011657",
+  "name": "李家集街道",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.23809,
+   31.01141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011658",
+  "name": "三里桥街道",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.41409,
+   30.78884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011659",
+  "name": "蔡家榨街道",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.53854,
+   30.92639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011660",
+  "name": "前川街道",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.36691,
+   30.8857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011661",
+  "name": "盘龙城经济开发区",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.25643,
+   30.71176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011662",
+  "name": "横店街道",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.29914,
+   30.80356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011663",
+  "name": "姚家集街道",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.37312,
+   31.21447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011664",
+  "name": "滠口街道",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.3547,
+   30.71459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011665",
+  "name": "王家河街道",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.42359,
+   30.96186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011666",
+  "name": "木兰乡",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.46235,
+   31.09984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011667",
+  "name": "六指街道",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.50031,
+   30.8838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011668",
+  "name": "长江新城",
+  "parentDistrictAdcode": "420116",
+  "center": [
+   114.4061,
+   30.72001
+  ],
+  "radiusMeters": 3000
+ }
+]

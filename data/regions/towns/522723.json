@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "52272350",
+  "name": "金南街道",
+  "parentDistrictAdcode": "522723",
+  "center": [
+   107.24122,
+   26.57621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272351",
+  "name": "昌明镇",
+  "parentDistrictAdcode": "522723",
+  "center": [
+   107.19087,
+   26.33646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272352",
+  "name": "猴场堡乡",
+  "parentDistrictAdcode": "522723",
+  "center": [
+   107.24114,
+   26.24403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272353",
+  "name": "岩下乡",
+  "parentDistrictAdcode": "522723",
+  "center": [
+   107.30122,
+   26.3826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272354",
+  "name": "窑上乡",
+  "parentDistrictAdcode": "522723",
+  "center": [
+   107.20116,
+   26.17512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272355",
+  "name": "云雾镇",
+  "parentDistrictAdcode": "522723",
+  "center": [
+   107.08223,
+   26.21462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272356",
+  "name": "沿山镇",
+  "parentDistrictAdcode": "522723",
+  "center": [
+   107.14053,
+   26.4428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272357",
+  "name": "盘江镇",
+  "parentDistrictAdcode": "522723",
+  "center": [
+   107.1718,
+   26.50344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272358",
+  "name": "宝山街道",
+  "parentDistrictAdcode": "522723",
+  "center": [
+   107.32733,
+   26.55504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272359",
+  "name": "德新镇",
+  "parentDistrictAdcode": "522723",
+  "center": [
+   107.24393,
+   26.61747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272360",
+  "name": "新巴镇",
+  "parentDistrictAdcode": "522723",
+  "center": [
+   107.20492,
+   26.72373
+  ],
+  "radiusMeters": 3000
+ }
+]

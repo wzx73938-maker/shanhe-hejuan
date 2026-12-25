@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "54062150",
+  "name": "阿扎镇",
+  "parentDistrictAdcode": "540621",
+  "center": [
+   93.24084,
+   30.63992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062151",
+  "name": "夏玛乡",
+  "parentDistrictAdcode": "540621",
+  "center": [
+   92.67938,
+   30.79608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062152",
+  "name": "麦地卡乡",
+  "parentDistrictAdcode": "540621",
+  "center": [
+   92.85494,
+   31.07607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062153",
+  "name": "藏比乡",
+  "parentDistrictAdcode": "540621",
+  "center": [
+   92.3679,
+   30.6646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062154",
+  "name": "尼屋乡",
+  "parentDistrictAdcode": "540621",
+  "center": [
+   93.98542,
+   30.48298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062155",
+  "name": "林堤乡",
+  "parentDistrictAdcode": "540621",
+  "center": [
+   92.57801,
+   30.96566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062156",
+  "name": "嘉黎镇",
+  "parentDistrictAdcode": "540621",
+  "center": [
+   93.34735,
+   30.73982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062157",
+  "name": "鸽群乡",
+  "parentDistrictAdcode": "540621",
+  "center": [
+   93.38323,
+   30.83868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062158",
+  "name": "绒多乡",
+  "parentDistrictAdcode": "540621",
+  "center": [
+   92.06171,
+   30.43595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062159",
+  "name": "措多乡",
+  "parentDistrictAdcode": "540621",
+  "center": [
+   92.46448,
+   30.4907
+  ],
+  "radiusMeters": 3000
+ }
+]

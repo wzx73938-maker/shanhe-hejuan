@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "22022150",
+  "name": "西阳镇",
+  "parentDistrictAdcode": "220221",
+  "center": [
+   126.31885,
+   43.59836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22022151",
+  "name": "口前镇",
+  "parentDistrictAdcode": "220221",
+  "center": [
+   126.51254,
+   43.67185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22022152",
+  "name": "大岭",
+  "parentDistrictAdcode": "220221",
+  "center": [
+   126.55486,
+   43.34181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22022153",
+  "name": "一拉溪镇",
+  "parentDistrictAdcode": "220221",
+  "center": [
+   126.12082,
+   43.78797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22022154",
+  "name": "万昌镇",
+  "parentDistrictAdcode": "220221",
+  "center": [
+   125.89447,
+   43.74339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22022155",
+  "name": "双河镇",
+  "parentDistrictAdcode": "220221",
+  "center": [
+   126.17752,
+   43.47289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22022156",
+  "name": "岔路河镇",
+  "parentDistrictAdcode": "220221",
+  "center": [
+   125.98685,
+   43.70461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22022157",
+  "name": "金家乡",
+  "parentDistrictAdcode": "220221",
+  "center": [
+   125.91031,
+   43.58519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22022158",
+  "name": "黄榆乡",
+  "parentDistrictAdcode": "220221",
+  "center": [
+   125.99972,
+   43.47558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22022159",
+  "name": "北大湖镇",
+  "parentDistrictAdcode": "220221",
+  "center": [
+   126.49033,
+   43.46748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22022160",
+  "name": "中新食品区",
+  "parentDistrictAdcode": "220221",
+  "center": [
+   126.0316,
+   43.73978
+  ],
+  "radiusMeters": 3000
+ }
+]

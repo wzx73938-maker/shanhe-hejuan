@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "45032101",
+  "name": "阳朔镇",
+  "parentDistrictAdcode": "450321",
+  "center": [
+   110.5,
+   24.7833
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "45032102",
+  "name": "兴坪镇",
+  "parentDistrictAdcode": "450321",
+  "center": [
+   110.5833,
+   24.9167
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "45032103",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "450321",
+  "center": [
+   110.4667,
+   24.8333
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "45032150",
+  "name": "杨堤乡",
+  "parentDistrictAdcode": "450321",
+  "center": [
+   110.45333,
+   24.99509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032151",
+  "name": "金宝乡",
+  "parentDistrictAdcode": "450321",
+  "center": [
+   110.33627,
+   24.78968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032152",
+  "name": "福利镇",
+  "parentDistrictAdcode": "450321",
+  "center": [
+   110.55833,
+   24.78684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032153",
+  "name": "普益乡",
+  "parentDistrictAdcode": "450321",
+  "center": [
+   110.59916,
+   24.67402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032154",
+  "name": "高田镇",
+  "parentDistrictAdcode": "450321",
+  "center": [
+   110.46198,
+   24.71001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032155",
+  "name": "葡萄镇",
+  "parentDistrictAdcode": "450321",
+  "center": [
+   110.37732,
+   24.91105
+  ],
+  "radiusMeters": 3000
+ }
+]

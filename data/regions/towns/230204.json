@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "23020450",
+  "name": "扎龙镇",
+  "parentDistrictAdcode": "230204",
+  "center": [
+   124.20776,
+   47.21572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020451",
+  "name": "北局宅街道",
+  "parentDistrictAdcode": "230204",
+  "center": [
+   124.00643,
+   47.35511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020452",
+  "name": "东湖街道",
+  "parentDistrictAdcode": "230204",
+  "center": [
+   124.00937,
+   47.33336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020453",
+  "name": "光荣街道",
+  "parentDistrictAdcode": "230204",
+  "center": [
+   124.02944,
+   47.3608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020454",
+  "name": "龙华街道",
+  "parentDistrictAdcode": "230204",
+  "center": [
+   123.97721,
+   47.33935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020455",
+  "name": "南浦街道",
+  "parentDistrictAdcode": "230204",
+  "center": [
+   124.00388,
+   47.32416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020456",
+  "name": "通东街道",
+  "parentDistrictAdcode": "230204",
+  "center": [
+   124.00817,
+   47.34332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020457",
+  "name": "站前街道",
+  "parentDistrictAdcode": "230204",
+  "center": [
+   123.98133,
+   47.32881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020458",
+  "name": "种畜场街道",
+  "parentDistrictAdcode": "230204",
+  "center": [
+   124.13766,
+   47.35778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020459",
+  "name": "边屯村",
+  "parentDistrictAdcode": "230204",
+  "center": [
+   124.13584,
+   47.31304
+  ],
+  "radiusMeters": 3000
+ }
+]

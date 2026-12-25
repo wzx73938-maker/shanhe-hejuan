@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "52038150",
+  "name": "旺隆镇",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   105.88144,
+   28.52176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038151",
+  "name": "葫市镇",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   105.9394,
+   28.47914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038152",
+  "name": "天台镇",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   105.75535,
+   28.56281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038153",
+  "name": "复兴镇",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   105.74177,
+   28.51819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038154",
+  "name": "大同镇",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   105.6813,
+   28.50456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038155",
+  "name": "金华街道",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   105.72684,
+   28.59019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038156",
+  "name": "市中街道",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   105.69468,
+   28.58887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038157",
+  "name": "文华街道",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   105.70352,
+   28.58009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038158",
+  "name": "丙安镇",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   105.82359,
+   28.47158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038159",
+  "name": "两河口镇",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   105.74917,
+   28.38114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038160",
+  "name": "元厚镇",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   105.93745,
+   28.36431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038161",
+  "name": "宝源乡",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   105.66933,
+   28.37493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038162",
+  "name": "长沙镇",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   105.99061,
+   28.68716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038163",
+  "name": "白云乡",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   105.9674,
+   28.69241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038164",
+  "name": "长期镇",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   106.05648,
+   28.62453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038165",
+  "name": "官渡镇",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   106.0887,
+   28.55032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038166",
+  "name": "石堡乡",
+  "parentDistrictAdcode": "520381",
+  "center": [
+   106.17011,
+   28.50015
+  ],
+  "radiusMeters": 3000
+ }
+]

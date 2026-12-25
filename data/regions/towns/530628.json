@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "53062850",
+  "name": "洛泽河镇",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.00132,
+   27.48871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062851",
+  "name": "小草坝镇",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.26034,
+   27.76894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062852",
+  "name": "牛街镇",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.47988,
+   27.84775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062853",
+  "name": "荞山镇",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.20939,
+   27.56672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062854",
+  "name": "海子镇",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.26305,
+   27.55438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062855",
+  "name": "树林彝族苗族乡",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.34672,
+   27.48399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062856",
+  "name": "奎香苗族彝族乡",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.26124,
+   27.37411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062857",
+  "name": "龙街苗族彝族乡",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.12339,
+   27.38228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062858",
+  "name": "龙海镇",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.37786,
+   27.76991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062859",
+  "name": "柳溪苗族乡",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.52782,
+   27.78924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062860",
+  "name": "洛旺苗族乡",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.58625,
+   27.76782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062861",
+  "name": "两河镇",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.167,
+   27.82196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062862",
+  "name": "龙安镇",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.15617,
+   27.71929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062863",
+  "name": "角奎街道",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.05086,
+   27.62795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062864",
+  "name": "钟鸣镇",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.06252,
+   27.78656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062865",
+  "name": "发界街道",
+  "parentDistrictAdcode": "530628",
+  "center": [
+   104.02021,
+   27.56563
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "62072450",
+  "name": "城关镇",
+  "parentDistrictAdcode": "620724",
+  "center": [
+   99.81626,
+   39.37399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072451",
+  "name": "南华镇",
+  "parentDistrictAdcode": "620724",
+  "center": [
+   99.80034,
+   39.3072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072452",
+  "name": "黑泉镇",
+  "parentDistrictAdcode": "620724",
+  "center": [
+   99.6278,
+   39.53414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072453",
+  "name": "罗城镇",
+  "parentDistrictAdcode": "620724",
+  "center": [
+   99.58061,
+   39.68408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072454",
+  "name": "宣化镇",
+  "parentDistrictAdcode": "620724",
+  "center": [
+   99.70517,
+   39.43131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072455",
+  "name": "巷道镇",
+  "parentDistrictAdcode": "620724",
+  "center": [
+   99.83243,
+   39.37032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072456",
+  "name": "新坝镇",
+  "parentDistrictAdcode": "620724",
+  "center": [
+   99.40188,
+   39.15248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072457",
+  "name": "骆驼城镇",
+  "parentDistrictAdcode": "620724",
+  "center": [
+   99.62777,
+   39.3521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072458",
+  "name": "合黎镇",
+  "parentDistrictAdcode": "620724",
+  "center": [
+   99.85121,
+   39.39213
+  ],
+  "radiusMeters": 3000
+ }
+]

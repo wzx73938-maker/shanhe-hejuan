@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "51152650",
+  "name": "巡场镇",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.71281,
+   28.45003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152651",
+  "name": "孝儿镇",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.68176,
+   28.26395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152652",
+  "name": "珙泉镇",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.78681,
+   28.37907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152653",
+  "name": "底洞镇",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.82083,
+   28.26849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152654",
+  "name": "沐滩镇",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.66456,
+   28.18342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152655",
+  "name": "石碑",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.94921,
+   28.09199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152656",
+  "name": "曹营镇",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.90814,
+   28.08853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152657",
+  "name": "洛亥镇",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.89897,
+   28.01712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152658",
+  "name": "观斗乡",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.96709,
+   28.01721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152659",
+  "name": "王家镇",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.84359,
+   27.94468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152660",
+  "name": "罗渡乡",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.82955,
+   28.08983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152661",
+  "name": "玉和乡",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.81367,
+   28.21617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152662",
+  "name": "上罗镇",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.80086,
+   28.14377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152663",
+  "name": "仁义",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.72514,
+   28.27928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152664",
+  "name": "下罗",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.73813,
+   28.19638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152665",
+  "name": "洛表镇",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.83759,
+   28.04184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152666",
+  "name": "恒丰",
+  "parentDistrictAdcode": "511526",
+  "center": [
+   104.72285,
+   28.32413
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "15098150",
+  "name": "新城区街道",
+  "parentDistrictAdcode": "150981",
+  "center": [
+   113.15316,
+   40.43861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15098151",
+  "name": "旧城区街道",
+  "parentDistrictAdcode": "150981",
+  "center": [
+   113.16459,
+   40.43981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15098152",
+  "name": "官屯堡乡",
+  "parentDistrictAdcode": "150981",
+  "center": [
+   113.42478,
+   40.37352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15098153",
+  "name": "元山子乡",
+  "parentDistrictAdcode": "150981",
+  "center": [
+   113.47716,
+   40.53654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15098154",
+  "name": "三义泉镇",
+  "parentDistrictAdcode": "150981",
+  "center": [
+   112.8399,
+   40.64041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15098155",
+  "name": "黑土台镇",
+  "parentDistrictAdcode": "150981",
+  "center": [
+   113.41105,
+   40.55862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15098156",
+  "name": "工业区街道",
+  "parentDistrictAdcode": "150981",
+  "center": [
+   113.16666,
+   40.42875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15098157",
+  "name": "北城区街道",
+  "parentDistrictAdcode": "150981",
+  "center": [
+   113.16284,
+   40.44759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15098158",
+  "name": "浑源窑乡",
+  "parentDistrictAdcode": "150981",
+  "center": [
+   113.66675,
+   40.59645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15098159",
+  "name": "红砂坝镇",
+  "parentDistrictAdcode": "150981",
+  "center": [
+   113.20563,
+   40.68337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15098160",
+  "name": "南城区街道",
+  "parentDistrictAdcode": "150981",
+  "center": [
+   113.18487,
+   40.44178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15098161",
+  "name": "隆盛庄镇",
+  "parentDistrictAdcode": "150981",
+  "center": [
+   113.43792,
+   40.70954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15098162",
+  "name": "巨宝庄镇",
+  "parentDistrictAdcode": "150981",
+  "center": [
+   112.99968,
+   40.41657
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "44011350",
+  "name": "南村镇",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.38032,
+   23.0032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011351",
+  "name": "钟村街道",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.31659,
+   22.97678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011352",
+  "name": "广州大学城",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.39383,
+   23.05088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011353",
+  "name": "市桥街道",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.36666,
+   22.94823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011354",
+  "name": "石壁街道",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.29442,
+   22.97526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011355",
+  "name": "大石街道",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.30824,
+   23.02451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011356",
+  "name": "新造镇",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.4177,
+   23.03518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011357",
+  "name": "沙湾街道",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.34635,
+   22.90823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011358",
+  "name": "小谷围街道",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.39867,
+   23.04525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011359",
+  "name": "洛浦街道",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.30912,
+   23.03537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011360",
+  "name": "化龙镇",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.45367,
+   23.04093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011361",
+  "name": "石碁镇",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.43834,
+   22.95248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011362",
+  "name": "大龙街道",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.4303,
+   22.95245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011363",
+  "name": "桥南街道",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.37147,
+   22.92774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011364",
+  "name": "东环街道",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.3635,
+   22.96808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011365",
+  "name": "沙头街道",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.32448,
+   22.93343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011366",
+  "name": "石楼镇",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.48806,
+   22.96885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011367",
+  "name": "长隆万博商务区",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.34398,
+   23.00259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011368",
+  "name": "亚运城",
+  "parentDistrictAdcode": "440113",
+  "center": [
+   113.47626,
+   22.94782
+  ],
+  "radiusMeters": 3000
+ }
+]

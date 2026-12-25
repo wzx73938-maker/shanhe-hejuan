@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "13022450",
+  "name": "倴城镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.66662,
+   39.50649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022451",
+  "name": "司各庄镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.51205,
+   39.44518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022452",
+  "name": "安各庄镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.44932,
+   39.42937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022453",
+  "name": "青坨营镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.4614,
+   39.53957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022454",
+  "name": "南堡镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.31635,
+   39.05414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022455",
+  "name": "扒齿港镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.57425,
+   39.54418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022456",
+  "name": "柏各庄镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.52171,
+   39.3076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022457",
+  "name": "长凝镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.8015,
+   39.58231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022458",
+  "name": "程庄镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.66642,
+   39.56145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022459",
+  "name": "东黄坨镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.48851,
+   39.35101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022460",
+  "name": "方各庄镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.68807,
+   39.46214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022461",
+  "name": "胡各庄镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.65243,
+   39.3961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022462",
+  "name": "马城镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.79231,
+   39.63469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022463",
+  "name": "宋道口镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.77243,
+   39.51201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022464",
+  "name": "坨里镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.65432,
+   39.34489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022465",
+  "name": "姚王庄镇",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.71242,
+   39.38286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022466",
+  "name": "友谊路街道",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.67566,
+   39.50596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022467",
+  "name": "嘴东经济开发区",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.35694,
+   39.04808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13022468",
+  "name": "滦南经济开发区",
+  "parentDistrictAdcode": "130224",
+  "center": [
+   118.63791,
+   39.50795
+  ],
+  "radiusMeters": 3000
+ }
+]

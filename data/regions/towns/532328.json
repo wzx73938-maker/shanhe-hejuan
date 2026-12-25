@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53232850",
+  "name": "黄瓜园镇",
+  "parentDistrictAdcode": "532328",
+  "center": [
+   101.86387,
+   25.81806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232851",
+  "name": "老城乡",
+  "parentDistrictAdcode": "532328",
+  "center": [
+   101.89656,
+   25.61797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232852",
+  "name": "新华乡",
+  "parentDistrictAdcode": "532328",
+  "center": [
+   101.67127,
+   25.71484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232853",
+  "name": "平田乡",
+  "parentDistrictAdcode": "532328",
+  "center": [
+   101.77455,
+   25.75249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232854",
+  "name": "物茂乡",
+  "parentDistrictAdcode": "532328",
+  "center": [
+   101.78975,
+   25.86947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232855",
+  "name": "羊街镇",
+  "parentDistrictAdcode": "532328",
+  "center": [
+   101.92926,
+   25.50121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232856",
+  "name": "姜驿乡",
+  "parentDistrictAdcode": "532328",
+  "center": [
+   101.91033,
+   26.0685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232857",
+  "name": "凉山乡",
+  "parentDistrictAdcode": "532328",
+  "center": [
+   101.96269,
+   25.7375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232858",
+  "name": "元马镇",
+  "parentDistrictAdcode": "532328",
+  "center": [
+   101.87641,
+   25.70302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232859",
+  "name": "江边乡",
+  "parentDistrictAdcode": "532328",
+  "center": [
+   101.87514,
+   25.90215
+  ],
+  "radiusMeters": 3000
+ }
+]

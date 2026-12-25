@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "52263050",
+  "name": "南宫镇",
+  "parentDistrictAdcode": "522630",
+  "center": [
+   108.40924,
+   26.49517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263051",
+  "name": "排羊乡",
+  "parentDistrictAdcode": "522630",
+  "center": [
+   108.23033,
+   26.58911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263052",
+  "name": "方召镇",
+  "parentDistrictAdcode": "522630",
+  "center": [
+   108.391,
+   26.65303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263053",
+  "name": "台盘乡",
+  "parentDistrictAdcode": "522630",
+  "center": [
+   108.16113,
+   26.67429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263054",
+  "name": "施洞镇",
+  "parentDistrictAdcode": "522630",
+  "center": [
+   108.33223,
+   26.85632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263055",
+  "name": "萃文街道",
+  "parentDistrictAdcode": "522630",
+  "center": [
+   108.30773,
+   26.67431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263056",
+  "name": "革一镇",
+  "parentDistrictAdcode": "522630",
+  "center": [
+   108.17667,
+   26.75595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263057",
+  "name": "老屯乡",
+  "parentDistrictAdcode": "522630",
+  "center": [
+   108.30733,
+   26.8059
+  ],
+  "radiusMeters": 3000
+ }
+]

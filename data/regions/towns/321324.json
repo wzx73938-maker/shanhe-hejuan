@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "32132450",
+  "name": "朱湖镇",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.31644,
+   33.54397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132451",
+  "name": "双沟镇",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.18736,
+   33.22783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132452",
+  "name": "金锁镇",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.30322,
+   33.62132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132453",
+  "name": "梅花镇",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.19598,
+   33.59612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132454",
+  "name": "龙集镇",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.5356,
+   33.40247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132455",
+  "name": "界集镇",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.40974,
+   33.55265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132456",
+  "name": "孙园镇",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.37021,
+   33.38936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132457",
+  "name": "临淮镇",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.41851,
+   33.23423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132458",
+  "name": "石集乡",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.26342,
+   33.37595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132459",
+  "name": "车门乡",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.13642,
+   33.42471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132460",
+  "name": "半城镇",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.39756,
+   33.35382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132461",
+  "name": "归仁镇",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.19657,
+   33.66669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132462",
+  "name": "上塘镇",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.04681,
+   33.35585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132463",
+  "name": "魏营镇",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.11517,
+   33.33844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132464",
+  "name": "天岗湖乡",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   117.9983,
+   33.23182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132465",
+  "name": "洪泽湖农场",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.40965,
+   33.4074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132466",
+  "name": "瑶沟乡",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.18776,
+   33.40932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132467",
+  "name": "青阳街道",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.21867,
+   33.45411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132468",
+  "name": "重岗街道",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.2066,
+   33.49312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132469",
+  "name": "大楼街道",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.24104,
+   33.47108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132470",
+  "name": "五里江农场",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.21122,
+   33.50293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32132471",
+  "name": "四河",
+  "parentDistrictAdcode": "321324",
+  "center": [
+   118.15073,
+   33.17512
+  ],
+  "radiusMeters": 3000
+ }
+]

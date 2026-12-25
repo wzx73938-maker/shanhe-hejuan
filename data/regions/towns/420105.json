@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "42010550",
+  "name": "建桥街道",
+  "parentDistrictAdcode": "420105",
+  "center": [
+   114.26611,
+   30.54968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010551",
+  "name": "四新街道",
+  "parentDistrictAdcode": "420105",
+  "center": [
+   114.2196,
+   30.51861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010552",
+  "name": "晴川街道",
+  "parentDistrictAdcode": "420105",
+  "center": [
+   114.26635,
+   30.55533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010553",
+  "name": "龙阳街道",
+  "parentDistrictAdcode": "420105",
+  "center": [
+   114.20501,
+   30.55327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010554",
+  "name": "鹦鹉街道",
+  "parentDistrictAdcode": "420105",
+  "center": [
+   114.26683,
+   30.53769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010555",
+  "name": "五里墩街道",
+  "parentDistrictAdcode": "420105",
+  "center": [
+   114.24242,
+   30.5535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010556",
+  "name": "洲头街道",
+  "parentDistrictAdcode": "420105",
+  "center": [
+   114.25415,
+   30.52094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010557",
+  "name": "琴断口街道",
+  "parentDistrictAdcode": "420105",
+  "center": [
+   114.2181,
+   30.55583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010558",
+  "name": "江汉二桥街道",
+  "parentDistrictAdcode": "420105",
+  "center": [
+   114.20941,
+   30.56682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010559",
+  "name": "江堤街道",
+  "parentDistrictAdcode": "420105",
+  "center": [
+   114.24019,
+   30.52813
+  ],
+  "radiusMeters": 3000
+ }
+]

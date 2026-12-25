@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "15042350",
+  "name": "幸福之路苏木 ᠵᠢᠷᠭᠠᠯ ᠤᠨ ᠵᠠᠮ",
+  "parentDistrictAdcode": "150423",
+  "center": [
+   118.93453,
+   43.81382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042351",
+  "name": "大板镇 ᠳ᠋ᠠᠪᠠᠨ",
+  "parentDistrictAdcode": "150423",
+  "center": [
+   118.65331,
+   43.52439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042352",
+  "name": "宝日勿苏镇 ᠪᠣᠷᠣᠤ᠋ᠰᠤ",
+  "parentDistrictAdcode": "150423",
+  "center": [
+   119.4995,
+   43.51352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042353",
+  "name": "赛罕街道 ᠰᠠᠢᠬᠠᠨ",
+  "parentDistrictAdcode": "150423",
+  "center": [
+   118.67683,
+   43.51989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042354",
+  "name": "达尔罕街道 ᠳᠠᠷᠬᠠᠨ",
+  "parentDistrictAdcode": "150423",
+  "center": [
+   118.68522,
+   43.5352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042355",
+  "name": "巴彦琥硕镇 ᠪᠠᠶᠠᠨᠬᠤᠰᠢᠭᠤ",
+  "parentDistrictAdcode": "150423",
+  "center": [
+   118.57672,
+   43.86094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042356",
+  "name": "西拉沐沦苏木 ᠰᠢᠷᠠᠮᠥ᠋ᠷᠡᠨ",
+  "parentDistrictAdcode": "150423",
+  "center": [
+   119.81859,
+   43.46349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042357",
+  "name": "巴彦塔拉苏木",
+  "parentDistrictAdcode": "150423",
+  "center": [
+   118.76267,
+   43.61174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042358",
+  "name": "查干沐沦苏木 ᠴᠠᠭᠠᠨᠮᠥ᠋ᠷᠡᠨ",
+  "parentDistrictAdcode": "150423",
+  "center": [
+   118.5123,
+   43.71932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042359",
+  "name": "索博日嘎镇 ᠰᠤᠪᠤᠷᠠᠭ᠎ᠠ",
+  "parentDistrictAdcode": "150423",
+  "center": [
+   118.51271,
+   44.2016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042360",
+  "name": "查干诺尔镇 ᠴᠠᠭᠠᠨᠨᠠᠭᠤᠷ",
+  "parentDistrictAdcode": "150423",
+  "center": [
+   119.12752,
+   43.45496
+  ],
+  "radiusMeters": 3000
+ }
+]

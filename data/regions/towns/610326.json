@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "61032650",
+  "name": "常兴镇",
+  "parentDistrictAdcode": "610326",
+  "center": [
+   107.83837,
+   34.26626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032651",
+  "name": "横渠镇",
+  "parentDistrictAdcode": "610326",
+  "center": [
+   107.96864,
+   34.19414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032652",
+  "name": "汤峪镇",
+  "parentDistrictAdcode": "610326",
+  "center": [
+   107.8788,
+   34.14824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032653",
+  "name": "槐芽镇",
+  "parentDistrictAdcode": "610326",
+  "center": [
+   107.87802,
+   34.20747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032654",
+  "name": "营头镇",
+  "parentDistrictAdcode": "610326",
+  "center": [
+   107.75762,
+   34.15936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032655",
+  "name": "齐镇",
+  "parentDistrictAdcode": "610326",
+  "center": [
+   107.71538,
+   34.21101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032656",
+  "name": "金渠镇",
+  "parentDistrictAdcode": "610326",
+  "center": [
+   107.78784,
+   34.20889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032657",
+  "name": "首善街道",
+  "parentDistrictAdcode": "610326",
+  "center": [
+   107.75632,
+   34.26901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032658",
+  "name": "太白山新区",
+  "parentDistrictAdcode": "610326",
+  "center": [
+   107.90647,
+   34.13537
+  ],
+  "radiusMeters": 3000
+ }
+]

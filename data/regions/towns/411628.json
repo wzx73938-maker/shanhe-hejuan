@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "41162850",
+  "name": "玄武镇",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.27429,
+   33.97547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162851",
+  "name": "马铺镇",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.55424,
+   34.00124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162852",
+  "name": "试量镇",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.23526,
+   33.86162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162853",
+  "name": "辛集镇",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.13691,
+   33.87716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162854",
+  "name": "高集乡",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.21867,
+   33.93841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162855",
+  "name": "观堂镇",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.44182,
+   33.78141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162856",
+  "name": "谷阳街道",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.47372,
+   33.85576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162857",
+  "name": "贾滩镇",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.48671,
+   33.95105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162858",
+  "name": "卫真街道",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.49877,
+   33.87056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162859",
+  "name": "鸣鹿街道",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.45951,
+   33.87738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162860",
+  "name": "穆店乡",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.38486,
+   33.93426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162861",
+  "name": "邱集乡",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.27365,
+   33.90258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162862",
+  "name": "任集乡",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.15178,
+   33.81299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162863",
+  "name": "生铁冢镇",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.37684,
+   33.81282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162864",
+  "name": "宋河镇",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.61441,
+   34.04863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162865",
+  "name": "太清宫镇",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.55942,
+   33.85816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162866",
+  "name": "唐集乡",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.12583,
+   33.92515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162867",
+  "name": "王皮溜镇",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.52456,
+   33.7822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162868",
+  "name": "涡北镇",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.49568,
+   33.89111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162869",
+  "name": "杨湖口镇",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.38595,
+   33.9694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162870",
+  "name": "张店镇",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.27864,
+   33.79386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162871",
+  "name": "赵村乡",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.34779,
+   33.86879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162872",
+  "name": "郑家集乡",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.5884,
+   33.80938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162873",
+  "name": "真源街道",
+  "parentDistrictAdcode": "411628",
+  "center": [
+   115.48769,
+   33.86005
+  ],
+  "radiusMeters": 3000
+ }
+]

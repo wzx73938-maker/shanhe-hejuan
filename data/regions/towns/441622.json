@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "44162250",
+  "name": "老隆镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.25604,
+   24.10021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162251",
+  "name": "车田镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.29123,
+   24.43078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162252",
+  "name": "上坪镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.45077,
+   24.70038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162253",
+  "name": "细坳镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.26364,
+   24.68958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162254",
+  "name": "黄石镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.26225,
+   24.32521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162255",
+  "name": "义都镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.14238,
+   24.1549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162256",
+  "name": "鹤市镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.364,
+   24.00596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162257",
+  "name": "通衢镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.38367,
+   24.04369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162258",
+  "name": "登云镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.39659,
+   24.06393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162259",
+  "name": "贝岭镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.34238,
+   24.59285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162260",
+  "name": "麻布岗镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.41704,
+   24.58738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162261",
+  "name": "丰稔镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.32959,
+   24.17248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162262",
+  "name": "赤光镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.43597,
+   24.38442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162263",
+  "name": "黎咀镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.33087,
+   24.33856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162264",
+  "name": "龙母镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.4393,
+   24.25714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162265",
+  "name": "岩镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.45349,
+   24.48782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162266",
+  "name": "新田镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.52598,
+   24.45338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162267",
+  "name": "廻龙镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.53044,
+   24.36839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162268",
+  "name": "铁场镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.49598,
+   24.16174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162269",
+  "name": "田心镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.49556,
+   24.26154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162270",
+  "name": "四都镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.25236,
+   24.20538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162271",
+  "name": "佗城镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.1905,
+   24.05743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162272",
+  "name": "黄布镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.30482,
+   23.97708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162273",
+  "name": "紫市镇",
+  "parentDistrictAdcode": "441622",
+  "center": [
+   115.35943,
+   23.93497
+  ],
+  "radiusMeters": 3000
+ }
+]

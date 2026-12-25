@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "61072650",
+  "name": "太阳岭镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   105.97466,
+   33.09065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072651",
+  "name": "舒家坝镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   106.17087,
+   32.89009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072652",
+  "name": "铁锁关镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   106.41666,
+   32.87047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072653",
+  "name": "毛坝河镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   106.34049,
+   32.68252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072654",
+  "name": "燕子砭镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   105.93508,
+   32.91439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072655",
+  "name": "汉源街道",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   106.25344,
+   32.82382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072656",
+  "name": "巨亭镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   106.08889,
+   33.0431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072657",
+  "name": "青木川镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   105.57133,
+   32.82862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072658",
+  "name": "二郎坝镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   106.45799,
+   32.8127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072659",
+  "name": "代家坝镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   106.17847,
+   33.01261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072660",
+  "name": "广坪镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   105.71152,
+   32.78977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072661",
+  "name": "胡家坝镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   106.47194,
+   32.97614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072662",
+  "name": "禅家岩镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   106.43196,
+   32.72652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072663",
+  "name": "阳平关镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   106.05667,
+   32.96831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072664",
+  "name": "大安镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   106.30163,
+   33.05583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072665",
+  "name": "安乐河镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   105.78287,
+   32.82096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072666",
+  "name": "巴山镇",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   106.23543,
+   32.73313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072667",
+  "name": "高寨子街道",
+  "parentDistrictAdcode": "610726",
+  "center": [
+   106.33921,
+   32.84303
+  ],
+  "radiusMeters": 3000
+ }
+]

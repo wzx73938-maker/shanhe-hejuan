@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "61033050",
+  "name": "黄牛铺镇",
+  "parentDistrictAdcode": "610330",
+  "center": [
+   106.83253,
+   34.19654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033051",
+  "name": "红花铺镇",
+  "parentDistrictAdcode": "610330",
+  "center": [
+   106.75589,
+   34.13449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033052",
+  "name": "凤州镇",
+  "parentDistrictAdcode": "610330",
+  "center": [
+   106.65031,
+   33.96803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033053",
+  "name": "留凤关镇",
+  "parentDistrictAdcode": "610330",
+  "center": [
+   106.62765,
+   33.81455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033054",
+  "name": "平木镇",
+  "parentDistrictAdcode": "610330",
+  "center": [
+   107.03519,
+   33.97815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033055",
+  "name": "河口镇",
+  "parentDistrictAdcode": "610330",
+  "center": [
+   106.81366,
+   33.95679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033056",
+  "name": "坪坎镇",
+  "parentDistrictAdcode": "610330",
+  "center": [
+   107.00041,
+   33.85885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033057",
+  "name": "唐藏镇",
+  "parentDistrictAdcode": "610330",
+  "center": [
+   106.58576,
+   34.08558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033058",
+  "name": "双石铺镇",
+  "parentDistrictAdcode": "610330",
+  "center": [
+   106.52503,
+   33.92062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033059",
+  "name": "辛家山林业场",
+  "parentDistrictAdcode": "610330",
+  "center": [
+   106.60053,
+   34.19923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61033060",
+  "name": "马头滩林业场",
+  "parentDistrictAdcode": "610330",
+  "center": [
+   106.99293,
+   34.21913
+  ],
+  "radiusMeters": 3000
+ }
+]

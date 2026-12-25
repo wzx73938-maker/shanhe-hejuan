@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "65302450",
+  "name": "巴音库鲁提镇 بايقۇرۇت",
+  "parentDistrictAdcode": "653024",
+  "center": [
+   75.55104,
+   39.94337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302451",
+  "name": "乌鲁克恰提乡 ئۇلۇغچات يېزىسى / كۅنۅۅ ۇلۇۇچات",
+  "parentDistrictAdcode": "653024",
+  "center": [
+   74.33837,
+   39.82144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302452",
+  "name": "波斯坦铁列克乡 بوستانتېرەك / بوستونتەرەك",
+  "parentDistrictAdcode": "653024",
+  "center": [
+   75.08335,
+   39.25016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302453",
+  "name": "康苏镇 كانسۇ / كەنسۇۇ",
+  "parentDistrictAdcode": "653024",
+  "center": [
+   75.02861,
+   39.72641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302454",
+  "name": "吾合沙鲁乡 ئوقسالۇر / وقسالىر",
+  "parentDistrictAdcode": "653024",
+  "center": [
+   74.79076,
+   39.6751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302455",
+  "name": "吉根乡 جىغىن / جىعىن",
+  "parentDistrictAdcode": "653024",
+  "center": [
+   74.09288,
+   39.81633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302456",
+  "name": "黑孜韦乡 قىزىلئوي / قىزىلوي",
+  "parentDistrictAdcode": "653024",
+  "center": [
+   75.18894,
+   39.71232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302457",
+  "name": "托云乡 تويۇن",
+  "parentDistrictAdcode": "653024",
+  "center": [
+   75.33053,
+   40.16504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302458",
+  "name": "膘尔托阔依乡 بۆرىتوقاي / بۅرۉتوقوي",
+  "parentDistrictAdcode": "653024",
+  "center": [
+   75.08496,
+   39.32286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302459",
+  "name": "铁列克乡 تېرەك / تەرەك",
+  "parentDistrictAdcode": "653024",
+  "center": [
+   75.78901,
+   40.03949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302460",
+  "name": "乌恰镇 ئۇلۇغچات بازىرى / ۇلۇۇچات شاارچاسى",
+  "parentDistrictAdcode": "653024",
+  "center": [
+   75.259,
+   39.71357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302461",
+  "name": "兴边镇",
+  "parentDistrictAdcode": "653024",
+  "center": [
+   75.60341,
+   39.81814
+  ],
+  "radiusMeters": 3000
+ }
+]

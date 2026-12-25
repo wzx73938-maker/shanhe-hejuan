@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "37172850",
+  "name": "焦园乡",
+  "parentDistrictAdcode": "371728",
+  "center": [
+   114.9486,
+   35.00773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172851",
+  "name": "陆圈镇",
+  "parentDistrictAdcode": "371728",
+  "center": [
+   115.20497,
+   35.26919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172852",
+  "name": "武胜桥镇",
+  "parentDistrictAdcode": "371728",
+  "center": [
+   115.18098,
+   35.32088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172853",
+  "name": "菜园集镇",
+  "parentDistrictAdcode": "371728",
+  "center": [
+   115.13116,
+   35.37346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172854",
+  "name": "沙窝镇",
+  "parentDistrictAdcode": "371728",
+  "center": [
+   115.02675,
+   35.2214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172855",
+  "name": "刘楼镇",
+  "parentDistrictAdcode": "371728",
+  "center": [
+   114.96819,
+   35.15238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172856",
+  "name": "长兴集乡",
+  "parentDistrictAdcode": "371728",
+  "center": [
+   114.94929,
+   35.1689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172857",
+  "name": "东明集镇",
+  "parentDistrictAdcode": "371728",
+  "center": [
+   115.13687,
+   35.16759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172858",
+  "name": "小井镇",
+  "parentDistrictAdcode": "371728",
+  "center": [
+   115.05357,
+   35.09468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172859",
+  "name": "三春集镇",
+  "parentDistrictAdcode": "371728",
+  "center": [
+   114.98504,
+   35.04311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172860",
+  "name": "马头镇",
+  "parentDistrictAdcode": "371728",
+  "center": [
+   115.1014,
+   35.03378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172861",
+  "name": "大屯镇",
+  "parentDistrictAdcode": "371728",
+  "center": [
+   115.21352,
+   35.13295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172862",
+  "name": "渔沃街道",
+  "parentDistrictAdcode": "371728",
+  "center": [
+   115.11317,
+   35.26993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172863",
+  "name": "城关街道",
+  "parentDistrictAdcode": "371728",
+  "center": [
+   115.11405,
+   35.30763
+  ],
+  "radiusMeters": 3000
+ }
+]

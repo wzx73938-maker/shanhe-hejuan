@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "13070550",
+  "name": "李家堡乡",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.39782,
+   40.69089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070551",
+  "name": "庞家堡镇",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.41703,
+   40.67035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070552",
+  "name": "赵川镇",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.35245,
+   40.68294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070553",
+  "name": "贾家营镇",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.21782,
+   40.61591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070554",
+  "name": "深井镇",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   114.8368,
+   40.40375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070555",
+  "name": "河子西镇",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.02232,
+   40.6187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070556",
+  "name": "春光乡",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.05361,
+   40.65968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070557",
+  "name": "顾家营镇",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.14966,
+   40.55053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070558",
+  "name": "洋河南镇",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.03703,
+   40.574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070559",
+  "name": "江家屯镇",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   114.95146,
+   40.60898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070560",
+  "name": "塔儿村乡",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   114.8894,
+   40.58946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070561",
+  "name": "崞村镇",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.01662,
+   40.48687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070562",
+  "name": "王家湾乡",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   114.85018,
+   40.26524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070563",
+  "name": "大北街街道",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.07507,
+   40.64522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070564",
+  "name": "工业街街道",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.09069,
+   40.59189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070565",
+  "name": "皇城街道",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.04253,
+   40.62406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070566",
+  "name": "建国街街道",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.09436,
+   40.61226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070567",
+  "name": "南大街街道",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.05081,
+   40.607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070568",
+  "name": "南关街道",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.05521,
+   40.59472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070569",
+  "name": "天泰寺街道",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.04955,
+   40.61272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070570",
+  "name": "侯家庙镇",
+  "parentDistrictAdcode": "130705",
+  "center": [
+   115.1154,
+   40.59444
+  ],
+  "radiusMeters": 3000
+ }
+]

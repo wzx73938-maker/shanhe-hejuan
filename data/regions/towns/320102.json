@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "32010201",
+  "name": "孝陵卫街道",
+  "parentDistrictAdcode": "320102",
+  "center": [
+   118.86,
+   32.04
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010202",
+  "name": "玄武门街道",
+  "parentDistrictAdcode": "320102",
+  "center": [
+   118.79,
+   32.07
+  ],
+  "radiusMeters": 2500
+ },
+ {
+  "adcode": "32010203",
+  "name": "梅园新村街道",
+  "parentDistrictAdcode": "320102",
+  "center": [
+   118.8,
+   32.05
+  ],
+  "radiusMeters": 2500
+ },
+ {
+  "adcode": "32010250",
+  "name": "新街口街道",
+  "parentDistrictAdcode": "320102",
+  "center": [
+   118.78914,
+   32.05365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010251",
+  "name": "锁金村街道",
+  "parentDistrictAdcode": "320102",
+  "center": [
+   118.81646,
+   32.07176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010252",
+  "name": "红山街道",
+  "parentDistrictAdcode": "320102",
+  "center": [
+   118.82954,
+   32.10235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010253",
+  "name": "玄武湖街道",
+  "parentDistrictAdcode": "320102",
+  "center": [
+   118.82383,
+   32.07267
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "65432450",
+  "name": "铁热克提乡 تەرەكتى",
+  "parentDistrictAdcode": "654324",
+  "center": [
+   86.70374,
+   48.47579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432451",
+  "name": "兵团一八五团 185-تۋان الاڭىنداعى",
+  "parentDistrictAdcode": "654324",
+  "center": [
+   85.61,
+   48.13987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432452",
+  "name": "加依勒玛乡 جايىلما",
+  "parentDistrictAdcode": "654324",
+  "center": [
+   86.43994,
+   48.10073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432453",
+  "name": "齐巴尔镇 شىبار",
+  "parentDistrictAdcode": "654324",
+  "center": [
+   86.1601,
+   47.89422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432454",
+  "name": "库勒拜镇 كولباي",
+  "parentDistrictAdcode": "654324",
+  "center": [
+   86.32837,
+   48.0902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432455",
+  "name": "萨尔布拉克镇 ساربۇلاق",
+  "parentDistrictAdcode": "654324",
+  "center": [
+   86.02666,
+   48.17705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432456",
+  "name": "阿克齐镇 اقشي",
+  "parentDistrictAdcode": "654324",
+  "center": [
+   86.42798,
+   48.05898
+  ],
+  "radiusMeters": 3000
+ }
+]

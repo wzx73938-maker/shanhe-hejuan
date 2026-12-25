@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "32011350",
+  "name": "八卦洲街道",
+  "parentDistrictAdcode": "320113",
+  "center": [
+   118.81907,
+   32.17257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011351",
+  "name": "龙潭街道",
+  "parentDistrictAdcode": "320113",
+  "center": [
+   119.06762,
+   32.18657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011352",
+  "name": "西岗街道",
+  "parentDistrictAdcode": "320113",
+  "center": [
+   119.01058,
+   32.14217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011353",
+  "name": "仙林街道",
+  "parentDistrictAdcode": "320113",
+  "center": [
+   118.92097,
+   32.09851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011354",
+  "name": "栖霞街道",
+  "parentDistrictAdcode": "320113",
+  "center": [
+   118.93273,
+   32.15336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011355",
+  "name": "尧化街道",
+  "parentDistrictAdcode": "320113",
+  "center": [
+   118.88041,
+   32.114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011356",
+  "name": "迈皋桥街道",
+  "parentDistrictAdcode": "320113",
+  "center": [
+   118.85292,
+   32.10748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011357",
+  "name": "燕子矶街道",
+  "parentDistrictAdcode": "320113",
+  "center": [
+   118.82025,
+   32.1365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011358",
+  "name": "马群街道",
+  "parentDistrictAdcode": "320113",
+  "center": [
+   118.88768,
+   32.07437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011359",
+  "name": "八卦花园",
+  "parentDistrictAdcode": "320113",
+  "center": [
+   118.8239,
+   32.17156
+  ],
+  "radiusMeters": 3000
+ }
+]

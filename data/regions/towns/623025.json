@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "62302550",
+  "name": "欧拉秀玛乡 དངུལ་རྭ་ཞོལ་མ།",
+  "parentDistrictAdcode": "623025",
+  "center": [
+   101.11863,
+   34.24013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302551",
+  "name": "齐哈玛镇 ཆུ་ཁ་མ།",
+  "parentDistrictAdcode": "623025",
+  "center": [
+   101.95539,
+   33.39859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302552",
+  "name": "采日玛镇 མཚེ་རུ་མ།",
+  "parentDistrictAdcode": "623025",
+  "center": [
+   102.0982,
+   33.36335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302553",
+  "name": "阿万仓镇 དབལ་བན་ཚང་།",
+  "parentDistrictAdcode": "623025",
+  "center": [
+   101.69896,
+   33.76919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302554",
+  "name": "木西合乡 མུར་བྱེག",
+  "parentDistrictAdcode": "623025",
+  "center": [
+   101.2457,
+   33.75366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302555",
+  "name": "曼日玛镇 སྨད་མ།",
+  "parentDistrictAdcode": "623025",
+  "center": [
+   102.07164,
+   33.64995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302556",
+  "name": "欧拉镇 དངུལ་རྭ།",
+  "parentDistrictAdcode": "623025",
+  "center": [
+   101.72367,
+   34.07491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302557",
+  "name": "尼玛镇 ཉིན་མ།",
+  "parentDistrictAdcode": "623025",
+  "center": [
+   102.07668,
+   33.99486
+  ],
+  "radiusMeters": 3000
+ }
+]

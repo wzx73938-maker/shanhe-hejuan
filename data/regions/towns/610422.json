@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "61042250",
+  "name": "西阳镇",
+  "parentDistrictAdcode": "610422",
+  "center": [
+   109.01153,
+   34.65967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042251",
+  "name": "陂西镇",
+  "parentDistrictAdcode": "610422",
+  "center": [
+   109.11445,
+   34.61859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042252",
+  "name": "大程镇",
+  "parentDistrictAdcode": "610422",
+  "center": [
+   109.0889,
+   34.66839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042253",
+  "name": "独李镇",
+  "parentDistrictAdcode": "610422",
+  "center": [
+   109.08286,
+   34.63223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042254",
+  "name": "渠岸镇",
+  "parentDistrictAdcode": "610422",
+  "center": [
+   108.98871,
+   34.62035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042255",
+  "name": "陵前镇",
+  "parentDistrictAdcode": "610422",
+  "center": [
+   108.9886,
+   34.75972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042256",
+  "name": "嵯峨镇",
+  "parentDistrictAdcode": "610422",
+  "center": [
+   108.90834,
+   34.7196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042257",
+  "name": "新兴镇",
+  "parentDistrictAdcode": "610422",
+  "center": [
+   108.89239,
+   34.77468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042258",
+  "name": "城关街道",
+  "parentDistrictAdcode": "610422",
+  "center": [
+   108.94254,
+   34.61284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042259",
+  "name": "鲁桥镇",
+  "parentDistrictAdcode": "610422",
+  "center": [
+   108.92734,
+   34.6857
+  ],
+  "radiusMeters": 3000
+ }
+]

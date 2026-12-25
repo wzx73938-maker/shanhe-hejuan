@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "53232350",
+  "name": "共和镇",
+  "parentDistrictAdcode": "532323",
+  "center": [
+   101.54305,
+   25.3136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232351",
+  "name": "新桥镇",
+  "parentDistrictAdcode": "532323",
+  "center": [
+   101.59536,
+   25.36181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232352",
+  "name": "安乐乡",
+  "parentDistrictAdcode": "532323",
+  "center": [
+   101.66845,
+   25.46982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232353",
+  "name": "凤屯镇",
+  "parentDistrictAdcode": "532323",
+  "center": [
+   101.46001,
+   25.25002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232354",
+  "name": "江坡镇",
+  "parentDistrictAdcode": "532323",
+  "center": [
+   101.62137,
+   25.26638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232355",
+  "name": "蟠猫乡",
+  "parentDistrictAdcode": "532323",
+  "center": [
+   101.55342,
+   25.48968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232356",
+  "name": "戌街乡",
+  "parentDistrictAdcode": "532323",
+  "center": [
+   101.67247,
+   25.57689
+  ],
+  "radiusMeters": 3000
+ }
+]

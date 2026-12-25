@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "42108150",
+  "name": "调关镇",
+  "parentDistrictAdcode": "421081",
+  "center": [
+   112.63203,
+   29.68851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108151",
+  "name": "东升镇",
+  "parentDistrictAdcode": "421081",
+  "center": [
+   112.52842,
+   29.71417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108152",
+  "name": "高基庙镇",
+  "parentDistrictAdcode": "421081",
+  "center": [
+   112.4315,
+   29.63926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108153",
+  "name": "高陵镇",
+  "parentDistrictAdcode": "421081",
+  "center": [
+   112.32298,
+   29.72641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108154",
+  "name": "横沟市镇",
+  "parentDistrictAdcode": "421081",
+  "center": [
+   112.55588,
+   29.90013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108155",
+  "name": "久合垸乡",
+  "parentDistrictAdcode": "421081",
+  "center": [
+   112.38491,
+   29.60325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108156",
+  "name": "南口镇",
+  "parentDistrictAdcode": "421081",
+  "center": [
+   112.33177,
+   29.74571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108157",
+  "name": "大垸镇",
+  "parentDistrictAdcode": "421081",
+  "center": [
+   112.47662,
+   29.83553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108158",
+  "name": "桃花山镇",
+  "parentDistrictAdcode": "421081",
+  "center": [
+   112.69319,
+   29.65211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108159",
+  "name": "团山寺镇",
+  "parentDistrictAdcode": "421081",
+  "center": [
+   112.32455,
+   29.59992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108160",
+  "name": "小河口镇",
+  "parentDistrictAdcode": "421081",
+  "center": [
+   112.62623,
+   29.77579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108161",
+  "name": "新厂镇",
+  "parentDistrictAdcode": "421081",
+  "center": [
+   112.43413,
+   29.89002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108162",
+  "name": "笔架山街道",
+  "parentDistrictAdcode": "421081",
+  "center": [
+   112.40492,
+   29.72601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108163",
+  "name": "绣林街道",
+  "parentDistrictAdcode": "421081",
+  "center": [
+   112.41387,
+   29.71815
+  ],
+  "radiusMeters": 3000
+ }
+]

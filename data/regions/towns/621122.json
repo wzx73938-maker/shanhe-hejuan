@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "62112250",
+  "name": "菜子镇",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.47656,
+   34.98907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112251",
+  "name": "和平乡",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.8207,
+   34.97441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112252",
+  "name": "文峰镇",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.70021,
+   34.94939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112253",
+  "name": "永吉乡",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.8453,
+   34.90198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112254",
+  "name": "马河镇",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.60734,
+   35.36845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112255",
+  "name": "通安驿镇",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.68282,
+   35.30322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112256",
+  "name": "云田镇",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.72014,
+   35.10641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112257",
+  "name": "德兴乡",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.4897,
+   35.24376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112258",
+  "name": "福星镇",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.58062,
+   35.18211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112259",
+  "name": "柯寨镇",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.49205,
+   35.11346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112260",
+  "name": "权家湾镇",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.782,
+   35.19184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112261",
+  "name": "首阳镇",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.43507,
+   35.08292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112262",
+  "name": "双泉镇",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.4178,
+   35.13083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112263",
+  "name": "渭阳乡",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.77166,
+   35.08059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112264",
+  "name": "宏伟乡",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.79634,
+   35.2999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112265",
+  "name": "碧岩镇",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.38789,
+   35.02904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112266",
+  "name": "巩昌镇",
+  "parentDistrictAdcode": "621122",
+  "center": [
+   104.64428,
+   35.0047
+  ],
+  "radiusMeters": 3000
+ }
+]

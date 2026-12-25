@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "33072750",
+  "name": "安文街道",
+  "parentDistrictAdcode": "330727",
+  "center": [
+   120.43324,
+   29.0455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072751",
+  "name": "尖山镇",
+  "parentDistrictAdcode": "330727",
+  "center": [
+   120.71869,
+   29.22209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072752",
+  "name": "双溪乡",
+  "parentDistrictAdcode": "330727",
+  "center": [
+   120.51159,
+   29.12336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072753",
+  "name": "大盘镇",
+  "parentDistrictAdcode": "330727",
+  "center": [
+   120.56766,
+   29.00038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072754",
+  "name": "方前镇",
+  "parentDistrictAdcode": "330727",
+  "center": [
+   120.68687,
+   29.04908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072755",
+  "name": "冷水镇",
+  "parentDistrictAdcode": "330727",
+  "center": [
+   120.34999,
+   28.89812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072756",
+  "name": "双峰乡",
+  "parentDistrictAdcode": "330727",
+  "center": [
+   120.46168,
+   28.92265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072757",
+  "name": "仁川镇",
+  "parentDistrictAdcode": "330727",
+  "center": [
+   120.405,
+   28.89765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072758",
+  "name": "新渥街道",
+  "parentDistrictAdcode": "330727",
+  "center": [
+   120.42976,
+   28.97524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072759",
+  "name": "盘峰乡",
+  "parentDistrictAdcode": "330727",
+  "center": [
+   120.54492,
+   28.93631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072760",
+  "name": "玉山镇",
+  "parentDistrictAdcode": "330727",
+  "center": [
+   120.65497,
+   29.23369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072761",
+  "name": "尚湖镇",
+  "parentDistrictAdcode": "330727",
+  "center": [
+   120.66568,
+   29.14204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072762",
+  "name": "九和乡",
+  "parentDistrictAdcode": "330727",
+  "center": [
+   120.61016,
+   29.17414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072763",
+  "name": "窈川乡",
+  "parentDistrictAdcode": "330727",
+  "center": [
+   120.55844,
+   29.09172
+  ],
+  "radiusMeters": 3000
+ }
+]

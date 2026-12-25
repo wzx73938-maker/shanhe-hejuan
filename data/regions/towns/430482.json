@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "43048250",
+  "name": "三角塘镇",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.46291,
+   26.35859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048251",
+  "name": "胜桥镇",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.33528,
+   26.29846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048252",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.6795,
+   26.16281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048253",
+  "name": "天堂山街道",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.31365,
+   26.2342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048254",
+  "name": "柏坊镇",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.48102,
+   26.54677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048255",
+  "name": "洋泉镇",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.26275,
+   26.28395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048256",
+  "name": "大堡乡",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.19132,
+   26.47187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048257",
+  "name": "兰江乡",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.33177,
+   26.39213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048258",
+  "name": "官岭镇",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.23652,
+   26.38948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048259",
+  "name": "宜阳街道",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.39364,
+   26.41588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048260",
+  "name": "培元街道",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.38698,
+   26.39933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048261",
+  "name": "新河镇",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.31973,
+   26.48216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048262",
+  "name": "水口山镇",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.58045,
+   26.58567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048263",
+  "name": "塔山乡",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.27778,
+   26.17864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048264",
+  "name": "庙前镇",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.51698,
+   26.17008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048265",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.42206,
+   26.27693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048266",
+  "name": "荫田镇",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.62656,
+   26.37015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048267",
+  "name": "蓬塘乡",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.53465,
+   26.47292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048268",
+  "name": "烟洲镇",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.65431,
+   26.47652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048269",
+  "name": "罗桥镇",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.47412,
+   26.23953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048270",
+  "name": "泉峰街道",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.39628,
+   26.40208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048271",
+  "name": "西岭镇",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.5926,
+   26.27049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43048272",
+  "name": "曲潭街道",
+  "parentDistrictAdcode": "430482",
+  "center": [
+   112.40482,
+   26.41057
+  ],
+  "radiusMeters": 3000
+ }
+]

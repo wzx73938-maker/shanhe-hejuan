@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "21120450",
+  "name": "杨木林子镇",
+  "parentDistrictAdcode": "211204",
+  "center": [
+   124.16106,
+   42.56752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21120451",
+  "name": "张相镇",
+  "parentDistrictAdcode": "211204",
+  "center": [
+   124.09713,
+   42.54228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21120452",
+  "name": "聂家乡",
+  "parentDistrictAdcode": "211204",
+  "center": [
+   124.37183,
+   42.47208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21120453",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "211204",
+  "center": [
+   124.15761,
+   42.5441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21120454",
+  "name": "向阳街道",
+  "parentDistrictAdcode": "211204",
+  "center": [
+   124.12936,
+   42.54733
+  ],
+  "radiusMeters": 3000
+ }
+]

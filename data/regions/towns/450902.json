@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "45090250",
+  "name": "大塘镇",
+  "parentDistrictAdcode": "450902",
+  "center": [
+   110.14872,
+   22.72121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45090251",
+  "name": "茂林镇",
+  "parentDistrictAdcode": "450902",
+  "center": [
+   110.24293,
+   22.66573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45090252",
+  "name": "城北街道",
+  "parentDistrictAdcode": "450902",
+  "center": [
+   110.14764,
+   22.64707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45090253",
+  "name": "名山街道",
+  "parentDistrictAdcode": "450902",
+  "center": [
+   110.16966,
+   22.65666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45090254",
+  "name": "城西街道",
+  "parentDistrictAdcode": "450902",
+  "center": [
+   110.12988,
+   22.63083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45090255",
+  "name": "南江街道",
+  "parentDistrictAdcode": "450902",
+  "center": [
+   110.15302,
+   22.60928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45090256",
+  "name": "仁厚镇",
+  "parentDistrictAdcode": "450902",
+  "center": [
+   110.05126,
+   22.64691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45090257",
+  "name": "仁东镇",
+  "parentDistrictAdcode": "450902",
+  "center": [
+   110.08499,
+   22.65011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45090258",
+  "name": "玉城街道",
+  "parentDistrictAdcode": "450902",
+  "center": [
+   110.16172,
+   22.62253
+  ],
+  "radiusMeters": 3000
+ }
+]

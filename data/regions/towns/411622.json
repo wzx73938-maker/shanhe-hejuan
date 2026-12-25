@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "41162250",
+  "name": "逍遥镇",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.2632,
+   33.74588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162251",
+  "name": "西夏亭镇",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.3787,
+   33.7438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162252",
+  "name": "艾岗乡",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.3387,
+   33.82405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162253",
+  "name": "东夏亭镇",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.69181,
+   33.87529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162254",
+  "name": "皮营街道",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.62192,
+   33.77729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162255",
+  "name": "清河驿乡",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.67037,
+   33.81019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162256",
+  "name": "迟营镇",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.52251,
+   33.73657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162257",
+  "name": "东王营乡",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.61733,
+   33.71804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162258",
+  "name": "大王庄乡",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.55839,
+   33.71618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162259",
+  "name": "址坊镇",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.16294,
+   33.68421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162260",
+  "name": "奉母镇",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.16894,
+   33.73046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162261",
+  "name": "红花集镇",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.43881,
+   33.85291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162262",
+  "name": "黄桥乡",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.45476,
+   33.76507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162263",
+  "name": "箕子台街道",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.52709,
+   33.80718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162264",
+  "name": "昆山街道",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.55119,
+   33.79842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162265",
+  "name": "李大庄乡",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.5544,
+   33.65397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162266",
+  "name": "聂堆镇",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.55741,
+   33.89222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162267",
+  "name": "田口乡",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.57038,
+   33.83259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162268",
+  "name": "娲城街道",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.52474,
+   33.77673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162269",
+  "name": "西华营镇",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.61936,
+   33.93549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162270",
+  "name": "叶埠口乡",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.48067,
+   33.66948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162271",
+  "name": "华泰街道",
+  "parentDistrictAdcode": "411622",
+  "center": [
+   114.5624,
+   33.80015
+  ],
+  "radiusMeters": 3000
+ }
+]

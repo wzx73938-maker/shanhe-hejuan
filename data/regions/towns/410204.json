@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "41020450",
+  "name": "仙人庄街道",
+  "parentDistrictAdcode": "410204",
+  "center": [
+   114.30814,
+   34.70555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020451",
+  "name": "南苑街道",
+  "parentDistrictAdcode": "410204",
+  "center": [
+   114.31656,
+   34.76671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020452",
+  "name": "五一街道",
+  "parentDistrictAdcode": "410204",
+  "center": [
+   114.33055,
+   34.77899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020453",
+  "name": "相国寺街道",
+  "parentDistrictAdcode": "410204",
+  "center": [
+   114.3554,
+   34.7924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020454",
+  "name": "新华街道",
+  "parentDistrictAdcode": "410204",
+  "center": [
+   114.3545,
+   34.786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020455",
+  "name": "西司门街道",
+  "parentDistrictAdcode": "410204",
+  "center": [
+   114.34212,
+   34.79607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020456",
+  "name": "州桥街道",
+  "parentDistrictAdcode": "410204",
+  "center": [
+   114.34121,
+   34.7862
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "21110250",
+  "name": "陆家乡",
+  "parentDistrictAdcode": "211102",
+  "center": [
+   121.95774,
+   41.176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110251",
+  "name": "东风街道",
+  "parentDistrictAdcode": "211102",
+  "center": [
+   122.06136,
+   41.18731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110252",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "211102",
+  "center": [
+   122.05331,
+   41.20649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110253",
+  "name": "化工街道",
+  "parentDistrictAdcode": "211102",
+  "center": [
+   122.02382,
+   41.19346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110254",
+  "name": "建设街道",
+  "parentDistrictAdcode": "211102",
+  "center": [
+   122.06701,
+   41.18154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110255",
+  "name": "辽河街道",
+  "parentDistrictAdcode": "211102",
+  "center": [
+   122.03571,
+   41.19447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110256",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "211102",
+  "center": [
+   122.04652,
+   41.18699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110257",
+  "name": "双盛街道",
+  "parentDistrictAdcode": "211102",
+  "center": [
+   122.02659,
+   41.20746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21110258",
+  "name": "铁东街道",
+  "parentDistrictAdcode": "211102",
+  "center": [
+   122.07477,
+   41.1965
+  ],
+  "radiusMeters": 3000
+ }
+]

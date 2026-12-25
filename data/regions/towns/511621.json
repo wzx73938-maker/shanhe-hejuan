@@ -1,0 +1,412 @@
+[
+ {
+  "adcode": "51162150",
+  "name": "顾县镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.4668,
+   30.65823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162151",
+  "name": "石垭镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.49792,
+   30.46842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162152",
+  "name": "酉溪镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.2828,
+   30.57047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162153",
+  "name": "坪滩镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.20534,
+   30.49018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162154",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.31675,
+   30.64062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162155",
+  "name": "大佛乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.51064,
+   30.33209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162156",
+  "name": "裕民镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.46108,
+   30.32201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162157",
+  "name": "天平镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.55501,
+   30.69709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162158",
+  "name": "鱼峰乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.51428,
+   30.73511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162159",
+  "name": "镇龙乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.51443,
+   30.55213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162160",
+  "name": "大石乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.51738,
+   30.51426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162161",
+  "name": "花园镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.4663,
+   30.55669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162162",
+  "name": "九龙街道",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.44119,
+   30.53378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162163",
+  "name": "白庙镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.36361,
+   30.54082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162164",
+  "name": "罗渡镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.58967,
+   30.35973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162165",
+  "name": "伏龙镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.62397,
+   30.29175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162166",
+  "name": "团结乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.25737,
+   30.68894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162167",
+  "name": "苟角镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.53195,
+   30.62814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162168",
+  "name": "双鄢乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.41653,
+   30.64233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162169",
+  "name": "新场镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.34768,
+   30.47862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162170",
+  "name": "龙孔镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.2557,
+   30.50434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162171",
+  "name": "排楼乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.27484,
+   30.46066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162172",
+  "name": "镇裕镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.17434,
+   30.53756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162173",
+  "name": "嘉陵乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.15436,
+   30.47013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162174",
+  "name": "西板镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.20537,
+   30.54711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162175",
+  "name": "平安乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.21445,
+   30.58145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162176",
+  "name": "恐龙乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.24482,
+   30.60134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162177",
+  "name": "秦溪镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.23929,
+   30.65524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162178",
+  "name": "同兴镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.18979,
+   30.63349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162179",
+  "name": "石鼓乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.15365,
+   30.55651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162180",
+  "name": "乔家镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.43694,
+   30.44519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162181",
+  "name": "长田乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.48413,
+   30.69712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162182",
+  "name": "东板乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.44544,
+   30.71324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162183",
+  "name": "黄龙乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.3391,
+   30.68777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162184",
+  "name": "粽粑乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.32927,
+   30.56079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162185",
+  "name": "花板乡",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.5312,
+   30.42722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162186",
+  "name": "临溪镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.68865,
+   30.3143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162187",
+  "name": "普安镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.47544,
+   30.3869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162188",
+  "name": "齐福镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.55116,
+   30.39723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162189",
+  "name": "赛龙镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.54548,
+   30.31994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51162190",
+  "name": "中和镇",
+  "parentDistrictAdcode": "511621",
+  "center": [
+   106.65389,
+   30.32404
+  ],
+  "radiusMeters": 3000
+ }
+]

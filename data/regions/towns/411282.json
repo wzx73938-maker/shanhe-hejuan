@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "41128250",
+  "name": "函谷关镇",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   110.91509,
+   34.61157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128251",
+  "name": "大王镇",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   111.02621,
+   34.65743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128252",
+  "name": "阳店镇",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   110.96197,
+   34.5823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128253",
+  "name": "寺河乡",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   111.11335,
+   34.41535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128254",
+  "name": "阳平镇",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   110.67653,
+   34.52129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128255",
+  "name": "豫灵镇",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   110.40115,
+   34.5223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128256",
+  "name": "朱阳镇",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   110.72031,
+   34.32543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128257",
+  "name": "五亩乡",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   110.85654,
+   34.43168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128258",
+  "name": "涧东区管委会",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   110.89581,
+   34.5195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128259",
+  "name": "涧西区管委会",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   110.86998,
+   34.52352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128260",
+  "name": "城关镇",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   110.88876,
+   34.55106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128261",
+  "name": "川口镇",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   110.94034,
+   34.53713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128262",
+  "name": "故县镇",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   110.5502,
+   34.54393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128263",
+  "name": "焦村镇",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   110.84344,
+   34.53014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128264",
+  "name": "灵宝市园艺场",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   111.06588,
+   34.44555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128265",
+  "name": "苏村乡",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   110.94046,
+   34.42522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128266",
+  "name": "西阎乡",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   110.73548,
+   34.57477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128267",
+  "name": "尹庄镇",
+  "parentDistrictAdcode": "411282",
+  "center": [
+   110.90441,
+   34.51605
+  ],
+  "radiusMeters": 3000
+ }
+]

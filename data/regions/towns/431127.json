@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "43112750",
+  "name": "汇源乡",
+  "parentDistrictAdcode": "431127",
+  "center": [
+   112.10266,
+   25.37126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112751",
+  "name": "犁头乡",
+  "parentDistrictAdcode": "431127",
+  "center": [
+   112.10646,
+   25.41321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112752",
+  "name": "祠堂圩镇",
+  "parentDistrictAdcode": "431127",
+  "center": [
+   112.11212,
+   25.51262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112753",
+  "name": "湘江源乡",
+  "parentDistrictAdcode": "431127",
+  "center": [
+   112.10298,
+   25.22401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112754",
+  "name": "荆竹乡",
+  "parentDistrictAdcode": "431127",
+  "center": [
+   111.99408,
+   25.10958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112755",
+  "name": "大桥乡",
+  "parentDistrictAdcode": "431127",
+  "center": [
+   112.12571,
+   25.1109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112756",
+  "name": "楠市镇",
+  "parentDistrictAdcode": "431127",
+  "center": [
+   112.16381,
+   25.50501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112757",
+  "name": "毛俊镇",
+  "parentDistrictAdcode": "431127",
+  "center": [
+   112.29562,
+   25.36051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112758",
+  "name": "所城镇",
+  "parentDistrictAdcode": "431127",
+  "center": [
+   112.15807,
+   25.26327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112759",
+  "name": "浆洞乡",
+  "parentDistrictAdcode": "431127",
+  "center": [
+   112.2694,
+   25.25339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112760",
+  "name": "土市镇",
+  "parentDistrictAdcode": "431127",
+  "center": [
+   112.30744,
+   25.52425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112761",
+  "name": "太平圩镇",
+  "parentDistrictAdcode": "431127",
+  "center": [
+   112.34836,
+   25.46971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112762",
+  "name": "新圩镇",
+  "parentDistrictAdcode": "431127",
+  "center": [
+   112.39475,
+   25.41314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112763",
+  "name": "塔峰镇",
+  "parentDistrictAdcode": "431127",
+  "center": [
+   112.20299,
+   25.37731
+  ],
+  "radiusMeters": 3000
+ }
+]

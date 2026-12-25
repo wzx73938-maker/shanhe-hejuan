@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "32040450",
+  "name": "新闸街道",
+  "parentDistrictAdcode": "320404",
+  "center": [
+   119.89718,
+   31.81669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040451",
+  "name": "北港街道",
+  "parentDistrictAdcode": "320404",
+  "center": [
+   119.89244,
+   31.80661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040452",
+  "name": "西林街道",
+  "parentDistrictAdcode": "320404",
+  "center": [
+   119.89041,
+   31.76086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040453",
+  "name": "五星街道",
+  "parentDistrictAdcode": "320404",
+  "center": [
+   119.90841,
+   31.7884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040454",
+  "name": "永红街道",
+  "parentDistrictAdcode": "320404",
+  "center": [
+   119.93478,
+   31.76891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040455",
+  "name": "南大街街道",
+  "parentDistrictAdcode": "320404",
+  "center": [
+   119.95049,
+   31.77291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040456",
+  "name": "荷花池街道",
+  "parentDistrictAdcode": "320404",
+  "center": [
+   119.94774,
+   31.79291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040457",
+  "name": "邹区镇",
+  "parentDistrictAdcode": "320404",
+  "center": [
+   119.84543,
+   31.79213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040458",
+  "name": "江苏常州钟楼经济开发区",
+  "parentDistrictAdcode": "320404",
+  "center": [
+   119.89549,
+   31.81074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32040459",
+  "name": "江苏省钟楼现代农业产业园区",
+  "parentDistrictAdcode": "320404",
+  "center": [
+   119.7754,
+   31.8003
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "22030250",
+  "name": "孟家岭镇",
+  "parentDistrictAdcode": "220302",
+  "center": [
+   124.69607,
+   43.25856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030251",
+  "name": "北沟街道",
+  "parentDistrictAdcode": "220302",
+  "center": [
+   124.37752,
+   43.18359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030252",
+  "name": "地直街道",
+  "parentDistrictAdcode": "220302",
+  "center": [
+   124.34373,
+   43.17714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030253",
+  "name": "平西乡",
+  "parentDistrictAdcode": "220302",
+  "center": [
+   124.33869,
+   43.18554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030254",
+  "name": "仁兴街道",
+  "parentDistrictAdcode": "220302",
+  "center": [
+   124.36578,
+   43.17753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030255",
+  "name": "英雄街道",
+  "parentDistrictAdcode": "220302",
+  "center": [
+   124.34817,
+   43.16003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030256",
+  "name": "站前街道",
+  "parentDistrictAdcode": "220302",
+  "center": [
+   124.36267,
+   43.1594
+  ],
+  "radiusMeters": 3000
+ }
+]

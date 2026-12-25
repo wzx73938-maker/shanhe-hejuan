@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "51040350",
+  "name": "清香坪街道",
+  "parentDistrictAdcode": "510403",
+  "center": [
+   101.63941,
+   26.59671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51040351",
+  "name": "太平乡",
+  "parentDistrictAdcode": "510403",
+  "center": [
+   101.57115,
+   26.55008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51040352",
+  "name": "格里坪镇",
+  "parentDistrictAdcode": "510403",
+  "center": [
+   101.54995,
+   26.59507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51040353",
+  "name": "河门口街道",
+  "parentDistrictAdcode": "510403",
+  "center": [
+   101.59097,
+   26.59502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51040354",
+  "name": "玉泉街道",
+  "parentDistrictAdcode": "510403",
+  "center": [
+   101.60637,
+   26.59626
+  ],
+  "radiusMeters": 3000
+ }
+]

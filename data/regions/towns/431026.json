@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "43102650",
+  "name": "暖水镇",
+  "parentDistrictAdcode": "431026",
+  "center": [
+   113.70534,
+   25.66556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102651",
+  "name": "大坪镇",
+  "parentDistrictAdcode": "431026",
+  "center": [
+   113.70219,
+   25.4448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102652",
+  "name": "泉水镇",
+  "parentDistrictAdcode": "431026",
+  "center": [
+   113.64903,
+   25.48277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102653",
+  "name": "土桥镇",
+  "parentDistrictAdcode": "431026",
+  "center": [
+   113.72137,
+   25.58292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102654",
+  "name": "三江口镇",
+  "parentDistrictAdcode": "431026",
+  "center": [
+   113.75742,
+   25.36544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102655",
+  "name": "热水镇",
+  "parentDistrictAdcode": "431026",
+  "center": [
+   113.91276,
+   25.5294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102656",
+  "name": "文明乡",
+  "parentDistrictAdcode": "431026",
+  "center": [
+   113.35437,
+   25.53907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102657",
+  "name": "延寿乡",
+  "parentDistrictAdcode": "431026",
+  "center": [
+   113.50049,
+   25.44746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102658",
+  "name": "马桥镇",
+  "parentDistrictAdcode": "431026",
+  "center": [
+   113.60872,
+   25.57637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102659",
+  "name": "卢阳镇",
+  "parentDistrictAdcode": "431026",
+  "center": [
+   113.68402,
+   25.55494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102660",
+  "name": "集益乡",
+  "parentDistrictAdcode": "431026",
+  "center": [
+   113.85772,
+   25.5649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102661",
+  "name": "濠头乡",
+  "parentDistrictAdcode": "431026",
+  "center": [
+   113.81727,
+   25.71527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102662",
+  "name": "井坡镇",
+  "parentDistrictAdcode": "431026",
+  "center": [
+   113.64926,
+   25.4421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102663",
+  "name": "南洞乡",
+  "parentDistrictAdcode": "431026",
+  "center": [
+   113.67919,
+   25.75721
+  ],
+  "radiusMeters": 3000
+ }
+]

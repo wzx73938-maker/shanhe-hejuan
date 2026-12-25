@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "62122750",
+  "name": "江洛镇",
+  "parentDistrictAdcode": "621227",
+  "center": [
+   105.82981,
+   33.88934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122751",
+  "name": "嘉陵镇",
+  "parentDistrictAdcode": "621227",
+  "center": [
+   106.20124,
+   33.6979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122752",
+  "name": "水阳镇",
+  "parentDistrictAdcode": "621227",
+  "center": [
+   106.1042,
+   33.74585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122753",
+  "name": "虞关乡",
+  "parentDistrictAdcode": "621227",
+  "center": [
+   106.17224,
+   33.62995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122754",
+  "name": "伏家镇",
+  "parentDistrictAdcode": "621227",
+  "center": [
+   105.9602,
+   33.8138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122755",
+  "name": "大河店镇",
+  "parentDistrictAdcode": "621227",
+  "center": [
+   106.05524,
+   33.65399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122756",
+  "name": "榆树乡",
+  "parentDistrictAdcode": "621227",
+  "center": [
+   106.01067,
+   33.95802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122757",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "621227",
+  "center": [
+   105.9489,
+   34.09407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122758",
+  "name": "麻沿河镇",
+  "parentDistrictAdcode": "621227",
+  "center": [
+   105.73667,
+   34.07131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122759",
+  "name": "泥阳镇",
+  "parentDistrictAdcode": "621227",
+  "center": [
+   105.82666,
+   33.81575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122760",
+  "name": "永宁镇",
+  "parentDistrictAdcode": "621227",
+  "center": [
+   106.19079,
+   33.83602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122761",
+  "name": "栗川镇",
+  "parentDistrictAdcode": "621227",
+  "center": [
+   105.9486,
+   33.77226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122762",
+  "name": "银杏树镇",
+  "parentDistrictAdcode": "621227",
+  "center": [
+   106.04275,
+   33.80346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122763",
+  "name": "柳林镇",
+  "parentDistrictAdcode": "621227",
+  "center": [
+   106.17215,
+   33.87107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122764",
+  "name": "城关镇",
+  "parentDistrictAdcode": "621227",
+  "center": [
+   106.08553,
+   33.76665
+  ],
+  "radiusMeters": 3000
+ }
+]

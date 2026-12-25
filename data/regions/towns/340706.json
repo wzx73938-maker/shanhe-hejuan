@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "34070650",
+  "name": "钟鸣镇",
+  "parentDistrictAdcode": "340706",
+  "center": [
+   118.05321,
+   30.97575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34070651",
+  "name": "顺安镇",
+  "parentDistrictAdcode": "340706",
+  "center": [
+   117.95561,
+   30.95228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34070652",
+  "name": "新桥矿",
+  "parentDistrictAdcode": "340706",
+  "center": [
+   117.99114,
+   30.93196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34070653",
+  "name": "天门镇",
+  "parentDistrictAdcode": "340706",
+  "center": [
+   117.83991,
+   30.83207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34070654",
+  "name": "胥坝乡",
+  "parentDistrictAdcode": "340706",
+  "center": [
+   117.84537,
+   31.08967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34070655",
+  "name": "五松镇",
+  "parentDistrictAdcode": "340706",
+  "center": [
+   117.80475,
+   30.95834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34070656",
+  "name": "东联镇",
+  "parentDistrictAdcode": "340706",
+  "center": [
+   117.98896,
+   31.00873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34070657",
+  "name": "西联镇",
+  "parentDistrictAdcode": "340706",
+  "center": [
+   117.92252,
+   31.01969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34070658",
+  "name": "老洲乡",
+  "parentDistrictAdcode": "340706",
+  "center": [
+   117.75422,
+   30.9697
+  ],
+  "radiusMeters": 3000
+ }
+]

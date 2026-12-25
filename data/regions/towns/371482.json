@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37148250",
+  "name": "安仁镇",
+  "parentDistrictAdcode": "371482",
+  "center": [
+   116.53212,
+   36.86502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148251",
+  "name": "十里望镇",
+  "parentDistrictAdcode": "371482",
+  "center": [
+   116.60837,
+   36.94314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148252",
+  "name": "市中街道",
+  "parentDistrictAdcode": "371482",
+  "center": [
+   116.66934,
+   36.93464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148253",
+  "name": "伦镇",
+  "parentDistrictAdcode": "371482",
+  "center": [
+   116.57002,
+   36.78387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148254",
+  "name": "房寺镇",
+  "parentDistrictAdcode": "371482",
+  "center": [
+   116.48394,
+   36.92811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148255",
+  "name": "张庄镇",
+  "parentDistrictAdcode": "371482",
+  "center": [
+   116.56395,
+   37.0383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148256",
+  "name": "辛店镇",
+  "parentDistrictAdcode": "371482",
+  "center": [
+   116.68708,
+   37.1052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148257",
+  "name": "辛寨镇",
+  "parentDistrictAdcode": "371482",
+  "center": [
+   116.42767,
+   36.8089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148258",
+  "name": "梁家镇",
+  "parentDistrictAdcode": "371482",
+  "center": [
+   116.66334,
+   37.02277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148259",
+  "name": "李屯",
+  "parentDistrictAdcode": "371482",
+  "center": [
+   116.42107,
+   36.7679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148260",
+  "name": "莒镇",
+  "parentDistrictAdcode": "371482",
+  "center": [
+   116.4731,
+   36.71875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148261",
+  "name": "禹兴街道",
+  "parentDistrictAdcode": "371482",
+  "center": [
+   116.62847,
+   36.9178
+  ],
+  "radiusMeters": 3000
+ }
+]

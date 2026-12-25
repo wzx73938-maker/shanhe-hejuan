@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "37010450",
+  "name": "吴家堡街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.91102,
+   36.69736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010451",
+  "name": "振兴街街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.97902,
+   36.65324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010452",
+  "name": "中大槐树街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.96657,
+   36.65773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010453",
+  "name": "道德街街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.96465,
+   36.65173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010454",
+  "name": "西市场街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.97711,
+   36.66009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010455",
+  "name": "五里沟街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.98004,
+   36.65841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010456",
+  "name": "营市街街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.96296,
+   36.6525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010457",
+  "name": "青年公园街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.98441,
+   36.65371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010458",
+  "name": "南辛庄街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.96514,
+   36.64625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010459",
+  "name": "段店北路街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.94491,
+   36.65464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010460",
+  "name": "张庄路街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.93217,
+   36.65548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010461",
+  "name": "匡山街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.95093,
+   36.67099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010462",
+  "name": "美里湖街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.93196,
+   36.70266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010463",
+  "name": "腊山街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.85062,
+   36.63683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010464",
+  "name": "兴福街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.89016,
+   36.67163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010465",
+  "name": "玉清湖街道",
+  "parentDistrictAdcode": "370104",
+  "center": [
+   116.84964,
+   36.64523
+  ],
+  "radiusMeters": 3000
+ }
+]

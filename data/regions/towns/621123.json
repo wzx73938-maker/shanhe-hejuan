@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "62112350",
+  "name": "路园镇",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   104.31827,
+   35.1088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112351",
+  "name": "五竹镇",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   104.119,
+   35.04941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112352",
+  "name": "会川镇",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   103.98716,
+   35.11246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112353",
+  "name": "莲峰镇",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   104.31488,
+   35.03649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112354",
+  "name": "锹峪镇",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   104.1872,
+   35.07126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112355",
+  "name": "祁家庙镇",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   104.06935,
+   35.12201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112356",
+  "name": "田家河乡",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   103.94505,
+   35.06172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112357",
+  "name": "北寨镇",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   104.33216,
+   35.26962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112358",
+  "name": "庆坪镇",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   104.11582,
+   35.21805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112359",
+  "name": "新寨镇",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   104.18691,
+   35.27932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112360",
+  "name": "上湾镇",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   103.95331,
+   35.16879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112361",
+  "name": "秦祁乡",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   104.25452,
+   35.34713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112362",
+  "name": "峡城乡",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   103.80508,
+   34.99506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112363",
+  "name": "大安乡",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   104.43105,
+   35.33885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112364",
+  "name": "麻家集镇",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   103.85274,
+   35.10268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112365",
+  "name": "清源镇",
+  "parentDistrictAdcode": "621123",
+  "center": [
+   104.21733,
+   35.13219
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "13020750",
+  "name": "大新庄镇",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.3469,
+   39.42063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020751",
+  "name": "小集镇",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.27571,
+   39.46851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020752",
+  "name": "西葛镇",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.20627,
+   39.47382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020753",
+  "name": "黄各庄镇",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.1439,
+   39.47725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020754",
+  "name": "钱营镇",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.37462,
+   39.5684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020755",
+  "name": "唐坊镇",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.02865,
+   39.47076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020756",
+  "name": "胥各庄镇",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.12211,
+   39.57544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020757",
+  "name": "大齐各庄镇",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.28865,
+   39.56271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020758",
+  "name": "汉丰镇",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   117.89557,
+   39.36343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020759",
+  "name": "汉沽管理区",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   117.88089,
+   39.36211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020760",
+  "name": "岔河镇",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.04304,
+   39.58751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020761",
+  "name": "东田庄镇",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   117.93486,
+   39.41754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020762",
+  "name": "黑沿子镇",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.14696,
+   39.22725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020763",
+  "name": "柳树𨟠镇",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.10992,
+   39.35263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020764",
+  "name": "尖字沽乡",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.09828,
+   39.39605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020765",
+  "name": "南孙庄镇",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.00048,
+   39.51875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020766",
+  "name": "王兰庄镇",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.03695,
+   39.43535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020767",
+  "name": "青年路街道",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.10599,
+   39.56924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020768",
+  "name": "兴农街道",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   117.9046,
+   39.35355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020769",
+  "name": "振兴街道",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   117.88573,
+   39.3625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020770",
+  "name": "钱家营矿区街道",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.36922,
+   39.57111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020771",
+  "name": "军垦农场",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.23433,
+   39.3639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020772",
+  "name": "丰南经济开发区",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.09798,
+   39.52567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020773",
+  "name": "丰南沿海工业区",
+  "parentDistrictAdcode": "130207",
+  "center": [
+   118.09009,
+   39.30307
+  ],
+  "radiusMeters": 3000
+ }
+]

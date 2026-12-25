@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "43112350",
+  "name": "尚仁里",
+  "parentDistrictAdcode": "431123",
+  "center": [
+   111.65985,
+   25.88717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112351",
+  "name": "塘底乡",
+  "parentDistrictAdcode": "431123",
+  "center": [
+   111.73239,
+   25.93207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112352",
+  "name": "何家洞镇",
+  "parentDistrictAdcode": "431123",
+  "center": [
+   111.50952,
+   25.89249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112353",
+  "name": "永江",
+  "parentDistrictAdcode": "431123",
+  "center": [
+   111.6016,
+   25.89572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112354",
+  "name": "上梧江乡",
+  "parentDistrictAdcode": "431123",
+  "center": [
+   111.75484,
+   25.85136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112355",
+  "name": "麻江镇",
+  "parentDistrictAdcode": "431123",
+  "center": [
+   111.8718,
+   25.96386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112356",
+  "name": "江村镇",
+  "parentDistrictAdcode": "431123",
+  "center": [
+   111.71763,
+   25.73337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112357",
+  "name": "理家坪乡",
+  "parentDistrictAdcode": "431123",
+  "center": [
+   111.66239,
+   25.65827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112358",
+  "name": "五里牌镇",
+  "parentDistrictAdcode": "431123",
+  "center": [
+   111.63624,
+   26.05873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112359",
+  "name": "茶林镇",
+  "parentDistrictAdcode": "431123",
+  "center": [
+   111.82397,
+   26.11186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112360",
+  "name": "平福头",
+  "parentDistrictAdcode": "431123",
+  "center": [
+   111.68835,
+   26.04882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112361",
+  "name": "五星岭乡",
+  "parentDistrictAdcode": "431123",
+  "center": [
+   111.71861,
+   25.97625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112362",
+  "name": "泷泊镇",
+  "parentDistrictAdcode": "431123",
+  "center": [
+   111.66058,
+   26.00357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112363",
+  "name": "打鼓坪乡",
+  "parentDistrictAdcode": "431123",
+  "center": [
+   111.60237,
+   25.7148
+  ],
+  "radiusMeters": 3000
+ }
+]

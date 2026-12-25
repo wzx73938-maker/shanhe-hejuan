@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "23110250",
+  "name": "瑷珲镇",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   127.49093,
+   49.98314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23110251",
+  "name": "张地营子乡",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   127.33656,
+   50.54917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23110252",
+  "name": "西岗子镇",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   127.34898,
+   49.89989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23110253",
+  "name": "西峰山乡",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   126.97438,
+   50.5648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23110254",
+  "name": "二站乡",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   126.96212,
+   49.67518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23110255",
+  "name": "罕达汽镇",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   126.19977,
+   50.13815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23110256",
+  "name": "海兰街道",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   127.49156,
+   50.24805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23110257",
+  "name": "花园街道",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   127.50616,
+   50.24879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23110258",
+  "name": "坤河乡",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   127.5126,
+   49.88653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23110259",
+  "name": "上马厂镇",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   127.33453,
+   50.36856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23110260",
+  "name": "四嘉子满族乡",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   127.52332,
+   50.1825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23110261",
+  "name": "兴安街道",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   127.49859,
+   50.24979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23110262",
+  "name": "新生乡",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   126.79705,
+   50.51174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23110263",
+  "name": "西兴街道",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   127.48608,
+   50.25431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23110264",
+  "name": "幸福乡",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   127.45807,
+   50.23951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23110265",
+  "name": "锦河农场",
+  "parentDistrictAdcode": "231102",
+  "center": [
+   127.41868,
+   50.14119
+  ],
+  "radiusMeters": 3000
+ }
+]

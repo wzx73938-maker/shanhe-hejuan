@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "63262450",
+  "name": "特合土乡",
+  "parentDistrictAdcode": "632624",
+  "center": [
+   99.13484,
+   33.89502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262451",
+  "name": "窝塞乡",
+  "parentDistrictAdcode": "632624",
+  "center": [
+   99.8005,
+   33.62415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262452",
+  "name": "满掌乡",
+  "parentDistrictAdcode": "632624",
+  "center": [
+   100.4343,
+   33.29096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262453",
+  "name": "下红科乡",
+  "parentDistrictAdcode": "632624",
+  "center": [
+   99.69332,
+   32.79598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262454",
+  "name": "莫坝乡",
+  "parentDistrictAdcode": "632624",
+  "center": [
+   99.63346,
+   33.26738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262455",
+  "name": "上红科乡",
+  "parentDistrictAdcode": "632624",
+  "center": [
+   99.58703,
+   32.885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262456",
+  "name": "建设乡",
+  "parentDistrictAdcode": "632624",
+  "center": [
+   99.42978,
+   33.72534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262457",
+  "name": "桑日麻乡",
+  "parentDistrictAdcode": "632624",
+  "center": [
+   98.99262,
+   33.66108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262458",
+  "name": "德昂乡",
+  "parentDistrictAdcode": "632624",
+  "center": [
+   100.18521,
+   33.59353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262459",
+  "name": "吉迈镇",
+  "parentDistrictAdcode": "632624",
+  "center": [
+   99.64979,
+   33.75375
+  ],
+  "radiusMeters": 3000
+ }
+]

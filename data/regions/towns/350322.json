@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "35032250",
+  "name": "枫亭镇",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.85643,
+   25.24663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032251",
+  "name": "榜头镇",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.75217,
+   25.42429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032252",
+  "name": "鲤南镇",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.6973,
+   25.34931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032253",
+  "name": "大济镇",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.63904,
+   25.36966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032254",
+  "name": "度尾镇",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.58114,
+   25.41336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032255",
+  "name": "盖尾镇",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.81114,
+   25.349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032256",
+  "name": "郊尾镇",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.8349,
+   25.30363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032257",
+  "name": "赖店镇",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.72686,
+   25.3315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032258",
+  "name": "龙华镇",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.65691,
+   25.34183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032259",
+  "name": "社硎乡",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.63782,
+   25.48925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032260",
+  "name": "石苍乡",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.75743,
+   25.59887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032261",
+  "name": "书峰乡",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.66186,
+   25.42489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032262",
+  "name": "菜溪乡",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.70144,
+   25.55665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032263",
+  "name": "西苑乡",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.57937,
+   25.4861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032264",
+  "name": "钟山镇",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.795,
+   25.52929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032265",
+  "name": "游洋镇",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.81737,
+   25.62154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032266",
+  "name": "鲤城街道",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.70387,
+   25.36758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35032267",
+  "name": "园庄镇",
+  "parentDistrictAdcode": "350322",
+  "center": [
+   118.75222,
+   25.20557
+  ],
+  "radiusMeters": 3000
+ }
+]

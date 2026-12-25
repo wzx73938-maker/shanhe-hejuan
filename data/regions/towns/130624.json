@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "13062450",
+  "name": "王林口镇",
+  "parentDistrictAdcode": "130624",
+  "center": [
+   114.35163,
+   38.82278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062451",
+  "name": "平阳镇",
+  "parentDistrictAdcode": "130624",
+  "center": [
+   114.47634,
+   38.81914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062452",
+  "name": "天生桥镇",
+  "parentDistrictAdcode": "130624",
+  "center": [
+   113.95501,
+   38.88903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062453",
+  "name": "龙泉关镇",
+  "parentDistrictAdcode": "130624",
+  "center": [
+   113.85059,
+   38.91848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062454",
+  "name": "夏庄乡",
+  "parentDistrictAdcode": "130624",
+  "center": [
+   113.96634,
+   38.78793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062455",
+  "name": "砂窝镇",
+  "parentDistrictAdcode": "130624",
+  "center": [
+   114.05045,
+   38.9994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062456",
+  "name": "吴王口乡",
+  "parentDistrictAdcode": "130624",
+  "center": [
+   114.02586,
+   39.04461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062457",
+  "name": "史家寨乡",
+  "parentDistrictAdcode": "130624",
+  "center": [
+   114.27256,
+   38.92561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062458",
+  "name": "大台乡",
+  "parentDistrictAdcode": "130624",
+  "center": [
+   114.32768,
+   38.90275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062459",
+  "name": "台峪乡",
+  "parentDistrictAdcode": "130624",
+  "center": [
+   114.47165,
+   38.92152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062460",
+  "name": "北果园镇",
+  "parentDistrictAdcode": "130624",
+  "center": [
+   114.32012,
+   38.77353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062461",
+  "name": "城南庄镇",
+  "parentDistrictAdcode": "130624",
+  "center": [
+   114.17405,
+   38.73607
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "41112150",
+  "name": "北舞渡镇",
+  "parentDistrictAdcode": "411121",
+  "center": [
+   113.69703,
+   33.61981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112151",
+  "name": "侯集镇",
+  "parentDistrictAdcode": "411121",
+  "center": [
+   113.71208,
+   33.66708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112152",
+  "name": "章化镇",
+  "parentDistrictAdcode": "411121",
+  "center": [
+   113.63182,
+   33.66541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112153",
+  "name": "太尉镇",
+  "parentDistrictAdcode": "411121",
+  "center": [
+   113.76406,
+   33.62848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112154",
+  "name": "莲花镇",
+  "parentDistrictAdcode": "411121",
+  "center": [
+   113.82677,
+   33.59568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112155",
+  "name": "孟寨镇",
+  "parentDistrictAdcode": "411121",
+  "center": [
+   113.61726,
+   33.52287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112156",
+  "name": "姜店乡",
+  "parentDistrictAdcode": "411121",
+  "center": [
+   113.67308,
+   33.52454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112157",
+  "name": "辛安镇",
+  "parentDistrictAdcode": "411121",
+  "center": [
+   113.68152,
+   33.44185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112158",
+  "name": "九街镇",
+  "parentDistrictAdcode": "411121",
+  "center": [
+   113.77148,
+   33.54647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112159",
+  "name": "马村乡",
+  "parentDistrictAdcode": "411121",
+  "center": [
+   113.65195,
+   33.56541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112160",
+  "name": "文峰乡",
+  "parentDistrictAdcode": "411121",
+  "center": [
+   113.59824,
+   33.4473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112161",
+  "name": "吴城镇",
+  "parentDistrictAdcode": "411121",
+  "center": [
+   113.76005,
+   33.4479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112162",
+  "name": "舞泉镇",
+  "parentDistrictAdcode": "411121",
+  "center": [
+   113.61152,
+   33.43405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112163",
+  "name": "保和乡",
+  "parentDistrictAdcode": "411121",
+  "center": [
+   113.53121,
+   33.45731
+  ],
+  "radiusMeters": 3000
+ }
+]

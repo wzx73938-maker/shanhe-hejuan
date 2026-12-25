@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "14108150",
+  "name": "凤城乡",
+  "parentDistrictAdcode": "141081",
+  "center": [
+   111.44244,
+   35.63377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108151",
+  "name": "高村乡",
+  "parentDistrictAdcode": "141081",
+  "center": [
+   111.29569,
+   35.60085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108152",
+  "name": "上马街道",
+  "parentDistrictAdcode": "141081",
+  "center": [
+   111.34973,
+   35.58953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108153",
+  "name": "张村街道",
+  "parentDistrictAdcode": "141081",
+  "center": [
+   111.35992,
+   35.64945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108154",
+  "name": "浍滨街道",
+  "parentDistrictAdcode": "141081",
+  "center": [
+   111.39306,
+   35.62595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108155",
+  "name": "路东街道",
+  "parentDistrictAdcode": "141081",
+  "center": [
+   111.37861,
+   35.61769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108156",
+  "name": "路西街道",
+  "parentDistrictAdcode": "141081",
+  "center": [
+   111.35531,
+   35.62232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108157",
+  "name": "新田乡",
+  "parentDistrictAdcode": "141081",
+  "center": [
+   111.37241,
+   35.62159
+  ],
+  "radiusMeters": 3000
+ }
+]

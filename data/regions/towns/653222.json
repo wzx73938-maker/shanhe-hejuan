@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "65322250",
+  "name": "喀瓦克乡",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   80.07897,
+   37.65965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322251",
+  "name": "芒来乡 ماڭلاي",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.67489,
+   37.27715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322252",
+  "name": "托胡拉乡 توخۇلا",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.69095,
+   37.24162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322253",
+  "name": "加汗巴格乡 جاھانباغ",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.72967,
+   37.21139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322254",
+  "name": "扎瓦镇 زاۋا",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.6313,
+   37.21422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322255",
+  "name": "萨依巴格乡 سايباغ",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.65731,
+   37.14059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322256",
+  "name": "阿克萨拉依乡 ئاقساراي",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.69238,
+   37.16948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322257",
+  "name": "奎牙镇 كۇيا",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.63596,
+   37.2968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322258",
+  "name": "普恰克其镇 پۇرچاقچى",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.70729,
+   37.3143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322259",
+  "name": "喀尔赛镇 قاراساي",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.59586,
+   37.48478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322260",
+  "name": "阔依其乡 قوچى",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.72454,
+   37.35623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322261",
+  "name": "吐外特乡 تۈۋەت",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.76928,
+   37.34497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322262",
+  "name": "乌尔其乡 ئۇرچى",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.56013,
+   37.32092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322263",
+  "name": "雅瓦乡 ياۋا",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.51627,
+   37.41205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322264",
+  "name": "英也尔乡 يېڭىيەر",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.77992,
+   37.37473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322265",
+  "name": "喀拉喀什镇 قاراقاش بازىرى",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.73283,
+   37.27165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322266",
+  "name": "博斯坦库勒工业园区",
+  "parentDistrictAdcode": "653222",
+  "center": [
+   79.6295,
+   37.12677
+  ],
+  "radiusMeters": 3000
+ }
+]

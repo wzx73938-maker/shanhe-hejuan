@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "45010550",
+  "name": "苏圩镇",
+  "parentDistrictAdcode": "450105",
+  "center": [
+   108.09891,
+   22.54498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010551",
+  "name": "江西镇",
+  "parentDistrictAdcode": "450105",
+  "center": [
+   108.10194,
+   22.77558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010552",
+  "name": "那洪街道",
+  "parentDistrictAdcode": "450105",
+  "center": [
+   108.29161,
+   22.77883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010553",
+  "name": "延安镇",
+  "parentDistrictAdcode": "450105",
+  "center": [
+   108.11594,
+   22.44194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010554",
+  "name": "明阳工业园区",
+  "parentDistrictAdcode": "450105",
+  "center": [
+   108.23909,
+   22.56134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010555",
+  "name": "吴圩镇",
+  "parentDistrictAdcode": "450105",
+  "center": [
+   108.22042,
+   22.6462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010556",
+  "name": "金凯街道",
+  "parentDistrictAdcode": "450105",
+  "center": [
+   108.30588,
+   22.76699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010557",
+  "name": "沙井街道",
+  "parentDistrictAdcode": "450105",
+  "center": [
+   108.24791,
+   22.78104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010558",
+  "name": "江南街道",
+  "parentDistrictAdcode": "450105",
+  "center": [
+   108.27942,
+   22.79942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010559",
+  "name": "福建园街道",
+  "parentDistrictAdcode": "450105",
+  "center": [
+   108.31478,
+   22.7966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010560",
+  "name": "江南工业园区",
+  "parentDistrictAdcode": "450105",
+  "center": [
+   108.24246,
+   22.79454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010561",
+  "name": "南宁经济技术开发区",
+  "parentDistrictAdcode": "450105",
+  "center": [
+   108.31056,
+   22.76766
+  ],
+  "radiusMeters": 3000
+ }
+]

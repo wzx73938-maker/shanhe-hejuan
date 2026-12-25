@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "34012250",
+  "name": "梁园镇",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.5584,
+   31.99652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012251",
+  "name": "撮镇镇",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.47832,
+   31.81393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012252",
+  "name": "八斗镇",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.60929,
+   32.15453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012253",
+  "name": "长临河镇",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.46067,
+   31.69037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012254",
+  "name": "桥头集镇",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.55574,
+   31.75863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012255",
+  "name": "白龙镇",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.42638,
+   32.14368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012256",
+  "name": "元疃镇",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.38555,
+   32.08583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012257",
+  "name": "杨店乡",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.53132,
+   32.12378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012258",
+  "name": "牌坊乡",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.48221,
+   31.95308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012259",
+  "name": "石塘镇",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.63723,
+   31.9343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012260",
+  "name": "包公镇",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.67705,
+   31.93987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012261",
+  "name": "马湖乡",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.83705,
+   32.07037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012262",
+  "name": "古城镇",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.82469,
+   32.14635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012263",
+  "name": "陈集镇",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.75816,
+   32.20306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012264",
+  "name": "响导乡",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.61143,
+   32.20882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012265",
+  "name": "张集乡",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.66675,
+   32.02807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012266",
+  "name": "肥东经济开发区",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.44106,
+   31.87968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012267",
+  "name": "合肥循环经济示范园",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.50627,
+   31.79145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012268",
+  "name": "和睦湖街道",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.49431,
+   31.85731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012269",
+  "name": "众兴乡",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.41943,
+   32.00152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012270",
+  "name": "店埠镇",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.47585,
+   31.89
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012271",
+  "name": "唐杨街道",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.45756,
+   31.88789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012272",
+  "name": "燎原街道",
+  "parentDistrictAdcode": "340122",
+  "center": [
+   117.43793,
+   31.87333
+  ],
+  "radiusMeters": 3000
+ }
+]

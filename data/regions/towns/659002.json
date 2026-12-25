@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "65900250",
+  "name": "托喀依乡",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   81.1178,
+   40.53727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900251",
+  "name": "青松路街道",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   81.26249,
+   40.54553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900252",
+  "name": "金银川路街道",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   81.27413,
+   40.55534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900253",
+  "name": "幸福路街道",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   81.28654,
+   40.54749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900254",
+  "name": "玛滩镇",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   80.68242,
+   40.59217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900255",
+  "name": "兵团九团",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   81.26648,
+   40.54328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900256",
+  "name": "幸福镇",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   81.50029,
+   40.63911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900257",
+  "name": "塔南镇",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   81.30842,
+   40.50957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900258",
+  "name": "金杨镇",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   81.77237,
+   40.69097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900259",
+  "name": "红桥镇",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   81.61858,
+   40.68337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900260",
+  "name": "花桥镇",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   81.56301,
+   40.62703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900261",
+  "name": "塔门镇",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   80.85672,
+   40.59491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900262",
+  "name": "昌安镇",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   81.33162,
+   40.61111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900263",
+  "name": "新开岭镇",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   80.84337,
+   40.49365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900264",
+  "name": "南口街道",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   81.23919,
+   40.49974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900265",
+  "name": "工业园区",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   81.20126,
+   40.60284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900266",
+  "name": "兵团第一师幸福农场",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   81.03854,
+   40.64383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900267",
+  "name": "梨花镇",
+  "parentDistrictAdcode": "659002",
+  "center": [
+   81.12118,
+   40.55192
+  ],
+  "radiusMeters": 3000
+ }
+]

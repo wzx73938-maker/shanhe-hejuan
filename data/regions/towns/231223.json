@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "23122350",
+  "name": "柞岗镇",
+  "parentDistrictAdcode": "231223",
+  "center": [
+   126.1224,
+   46.64625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122351",
+  "name": "迎春镇",
+  "parentDistrictAdcode": "231223",
+  "center": [
+   125.95735,
+   47.03912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122352",
+  "name": "永丰镇",
+  "parentDistrictAdcode": "231223",
+  "center": [
+   126.02863,
+   46.87948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122353",
+  "name": "中和镇",
+  "parentDistrictAdcode": "231223",
+  "center": [
+   125.7204,
+   46.86881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122354",
+  "name": "祯祥镇",
+  "parentDistrictAdcode": "231223",
+  "center": [
+   125.79744,
+   46.99261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122355",
+  "name": "芦河镇",
+  "parentDistrictAdcode": "231223",
+  "center": [
+   126.16758,
+   46.56278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122356",
+  "name": "兴华镇",
+  "parentDistrictAdcode": "231223",
+  "center": [
+   126.18791,
+   47.03843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122357",
+  "name": "昌盛镇",
+  "parentDistrictAdcode": "231223",
+  "center": [
+   126.27395,
+   46.56598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122358",
+  "name": "德胜镇",
+  "parentDistrictAdcode": "231223",
+  "center": [
+   126.12917,
+   46.86939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122359",
+  "name": "建设乡",
+  "parentDistrictAdcode": "231223",
+  "center": [
+   125.85752,
+   46.76266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122360",
+  "name": "劳动镇",
+  "parentDistrictAdcode": "231223",
+  "center": [
+   125.98158,
+   46.73719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122361",
+  "name": "连丰乡",
+  "parentDistrictAdcode": "231223",
+  "center": [
+   125.88453,
+   46.89801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122362",
+  "name": "民政镇",
+  "parentDistrictAdcode": "231223",
+  "center": [
+   126.18061,
+   46.72368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122363",
+  "name": "新村乡",
+  "parentDistrictAdcode": "231223",
+  "center": [
+   125.62161,
+   46.87397
+  ],
+  "radiusMeters": 3000
+ }
+]

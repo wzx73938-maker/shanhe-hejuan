@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "41172550",
+  "name": "刘店镇",
+  "parentDistrictAdcode": "411725",
+  "center": [
+   114.14787,
+   32.79043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172551",
+  "name": "竹沟镇",
+  "parentDistrictAdcode": "411725",
+  "center": [
+   113.72924,
+   32.78927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172552",
+  "name": "朗陵街道",
+  "parentDistrictAdcode": "411725",
+  "center": [
+   114.04128,
+   32.80538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172553",
+  "name": "留庄镇",
+  "parentDistrictAdcode": "411725",
+  "center": [
+   114.17578,
+   32.66142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172554",
+  "name": "李新店镇",
+  "parentDistrictAdcode": "411725",
+  "center": [
+   114.00678,
+   32.54148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172555",
+  "name": "盘龙街道",
+  "parentDistrictAdcode": "411725",
+  "center": [
+   114.02502,
+   32.80027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172556",
+  "name": "普会寺镇",
+  "parentDistrictAdcode": "411725",
+  "center": [
+   114.06993,
+   32.7097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172557",
+  "name": "任店镇",
+  "parentDistrictAdcode": "411725",
+  "center": [
+   113.98273,
+   32.66155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172558",
+  "name": "三里河街道",
+  "parentDistrictAdcode": "411725",
+  "center": [
+   114.02628,
+   32.82707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172559",
+  "name": "石滚河镇",
+  "parentDistrictAdcode": "411725",
+  "center": [
+   113.7779,
+   32.74468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172560",
+  "name": "双河镇",
+  "parentDistrictAdcode": "411725",
+  "center": [
+   114.12389,
+   32.49934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172561",
+  "name": "瓦岗镇",
+  "parentDistrictAdcode": "411725",
+  "center": [
+   113.83382,
+   32.78148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172562",
+  "name": "新安店镇",
+  "parentDistrictAdcode": "411725",
+  "center": [
+   114.0519,
+   32.60042
+  ],
+  "radiusMeters": 3000
+ }
+]

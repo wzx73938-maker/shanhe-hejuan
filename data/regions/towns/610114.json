@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61011450",
+  "name": "武屯街道",
+  "parentDistrictAdcode": "610114",
+  "center": [
+   109.30033,
+   34.63692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011451",
+  "name": "新兴街道",
+  "parentDistrictAdcode": "610114",
+  "center": [
+   109.27845,
+   34.66576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011452",
+  "name": "关山街道",
+  "parentDistrictAdcode": "610114",
+  "center": [
+   109.38112,
+   34.69123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011453",
+  "name": "航空基地",
+  "parentDistrictAdcode": "610114",
+  "center": [
+   109.20144,
+   34.64356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011454",
+  "name": "北屯街道",
+  "parentDistrictAdcode": "610114",
+  "center": [
+   109.23338,
+   34.61622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011455",
+  "name": "振兴街道",
+  "parentDistrictAdcode": "610114",
+  "center": [
+   109.19512,
+   34.66695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011456",
+  "name": "凤凰路街道",
+  "parentDistrictAdcode": "610114",
+  "center": [
+   109.22108,
+   34.6587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011457",
+  "name": "新华路街道",
+  "parentDistrictAdcode": "610114",
+  "center": [
+   109.24367,
+   34.65806
+  ],
+  "radiusMeters": 3000
+ }
+]

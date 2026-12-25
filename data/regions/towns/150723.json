@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "15072350",
+  "name": "阿里河镇",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   123.74113,
+   50.57379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072351",
+  "name": "大杨树镇",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   124.62407,
+   49.74032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072352",
+  "name": "甘河镇",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   123.05059,
+   50.63158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072353",
+  "name": "克一河镇",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   122.49902,
+   50.65345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072354",
+  "name": "古源镇",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   124.32185,
+   50.93024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072355",
+  "name": "小扬气镇",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   124.30201,
+   50.79413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072356",
+  "name": "吉文镇",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   123.20672,
+   50.5839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072357",
+  "name": "劲松镇",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   124.19374,
+   51.0705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072358",
+  "name": "乌鲁布铁镇",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   124.35881,
+   49.89122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072359",
+  "name": "托扎敏乡",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   123.10088,
+   50.15185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072360",
+  "name": "古里乡",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   124.91785,
+   50.06982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072361",
+  "name": "诺敏镇",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   123.73897,
+   49.19633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072362",
+  "name": "白桦乡",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   124.18862,
+   50.25109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072363",
+  "name": "长虹镇",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   124.10061,
+   50.42249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072364",
+  "name": "东山镇",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   124.15557,
+   50.42289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072365",
+  "name": "光明街道",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   124.15328,
+   50.41312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072366",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   124.12349,
+   50.42395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072367",
+  "name": "加北乡",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   124.18649,
+   50.45713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072368",
+  "name": "曙光街道",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   124.11422,
+   50.41509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072369",
+  "name": "卫东街道",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   124.14105,
+   50.42339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072370",
+  "name": "宜里镇",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   124.21619,
+   49.56235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072371",
+  "name": "诺敏河农场",
+  "parentDistrictAdcode": "150723",
+  "center": [
+   123.74354,
+   49.55701
+  ],
+  "radiusMeters": 3000
+ }
+]

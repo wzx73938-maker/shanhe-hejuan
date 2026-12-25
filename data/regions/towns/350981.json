@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "35098150",
+  "name": "甘棠镇",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.6371,
+   26.91816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098151",
+  "name": "湾坞镇",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.7197,
+   26.83128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098152",
+  "name": "下白石镇",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.68582,
+   26.81197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098153",
+  "name": "坂中乡",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.63203,
+   27.09738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098154",
+  "name": "范坑乡",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.72831,
+   27.3018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098155",
+  "name": "上白石镇",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.72894,
+   27.23894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098156",
+  "name": "社口镇",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.57596,
+   27.20852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098157",
+  "name": "松罗乡",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.79884,
+   26.95455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098158",
+  "name": "潭头镇",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.66523,
+   27.1982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098159",
+  "name": "溪柄镇",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.73061,
+   26.97717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098160",
+  "name": "溪潭镇",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.62112,
+   27.00262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098161",
+  "name": "康厝乡",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.53638,
+   27.04919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098162",
+  "name": "穆阳镇",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.52567,
+   27.05759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098163",
+  "name": "晓阳镇",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.456,
+   27.18015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098164",
+  "name": "罗江街道",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.67229,
+   26.97121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098165",
+  "name": "阳头街道",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.64459,
+   27.07857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098166",
+  "name": "城北街道",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.6425,
+   27.09463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098167",
+  "name": "城南街道",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.65207,
+   27.08504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098168",
+  "name": "赛岐镇",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.68407,
+   26.96387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098169",
+  "name": "溪尾镇",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.79743,
+   26.85223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098170",
+  "name": "城阳镇",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.66684,
+   27.09311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35098171",
+  "name": "穆云乡",
+  "parentDistrictAdcode": "350981",
+  "center": [
+   119.54603,
+   27.05784
+  ],
+  "radiusMeters": 3000
+ }
+]

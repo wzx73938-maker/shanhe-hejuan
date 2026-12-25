@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "50015250",
+  "name": "柏梓镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.71544,
+   30.09167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015251",
+  "name": "崇龛镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.61563,
+   30.15274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015252",
+  "name": "太安镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.81297,
+   30.0633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015253",
+  "name": "塘坝镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.80094,
+   30.01381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015254",
+  "name": "小渡镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.89028,
+   29.95923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015255",
+  "name": "寿桥镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.89769,
+   29.89671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015256",
+  "name": "卧佛镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.7907,
+   29.90556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015257",
+  "name": "五桂镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.75929,
+   29.81615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015258",
+  "name": "宝龙镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.92388,
+   30.35215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015259",
+  "name": "别口镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.96286,
+   30.11441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015260",
+  "name": "古溪镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.87561,
+   30.32744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015261",
+  "name": "花岩镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.64621,
+   30.25485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015262",
+  "name": "龙形镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.91205,
+   30.24794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015263",
+  "name": "米心镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.77225,
+   30.37732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015264",
+  "name": "群力镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.84124,
+   30.29816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015265",
+  "name": "上和镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.93757,
+   30.15754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015266",
+  "name": "双江镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.74888,
+   30.21488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015267",
+  "name": "玉溪镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.78111,
+   30.32126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015268",
+  "name": "田家镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.86114,
+   30.08639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015269",
+  "name": "桂林街道",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.84814,
+   30.19031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015270",
+  "name": "新胜镇",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.75359,
+   29.95464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015271",
+  "name": "梓潼街道",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.83351,
+   30.17544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015272",
+  "name": "大佛街道",
+  "parentDistrictAdcode": "500152",
+  "center": [
+   105.80937,
+   30.18831
+  ],
+  "radiusMeters": 3000
+ }
+]

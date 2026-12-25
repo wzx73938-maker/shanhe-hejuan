@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "54023550",
+  "name": "聂拉木镇 གནའ་ལམ",
+  "parentDistrictAdcode": "540235",
+  "center": [
+   85.97929,
+   28.15704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023551",
+  "name": "樟木镇 འགྲམ་",
+  "parentDistrictAdcode": "540235",
+  "center": [
+   85.9846,
+   27.98819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023552",
+  "name": "门布乡",
+  "parentDistrictAdcode": "540235",
+  "center": [
+   86.16072,
+   28.74923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023553",
+  "name": "锁作乡",
+  "parentDistrictAdcode": "540235",
+  "center": [
+   86.40228,
+   28.90374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023554",
+  "name": "亚来乡",
+  "parentDistrictAdcode": "540235",
+  "center": [
+   86.11515,
+   28.39949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023555",
+  "name": "波绒乡 སྤོ་རོང་",
+  "parentDistrictAdcode": "540235",
+  "center": [
+   85.79183,
+   28.74897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023556",
+  "name": "乃龙乡",
+  "parentDistrictAdcode": "540235",
+  "center": [
+   86.41498,
+   28.65556
+  ],
+  "radiusMeters": 3000
+ }
+]

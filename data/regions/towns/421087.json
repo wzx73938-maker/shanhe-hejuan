@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "42108750",
+  "name": "陈店镇",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.64708,
+   30.26447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108751",
+  "name": "老城镇",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.71484,
+   30.34264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108752",
+  "name": "八宝镇",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.8758,
+   30.17955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108753",
+  "name": "街河市镇",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.71902,
+   30.00742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108754",
+  "name": "刘家场镇",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.47646,
+   30.0581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108755",
+  "name": "南海镇",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.78411,
+   30.1256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108756",
+  "name": "沙道观镇",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.92759,
+   30.17009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108757",
+  "name": "斯家场镇",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.6268,
+   30.08321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108758",
+  "name": "王家桥镇",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.67766,
+   30.13108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108759",
+  "name": "万家乡",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.70093,
+   29.96577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108760",
+  "name": "洈水镇",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.61936,
+   29.98337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108761",
+  "name": "卸甲坪乡",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.31952,
+   29.9798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108762",
+  "name": "杨林市镇",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.78128,
+   29.97616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108763",
+  "name": "纸厂河镇",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.8509,
+   30.02609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108764",
+  "name": "新江口街道",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.78034,
+   30.17791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108765",
+  "name": "乐乡街道",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   111.66719,
+   30.17459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42108766",
+  "name": "涴市镇",
+  "parentDistrictAdcode": "421087",
+  "center": [
+   112.00927,
+   30.26595
+  ],
+  "radiusMeters": 3000
+ }
+]

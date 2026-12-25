@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "52032850",
+  "name": "湄江街道",
+  "parentDistrictAdcode": "520328",
+  "center": [
+   107.4844,
+   27.77205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032851",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "520328",
+  "center": [
+   107.5928,
+   27.87326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032852",
+  "name": "鱼泉街道",
+  "parentDistrictAdcode": "520328",
+  "center": [
+   107.48515,
+   27.8642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032853",
+  "name": "黄家坝街道",
+  "parentDistrictAdcode": "520328",
+  "center": [
+   107.41589,
+   27.73236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032854",
+  "name": "复兴镇",
+  "parentDistrictAdcode": "520328",
+  "center": [
+   107.61427,
+   27.99371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032855",
+  "name": "马山镇",
+  "parentDistrictAdcode": "520328",
+  "center": [
+   107.5829,
+   28.04839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032856",
+  "name": "新南镇",
+  "parentDistrictAdcode": "520328",
+  "center": [
+   107.31625,
+   27.53262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032857",
+  "name": "抄乐镇",
+  "parentDistrictAdcode": "520328",
+  "center": [
+   107.56147,
+   27.66616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032858",
+  "name": "洗马镇",
+  "parentDistrictAdcode": "520328",
+  "center": [
+   107.51221,
+   27.94828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032859",
+  "name": "天城镇",
+  "parentDistrictAdcode": "520328",
+  "center": [
+   107.58913,
+   27.78386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032860",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "520328",
+  "center": [
+   107.55019,
+   27.71112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032861",
+  "name": "高台镇",
+  "parentDistrictAdcode": "520328",
+  "center": [
+   107.38285,
+   27.61237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032862",
+  "name": "西河镇",
+  "parentDistrictAdcode": "520328",
+  "center": [
+   107.53552,
+   28.14839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032863",
+  "name": "石莲镇",
+  "parentDistrictAdcode": "520328",
+  "center": [
+   107.41049,
+   27.42303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032864",
+  "name": "茅坪镇",
+  "parentDistrictAdcode": "520328",
+  "center": [
+   107.39649,
+   27.49754
+  ],
+  "radiusMeters": 3000
+ }
+]

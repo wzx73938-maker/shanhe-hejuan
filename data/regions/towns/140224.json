@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14022450",
+  "name": "上寨镇",
+  "parentDistrictAdcode": "140224",
+  "center": [
+   114.31679,
+   39.22068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022451",
+  "name": "独峪乡",
+  "parentDistrictAdcode": "140224",
+  "center": [
+   114.19255,
+   39.1907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022452",
+  "name": "红石塄乡",
+  "parentDistrictAdcode": "140224",
+  "center": [
+   114.37004,
+   39.31614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022453",
+  "name": "东河南镇",
+  "parentDistrictAdcode": "140224",
+  "center": [
+   114.05622,
+   39.38857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022454",
+  "name": "下关乡",
+  "parentDistrictAdcode": "140224",
+  "center": [
+   114.1769,
+   39.12259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022455",
+  "name": "白崖台乡",
+  "parentDistrictAdcode": "140224",
+  "center": [
+   113.97962,
+   39.33297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022456",
+  "name": "柳科乡",
+  "parentDistrictAdcode": "140224",
+  "center": [
+   114.42107,
+   39.54111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022457",
+  "name": "石家田乡",
+  "parentDistrictAdcode": "140224",
+  "center": [
+   114.36203,
+   39.53946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022458",
+  "name": "武灵镇",
+  "parentDistrictAdcode": "140224",
+  "center": [
+   114.23659,
+   39.44325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022459",
+  "name": "落水河乡",
+  "parentDistrictAdcode": "140224",
+  "center": [
+   114.321,
+   39.44654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022460",
+  "name": "赵北乡",
+  "parentDistrictAdcode": "140224",
+  "center": [
+   114.04436,
+   39.48697
+  ],
+  "radiusMeters": 3000
+ }
+]

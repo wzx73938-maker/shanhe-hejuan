@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "33060350",
+  "name": "兰亭街道",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.52405,
+   29.95652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060351",
+  "name": "漓渚镇",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.47501,
+   29.95859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060352",
+  "name": "平水镇",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.6321,
+   29.89322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060353",
+  "name": "王坛镇",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.67596,
+   29.78427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060354",
+  "name": "稽东镇",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.58191,
+   29.77226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060355",
+  "name": "福全街道",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.50979,
+   29.99302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060356",
+  "name": "安昌街道",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.49765,
+   30.13706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060357",
+  "name": "齐贤街道",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.51821,
+   30.1368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060358",
+  "name": "华舍街道",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.48929,
+   30.10971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060359",
+  "name": "杨汛桥街道",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.36919,
+   30.14706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060360",
+  "name": "湖塘街道",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.42326,
+   30.06685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060361",
+  "name": "钱清街道",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.39717,
+   30.12682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060362",
+  "name": "柯桥街道",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.49381,
+   30.07296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060363",
+  "name": "柯岩街道",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.49001,
+   30.05289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060364",
+  "name": "马鞍街道",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.62786,
+   30.15322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060365",
+  "name": "夏履镇",
+  "parentDistrictAdcode": "330603",
+  "center": [
+   120.36202,
+   30.06048
+  ],
+  "radiusMeters": 3000
+ }
+]

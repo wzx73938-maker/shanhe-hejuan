@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "33112750",
+  "name": "大漈乡",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.59034,
+   27.81069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112751",
+  "name": "景南乡",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.64483,
+   27.75559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112752",
+  "name": "雁溪乡",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.59447,
+   27.73306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112753",
+  "name": "标溪乡",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.50277,
+   27.84839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112754",
+  "name": "澄照乡",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.62293,
+   27.92052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112755",
+  "name": "大均乡",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.56659,
+   27.95077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112756",
+  "name": "鹤溪街道",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.63827,
+   27.97726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112757",
+  "name": "鸬鹚乡",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.40968,
+   27.87552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112758",
+  "name": "沙湾镇",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.47235,
+   27.84643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112759",
+  "name": "梧桐乡",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.51475,
+   27.88647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112760",
+  "name": "毛垟乡",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.38905,
+   27.72139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112761",
+  "name": "秋炉乡",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.34848,
+   27.72117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112762",
+  "name": "英川镇",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.31936,
+   27.8491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112763",
+  "name": "梅岐乡",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.76254,
+   27.90915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112764",
+  "name": "郑坑乡",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.80863,
+   27.98605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112765",
+  "name": "大地乡",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.46882,
+   27.76571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112766",
+  "name": "家地乡",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.52548,
+   27.71291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112767",
+  "name": "渤海镇",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.81694,
+   28.02546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112768",
+  "name": "东坑镇",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.71408,
+   27.79128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112769",
+  "name": "红星街道",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.63675,
+   27.98002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112770",
+  "name": "九龙乡",
+  "parentDistrictAdcode": "331127",
+  "center": [
+   119.85411,
+   28.09315
+  ],
+  "radiusMeters": 3000
+ }
+]

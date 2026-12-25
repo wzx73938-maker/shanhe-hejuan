@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "37152650",
+  "name": "清平镇",
+  "parentDistrictAdcode": "371526",
+  "center": [
+   116.08162,
+   36.75612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152651",
+  "name": "三十里铺镇",
+  "parentDistrictAdcode": "371526",
+  "center": [
+   116.08583,
+   36.85225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152652",
+  "name": "赵寨子镇",
+  "parentDistrictAdcode": "371526",
+  "center": [
+   116.16751,
+   36.78578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152653",
+  "name": "固河镇",
+  "parentDistrictAdcode": "371526",
+  "center": [
+   116.4125,
+   36.90497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152654",
+  "name": "琉璃寺镇",
+  "parentDistrictAdcode": "371526",
+  "center": [
+   116.33153,
+   36.71148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152655",
+  "name": "尹集镇",
+  "parentDistrictAdcode": "371526",
+  "center": [
+   116.32557,
+   36.90204
+  ],
+  "radiusMeters": 3000
+ }
+]

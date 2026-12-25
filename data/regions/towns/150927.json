@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "15092750",
+  "name": "广益隆镇",
+  "parentDistrictAdcode": "150927",
+  "center": [
+   112.2873,
+   41.57578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092751",
+  "name": "黄羊城镇",
+  "parentDistrictAdcode": "150927",
+  "center": [
+   112.39115,
+   41.43336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092752",
+  "name": "乌素图镇",
+  "parentDistrictAdcode": "150927",
+  "center": [
+   112.7458,
+   41.64908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092753",
+  "name": "巴音乡",
+  "parentDistrictAdcode": "150927",
+  "center": [
+   112.63925,
+   41.62597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092754",
+  "name": "铁沙盖镇",
+  "parentDistrictAdcode": "150927",
+  "center": [
+   112.57166,
+   41.55846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092755",
+  "name": "科布尔镇",
+  "parentDistrictAdcode": "150927",
+  "center": [
+   112.63486,
+   41.28402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092756",
+  "name": "大滩乡",
+  "parentDistrictAdcode": "150927",
+  "center": [
+   112.17505,
+   41.2663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092757",
+  "name": "宏盘乡",
+  "parentDistrictAdcode": "150927",
+  "center": [
+   112.77997,
+   41.40649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092758",
+  "name": "库伦苏木",
+  "parentDistrictAdcode": "150927",
+  "center": [
+   112.67213,
+   41.76099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092759",
+  "name": "土城子乡",
+  "parentDistrictAdcode": "150927",
+  "center": [
+   112.38615,
+   41.49971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092760",
+  "name": "乌兰哈页苏木",
+  "parentDistrictAdcode": "150927",
+  "center": [
+   112.3771,
+   41.18451
+  ],
+  "radiusMeters": 3000
+ }
+]

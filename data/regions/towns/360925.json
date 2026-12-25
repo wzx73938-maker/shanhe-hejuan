@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "36092550",
+  "name": "双溪镇",
+  "parentDistrictAdcode": "360925",
+  "center": [
+   115.36794,
+   28.86167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092551",
+  "name": "高湖镇",
+  "parentDistrictAdcode": "360925",
+  "center": [
+   115.24505,
+   28.92478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092552",
+  "name": "宝峰镇",
+  "parentDistrictAdcode": "360925",
+  "center": [
+   115.40527,
+   29.0019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092553",
+  "name": "香田乡",
+  "parentDistrictAdcode": "360925",
+  "center": [
+   115.39797,
+   28.81375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092554",
+  "name": "雷公尖乡",
+  "parentDistrictAdcode": "360925",
+  "center": [
+   115.38353,
+   28.88257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092555",
+  "name": "仁首镇",
+  "parentDistrictAdcode": "360925",
+  "center": [
+   115.48264,
+   28.87229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092556",
+  "name": "璪都镇",
+  "parentDistrictAdcode": "360925",
+  "center": [
+   115.16773,
+   29.00784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092557",
+  "name": "中源乡",
+  "parentDistrictAdcode": "360925",
+  "center": [
+   114.9898,
+   28.85871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092558",
+  "name": "水口乡",
+  "parentDistrictAdcode": "360925",
+  "center": [
+   115.29997,
+   28.88449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092559",
+  "name": "靖安县工业园区",
+  "parentDistrictAdcode": "360925",
+  "center": [
+   115.38151,
+   28.87481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092560",
+  "name": "三爪仑乡",
+  "parentDistrictAdcode": "360925",
+  "center": [
+   115.22818,
+   29.05442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092561",
+  "name": "官庄镇",
+  "parentDistrictAdcode": "360925",
+  "center": [
+   115.05501,
+   28.9444
+  ],
+  "radiusMeters": 3000
+ }
+]

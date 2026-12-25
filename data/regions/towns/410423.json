@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "41042350",
+  "name": "张良镇",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   113.04929,
+   33.6689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042351",
+  "name": "尧山镇",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.38762,
+   33.74876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042352",
+  "name": "张官营镇",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   113.18261,
+   33.65254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042353",
+  "name": "下汤镇",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.68567,
+   33.72016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042354",
+  "name": "梁洼镇",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.92911,
+   33.84612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042355",
+  "name": "磙子营乡",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   113.11361,
+   33.66665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042356",
+  "name": "赵村镇",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.48309,
+   33.75176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042357",
+  "name": "四棵树乡",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.58804,
+   33.66508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042358",
+  "name": "团城乡",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.68293,
+   33.63528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042359",
+  "name": "熊背乡",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.82283,
+   33.65933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042360",
+  "name": "瀼河乡",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.86288,
+   33.69301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042361",
+  "name": "瓦屋镇",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.66604,
+   33.89017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042362",
+  "name": "观音寺乡",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.7327,
+   33.86543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042363",
+  "name": "昭平台库区乡",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.78107,
+   33.72454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042364",
+  "name": "仓头乡",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.79805,
+   33.8769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042365",
+  "name": "背孜乡",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.60783,
+   33.96236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042366",
+  "name": "董周乡",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.82001,
+   33.75606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042367",
+  "name": "露峰街道",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.91675,
+   33.74911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042368",
+  "name": "辛集镇",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   113.00299,
+   33.78635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042369",
+  "name": "马楼乡",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.992,
+   33.67768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042370",
+  "name": "汇源街道",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.95082,
+   33.72838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042371",
+  "name": "鲁阳街道",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.88921,
+   33.72661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042372",
+  "name": "琴台街道",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.88684,
+   33.75006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042373",
+  "name": "张店乡",
+  "parentDistrictAdcode": "410423",
+  "center": [
+   112.8889,
+   33.77183
+  ],
+  "radiusMeters": 3000
+ }
+]

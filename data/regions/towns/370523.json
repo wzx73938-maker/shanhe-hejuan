@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "37052350",
+  "name": "大王镇",
+  "parentDistrictAdcode": "370523",
+  "center": [
+   118.52695,
+   36.9841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052351",
+  "name": "丁庄街道",
+  "parentDistrictAdcode": "370523",
+  "center": [
+   118.60749,
+   37.24388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052352",
+  "name": "稻庄镇",
+  "parentDistrictAdcode": "370523",
+  "center": [
+   118.49717,
+   37.05604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052353",
+  "name": "李鹊镇",
+  "parentDistrictAdcode": "370523",
+  "center": [
+   118.37138,
+   37.00297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052354",
+  "name": "花官镇",
+  "parentDistrictAdcode": "370523",
+  "center": [
+   118.42824,
+   37.18101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052355",
+  "name": "陈官镇",
+  "parentDistrictAdcode": "370523",
+  "center": [
+   118.45774,
+   37.25811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052356",
+  "name": "滨海新动能产业园",
+  "parentDistrictAdcode": "370523",
+  "center": [
+   118.77006,
+   37.29648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052357",
+  "name": "大码头镇",
+  "parentDistrictAdcode": "370523",
+  "center": [
+   118.59687,
+   37.1029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052358",
+  "name": "乐安街道",
+  "parentDistrictAdcode": "370523",
+  "center": [
+   118.40854,
+   37.08444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37052359",
+  "name": "广饶街道",
+  "parentDistrictAdcode": "370523",
+  "center": [
+   118.4069,
+   37.05386
+  ],
+  "radiusMeters": 3000
+ }
+]

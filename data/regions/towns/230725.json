@@ -1,0 +1,22 @@
+[
+ {
+  "adcode": "23072550",
+  "name": "朗乡镇",
+  "parentDistrictAdcode": "230725",
+  "center": [
+   128.87387,
+   46.95272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072551",
+  "name": "带岭镇",
+  "parentDistrictAdcode": "230725",
+  "center": [
+   129.02235,
+   47.0251
+  ],
+  "radiusMeters": 3000
+ }
+]

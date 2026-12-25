@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "23118350",
+  "name": "海江镇",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.40505,
+   49.27926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118351",
+  "name": "伊拉哈镇",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.16601,
+   48.82314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118352",
+  "name": "临江乡",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   124.97164,
+   49.09525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118353",
+  "name": "前进镇",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.21907,
+   49.10256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118354",
+  "name": "双山镇",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.25581,
+   48.87954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118355",
+  "name": "白云乡",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   126.24021,
+   49.16307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118356",
+  "name": "联兴乡",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.27674,
+   49.44786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118357",
+  "name": "长江乡",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.2671,
+   49.5979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118358",
+  "name": "长福镇",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.29754,
+   49.15573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118359",
+  "name": "霍龙门镇",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.7627,
+   49.61357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118360",
+  "name": "大西江农场",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   124.96154,
+   48.97293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118361",
+  "name": "尖山农场",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.43838,
+   48.87446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118362",
+  "name": "鹤山农场",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.22113,
+   48.96959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118363",
+  "name": "科洛镇",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.76588,
+   49.27206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118364",
+  "name": "塔溪乡",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   126.25223,
+   49.47782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118365",
+  "name": "多宝山镇",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.76819,
+   50.1405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118366",
+  "name": "嫩北农场",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.55681,
+   49.4877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118367",
+  "name": "卧都河林场",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.82438,
+   50.5306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118368",
+  "name": "九三",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.29725,
+   48.87549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118369",
+  "name": "嫩江农场",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   125.65244,
+   49.13004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23118370",
+  "name": "七星泡农场",
+  "parentDistrictAdcode": "231183",
+  "center": [
+   126.02612,
+   48.98696
+  ],
+  "radiusMeters": 3000
+ }
+]

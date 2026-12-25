@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "35042650",
+  "name": "梅仙镇",
+  "parentDistrictAdcode": "350426",
+  "center": [
+   118.25331,
+   26.2363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042651",
+  "name": "管前镇",
+  "parentDistrictAdcode": "350426",
+  "center": [
+   117.96455,
+   26.17477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042652",
+  "name": "中仙镇",
+  "parentDistrictAdcode": "350426",
+  "center": [
+   118.37484,
+   25.94801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042653",
+  "name": "八字桥乡",
+  "parentDistrictAdcode": "350426",
+  "center": [
+   117.85388,
+   26.18409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042654",
+  "name": "汤川乡",
+  "parentDistrictAdcode": "350426",
+  "center": [
+   118.43543,
+   26.11354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042655",
+  "name": "洋中镇",
+  "parentDistrictAdcode": "350426",
+  "center": [
+   118.47765,
+   26.27358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042656",
+  "name": "西滨镇",
+  "parentDistrictAdcode": "350426",
+  "center": [
+   118.38972,
+   26.36346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042657",
+  "name": "坂面镇",
+  "parentDistrictAdcode": "350426",
+  "center": [
+   118.1274,
+   26.03189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042658",
+  "name": "联合镇",
+  "parentDistrictAdcode": "350426",
+  "center": [
+   118.23263,
+   26.37012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042659",
+  "name": "西城镇",
+  "parentDistrictAdcode": "350426",
+  "center": [
+   118.15393,
+   26.16062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042660",
+  "name": "溪尾乡",
+  "parentDistrictAdcode": "350426",
+  "center": [
+   118.37924,
+   26.18676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042661",
+  "name": "城关镇",
+  "parentDistrictAdcode": "350426",
+  "center": [
+   118.18883,
+   26.16965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042662",
+  "name": "新阳镇",
+  "parentDistrictAdcode": "350426",
+  "center": [
+   117.94968,
+   26.04791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042663",
+  "name": "台溪乡",
+  "parentDistrictAdcode": "350426",
+  "center": [
+   118.25304,
+   26.09958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042664",
+  "name": "尤溪口镇",
+  "parentDistrictAdcode": "350426",
+  "center": [
+   118.44884,
+   26.39494
+  ],
+  "radiusMeters": 3000
+ }
+]

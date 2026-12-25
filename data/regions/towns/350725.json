@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "35072550",
+  "name": "石屯镇",
+  "parentDistrictAdcode": "350725",
+  "center": [
+   118.76434,
+   27.35244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072551",
+  "name": "镇前镇",
+  "parentDistrictAdcode": "350725",
+  "center": [
+   119.1,
+   27.23946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072552",
+  "name": "澄源乡",
+  "parentDistrictAdcode": "350725",
+  "center": [
+   119.16121,
+   27.31612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072553",
+  "name": "东平镇",
+  "parentDistrictAdcode": "350725",
+  "center": [
+   118.64337,
+   27.42412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072554",
+  "name": "铁山镇",
+  "parentDistrictAdcode": "350725",
+  "center": [
+   118.9309,
+   27.39346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072555",
+  "name": "杨源乡",
+  "parentDistrictAdcode": "350725",
+  "center": [
+   119.02072,
+   27.14788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072556",
+  "name": "岭腰乡",
+  "parentDistrictAdcode": "350725",
+  "center": [
+   118.98743,
+   27.46893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072557",
+  "name": "外屯乡",
+  "parentDistrictAdcode": "350725",
+  "center": [
+   118.99286,
+   27.33145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072558",
+  "name": "星溪乡",
+  "parentDistrictAdcode": "350725",
+  "center": [
+   118.86273,
+   27.36422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072559",
+  "name": "熊山街道",
+  "parentDistrictAdcode": "350725",
+  "center": [
+   118.86178,
+   27.36102
+  ],
+  "radiusMeters": 3000
+ }
+]

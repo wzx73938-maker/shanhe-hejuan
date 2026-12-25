@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "22078150",
+  "name": "弓棚子镇",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.7221,
+   45.10479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078151",
+  "name": "三井子镇",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.37771,
+   45.12397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078152",
+  "name": "五家站镇",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.68192,
+   44.96697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078153",
+  "name": "三岔河镇",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   126.03108,
+   44.99154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078154",
+  "name": "蔡家沟镇",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   126.14159,
+   45.11574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078155",
+  "name": "长春岭镇",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.44843,
+   45.37106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078156",
+  "name": "大林子镇",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.62958,
+   45.22797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078157",
+  "name": "得胜镇",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.60917,
+   45.39174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078158",
+  "name": "更新乡",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.70262,
+   45.23125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078159",
+  "name": "三骏乡 ᠰᠠᠨ ᠵᡠᠨ / ᠰᠠᠨ ᠵᠤᠨ",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.21378,
+   45.33632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078160",
+  "name": "陶赖昭镇",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.94086,
+   44.82793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078161",
+  "name": "肖家乡",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.89782,
+   45.04126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078162",
+  "name": "新万发镇",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.56989,
+   45.07638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078163",
+  "name": "新源镇",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.9856,
+   44.91317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078164",
+  "name": "新站乡",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.47902,
+   44.97447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078165",
+  "name": "永平乡",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.07541,
+   45.16089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078166",
+  "name": "增盛镇",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.29835,
+   44.98445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078167",
+  "name": "哈达山镇",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.13877,
+   45.03026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078168",
+  "name": "和兴街道",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   126.05159,
+   44.98623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078169",
+  "name": "育才街道",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   126.03472,
+   44.99225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078170",
+  "name": "联盟街道",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   126.03587,
+   44.98001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078171",
+  "name": "士英街道",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   126.04376,
+   44.98429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078172",
+  "name": "铁西街道",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   126.02202,
+   44.98583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22078173",
+  "name": "拉林灌区",
+  "parentDistrictAdcode": "220781",
+  "center": [
+   125.90634,
+   45.15403
+  ],
+  "radiusMeters": 3000
+ }
+]

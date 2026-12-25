@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "43052550",
+  "name": "高沙镇",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.68115,
+   26.95728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052551",
+  "name": "黄桥镇",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.85206,
+   27.02122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052552",
+  "name": "石江镇",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.8026,
+   27.08612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052553",
+  "name": "竹市镇",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.68772,
+   27.08834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052554",
+  "name": "杨林镇",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.9008,
+   26.9669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052555",
+  "name": "花园镇",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.54429,
+   26.91263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052556",
+  "name": "𦰡溪乡",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.236,
+   27.03481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052557",
+  "name": "古楼乡",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.46138,
+   27.04729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052558",
+  "name": "醪田镇",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.7743,
+   27.2167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052559",
+  "name": "石柱镇",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.73889,
+   27.27116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052560",
+  "name": "水东镇",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.7506,
+   27.14682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052561",
+  "name": "江口镇",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.41869,
+   27.19391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052562",
+  "name": "月溪镇",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.44868,
+   27.15189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052563",
+  "name": "渣坪乡",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.49604,
+   27.23324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052564",
+  "name": "岩山镇",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.62293,
+   27.14152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052565",
+  "name": "山门镇",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.69204,
+   27.22391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052566",
+  "name": "大屋乡",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.61297,
+   27.26215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052567",
+  "name": "桐山乡",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.66759,
+   27.27765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052568",
+  "name": "长塘乡",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.52483,
+   27.11144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052569",
+  "name": "花古街道",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.57458,
+   27.02513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052570",
+  "name": "毓兰镇",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.52557,
+   26.97867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052571",
+  "name": "文昌街道",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.57535,
+   27.05532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052572",
+  "name": "雪峰街道",
+  "parentDistrictAdcode": "430525",
+  "center": [
+   110.60419,
+   27.0656
+  ],
+  "radiusMeters": 3000
+ }
+]

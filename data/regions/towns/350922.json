@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "35092250",
+  "name": "鹤塘镇",
+  "parentDistrictAdcode": "350922",
+  "center": [
+   119.11894,
+   26.65337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092251",
+  "name": "泮洋乡",
+  "parentDistrictAdcode": "350922",
+  "center": [
+   118.83788,
+   26.5462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092252",
+  "name": "大桥镇",
+  "parentDistrictAdcode": "350922",
+  "center": [
+   118.91097,
+   26.61145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092253",
+  "name": "凤埔乡",
+  "parentDistrictAdcode": "350922",
+  "center": [
+   118.76585,
+   26.67921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092254",
+  "name": "吉巷乡",
+  "parentDistrictAdcode": "350922",
+  "center": [
+   118.92069,
+   26.67163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092255",
+  "name": "平湖镇",
+  "parentDistrictAdcode": "350922",
+  "center": [
+   118.8,
+   26.73295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092256",
+  "name": "卓洋乡",
+  "parentDistrictAdcode": "350922",
+  "center": [
+   119.02852,
+   26.62567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092257",
+  "name": "大甲镇",
+  "parentDistrictAdcode": "350922",
+  "center": [
+   119.28341,
+   26.6359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092258",
+  "name": "黄田镇",
+  "parentDistrictAdcode": "350922",
+  "center": [
+   118.62481,
+   26.43343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092259",
+  "name": "水口镇",
+  "parentDistrictAdcode": "350922",
+  "center": [
+   118.72856,
+   26.36452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092260",
+  "name": "凤都镇",
+  "parentDistrictAdcode": "350922",
+  "center": [
+   118.6529,
+   26.62058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092261",
+  "name": "杉洋镇",
+  "parentDistrictAdcode": "350922",
+  "center": [
+   119.20893,
+   26.66567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092262",
+  "name": "城东街道",
+  "parentDistrictAdcode": "350922",
+  "center": [
+   118.75647,
+   26.58004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092263",
+  "name": "城西街道",
+  "parentDistrictAdcode": "350922",
+  "center": [
+   118.73392,
+   26.57594
+  ],
+  "radiusMeters": 3000
+ }
+]

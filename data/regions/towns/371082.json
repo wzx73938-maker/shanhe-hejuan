@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "37108250",
+  "name": "滕家镇",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.35383,
+   37.05429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108251",
+  "name": "上庄镇",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.29284,
+   37.00644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108252",
+  "name": "斥山街道",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.40157,
+   36.92494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108253",
+  "name": "俚岛镇",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.58659,
+   37.22631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108254",
+  "name": "成山镇",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.55213,
+   37.36361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108255",
+  "name": "王连街道",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.36949,
+   36.98283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108256",
+  "name": "虎山镇",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.24022,
+   36.9568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108257",
+  "name": "夏庄镇",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.45046,
+   37.23325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108258",
+  "name": "崖西镇",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.37212,
+   37.25166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108259",
+  "name": "石岛管理区",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.40246,
+   36.95733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108260",
+  "name": "宁津街道",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.49916,
+   36.98829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108261",
+  "name": "大疃镇",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.30736,
+   37.11603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108262",
+  "name": "崖头街道",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.44587,
+   37.15636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108263",
+  "name": "寻山街道",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.52577,
+   37.17634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108264",
+  "name": "荫子镇",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.35257,
+   37.21702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108265",
+  "name": "人和镇",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.30508,
+   36.89194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108266",
+  "name": "荣成经济开发区",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.4249,
+   37.08898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108267",
+  "name": "崂山街道",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.42323,
+   37.10177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108268",
+  "name": "港湾街道",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.42555,
+   36.88764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108269",
+  "name": "东山街道",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.44378,
+   36.9707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108270",
+  "name": "桃园街道",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.4548,
+   36.93355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108271",
+  "name": "城西街道",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.39175,
+   37.17648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108272",
+  "name": "港西镇",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.42806,
+   37.38417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108273",
+  "name": "埠柳镇",
+  "parentDistrictAdcode": "371082",
+  "center": [
+   122.4353,
+   37.34016
+  ],
+  "radiusMeters": 3000
+ }
+]

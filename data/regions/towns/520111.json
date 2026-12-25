@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "52011150",
+  "name": "青岩镇",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.69155,
+   26.33411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011151",
+  "name": "石板镇",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.60349,
+   26.45934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011152",
+  "name": "高坡乡",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.81317,
+   26.29663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011153",
+  "name": "黔陶乡",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.74468,
+   26.33875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011154",
+  "name": "党武街道",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.59582,
+   26.38305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011155",
+  "name": "湖潮乡",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.53162,
+   26.44513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011156",
+  "name": "麦坪镇",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.5453,
+   26.47922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011157",
+  "name": "马铃乡",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.58551,
+   26.27432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011158",
+  "name": "燕楼镇",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.62053,
+   26.3238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011159",
+  "name": "孟关乡",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.74781,
+   26.40904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011160",
+  "name": "金筑街道",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.65361,
+   26.49348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011161",
+  "name": "久安乡",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.59052,
+   26.51663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011162",
+  "name": "平桥街道",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.69686,
+   26.50638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011163",
+  "name": "小孟街道",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.70363,
+   26.47779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011164",
+  "name": "溪北街道",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.65842,
+   26.43572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011165",
+  "name": "清溪街道",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.68307,
+   26.38125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011166",
+  "name": "阳光街道",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.67326,
+   26.42906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011167",
+  "name": "贵筑街道",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.66097,
+   26.42236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011168",
+  "name": "黄河路街道",
+  "parentDistrictAdcode": "520111",
+  "center": [
+   106.70303,
+   26.51515
+  ],
+  "radiusMeters": 3000
+ }
+]

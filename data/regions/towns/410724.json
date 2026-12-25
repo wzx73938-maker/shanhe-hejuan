@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "41072450",
+  "name": "中和镇",
+  "parentDistrictAdcode": "410724",
+  "center": [
+   113.60323,
+   35.19963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072451",
+  "name": "史庄镇",
+  "parentDistrictAdcode": "410724",
+  "center": [
+   113.618,
+   35.23372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072452",
+  "name": "黄堤镇",
+  "parentDistrictAdcode": "410724",
+  "center": [
+   113.54873,
+   35.24495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072453",
+  "name": "亢村镇",
+  "parentDistrictAdcode": "410724",
+  "center": [
+   113.69177,
+   35.12079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072454",
+  "name": "冯庄镇",
+  "parentDistrictAdcode": "410724",
+  "center": [
+   113.64576,
+   35.0879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072455",
+  "name": "徐营镇",
+  "parentDistrictAdcode": "410724",
+  "center": [
+   113.55596,
+   35.15157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072456",
+  "name": "照镜镇",
+  "parentDistrictAdcode": "410724",
+  "center": [
+   113.69617,
+   35.29315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072457",
+  "name": "位庄乡",
+  "parentDistrictAdcode": "410724",
+  "center": [
+   113.65313,
+   35.27782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072458",
+  "name": "大新庄乡",
+  "parentDistrictAdcode": "410724",
+  "center": [
+   113.64511,
+   35.16049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072459",
+  "name": "城关镇",
+  "parentDistrictAdcode": "410724",
+  "center": [
+   113.66269,
+   35.26357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072460",
+  "name": "太山镇",
+  "parentDistrictAdcode": "410724",
+  "center": [
+   113.70017,
+   35.18777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072461",
+  "name": "西工区",
+  "parentDistrictAdcode": "410724",
+  "center": [
+   113.59994,
+   35.26586
+  ],
+  "radiusMeters": 3000
+ }
+]

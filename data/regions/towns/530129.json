@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "53012950",
+  "name": "倘甸镇",
+  "parentDistrictAdcode": "530129",
+  "center": [
+   102.92469,
+   25.7684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012951",
+  "name": "鸡街镇",
+  "parentDistrictAdcode": "530129",
+  "center": [
+   102.7804,
+   25.63511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012952",
+  "name": "柯渡镇",
+  "parentDistrictAdcode": "530129",
+  "center": [
+   102.85697,
+   25.54809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012953",
+  "name": "羊街镇",
+  "parentDistrictAdcode": "530129",
+  "center": [
+   103.1248,
+   25.44065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012954",
+  "name": "七星镇",
+  "parentDistrictAdcode": "530129",
+  "center": [
+   103.33253,
+   25.53354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012955",
+  "name": "仁德街道",
+  "parentDistrictAdcode": "530129",
+  "center": [
+   103.25861,
+   25.56529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012956",
+  "name": "先锋镇",
+  "parentDistrictAdcode": "530129",
+  "center": [
+   103.00427,
+   25.48574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012957",
+  "name": "六哨乡",
+  "parentDistrictAdcode": "530129",
+  "center": [
+   102.9685,
+   25.62407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012958",
+  "name": "甸沙乡",
+  "parentDistrictAdcode": "530129",
+  "center": [
+   103.11092,
+   25.68536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012959",
+  "name": "凤合镇",
+  "parentDistrictAdcode": "530129",
+  "center": [
+   102.99263,
+   25.83113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012960",
+  "name": "金源乡",
+  "parentDistrictAdcode": "530129",
+  "center": [
+   103.12918,
+   25.84456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012961",
+  "name": "联合乡",
+  "parentDistrictAdcode": "530129",
+  "center": [
+   102.99883,
+   25.933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012962",
+  "name": "功山镇",
+  "parentDistrictAdcode": "530129",
+  "center": [
+   103.26585,
+   25.74481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012963",
+  "name": "河口镇",
+  "parentDistrictAdcode": "530129",
+  "center": [
+   103.3751,
+   25.63994
+  ],
+  "radiusMeters": 3000
+ }
+]

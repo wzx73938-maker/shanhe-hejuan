@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "65292850",
+  "name": "乌鲁却勒镇 غورۇچۆل",
+  "parentDistrictAdcode": "652928",
+  "center": [
+   80.45745,
+   40.50492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292851",
+  "name": "阿依巴格镇 ئايباغ",
+  "parentDistrictAdcode": "652928",
+  "center": [
+   80.38855,
+   40.57267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292852",
+  "name": "塔木托格拉克镇 تامتوغراق",
+  "parentDistrictAdcode": "652928",
+  "center": [
+   80.29695,
+   40.65251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292853",
+  "name": "拜什艾日克镇 بەشئېرىق",
+  "parentDistrictAdcode": "652928",
+  "center": [
+   80.37159,
+   40.80312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292854",
+  "name": "甘泉镇",
+  "parentDistrictAdcode": "652928",
+  "center": [
+   80.05929,
+   40.37111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292855",
+  "name": "英艾日克镇 يېڭىئېرىق",
+  "parentDistrictAdcode": "652928",
+  "center": [
+   80.17051,
+   40.78338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292856",
+  "name": "阿瓦提镇 ئاۋات بازىرى",
+  "parentDistrictAdcode": "652928",
+  "center": [
+   80.38291,
+   40.63992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292857",
+  "name": "三河镇 سەنخې",
+  "parentDistrictAdcode": "652928",
+  "center": [
+   80.37459,
+   40.38794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292858",
+  "name": "多浪乡 دولان",
+  "parentDistrictAdcode": "652928",
+  "center": [
+   80.52374,
+   40.45403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292859",
+  "name": "巴格托格拉克乡 بايتوغراق",
+  "parentDistrictAdcode": "652928",
+  "center": [
+   80.43731,
+   40.652
+  ],
+  "radiusMeters": 3000
+ }
+]

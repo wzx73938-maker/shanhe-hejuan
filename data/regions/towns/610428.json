@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61042850",
+  "name": "亭口镇",
+  "parentDistrictAdcode": "610428",
+  "center": [
+   107.94227,
+   35.0966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042851",
+  "name": "巨家镇",
+  "parentDistrictAdcode": "610428",
+  "center": [
+   107.81385,
+   35.04346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042852",
+  "name": "枣园镇",
+  "parentDistrictAdcode": "610428",
+  "center": [
+   107.74436,
+   35.13725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042853",
+  "name": "相公镇",
+  "parentDistrictAdcode": "610428",
+  "center": [
+   107.91016,
+   35.21663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042854",
+  "name": "彭公镇",
+  "parentDistrictAdcode": "610428",
+  "center": [
+   107.83973,
+   35.22675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042855",
+  "name": "洪家镇",
+  "parentDistrictAdcode": "610428",
+  "center": [
+   107.73557,
+   35.23262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042856",
+  "name": "丁家镇",
+  "parentDistrictAdcode": "610428",
+  "center": [
+   107.75924,
+   35.20503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042857",
+  "name": "昭仁街道",
+  "parentDistrictAdcode": "610428",
+  "center": [
+   107.79346,
+   35.20504
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "43090250",
+  "name": "新桥河镇",
+  "parentDistrictAdcode": "430902",
+  "center": [
+   112.22619,
+   28.59928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090251",
+  "name": "杨林坳乡",
+  "parentDistrictAdcode": "430902",
+  "center": [
+   112.14878,
+   28.61554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090252",
+  "name": "迎风桥镇",
+  "parentDistrictAdcode": "430902",
+  "center": [
+   112.26457,
+   28.65956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090253",
+  "name": "沙头镇",
+  "parentDistrictAdcode": "430902",
+  "center": [
+   112.46293,
+   28.64806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090254",
+  "name": "过鹿坪镇",
+  "parentDistrictAdcode": "430902",
+  "center": [
+   112.39768,
+   28.65934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090255",
+  "name": "长春镇",
+  "parentDistrictAdcode": "430902",
+  "center": [
+   112.32067,
+   28.67969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090256",
+  "name": "张家塞乡",
+  "parentDistrictAdcode": "430902",
+  "center": [
+   112.41041,
+   28.71374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090257",
+  "name": "茈湖口镇",
+  "parentDistrictAdcode": "430902",
+  "center": [
+   112.55446,
+   28.73427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090258",
+  "name": "益阳黄家湖新区",
+  "parentDistrictAdcode": "430902",
+  "center": [
+   112.3147,
+   28.70655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090259",
+  "name": "大码头街道",
+  "parentDistrictAdcode": "430902",
+  "center": [
+   112.32243,
+   28.59277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43090260",
+  "name": "汽车路街道",
+  "parentDistrictAdcode": "430902",
+  "center": [
+   112.34646,
+   28.59147
+  ],
+  "radiusMeters": 3000
+ }
+]

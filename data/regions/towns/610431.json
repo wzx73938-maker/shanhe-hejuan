@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61043150",
+  "name": "武功镇",
+  "parentDistrictAdcode": "610431",
+  "center": [
+   108.11514,
+   34.32668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61043151",
+  "name": "贞元镇",
+  "parentDistrictAdcode": "610431",
+  "center": [
+   108.20506,
+   34.32528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61043152",
+  "name": "长宁镇",
+  "parentDistrictAdcode": "610431",
+  "center": [
+   108.2981,
+   34.29877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61043153",
+  "name": "游凤镇",
+  "parentDistrictAdcode": "610431",
+  "center": [
+   108.04905,
+   34.38948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61043154",
+  "name": "大庄镇",
+  "parentDistrictAdcode": "610431",
+  "center": [
+   108.1554,
+   34.25595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61043155",
+  "name": "苏坊镇",
+  "parentDistrictAdcode": "610431",
+  "center": [
+   108.07914,
+   34.37002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61043156",
+  "name": "小村镇",
+  "parentDistrictAdcode": "610431",
+  "center": [
+   108.2661,
+   34.26244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61043157",
+  "name": "普集街道",
+  "parentDistrictAdcode": "610431",
+  "center": [
+   108.21353,
+   34.25966
+  ],
+  "radiusMeters": 3000
+ }
+]

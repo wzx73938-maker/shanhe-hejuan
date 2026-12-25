@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "36072550",
+  "name": "铅厂镇",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   114.27568,
+   25.54657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072551",
+  "name": "关田镇",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   114.15066,
+   25.59214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072552",
+  "name": "丰州乡",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   113.98568,
+   25.62771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072553",
+  "name": "思顺乡",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   114.14386,
+   25.80686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072554",
+  "name": "上堡乡",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   114.01795,
+   25.73259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072555",
+  "name": "麟潭乡",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   114.107,
+   25.68837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072556",
+  "name": "聂都乡",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   114.10811,
+   25.47707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072557",
+  "name": "乐洞乡",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   113.99365,
+   25.48232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072558",
+  "name": "文英乡",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   114.03321,
+   25.55572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072559",
+  "name": "金坑乡",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   114.17591,
+   25.85164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072560",
+  "name": "杰坝乡",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   114.27117,
+   25.84223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072561",
+  "name": "龙勾乡",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   114.55906,
+   25.71695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072562",
+  "name": "过埠镇",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   114.22175,
+   25.7559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072563",
+  "name": "扬眉镇",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   114.49107,
+   25.66747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072564",
+  "name": "长龙镇",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   114.4258,
+   25.65465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072565",
+  "name": "横水镇",
+  "parentDistrictAdcode": "360725",
+  "center": [
+   114.30636,
+   25.6973
+  ],
+  "radiusMeters": 3000
+ }
+]

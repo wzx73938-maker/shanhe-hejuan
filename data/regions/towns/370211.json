@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "37021150",
+  "name": "大场镇",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   119.64059,
+   35.67346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021151",
+  "name": "泊里镇",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   119.78492,
+   35.7017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021152",
+  "name": "琅琊镇",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   119.8588,
+   35.68677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021153",
+  "name": "王台街道",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   120.00871,
+   36.07198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021154",
+  "name": "滨海街道",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   119.97702,
+   35.82157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021155",
+  "name": "灵珠山街道",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   120.08527,
+   36.01649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021156",
+  "name": "辛安街道",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   120.13988,
+   36.01913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021157",
+  "name": "薛家岛街道",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   120.20951,
+   35.96027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021158",
+  "name": "黄岛街道",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   120.22292,
+   36.04473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021159",
+  "name": "长江路街道",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   120.15826,
+   35.94645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021160",
+  "name": "灵山卫街道",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   120.14136,
+   35.94108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021161",
+  "name": "红石崖街道",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   120.11159,
+   36.09533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021162",
+  "name": "胶南街道",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   120.00862,
+   35.93173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021163",
+  "name": "珠海街道",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   119.98212,
+   35.88127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021164",
+  "name": "隐珠街道",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   120.02098,
+   35.8415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021165",
+  "name": "铁山街道",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   119.93541,
+   35.90217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021166",
+  "name": "大村镇",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   119.7262,
+   35.80289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021167",
+  "name": "六汪镇",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   119.78615,
+   35.94455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021168",
+  "name": "张家楼街道",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   119.90534,
+   35.79929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021169",
+  "name": "海青镇",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   119.57043,
+   35.66116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021170",
+  "name": "宝山镇",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   119.89387,
+   36.00179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021171",
+  "name": "藏马镇",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   119.82613,
+   35.75872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021172",
+  "name": "青岛古镇口军民融合创新区",
+  "parentDistrictAdcode": "370211",
+  "center": [
+   120.02378,
+   35.81903
+  ],
+  "radiusMeters": 3000
+ }
+]

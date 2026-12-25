@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "42102250",
+  "name": "埠河镇",
+  "parentDistrictAdcode": "421022",
+  "center": [
+   112.23931,
+   30.28686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102251",
+  "name": "藕池镇",
+  "parentDistrictAdcode": "421022",
+  "center": [
+   112.32184,
+   29.74922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102252",
+  "name": "斑竹垱镇",
+  "parentDistrictAdcode": "421022",
+  "center": [
+   112.01325,
+   30.05022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102253",
+  "name": "章庄铺镇",
+  "parentDistrictAdcode": "421022",
+  "center": [
+   111.93526,
+   29.89121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102254",
+  "name": "南平镇",
+  "parentDistrictAdcode": "421022",
+  "center": [
+   112.0856,
+   29.90938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102255",
+  "name": "孟家溪镇",
+  "parentDistrictAdcode": "421022",
+  "center": [
+   112.09339,
+   29.85281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102256",
+  "name": "麻豪口镇",
+  "parentDistrictAdcode": "421022",
+  "center": [
+   112.30834,
+   29.97234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102257",
+  "name": "闸口镇",
+  "parentDistrictAdcode": "421022",
+  "center": [
+   112.20749,
+   29.91943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102258",
+  "name": "狮子口镇",
+  "parentDistrictAdcode": "421022",
+  "center": [
+   112.01646,
+   29.98348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102259",
+  "name": "斗湖堤镇",
+  "parentDistrictAdcode": "421022",
+  "center": [
+   112.23279,
+   30.05881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102260",
+  "name": "甘家厂乡",
+  "parentDistrictAdcode": "421022",
+  "center": [
+   112.0787,
+   29.74508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102261",
+  "name": "章田寺乡",
+  "parentDistrictAdcode": "421022",
+  "center": [
+   112.21048,
+   29.85095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102262",
+  "name": "夹竹园镇",
+  "parentDistrictAdcode": "421022",
+  "center": [
+   112.11648,
+   29.9889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102263",
+  "name": "杨家厂镇",
+  "parentDistrictAdcode": "421022",
+  "center": [
+   112.2933,
+   30.05933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102264",
+  "name": "毛家港镇",
+  "parentDistrictAdcode": "421022",
+  "center": [
+   112.07454,
+   30.04274
+  ],
+  "radiusMeters": 3000
+ }
+]

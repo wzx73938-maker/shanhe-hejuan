@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "14100250",
+  "name": "大阳镇",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.70181,
+   36.07727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100251",
+  "name": "段店乡",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.5835,
+   36.06978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100252",
+  "name": "乔李镇",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.63334,
+   36.11421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100253",
+  "name": "铁路东街道",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.54501,
+   36.08289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100254",
+  "name": "县底镇",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.60108,
+   36.02514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100255",
+  "name": "刘村镇",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.46003,
+   36.12181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100256",
+  "name": "尧庙镇",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.4935,
+   36.05028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100257",
+  "name": "金殿镇",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.4293,
+   36.06066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100258",
+  "name": "枕头乡",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.30827,
+   36.12575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100259",
+  "name": "贾得乡",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.53409,
+   36.03109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100260",
+  "name": "屯里镇",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.53621,
+   36.1209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100261",
+  "name": "一平垣乡",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.41875,
+   36.24657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100262",
+  "name": "土门镇",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.47403,
+   36.20414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100263",
+  "name": "魏村镇",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.49737,
+   36.2365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100264",
+  "name": "吴村镇",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.54331,
+   36.19125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100265",
+  "name": "滨河街道",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.52229,
+   36.10813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100266",
+  "name": "车站街道",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.53042,
+   36.09408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100267",
+  "name": "汾河街道",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.49618,
+   36.15005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100268",
+  "name": "鼓楼西街道",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.50123,
+   36.07794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100269",
+  "name": "解放路街道",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.5232,
+   36.08279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100270",
+  "name": "南街街道",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.51399,
+   36.07306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100271",
+  "name": "水塔街道",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.51213,
+   36.09007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100272",
+  "name": "乡贤街道",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.52638,
+   36.06678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14100273",
+  "name": "辛寺街道",
+  "parentDistrictAdcode": "141002",
+  "center": [
+   111.53298,
+   36.08034
+  ],
+  "radiusMeters": 3000
+ }
+]

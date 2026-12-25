@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "21010250",
+  "name": "北市场街道",
+  "parentDistrictAdcode": "210102",
+  "center": [
+   123.42479,
+   41.80924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010251",
+  "name": "长白街道",
+  "parentDistrictAdcode": "210102",
+  "center": [
+   123.39071,
+   41.74425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010252",
+  "name": "浑河湾街道",
+  "parentDistrictAdcode": "210102",
+  "center": [
+   123.38369,
+   41.76084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010253",
+  "name": "浑河站西街道",
+  "parentDistrictAdcode": "210102",
+  "center": [
+   123.35988,
+   41.72352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010254",
+  "name": "马路湾街道",
+  "parentDistrictAdcode": "210102",
+  "center": [
+   123.41076,
+   41.77893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010255",
+  "name": "南湖街道",
+  "parentDistrictAdcode": "210102",
+  "center": [
+   123.42278,
+   41.76204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010256",
+  "name": "南市场街道",
+  "parentDistrictAdcode": "210102",
+  "center": [
+   123.41918,
+   41.784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010257",
+  "name": "沈水湾街道",
+  "parentDistrictAdcode": "210102",
+  "center": [
+   123.40896,
+   41.74665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010258",
+  "name": "太原街街道",
+  "parentDistrictAdcode": "210102",
+  "center": [
+   123.40411,
+   41.79256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010259",
+  "name": "新华街道",
+  "parentDistrictAdcode": "210102",
+  "center": [
+   123.39011,
+   41.77758
+  ],
+  "radiusMeters": 3000
+ }
+]

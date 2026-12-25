@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "52032750",
+  "name": "土溪镇",
+  "parentDistrictAdcode": "520327",
+  "center": [
+   107.74692,
+   28.2894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032751",
+  "name": "新建镇",
+  "parentDistrictAdcode": "520327",
+  "center": [
+   107.67629,
+   28.18673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032752",
+  "name": "花坪街道",
+  "parentDistrictAdcode": "520327",
+  "center": [
+   107.79357,
+   28.02581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032753",
+  "name": "龙泉街道",
+  "parentDistrictAdcode": "520327",
+  "center": [
+   107.71828,
+   27.96197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032754",
+  "name": "绥阳镇",
+  "parentDistrictAdcode": "520327",
+  "center": [
+   107.74835,
+   28.11439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032755",
+  "name": "永安镇",
+  "parentDistrictAdcode": "520327",
+  "center": [
+   107.58615,
+   28.11191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032756",
+  "name": "进化镇",
+  "parentDistrictAdcode": "520327",
+  "center": [
+   107.68324,
+   27.79236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032757",
+  "name": "琊川镇",
+  "parentDistrictAdcode": "520327",
+  "center": [
+   107.66949,
+   27.68759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032758",
+  "name": "永和镇",
+  "parentDistrictAdcode": "520327",
+  "center": [
+   107.8266,
+   27.8875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032759",
+  "name": "蜂岩镇",
+  "parentDistrictAdcode": "520327",
+  "center": [
+   107.81416,
+   27.75488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032760",
+  "name": "王寨镇",
+  "parentDistrictAdcode": "520327",
+  "center": [
+   107.88557,
+   27.75152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032761",
+  "name": "天桥镇",
+  "parentDistrictAdcode": "520327",
+  "center": [
+   107.83483,
+   27.61861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032762",
+  "name": "凤岭街道",
+  "parentDistrictAdcode": "520327",
+  "center": [
+   107.72898,
+   27.97688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032763",
+  "name": "何坝街道",
+  "parentDistrictAdcode": "520327",
+  "center": [
+   107.71545,
+   27.91999
+  ],
+  "radiusMeters": 3000
+ }
+]

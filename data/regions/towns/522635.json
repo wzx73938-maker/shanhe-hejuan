@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "52263550",
+  "name": "杏山街道",
+  "parentDistrictAdcode": "522635",
+  "center": [
+   107.59497,
+   26.49178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263551",
+  "name": "宣威镇",
+  "parentDistrictAdcode": "522635",
+  "center": [
+   107.73323,
+   26.36466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263552",
+  "name": "贤昌镇",
+  "parentDistrictAdcode": "522635",
+  "center": [
+   107.53515,
+   26.42106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263553",
+  "name": "谷硐镇",
+  "parentDistrictAdcode": "522635",
+  "center": [
+   107.45429,
+   26.48052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263554",
+  "name": "坝芒乡",
+  "parentDistrictAdcode": "522635",
+  "center": [
+   107.3938,
+   26.47729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263555",
+  "name": "龙山镇",
+  "parentDistrictAdcode": "522635",
+  "center": [
+   107.71862,
+   26.45087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52263556",
+  "name": "金竹街道",
+  "parentDistrictAdcode": "522635",
+  "center": [
+   107.60853,
+   26.4867
+  ],
+  "radiusMeters": 3000
+ }
+]

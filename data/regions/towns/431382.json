@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "43138250",
+  "name": "白马镇",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.70354,
+   27.57154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138251",
+  "name": "斗笠山镇",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.84962,
+   27.68315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138252",
+  "name": "枫坪镇",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.79373,
+   27.63253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138253",
+  "name": "石马山街道",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.69137,
+   27.68724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138254",
+  "name": "杨市镇",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.82264,
+   27.62478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138255",
+  "name": "湄江镇",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.78891,
+   27.86155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138256",
+  "name": "桥头河镇",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.86249,
+   27.81812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138257",
+  "name": "伏口镇",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.80018,
+   27.95111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138258",
+  "name": "古塘乡",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.64518,
+   27.89173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138259",
+  "name": "安平镇",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.69908,
+   27.81584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138260",
+  "name": "龙塘镇",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.75356,
+   27.77409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138261",
+  "name": "七星街镇",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.8628,
+   27.89965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138262",
+  "name": "荷塘镇",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.89757,
+   27.58889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138263",
+  "name": "茅塘镇",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.76873,
+   27.57289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138264",
+  "name": "三甲乡",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.64755,
+   27.65463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138265",
+  "name": "渡头塘镇",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.88945,
+   27.77304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138266",
+  "name": "蓝田街道",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.672,
+   27.68757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138267",
+  "name": "六亩塘街道",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.65239,
+   27.68846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138268",
+  "name": "湖泉镇",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.79334,
+   27.71919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43138269",
+  "name": "金石镇",
+  "parentDistrictAdcode": "431382",
+  "center": [
+   111.96454,
+   27.53003
+  ],
+  "radiusMeters": 3000
+ }
+]

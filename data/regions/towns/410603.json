@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "41060350",
+  "name": "石林镇",
+  "parentDistrictAdcode": "410603",
+  "center": [
+   114.25301,
+   35.92544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41060351",
+  "name": "长风中路街道",
+  "parentDistrictAdcode": "410603",
+  "center": [
+   114.19259,
+   35.89522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41060352",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "410603",
+  "center": [
+   114.17964,
+   35.89455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41060353",
+  "name": "鹿楼街道",
+  "parentDistrictAdcode": "410603",
+  "center": [
+   114.18242,
+   35.86366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41060354",
+  "name": "宝山街道",
+  "parentDistrictAdcode": "410603",
+  "center": [
+   114.19067,
+   35.86993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41060355",
+  "name": "山城路街道",
+  "parentDistrictAdcode": "410603",
+  "center": [
+   114.17427,
+   35.90462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41060356",
+  "name": "汤河街街道",
+  "parentDistrictAdcode": "410603",
+  "center": [
+   114.18435,
+   35.90467
+  ],
+  "radiusMeters": 3000
+ }
+]

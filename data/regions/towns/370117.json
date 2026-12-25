@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "37011750",
+  "name": "颜庄街道",
+  "parentDistrictAdcode": "370117",
+  "center": [
+   117.77352,
+   36.12137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011751",
+  "name": "汶源街道",
+  "parentDistrictAdcode": "370117",
+  "center": [
+   117.86936,
+   36.07056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011752",
+  "name": "里辛街道",
+  "parentDistrictAdcode": "370117",
+  "center": [
+   117.81159,
+   36.1254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011753",
+  "name": "艾山街道",
+  "parentDistrictAdcode": "370117",
+  "center": [
+   117.80051,
+   36.07634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011754",
+  "name": "辛庄街道",
+  "parentDistrictAdcode": "370117",
+  "center": [
+   117.79506,
+   36.19601
+  ],
+  "radiusMeters": 3000
+ }
+]

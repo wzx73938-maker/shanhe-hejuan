@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "51322650",
+  "name": "金川镇",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   102.06509,
+   31.47616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322651",
+  "name": "俄热乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   101.44785,
+   31.63926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322652",
+  "name": "安宁镇",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   102.04943,
+   31.28864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322653",
+  "name": "马尔邦乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   102.00359,
+   31.24143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322654",
+  "name": "河西乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   102.043,
+   31.40742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322655",
+  "name": "独松乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   101.99512,
+   31.36199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322656",
+  "name": "马奈镇",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   101.93839,
+   31.17179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322657",
+  "name": "撒瓦脚乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   101.89808,
+   31.54736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322658",
+  "name": "咯尔乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   102.07378,
+   31.54074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322659",
+  "name": "观音桥镇",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   101.65691,
+   31.79954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322660",
+  "name": "河东乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   102.05273,
+   31.40839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322661",
+  "name": "勒乌镇",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   102.07023,
+   31.48233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322662",
+  "name": "庆宁乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   102.06199,
+   31.55218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322663",
+  "name": "沙耳乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   102.06235,
+   31.51608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322664",
+  "name": "万林乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   102.10437,
+   31.47242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322665",
+  "name": "卡拉脚乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   101.9099,
+   31.61398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322666",
+  "name": "太阳河乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   101.71493,
+   31.74131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322667",
+  "name": "阿科里乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   101.751,
+   31.39745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322668",
+  "name": "二嘎里乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   101.5461,
+   31.79894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322669",
+  "name": "毛日乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   101.68384,
+   31.56719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322670",
+  "name": "卡撒乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   102.09307,
+   31.25075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322671",
+  "name": "曾达乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   102.01235,
+   31.20028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322672",
+  "name": "集沐乡",
+  "parentDistrictAdcode": "513226",
+  "center": [
+   102.0219,
+   31.71214
+  ],
+  "radiusMeters": 3000
+ }
+]

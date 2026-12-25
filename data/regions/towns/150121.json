@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "15012150",
+  "name": "善岱镇",
+  "parentDistrictAdcode": "150121",
+  "center": [
+   111.10072,
+   40.53428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012151",
+  "name": "北什轴乡",
+  "parentDistrictAdcode": "150121",
+  "center": [
+   111.29357,
+   40.61948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012152",
+  "name": "塔布赛乡",
+  "parentDistrictAdcode": "150121",
+  "center": [
+   111.25305,
+   40.57211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012153",
+  "name": "毕克齐镇",
+  "parentDistrictAdcode": "150121",
+  "center": [
+   111.30145,
+   40.7392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012154",
+  "name": "台阁牧镇",
+  "parentDistrictAdcode": "150121",
+  "center": [
+   111.50878,
+   40.78012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012155",
+  "name": "察素齐镇",
+  "parentDistrictAdcode": "150121",
+  "center": [
+   111.16853,
+   40.72887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012156",
+  "name": "沙尔沁镇",
+  "parentDistrictAdcode": "150121",
+  "center": [
+   111.73501,
+   40.54624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012157",
+  "name": "白庙子镇",
+  "parentDistrictAdcode": "150121",
+  "center": [
+   111.55652,
+   40.66978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012158",
+  "name": "敕勒川镇",
+  "parentDistrictAdcode": "150121",
+  "center": [
+   110.9104,
+   40.59749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012159",
+  "name": "金山",
+  "parentDistrictAdcode": "150121",
+  "center": [
+   111.45578,
+   40.74535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012160",
+  "name": "金川",
+  "parentDistrictAdcode": "150121",
+  "center": [
+   111.56608,
+   40.8
+  ],
+  "radiusMeters": 3000
+ }
+]

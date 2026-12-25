@@ -1,0 +1,312 @@
+[
+ {
+  "adcode": "50024050",
+  "name": "沙子镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.41413,
+   30.02679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024051",
+  "name": "黄水镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.39498,
+   30.24009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024052",
+  "name": "枫木镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.49031,
+   30.24927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024053",
+  "name": "河嘴乡",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.40481,
+   30.51074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024054",
+  "name": "黎场乡",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.14583,
+   30.34663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024055",
+  "name": "临溪镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.3547,
+   30.40398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024056",
+  "name": "龙沙镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.18838,
+   30.13216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024057",
+  "name": "三益乡",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.28063,
+   30.1454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024058",
+  "name": "石家乡",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.3296,
+   30.284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024059",
+  "name": "万朝镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.15159,
+   30.18986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024060",
+  "name": "王场镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.18658,
+   30.32187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024061",
+  "name": "王家乡",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.3165,
+   30.34344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024062",
+  "name": "西沱镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.22172,
+   30.40534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024063",
+  "name": "沿溪镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.1314,
+   30.2946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024064",
+  "name": "鱼池镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.22791,
+   30.26316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024065",
+  "name": "悦崃镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.27135,
+   30.20269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024066",
+  "name": "下路街道",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.09092,
+   29.94064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024067",
+  "name": "马武镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.34769,
+   29.78389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024068",
+  "name": "龙潭乡",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.2705,
+   29.83629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024069",
+  "name": "三河镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.18709,
+   30.03529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024070",
+  "name": "中益乡",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.33659,
+   30.09331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024071",
+  "name": "桥头镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.2498,
+   30.10387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024072",
+  "name": "大歇镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.11518,
+   30.07048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024073",
+  "name": "黄鹤镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.36936,
+   29.83709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024074",
+  "name": "金铃镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.49931,
+   29.99015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024075",
+  "name": "冷水镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.5511,
+   30.12993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024076",
+  "name": "六塘乡",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.27134,
+   29.93428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024077",
+  "name": "三星乡",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.11258,
+   29.89145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024078",
+  "name": "新乐镇",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.47181,
+   29.92413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024079",
+  "name": "南宾街道",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.11563,
+   29.99189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024080",
+  "name": "万安街道",
+  "parentDistrictAdcode": "500240",
+  "center": [
+   108.11438,
+   29.98602
+  ],
+  "radiusMeters": 3000
+ }
+]

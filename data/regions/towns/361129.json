@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "36112950",
+  "name": "大源镇",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   117.18559,
+   28.72766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112951",
+  "name": "陈营镇",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   117.07324,
+   28.68699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112952",
+  "name": "石镇镇",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   116.97296,
+   28.85057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112953",
+  "name": "青云镇",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   116.93021,
+   28.65964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112954",
+  "name": "梓埠镇",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   116.86934,
+   28.85098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112955",
+  "name": "裴梅镇",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   117.1169,
+   28.62762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112956",
+  "name": "湖云乡",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   116.82074,
+   28.78566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112957",
+  "name": "齐埠乡",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   116.87198,
+   28.7167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112958",
+  "name": "汪家",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   116.9464,
+   28.70564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112959",
+  "name": "汪家乡",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   116.98154,
+   28.7596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112960",
+  "name": "上坊",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   117.05056,
+   28.67304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112961",
+  "name": "上坊乡",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   117.03203,
+   28.68276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112962",
+  "name": "南溪",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   116.97838,
+   28.54938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112963",
+  "name": "苏桥",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   116.93622,
+   28.58319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112964",
+  "name": "苏桥乡",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   116.97739,
+   28.54996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112965",
+  "name": "珠田乡",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   117.07909,
+   28.7525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112966",
+  "name": "珠山",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   117.0637,
+   28.70845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112967",
+  "name": "山家寨",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   117.0196,
+   28.62275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112968",
+  "name": "马家",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   117.08763,
+   28.67679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112969",
+  "name": "大黄",
+  "parentDistrictAdcode": "361129",
+  "center": [
+   116.93563,
+   28.77896
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "37030450",
+  "name": "石马镇",
+  "parentDistrictAdcode": "370304",
+  "center": [
+   117.89072,
+   36.40227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030451",
+  "name": "源泉镇",
+  "parentDistrictAdcode": "370304",
+  "center": [
+   118.05908,
+   36.43177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030452",
+  "name": "八陡镇",
+  "parentDistrictAdcode": "370304",
+  "center": [
+   117.91971,
+   36.45719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030453",
+  "name": "城东街道",
+  "parentDistrictAdcode": "370304",
+  "center": [
+   117.8686,
+   36.51371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030454",
+  "name": "山头街道",
+  "parentDistrictAdcode": "370304",
+  "center": [
+   117.87611,
+   36.47448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030455",
+  "name": "博山镇",
+  "parentDistrictAdcode": "370304",
+  "center": [
+   117.96178,
+   36.35176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030456",
+  "name": "池上镇",
+  "parentDistrictAdcode": "370304",
+  "center": [
+   118.08849,
+   36.35982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030457",
+  "name": "域城镇",
+  "parentDistrictAdcode": "370304",
+  "center": [
+   117.84356,
+   36.53929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030458",
+  "name": "白塔镇",
+  "parentDistrictAdcode": "370304",
+  "center": [
+   117.88151,
+   36.55541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030459",
+  "name": "城西街道",
+  "parentDistrictAdcode": "370304",
+  "center": [
+   117.85277,
+   36.50428
+  ],
+  "radiusMeters": 3000
+ }
+]

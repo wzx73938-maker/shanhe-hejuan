@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "22088150",
+  "name": "瓦房镇",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.35041,
+   45.69487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088151",
+  "name": "安定镇",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.61995,
+   45.18099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088152",
+  "name": "黑水镇",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.82183,
+   45.21482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088153",
+  "name": "万宝镇",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   121.84955,
+   45.77279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088154",
+  "name": "万宝乡",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   121.86475,
+   45.86917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088155",
+  "name": "大通乡",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.54026,
+   45.36796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088156",
+  "name": "东升乡",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   121.97085,
+   45.81304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088157",
+  "name": "二龙乡",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   123.05147,
+   45.34879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088158",
+  "name": "福顺镇",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.54707,
+   45.51573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088159",
+  "name": "富文街道",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.76694,
+   45.34686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088160",
+  "name": "光明街道",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.7896,
+   45.3375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088161",
+  "name": "呼和车力乡",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.40314,
+   45.21913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088162",
+  "name": "胡力吐乡",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   121.86997,
+   45.96487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088163",
+  "name": "蛟流河乡",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.43885,
+   45.48797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088164",
+  "name": "聚宝乡",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.08283,
+   45.57631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088165",
+  "name": "那金镇",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.13304,
+   45.79377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088166",
+  "name": "洮府街道",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.74339,
+   45.32047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088167",
+  "name": "通达街道",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.81458,
+   45.33699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088168",
+  "name": "团结街道",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.76817,
+   45.33579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088169",
+  "name": "向阳街道",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.89079,
+   45.32572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088170",
+  "name": "兴隆街道",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.78771,
+   45.35077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088171",
+  "name": "野马乡",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.07472,
+   45.70343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088172",
+  "name": "永康街道",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.77622,
+   45.32346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22088173",
+  "name": "永茂乡",
+  "parentDistrictAdcode": "220881",
+  "center": [
+   122.32449,
+   45.60687
+  ],
+  "radiusMeters": 3000
+ }
+]

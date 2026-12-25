@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "65312150",
+  "name": "乌帕尔镇 ئوپال",
+  "parentDistrictAdcode": "653121",
+  "center": [
+   75.54572,
+   39.30136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312151",
+  "name": "塔什米里克乡 تاشمىلىق",
+  "parentDistrictAdcode": "653121",
+  "center": [
+   75.67808,
+   39.09796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312152",
+  "name": "布拉克苏乡 بۇلاقسۇ",
+  "parentDistrictAdcode": "653121",
+  "center": [
+   75.8041,
+   39.26512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312153",
+  "name": "辽园镇",
+  "parentDistrictAdcode": "653121",
+  "center": [
+   75.81352,
+   39.41093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312154",
+  "name": "铁日木乡 تېرىم",
+  "parentDistrictAdcode": "653121",
+  "center": [
+   75.71469,
+   39.16231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312155",
+  "name": "木什乡 مۇش",
+  "parentDistrictAdcode": "653121",
+  "center": [
+   75.63844,
+   39.48544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312156",
+  "name": "兰干镇 لەڭگەر",
+  "parentDistrictAdcode": "653121",
+  "center": [
+   75.83361,
+   39.49383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312157",
+  "name": "吾库萨克镇 ئوغۇساق",
+  "parentDistrictAdcode": "653121",
+  "center": [
+   75.91916,
+   39.42427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312158",
+  "name": "萨依巴格乡 سايباغ",
+  "parentDistrictAdcode": "653121",
+  "center": [
+   75.82786,
+   39.35211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312159",
+  "name": "托克扎克镇 توققۇزاق",
+  "parentDistrictAdcode": "653121",
+  "center": [
+   75.86419,
+   39.37835
+  ],
+  "radiusMeters": 3000
+ }
+]

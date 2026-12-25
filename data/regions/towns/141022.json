@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "14102250",
+  "name": "王庄镇",
+  "parentDistrictAdcode": "141022",
+  "center": [
+   111.77642,
+   35.78625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102251",
+  "name": "西阎镇",
+  "parentDistrictAdcode": "141022",
+  "center": [
+   111.92422,
+   35.58868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102252",
+  "name": "桥上镇",
+  "parentDistrictAdcode": "141022",
+  "center": [
+   111.93843,
+   35.71342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102253",
+  "name": "南唐乡",
+  "parentDistrictAdcode": "141022",
+  "center": [
+   111.65344,
+   35.7033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102254",
+  "name": "里砦镇",
+  "parentDistrictAdcode": "141022",
+  "center": [
+   111.64393,
+   35.75888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102255",
+  "name": "中卫乡",
+  "parentDistrictAdcode": "141022",
+  "center": [
+   111.76824,
+   35.71633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102256",
+  "name": "南梁镇",
+  "parentDistrictAdcode": "141022",
+  "center": [
+   111.7582,
+   35.66932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102257",
+  "name": "隆化镇",
+  "parentDistrictAdcode": "141022",
+  "center": [
+   111.92114,
+   35.7575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102258",
+  "name": "唐兴镇",
+  "parentDistrictAdcode": "141022",
+  "center": [
+   111.71188,
+   35.73901
+  ],
+  "radiusMeters": 3000
+ }
+]

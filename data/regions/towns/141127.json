@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "14112750",
+  "name": "梁家庄乡",
+  "parentDistrictAdcode": "141127",
+  "center": [
+   111.67605,
+   38.15386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112751",
+  "name": "普明镇",
+  "parentDistrictAdcode": "141127",
+  "center": [
+   111.56736,
+   38.26311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112752",
+  "name": "上明乡",
+  "parentDistrictAdcode": "141127",
+  "center": [
+   111.60034,
+   38.33738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112753",
+  "name": "社科乡",
+  "parentDistrictAdcode": "141127",
+  "center": [
+   111.72957,
+   38.24816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112754",
+  "name": "顺会乡",
+  "parentDistrictAdcode": "141127",
+  "center": [
+   111.7446,
+   38.37946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112755",
+  "name": "土峪乡",
+  "parentDistrictAdcode": "141127",
+  "center": [
+   111.66143,
+   38.33884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112756",
+  "name": "王狮乡",
+  "parentDistrictAdcode": "141127",
+  "center": [
+   111.50154,
+   38.22368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112757",
+  "name": "大蛇头乡",
+  "parentDistrictAdcode": "141127",
+  "center": [
+   111.4517,
+   38.4428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112758",
+  "name": "界河口镇",
+  "parentDistrictAdcode": "141127",
+  "center": [
+   111.40073,
+   38.52195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112759",
+  "name": "岚城镇",
+  "parentDistrictAdcode": "141127",
+  "center": [
+   111.7003,
+   38.38613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112760",
+  "name": "河口乡",
+  "parentDistrictAdcode": "141127",
+  "center": [
+   111.66646,
+   38.53366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112761",
+  "name": "东村镇",
+  "parentDistrictAdcode": "141127",
+  "center": [
+   111.67907,
+   38.27715
+  ],
+  "radiusMeters": 3000
+ }
+]

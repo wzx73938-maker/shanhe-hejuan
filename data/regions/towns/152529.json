@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "15252950",
+  "name": "乌兰查布苏木 ᠤᠯᠠᠭᠠᠨᠴᠠᠪ",
+  "parentDistrictAdcode": "152529",
+  "center": [
+   114.64901,
+   42.7769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252951",
+  "name": "哲日根图林场 ᠵᠡᠭᠡᠷᠭᠡᠨᠡᠲᠦ",
+  "parentDistrictAdcode": "152529",
+  "center": [
+   115.34477,
+   42.48038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252952",
+  "name": "伊和淖尔苏木 ᠶᠡᠬᠡᠨᠠᠭᠤᠷ",
+  "parentDistrictAdcode": "152529",
+  "center": [
+   115.03566,
+   42.9186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252953",
+  "name": "宝拉根陶海苏木 ᠪᠤᠯᠭᠠᠨᠲᠣᠬᠣᠢ",
+  "parentDistrictAdcode": "152529",
+  "center": [
+   115.39961,
+   42.44142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252954",
+  "name": "星耀镇 ᠰᠢᠩ ᠶᠣᠤ",
+  "parentDistrictAdcode": "152529",
+  "center": [
+   114.88695,
+   42.20966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252955",
+  "name": "明安图镇 ᠮᠢᠩᠭᠠᠨᠲᠤ",
+  "parentDistrictAdcode": "152529",
+  "center": [
+   115.00795,
+   42.30046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252956",
+  "name": "额里图种畜场 ᠡᠭᠡᠯᠢᠲᠦ",
+  "parentDistrictAdcode": "152529",
+  "center": [
+   115.29148,
+   42.18618
+  ],
+  "radiusMeters": 3000
+ }
+]

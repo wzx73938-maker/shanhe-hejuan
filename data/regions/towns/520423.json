@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "52042301",
+  "name": "黄果树镇",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.6667,
+   25.9833
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "52042302",
+  "name": "城关镇",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.7667,
+   26.05
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "52042303",
+  "name": "扁担山乡",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.7,
+   26.0167
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "52042350",
+  "name": "简嘎乡",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.90243,
+   25.50225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042351",
+  "name": "良田镇",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.80839,
+   25.58717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042352",
+  "name": "双龙山街道",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.81944,
+   26.12634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042353",
+  "name": "马厂镇",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.74804,
+   25.88078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042354",
+  "name": "本寨镇",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.93601,
+   25.87475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042355",
+  "name": "革利乡",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.96644,
+   25.95216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042356",
+  "name": "江龙镇",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.8853,
+   25.95502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042357",
+  "name": "募役镇",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.78606,
+   25.9681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042358",
+  "name": "沙子乡",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.88928,
+   25.76055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042359",
+  "name": "扁担山镇",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.63723,
+   26.03768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042360",
+  "name": "丁旗街道",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.69237,
+   26.13901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042361",
+  "name": "六马镇",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.87798,
+   25.66444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042362",
+  "name": "白马湖街道",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.77319,
+   26.05809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042363",
+  "name": "环翠街道",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.77299,
+   26.06455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52042364",
+  "name": "宁西街道",
+  "parentDistrictAdcode": "520423",
+  "center": [
+   105.73786,
+   26.07056
+  ],
+  "radiusMeters": 3000
+ }
+]

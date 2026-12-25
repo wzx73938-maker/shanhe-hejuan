@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "41048250",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.64921,
+   34.2097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048251",
+  "name": "临汝镇",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.60479,
+   34.26455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048252",
+  "name": "小屯镇",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.93577,
+   34.05737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048253",
+  "name": "寄料镇",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.63586,
+   34.05949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048254",
+  "name": "蟒川镇",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.76177,
+   34.05373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048255",
+  "name": "杨楼镇",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.69345,
+   34.1531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048256",
+  "name": "庙下镇",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.7028,
+   34.22187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048257",
+  "name": "陵头镇",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.78001,
+   34.26044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048258",
+  "name": "夏店镇",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.74425,
+   34.26596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048259",
+  "name": "米庙镇",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.9349,
+   34.17985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048260",
+  "name": "焦村镇",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.99913,
+   34.15976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048261",
+  "name": "纸坊镇",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.96609,
+   34.09726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048262",
+  "name": "骑岭乡",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.83062,
+   34.19337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048263",
+  "name": "王寨乡",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.79323,
+   34.1391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048264",
+  "name": "大峪镇",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   113.04768,
+   34.24489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048265",
+  "name": "风穴路街道",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.87025,
+   34.1752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048266",
+  "name": "煤山街道",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.83175,
+   34.18507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048267",
+  "name": "汝南街道",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.84414,
+   34.12249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048268",
+  "name": "洗耳河街道",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.84468,
+   34.1523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048269",
+  "name": "钟楼街道",
+  "parentDistrictAdcode": "410482",
+  "center": [
+   112.87469,
+   34.14538
+  ],
+  "radiusMeters": 3000
+ }
+]

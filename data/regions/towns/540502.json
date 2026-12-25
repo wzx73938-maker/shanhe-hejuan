@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "54050250",
+  "name": "昌珠镇",
+  "parentDistrictAdcode": "540502",
+  "center": [
+   91.77327,
+   29.18964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54050251",
+  "name": "多颇章乡",
+  "parentDistrictAdcode": "540502",
+  "center": [
+   91.68808,
+   29.32033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54050252",
+  "name": "结巴乡",
+  "parentDistrictAdcode": "540502",
+  "center": [
+   91.82996,
+   29.36365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54050253",
+  "name": "颇章乡",
+  "parentDistrictAdcode": "540502",
+  "center": [
+   91.83442,
+   29.11077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54050254",
+  "name": "索珠乡",
+  "parentDistrictAdcode": "540502",
+  "center": [
+   91.8658,
+   29.42198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54050255",
+  "name": "亚堆乡",
+  "parentDistrictAdcode": "540502",
+  "center": [
+   91.8799,
+   28.97435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54050256",
+  "name": "泽当街道",
+  "parentDistrictAdcode": "540502",
+  "center": [
+   91.76844,
+   29.24102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54050257",
+  "name": "结莎街道",
+  "parentDistrictAdcode": "540502",
+  "center": [
+   91.76189,
+   29.23709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54050258",
+  "name": "乃东街道",
+  "parentDistrictAdcode": "540502",
+  "center": [
+   91.76258,
+   29.22553
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "43060250",
+  "name": "郭镇乡",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.14579,
+   29.29692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060251",
+  "name": "梅溪街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.16994,
+   29.3969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060252",
+  "name": "西塘镇",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.33948,
+   29.27374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060253",
+  "name": "城陵矶街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.15372,
+   29.43226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060254",
+  "name": "洞庭街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.10579,
+   29.39486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060255",
+  "name": "康王乡",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.21682,
+   29.29607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060256",
+  "name": "奇家岭街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.1479,
+   29.3196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060257",
+  "name": "岳阳楼街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.09841,
+   29.37981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060258",
+  "name": "东茅岭街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.11027,
+   29.3728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060259",
+  "name": "枫桥湖街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.1351,
+   29.38135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060260",
+  "name": "金鹗山街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.11412,
+   29.35286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060261",
+  "name": "洛王街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.14611,
+   29.37679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060262",
+  "name": "吕仙亭街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.09596,
+   29.37145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060263",
+  "name": "南湖街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.12194,
+   29.34819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060264",
+  "name": "三眼桥街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.13547,
+   29.35227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060265",
+  "name": "王家河街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.15354,
+   29.36588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060266",
+  "name": "望岳路街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.14055,
+   29.39277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060267",
+  "name": "五里牌街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.12473,
+   29.36831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060268",
+  "name": "站前路街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.11634,
+   29.376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060269",
+  "name": "湖滨街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.09348,
+   29.32748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060270",
+  "name": "求索街道",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.10738,
+   29.34691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43060271",
+  "name": "岳阳经济技术开发区",
+  "parentDistrictAdcode": "430602",
+  "center": [
+   113.15757,
+   29.35572
+  ],
+  "radiusMeters": 3000
+ }
+]

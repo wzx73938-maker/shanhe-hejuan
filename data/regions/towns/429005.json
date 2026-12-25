@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "42900550",
+  "name": "浩口镇",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.64548,
+   30.37858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900551",
+  "name": "积玉口镇",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.59576,
+   30.45262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900552",
+  "name": "龙湾镇",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.71159,
+   30.2306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900553",
+  "name": "王场镇",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.77331,
+   30.50588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900554",
+  "name": "熊口镇",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.781,
+   30.30389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900555",
+  "name": "竹根滩镇",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.90366,
+   30.49422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900556",
+  "name": "老新镇",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.85692,
+   30.18778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900557",
+  "name": "渔洋镇",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.90839,
+   30.171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900558",
+  "name": "高石碑镇",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.6747,
+   30.5481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900559",
+  "name": "张金镇",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.60165,
+   30.19544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900560",
+  "name": "广华寺街道",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.69905,
+   30.44328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900561",
+  "name": "周矶街道",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.80852,
+   30.41271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900562",
+  "name": "杨市街道",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.90555,
+   30.36867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900563",
+  "name": "园林街道",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.89764,
+   30.42
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900564",
+  "name": "泽口街道",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.87713,
+   30.48437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900565",
+  "name": "后湖农场",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.72562,
+   30.39733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900566",
+  "name": "泰丰街道",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.91157,
+   30.40266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900567",
+  "name": "高场街道",
+  "parentDistrictAdcode": "429005",
+  "center": [
+   112.72308,
+   30.40288
+  ],
+  "radiusMeters": 3000
+ }
+]

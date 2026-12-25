@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "36042550",
+  "name": "柘林镇",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.51522,
+   29.20355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042551",
+  "name": "艾城镇",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.7708,
+   29.099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042552",
+  "name": "三角乡",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.85035,
+   29.04902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042553",
+  "name": "吴城镇",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   116.01022,
+   29.17957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042554",
+  "name": "三溪桥镇",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.56654,
+   29.22272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042555",
+  "name": "九合乡",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.82619,
+   29.05795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042556",
+  "name": "城丰",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.71781,
+   28.9366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042557",
+  "name": "梅棠镇",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.63395,
+   29.24058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042558",
+  "name": "永兴",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.81534,
+   29.04461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042559",
+  "name": "江上乡",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.59589,
+   29.17133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042560",
+  "name": "滩溪镇",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.64077,
+   28.98244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042561",
+  "name": "燕坊镇",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.71433,
+   29.22033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042562",
+  "name": "白槎镇",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.60917,
+   29.17954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042563",
+  "name": "虬津镇",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.68522,
+   29.16657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042564",
+  "name": "马口镇",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.76655,
+   28.95546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042565",
+  "name": "涂埠镇",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.81618,
+   29.03644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042566",
+  "name": "立新乡",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.75549,
+   29.01637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042567",
+  "name": "云山企业集团",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.63126,
+   29.05578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042568",
+  "name": "恒丰企业集团",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.86182,
+   29.13529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042569",
+  "name": "八角岭垦殖场",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.69706,
+   29.17832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042570",
+  "name": "永丰垦殖场",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.79998,
+   28.99217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042571",
+  "name": "云山经济技术开发区",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.75448,
+   29.12041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042572",
+  "name": "艾城",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.76774,
+   29.08533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042573",
+  "name": "桑海集团南山分场",
+  "parentDistrictAdcode": "360425",
+  "center": [
+   115.84361,
+   28.99397
+  ],
+  "radiusMeters": 3000
+ }
+]

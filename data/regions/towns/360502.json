@@ -1,0 +1,262 @@
+[
+ {
+  "adcode": "36050250",
+  "name": "新钢街道",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.92331,
+   27.801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050251",
+  "name": "城南街道",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.95123,
+   27.7973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050252",
+  "name": "袁河街道",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.91296,
+   27.8039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050253",
+  "name": "罗坊镇",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   115.11768,
+   27.85188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050254",
+  "name": "南安乡",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   115.23348,
+   27.81024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050255",
+  "name": "界水乡",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.77869,
+   27.76931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050256",
+  "name": "下村镇",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.95566,
+   27.92151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050257",
+  "name": "九龙山乡",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.84495,
+   27.64187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050258",
+  "name": "水西镇",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   115.01493,
+   27.82896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050259",
+  "name": "观巢镇",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.88527,
+   27.87898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050260",
+  "name": "良山镇",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.91397,
+   27.66652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050261",
+  "name": "新余高新区",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.9798,
+   27.82732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050262",
+  "name": "人和镇",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.945,
+   28.02157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050263",
+  "name": "鹄山镇",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   115.01137,
+   28.06036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050264",
+  "name": "珠珊镇",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.95139,
+   27.77267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050265",
+  "name": "新溪乡",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   115.33332,
+   27.86562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050266",
+  "name": "欧里镇",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.84624,
+   27.9065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050267",
+  "name": "姚圩镇",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   115.21351,
+   27.85314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050268",
+  "name": "河下镇",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.8556,
+   27.7912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050269",
+  "name": "界水",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.76531,
+   27.78117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050270",
+  "name": "城北街道",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.92771,
+   27.82865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050271",
+  "name": "水北镇",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   115.0616,
+   28.04087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050272",
+  "name": "河下",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.85581,
+   27.79253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050273",
+  "name": "观巢",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.87017,
+   27.88229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050274",
+  "name": "花古山",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.96396,
+   27.91884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36050275",
+  "name": "孔目江街道",
+  "parentDistrictAdcode": "360502",
+  "center": [
+   114.93772,
+   27.81406
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "61040250",
+  "name": "钓台街道",
+  "parentDistrictAdcode": "610402",
+  "center": [
+   108.71946,
+   34.2998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040251",
+  "name": "上林街道",
+  "parentDistrictAdcode": "610402",
+  "center": [
+   108.7566,
+   34.3201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040252",
+  "name": "马泉街道",
+  "parentDistrictAdcode": "610402",
+  "center": [
+   108.61937,
+   34.32296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040253",
+  "name": "渭滨街道",
+  "parentDistrictAdcode": "610402",
+  "center": [
+   108.64651,
+   34.30962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040254",
+  "name": "马庄街道",
+  "parentDistrictAdcode": "610402",
+  "center": [
+   108.66021,
+   34.43687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040255",
+  "name": "陈杨寨街道",
+  "parentDistrictAdcode": "610402",
+  "center": [
+   108.70514,
+   34.31374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040256",
+  "name": "北塬新城",
+  "parentDistrictAdcode": "610402",
+  "center": [
+   108.65723,
+   34.40781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040257",
+  "name": "西咸新区",
+  "parentDistrictAdcode": "610402",
+  "center": [
+   108.78074,
+   34.33371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040258",
+  "name": "沣西新城",
+  "parentDistrictAdcode": "610402",
+  "center": [
+   108.71476,
+   34.29199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040259",
+  "name": "高新区",
+  "parentDistrictAdcode": "610402",
+  "center": [
+   108.63933,
+   34.28601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040260",
+  "name": "吴家堡街道",
+  "parentDistrictAdcode": "610402",
+  "center": [
+   108.70665,
+   34.3493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040261",
+  "name": "西兰路街道",
+  "parentDistrictAdcode": "610402",
+  "center": [
+   108.70251,
+   34.33826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040262",
+  "name": "古渡街道",
+  "parentDistrictAdcode": "610402",
+  "center": [
+   108.68632,
+   34.34023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040263",
+  "name": "渭阳西路街道",
+  "parentDistrictAdcode": "610402",
+  "center": [
+   108.67966,
+   34.3335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040264",
+  "name": "双照街道",
+  "parentDistrictAdcode": "610402",
+  "center": [
+   108.67078,
+   34.38232
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "21100250",
+  "name": "东兴街道",
+  "parentDistrictAdcode": "211002",
+  "center": [
+   123.20011,
+   41.27507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100251",
+  "name": "南门街道",
+  "parentDistrictAdcode": "211002",
+  "center": [
+   123.18992,
+   41.25668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100252",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "211002",
+  "center": [
+   123.18248,
+   41.28575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100253",
+  "name": "卫国路街道",
+  "parentDistrictAdcode": "211002",
+  "center": [
+   123.15517,
+   41.26526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100254",
+  "name": "文圣街道",
+  "parentDistrictAdcode": "211002",
+  "center": [
+   123.19316,
+   41.26261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100255",
+  "name": "武圣街道",
+  "parentDistrictAdcode": "211002",
+  "center": [
+   123.18215,
+   41.26699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100256",
+  "name": "襄平街道",
+  "parentDistrictAdcode": "211002",
+  "center": [
+   123.19552,
+   41.269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100257",
+  "name": "星火街道",
+  "parentDistrictAdcode": "211002",
+  "center": [
+   123.17979,
+   41.27713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100258",
+  "name": "新华街道",
+  "parentDistrictAdcode": "211002",
+  "center": [
+   123.17751,
+   41.24737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100259",
+  "name": "跃进街道",
+  "parentDistrictAdcode": "211002",
+  "center": [
+   123.16878,
+   41.2582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100260",
+  "name": "站前街道",
+  "parentDistrictAdcode": "211002",
+  "center": [
+   123.1683,
+   41.27479
+  ],
+  "radiusMeters": 3000
+ }
+]

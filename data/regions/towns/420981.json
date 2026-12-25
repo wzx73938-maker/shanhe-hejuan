@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "42098150",
+  "name": "杨岭镇",
+  "parentDistrictAdcode": "420981",
+  "center": [
+   113.4053,
+   30.90057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098151",
+  "name": "汤池镇",
+  "parentDistrictAdcode": "420981",
+  "center": [
+   113.35012,
+   30.90875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098152",
+  "name": "杨河镇",
+  "parentDistrictAdcode": "420981",
+  "center": [
+   113.58754,
+   31.09165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098153",
+  "name": "义和镇",
+  "parentDistrictAdcode": "420981",
+  "center": [
+   113.50685,
+   30.7583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098154",
+  "name": "陈河镇",
+  "parentDistrictAdcode": "420981",
+  "center": [
+   113.47671,
+   30.85885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098155",
+  "name": "黄滩镇",
+  "parentDistrictAdcode": "420981",
+  "center": [
+   113.57896,
+   30.89921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098156",
+  "name": "田店镇",
+  "parentDistrictAdcode": "420981",
+  "center": [
+   113.4569,
+   31.02842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098157",
+  "name": "东马坊街道",
+  "parentDistrictAdcode": "420981",
+  "center": [
+   113.70626,
+   30.91471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098158",
+  "name": "城中街道",
+  "parentDistrictAdcode": "420981",
+  "center": [
+   113.56851,
+   30.94103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098159",
+  "name": "长江埠街道",
+  "parentDistrictAdcode": "420981",
+  "center": [
+   113.73477,
+   30.855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098160",
+  "name": "三合镇",
+  "parentDistrictAdcode": "420981",
+  "center": [
+   113.68409,
+   30.98233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098161",
+  "name": "天鹅镇",
+  "parentDistrictAdcode": "420981",
+  "center": [
+   113.58541,
+   30.77192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098162",
+  "name": "城北街道",
+  "parentDistrictAdcode": "420981",
+  "center": [
+   113.58001,
+   30.96275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098163",
+  "name": "四里棚",
+  "parentDistrictAdcode": "420981",
+  "center": [
+   113.61707,
+   30.94293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098164",
+  "name": "郎君镇",
+  "parentDistrictAdcode": "420981",
+  "center": [
+   113.68153,
+   30.89563
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "41072150",
+  "name": "古固寨镇",
+  "parentDistrictAdcode": "410721",
+  "center": [
+   114.00303,
+   35.2506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072151",
+  "name": "合河乡",
+  "parentDistrictAdcode": "410721",
+  "center": [
+   113.76182,
+   35.33279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072152",
+  "name": "大召营镇",
+  "parentDistrictAdcode": "410721",
+  "center": [
+   113.77563,
+   35.28222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072153",
+  "name": "朗公庙镇",
+  "parentDistrictAdcode": "410721",
+  "center": [
+   113.91271,
+   35.20153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072154",
+  "name": "翟坡镇",
+  "parentDistrictAdcode": "410721",
+  "center": [
+   113.80187,
+   35.23471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072155",
+  "name": "七里营镇",
+  "parentDistrictAdcode": "410721",
+  "center": [
+   113.79878,
+   35.16163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072156",
+  "name": "小冀镇",
+  "parentDistrictAdcode": "410721",
+  "center": [
+   113.77721,
+   35.19357
+  ],
+  "radiusMeters": 3000
+ }
+]

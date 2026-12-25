@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "14072950",
+  "name": "静升镇",
+  "parentDistrictAdcode": "140729",
+  "center": [
+   111.87583,
+   36.89421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072951",
+  "name": "南关镇",
+  "parentDistrictAdcode": "140729",
+  "center": [
+   111.68075,
+   36.70697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072952",
+  "name": "段纯镇",
+  "parentDistrictAdcode": "140729",
+  "center": [
+   111.57045,
+   36.85946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072953",
+  "name": "梁家墕乡",
+  "parentDistrictAdcode": "140729",
+  "center": [
+   111.47945,
+   36.82694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072954",
+  "name": "交口乡",
+  "parentDistrictAdcode": "140729",
+  "center": [
+   111.60107,
+   36.93297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072955",
+  "name": "坛镇乡",
+  "parentDistrictAdcode": "140729",
+  "center": [
+   111.60085,
+   36.79613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072956",
+  "name": "王禹乡",
+  "parentDistrictAdcode": "140729",
+  "center": [
+   111.58333,
+   36.74934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072957",
+  "name": "夏门镇",
+  "parentDistrictAdcode": "140729",
+  "center": [
+   111.70685,
+   36.81305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072958",
+  "name": "马和乡",
+  "parentDistrictAdcode": "140729",
+  "center": [
+   111.8872,
+   36.87012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072959",
+  "name": "两渡镇",
+  "parentDistrictAdcode": "140729",
+  "center": [
+   111.77742,
+   36.92533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072960",
+  "name": "英武乡",
+  "parentDistrictAdcode": "140729",
+  "center": [
+   111.68733,
+   36.92205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072961",
+  "name": "翠峰镇",
+  "parentDistrictAdcode": "140729",
+  "center": [
+   111.78093,
+   36.84471
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53082450",
+  "name": "永平镇",
+  "parentDistrictAdcode": "530824",
+  "center": [
+   100.39763,
+   23.41621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082451",
+  "name": "威远镇",
+  "parentDistrictAdcode": "530824",
+  "center": [
+   100.70512,
+   23.49579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082452",
+  "name": "民乐镇",
+  "parentDistrictAdcode": "530824",
+  "center": [
+   100.49048,
+   23.69032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082453",
+  "name": "景谷镇",
+  "parentDistrictAdcode": "530824",
+  "center": [
+   100.6248,
+   23.73586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082454",
+  "name": "凤山镇",
+  "parentDistrictAdcode": "530824",
+  "center": [
+   100.79417,
+   23.67596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082455",
+  "name": "半坡乡",
+  "parentDistrictAdcode": "530824",
+  "center": [
+   100.1901,
+   23.21542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082456",
+  "name": "碧安乡",
+  "parentDistrictAdcode": "530824",
+  "center": [
+   100.44122,
+   23.07055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082457",
+  "name": "勐班乡",
+  "parentDistrictAdcode": "530824",
+  "center": [
+   100.3562,
+   23.10646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082458",
+  "name": "益智乡",
+  "parentDistrictAdcode": "530824",
+  "center": [
+   100.5909,
+   23.20615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082459",
+  "name": "正兴镇",
+  "parentDistrictAdcode": "530824",
+  "center": [
+   100.96418,
+   23.32939
+  ],
+  "radiusMeters": 3000
+ }
+]

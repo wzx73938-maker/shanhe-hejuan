@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "21122350",
+  "name": "房木镇",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.61977,
+   42.60599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122351",
+  "name": "凉泉镇",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.69548,
+   42.56709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122352",
+  "name": "振兴镇",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.9566,
+   42.62921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122353",
+  "name": "更刻镇",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.7629,
+   42.72238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122354",
+  "name": "陶然镇",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.76672,
+   42.76969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122355",
+  "name": "安民镇",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.89814,
+   42.75403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122356",
+  "name": "天德镇",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.75434,
+   43.06543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122357",
+  "name": "和隆乡",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.85502,
+   42.52492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122358",
+  "name": "金星乡",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.83163,
+   42.6554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122359",
+  "name": "营厂乡",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.95387,
+   42.43465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122360",
+  "name": "明德乡",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.50946,
+   42.76609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122361",
+  "name": "钓鱼镇",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.63663,
+   42.81828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122362",
+  "name": "德兴乡",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.68057,
+   42.88281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122363",
+  "name": "柏榆镇",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.74749,
+   42.93887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122364",
+  "name": "郜家店镇",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.48127,
+   42.71587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122365",
+  "name": "成平乡",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.37806,
+   42.63961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21122366",
+  "name": "平岗镇",
+  "parentDistrictAdcode": "211223",
+  "center": [
+   124.85939,
+   42.94673
+  ],
+  "radiusMeters": 3000
+ }
+]

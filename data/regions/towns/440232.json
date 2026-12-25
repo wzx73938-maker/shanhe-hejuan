@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "44023250",
+  "name": "乳城镇",
+  "parentDistrictAdcode": "440232",
+  "center": [
+   113.31383,
+   24.75583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023251",
+  "name": "桂头镇",
+  "parentDistrictAdcode": "440232",
+  "center": [
+   113.4313,
+   24.945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023252",
+  "name": "一六镇",
+  "parentDistrictAdcode": "440232",
+  "center": [
+   113.3923,
+   24.8289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023253",
+  "name": "大布镇",
+  "parentDistrictAdcode": "440232",
+  "center": [
+   113.14468,
+   24.5378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023254",
+  "name": "洛阳镇",
+  "parentDistrictAdcode": "440232",
+  "center": [
+   113.05963,
+   24.67521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023255",
+  "name": "必背镇",
+  "parentDistrictAdcode": "440232",
+  "center": [
+   113.28496,
+   25.00992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023256",
+  "name": "大桥镇",
+  "parentDistrictAdcode": "440232",
+  "center": [
+   113.14205,
+   24.97968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023257",
+  "name": "东坪镇",
+  "parentDistrictAdcode": "440232",
+  "center": [
+   113.19023,
+   24.73299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023258",
+  "name": "天井山林场",
+  "parentDistrictAdcode": "440232",
+  "center": [
+   113.03748,
+   24.68632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023259",
+  "name": "游溪镇",
+  "parentDistrictAdcode": "440232",
+  "center": [
+   113.40452,
+   24.86911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44023260",
+  "name": "乳阳林场",
+  "parentDistrictAdcode": "440232",
+  "center": [
+   113.08905,
+   24.92037
+  ],
+  "radiusMeters": 3000
+ }
+]

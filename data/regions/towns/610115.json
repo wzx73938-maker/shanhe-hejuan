@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "61011501",
+  "name": "秦陵街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.2167,
+   34.3833
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "61011502",
+  "name": "骊山街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.2,
+   34.3667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011503",
+  "name": "新丰街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.2667,
+   34.3667
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "61011550",
+  "name": "何寨街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.3236,
+   34.51492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011551",
+  "name": "交口街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.30197,
+   34.54921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011552",
+  "name": "零口街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.36628,
+   34.47632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011553",
+  "name": "马额街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.39003,
+   34.40204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011554",
+  "name": "西泉街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.14395,
+   34.40579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011555",
+  "name": "油槐街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.39088,
+   34.55741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011556",
+  "name": "雨金街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.24955,
+   34.51373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011557",
+  "name": "代王街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.30011,
+   34.39502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011558",
+  "name": "斜口街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.15656,
+   34.35886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011559",
+  "name": "仁宗街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.32304,
+   34.34984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011560",
+  "name": "穆寨街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.37299,
+   34.36505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011561",
+  "name": "铁炉街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.44131,
+   34.39339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011562",
+  "name": "北田街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.18719,
+   34.45543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011563",
+  "name": "任留街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.24225,
+   34.49012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011564",
+  "name": "新市街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.17697,
+   34.53678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011565",
+  "name": "栎阳街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.21287,
+   34.58405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011566",
+  "name": "徐杨街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.14757,
+   34.61543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011567",
+  "name": "相桥街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.37277,
+   34.61505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011568",
+  "name": "行者街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.20612,
+   34.39599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011569",
+  "name": "韩峪乡",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.15066,
+   34.32672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011570",
+  "name": "小金街道",
+  "parentDistrictAdcode": "610115",
+  "center": [
+   109.41813,
+   34.33692
+  ],
+  "radiusMeters": 3000
+ }
+]

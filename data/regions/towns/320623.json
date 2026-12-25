@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "32062350",
+  "name": "河口镇",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   120.82847,
+   32.49084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062351",
+  "name": "栟茶镇",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   120.8942,
+   32.52982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062352",
+  "name": "双甸镇",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   120.82642,
+   32.3507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062353",
+  "name": "岔河镇",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   120.92354,
+   32.35014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062354",
+  "name": "袁庄镇",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   120.77603,
+   32.44644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062355",
+  "name": "洋口镇",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   121.01821,
+   32.53741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062356",
+  "name": "丰利镇",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   121.03681,
+   32.44563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062357",
+  "name": "马塘镇",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   121.0552,
+   32.31864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062358",
+  "name": "掘港街道",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   121.18244,
+   32.30417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062359",
+  "name": "苴镇街道",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   121.17458,
+   32.35338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062360",
+  "name": "长沙镇",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   121.28853,
+   32.40182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062361",
+  "name": "曹埠镇",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   121.14506,
+   32.23793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062362",
+  "name": "大豫镇",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   121.29362,
+   32.27196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062363",
+  "name": "新店镇",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   120.92868,
+   32.27097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062364",
+  "name": "城中街道",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   121.18077,
+   32.33554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062365",
+  "name": "掘港",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   121.18629,
+   32.3125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32062366",
+  "name": "掘郊",
+  "parentDistrictAdcode": "320623",
+  "center": [
+   121.19754,
+   32.32409
+  ],
+  "radiusMeters": 3000
+ }
+]

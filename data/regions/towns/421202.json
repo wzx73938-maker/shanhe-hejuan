@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "42120250",
+  "name": "双溪桥镇",
+  "parentDistrictAdcode": "421202",
+  "center": [
+   114.48504,
+   29.92588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42120251",
+  "name": "向阳湖镇",
+  "parentDistrictAdcode": "421202",
+  "center": [
+   114.16989,
+   29.90399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42120252",
+  "name": "大幕乡",
+  "parentDistrictAdcode": "421202",
+  "center": [
+   114.54445,
+   29.8068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42120253",
+  "name": "官埠桥镇",
+  "parentDistrictAdcode": "421202",
+  "center": [
+   114.32417,
+   29.89825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42120254",
+  "name": "桂花镇",
+  "parentDistrictAdcode": "421202",
+  "center": [
+   114.35065,
+   29.71892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42120255",
+  "name": "横沟桥镇",
+  "parentDistrictAdcode": "421202",
+  "center": [
+   114.36855,
+   29.93173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42120256",
+  "name": "永安街道",
+  "parentDistrictAdcode": "421202",
+  "center": [
+   114.27811,
+   29.8726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42120257",
+  "name": "汀泗桥镇",
+  "parentDistrictAdcode": "421202",
+  "center": [
+   114.17249,
+   29.81597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42120258",
+  "name": "浮山街道",
+  "parentDistrictAdcode": "421202",
+  "center": [
+   114.31986,
+   29.86439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42120259",
+  "name": "温泉街道",
+  "parentDistrictAdcode": "421202",
+  "center": [
+   114.33125,
+   29.82823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42120260",
+  "name": "贺胜桥镇",
+  "parentDistrictAdcode": "421202",
+  "center": [
+   114.36569,
+   30.02674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42120261",
+  "name": "马桥镇",
+  "parentDistrictAdcode": "421202",
+  "center": [
+   114.36105,
+   29.80473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42120262",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "421202",
+  "center": [
+   114.51445,
+   29.85418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42120263",
+  "name": "向阳湖奶牛良种场",
+  "parentDistrictAdcode": "421202",
+  "center": [
+   114.18301,
+   29.90675
+  ],
+  "radiusMeters": 3000
+ }
+]

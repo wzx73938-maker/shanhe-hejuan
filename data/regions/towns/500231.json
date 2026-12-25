@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "50023150",
+  "name": "太平镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.2973,
+   30.2599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023151",
+  "name": "高安镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.4681,
+   30.28571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023152",
+  "name": "沙坪镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.44067,
+   30.47336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023153",
+  "name": "永平镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.43915,
+   30.14749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023154",
+  "name": "裴兴镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.52269,
+   30.12383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023155",
+  "name": "澄溪街道",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.26409,
+   30.20667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023156",
+  "name": "白家镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.32952,
+   30.01345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023157",
+  "name": "包家镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.28922,
+   30.07604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023158",
+  "name": "曹回镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.47459,
+   30.39327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023159",
+  "name": "大石乡",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.54037,
+   30.19676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023160",
+  "name": "杠家镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.51589,
+   30.21632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023161",
+  "name": "高峰镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.41235,
+   30.21695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023162",
+  "name": "桂溪街道",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.35953,
+   30.32488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023163",
+  "name": "桂阳街道",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.33292,
+   30.31229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023164",
+  "name": "鹤游镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.35635,
+   30.07876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023165",
+  "name": "坪山镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.42966,
+   30.09463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023166",
+  "name": "普顺镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.6073,
+   30.47072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023167",
+  "name": "三溪镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.45861,
+   30.05849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023168",
+  "name": "五洞镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.34457,
+   30.20828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023169",
+  "name": "新民镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.39457,
+   30.39539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023170",
+  "name": "砚台镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.32451,
+   30.14494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023171",
+  "name": "永安镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.51646,
+   30.34874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023172",
+  "name": "周嘉镇",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.54364,
+   30.41584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023173",
+  "name": "桂东街道",
+  "parentDistrictAdcode": "500231",
+  "center": [
+   107.37783,
+   30.30783
+  ],
+  "radiusMeters": 3000
+ }
+]

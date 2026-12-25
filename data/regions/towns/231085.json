@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "23108550",
+  "name": "马桥河镇",
+  "parentDistrictAdcode": "231085",
+  "center": [
+   130.53925,
+   44.69044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108551",
+  "name": "穆棱镇",
+  "parentDistrictAdcode": "231085",
+  "center": [
+   130.26228,
+   44.52918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108552",
+  "name": "下城子镇",
+  "parentDistrictAdcode": "231085",
+  "center": [
+   130.45692,
+   44.6845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108553",
+  "name": "兴源镇",
+  "parentDistrictAdcode": "231085",
+  "center": [
+   130.3363,
+   44.59364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108554",
+  "name": "共和乡",
+  "parentDistrictAdcode": "231085",
+  "center": [
+   130.21419,
+   44.11402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108555",
+  "name": "福禄乡 복록향",
+  "parentDistrictAdcode": "231085",
+  "center": [
+   130.58849,
+   44.937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108556",
+  "name": "河西镇",
+  "parentDistrictAdcode": "231085",
+  "center": [
+   130.49282,
+   44.92766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108557",
+  "name": "八面通镇",
+  "parentDistrictAdcode": "231085",
+  "center": [
+   130.54599,
+   44.91947
+  ],
+  "radiusMeters": 3000
+ }
+]

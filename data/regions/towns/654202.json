@@ -1,0 +1,312 @@
+[
+ {
+  "adcode": "65420250",
+  "name": "吉尔格勒特郭楞蒙古民族乡 جىرعىلتىگوليىن ᠵᠢᠷᠭᠢᠶᠠᠯᠲᠤ ᠭᠣᠣᠯ ᠤᠨ",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.18432,
+   44.35481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420251",
+  "name": "百泉镇 جۇزبۇلاق",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.32733,
+   44.41393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420252",
+  "name": "白杨沟镇 اق تەرەك ساي",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.3632,
+   44.17139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420253",
+  "name": "哈图布呼镇 حاتۋبۇحى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.30988,
+   44.41214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420254",
+  "name": "车排子镇 شەپەيزى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.48024,
+   44.91477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420255",
+  "name": "石桥乡 شىچياۋ",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.29583,
+   45.00369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420256",
+  "name": "兵团一二三团 123-تۋان الاڭىنداعى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.50095,
+   44.9777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420257",
+  "name": "古尔图镇 گۇرتى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   83.91543,
+   44.55347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420258",
+  "name": "四棵树镇 شىگىشور",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.23246,
+   44.39777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420259",
+  "name": "八十四户乡 باسحۋ",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.71413,
+   44.44299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420260",
+  "name": "巴音沟牧场 بايانعۋ مال شارۋاشىلىعى الاڭىنداعى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.95031,
+   44.00975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420261",
+  "name": "甘河子镇 گانحىزى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.52824,
+   44.45811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420262",
+  "name": "甘家湖牧场 گانجياحۋ",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.4204,
+   44.96468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420263",
+  "name": "虹桥街道 قىزىل كوپىر",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.67528,
+   44.43602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420264",
+  "name": "皇宫镇 حۇاڭگۇڭ",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.77282,
+   44.58396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420265",
+  "name": "夹河子乡 جياحىزى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.77727,
+   44.48183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420266",
+  "name": "九间楼乡 جياحىزى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.83505,
+   44.5419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420267",
+  "name": "南苑街道 وڭتۇستىك باقشا",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.67883,
+   44.42603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420268",
+  "name": "赛力克提牧场 سالىكتى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.47058,
+   44.14677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420269",
+  "name": "西湖镇 شيحۋ قالاشىعى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.63177,
+   44.5322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420270",
+  "name": "塔布勒合特蒙古民族乡 تابىلعات ᠲᠠᠪᠢᠯᠬᠠᠲᠤ",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.26848,
+   44.22126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420271",
+  "name": "头台乡 دۋتاي",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.62128,
+   44.71318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420272",
+  "name": "西大沟镇 شيداگۋ",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.57744,
+   44.33156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420273",
+  "name": "新市区街道 جاڭا قالا ايماعى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.71491,
+   44.41386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420274",
+  "name": "奎河街道 كۇيتۇن وزەنى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.73905,
+   44.39818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420275",
+  "name": "西城街道",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.67058,
+   44.41056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420276",
+  "name": "乌苏监狱 شيحۋ تۇرمەسى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.29852,
+   44.50748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420277",
+  "name": "兵团一二四团 124-تۋان الاڭىنداعى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.11127,
+   44.38466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420278",
+  "name": "兵团一二六团 126-تۋان الاڭىنداعى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.28269,
+   45.08189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420279",
+  "name": "兵团一二五团 125-تۋان الاڭىنداعى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.52071,
+   44.78513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420280",
+  "name": "兵团一二七团 127-تۋان الاڭىنداعى",
+  "parentDistrictAdcode": "654202",
+  "center": [
+   84.39802,
+   45.04279
+  ],
+  "radiusMeters": 3000
+ }
+]

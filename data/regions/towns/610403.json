@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "61040350",
+  "name": "杨凌区",
+  "parentDistrictAdcode": "610403",
+  "center": [
+   108.09635,
+   34.26391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040351",
+  "name": "五泉镇",
+  "parentDistrictAdcode": "610403",
+  "center": [
+   108.00068,
+   34.29904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040352",
+  "name": "揉谷镇",
+  "parentDistrictAdcode": "610403",
+  "center": [
+   108.03779,
+   34.26934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040353",
+  "name": "大寨街道",
+  "parentDistrictAdcode": "610403",
+  "center": [
+   108.05906,
+   34.29217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040354",
+  "name": "李台街道",
+  "parentDistrictAdcode": "610403",
+  "center": [
+   108.08817,
+   34.25562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040355",
+  "name": "杨陵街道",
+  "parentDistrictAdcode": "610403",
+  "center": [
+   108.0917,
+   34.28463
+  ],
+  "radiusMeters": 3000
+ }
+]

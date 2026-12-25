@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "65900350",
+  "name": "阿克塔木管理区",
+  "parentDistrictAdcode": "659003",
+  "center": [
+   79.13571,
+   39.98242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900351",
+  "name": "锦绣街道",
+  "parentDistrictAdcode": "659003",
+  "center": [
+   79.09853,
+   39.87585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900352",
+  "name": "永安坝街道",
+  "parentDistrictAdcode": "659003",
+  "center": [
+   79.01925,
+   39.84914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900353",
+  "name": "四十四团",
+  "parentDistrictAdcode": "659003",
+  "center": [
+   79.13733,
+   39.82802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900354",
+  "name": "夏河镇",
+  "parentDistrictAdcode": "659003",
+  "center": [
+   79.25019,
+   39.94629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900355",
+  "name": "唐驿镇",
+  "parentDistrictAdcode": "659003",
+  "center": [
+   79.1464,
+   39.97568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900356",
+  "name": "金胡杨镇",
+  "parentDistrictAdcode": "659003",
+  "center": [
+   79.40949,
+   40.03408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900357",
+  "name": "海安镇",
+  "parentDistrictAdcode": "659003",
+  "center": [
+   78.92217,
+   39.70582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900358",
+  "name": "前海街道",
+  "parentDistrictAdcode": "659003",
+  "center": [
+   79.05479,
+   39.85874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900359",
+  "name": "永安镇",
+  "parentDistrictAdcode": "659003",
+  "center": [
+   79.09703,
+   39.88302
+  ],
+  "radiusMeters": 3000
+ }
+]

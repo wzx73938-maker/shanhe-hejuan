@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "22011350",
+  "name": "城子街街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   126.012,
+   44.36436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011351",
+  "name": "东湖街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.64818,
+   43.95583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011352",
+  "name": "龙嘉街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.65484,
+   44.06708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011353",
+  "name": "上河湾镇",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   126.20291,
+   44.4898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011354",
+  "name": "波泥河街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.88592,
+   43.89494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011355",
+  "name": "胡家乡",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   126.33585,
+   44.27385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011356",
+  "name": "纪家街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.6389,
+   44.26215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011357",
+  "name": "九郊街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.82261,
+   44.13444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011358",
+  "name": "九台街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.82586,
+   44.14732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011359",
+  "name": "莽卡乡",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   126.41758,
+   44.26423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011360",
+  "name": "沐石河街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   126.09475,
+   44.22968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011361",
+  "name": "其塔木镇",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   126.3391,
+   44.36699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011362",
+  "name": "土们岭街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   126.05256,
+   44.10312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011363",
+  "name": "苇子沟街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.86768,
+   44.213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011364",
+  "name": "兴隆街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.74475,
+   44.31106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011365",
+  "name": "西营城街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.78439,
+   44.04053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011366",
+  "name": "营城街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.90411,
+   44.16021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011367",
+  "name": "卡伦湖街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.55828,
+   44.03328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011368",
+  "name": "长春九台经济开发区",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.50548,
+   44.00268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011369",
+  "name": "饮马河",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.74159,
+   44.10884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011370",
+  "name": "春阳",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.76024,
+   44.25965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011371",
+  "name": "南山街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.83948,
+   44.14537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011372",
+  "name": "兴港街道",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.69319,
+   44.03279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22011373",
+  "name": "空港新城",
+  "parentDistrictAdcode": "220113",
+  "center": [
+   125.78837,
+   44.02617
+  ],
+  "radiusMeters": 3000
+ }
+]

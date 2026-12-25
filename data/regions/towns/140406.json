@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "14040650",
+  "name": "微子镇",
+  "parentDistrictAdcode": "140406",
+  "center": [
+   113.30574,
+   36.33704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040651",
+  "name": "辛安泉镇",
+  "parentDistrictAdcode": "140406",
+  "center": [
+   113.31748,
+   36.4563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040652",
+  "name": "史回镇",
+  "parentDistrictAdcode": "140406",
+  "center": [
+   113.15095,
+   36.35042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040653",
+  "name": "店上镇",
+  "parentDistrictAdcode": "140406",
+  "center": [
+   113.10312,
+   36.43228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040654",
+  "name": "翟店街道",
+  "parentDistrictAdcode": "140406",
+  "center": [
+   113.18654,
+   36.28541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040655",
+  "name": "黄牛蹄乡",
+  "parentDistrictAdcode": "140406",
+  "center": [
+   113.36943,
+   36.31406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040656",
+  "name": "成家川街道",
+  "parentDistrictAdcode": "140406",
+  "center": [
+   113.26483,
+   36.29158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040657",
+  "name": "潞华街道",
+  "parentDistrictAdcode": "140406",
+  "center": [
+   113.21891,
+   36.33027
+  ],
+  "radiusMeters": 3000
+ }
+]

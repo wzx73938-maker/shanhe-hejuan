@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "42102450",
+  "name": "滩桥镇",
+  "parentDistrictAdcode": "421024",
+  "center": [
+   112.30181,
+   30.16209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102451",
+  "name": "资市镇",
+  "parentDistrictAdcode": "421024",
+  "center": [
+   112.41468,
+   30.1801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102452",
+  "name": "白马寺镇",
+  "parentDistrictAdcode": "421024",
+  "center": [
+   112.53022,
+   30.09235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102453",
+  "name": "普济镇",
+  "parentDistrictAdcode": "421024",
+  "center": [
+   112.53927,
+   29.97931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102454",
+  "name": "秦市乡",
+  "parentDistrictAdcode": "421024",
+  "center": [
+   112.60563,
+   29.96651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102455",
+  "name": "沙岗镇",
+  "parentDistrictAdcode": "421024",
+  "center": [
+   112.63884,
+   30.06394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102456",
+  "name": "熊河镇",
+  "parentDistrictAdcode": "421024",
+  "center": [
+   112.44949,
+   30.08135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102457",
+  "name": "郝穴镇",
+  "parentDistrictAdcode": "421024",
+  "center": [
+   112.41462,
+   30.03051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42102458",
+  "name": "马家寨乡",
+  "parentDistrictAdcode": "421024",
+  "center": [
+   112.28619,
+   30.07998
+  ],
+  "radiusMeters": 3000
+ }
+]

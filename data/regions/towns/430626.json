@@ -1,0 +1,452 @@
+[
+ {
+  "adcode": "43062650",
+  "name": "安定镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.67017,
+   28.57802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062651",
+  "name": "南江镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.74632,
+   28.97154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062652",
+  "name": "虹桥镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.88762,
+   28.92726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062653",
+  "name": "梅仙镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.60807,
+   28.84368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062654",
+  "name": "加义镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.85042,
+   28.63908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062655",
+  "name": "三市镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.713,
+   28.63936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062656",
+  "name": "岑川镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.43518,
+   28.92514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062657",
+  "name": "长寿镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.94173,
+   28.70797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062658",
+  "name": "龙门镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   114.05737,
+   28.80075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062659",
+  "name": "木金乡",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.94042,
+   28.83624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062660",
+  "name": "福寿山镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.70858,
+   28.51357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062661",
+  "name": "汉昌街道",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.58051,
+   28.70376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062662",
+  "name": "三阳乡",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.59787,
+   28.63593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062663",
+  "name": "童市镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.70782,
+   28.74965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062664",
+  "name": "上塔市镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.78361,
+   29.07267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062665",
+  "name": "大洲乡",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.60676,
+   28.90991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062666",
+  "name": "三墩乡",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.75439,
+   28.82294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062667",
+  "name": "向家镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.25747,
+   28.6341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062668",
+  "name": "瓮江镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.43416,
+   28.69252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062669",
+  "name": "浯口镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.35691,
+   28.76758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062670",
+  "name": "伍市镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.24404,
+   28.77778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062671",
+  "name": "板江乡",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.68085,
+   29.02305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062672",
+  "name": "石牛寨镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.9388,
+   28.93755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062673",
+  "name": "余坪镇",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.53881,
+   28.84861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062674",
+  "name": "天岳街道",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.60743,
+   28.68282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062675",
+  "name": "大众坪",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.61332,
+   28.70402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062676",
+  "name": "汨浦",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.59063,
+   28.70305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062677",
+  "name": "杨源洲",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.61378,
+   28.69001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062678",
+  "name": "汨芷",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.58848,
+   28.6973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062679",
+  "name": "骋望园",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.58929,
+   28.69957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062680",
+  "name": "兰橑岸",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.59074,
+   28.70132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062681",
+  "name": "潺湲角",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.58737,
+   28.69564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062682",
+  "name": "掩涕角",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.5896,
+   28.70218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062683",
+  "name": "汨澹",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.57436,
+   28.69866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062684",
+  "name": "祖堂里",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.62156,
+   28.69022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062685",
+  "name": "猪头山",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.62066,
+   28.69545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062686",
+  "name": "西岸",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.61027,
+   28.71102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062687",
+  "name": "东源岭",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.59496,
+   28.7223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062688",
+  "name": "水流洲",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.60308,
+   28.70105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062689",
+  "name": "新屋坪",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.60338,
+   28.70496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062690",
+  "name": "审思岭",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.59571,
+   28.66791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062691",
+  "name": "薄荷冲",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.59678,
+   28.67171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062692",
+  "name": "蔡家巷",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.60167,
+   28.67469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062693",
+  "name": "童家岭",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.60897,
+   28.68657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062694",
+  "name": "江舷屋",
+  "parentDistrictAdcode": "430626",
+  "center": [
+   113.56835,
+   28.69464
+  ],
+  "radiusMeters": 3000
+ }
+]

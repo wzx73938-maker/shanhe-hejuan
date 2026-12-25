@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "44070450",
+  "name": "礼乐街道",
+  "parentDistrictAdcode": "440704",
+  "center": [
+   113.0913,
+   22.52818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070451",
+  "name": "外海街道",
+  "parentDistrictAdcode": "440704",
+  "center": [
+   113.14766,
+   22.59356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070452",
+  "name": "江南街道",
+  "parentDistrictAdcode": "440704",
+  "center": [
+   113.10091,
+   22.56651
+  ],
+  "radiusMeters": 3000
+ }
+]

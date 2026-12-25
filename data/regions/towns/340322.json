@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "34032250",
+  "name": "小溪镇",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.91338,
+   33.05004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032251",
+  "name": "头铺镇",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.82795,
+   33.09221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032252",
+  "name": "双忠庙镇",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.89765,
+   33.22801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032253",
+  "name": "新集镇",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.77155,
+   33.05421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032254",
+  "name": "武桥镇",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.89558,
+   33.29342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032255",
+  "name": "城关镇",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.8882,
+   33.1444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032256",
+  "name": "五河经济开发区",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.87238,
+   33.11514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032257",
+  "name": "申集镇",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.76212,
+   33.24678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032258",
+  "name": "小圩镇",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.72552,
+   33.17728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032259",
+  "name": "浍南镇",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.66125,
+   33.08216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032260",
+  "name": "大新镇",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.70421,
+   33.00632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032261",
+  "name": "临北乡",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.65486,
+   32.92058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032262",
+  "name": "朱顶镇",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.96656,
+   33.12243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032263",
+  "name": "沱湖乡",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.83914,
+   33.15477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032264",
+  "name": "东刘集镇",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.63691,
+   33.23436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032265",
+  "name": "安子口",
+  "parentDistrictAdcode": "340322",
+  "center": [
+   117.57211,
+   33.10991
+  ],
+  "radiusMeters": 3000
+ }
+]

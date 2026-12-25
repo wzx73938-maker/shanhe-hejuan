@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "36092250",
+  "name": "白水乡",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.14864,
+   28.18694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092251",
+  "name": "黄茅镇",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.07825,
+   28.10457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092252",
+  "name": "岭东乡",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.24675,
+   28.06495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092253",
+  "name": "潭埠镇",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.22142,
+   28.11513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092254",
+  "name": "株潭镇",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.16595,
+   28.04941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092255",
+  "name": "白良镇",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.41937,
+   28.19963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092256",
+  "name": "赤兴乡",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.24592,
+   28.20862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092257",
+  "name": "鹅峰乡",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.45765,
+   28.10855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092258",
+  "name": "高城镇",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.35618,
+   28.10008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092259",
+  "name": "茭湖乡",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.39209,
+   28.25402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092260",
+  "name": "罗城镇",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.56133,
+   28.28259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092261",
+  "name": "马步乡",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.46149,
+   28.05723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092262",
+  "name": "三兴镇",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.47027,
+   28.21209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092263",
+  "name": "双桥镇",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.31743,
+   28.18021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092264",
+  "name": "仙源乡",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.26308,
+   28.2969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092265",
+  "name": "高村镇",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.43972,
+   28.33899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092266",
+  "name": "康乐街道",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.44909,
+   28.09192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092267",
+  "name": "万载县工业园区",
+  "parentDistrictAdcode": "360922",
+  "center": [
+   114.49576,
+   28.12003
+  ],
+  "radiusMeters": 3000
+ }
+]

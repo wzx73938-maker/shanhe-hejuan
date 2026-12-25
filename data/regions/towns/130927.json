@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "13092750",
+  "name": "王寺镇",
+  "parentDistrictAdcode": "130927",
+  "center": [
+   116.92909,
+   38.00241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092751",
+  "name": "潞灌镇",
+  "parentDistrictAdcode": "130927",
+  "center": [
+   116.97193,
+   37.93113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092752",
+  "name": "寨子镇",
+  "parentDistrictAdcode": "130927",
+  "center": [
+   116.93748,
+   37.85116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092753",
+  "name": "鲍官屯镇",
+  "parentDistrictAdcode": "130927",
+  "center": [
+   116.98382,
+   38.02272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092754",
+  "name": "刘八里镇",
+  "parentDistrictAdcode": "130927",
+  "center": [
+   116.6112,
+   38.04366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092755",
+  "name": "大浪淀镇",
+  "parentDistrictAdcode": "130927",
+  "center": [
+   116.82571,
+   38.12035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092756",
+  "name": "冯家口镇",
+  "parentDistrictAdcode": "130927",
+  "center": [
+   116.74737,
+   38.16286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092757",
+  "name": "乌马营镇",
+  "parentDistrictAdcode": "130927",
+  "center": [
+   116.8094,
+   38.01024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092758",
+  "name": "南皮镇",
+  "parentDistrictAdcode": "130927",
+  "center": [
+   116.69559,
+   38.04369
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "61072250",
+  "name": "董家营镇",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.27219,
+   33.07989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072251",
+  "name": "柳林镇",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.19522,
+   33.11801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072252",
+  "name": "龙头镇",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.25111,
+   33.17186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072253",
+  "name": "沙河营镇",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.25885,
+   33.13321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072254",
+  "name": "上元观镇",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.23109,
+   33.08284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072255",
+  "name": "二里镇",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.21886,
+   32.92858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072256",
+  "name": "天明镇",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.30113,
+   32.97406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072257",
+  "name": "文川镇",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.17301,
+   33.20784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072258",
+  "name": "三合镇",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.35956,
+   33.12673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072259",
+  "name": "五堵镇",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.44739,
+   33.04254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072260",
+  "name": "莲花街道",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.31837,
+   33.18273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072261",
+  "name": "原公镇",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.27704,
+   33.23244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072262",
+  "name": "小河镇",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.17991,
+   33.4706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072263",
+  "name": "双溪镇",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.19392,
+   33.41225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072264",
+  "name": "博望街道",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.33403,
+   33.1516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072265",
+  "name": "桔园镇",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.24657,
+   33.25219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072266",
+  "name": "老庄镇",
+  "parentDistrictAdcode": "610722",
+  "center": [
+   107.1689,
+   33.23135
+  ],
+  "radiusMeters": 3000
+ }
+]

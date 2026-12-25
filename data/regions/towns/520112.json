@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "52011250",
+  "name": "偏坡乡",
+  "parentDistrictAdcode": "520112",
+  "center": [
+   106.92733,
+   26.65259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011251",
+  "name": "水田镇",
+  "parentDistrictAdcode": "520112",
+  "center": [
+   106.82263,
+   26.7456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011252",
+  "name": "新堡",
+  "parentDistrictAdcode": "520112",
+  "center": [
+   106.86206,
+   26.78924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011253",
+  "name": "羊昌镇",
+  "parentDistrictAdcode": "520112",
+  "center": [
+   106.88772,
+   26.83201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011254",
+  "name": "下坝镇",
+  "parentDistrictAdcode": "520112",
+  "center": [
+   106.92769,
+   26.7182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011255",
+  "name": "百宜镇",
+  "parentDistrictAdcode": "520112",
+  "center": [
+   106.98013,
+   26.83053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011256",
+  "name": "东风镇",
+  "parentDistrictAdcode": "520112",
+  "center": [
+   106.81765,
+   26.64008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011257",
+  "name": "新场镇",
+  "parentDistrictAdcode": "520112",
+  "center": [
+   106.84277,
+   26.83079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011258",
+  "name": "新创路街道",
+  "parentDistrictAdcode": "520112",
+  "center": [
+   106.77174,
+   26.63139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011259",
+  "name": "新光路街道",
+  "parentDistrictAdcode": "520112",
+  "center": [
+   106.76498,
+   26.6249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011260",
+  "name": "观溪路街道",
+  "parentDistrictAdcode": "520112",
+  "center": [
+   106.76084,
+   26.63393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011261",
+  "name": "高新路街道",
+  "parentDistrictAdcode": "520112",
+  "center": [
+   106.77909,
+   26.62927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011262",
+  "name": "龙广路街道",
+  "parentDistrictAdcode": "520112",
+  "center": [
+   106.77734,
+   26.64379
+  ],
+  "radiusMeters": 3000
+ }
+]

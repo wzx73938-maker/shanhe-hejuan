@@ -1,0 +1,282 @@
+[
+ {
+  "adcode": "15050250",
+  "name": "余粮堡镇",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   121.97295,
+   43.43584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050251",
+  "name": "钱家店镇",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.519,
+   43.72217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050252",
+  "name": "丰田镇",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.10403,
+   43.58914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050253",
+  "name": "敖力布皋镇",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.40707,
+   43.78591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050254",
+  "name": "大林镇",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.81206,
+   43.722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050255",
+  "name": "育新镇",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.1784,
+   43.54165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050256",
+  "name": "清河镇",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.34326,
+   43.61113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050257",
+  "name": "庆和镇",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   121.94935,
+   43.7212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050258",
+  "name": "木里图镇",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.21264,
+   43.46693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050259",
+  "name": "莫力庙苏木",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   121.90934,
+   43.57789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050260",
+  "name": "辽河镇",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.18212,
+   43.7213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050261",
+  "name": "滨河街道",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.26119,
+   43.68451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050262",
+  "name": "电厂街道",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.17092,
+   43.67855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050263",
+  "name": "东郊街道",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.29521,
+   43.61483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050264",
+  "name": "河西街道",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.20875,
+   43.6186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050265",
+  "name": "红星街道",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.33757,
+   43.65967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050266",
+  "name": "霍林河街道",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.29149,
+   43.62789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050267",
+  "name": "建国街道",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.24833,
+   43.58878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050268",
+  "name": "科尔沁街道",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.2494,
+   43.60129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050269",
+  "name": "明仁街道",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.25961,
+   43.6111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050270",
+  "name": "团结街道",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.28128,
+   43.6287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050271",
+  "name": "施介街道",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.2797,
+   43.61249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050272",
+  "name": "铁路街道",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.28567,
+   43.60644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050273",
+  "name": "西门街道",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.24324,
+   43.62041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050274",
+  "name": "新城街道",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.24922,
+   43.65129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050275",
+  "name": "永清街道",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.26457,
+   43.61648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050276",
+  "name": "三义堂农场",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.35556,
+   43.74403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15050277",
+  "name": "哲南农场",
+  "parentDistrictAdcode": "150502",
+  "center": [
+   122.05224,
+   43.39566
+  ],
+  "radiusMeters": 3000
+ }
+]

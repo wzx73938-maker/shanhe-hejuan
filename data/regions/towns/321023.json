@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "32102350",
+  "name": "夏集镇",
+  "parentDistrictAdcode": "321023",
+  "center": [
+   119.56628,
+   33.0922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32102351",
+  "name": "安宜镇",
+  "parentDistrictAdcode": "321023",
+  "center": [
+   119.31883,
+   33.23777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32102352",
+  "name": "射阳湖镇",
+  "parentDistrictAdcode": "321023",
+  "center": [
+   119.61426,
+   33.30186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32102353",
+  "name": "小官庄镇",
+  "parentDistrictAdcode": "321023",
+  "center": [
+   119.43974,
+   33.17752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32102354",
+  "name": "山阳镇",
+  "parentDistrictAdcode": "321023",
+  "center": [
+   119.2149,
+   33.26916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32102355",
+  "name": "广洋湖镇",
+  "parentDistrictAdcode": "321023",
+  "center": [
+   119.63558,
+   33.2218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32102356",
+  "name": "曹甸镇",
+  "parentDistrictAdcode": "321023",
+  "center": [
+   119.41045,
+   33.35086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32102357",
+  "name": "望直港镇",
+  "parentDistrictAdcode": "321023",
+  "center": [
+   119.39255,
+   33.24144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32102358",
+  "name": "柳堡镇",
+  "parentDistrictAdcode": "321023",
+  "center": [
+   119.55483,
+   33.15137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32102359",
+  "name": "氾水镇",
+  "parentDistrictAdcode": "321023",
+  "center": [
+   119.40631,
+   33.09792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32102360",
+  "name": "泾河镇",
+  "parentDistrictAdcode": "321023",
+  "center": [
+   119.24477,
+   33.3417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32102361",
+  "name": "西安丰镇",
+  "parentDistrictAdcode": "321023",
+  "center": [
+   119.51479,
+   33.36655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32102362",
+  "name": "鲁垛镇",
+  "parentDistrictAdcode": "321023",
+  "center": [
+   119.5163,
+   33.19729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32102363",
+  "name": "黄塍镇",
+  "parentDistrictAdcode": "321023",
+  "center": [
+   119.38246,
+   33.30697
+  ],
+  "radiusMeters": 3000
+ }
+]

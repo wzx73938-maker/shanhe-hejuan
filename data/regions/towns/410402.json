@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "41040250",
+  "name": "新新街街道",
+  "parentDistrictAdcode": "410402",
+  "center": [
+   113.23632,
+   33.7837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040251",
+  "name": "青石山街道",
+  "parentDistrictAdcode": "410402",
+  "center": [
+   113.20036,
+   33.77894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040252",
+  "name": "新城区",
+  "parentDistrictAdcode": "410402",
+  "center": [
+   113.18339,
+   33.76667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040253",
+  "name": "焦店镇",
+  "parentDistrictAdcode": "410402",
+  "center": [
+   113.23567,
+   33.75995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040254",
+  "name": "光明路街道",
+  "parentDistrictAdcode": "410402",
+  "center": [
+   113.29283,
+   33.74305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040255",
+  "name": "湖滨路街道",
+  "parentDistrictAdcode": "410402",
+  "center": [
+   113.18771,
+   33.77004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040256",
+  "name": "矿工路街道",
+  "parentDistrictAdcode": "410402",
+  "center": [
+   113.30211,
+   33.74732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040257",
+  "name": "曙光街街道",
+  "parentDistrictAdcode": "410402",
+  "center": [
+   113.28863,
+   33.7358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040258",
+  "name": "西高皇街道",
+  "parentDistrictAdcode": "410402",
+  "center": [
+   113.2635,
+   33.74698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040259",
+  "name": "西市场街道",
+  "parentDistrictAdcode": "410402",
+  "center": [
+   113.28069,
+   33.76104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040260",
+  "name": "湛河北路街道",
+  "parentDistrictAdcode": "410402",
+  "center": [
+   113.30297,
+   33.73319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040261",
+  "name": "滍阳镇",
+  "parentDistrictAdcode": "410402",
+  "center": [
+   113.14798,
+   33.78338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040262",
+  "name": "中兴路街道",
+  "parentDistrictAdcode": "410402",
+  "center": [
+   113.30536,
+   33.73982
+  ],
+  "radiusMeters": 3000
+ }
+]

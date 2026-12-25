@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13070950",
+  "name": "高家营镇",
+  "parentDistrictAdcode": "130709",
+  "center": [
+   114.96017,
+   40.88728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070951",
+  "name": "四台嘴乡",
+  "parentDistrictAdcode": "130709",
+  "center": [
+   115.35238,
+   40.80904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070952",
+  "name": "红旗营乡",
+  "parentDistrictAdcode": "130709",
+  "center": [
+   115.20118,
+   41.01286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070953",
+  "name": "石窑子乡",
+  "parentDistrictAdcode": "130709",
+  "center": [
+   115.24516,
+   41.15683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070954",
+  "name": "驿马图乡",
+  "parentDistrictAdcode": "130709",
+  "center": [
+   115.09727,
+   41.10017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070955",
+  "name": "石嘴子乡",
+  "parentDistrictAdcode": "130709",
+  "center": [
+   115.00779,
+   40.99053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070956",
+  "name": "白旗乡",
+  "parentDistrictAdcode": "130709",
+  "center": [
+   115.33103,
+   41.05633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070957",
+  "name": "狮子沟乡",
+  "parentDistrictAdcode": "130709",
+  "center": [
+   115.3989,
+   41.11922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070958",
+  "name": "清三营乡",
+  "parentDistrictAdcode": "130709",
+  "center": [
+   115.45296,
+   41.16582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13070959",
+  "name": "西湾子镇",
+  "parentDistrictAdcode": "130709",
+  "center": [
+   115.27876,
+   40.96456
+  ],
+  "radiusMeters": 3000
+ }
+]

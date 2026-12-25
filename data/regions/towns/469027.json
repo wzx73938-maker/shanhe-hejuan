@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "46902750",
+  "name": "抱由镇",
+  "parentDistrictAdcode": "469027",
+  "center": [
+   109.1736,
+   18.75004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902751",
+  "name": "莺歌海镇",
+  "parentDistrictAdcode": "469027",
+  "center": [
+   108.69739,
+   18.51051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902752",
+  "name": "万冲镇",
+  "parentDistrictAdcode": "469027",
+  "center": [
+   109.32123,
+   18.84697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902753",
+  "name": "千家镇",
+  "parentDistrictAdcode": "469027",
+  "center": [
+   109.08601,
+   18.56511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902754",
+  "name": "大安镇",
+  "parentDistrictAdcode": "469027",
+  "center": [
+   109.21419,
+   18.69245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902755",
+  "name": "志仲镇",
+  "parentDistrictAdcode": "469027",
+  "center": [
+   109.26498,
+   18.62921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902756",
+  "name": "尖峰镇",
+  "parentDistrictAdcode": "469027",
+  "center": [
+   108.7951,
+   18.69223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902757",
+  "name": "九所镇",
+  "parentDistrictAdcode": "469027",
+  "center": [
+   108.95387,
+   18.45491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902758",
+  "name": "佛罗镇",
+  "parentDistrictAdcode": "469027",
+  "center": [
+   108.7361,
+   18.57754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902759",
+  "name": "黄流镇",
+  "parentDistrictAdcode": "469027",
+  "center": [
+   108.79266,
+   18.50449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902760",
+  "name": "利国镇",
+  "parentDistrictAdcode": "469027",
+  "center": [
+   108.89586,
+   18.46919
+  ],
+  "radiusMeters": 3000
+ }
+]

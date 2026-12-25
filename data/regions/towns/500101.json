@@ -1,0 +1,522 @@
+[
+ {
+  "adcode": "50010150",
+  "name": "白土镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.81581,
+   30.59462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010151",
+  "name": "白羊镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.61518,
+   30.81378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010152",
+  "name": "长坪乡",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.25278,
+   30.44014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010153",
+  "name": "长滩镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.60395,
+   30.7365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010154",
+  "name": "高峰街道",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.34638,
+   30.7104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010155",
+  "name": "恒合乡",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.7586,
+   30.5289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010156",
+  "name": "九池街道",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.37767,
+   30.78855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010157",
+  "name": "梨树乡",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.75203,
+   30.66187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010158",
+  "name": "龙驹镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.6394,
+   30.6082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010159",
+  "name": "罗田镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.56942,
+   30.51439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010160",
+  "name": "瀼渡镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.31,
+   30.59043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010161",
+  "name": "太安镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.66349,
+   30.79297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010162",
+  "name": "武陵镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.25397,
+   30.5043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010163",
+  "name": "溪口乡",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.34374,
+   30.60777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010164",
+  "name": "新田镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.40651,
+   30.69634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010165",
+  "name": "新乡镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.27716,
+   30.49742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010166",
+  "name": "燕山乡",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.31352,
+   30.55184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010167",
+  "name": "弹子镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.01059,
+   30.85453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010168",
+  "name": "分水镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.08797,
+   30.71739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010169",
+  "name": "高梁镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.30668,
+   30.82155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010170",
+  "name": "后山镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.03321,
+   30.82353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010171",
+  "name": "李河镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.26656,
+   30.81365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010172",
+  "name": "孙家镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.01824,
+   30.72732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010173",
+  "name": "余家镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   107.9581,
+   30.80892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010174",
+  "name": "柱山乡",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.27813,
+   30.73096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010175",
+  "name": "甘宁镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.2849,
+   30.66661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010176",
+  "name": "龙沙镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.23859,
+   30.63503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010177",
+  "name": "长岭镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.49056,
+   30.76658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010178",
+  "name": "黄柏乡",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.59796,
+   30.91656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010179",
+  "name": "太龙镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.54028,
+   30.90331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010180",
+  "name": "铁峰乡",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.40098,
+   30.9662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010181",
+  "name": "天城街道",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.37336,
+   30.86822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010182",
+  "name": "熊家镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.43749,
+   30.90014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010183",
+  "name": "陈家坝街道",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.41506,
+   30.81794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010184",
+  "name": "沙河街道",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.36533,
+   30.84889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010185",
+  "name": "钟鼓楼街道",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.38849,
+   30.82343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010186",
+  "name": "周家坝街道",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.37235,
+   30.84519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010187",
+  "name": "大周镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.50194,
+   30.88575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010188",
+  "name": "走马镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.44364,
+   30.56699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010189",
+  "name": "百安坝街道",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.44993,
+   30.75964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010190",
+  "name": "茨竹乡",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.51019,
+   30.65744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010191",
+  "name": "高笋塘街道",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.38012,
+   30.80077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010192",
+  "name": "郭村镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.17251,
+   30.56094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010193",
+  "name": "龙都街道",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.4115,
+   30.76319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010194",
+  "name": "牌楼街道",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.39205,
+   30.78356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010195",
+  "name": "普子乡",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.82283,
+   30.56803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010196",
+  "name": "双河口街道",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.37248,
+   30.75609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010197",
+  "name": "五桥街道",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.45932,
+   30.76854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010198",
+  "name": "响水镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.19788,
+   30.65283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010199",
+  "name": "小周镇",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.52311,
+   30.93302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "500101100",
+  "name": "地宝乡",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.90011,
+   30.65662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "500101101",
+  "name": "太白街道",
+  "parentDistrictAdcode": "500101",
+  "center": [
+   108.35669,
+   30.81763
+  ],
+  "radiusMeters": 3000
+ }
+]

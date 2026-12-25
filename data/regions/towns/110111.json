@@ -1,0 +1,312 @@
+[
+ {
+  "adcode": "11011150",
+  "name": "琉璃河镇",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   116.0312,
+   39.61085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011151",
+  "name": "石楼镇",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.9849,
+   39.65616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011152",
+  "name": "良乡",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   116.13606,
+   39.73103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011153",
+  "name": "长阳镇",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   116.21702,
+   39.76588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011154",
+  "name": "青龙湖镇",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   116.03925,
+   39.7761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011155",
+  "name": "窦店镇",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   116.0681,
+   39.65163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011156",
+  "name": "阎村镇",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   116.0925,
+   39.71641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011157",
+  "name": "张坊镇",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.71705,
+   39.57653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011158",
+  "name": "河北镇",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.93777,
+   39.81975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011159",
+  "name": "长沟镇",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.90078,
+   39.5801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011160",
+  "name": "大石窝镇",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.82594,
+   39.5528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011161",
+  "name": "十渡镇",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.58996,
+   39.64153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011162",
+  "name": "霞云岭乡",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.7472,
+   39.72938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011163",
+  "name": "韩村河镇",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.96289,
+   39.60381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011164",
+  "name": "南窖乡",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.84235,
+   39.76843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011165",
+  "name": "大安山乡",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.7859,
+   39.88803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011166",
+  "name": "佛子庄乡",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.88948,
+   39.82099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011167",
+  "name": "东风街道",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.96114,
+   39.75321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011168",
+  "name": "周口店镇",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.95156,
+   39.68075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011169",
+  "name": "史家营乡",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.67069,
+   39.85911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011170",
+  "name": "蒲洼乡",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.53556,
+   39.73362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011171",
+  "name": "城关街道",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   116.01375,
+   39.70551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011172",
+  "name": "新镇街道",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   116.06095,
+   39.73379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011173",
+  "name": "向阳街道",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.98428,
+   39.71783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011174",
+  "name": "迎风街道",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.96003,
+   39.72572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011175",
+  "name": "星城街道",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   116.06364,
+   39.71083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011176",
+  "name": "拱辰街道",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   116.14348,
+   39.73145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011177",
+  "name": "西潞街道",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   116.12847,
+   39.72214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011178",
+  "name": "羊耳峪",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.96659,
+   39.76073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011179",
+  "name": "燕山",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   115.95736,
+   39.73146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011180",
+  "name": "良乡镇",
+  "parentDistrictAdcode": "110111",
+  "center": [
+   116.15432,
+   39.68501
+  ],
+  "radiusMeters": 3000
+ }
+]

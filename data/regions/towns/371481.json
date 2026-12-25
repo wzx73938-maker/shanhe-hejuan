@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "37148150",
+  "name": "寨头堡乡",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.19432,
+   37.64418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148151",
+  "name": "黄夹镇",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.08691,
+   37.76839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148152",
+  "name": "郑店镇",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.14232,
+   37.49011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148153",
+  "name": "杨安镇",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.16428,
+   37.64933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148154",
+  "name": "化楼镇",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.02581,
+   37.56297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148155",
+  "name": "孔镇",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.0192,
+   37.57825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148156",
+  "name": "丁坞镇",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.08991,
+   37.70833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148157",
+  "name": "大孙乡",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.00736,
+   37.80967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148158",
+  "name": "西段乡",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.14603,
+   37.80969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148159",
+  "name": "铁营镇",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.2431,
+   37.68527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148160",
+  "name": "花园镇",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.21305,
+   37.59245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148161",
+  "name": "朱集镇",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.271,
+   37.7851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148162",
+  "name": "郭家街道",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.16434,
+   37.71491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148163",
+  "name": "云红街道",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.2532,
+   37.73764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148164",
+  "name": "胡家街道",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.19293,
+   37.78817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37148165",
+  "name": "市中街道",
+  "parentDistrictAdcode": "371481",
+  "center": [
+   117.21557,
+   37.72035
+  ],
+  "radiusMeters": 3000
+ }
+]

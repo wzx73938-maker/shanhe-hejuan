@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "21128250",
+  "name": "庆云堡镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   123.85776,
+   42.55156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128251",
+  "name": "金沟子镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.00644,
+   42.63017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128252",
+  "name": "八宝镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   123.92361,
+   42.56834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128253",
+  "name": "松山镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.17078,
+   42.39997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128254",
+  "name": "上肥镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.52227,
+   42.32294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128255",
+  "name": "下肥镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.37135,
+   42.30607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128256",
+  "name": "八棵树镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.51899,
+   42.46872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128257",
+  "name": "马家寨镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.06282,
+   42.35812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128258",
+  "name": "三家子乡",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   123.86534,
+   42.48177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128259",
+  "name": "业民镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   123.94651,
+   42.50879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128260",
+  "name": "中固镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.00643,
+   42.4355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128261",
+  "name": "城东镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.14552,
+   42.62609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128262",
+  "name": "老城街道",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.08494,
+   42.60158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128263",
+  "name": "威远堡镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.27164,
+   42.6752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128264",
+  "name": "莲花镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.41092,
+   42.82865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128265",
+  "name": "靠山镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.23272,
+   42.28034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128266",
+  "name": "李家台镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.67026,
+   42.36768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128267",
+  "name": "黄旗寨镇",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.43463,
+   42.19416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128268",
+  "name": "林丰乡",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.66963,
+   42.45599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128269",
+  "name": "新城街道",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.04122,
+   42.54124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128270",
+  "name": "开原街道",
+  "parentDistrictAdcode": "211282",
+  "center": [
+   124.05823,
+   42.50288
+  ],
+  "radiusMeters": 3000
+ }
+]

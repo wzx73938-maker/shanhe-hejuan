@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "62302650",
+  "name": "玛艾镇 མ་ངེ་།",
+  "parentDistrictAdcode": "623026",
+  "center": [
+   102.48386,
+   34.59254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302651",
+  "name": "郎木寺镇 ལྷ་མོ།",
+  "parentDistrictAdcode": "623026",
+  "center": [
+   102.63847,
+   34.09053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302652",
+  "name": "尕海镇 མཚོ་ཉིན།",
+  "parentDistrictAdcode": "623026",
+  "center": [
+   102.37127,
+   34.25533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302653",
+  "name": "阿拉乡 ཨ་ལ།",
+  "parentDistrictAdcode": "623026",
+  "center": [
+   102.88858,
+   34.62639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302654",
+  "name": "拉仁关乡 བླ་རི་མགུལ།",
+  "parentDistrictAdcode": "623026",
+  "center": [
+   102.63679,
+   34.53018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302655",
+  "name": "西仓镇 ཤིས་ཚང་།",
+  "parentDistrictAdcode": "623026",
+  "center": [
+   102.57153,
+   34.56524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302656",
+  "name": "双岔镇 ཟམ་ཚ།",
+  "parentDistrictAdcode": "623026",
+  "center": [
+   102.83057,
+   34.5622
+  ],
+  "radiusMeters": 3000
+ }
+]

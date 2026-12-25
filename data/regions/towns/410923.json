@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "41092350",
+  "name": "元村镇",
+  "parentDistrictAdcode": "410923",
+  "center": [
+   115.06842,
+   36.10619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092351",
+  "name": "城关镇",
+  "parentDistrictAdcode": "410923",
+  "center": [
+   115.20659,
+   36.07911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092352",
+  "name": "韩张镇",
+  "parentDistrictAdcode": "410923",
+  "center": [
+   115.33757,
+   36.07316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092353",
+  "name": "福堪镇",
+  "parentDistrictAdcode": "410923",
+  "center": [
+   115.41457,
+   36.11106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092354",
+  "name": "张果屯镇",
+  "parentDistrictAdcode": "410923",
+  "center": [
+   115.31712,
+   36.03805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092355",
+  "name": "千口镇",
+  "parentDistrictAdcode": "410923",
+  "center": [
+   115.39497,
+   36.06701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092356",
+  "name": "谷金楼镇",
+  "parentDistrictAdcode": "410923",
+  "center": [
+   115.25186,
+   36.12163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092357",
+  "name": "杨村乡",
+  "parentDistrictAdcode": "410923",
+  "center": [
+   115.21209,
+   36.02114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092358",
+  "name": "西邵乡",
+  "parentDistrictAdcode": "410923",
+  "center": [
+   115.22716,
+   36.16096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092359",
+  "name": "寺庄乡",
+  "parentDistrictAdcode": "410923",
+  "center": [
+   115.17189,
+   36.13068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092360",
+  "name": "梁村乡",
+  "parentDistrictAdcode": "410923",
+  "center": [
+   115.09134,
+   36.14319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092361",
+  "name": "近德固镇",
+  "parentDistrictAdcode": "410923",
+  "center": [
+   115.1541,
+   36.08634
+  ],
+  "radiusMeters": 3000
+ }
+]

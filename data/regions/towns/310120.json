@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "31012050",
+  "name": "青村镇",
+  "parentDistrictAdcode": "310120",
+  "center": [
+   121.58153,
+   30.92344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31012051",
+  "name": "奉城镇",
+  "parentDistrictAdcode": "310120",
+  "center": [
+   121.64629,
+   30.9132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31012052",
+  "name": "四团镇",
+  "parentDistrictAdcode": "310120",
+  "center": [
+   121.72305,
+   30.93887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31012053",
+  "name": "金汇镇",
+  "parentDistrictAdcode": "310120",
+  "center": [
+   121.50182,
+   30.98919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31012054",
+  "name": "海湾镇",
+  "parentDistrictAdcode": "310120",
+  "center": [
+   121.56745,
+   30.86056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31012055",
+  "name": "柘林镇",
+  "parentDistrictAdcode": "310120",
+  "center": [
+   121.47353,
+   30.83016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31012056",
+  "name": "庄行镇",
+  "parentDistrictAdcode": "310120",
+  "center": [
+   121.39731,
+   30.90166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31012057",
+  "name": "南桥镇",
+  "parentDistrictAdcode": "310120",
+  "center": [
+   121.45872,
+   30.90353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31012058",
+  "name": "西渡街道",
+  "parentDistrictAdcode": "310120",
+  "center": [
+   121.45688,
+   30.99161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31012059",
+  "name": "奉浦街道",
+  "parentDistrictAdcode": "310120",
+  "center": [
+   121.45914,
+   30.94323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31012060",
+  "name": "金海街道",
+  "parentDistrictAdcode": "310120",
+  "center": [
+   121.48768,
+   30.95098
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "52232650",
+  "name": "平洞街道",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   106.07898,
+   25.18458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232651",
+  "name": "昂武镇",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   106.46986,
+   25.10261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232652",
+  "name": "大观镇",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   106.22087,
+   25.14522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232653",
+  "name": "打易镇",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   106.11077,
+   25.35919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232654",
+  "name": "郊纳镇",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   106.23792,
+   25.36593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232655",
+  "name": "乐旺镇",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   106.3173,
+   25.29587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232656",
+  "name": "麻山镇",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   106.36962,
+   25.21626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232657",
+  "name": "纳夜镇",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   106.36472,
+   25.16695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232658",
+  "name": "桑郎镇",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   106.44512,
+   25.19745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232659",
+  "name": "新屯街道",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   106.10397,
+   25.23989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232660",
+  "name": "蔗香镇",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   106.15112,
+   24.9673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232661",
+  "name": "油迈乡",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   105.97468,
+   25.09134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232662",
+  "name": "乐元镇",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   105.91006,
+   25.192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232663",
+  "name": "岜绕乡",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   106.01052,
+   25.55166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232664",
+  "name": "边饶镇",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   106.06568,
+   25.48292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232665",
+  "name": "石屯镇",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   105.97855,
+   25.33327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232666",
+  "name": "蟠桃街道",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   106.09303,
+   25.15878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232667",
+  "name": "王母街道",
+  "parentDistrictAdcode": "522326",
+  "center": [
+   106.10156,
+   25.19852
+  ],
+  "radiusMeters": 3000
+ }
+]

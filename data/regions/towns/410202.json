@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "41020250",
+  "name": "柳园口乡",
+  "parentDistrictAdcode": "410202",
+  "center": [
+   114.36254,
+   34.85794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020251",
+  "name": "杏花营农场",
+  "parentDistrictAdcode": "410202",
+  "center": [
+   114.17255,
+   34.74689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020252",
+  "name": "杏花营街道",
+  "parentDistrictAdcode": "410202",
+  "center": [
+   114.25781,
+   34.77313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020253",
+  "name": "水稻乡",
+  "parentDistrictAdcode": "410202",
+  "center": [
+   114.30344,
+   34.87235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020254",
+  "name": "北郊乡",
+  "parentDistrictAdcode": "410202",
+  "center": [
+   114.36304,
+   34.82546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020255",
+  "name": "北道门街道",
+  "parentDistrictAdcode": "410202",
+  "center": [
+   114.35733,
+   34.81014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020256",
+  "name": "北书店街道",
+  "parentDistrictAdcode": "410202",
+  "center": [
+   114.35688,
+   34.80045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020257",
+  "name": "城西街道",
+  "parentDistrictAdcode": "410202",
+  "center": [
+   114.32265,
+   34.79156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020258",
+  "name": "大兴街道",
+  "parentDistrictAdcode": "410202",
+  "center": [
+   114.33999,
+   34.80554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020259",
+  "name": "金耀街道",
+  "parentDistrictAdcode": "410202",
+  "center": [
+   114.32693,
+   34.7998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020260",
+  "name": "梁苑街道",
+  "parentDistrictAdcode": "410202",
+  "center": [
+   114.32922,
+   34.80708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020261",
+  "name": "午朝门街道",
+  "parentDistrictAdcode": "410202",
+  "center": [
+   114.34892,
+   34.81117
+  ],
+  "radiusMeters": 3000
+ }
+]

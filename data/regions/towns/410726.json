@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "41072650",
+  "name": "马庄乡",
+  "parentDistrictAdcode": "410726",
+  "center": [
+   114.36184,
+   35.37813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072651",
+  "name": "丰庄镇",
+  "parentDistrictAdcode": "410726",
+  "center": [
+   114.35901,
+   35.46003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072652",
+  "name": "司寨乡",
+  "parentDistrictAdcode": "410726",
+  "center": [
+   114.3766,
+   35.21024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072653",
+  "name": "石婆固镇",
+  "parentDistrictAdcode": "410726",
+  "center": [
+   114.22083,
+   35.24112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072654",
+  "name": "东屯镇",
+  "parentDistrictAdcode": "410726",
+  "center": [
+   114.08537,
+   35.3231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072655",
+  "name": "胙城乡",
+  "parentDistrictAdcode": "410726",
+  "center": [
+   114.22821,
+   35.30974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072656",
+  "name": "榆林乡",
+  "parentDistrictAdcode": "410726",
+  "center": [
+   114.06469,
+   35.20906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072657",
+  "name": "魏邱乡",
+  "parentDistrictAdcode": "410726",
+  "center": [
+   114.29844,
+   35.24343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072658",
+  "name": "王楼镇",
+  "parentDistrictAdcode": "410726",
+  "center": [
+   114.34921,
+   35.26622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072659",
+  "name": "僧固乡",
+  "parentDistrictAdcode": "410726",
+  "center": [
+   114.22417,
+   35.13407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072660",
+  "name": "潭龙街道",
+  "parentDistrictAdcode": "410726",
+  "center": [
+   114.16296,
+   35.1696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41072661",
+  "name": "文岩街道",
+  "parentDistrictAdcode": "410726",
+  "center": [
+   114.2013,
+   35.14137
+  ],
+  "radiusMeters": 3000
+ }
+]

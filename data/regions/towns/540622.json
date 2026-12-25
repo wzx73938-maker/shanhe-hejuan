@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "54062250",
+  "name": "比如镇",
+  "parentDistrictAdcode": "540622",
+  "center": [
+   93.67893,
+   31.47878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062251",
+  "name": "达塘乡",
+  "parentDistrictAdcode": "540622",
+  "center": [
+   93.1128,
+   31.53456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062252",
+  "name": "白嘎乡",
+  "parentDistrictAdcode": "540622",
+  "center": [
+   94.04219,
+   31.19413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062253",
+  "name": "羊秀乡",
+  "parentDistrictAdcode": "540622",
+  "center": [
+   93.9705,
+   31.20344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062254",
+  "name": "香曲乡",
+  "parentDistrictAdcode": "540622",
+  "center": [
+   93.79815,
+   31.4842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062255",
+  "name": "良曲乡",
+  "parentDistrictAdcode": "540622",
+  "center": [
+   93.5188,
+   31.51291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062256",
+  "name": "恰则乡",
+  "parentDistrictAdcode": "540622",
+  "center": [
+   93.15879,
+   31.66808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062257",
+  "name": "夏曲镇",
+  "parentDistrictAdcode": "540622",
+  "center": [
+   92.82951,
+   31.80455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062258",
+  "name": "茶曲乡",
+  "parentDistrictAdcode": "540622",
+  "center": [
+   93.28184,
+   31.52443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062259",
+  "name": "扎拉乡",
+  "parentDistrictAdcode": "540622",
+  "center": [
+   93.61881,
+   31.76118
+  ],
+  "radiusMeters": 3000
+ }
+]

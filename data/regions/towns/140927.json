@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "14092750",
+  "name": "贺职乡",
+  "parentDistrictAdcode": "140927",
+  "center": [
+   111.85652,
+   39.09402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092751",
+  "name": "太平庄乡",
+  "parentDistrictAdcode": "140927",
+  "center": [
+   112.14285,
+   39.04893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092752",
+  "name": "八角镇",
+  "parentDistrictAdcode": "140927",
+  "center": [
+   111.897,
+   39.21548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092753",
+  "name": "长畛乡",
+  "parentDistrictAdcode": "140927",
+  "center": [
+   111.831,
+   39.25455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092754",
+  "name": "大严备乡",
+  "parentDistrictAdcode": "140927",
+  "center": [
+   112.02875,
+   39.15636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092755",
+  "name": "东湖乡",
+  "parentDistrictAdcode": "140927",
+  "center": [
+   112.12123,
+   39.09455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092756",
+  "name": "虎北乡",
+  "parentDistrictAdcode": "140927",
+  "center": [
+   112.01814,
+   38.99925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092757",
+  "name": "烈堡乡",
+  "parentDistrictAdcode": "140927",
+  "center": [
+   111.96249,
+   39.32647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092758",
+  "name": "义井镇",
+  "parentDistrictAdcode": "140927",
+  "center": [
+   112.0065,
+   39.06533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092759",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "140927",
+  "center": [
+   112.20457,
+   39.08818
+  ],
+  "radiusMeters": 3000
+ }
+]

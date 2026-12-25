@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "42068350",
+  "name": "王城镇",
+  "parentDistrictAdcode": "420683",
+  "center": [
+   112.94128,
+   31.9541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068351",
+  "name": "平林镇",
+  "parentDistrictAdcode": "420683",
+  "center": [
+   112.7143,
+   31.82228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068352",
+  "name": "琚湾镇",
+  "parentDistrictAdcode": "420683",
+  "center": [
+   112.5982,
+   32.05102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068353",
+  "name": "太平镇",
+  "parentDistrictAdcode": "420683",
+  "center": [
+   112.76388,
+   32.28314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068354",
+  "name": "七方镇",
+  "parentDistrictAdcode": "420683",
+  "center": [
+   112.57187,
+   32.20089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068355",
+  "name": "熊集镇",
+  "parentDistrictAdcode": "420683",
+  "center": [
+   112.66044,
+   31.96203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068356",
+  "name": "杨垱镇",
+  "parentDistrictAdcode": "420683",
+  "center": [
+   112.64465,
+   32.3112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068357",
+  "name": "新市镇",
+  "parentDistrictAdcode": "420683",
+  "center": [
+   112.97327,
+   32.32883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068358",
+  "name": "刘升镇",
+  "parentDistrictAdcode": "420683",
+  "center": [
+   112.9666,
+   32.15054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068359",
+  "name": "鹿头镇",
+  "parentDistrictAdcode": "420683",
+  "center": [
+   112.93704,
+   32.24456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068360",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "420683",
+  "center": [
+   112.90038,
+   32.04802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068361",
+  "name": "环城街道",
+  "parentDistrictAdcode": "420683",
+  "center": [
+   112.76606,
+   32.11134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068362",
+  "name": "南城街道",
+  "parentDistrictAdcode": "420683",
+  "center": [
+   112.76622,
+   32.10199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068363",
+  "name": "北城街道",
+  "parentDistrictAdcode": "420683",
+  "center": [
+   112.77694,
+   32.1314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068364",
+  "name": "吴店镇",
+  "parentDistrictAdcode": "420683",
+  "center": [
+   112.77691,
+   31.98112
+  ],
+  "radiusMeters": 3000
+ }
+]

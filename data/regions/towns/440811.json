@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "44081150",
+  "name": "湖光农场",
+  "parentDistrictAdcode": "440811",
+  "center": [
+   110.24702,
+   21.19972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44081151",
+  "name": "太平镇",
+  "parentDistrictAdcode": "440811",
+  "center": [
+   110.17458,
+   21.05403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44081152",
+  "name": "东简街道",
+  "parentDistrictAdcode": "440811",
+  "center": [
+   110.49482,
+   21.03152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44081153",
+  "name": "东山街道",
+  "parentDistrictAdcode": "440811",
+  "center": [
+   110.39234,
+   21.03241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44081154",
+  "name": "民安街道",
+  "parentDistrictAdcode": "440811",
+  "center": [
+   110.32236,
+   21.01103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44081155",
+  "name": "湖光镇",
+  "parentDistrictAdcode": "440811",
+  "center": [
+   110.29915,
+   21.12227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44081156",
+  "name": "麻章镇",
+  "parentDistrictAdcode": "440811",
+  "center": [
+   110.32497,
+   21.26715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44081157",
+  "name": "硇洲镇",
+  "parentDistrictAdcode": "440811",
+  "center": [
+   110.5613,
+   20.89323
+  ],
+  "radiusMeters": 3000
+ }
+]

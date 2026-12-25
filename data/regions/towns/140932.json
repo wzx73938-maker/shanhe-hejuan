@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "14093250",
+  "name": "老营镇",
+  "parentDistrictAdcode": "140932",
+  "center": [
+   111.849,
+   39.52577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093251",
+  "name": "水泉镇",
+  "parentDistrictAdcode": "140932",
+  "center": [
+   111.70712,
+   39.60538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093252",
+  "name": "万家寨镇",
+  "parentDistrictAdcode": "140932",
+  "center": [
+   111.44594,
+   39.57737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093253",
+  "name": "老牛湾镇",
+  "parentDistrictAdcode": "140932",
+  "center": [
+   111.48222,
+   39.60343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093254",
+  "name": "窑头乡",
+  "parentDistrictAdcode": "140932",
+  "center": [
+   111.52373,
+   39.41883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093255",
+  "name": "尚峪镇",
+  "parentDistrictAdcode": "140932",
+  "center": [
+   111.77289,
+   39.4013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093256",
+  "name": "楼沟乡",
+  "parentDistrictAdcode": "140932",
+  "center": [
+   111.58672,
+   39.29526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093257",
+  "name": "新关镇",
+  "parentDistrictAdcode": "140932",
+  "center": [
+   111.5011,
+   39.43563
+  ],
+  "radiusMeters": 3000
+ }
+]

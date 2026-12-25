@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37061150",
+  "name": "回里镇",
+  "parentDistrictAdcode": "370611",
+  "center": [
+   121.31641,
+   37.33643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061151",
+  "name": "门楼街道",
+  "parentDistrictAdcode": "370611",
+  "center": [
+   121.24231,
+   37.41701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061152",
+  "name": "高疃镇",
+  "parentDistrictAdcode": "370611",
+  "center": [
+   121.1051,
+   37.47863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061153",
+  "name": "张格庄镇",
+  "parentDistrictAdcode": "370611",
+  "center": [
+   121.18075,
+   37.37919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061154",
+  "name": "臧家庄镇",
+  "parentDistrictAdcode": "370611",
+  "center": [
+   120.98791,
+   37.46308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061155",
+  "name": "福莱山街道",
+  "parentDistrictAdcode": "370611",
+  "center": [
+   121.25796,
+   37.56751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061156",
+  "name": "大季家街道",
+  "parentDistrictAdcode": "370611",
+  "center": [
+   121.05999,
+   37.66999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061157",
+  "name": "古现街道",
+  "parentDistrictAdcode": "370611",
+  "center": [
+   121.13605,
+   37.57388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061158",
+  "name": "东厅街道",
+  "parentDistrictAdcode": "370611",
+  "center": [
+   121.20508,
+   37.47161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061159",
+  "name": "福新街道",
+  "parentDistrictAdcode": "370611",
+  "center": [
+   121.20068,
+   37.53224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061160",
+  "name": "清洋街道",
+  "parentDistrictAdcode": "370611",
+  "center": [
+   121.26003,
+   37.50845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061161",
+  "name": "烟台经济技术开发区",
+  "parentDistrictAdcode": "370611",
+  "center": [
+   121.25379,
+   37.56427
+  ],
+  "radiusMeters": 3000
+ }
+]

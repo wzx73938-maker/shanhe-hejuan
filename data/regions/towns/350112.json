@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "35011250",
+  "name": "莒光鄉",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.93691,
+   25.96874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011251",
+  "name": "玉田镇",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.45848,
+   25.87344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011252",
+  "name": "罗联乡",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.47446,
+   25.85257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011253",
+  "name": "湖南镇",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.6464,
+   25.96402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011254",
+  "name": "文武砂街道",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.5803,
+   25.89331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011255",
+  "name": "梅花镇",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.68438,
+   26.01514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011256",
+  "name": "漳港街道",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.63256,
+   25.91762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011257",
+  "name": "潭头镇",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.60619,
+   26.02847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011258",
+  "name": "金峰镇",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.63206,
+   25.97762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011259",
+  "name": "松下镇",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.60164,
+   25.76096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011260",
+  "name": "江田镇",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.583,
+   25.82275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011261",
+  "name": "营前街道",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.46888,
+   25.96132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011262",
+  "name": "首占镇",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.48801,
+   25.93558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011263",
+  "name": "鹤上镇",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.55331,
+   25.949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011264",
+  "name": "猴屿乡",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.54083,
+   26.05574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011265",
+  "name": "文岭镇",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.65633,
+   25.99478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011266",
+  "name": "航城街道",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.50504,
+   25.95425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35011267",
+  "name": "古槐镇",
+  "parentDistrictAdcode": "350112",
+  "center": [
+   119.54316,
+   25.88083
+  ],
+  "radiusMeters": 3000
+ }
+]

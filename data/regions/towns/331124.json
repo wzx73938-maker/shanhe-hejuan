@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "33112450",
+  "name": "大东坝镇",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.48714,
+   28.34233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112451",
+  "name": "玉岩镇",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.27316,
+   28.36928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112452",
+  "name": "枫坪乡",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.2601,
+   28.32773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112453",
+  "name": "西屏街道",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.48853,
+   28.44842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112454",
+  "name": "三都乡",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.58152,
+   28.47428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112455",
+  "name": "四都乡",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.52177,
+   28.50586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112456",
+  "name": "望松街道",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.47002,
+   28.47687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112457",
+  "name": "象溪镇",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.60063,
+   28.37296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112458",
+  "name": "叶村乡",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.44708,
+   28.44561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112459",
+  "name": "斋坛乡",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.42712,
+   28.47184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112460",
+  "name": "安民乡",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.33547,
+   28.28185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112461",
+  "name": "板桥乡",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.66061,
+   28.45029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112462",
+  "name": "裕溪乡",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.66694,
+   28.34759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112463",
+  "name": "水南街道",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.48914,
+   28.43413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112464",
+  "name": "赤寿乡",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.38125,
+   28.54621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112465",
+  "name": "新兴镇",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.37511,
+   28.53924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112466",
+  "name": "古市镇",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.4035,
+   28.52813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112467",
+  "name": "樟溪乡",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.39801,
+   28.49792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112468",
+  "name": "竹源乡",
+  "parentDistrictAdcode": "331124",
+  "center": [
+   119.44334,
+   28.40076
+  ],
+  "radiusMeters": 3000
+ }
+]

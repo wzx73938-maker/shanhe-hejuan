@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14032150",
+  "name": "娘子关镇",
+  "parentDistrictAdcode": "140321",
+  "center": [
+   113.87507,
+   37.96064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032151",
+  "name": "巨城镇",
+  "parentDistrictAdcode": "140321",
+  "center": [
+   113.72633,
+   37.94224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032152",
+  "name": "张庄镇",
+  "parentDistrictAdcode": "140321",
+  "center": [
+   113.69595,
+   37.6942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032153",
+  "name": "锁簧镇",
+  "parentDistrictAdcode": "140321",
+  "center": [
+   113.65973,
+   37.73792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032154",
+  "name": "东回镇",
+  "parentDistrictAdcode": "140321",
+  "center": [
+   113.87881,
+   37.78086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032155",
+  "name": "石门口乡",
+  "parentDistrictAdcode": "140321",
+  "center": [
+   113.75107,
+   37.78149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032156",
+  "name": "冶西镇",
+  "parentDistrictAdcode": "140321",
+  "center": [
+   113.56645,
+   37.76577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032157",
+  "name": "柏井镇",
+  "parentDistrictAdcode": "140321",
+  "center": [
+   113.81932,
+   37.82394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032158",
+  "name": "岔口乡",
+  "parentDistrictAdcode": "140321",
+  "center": [
+   113.71917,
+   38.02985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032159",
+  "name": "冠山镇",
+  "parentDistrictAdcode": "140321",
+  "center": [
+   113.62874,
+   37.8047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032160",
+  "name": "贵石沟街道",
+  "parentDistrictAdcode": "140321",
+  "center": [
+   113.59616,
+   37.77438
+  ],
+  "radiusMeters": 3000
+ }
+]

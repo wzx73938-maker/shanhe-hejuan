@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "15062450",
+  "name": "棋盘井镇",
+  "parentDistrictAdcode": "150624",
+  "center": [
+   107.04528,
+   39.39451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062451",
+  "name": "阿尔巴斯苏木",
+  "parentDistrictAdcode": "150624",
+  "center": [
+   107.14499,
+   39.4984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062452",
+  "name": "蒙西镇",
+  "parentDistrictAdcode": "150624",
+  "center": [
+   106.75402,
+   39.91733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062453",
+  "name": "木凯淖尔镇",
+  "parentDistrictAdcode": "150624",
+  "center": [
+   108.39247,
+   39.43779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062454",
+  "name": "苏米图苏木",
+  "parentDistrictAdcode": "150624",
+  "center": [
+   108.26506,
+   38.91437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062455",
+  "name": "乌兰镇",
+  "parentDistrictAdcode": "150624",
+  "center": [
+   107.98343,
+   39.09451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062456",
+  "name": "鄂托克旗螺旋藻产业园",
+  "parentDistrictAdcode": "150624",
+  "center": [
+   108.0274,
+   39.11677
+  ],
+  "radiusMeters": 3000
+ }
+]

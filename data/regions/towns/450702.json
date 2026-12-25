@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "45070250",
+  "name": "那彭镇",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.93739,
+   21.97686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070251",
+  "name": "康熙岭镇",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.51264,
+   21.91141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070252",
+  "name": "黄屋屯镇",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.52712,
+   21.98489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070253",
+  "name": "久隆镇",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.72269,
+   22.05896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070254",
+  "name": "沙埠镇",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.66536,
+   21.95231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070255",
+  "name": "尖山街道",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.5927,
+   21.93311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070256",
+  "name": "龙门港镇",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.54558,
+   21.74266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070257",
+  "name": "大番坡镇",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.64822,
+   21.8424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070258",
+  "name": "犀牛脚镇",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.73863,
+   21.64624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070259",
+  "name": "东场镇",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.78069,
+   21.83177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070260",
+  "name": "那丽镇",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.90176,
+   21.867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070261",
+  "name": "那思镇",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   109.03596,
+   21.92933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070262",
+  "name": "水东街道",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.64138,
+   21.94966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070263",
+  "name": "向阳街道",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.6318,
+   21.96214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070264",
+  "name": "文峰街道",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.6165,
+   21.94593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070265",
+  "name": "南珠街道",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.61231,
+   21.96024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070266",
+  "name": "钦州港经济技术开发区",
+  "parentDistrictAdcode": "450702",
+  "center": [
+   108.60053,
+   21.73858
+  ],
+  "radiusMeters": 3000
+ }
+]

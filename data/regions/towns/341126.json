@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "34112650",
+  "name": "临淮关镇",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.61185,
+   32.89724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112651",
+  "name": "西泉镇",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.27423,
+   32.76384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112652",
+  "name": "武店镇",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.29606,
+   32.69466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112653",
+  "name": "刘府镇",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.34046,
+   32.79051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112654",
+  "name": "红心镇",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.79282,
+   32.68395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112655",
+  "name": "官塘镇",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.2183,
+   32.68336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112656",
+  "name": "大庙镇",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.51647,
+   32.77986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112657",
+  "name": "总铺镇",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.676,
+   32.78025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112658",
+  "name": "殷涧镇",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.6136,
+   32.71843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112659",
+  "name": "小溪河镇",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.82444,
+   32.84748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112660",
+  "name": "大溪河镇",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.8281,
+   32.89097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112661",
+  "name": "枣巷镇",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.81953,
+   33.02413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112662",
+  "name": "黄湾乡",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.71541,
+   32.97939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112663",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.69842,
+   32.90445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112664",
+  "name": "府城镇",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.56033,
+   32.87156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112665",
+  "name": "中都街道",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.5483,
+   32.86426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112666",
+  "name": "玄武街道",
+  "parentDistrictAdcode": "341126",
+  "center": [
+   117.55086,
+   32.90636
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "65322450",
+  "name": "布牙乡 بۇيا",
+  "parentDistrictAdcode": "653224",
+  "center": [
+   80.00809,
+   37.07935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322451",
+  "name": "纳瓦乡 ناۋا",
+  "parentDistrictAdcode": "653224",
+  "center": [
+   80.07613,
+   37.02525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322452",
+  "name": "山普鲁镇 سامپۇل",
+  "parentDistrictAdcode": "653224",
+  "center": [
+   80.11276,
+   37.02095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322453",
+  "name": "恰尔巴格镇 چارباغ",
+  "parentDistrictAdcode": "653224",
+  "center": [
+   80.07768,
+   37.07341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322454",
+  "name": "杭桂镇 ھاڭگىيا",
+  "parentDistrictAdcode": "653224",
+  "center": [
+   80.17399,
+   37.13547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322455",
+  "name": "多鲁镇 دول",
+  "parentDistrictAdcode": "653224",
+  "center": [
+   80.24841,
+   37.10316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322456",
+  "name": "拜什托格拉克乡 بەشتوغراق",
+  "parentDistrictAdcode": "653224",
+  "center": [
+   80.47605,
+   37.08099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322457",
+  "name": "阿其克乡 ئاچچىق",
+  "parentDistrictAdcode": "653224",
+  "center": [
+   80.16618,
+   36.85687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322458",
+  "name": "城区街道 لوپ شەھەر رايونى",
+  "parentDistrictAdcode": "653224",
+  "center": [
+   80.18537,
+   37.07527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322459",
+  "name": "洛浦县良种场",
+  "parentDistrictAdcode": "653224",
+  "center": [
+   80.24474,
+   37.13804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65322460",
+  "name": "洛浦镇 لوپ بازىرى",
+  "parentDistrictAdcode": "653224",
+  "center": [
+   80.16342,
+   37.06894
+  ],
+  "radiusMeters": 3000
+ }
+]

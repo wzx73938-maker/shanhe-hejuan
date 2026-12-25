@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "42052750",
+  "name": "郭家坝镇",
+  "parentDistrictAdcode": "420527",
+  "center": [
+   110.75661,
+   30.95259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052751",
+  "name": "磨坪乡",
+  "parentDistrictAdcode": "420527",
+  "center": [
+   110.43441,
+   30.81039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052752",
+  "name": "两河口镇",
+  "parentDistrictAdcode": "420527",
+  "center": [
+   110.57977,
+   30.86993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052753",
+  "name": "沙镇溪镇",
+  "parentDistrictAdcode": "420527",
+  "center": [
+   110.61548,
+   30.96385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052754",
+  "name": "泄滩乡",
+  "parentDistrictAdcode": "420527",
+  "center": [
+   110.61434,
+   31.00306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052755",
+  "name": "杨林桥镇",
+  "parentDistrictAdcode": "420527",
+  "center": [
+   110.76245,
+   30.7457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052756",
+  "name": "屈原镇",
+  "parentDistrictAdcode": "420527",
+  "center": [
+   110.82962,
+   30.93004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052757",
+  "name": "归州镇",
+  "parentDistrictAdcode": "420527",
+  "center": [
+   110.71865,
+   30.98496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052758",
+  "name": "水田坝乡",
+  "parentDistrictAdcode": "420527",
+  "center": [
+   110.68327,
+   31.0653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052759",
+  "name": "梅家河乡",
+  "parentDistrictAdcode": "420527",
+  "center": [
+   110.49628,
+   30.91958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052760",
+  "name": "九畹溪镇",
+  "parentDistrictAdcode": "420527",
+  "center": [
+   110.78745,
+   30.8409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052761",
+  "name": "茅坪镇",
+  "parentDistrictAdcode": "420527",
+  "center": [
+   110.97312,
+   30.82307
+  ],
+  "radiusMeters": 3000
+ }
+]

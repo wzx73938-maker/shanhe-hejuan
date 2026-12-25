@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "33011250",
+  "name": "岛石镇",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   118.95093,
+   30.29028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011251",
+  "name": "龙岗镇",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.13248,
+   30.1599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011252",
+  "name": "河桥镇",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.23482,
+   30.10118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011253",
+  "name": "太阳镇",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.30029,
+   30.18265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011254",
+  "name": "於潜镇",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.393,
+   30.18754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011255",
+  "name": "青山湖街道",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.81524,
+   30.24865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011256",
+  "name": "昌化镇",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.21771,
+   30.16344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011257",
+  "name": "湍口镇",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.16288,
+   30.04064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011258",
+  "name": "清凉峰镇",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.04054,
+   30.13332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011259",
+  "name": "天目山镇",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.49079,
+   30.2002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011260",
+  "name": "太湖源镇",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.59708,
+   30.26676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011261",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.78311,
+   30.16165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011262",
+  "name": "锦南街道",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.71699,
+   30.16965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011263",
+  "name": "玲珑街道",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.65076,
+   30.18789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011264",
+  "name": "高虹镇",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.72539,
+   30.31588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011265",
+  "name": "锦城街道",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.72143,
+   30.23727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011266",
+  "name": "锦北街道",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.71648,
+   30.24131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011267",
+  "name": "潜川镇",
+  "parentDistrictAdcode": "330112",
+  "center": [
+   119.39968,
+   30.0916
+  ],
+  "radiusMeters": 3000
+ }
+]

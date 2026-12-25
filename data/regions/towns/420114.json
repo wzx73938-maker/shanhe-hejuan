@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "42011450",
+  "name": "侏儒山街道",
+  "parentDistrictAdcode": "420114",
+  "center": [
+   113.84378,
+   30.43889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011451",
+  "name": "军山街道",
+  "parentDistrictAdcode": "420114",
+  "center": [
+   114.07596,
+   30.39679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011452",
+  "name": "大集街道",
+  "parentDistrictAdcode": "420114",
+  "center": [
+   114.05464,
+   30.50558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011453",
+  "name": "奓山街道",
+  "parentDistrictAdcode": "420114",
+  "center": [
+   114.01142,
+   30.44944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011454",
+  "name": "蔡甸经济开发区",
+  "parentDistrictAdcode": "420114",
+  "center": [
+   114.04728,
+   30.44961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011455",
+  "name": "张湾街道",
+  "parentDistrictAdcode": "420114",
+  "center": [
+   113.98207,
+   30.58244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011456",
+  "name": "永安街道",
+  "parentDistrictAdcode": "420114",
+  "center": [
+   113.93872,
+   30.45714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011457",
+  "name": "沌口街道",
+  "parentDistrictAdcode": "420114",
+  "center": [
+   114.18482,
+   30.46843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011458",
+  "name": "消泗乡",
+  "parentDistrictAdcode": "420114",
+  "center": [
+   113.77909,
+   30.31359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011459",
+  "name": "玉贤街道",
+  "parentDistrictAdcode": "420114",
+  "center": [
+   113.98672,
+   30.51747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011460",
+  "name": "索河街道",
+  "parentDistrictAdcode": "420114",
+  "center": [
+   113.90452,
+   30.52073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011461",
+  "name": "蔡甸街道",
+  "parentDistrictAdcode": "420114",
+  "center": [
+   114.03415,
+   30.57827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011462",
+  "name": "沌阳街道",
+  "parentDistrictAdcode": "420114",
+  "center": [
+   114.15132,
+   30.48942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011463",
+  "name": "中法武汉生态示范城",
+  "parentDistrictAdcode": "420114",
+  "center": [
+   114.08768,
+   30.53655
+  ],
+  "radiusMeters": 3000
+ }
+]

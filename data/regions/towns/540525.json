@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "54052550",
+  "name": "邱多江乡",
+  "parentDistrictAdcode": "540525",
+  "center": [
+   92.11548,
+   28.85467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052551",
+  "name": "堆随乡",
+  "parentDistrictAdcode": "540525",
+  "center": [
+   92.13469,
+   29.0139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052552",
+  "name": "罗布沙镇",
+  "parentDistrictAdcode": "540525",
+  "center": [
+   92.2106,
+   29.2247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052553",
+  "name": "下江乡",
+  "parentDistrictAdcode": "540525",
+  "center": [
+   92.22311,
+   29.04767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052554",
+  "name": "曲松镇",
+  "parentDistrictAdcode": "540525",
+  "center": [
+   92.19629,
+   29.06434
+  ],
+  "radiusMeters": 3000
+ }
+]

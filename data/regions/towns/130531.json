@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "13053150",
+  "name": "核桃园镇",
+  "parentDistrictAdcode": "130531",
+  "center": [
+   115.26056,
+   37.24519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053151",
+  "name": "东召乡",
+  "parentDistrictAdcode": "130531",
+  "center": [
+   115.15264,
+   37.15748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053152",
+  "name": "件只乡",
+  "parentDistrictAdcode": "130531",
+  "center": [
+   115.21927,
+   37.1968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053153",
+  "name": "大平台乡",
+  "parentDistrictAdcode": "130531",
+  "center": [
+   115.16276,
+   37.12222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053154",
+  "name": "北塘疃镇",
+  "parentDistrictAdcode": "130531",
+  "center": [
+   115.19923,
+   36.97984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053155",
+  "name": "冯家寨镇",
+  "parentDistrictAdcode": "130531",
+  "center": [
+   115.15505,
+   36.9546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053156",
+  "name": "葫芦乡",
+  "parentDistrictAdcode": "130531",
+  "center": [
+   115.24578,
+   37.06433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053157",
+  "name": "广宗镇",
+  "parentDistrictAdcode": "130531",
+  "center": [
+   115.1433,
+   37.06935
+  ],
+  "radiusMeters": 3000
+ }
+]

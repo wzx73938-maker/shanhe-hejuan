@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "21041150",
+  "name": "会元乡",
+  "parentDistrictAdcode": "210411",
+  "center": [
+   123.87494,
+   41.97766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21041151",
+  "name": "前甸镇",
+  "parentDistrictAdcode": "210411",
+  "center": [
+   124.00304,
+   41.90008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21041152",
+  "name": "长春街道",
+  "parentDistrictAdcode": "210411",
+  "center": [
+   123.95469,
+   41.88604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21041153",
+  "name": "抚顺城街道",
+  "parentDistrictAdcode": "210411",
+  "center": [
+   123.91133,
+   41.8834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21041154",
+  "name": "葛布街道",
+  "parentDistrictAdcode": "210411",
+  "center": [
+   123.85967,
+   41.87124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21041155",
+  "name": "河北乡",
+  "parentDistrictAdcode": "210411",
+  "center": [
+   123.93872,
+   41.90575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21041156",
+  "name": "河东街道",
+  "parentDistrictAdcode": "210411",
+  "center": [
+   123.93568,
+   41.88334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21041157",
+  "name": "将军堡街道",
+  "parentDistrictAdcode": "210411",
+  "center": [
+   123.88939,
+   41.87392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21041158",
+  "name": "新华街道",
+  "parentDistrictAdcode": "210411",
+  "center": [
+   123.92396,
+   41.88309
+  ],
+  "radiusMeters": 3000
+ }
+]

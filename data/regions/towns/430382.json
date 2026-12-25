@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "43038250",
+  "name": "清溪镇",
+  "parentDistrictAdcode": "430382",
+  "center": [
+   112.52337,
+   27.92373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038251",
+  "name": "银田镇",
+  "parentDistrictAdcode": "430382",
+  "center": [
+   112.6135,
+   27.88034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038252",
+  "name": "韶山乡",
+  "parentDistrictAdcode": "430382",
+  "center": [
+   112.53441,
+   27.89928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43038253",
+  "name": "杨林乡",
+  "parentDistrictAdcode": "430382",
+  "center": [
+   112.49863,
+   27.95309
+  ],
+  "radiusMeters": 3000
+ }
+]

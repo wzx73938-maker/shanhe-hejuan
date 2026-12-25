@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "45142150",
+  "name": "山圩镇",
+  "parentDistrictAdcode": "451421",
+  "center": [
+   107.98883,
+   22.44876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142151",
+  "name": "渠黎镇",
+  "parentDistrictAdcode": "451421",
+  "center": [
+   107.80716,
+   22.56213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142152",
+  "name": "东罗镇",
+  "parentDistrictAdcode": "451421",
+  "center": [
+   107.66744,
+   22.40284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142153",
+  "name": "东门镇",
+  "parentDistrictAdcode": "451421",
+  "center": [
+   107.84038,
+   22.33491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142154",
+  "name": "新宁镇",
+  "parentDistrictAdcode": "451421",
+  "center": [
+   107.91283,
+   22.63087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142155",
+  "name": "渠旧镇",
+  "parentDistrictAdcode": "451421",
+  "center": [
+   107.57666,
+   22.51415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142156",
+  "name": "昌平乡",
+  "parentDistrictAdcode": "451421",
+  "center": [
+   107.89925,
+   22.70738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142157",
+  "name": "中东镇",
+  "parentDistrictAdcode": "451421",
+  "center": [
+   107.83948,
+   22.82823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142158",
+  "name": "柳桥镇",
+  "parentDistrictAdcode": "451421",
+  "center": [
+   107.64899,
+   22.25905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142159",
+  "name": "岜盆乡",
+  "parentDistrictAdcode": "451421",
+  "center": [
+   107.87262,
+   22.51818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142160",
+  "name": "龙头乡",
+  "parentDistrictAdcode": "451421",
+  "center": [
+   107.96042,
+   22.69492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142161",
+  "name": "南宁空港扶绥经济区",
+  "parentDistrictAdcode": "451421",
+  "center": [
+   107.95838,
+   22.60674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142162",
+  "name": "广西中国-东盟青年产业园",
+  "parentDistrictAdcode": "451421",
+  "center": [
+   107.81641,
+   22.53735
+  ],
+  "radiusMeters": 3000
+ }
+]

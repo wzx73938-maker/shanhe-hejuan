@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "33112201",
+  "name": "仙都街道",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.098,
+   28.666
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "33112202",
+  "name": "五云街道",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.088,
+   28.65
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112250",
+  "name": "壶镇镇",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.25602,
+   28.81193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112251",
+  "name": "东方镇",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.16953,
+   28.75189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112252",
+  "name": "大洋镇",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.26206,
+   28.50606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112253",
+  "name": "方溪乡",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.14382,
+   28.53999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112254",
+  "name": "大源镇",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.32038,
+   28.60821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112255",
+  "name": "三溪乡",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.27935,
+   28.7002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112256",
+  "name": "双溪口乡",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.26104,
+   28.63491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112257",
+  "name": "前路乡",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.26471,
+   28.76512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112258",
+  "name": "东渡镇",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.06113,
+   28.61969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112259",
+  "name": "新碧街道",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.08939,
+   28.74828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112260",
+  "name": "石笕乡",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.1507,
+   28.48114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112261",
+  "name": "胡源乡",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.20654,
+   28.60314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112262",
+  "name": "溶江乡",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.23808,
+   28.63755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112263",
+  "name": "舒洪镇",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.16063,
+   28.64255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112264",
+  "name": "新建镇",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.02975,
+   28.72162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112265",
+  "name": "七里乡",
+  "parentDistrictAdcode": "331122",
+  "center": [
+   120.06166,
+   28.68097
+  ],
+  "radiusMeters": 3000
+ }
+]

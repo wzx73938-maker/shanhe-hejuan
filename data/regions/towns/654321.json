@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "65432101",
+  "name": "布尔津镇",
+  "parentDistrictAdcode": "654321",
+  "center": [
+   86.8667,
+   47.7
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "65432102",
+  "name": "禾木哈纳斯蒙古族乡",
+  "parentDistrictAdcode": "654321",
+  "center": [
+   87.4333,
+   48.5667
+  ],
+  "radiusMeters": 8000
+ },
+ {
+  "adcode": "65432103",
+  "name": "冲乎尔镇",
+  "parentDistrictAdcode": "654321",
+  "center": [
+   87.0667,
+   47.9667
+  ],
+  "radiusMeters": 6000
+ },
+ {
+  "adcode": "65432150",
+  "name": "窝依莫克镇 ويماقى",
+  "parentDistrictAdcode": "654321",
+  "center": [
+   86.99253,
+   47.87917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432151",
+  "name": "也格孜托别乡 ەگىزتوبە",
+  "parentDistrictAdcode": "654321",
+  "center": [
+   87.00772,
+   47.86051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432152",
+  "name": "冲乎尔镇 شۇڭقىر",
+  "parentDistrictAdcode": "654321",
+  "center": [
+   87.13132,
+   48.11786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432153",
+  "name": "禾木哈纳斯乡 قومقاناس ᠬᠣᠮ ᠬᠠᠨᠠᠰ",
+  "parentDistrictAdcode": "654321",
+  "center": [
+   87.43852,
+   48.56985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432154",
+  "name": "布尔津镇 بۋىرشىن قالاشىعى",
+  "parentDistrictAdcode": "654321",
+  "center": [
+   86.85737,
+   47.70097
+  ],
+  "radiusMeters": 3000
+ }
+]

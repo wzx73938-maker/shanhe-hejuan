@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "52040350",
+  "name": "高峰镇",
+  "parentDistrictAdcode": "520403",
+  "center": [
+   106.34798,
+   26.37569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040351",
+  "name": "夏云镇",
+  "parentDistrictAdcode": "520403",
+  "center": [
+   106.31804,
+   26.45095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040352",
+  "name": "马场镇",
+  "parentDistrictAdcode": "520403",
+  "center": [
+   106.45276,
+   26.40381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040353",
+  "name": "乐平镇",
+  "parentDistrictAdcode": "520403",
+  "center": [
+   106.13622,
+   26.42168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040354",
+  "name": "天龙镇",
+  "parentDistrictAdcode": "520403",
+  "center": [
+   106.1597,
+   26.35188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040355",
+  "name": "羊昌乡",
+  "parentDistrictAdcode": "520403",
+  "center": [
+   106.3251,
+   26.34246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040356",
+  "name": "安平街道",
+  "parentDistrictAdcode": "520403",
+  "center": [
+   106.25466,
+   26.40263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040357",
+  "name": "白云镇",
+  "parentDistrictAdcode": "520403",
+  "center": [
+   106.23803,
+   26.35551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040358",
+  "name": "鼓楼街道",
+  "parentDistrictAdcode": "520403",
+  "center": [
+   106.26216,
+   26.40798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040359",
+  "name": "十字乡",
+  "parentDistrictAdcode": "520403",
+  "center": [
+   106.25922,
+   26.46964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52040360",
+  "name": "齐伯镇",
+  "parentDistrictAdcode": "520403",
+  "center": [
+   106.17868,
+   26.56489
+  ],
+  "radiusMeters": 3000
+ }
+]

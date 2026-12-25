@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "63280350",
+  "name": "花土沟镇",
+  "parentDistrictAdcode": "632803",
+  "center": [
+   90.87527,
+   38.25968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280351",
+  "name": "茫崖",
+  "parentDistrictAdcode": "632803",
+  "center": [
+   90.15488,
+   38.34802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280352",
+  "name": "茫崖镇",
+  "parentDistrictAdcode": "632803",
+  "center": [
+   90.3128,
+   38.25792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63280353",
+  "name": "冷湖镇",
+  "parentDistrictAdcode": "632803",
+  "center": [
+   93.33511,
+   38.7371
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "41080350",
+  "name": "许衡街道",
+  "parentDistrictAdcode": "410803",
+  "center": [
+   113.14982,
+   35.23902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080351",
+  "name": "冯封街道",
+  "parentDistrictAdcode": "410803",
+  "center": [
+   113.15856,
+   35.23568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080352",
+  "name": "府城街道",
+  "parentDistrictAdcode": "410803",
+  "center": [
+   113.16622,
+   35.21082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080353",
+  "name": "李封街道",
+  "parentDistrictAdcode": "410803",
+  "center": [
+   113.17507,
+   35.23942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080354",
+  "name": "龙洞街道",
+  "parentDistrictAdcode": "410803",
+  "center": [
+   113.13371,
+   35.26792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080355",
+  "name": "龙翔街道",
+  "parentDistrictAdcode": "410803",
+  "center": [
+   113.1529,
+   35.29896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080356",
+  "name": "王封街道",
+  "parentDistrictAdcode": "410803",
+  "center": [
+   113.16402,
+   35.23911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080357",
+  "name": "朱村街道",
+  "parentDistrictAdcode": "410803",
+  "center": [
+   113.1789,
+   35.2192
+  ],
+  "radiusMeters": 3000
+ }
+]

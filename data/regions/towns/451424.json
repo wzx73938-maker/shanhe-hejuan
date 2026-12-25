@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "45142450",
+  "name": "雷平镇",
+  "parentDistrictAdcode": "451424",
+  "center": [
+   107.09851,
+   22.64395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142451",
+  "name": "桃城镇",
+  "parentDistrictAdcode": "451424",
+  "center": [
+   107.19211,
+   22.84992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142452",
+  "name": "硕龙镇",
+  "parentDistrictAdcode": "451424",
+  "center": [
+   106.82391,
+   22.81903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142453",
+  "name": "龙门乡",
+  "parentDistrictAdcode": "451424",
+  "center": [
+   107.31708,
+   22.89485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142454",
+  "name": "宝圩乡",
+  "parentDistrictAdcode": "451424",
+  "center": [
+   106.92694,
+   22.63899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142455",
+  "name": "全茗镇",
+  "parentDistrictAdcode": "451424",
+  "center": [
+   107.18269,
+   22.91801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142456",
+  "name": "五山乡",
+  "parentDistrictAdcode": "451424",
+  "center": [
+   107.31567,
+   22.96979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142457",
+  "name": "堪圩乡",
+  "parentDistrictAdcode": "451424",
+  "center": [
+   106.96165,
+   22.68394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142458",
+  "name": "恩城乡",
+  "parentDistrictAdcode": "451424",
+  "center": [
+   107.09605,
+   22.73769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142459",
+  "name": "那岭乡",
+  "parentDistrictAdcode": "451424",
+  "center": [
+   107.04984,
+   22.83703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142460",
+  "name": "下雷镇",
+  "parentDistrictAdcode": "451424",
+  "center": [
+   106.75877,
+   22.91205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142461",
+  "name": "昌明乡",
+  "parentDistrictAdcode": "451424",
+  "center": [
+   107.34494,
+   22.92825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142462",
+  "name": "福隆乡",
+  "parentDistrictAdcode": "451424",
+  "center": [
+   107.44418,
+   22.97205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142463",
+  "name": "榄圩乡",
+  "parentDistrictAdcode": "451424",
+  "center": [
+   107.30856,
+   22.7359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45142464",
+  "name": "国营桃城华侨农场",
+  "parentDistrictAdcode": "451424",
+  "center": [
+   107.17728,
+   22.85389
+  ],
+  "radiusMeters": 3000
+ }
+]

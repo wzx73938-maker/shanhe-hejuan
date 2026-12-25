@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "45020550",
+  "name": "石碑坪镇",
+  "parentDistrictAdcode": "450205",
+  "center": [
+   109.351,
+   24.51531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020551",
+  "name": "沙塘镇",
+  "parentDistrictAdcode": "450205",
+  "center": [
+   109.37938,
+   24.44653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020552",
+  "name": "长塘镇",
+  "parentDistrictAdcode": "450205",
+  "center": [
+   109.40482,
+   24.39388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020553",
+  "name": "白露街道",
+  "parentDistrictAdcode": "450205",
+  "center": [
+   109.37594,
+   24.37472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020554",
+  "name": "跃进街道",
+  "parentDistrictAdcode": "450205",
+  "center": [
+   109.41213,
+   24.34816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020555",
+  "name": "雀儿山街道",
+  "parentDistrictAdcode": "450205",
+  "center": [
+   109.39813,
+   24.36559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020556",
+  "name": "雅儒街道",
+  "parentDistrictAdcode": "450205",
+  "center": [
+   109.40496,
+   24.33326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020557",
+  "name": "解放街道",
+  "parentDistrictAdcode": "450205",
+  "center": [
+   109.41359,
+   24.32869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020558",
+  "name": "锦绣街道",
+  "parentDistrictAdcode": "450205",
+  "center": [
+   109.41779,
+   24.34933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020559",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "450205",
+  "center": [
+   109.40097,
+   24.35457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020560",
+  "name": "柳长街道",
+  "parentDistrictAdcode": "450205",
+  "center": [
+   109.41608,
+   24.37372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020561",
+  "name": "钢城街道",
+  "parentDistrictAdcode": "450205",
+  "center": [
+   109.39757,
+   24.375
+  ],
+  "radiusMeters": 3000
+ }
+]

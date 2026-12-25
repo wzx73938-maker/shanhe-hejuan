@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "65292950",
+  "name": "阿恰勒镇 ئاچال",
+  "parentDistrictAdcode": "652929",
+  "center": [
+   79.33769,
+   40.49959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292951",
+  "name": "启浪乡 چىلان",
+  "parentDistrictAdcode": "652929",
+  "center": [
+   79.71047,
+   40.62056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292952",
+  "name": "盖孜力克镇 گەزلىك",
+  "parentDistrictAdcode": "652929",
+  "center": [
+   79.0016,
+   40.50087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292953",
+  "name": "玉尔其乡 يۇرچى",
+  "parentDistrictAdcode": "652929",
+  "center": [
+   79.0234,
+   40.52829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292954",
+  "name": "柯坪镇 كەلپىن بازىرى",
+  "parentDistrictAdcode": "652929",
+  "center": [
+   79.04806,
+   40.50415
+  ],
+  "radiusMeters": 3000
+ }
+]

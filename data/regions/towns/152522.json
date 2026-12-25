@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "15252250",
+  "name": "巴彦图嘎苏木 ᠪᠠᠶᠠᠨᠲᠤᠭ",
+  "parentDistrictAdcode": "152522",
+  "center": [
+   114.67793,
+   44.91379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252251",
+  "name": "那仁宝拉格苏木 ᠨᠠᠷᠠᠨᠪᠤᠯᠠᠭ",
+  "parentDistrictAdcode": "152522",
+  "center": [
+   114.15833,
+   44.62133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252252",
+  "name": "伊和高勒苏木 ᠶᠡᠬᠡᠭᠣᠣᠯ",
+  "parentDistrictAdcode": "152522",
+  "center": [
+   115.13021,
+   44.7313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252253",
+  "name": "别力古台镇 ᠪᠡᠯᠭᠦᠳᠡᠢ",
+  "parentDistrictAdcode": "152522",
+  "center": [
+   114.96867,
+   44.02718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252254",
+  "name": "洪格尔高勒镇 ᠬᠣᠩᠭᠣᠷᠭᠣᠣᠯ",
+  "parentDistrictAdcode": "152522",
+  "center": [
+   115.65365,
+   43.32757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252255",
+  "name": "查干淖尔镇 ᠴᠠᠭᠠᠨᠨᠠᠭᠤᠷ",
+  "parentDistrictAdcode": "152522",
+  "center": [
+   115.09307,
+   43.54533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252256",
+  "name": "吉尔嘎郎图苏木 ᠵᠢᠷᠭᠠᠯᠠᠩᠲᠤ",
+  "parentDistrictAdcode": "152522",
+  "center": [
+   115.16743,
+   45.04687
+  ],
+  "radiusMeters": 3000
+ }
+]

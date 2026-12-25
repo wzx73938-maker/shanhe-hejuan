@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "52032650",
+  "name": "都濡街道",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   107.88957,
+   28.52232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032651",
+  "name": "柏村镇",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   107.93605,
+   28.68458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032652",
+  "name": "分水镇",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   107.92798,
+   28.87457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032653",
+  "name": "红丝乡",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   108.11897,
+   28.71911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032654",
+  "name": "蕉坝镇",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   108.09639,
+   28.79811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032655",
+  "name": "茅天镇",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   108.08886,
+   28.94235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032656",
+  "name": "泥高镇",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   107.81176,
+   28.68841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032657",
+  "name": "砚山镇",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   107.89929,
+   28.79888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032658",
+  "name": "镇南镇",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   107.87563,
+   28.6981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032659",
+  "name": "浞水镇",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   107.90126,
+   28.91459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032660",
+  "name": "大坪街道",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   107.93815,
+   28.5804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032661",
+  "name": "丰乐镇",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   107.85219,
+   28.34346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032662",
+  "name": "黄都镇",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   107.74872,
+   28.39943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032663",
+  "name": "石朝乡",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   108.04467,
+   28.4056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032664",
+  "name": "涪洋镇",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   107.74713,
+   28.5296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032665",
+  "name": "丹砂街道",
+  "parentDistrictAdcode": "520326",
+  "center": [
+   107.89742,
+   28.55916
+  ],
+  "radiusMeters": 3000
+ }
+]

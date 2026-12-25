@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "54052350",
+  "name": "绒乡",
+  "parentDistrictAdcode": "540523",
+  "center": [
+   92.01383,
+   29.22227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052351",
+  "name": "桑日镇",
+  "parentDistrictAdcode": "540523",
+  "center": [
+   92.02026,
+   29.26366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052352",
+  "name": "增期乡",
+  "parentDistrictAdcode": "540523",
+  "center": [
+   92.35727,
+   29.43923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052353",
+  "name": "白堆乡",
+  "parentDistrictAdcode": "540523",
+  "center": [
+   92.1967,
+   29.30563
+  ],
+  "radiusMeters": 3000
+ }
+]

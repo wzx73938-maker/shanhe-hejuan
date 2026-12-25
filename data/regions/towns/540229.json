@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "54022950",
+  "name": "德吉林镇",
+  "parentDistrictAdcode": "540229",
+  "center": [
+   89.8426,
+   29.22964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022951",
+  "name": "切娃乡",
+  "parentDistrictAdcode": "540229",
+  "center": [
+   89.74484,
+   29.32161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022952",
+  "name": "帕当乡",
+  "parentDistrictAdcode": "540229",
+  "center": [
+   90.25189,
+   29.27749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022953",
+  "name": "查巴乡",
+  "parentDistrictAdcode": "540229",
+  "center": [
+   89.94584,
+   29.18189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022954",
+  "name": "康雄乡",
+  "parentDistrictAdcode": "540229",
+  "center": [
+   90.08467,
+   29.28814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022955",
+  "name": "姆乡 སྨོན་ཤང།",
+  "parentDistrictAdcode": "540229",
+  "center": [
+   89.76584,
+   29.28678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022956",
+  "name": "普松乡",
+  "parentDistrictAdcode": "540229",
+  "center": [
+   90.15655,
+   29.23148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022957",
+  "name": "然巴乡",
+  "parentDistrictAdcode": "540229",
+  "center": [
+   90.12868,
+   29.1287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022958",
+  "name": "仁布乡",
+  "parentDistrictAdcode": "540229",
+  "center": [
+   89.81722,
+   29.2661
+  ],
+  "radiusMeters": 3000
+ }
+]

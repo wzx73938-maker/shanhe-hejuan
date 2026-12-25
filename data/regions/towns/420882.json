@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "42088250",
+  "name": "新市街道",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   113.11112,
+   31.02171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088251",
+  "name": "宋河镇",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   113.29187,
+   31.19423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088252",
+  "name": "三阳镇",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   113.19244,
+   31.31504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088253",
+  "name": "永兴",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   113.23789,
+   30.96248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088254",
+  "name": "曹武镇",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   113.32462,
+   30.92746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088255",
+  "name": "钱场镇",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   113.10077,
+   30.83976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088256",
+  "name": "绿林镇",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   113.08443,
+   31.31246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088257",
+  "name": "罗店镇",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   113.39819,
+   31.11339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088258",
+  "name": "坪坝镇",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   113.32472,
+   31.31284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088259",
+  "name": "杨集镇",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   113.00364,
+   31.21628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088260",
+  "name": "孙桥镇",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   113.02168,
+   31.0847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088261",
+  "name": "石龙镇",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   112.84785,
+   30.89296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088262",
+  "name": "永漋镇",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   112.8316,
+   30.77213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088263",
+  "name": "雁门口镇",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   112.9819,
+   30.83345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088264",
+  "name": "太子山",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   112.8736,
+   30.92247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088265",
+  "name": "长滩办事处",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   112.75656,
+   30.99402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088266",
+  "name": "何集办事处",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   112.77693,
+   30.88803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088267",
+  "name": "易家岭办事处",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   112.87638,
+   30.82316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088268",
+  "name": "屈家岭经济开发区",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   112.86279,
+   30.83462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088269",
+  "name": "京山开发区",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   113.14424,
+   31.01552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088270",
+  "name": "温泉街道",
+  "parentDistrictAdcode": "420882",
+  "center": [
+   113.14005,
+   30.98617
+  ],
+  "radiusMeters": 3000
+ }
+]

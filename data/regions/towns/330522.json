@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "33052250",
+  "name": "二界岭",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.62293,
+   30.94699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052251",
+  "name": "泗安镇",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.65806,
+   30.89748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052252",
+  "name": "和平镇",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.90267,
+   30.82766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052253",
+  "name": "林城镇",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.79033,
+   30.93247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052254",
+  "name": "煤山镇",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.74152,
+   31.09738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052255",
+  "name": "洪桥镇",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.98198,
+   30.9832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052256",
+  "name": "长兴太湖图影旅游度假区",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   120.06742,
+   30.9704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052257",
+  "name": "夹浦镇",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.94445,
+   31.09829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052258",
+  "name": "李家巷镇",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.98609,
+   30.95138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052259",
+  "name": "虹星桥镇",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.87143,
+   30.91895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052260",
+  "name": "白岘",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.68793,
+   31.11632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052261",
+  "name": "槐坎",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.68732,
+   31.06646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052262",
+  "name": "龙山街道",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.89457,
+   31.04819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052263",
+  "name": "吕山乡",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.92829,
+   30.92072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052264",
+  "name": "水口乡",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.86976,
+   31.0939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052265",
+  "name": "画溪街道",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.86775,
+   30.97292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052266",
+  "name": "太湖街道",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.95904,
+   31.02934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052267",
+  "name": "雉城街道",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.90031,
+   31.00009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052268",
+  "name": "小浦镇",
+  "parentDistrictAdcode": "330522",
+  "center": [
+   119.83524,
+   31.02734
+  ],
+  "radiusMeters": 3000
+ }
+]

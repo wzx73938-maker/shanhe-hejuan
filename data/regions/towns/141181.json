@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "14118150",
+  "name": "西辛庄镇",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.49642,
+   37.01943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118151",
+  "name": "兑镇镇",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.60323,
+   37.09334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118152",
+  "name": "阳泉曲镇",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.55802,
+   37.07574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118153",
+  "name": "下堡镇",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.57756,
+   37.15074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118154",
+  "name": "高阳镇",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.67959,
+   37.14453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118155",
+  "name": "大孝堡镇",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.83832,
+   37.11827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118156",
+  "name": "梧桐镇",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.82074,
+   37.09079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118157",
+  "name": "杜村乡",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.53629,
+   37.19965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118158",
+  "name": "振兴街道",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.84387,
+   37.17062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118159",
+  "name": "柱濮镇",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.63422,
+   37.05776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118160",
+  "name": "驿马乡",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.64592,
+   37.00732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118161",
+  "name": "下栅乡",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.79042,
+   37.06691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118162",
+  "name": "崇文街道",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.77597,
+   37.16202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118163",
+  "name": "东许街道",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.73635,
+   37.08357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118164",
+  "name": "新义街道",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.7716,
+   37.13792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14118165",
+  "name": "中阳楼街道",
+  "parentDistrictAdcode": "141181",
+  "center": [
+   111.81526,
+   37.12772
+  ],
+  "radiusMeters": 3000
+ }
+]

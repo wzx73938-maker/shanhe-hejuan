@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53040350",
+  "name": "大街街道",
+  "parentDistrictAdcode": "530403",
+  "center": [
+   102.74972,
+   24.29316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040351",
+  "name": "江城镇",
+  "parentDistrictAdcode": "530403",
+  "center": [
+   102.80768,
+   24.4232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040352",
+  "name": "安化彝族乡",
+  "parentDistrictAdcode": "530403",
+  "center": [
+   102.66562,
+   24.41332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040353",
+  "name": "雄关乡",
+  "parentDistrictAdcode": "530403",
+  "center": [
+   102.79945,
+   24.22137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040354",
+  "name": "九溪镇",
+  "parentDistrictAdcode": "530403",
+  "center": [
+   102.63825,
+   24.30002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040355",
+  "name": "前卫镇",
+  "parentDistrictAdcode": "530403",
+  "center": [
+   102.73145,
+   24.33426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040356",
+  "name": "路居镇",
+  "parentDistrictAdcode": "530403",
+  "center": [
+   102.86477,
+   24.34264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040357",
+  "name": "星云街道",
+  "parentDistrictAdcode": "530403",
+  "center": [
+   102.75535,
+   24.29184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53040358",
+  "name": "宁海街道",
+  "parentDistrictAdcode": "530403",
+  "center": [
+   102.75151,
+   24.28297
+  ],
+  "radiusMeters": 3000
+ }
+]

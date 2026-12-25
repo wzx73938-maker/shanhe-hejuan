@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "52012250",
+  "name": "永靖镇",
+  "parentDistrictAdcode": "520122",
+  "center": [
+   106.73952,
+   27.08395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012251",
+  "name": "小寨坝镇",
+  "parentDistrictAdcode": "520122",
+  "center": [
+   106.72782,
+   27.16798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012252",
+  "name": "九庄镇",
+  "parentDistrictAdcode": "520122",
+  "center": [
+   106.52001,
+   27.12803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012253",
+  "name": "石硐镇",
+  "parentDistrictAdcode": "520122",
+  "center": [
+   106.58789,
+   27.04534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012254",
+  "name": "青山乡",
+  "parentDistrictAdcode": "520122",
+  "center": [
+   106.65363,
+   27.03972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012255",
+  "name": "西山镇",
+  "parentDistrictAdcode": "520122",
+  "center": [
+   106.70073,
+   27.08196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012256",
+  "name": "鹿窝镇",
+  "parentDistrictAdcode": "520122",
+  "center": [
+   106.59155,
+   27.16501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012257",
+  "name": "流长镇",
+  "parentDistrictAdcode": "520122",
+  "center": [
+   106.6326,
+   27.22274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012258",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "520122",
+  "center": [
+   106.84288,
+   27.20645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012259",
+  "name": "养龙司镇",
+  "parentDistrictAdcode": "520122",
+  "center": [
+   106.78486,
+   27.23869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52012260",
+  "name": "永阳街道",
+  "parentDistrictAdcode": "520122",
+  "center": [
+   106.74645,
+   27.07499
+  ],
+  "radiusMeters": 3000
+ }
+]

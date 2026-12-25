@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "33088150",
+  "name": "廿八都镇",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.48311,
+   28.29044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088151",
+  "name": "大陈乡",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.59715,
+   28.81979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088152",
+  "name": "四都镇",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.69566,
+   28.83668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088153",
+  "name": "大桥镇",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.41619,
+   28.73795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088154",
+  "name": "新塘边镇",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.45657,
+   28.61184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088155",
+  "name": "淤头",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.51121,
+   28.61761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088156",
+  "name": "石门镇",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.58772,
+   28.58472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088157",
+  "name": "凤林镇",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.48939,
+   28.51899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088158",
+  "name": "坛石镇",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.50215,
+   28.71064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088159",
+  "name": "峡口镇",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.53623,
+   28.46695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088160",
+  "name": "清湖街道",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.60909,
+   28.67633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088161",
+  "name": "碗窑乡",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.66419,
+   28.68879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088162",
+  "name": "贺村镇",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.53566,
+   28.66349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088163",
+  "name": "长台镇",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.63382,
+   28.59518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088164",
+  "name": "上余镇",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.70779,
+   28.78744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088165",
+  "name": "塘源口乡",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.74131,
+   28.59862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088166",
+  "name": "张村乡",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.67544,
+   28.56133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088167",
+  "name": "保安乡",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.52166,
+   28.38415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088168",
+  "name": "虎山街道",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.61407,
+   28.71114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33088169",
+  "name": "双塔街道",
+  "parentDistrictAdcode": "330881",
+  "center": [
+   118.63837,
+   28.74491
+  ],
+  "radiusMeters": 3000
+ }
+]

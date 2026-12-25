@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "64052250",
+  "name": "三河镇",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   106.09112,
+   36.36879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052251",
+  "name": "七营镇",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   106.15136,
+   36.50437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052252",
+  "name": "李旺镇",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   106.09596,
+   36.68821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052253",
+  "name": "郑旗乡",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   105.9579,
+   36.44764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052254",
+  "name": "高崖乡",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   105.98119,
+   36.83635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052255",
+  "name": "贾塘乡",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   105.85296,
+   36.50301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052256",
+  "name": "关桥乡",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   105.79291,
+   36.77996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052257",
+  "name": "甘城乡",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   106.34256,
+   36.58548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052258",
+  "name": "海城镇",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   105.6483,
+   36.56159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052259",
+  "name": "史店乡",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   105.68832,
+   36.53261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052260",
+  "name": "曹洼乡",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   105.75085,
+   36.43127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052261",
+  "name": "树台乡",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   105.4351,
+   36.50221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052262",
+  "name": "西安镇",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   105.49425,
+   36.59801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052263",
+  "name": "关庄乡",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   105.54183,
+   36.27545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052264",
+  "name": "红羊乡",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   105.62214,
+   36.25964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052265",
+  "name": "九彩乡",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   105.90519,
+   36.28862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052266",
+  "name": "李俊乡",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   105.88091,
+   36.22848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64052267",
+  "name": "海兴开发区",
+  "parentDistrictAdcode": "640522",
+  "center": [
+   106.07613,
+   36.3906
+  ],
+  "radiusMeters": 3000
+ }
+]

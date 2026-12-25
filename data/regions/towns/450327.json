@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "45032750",
+  "name": "灌阳镇",
+  "parentDistrictAdcode": "450327",
+  "center": [
+   111.15614,
+   25.49658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032751",
+  "name": "黄关镇",
+  "parentDistrictAdcode": "450327",
+  "center": [
+   111.04788,
+   25.35087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032752",
+  "name": "水车镇",
+  "parentDistrictAdcode": "450327",
+  "center": [
+   111.23418,
+   25.61691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032753",
+  "name": "文市镇",
+  "parentDistrictAdcode": "450327",
+  "center": [
+   111.19987,
+   25.67545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032754",
+  "name": "观音阁乡",
+  "parentDistrictAdcode": "450327",
+  "center": [
+   110.91091,
+   25.25699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032755",
+  "name": "新街镇",
+  "parentDistrictAdcode": "450327",
+  "center": [
+   111.10771,
+   25.40967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032756",
+  "name": "西山乡",
+  "parentDistrictAdcode": "450327",
+  "center": [
+   110.97203,
+   25.38815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032757",
+  "name": "洞井乡",
+  "parentDistrictAdcode": "450327",
+  "center": [
+   110.85466,
+   25.24206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032758",
+  "name": "新圩镇",
+  "parentDistrictAdcode": "450327",
+  "center": [
+   111.12417,
+   25.60333
+  ],
+  "radiusMeters": 3000
+ }
+]

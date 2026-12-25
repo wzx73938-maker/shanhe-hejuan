@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "21010301",
+  "name": "皇城街道",
+  "parentDistrictAdcode": "210103",
+  "center": [
+   123.45,
+   41.795
+  ],
+  "radiusMeters": 2000
+ },
+ {
+  "adcode": "21010302",
+  "name": "风雨坛街道",
+  "parentDistrictAdcode": "210103",
+  "center": [
+   123.44,
+   41.79
+  ],
+  "radiusMeters": 2000
+ },
+ {
+  "adcode": "21010303",
+  "name": "滨河街道",
+  "parentDistrictAdcode": "210103",
+  "center": [
+   123.445,
+   41.78
+  ],
+  "radiusMeters": 2000
+ },
+ {
+  "adcode": "21010350",
+  "name": "东陵街道",
+  "parentDistrictAdcode": "210103",
+  "center": [
+   123.53744,
+   41.80866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010351",
+  "name": "马官桥街道",
+  "parentDistrictAdcode": "210103",
+  "center": [
+   123.56218,
+   41.82654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010352",
+  "name": "南塔街道",
+  "parentDistrictAdcode": "210103",
+  "center": [
+   123.46026,
+   41.76522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010353",
+  "name": "泉园街道",
+  "parentDistrictAdcode": "210103",
+  "center": [
+   123.5116,
+   41.77834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010354",
+  "name": "万莲街道",
+  "parentDistrictAdcode": "210103",
+  "center": [
+   123.47581,
+   41.77834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010355",
+  "name": "五里河街道",
+  "parentDistrictAdcode": "210103",
+  "center": [
+   123.44244,
+   41.76357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010356",
+  "name": "北站街道",
+  "parentDistrictAdcode": "210103",
+  "center": [
+   123.44261,
+   41.81615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010357",
+  "name": "朱剪炉街道",
+  "parentDistrictAdcode": "210103",
+  "center": [
+   123.43936,
+   41.80531
+  ],
+  "radiusMeters": 3000
+ }
+]

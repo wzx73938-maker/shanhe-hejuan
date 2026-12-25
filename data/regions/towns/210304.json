@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "21030450",
+  "name": "齐大山街道",
+  "parentDistrictAdcode": "210304",
+  "center": [
+   123.09246,
+   41.15761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030451",
+  "name": "千山街道",
+  "parentDistrictAdcode": "210304",
+  "center": [
+   123.10669,
+   41.08808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030452",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "210304",
+  "center": [
+   123.02178,
+   41.18903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030453",
+  "name": "灵山街道",
+  "parentDistrictAdcode": "210304",
+  "center": [
+   123.04855,
+   41.18839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030454",
+  "name": "立山街道",
+  "parentDistrictAdcode": "210304",
+  "center": [
+   123.02827,
+   41.15503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030455",
+  "name": "沙河街道",
+  "parentDistrictAdcode": "210304",
+  "center": [
+   123.03879,
+   41.15057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030456",
+  "name": "深沟寺街道",
+  "parentDistrictAdcode": "210304",
+  "center": [
+   123.03679,
+   41.12852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030457",
+  "name": "双山街道",
+  "parentDistrictAdcode": "210304",
+  "center": [
+   123.02315,
+   41.14123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030458",
+  "name": "曙光街道",
+  "parentDistrictAdcode": "210304",
+  "center": [
+   123.05541,
+   41.1479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030459",
+  "name": "汪峪街道",
+  "parentDistrictAdcode": "210304",
+  "center": [
+   123.06658,
+   41.11756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030460",
+  "name": "友好街道",
+  "parentDistrictAdcode": "210304",
+  "center": [
+   123.01313,
+   41.13332
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "34030250",
+  "name": "长淮卫镇",
+  "parentDistrictAdcode": "340302",
+  "center": [
+   117.46873,
+   32.92717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030251",
+  "name": "李楼乡",
+  "parentDistrictAdcode": "340302",
+  "center": [
+   117.45979,
+   32.88962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030252",
+  "name": "东风",
+  "parentDistrictAdcode": "340302",
+  "center": [
+   117.37072,
+   32.94902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030253",
+  "name": "延安",
+  "parentDistrictAdcode": "340302",
+  "center": [
+   117.37236,
+   32.9429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030254",
+  "name": "治淮",
+  "parentDistrictAdcode": "340302",
+  "center": [
+   117.37621,
+   32.94939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030255",
+  "name": "东升",
+  "parentDistrictAdcode": "340302",
+  "center": [
+   117.38034,
+   32.94943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030256",
+  "name": "解放",
+  "parentDistrictAdcode": "340302",
+  "center": [
+   117.3895,
+   32.94807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030257",
+  "name": "曹山街道",
+  "parentDistrictAdcode": "340302",
+  "center": [
+   117.40452,
+   32.94573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34030258",
+  "name": "蚌埠经济开发区",
+  "parentDistrictAdcode": "340302",
+  "center": [
+   117.4326,
+   32.91246
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "44011250",
+  "name": "龙湖街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.52058,
+   23.35312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011251",
+  "name": "联和街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.44068,
+   23.19124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011252",
+  "name": "永和街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.56561,
+   23.19216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011253",
+  "name": "文冲街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.46818,
+   23.10089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011254",
+  "name": "南岗街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.54199,
+   23.0985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011255",
+  "name": "云埔街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.53359,
+   23.12789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011256",
+  "name": "萝岗街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.51115,
+   23.17529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011257",
+  "name": "鱼珠街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.42933,
+   23.09706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011258",
+  "name": "长洲街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.4196,
+   23.0733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011259",
+  "name": "穗东街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.51859,
+   23.08252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011260",
+  "name": "夏港街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.52914,
+   23.06458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011261",
+  "name": "红山街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.47512,
+   23.09498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011262",
+  "name": "大沙街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.45245,
+   23.10712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011263",
+  "name": "黄埔街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.44756,
+   23.09536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011264",
+  "name": "新龙镇",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.58227,
+   23.28172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011265",
+  "name": "九佛街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.49757,
+   23.38121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011266",
+  "name": "长岭街道",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.48067,
+   23.18985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011267",
+  "name": "知识城",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.49461,
+   23.39188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011268",
+  "name": "知识城南起步区",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.54315,
+   23.32438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011269",
+  "name": "长岭居",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.51521,
+   23.21468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011270",
+  "name": "科学城",
+  "parentDistrictAdcode": "440112",
+  "center": [
+   113.45339,
+   23.16515
+  ],
+  "radiusMeters": 3000
+ }
+]

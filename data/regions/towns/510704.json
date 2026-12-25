@@ -1,0 +1,262 @@
+[
+ {
+  "adcode": "51070450",
+  "name": "魏城镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.95758,
+   31.54522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070451",
+  "name": "玉河镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   105.09431,
+   31.4111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070452",
+  "name": "柏林镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.97122,
+   31.64537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070453",
+  "name": "沉抗镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.85679,
+   31.53589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070454",
+  "name": "街子镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.84695,
+   31.58043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070455",
+  "name": "新桥镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.81334,
+   31.55392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070456",
+  "name": "云凤镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.80463,
+   31.61953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070457",
+  "name": "忠兴镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.86385,
+   31.62944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070458",
+  "name": "太平镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.90418,
+   31.67501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070459",
+  "name": "凤凰乡",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.85251,
+   31.68013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070460",
+  "name": "朝真乡",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.99186,
+   31.68757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070461",
+  "name": "徐家镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   105.02694,
+   31.54745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070462",
+  "name": "东宣镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   105.04474,
+   31.50565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070463",
+  "name": "信义镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.96388,
+   31.4715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070464",
+  "name": "小枧镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.81836,
+   31.42253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070465",
+  "name": "建华乡",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.86579,
+   31.4575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070466",
+  "name": "科学城",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.76165,
+   31.49519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070467",
+  "name": "游仙街道",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.77518,
+   31.50236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070468",
+  "name": "石马镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.72487,
+   31.55394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070469",
+  "name": "东林镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.74948,
+   31.59473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070470",
+  "name": "白蝉镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   105.06349,
+   31.37774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070471",
+  "name": "春雷街道",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.74998,
+   31.51279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070472",
+  "name": "涪江街道",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.7626,
+   31.47267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070473",
+  "name": "富乐街道",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.77917,
+   31.46997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070474",
+  "name": "松垭镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   104.84877,
+   31.37463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070475",
+  "name": "梓棉镇",
+  "parentDistrictAdcode": "510704",
+  "center": [
+   105.02541,
+   31.39619
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "53342250",
+  "name": "霞若傈僳族乡",
+  "parentDistrictAdcode": "533422",
+  "center": [
+   99.30327,
+   27.79794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342251",
+  "name": "拖顶傈僳族乡",
+  "parentDistrictAdcode": "533422",
+  "center": [
+   99.42703,
+   27.76882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342252",
+  "name": "羊拉乡",
+  "parentDistrictAdcode": "533422",
+  "center": [
+   99.02673,
+   28.93755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342253",
+  "name": "佛山乡",
+  "parentDistrictAdcode": "533422",
+  "center": [
+   98.68566,
+   28.71988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342254",
+  "name": "云岭乡",
+  "parentDistrictAdcode": "533422",
+  "center": [
+   98.86937,
+   28.29313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342255",
+  "name": "升平镇",
+  "parentDistrictAdcode": "533422",
+  "center": [
+   98.91665,
+   28.47946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342256",
+  "name": "奔子栏镇",
+  "parentDistrictAdcode": "533422",
+  "center": [
+   99.30304,
+   28.24003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342257",
+  "name": "燕门乡",
+  "parentDistrictAdcode": "533422",
+  "center": [
+   98.90657,
+   28.02773
+  ],
+  "radiusMeters": 3000
+ }
+]

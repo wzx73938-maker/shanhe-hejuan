@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "32020650",
+  "name": "阳山镇",
+  "parentDistrictAdcode": "320206",
+  "center": [
+   120.08741,
+   31.5749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32020651",
+  "name": "前洲街道",
+  "parentDistrictAdcode": "320206",
+  "center": [
+   120.22442,
+   31.68845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32020652",
+  "name": "洛社镇",
+  "parentDistrictAdcode": "320206",
+  "center": [
+   120.19018,
+   31.64365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32020653",
+  "name": "堰桥街道",
+  "parentDistrictAdcode": "320206",
+  "center": [
+   120.28419,
+   31.68995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32020654",
+  "name": "钱桥街道",
+  "parentDistrictAdcode": "320206",
+  "center": [
+   120.23122,
+   31.59846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32020655",
+  "name": "藕塘",
+  "parentDistrictAdcode": "320206",
+  "center": [
+   120.18424,
+   31.5974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32020656",
+  "name": "长安街道",
+  "parentDistrictAdcode": "320206",
+  "center": [
+   120.35802,
+   31.66962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32020657",
+  "name": "玉祁街道",
+  "parentDistrictAdcode": "320206",
+  "center": [
+   120.18783,
+   31.71159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32020658",
+  "name": "西漳",
+  "parentDistrictAdcode": "320206",
+  "center": [
+   120.2948,
+   31.64263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32020659",
+  "name": "石塘湾",
+  "parentDistrictAdcode": "320206",
+  "center": [
+   120.22425,
+   31.64726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32020660",
+  "name": "阳山",
+  "parentDistrictAdcode": "320206",
+  "center": [
+   120.12672,
+   31.59266
+  ],
+  "radiusMeters": 3000
+ }
+]

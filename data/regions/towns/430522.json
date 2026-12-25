@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "43052250",
+  "name": "酿溪镇",
+  "parentDistrictAdcode": "430522",
+  "center": [
+   111.45989,
+   27.3116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052251",
+  "name": "陈家坊镇",
+  "parentDistrictAdcode": "430522",
+  "center": [
+   111.64188,
+   27.35802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052252",
+  "name": "雀塘镇",
+  "parentDistrictAdcode": "430522",
+  "center": [
+   111.58331,
+   27.32201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052253",
+  "name": "太芝庙镇",
+  "parentDistrictAdcode": "430522",
+  "center": [
+   111.74661,
+   27.42967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052254",
+  "name": "潭府乡",
+  "parentDistrictAdcode": "430522",
+  "center": [
+   111.65537,
+   27.38336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052255",
+  "name": "巨口铺镇",
+  "parentDistrictAdcode": "430522",
+  "center": [
+   111.27837,
+   27.3935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052256",
+  "name": "龙溪铺镇",
+  "parentDistrictAdcode": "430522",
+  "center": [
+   111.27573,
+   27.44815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052257",
+  "name": "大新镇",
+  "parentDistrictAdcode": "430522",
+  "center": [
+   111.38474,
+   27.49165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052258",
+  "name": "迎光乡",
+  "parentDistrictAdcode": "430522",
+  "center": [
+   111.20728,
+   27.47269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052259",
+  "name": "坪上镇",
+  "parentDistrictAdcode": "430522",
+  "center": [
+   111.53025,
+   27.5409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052260",
+  "name": "寸石镇",
+  "parentDistrictAdcode": "430522",
+  "center": [
+   111.57662,
+   27.51264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052261",
+  "name": "潭溪镇",
+  "parentDistrictAdcode": "430522",
+  "center": [
+   111.64398,
+   27.5125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052262",
+  "name": "严塘镇",
+  "parentDistrictAdcode": "430522",
+  "center": [
+   111.47947,
+   27.38277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052263",
+  "name": "小塘镇",
+  "parentDistrictAdcode": "430522",
+  "center": [
+   111.29239,
+   27.2792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43052264",
+  "name": "新田铺镇",
+  "parentDistrictAdcode": "430522",
+  "center": [
+   111.34252,
+   27.33169
+  ],
+  "radiusMeters": 3000
+ }
+]

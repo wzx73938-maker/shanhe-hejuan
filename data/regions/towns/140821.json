@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "14082150",
+  "name": "孙吉镇",
+  "parentDistrictAdcode": "140821",
+  "center": [
+   110.50924,
+   35.23344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082151",
+  "name": "七级镇",
+  "parentDistrictAdcode": "140821",
+  "center": [
+   110.53528,
+   34.99862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082152",
+  "name": "楚侯乡",
+  "parentDistrictAdcode": "140821",
+  "center": [
+   110.86447,
+   35.09086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082153",
+  "name": "东张镇",
+  "parentDistrictAdcode": "140821",
+  "center": [
+   110.41056,
+   35.05885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082154",
+  "name": "临晋镇",
+  "parentDistrictAdcode": "140821",
+  "center": [
+   110.55125,
+   35.09428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082155",
+  "name": "庙上乡",
+  "parentDistrictAdcode": "140821",
+  "center": [
+   110.65029,
+   35.0343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082156",
+  "name": "北景乡",
+  "parentDistrictAdcode": "140821",
+  "center": [
+   110.73993,
+   35.20982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082157",
+  "name": "北辛乡",
+  "parentDistrictAdcode": "140821",
+  "center": [
+   110.58775,
+   35.20748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082158",
+  "name": "耽子镇",
+  "parentDistrictAdcode": "140821",
+  "center": [
+   110.56354,
+   35.16798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082159",
+  "name": "三管镇",
+  "parentDistrictAdcode": "140821",
+  "center": [
+   110.83751,
+   35.22485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082160",
+  "name": "角杯镇",
+  "parentDistrictAdcode": "140821",
+  "center": [
+   110.44344,
+   35.13238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082161",
+  "name": "嵋阳镇",
+  "parentDistrictAdcode": "140821",
+  "center": [
+   110.68409,
+   35.0888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082162",
+  "name": "牛杜镇",
+  "parentDistrictAdcode": "140821",
+  "center": [
+   110.79202,
+   35.09966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082163",
+  "name": "猗氏镇",
+  "parentDistrictAdcode": "140821",
+  "center": [
+   110.78042,
+   35.14276
+  ],
+  "radiusMeters": 3000
+ }
+]

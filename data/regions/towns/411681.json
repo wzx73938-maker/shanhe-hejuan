@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "41168150",
+  "name": "秣陵镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.84317,
+   33.20568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168151",
+  "name": "付集镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   115.01355,
+   33.2051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168152",
+  "name": "高寺镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.8823,
+   33.24383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168153",
+  "name": "官会镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.98846,
+   33.24285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168154",
+  "name": "李寨镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.74548,
+   33.15523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168155",
+  "name": "三店镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.79546,
+   33.17602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168156",
+  "name": "孙店镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.7575,
+   33.24089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168157",
+  "name": "新桥镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.95298,
+   33.18313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168158",
+  "name": "贾岭镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.84934,
+   33.11759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168159",
+  "name": "永丰镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.84936,
+   33.34454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168160",
+  "name": "南顿镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.83278,
+   33.42883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168161",
+  "name": "丁集镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.92831,
+   33.32948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168162",
+  "name": "东方街道",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.94547,
+   33.44076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168163",
+  "name": "范集镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.80545,
+   33.318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168164",
+  "name": "光武街道",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.86244,
+   33.43156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168165",
+  "name": "花园街道",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.88285,
+   33.47885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168166",
+  "name": "莲花街道",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.92461,
+   33.42861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168167",
+  "name": "千佛阁街道",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.8995,
+   33.42767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168168",
+  "name": "水寨街道",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.90429,
+   33.4467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168169",
+  "name": "王明口镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.98546,
+   33.32609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168170",
+  "name": "郑郭镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.99149,
+   33.40606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41168171",
+  "name": "水寨镇",
+  "parentDistrictAdcode": "411681",
+  "center": [
+   114.90523,
+   33.44958
+  ],
+  "radiusMeters": 3000
+ }
+]

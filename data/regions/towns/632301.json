@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "63230150",
+  "name": "隆务镇",
+  "parentDistrictAdcode": "632301",
+  "center": [
+   102.01889,
+   35.5186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63230151",
+  "name": "兰采乡",
+  "parentDistrictAdcode": "632301",
+  "center": [
+   101.81414,
+   35.66734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63230152",
+  "name": "保安镇",
+  "parentDistrictAdcode": "632301",
+  "center": [
+   102.07274,
+   35.61735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63230153",
+  "name": "曲库乎乡",
+  "parentDistrictAdcode": "632301",
+  "center": [
+   101.96391,
+   35.40739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63230154",
+  "name": "年都乎乡",
+  "parentDistrictAdcode": "632301",
+  "center": [
+   102.02317,
+   35.53289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63230155",
+  "name": "加吾乡",
+  "parentDistrictAdcode": "632301",
+  "center": [
+   102.04974,
+   35.49146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63230156",
+  "name": "黄乃亥乡",
+  "parentDistrictAdcode": "632301",
+  "center": [
+   102.01066,
+   35.61457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63230157",
+  "name": "瓜什则乡",
+  "parentDistrictAdcode": "632301",
+  "center": [
+   102.28022,
+   35.48977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63230158",
+  "name": "双朋西乡",
+  "parentDistrictAdcode": "632301",
+  "center": [
+   102.2012,
+   35.56141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63230159",
+  "name": "扎毛乡",
+  "parentDistrictAdcode": "632301",
+  "center": [
+   101.90178,
+   35.3435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63230160",
+  "name": "多哇镇",
+  "parentDistrictAdcode": "632301",
+  "center": [
+   102.25568,
+   35.19645
+  ],
+  "radiusMeters": 3000
+ }
+]

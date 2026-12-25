@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "34082850",
+  "name": "天堂镇",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.35494,
+   30.86693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082851",
+  "name": "菖蒲镇",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.26285,
+   30.71904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082852",
+  "name": "来榜镇",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.23203,
+   30.92814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082853",
+  "name": "头陀镇",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.42329,
+   31.09001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082854",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.34292,
+   30.89308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082855",
+  "name": "五河镇",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.21064,
+   30.81784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082856",
+  "name": "响肠镇",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.36346,
+   30.79256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082857",
+  "name": "主簿镇",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.45404,
+   31.01676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082858",
+  "name": "白帽镇",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   115.95348,
+   30.82108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082859",
+  "name": "店前镇",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.01619,
+   30.72533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082860",
+  "name": "河图镇",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.0256,
+   30.82545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082861",
+  "name": "冶溪镇",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   115.91268,
+   30.72426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082862",
+  "name": "和平乡",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.18433,
+   30.94712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082863",
+  "name": "包家乡",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.10738,
+   31.0637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082864",
+  "name": "莲云乡",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.30465,
+   30.86216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082865",
+  "name": "中关镇",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.27229,
+   30.82853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082866",
+  "name": "田头乡",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.18081,
+   30.71201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082867",
+  "name": "黄尾镇",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.33051,
+   31.13732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082868",
+  "name": "石关乡",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.39229,
+   30.96194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082869",
+  "name": "巍岭乡",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.47119,
+   30.95506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082870",
+  "name": "姚河乡",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.536,
+   31.16269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082871",
+  "name": "青天乡",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.19931,
+   30.99398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082872",
+  "name": "毛尖山乡",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   116.41361,
+   30.86214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082873",
+  "name": "古坊乡",
+  "parentDistrictAdcode": "340828",
+  "center": [
+   115.94309,
+   30.87099
+  ],
+  "radiusMeters": 3000
+ }
+]

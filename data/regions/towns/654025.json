@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "65402550",
+  "name": "塔勒德镇",
+  "parentDistrictAdcode": "654025",
+  "center": [
+   83.06278,
+   43.41967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402551",
+  "name": "兴钢镇",
+  "parentDistrictAdcode": "654025",
+  "center": [
+   83.28081,
+   43.53633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402552",
+  "name": "公安农场",
+  "parentDistrictAdcode": "654025",
+  "center": [
+   82.74535,
+   43.44135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402553",
+  "name": "玉丰镇",
+  "parentDistrictAdcode": "654025",
+  "center": [
+   83.26267,
+   43.44534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402554",
+  "name": "喀拉布拉镇",
+  "parentDistrictAdcode": "654025",
+  "center": [
+   82.58762,
+   43.46519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402555",
+  "name": "那拉提镇",
+  "parentDistrictAdcode": "654025",
+  "center": [
+   84.00381,
+   43.32824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402556",
+  "name": "阿热勒托别镇",
+  "parentDistrictAdcode": "654025",
+  "center": [
+   83.76669,
+   43.41274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402557",
+  "name": "坎苏镇",
+  "parentDistrictAdcode": "654025",
+  "center": [
+   83.86898,
+   43.3793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402558",
+  "name": "肖尔布拉克镇",
+  "parentDistrictAdcode": "654025",
+  "center": [
+   82.95206,
+   43.45238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402559",
+  "name": "阿勒玛勒镇",
+  "parentDistrictAdcode": "654025",
+  "center": [
+   83.52239,
+   43.42484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402560",
+  "name": "吐尔根乡",
+  "parentDistrictAdcode": "654025",
+  "center": [
+   83.4811,
+   43.51947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402561",
+  "name": "新源镇",
+  "parentDistrictAdcode": "654025",
+  "center": [
+   83.2629,
+   43.41822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402562",
+  "name": "兵团七十二团",
+  "parentDistrictAdcode": "654025",
+  "center": [
+   82.97089,
+   43.45122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402563",
+  "name": "阔斯乌特开勒镇",
+  "parentDistrictAdcode": "654025",
+  "center": [
+   83.27424,
+   43.51481
+  ],
+  "radiusMeters": 3000
+ }
+]

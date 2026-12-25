@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "13063150",
+  "name": "中韩庄镇",
+  "parentDistrictAdcode": "130631",
+  "center": [
+   115.22015,
+   38.63825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063151",
+  "name": "固店镇",
+  "parentDistrictAdcode": "130631",
+  "center": [
+   115.14683,
+   38.65647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063152",
+  "name": "黑堡乡",
+  "parentDistrictAdcode": "130631",
+  "center": [
+   115.05653,
+   38.72846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063153",
+  "name": "赵庄镇",
+  "parentDistrictAdcode": "130631",
+  "center": [
+   115.1932,
+   38.72508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063154",
+  "name": "望都镇",
+  "parentDistrictAdcode": "130631",
+  "center": [
+   115.13348,
+   38.70715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063155",
+  "name": "寺庄镇",
+  "parentDistrictAdcode": "130631",
+  "center": [
+   115.13877,
+   38.75302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063156",
+  "name": "高岭镇",
+  "parentDistrictAdcode": "130631",
+  "center": [
+   115.21548,
+   38.70311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063157",
+  "name": "贾村镇",
+  "parentDistrictAdcode": "130631",
+  "center": [
+   115.29084,
+   38.55819
+  ],
+  "radiusMeters": 3000
+ }
+]

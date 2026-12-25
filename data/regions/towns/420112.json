@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "42011250",
+  "name": "走马岭街道",
+  "parentDistrictAdcode": "420112",
+  "center": [
+   114.02536,
+   30.64971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011251",
+  "name": "慈惠街道",
+  "parentDistrictAdcode": "420112",
+  "center": [
+   114.12137,
+   30.5966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011252",
+  "name": "辛安渡街道",
+  "parentDistrictAdcode": "420112",
+  "center": [
+   113.93372,
+   30.73966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011253",
+  "name": "东山街道",
+  "parentDistrictAdcode": "420112",
+  "center": [
+   114.02057,
+   30.77509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011254",
+  "name": "柏泉街道",
+  "parentDistrictAdcode": "420112",
+  "center": [
+   114.12482,
+   30.72423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011255",
+  "name": "新沟镇街道",
+  "parentDistrictAdcode": "420112",
+  "center": [
+   113.94833,
+   30.69437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011256",
+  "name": "金银湖街道",
+  "parentDistrictAdcode": "420112",
+  "center": [
+   114.22203,
+   30.65014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011257",
+  "name": "径河街道",
+  "parentDistrictAdcode": "420112",
+  "center": [
+   114.16369,
+   30.67858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011258",
+  "name": "将军路街道",
+  "parentDistrictAdcode": "420112",
+  "center": [
+   114.25648,
+   30.64978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011259",
+  "name": "长青街道",
+  "parentDistrictAdcode": "420112",
+  "center": [
+   114.12934,
+   30.61267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011260",
+  "name": "常青花园新区街道",
+  "parentDistrictAdcode": "420112",
+  "center": [
+   114.24073,
+   30.63958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011261",
+  "name": "吴家山街道",
+  "parentDistrictAdcode": "420112",
+  "center": [
+   114.14563,
+   30.62363
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "32028250",
+  "name": "高塍镇",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.81782,
+   31.44643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028251",
+  "name": "新街街道",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.75199,
+   31.36841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028252",
+  "name": "芳庄",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.59108,
+   31.41982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028253",
+  "name": "鲸塘",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.63428,
+   31.34387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028254",
+  "name": "张渚镇",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.6349,
+   31.26924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028255",
+  "name": "湖㳇镇",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.79675,
+   31.22878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028256",
+  "name": "太华镇",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.59065,
+   31.18024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028257",
+  "name": "新建镇",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.66259,
+   31.56805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028258",
+  "name": "官林镇",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.71612,
+   31.50773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028259",
+  "name": "杨巷镇",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.59241,
+   31.47277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028260",
+  "name": "和桥镇",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.88786,
+   31.48323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028261",
+  "name": "周铁镇",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   120.00426,
+   31.43513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028262",
+  "name": "万石镇",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.93492,
+   31.47189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028263",
+  "name": "屺亭街道",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.8669,
+   31.43555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028264",
+  "name": "芳桥街道",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.93927,
+   31.4132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028265",
+  "name": "西渚镇",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.57779,
+   31.28359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028266",
+  "name": "宜城街道",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.81672,
+   31.34989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028267",
+  "name": "新庄街道",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.91249,
+   31.35217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028268",
+  "name": "丁蜀镇",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.84151,
+   31.26965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32028269",
+  "name": "徐舍镇",
+  "parentDistrictAdcode": "320282",
+  "center": [
+   119.65865,
+   31.39478
+  ],
+  "radiusMeters": 3000
+ }
+]

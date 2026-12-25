@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "32090350",
+  "name": "秦南镇",
+  "parentDistrictAdcode": "320903",
+  "center": [
+   119.9187,
+   33.25796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090351",
+  "name": "大冈镇",
+  "parentDistrictAdcode": "320903",
+  "center": [
+   120.10349,
+   33.18927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090352",
+  "name": "大纵湖镇",
+  "parentDistrictAdcode": "320903",
+  "center": [
+   119.85528,
+   33.22881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090353",
+  "name": "学富镇",
+  "parentDistrictAdcode": "320903",
+  "center": [
+   119.87301,
+   33.28828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090354",
+  "name": "尚庄镇",
+  "parentDistrictAdcode": "320903",
+  "center": [
+   119.95862,
+   33.20591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090355",
+  "name": "楼王镇",
+  "parentDistrictAdcode": "320903",
+  "center": [
+   119.8299,
+   33.27857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090356",
+  "name": "郭猛镇",
+  "parentDistrictAdcode": "320903",
+  "center": [
+   120.04647,
+   33.25575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090357",
+  "name": "龙冈镇",
+  "parentDistrictAdcode": "320903",
+  "center": [
+   120.04831,
+   33.33741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090358",
+  "name": "新都街道",
+  "parentDistrictAdcode": "320903",
+  "center": [
+   120.18221,
+   33.3311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090359",
+  "name": "科城街道",
+  "parentDistrictAdcode": "320903",
+  "center": [
+   120.17132,
+   33.31697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090360",
+  "name": "盐渎街道",
+  "parentDistrictAdcode": "320903",
+  "center": [
+   120.16131,
+   33.33938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090361",
+  "name": "潘黄街道",
+  "parentDistrictAdcode": "320903",
+  "center": [
+   120.13306,
+   33.33932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090362",
+  "name": "盐龙街道",
+  "parentDistrictAdcode": "320903",
+  "center": [
+   120.09306,
+   33.32436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32090363",
+  "name": "张庄街道",
+  "parentDistrictAdcode": "320903",
+  "center": [
+   120.06812,
+   33.37317
+  ],
+  "radiusMeters": 3000
+ }
+]

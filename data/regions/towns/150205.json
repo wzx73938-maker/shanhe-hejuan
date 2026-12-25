@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "15020550",
+  "name": "五当沟街道",
+  "parentDistrictAdcode": "150205",
+  "center": [
+   110.26923,
+   40.66276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020551",
+  "name": "白狐沟街道",
+  "parentDistrictAdcode": "150205",
+  "center": [
+   110.31499,
+   40.65542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020552",
+  "name": "大磁街道",
+  "parentDistrictAdcode": "150205",
+  "center": [
+   110.06673,
+   40.67039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020553",
+  "name": "大德恒街道",
+  "parentDistrictAdcode": "150205",
+  "center": [
+   110.06384,
+   40.66376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020554",
+  "name": "大发街道",
+  "parentDistrictAdcode": "150205",
+  "center": [
+   110.06856,
+   40.6813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020555",
+  "name": "吉忽伦图苏木",
+  "parentDistrictAdcode": "150205",
+  "center": [
+   110.25534,
+   40.78133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020556",
+  "name": "石拐街道",
+  "parentDistrictAdcode": "150205",
+  "center": [
+   110.27013,
+   40.67699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020557",
+  "name": "五当召镇",
+  "parentDistrictAdcode": "150205",
+  "center": [
+   110.3181,
+   40.78339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020558",
+  "name": "喜桂图新区",
+  "parentDistrictAdcode": "150205",
+  "center": [
+   110.05946,
+   40.67448
+  ],
+  "radiusMeters": 3000
+ }
+]

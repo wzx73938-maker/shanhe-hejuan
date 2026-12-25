@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "15022350",
+  "name": "百灵庙镇",
+  "parentDistrictAdcode": "150223",
+  "center": [
+   110.43581,
+   41.70022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022351",
+  "name": "达尔罕苏木",
+  "parentDistrictAdcode": "150223",
+  "center": [
+   110.76132,
+   41.94365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022352",
+  "name": "石宝镇",
+  "parentDistrictAdcode": "150223",
+  "center": [
+   110.96779,
+   41.38871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022353",
+  "name": "希拉穆仁镇",
+  "parentDistrictAdcode": "150223",
+  "center": [
+   111.23277,
+   41.32408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022354",
+  "name": "小文公乡",
+  "parentDistrictAdcode": "150223",
+  "center": [
+   111.29966,
+   41.60001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022355",
+  "name": "满都拉镇",
+  "parentDistrictAdcode": "150223",
+  "center": [
+   110.12522,
+   42.53092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022356",
+  "name": "巴音花镇",
+  "parentDistrictAdcode": "150223",
+  "center": [
+   109.89909,
+   42.27198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022357",
+  "name": "巴音敖包苏木",
+  "parentDistrictAdcode": "150223",
+  "center": [
+   110.1272,
+   41.86651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022358",
+  "name": "查干哈达苏木",
+  "parentDistrictAdcode": "150223",
+  "center": [
+   110.5088,
+   42.2644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022359",
+  "name": "乌克忽洞镇",
+  "parentDistrictAdcode": "150223",
+  "center": [
+   110.52998,
+   41.42028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022360",
+  "name": "西河乡",
+  "parentDistrictAdcode": "150223",
+  "center": [
+   110.05996,
+   41.53182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022361",
+  "name": "明安镇",
+  "parentDistrictAdcode": "150223",
+  "center": [
+   109.63607,
+   41.7448
+  ],
+  "radiusMeters": 3000
+ }
+]

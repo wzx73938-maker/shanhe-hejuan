@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "45110350",
+  "name": "西湾街道",
+  "parentDistrictAdcode": "451103",
+  "center": [
+   111.49123,
+   24.45784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110351",
+  "name": "鹅塘镇",
+  "parentDistrictAdcode": "451103",
+  "center": [
+   111.55072,
+   24.36152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110352",
+  "name": "公会镇",
+  "parentDistrictAdcode": "451103",
+  "center": [
+   111.32626,
+   24.23586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110353",
+  "name": "黄田镇",
+  "parentDistrictAdcode": "451103",
+  "center": [
+   111.54724,
+   24.44217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110354",
+  "name": "沙田镇",
+  "parentDistrictAdcode": "451103",
+  "center": [
+   111.44351,
+   24.31534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110355",
+  "name": "羊头镇",
+  "parentDistrictAdcode": "451103",
+  "center": [
+   111.39393,
+   24.47939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110356",
+  "name": "大平乡",
+  "parentDistrictAdcode": "451103",
+  "center": [
+   111.36021,
+   24.01688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110357",
+  "name": "水口镇",
+  "parentDistrictAdcode": "451103",
+  "center": [
+   111.36899,
+   23.91093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45110358",
+  "name": "望高镇",
+  "parentDistrictAdcode": "451103",
+  "center": [
+   111.42434,
+   24.57711
+  ],
+  "radiusMeters": 3000
+ }
+]

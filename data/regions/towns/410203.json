@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "41020350",
+  "name": "土柏岗街道",
+  "parentDistrictAdcode": "410203",
+  "center": [
+   114.44429,
+   34.8018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020351",
+  "name": "卧龙街道",
+  "parentDistrictAdcode": "410203",
+  "center": [
+   114.36293,
+   34.78694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020352",
+  "name": "曹门街道",
+  "parentDistrictAdcode": "410203",
+  "center": [
+   114.36761,
+   34.80133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020353",
+  "name": "东苑街道",
+  "parentDistrictAdcode": "410203",
+  "center": [
+   114.39749,
+   34.79593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020354",
+  "name": "工业街道",
+  "parentDistrictAdcode": "410203",
+  "center": [
+   114.3937,
+   34.78745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020355",
+  "name": "苹果园街道",
+  "parentDistrictAdcode": "410203",
+  "center": [
+   114.37695,
+   34.80246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020356",
+  "name": "清平街道",
+  "parentDistrictAdcode": "410203",
+  "center": [
+   114.36465,
+   34.7943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020357",
+  "name": "宋门街道",
+  "parentDistrictAdcode": "410203",
+  "center": [
+   114.37363,
+   34.7864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41020358",
+  "name": "铁塔街道",
+  "parentDistrictAdcode": "410203",
+  "center": [
+   114.3672,
+   34.81116
+  ],
+  "radiusMeters": 3000
+ }
+]

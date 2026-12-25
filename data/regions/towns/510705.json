@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "51070550",
+  "name": "秀水镇",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.33792,
+   31.50356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070551",
+  "name": "乐兴镇",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.42926,
+   31.54465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070552",
+  "name": "黄土镇",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.48228,
+   31.58851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070553",
+  "name": "雎水镇",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.24369,
+   31.50158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070554",
+  "name": "花荄镇",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.56853,
+   31.53227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070555",
+  "name": "界牌镇",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.59672,
+   31.49439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070556",
+  "name": "迎新乡",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.29021,
+   31.4729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070557",
+  "name": "宝林镇",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.43948,
+   31.42125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070558",
+  "name": "塔水镇",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.42862,
+   31.45961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070559",
+  "name": "兴仁乡",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.48434,
+   31.51155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070560",
+  "name": "桑枣镇",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.36413,
+   31.5967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070561",
+  "name": "沸水",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.2843,
+   31.55246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070562",
+  "name": "高川乡",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.20087,
+   31.63221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070563",
+  "name": "河清镇",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.32286,
+   31.417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070564",
+  "name": "千佛镇",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.2818,
+   31.68498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070565",
+  "name": "清泉镇",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.47784,
+   31.43284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070566",
+  "name": "晓坝镇",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.3252,
+   31.58884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51070567",
+  "name": "永河镇",
+  "parentDistrictAdcode": "510705",
+  "center": [
+   104.38807,
+   31.39372
+  ],
+  "radiusMeters": 3000
+ }
+]

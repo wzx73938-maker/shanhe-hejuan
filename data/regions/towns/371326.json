@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "37132650",
+  "name": "平邑街道",
+  "parentDistrictAdcode": "371326",
+  "center": [
+   117.64888,
+   35.50567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132651",
+  "name": "保太镇",
+  "parentDistrictAdcode": "371326",
+  "center": [
+   117.71261,
+   35.57082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132652",
+  "name": "白彦镇",
+  "parentDistrictAdcode": "371326",
+  "center": [
+   117.5662,
+   35.2452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132653",
+  "name": "温水镇",
+  "parentDistrictAdcode": "371326",
+  "center": [
+   117.74378,
+   35.4669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132654",
+  "name": "卞桥镇",
+  "parentDistrictAdcode": "371326",
+  "center": [
+   117.84686,
+   35.45788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132655",
+  "name": "临涧镇",
+  "parentDistrictAdcode": "371326",
+  "center": [
+   117.50366,
+   35.3493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132656",
+  "name": "丰阳镇",
+  "parentDistrictAdcode": "371326",
+  "center": [
+   117.50192,
+   35.47102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132657",
+  "name": "郑城镇",
+  "parentDistrictAdcode": "371326",
+  "center": [
+   117.66398,
+   35.26482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132658",
+  "name": "仲村镇",
+  "parentDistrictAdcode": "371326",
+  "center": [
+   117.64218,
+   35.60324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132659",
+  "name": "流峪镇",
+  "parentDistrictAdcode": "371326",
+  "center": [
+   117.63296,
+   35.37629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132660",
+  "name": "地方镇",
+  "parentDistrictAdcode": "371326",
+  "center": [
+   117.86114,
+   35.34647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132661",
+  "name": "铜石镇",
+  "parentDistrictAdcode": "371326",
+  "center": [
+   117.77054,
+   35.4044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132662",
+  "name": "柏林镇",
+  "parentDistrictAdcode": "371326",
+  "center": [
+   117.76683,
+   35.52424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132663",
+  "name": "武台镇",
+  "parentDistrictAdcode": "371326",
+  "center": [
+   117.69783,
+   35.64955
+  ],
+  "radiusMeters": 3000
+ }
+]

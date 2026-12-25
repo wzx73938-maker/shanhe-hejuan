@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "13063750",
+  "name": "小店镇",
+  "parentDistrictAdcode": "130637",
+  "center": [
+   115.45269,
+   38.53114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063751",
+  "name": "城东镇",
+  "parentDistrictAdcode": "130637",
+  "center": [
+   115.3722,
+   38.53756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063752",
+  "name": "南小王镇",
+  "parentDistrictAdcode": "130637",
+  "center": [
+   115.52183,
+   38.40672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063753",
+  "name": "博野镇",
+  "parentDistrictAdcode": "130637",
+  "center": [
+   115.45824,
+   38.4566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063754",
+  "name": "北杨镇",
+  "parentDistrictAdcode": "130637",
+  "center": [
+   115.41581,
+   38.50044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063755",
+  "name": "程委镇",
+  "parentDistrictAdcode": "130637",
+  "center": [
+   115.5673,
+   38.36804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063756",
+  "name": "东墟镇",
+  "parentDistrictAdcode": "130637",
+  "center": [
+   115.49383,
+   38.48938
+  ],
+  "radiusMeters": 3000
+ }
+]

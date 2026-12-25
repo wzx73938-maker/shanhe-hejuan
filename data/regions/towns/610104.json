@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61010450",
+  "name": "北院门街道",
+  "parentDistrictAdcode": "610104",
+  "center": [
+   108.9442,
+   34.26339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010451",
+  "name": "西关街道",
+  "parentDistrictAdcode": "610104",
+  "center": [
+   108.90757,
+   34.25046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010452",
+  "name": "枣园街道",
+  "parentDistrictAdcode": "610104",
+  "center": [
+   108.87382,
+   34.26946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010453",
+  "name": "红庙坡街道",
+  "parentDistrictAdcode": "610104",
+  "center": [
+   108.92833,
+   34.28607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010454",
+  "name": "青年路街道",
+  "parentDistrictAdcode": "610104",
+  "center": [
+   108.93959,
+   34.27089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010455",
+  "name": "环城西路街道",
+  "parentDistrictAdcode": "610104",
+  "center": [
+   108.9195,
+   34.26325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010456",
+  "name": "桃园路街道",
+  "parentDistrictAdcode": "610104",
+  "center": [
+   108.88929,
+   34.26835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61010457",
+  "name": "土门街道",
+  "parentDistrictAdcode": "610104",
+  "center": [
+   108.88309,
+   34.26853
+  ],
+  "radiusMeters": 3000
+ }
+]

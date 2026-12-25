@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "21101150",
+  "name": "东宁卫乡",
+  "parentDistrictAdcode": "211011",
+  "center": [
+   123.12632,
+   41.22802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21101151",
+  "name": "祁家镇",
+  "parentDistrictAdcode": "211011",
+  "center": [
+   123.13465,
+   41.28765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21101152",
+  "name": "沙岭镇",
+  "parentDistrictAdcode": "211011",
+  "center": [
+   123.02559,
+   41.33747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21101153",
+  "name": "王家镇",
+  "parentDistrictAdcode": "211011",
+  "center": [
+   123.07942,
+   41.3853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21101154",
+  "name": "铁西街道",
+  "parentDistrictAdcode": "211011",
+  "center": [
+   123.18312,
+   41.29963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21101155",
+  "name": "望水台街道",
+  "parentDistrictAdcode": "211011",
+  "center": [
+   123.17262,
+   41.32005
+  ],
+  "radiusMeters": 3000
+ }
+]

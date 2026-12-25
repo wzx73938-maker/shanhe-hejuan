@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "34021150",
+  "name": "繁阳镇",
+  "parentDistrictAdcode": "340211",
+  "center": [
+   118.19423,
+   31.09677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34021151",
+  "name": "荻港镇",
+  "parentDistrictAdcode": "340211",
+  "center": [
+   118.01746,
+   31.11166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34021152",
+  "name": "平铺镇",
+  "parentDistrictAdcode": "340211",
+  "center": [
+   118.31916,
+   31.00849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34021153",
+  "name": "新港镇",
+  "parentDistrictAdcode": "340211",
+  "center": [
+   118.07028,
+   31.18713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34021154",
+  "name": "孙村镇",
+  "parentDistrictAdcode": "340211",
+  "center": [
+   118.11121,
+   31.05341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34021155",
+  "name": "峨山镇",
+  "parentDistrictAdcode": "340211",
+  "center": [
+   118.21684,
+   31.08145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34021156",
+  "name": "横山桥",
+  "parentDistrictAdcode": "340211",
+  "center": [
+   118.18478,
+   31.18761
+  ],
+  "radiusMeters": 3000
+ }
+]

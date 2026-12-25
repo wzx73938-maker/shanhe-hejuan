@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "54063050",
+  "name": "多玛乡",
+  "parentDistrictAdcode": "540630",
+  "center": [
+   89.14536,
+   32.37889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54063051",
+  "name": "嘎措乡",
+  "parentDistrictAdcode": "540630",
+  "center": [
+   88.35328,
+   33.23285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54063052",
+  "name": "协德乡",
+  "parentDistrictAdcode": "540630",
+  "center": [
+   88.64858,
+   32.14922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54063053",
+  "name": "巴岭乡",
+  "parentDistrictAdcode": "540630",
+  "center": [
+   89.86553,
+   32.45156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54063054",
+  "name": "措折罗玛镇",
+  "parentDistrictAdcode": "540630",
+  "center": [
+   87.88668,
+   31.9026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54063055",
+  "name": "措折强玛乡",
+  "parentDistrictAdcode": "540630",
+  "center": [
+   87.75788,
+   33.29922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54063056",
+  "name": "雅曲乡",
+  "parentDistrictAdcode": "540630",
+  "center": [
+   89.51893,
+   33.07292
+  ],
+  "radiusMeters": 3000
+ }
+]

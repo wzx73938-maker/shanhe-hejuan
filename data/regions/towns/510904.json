@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "51090450",
+  "name": "横山镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.45406,
+   30.49575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090451",
+  "name": "分水镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.24257,
+   30.31677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090452",
+  "name": "石洞镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.36505,
+   30.39499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090453",
+  "name": "中兴镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.23514,
+   30.38306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090454",
+  "name": "会龙镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.45994,
+   30.41834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090455",
+  "name": "玉丰镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.52411,
+   30.36778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090456",
+  "name": "西眉镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.63387,
+   30.33672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090457",
+  "name": "东禅镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.34343,
+   30.32865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090458",
+  "name": "步云乡",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.22651,
+   30.45917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090459",
+  "name": "磨溪镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.69045,
+   30.29456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090460",
+  "name": "安居镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.46332,
+   30.34771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090461",
+  "name": "三家镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.53467,
+   30.28336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090462",
+  "name": "大安乡",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.5976,
+   30.21879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090463",
+  "name": "马家乡",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.6087,
+   30.2751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090464",
+  "name": "观音镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.35498,
+   30.47731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090465",
+  "name": "常理镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.4202,
+   30.53444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090466",
+  "name": "白马镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.30229,
+   30.42987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090467",
+  "name": "保石镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.20549,
+   30.35
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090468",
+  "name": "拦江镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.17009,
+   30.39679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090469",
+  "name": "凤凰街道",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.45539,
+   30.35963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090470",
+  "name": "聚贤镇",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.49876,
+   30.4321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090471",
+  "name": "莲花乡",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.16181,
+   30.43908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090472",
+  "name": "柔刚街道",
+  "parentDistrictAdcode": "510904",
+  "center": [
+   105.45997,
+   30.33971
+  ],
+  "radiusMeters": 3000
+ }
+]

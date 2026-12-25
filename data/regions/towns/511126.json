@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "51112650",
+  "name": "马村镇",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.58712,
+   29.82704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112651",
+  "name": "吴场镇",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.64425,
+   29.87205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112652",
+  "name": "木城镇",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.48835,
+   29.79753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112653",
+  "name": "永青",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.65944,
+   29.90545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112654",
+  "name": "新场镇",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.68099,
+   29.77901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112655",
+  "name": "青州",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.71019,
+   29.79864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112656",
+  "name": "梧凤",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.70514,
+   29.82815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112657",
+  "name": "土门",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.63954,
+   29.82812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112658",
+  "name": "三洞",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.68511,
+   29.86018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112659",
+  "name": "漹城街道",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.57815,
+   29.73765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112660",
+  "name": "迎江",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.50189,
+   29.79649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112661",
+  "name": "中兴",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.54811,
+   29.83688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112662",
+  "name": "顺河",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.58781,
+   29.6656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112663",
+  "name": "甘江镇",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.64198,
+   29.68357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112664",
+  "name": "青衣街道",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.55108,
+   29.71539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112665",
+  "name": "南安",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.49171,
+   29.77185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112666",
+  "name": "黄土镇",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.59524,
+   29.75395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112667",
+  "name": "华头镇",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.39231,
+   29.72741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112668",
+  "name": "龙沱",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.45902,
+   29.74483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112669",
+  "name": "麻柳",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.35,
+   29.72746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112670",
+  "name": "歇马",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.37854,
+   29.78046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112671",
+  "name": "凤山社区",
+  "parentDistrictAdcode": "511126",
+  "center": [
+   103.53248,
+   29.69436
+  ],
+  "radiusMeters": 3000
+ }
+]

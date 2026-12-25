@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14022250",
+  "name": "赵家沟乡",
+  "parentDistrictAdcode": "140222",
+  "center": [
+   114.06277,
+   40.19458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022251",
+  "name": "贾家屯乡",
+  "parentDistrictAdcode": "140222",
+  "center": [
+   114.16126,
+   40.24966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022252",
+  "name": "米薪关镇",
+  "parentDistrictAdcode": "140222",
+  "center": [
+   114.11197,
+   40.31925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022253",
+  "name": "谷前堡镇",
+  "parentDistrictAdcode": "140222",
+  "center": [
+   114.07377,
+   40.44287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022254",
+  "name": "马家皂乡",
+  "parentDistrictAdcode": "140222",
+  "center": [
+   114.07412,
+   40.13614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022255",
+  "name": "南高崖乡",
+  "parentDistrictAdcode": "140222",
+  "center": [
+   114.38094,
+   40.30171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022256",
+  "name": "新平堡镇",
+  "parentDistrictAdcode": "140222",
+  "center": [
+   114.07384,
+   40.65967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022257",
+  "name": "玉泉镇",
+  "parentDistrictAdcode": "140222",
+  "center": [
+   114.09684,
+   40.41992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022258",
+  "name": "卅里铺乡",
+  "parentDistrictAdcode": "140222",
+  "center": [
+   113.93293,
+   40.38661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022259",
+  "name": "逯家湾镇",
+  "parentDistrictAdcode": "140222",
+  "center": [
+   114.22055,
+   40.52745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022260",
+  "name": "张西河乡",
+  "parentDistrictAdcode": "140222",
+  "center": [
+   114.23533,
+   40.43835
+  ],
+  "radiusMeters": 3000
+ }
+]

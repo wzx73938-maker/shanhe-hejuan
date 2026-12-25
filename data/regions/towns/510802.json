@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51080250",
+  "name": "白朝乡",
+  "parentDistrictAdcode": "510802",
+  "center": [
+   105.5138,
+   32.41194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51080251",
+  "name": "大石镇",
+  "parentDistrictAdcode": "510802",
+  "center": [
+   105.92825,
+   32.39324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51080252",
+  "name": "荣山镇",
+  "parentDistrictAdcode": "510802",
+  "center": [
+   105.98306,
+   32.39383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51080253",
+  "name": "三堆镇",
+  "parentDistrictAdcode": "510802",
+  "center": [
+   105.62711,
+   32.49487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51080254",
+  "name": "金洞乡",
+  "parentDistrictAdcode": "510802",
+  "center": [
+   105.55665,
+   32.60949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51080255",
+  "name": "宝轮镇",
+  "parentDistrictAdcode": "510802",
+  "center": [
+   105.64219,
+   32.3807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51080256",
+  "name": "盘龙镇",
+  "parentDistrictAdcode": "510802",
+  "center": [
+   105.71331,
+   32.40142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51080257",
+  "name": "龙潭乡",
+  "parentDistrictAdcode": "510802",
+  "center": [
+   105.84791,
+   32.32968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51080258",
+  "name": "上西街道",
+  "parentDistrictAdcode": "510802",
+  "center": [
+   105.82629,
+   32.45319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51080259",
+  "name": "南河街道",
+  "parentDistrictAdcode": "510802",
+  "center": [
+   105.82723,
+   32.42195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51080260",
+  "name": "雪峰街道",
+  "parentDistrictAdcode": "510802",
+  "center": [
+   105.89451,
+   32.42026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51080261",
+  "name": "嘉陵街道",
+  "parentDistrictAdcode": "510802",
+  "center": [
+   105.82423,
+   32.44007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51080262",
+  "name": "东坝街道",
+  "parentDistrictAdcode": "510802",
+  "center": [
+   105.85417,
+   32.43382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51080263",
+  "name": "万缘街道",
+  "parentDistrictAdcode": "510802",
+  "center": [
+   105.8705,
+   32.41983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51080264",
+  "name": "河西街道",
+  "parentDistrictAdcode": "510802",
+  "center": [
+   105.78144,
+   32.43375
+  ],
+  "radiusMeters": 3000
+ }
+]

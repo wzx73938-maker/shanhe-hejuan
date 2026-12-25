@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "44178150",
+  "name": "春湾镇",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.93783,
+   22.43626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178151",
+  "name": "合水镇",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.87255,
+   22.30502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178152",
+  "name": "陂面镇",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.85203,
+   22.33053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178153",
+  "name": "圭岗镇",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.73762,
+   22.35277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178154",
+  "name": "永宁镇",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.60469,
+   22.25832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178155",
+  "name": "河㙟镇",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.86576,
+   22.5501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178156",
+  "name": "石望镇",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.92577,
+   22.52086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178157",
+  "name": "松柏镇",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.89561,
+   22.46996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178158",
+  "name": "岗美镇",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.75606,
+   22.04489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178159",
+  "name": "河口镇",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.6769,
+   21.95716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178160",
+  "name": "八甲镇",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.41929,
+   21.94546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178161",
+  "name": "双滘镇",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.36095,
+   22.09833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178162",
+  "name": "潭水镇",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.61151,
+   22.04306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178163",
+  "name": "河西街道",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.76508,
+   22.18839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178164",
+  "name": "春城街道",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.78807,
+   22.16352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178165",
+  "name": "三甲镇",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.51035,
+   22.06163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44178166",
+  "name": "马水镇",
+  "parentDistrictAdcode": "441781",
+  "center": [
+   111.69014,
+   22.12544
+  ],
+  "radiusMeters": 3000
+ }
+]

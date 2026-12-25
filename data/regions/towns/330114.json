@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "33011450",
+  "name": "义蓬街道",
+  "parentDistrictAdcode": "330114",
+  "center": [
+   120.49109,
+   30.27552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011451",
+  "name": "新湾街道",
+  "parentDistrictAdcode": "330114",
+  "center": [
+   120.54696,
+   30.28039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011452",
+  "name": "白杨街道",
+  "parentDistrictAdcode": "330114",
+  "center": [
+   120.35114,
+   30.3067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011453",
+  "name": "河庄街道",
+  "parentDistrictAdcode": "330114",
+  "center": [
+   120.45746,
+   30.29821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011454",
+  "name": "前进街道",
+  "parentDistrictAdcode": "330114",
+  "center": [
+   120.56075,
+   30.35837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011455",
+  "name": "临江街道",
+  "parentDistrictAdcode": "330114",
+  "center": [
+   120.60295,
+   30.23932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011456",
+  "name": "下沙街道",
+  "parentDistrictAdcode": "330114",
+  "center": [
+   120.32476,
+   30.30214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011457",
+  "name": "围垦区",
+  "parentDistrictAdcode": "330114",
+  "center": [
+   120.64117,
+   30.28898
+  ],
+  "radiusMeters": 3000
+ }
+]

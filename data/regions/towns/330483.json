@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "33048301",
+  "name": "乌镇镇",
+  "parentDistrictAdcode": "330483",
+  "center": [
+   120.4903,
+   30.745
+  ],
+  "radiusMeters": 6000
+ },
+ {
+  "adcode": "33048302",
+  "name": "濮院镇",
+  "parentDistrictAdcode": "330483",
+  "center": [
+   120.4458,
+   30.6558
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "33048303",
+  "name": "崇福镇",
+  "parentDistrictAdcode": "330483",
+  "center": [
+   120.3663,
+   30.5655
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "33048350",
+  "name": "新生镇",
+  "parentDistrictAdcode": "330483",
+  "center": [
+   120.56529,
+   30.71789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048351",
+  "name": "石门镇",
+  "parentDistrictAdcode": "330483",
+  "center": [
+   120.44649,
+   30.62227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048352",
+  "name": "南日",
+  "parentDistrictAdcode": "330483",
+  "center": [
+   120.56342,
+   30.55056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048353",
+  "name": "高桥街道",
+  "parentDistrictAdcode": "330483",
+  "center": [
+   120.54783,
+   30.52171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048354",
+  "name": "屠甸镇",
+  "parentDistrictAdcode": "330483",
+  "center": [
+   120.6213,
+   30.58193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048355",
+  "name": "洲泉镇",
+  "parentDistrictAdcode": "330483",
+  "center": [
+   120.35243,
+   30.57471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048356",
+  "name": "河山镇",
+  "parentDistrictAdcode": "330483",
+  "center": [
+   120.3619,
+   30.63287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048357",
+  "name": "梧桐街道",
+  "parentDistrictAdcode": "330483",
+  "center": [
+   120.54893,
+   30.62928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048358",
+  "name": "大麻镇",
+  "parentDistrictAdcode": "330483",
+  "center": [
+   120.34522,
+   30.49855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048359",
+  "name": "凤鸣街道",
+  "parentDistrictAdcode": "330483",
+  "center": [
+   120.49731,
+   30.58479
+  ],
+  "radiusMeters": 3000
+ }
+]

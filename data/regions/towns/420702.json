@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "42070250",
+  "name": "东沟镇",
+  "parentDistrictAdcode": "420702",
+  "center": [
+   114.66477,
+   30.28084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070251",
+  "name": "太和镇",
+  "parentDistrictAdcode": "420702",
+  "center": [
+   114.68019,
+   30.09347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070252",
+  "name": "梁子镇",
+  "parentDistrictAdcode": "420702",
+  "center": [
+   114.65241,
+   30.2453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070253",
+  "name": "沼山镇",
+  "parentDistrictAdcode": "420702",
+  "center": [
+   114.66902,
+   30.16928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070254",
+  "name": "涂家垴镇",
+  "parentDistrictAdcode": "420702",
+  "center": [
+   114.53046,
+   30.14036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070255",
+  "name": "梧桐湖新区",
+  "parentDistrictAdcode": "420702",
+  "center": [
+   114.60671,
+   30.32823
+  ],
+  "radiusMeters": 3000
+ }
+]

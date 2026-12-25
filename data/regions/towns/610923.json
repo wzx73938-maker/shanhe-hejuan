@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "61092350",
+  "name": "广货街镇",
+  "parentDistrictAdcode": "610923",
+  "center": [
+   108.78122,
+   33.7626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092351",
+  "name": "江口镇",
+  "parentDistrictAdcode": "610923",
+  "center": [
+   108.65153,
+   33.66061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092352",
+  "name": "皇冠镇",
+  "parentDistrictAdcode": "610923",
+  "center": [
+   108.39436,
+   33.58757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092353",
+  "name": "筒车湾镇",
+  "parentDistrictAdcode": "610923",
+  "center": [
+   108.22232,
+   33.39445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092354",
+  "name": "太山庙镇",
+  "parentDistrictAdcode": "610923",
+  "center": [
+   108.53308,
+   33.31192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092355",
+  "name": "龙王镇",
+  "parentDistrictAdcode": "610923",
+  "center": [
+   108.50621,
+   33.21071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092356",
+  "name": "新场镇",
+  "parentDistrictAdcode": "610923",
+  "center": [
+   108.29801,
+   33.65062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092357",
+  "name": "梅子镇",
+  "parentDistrictAdcode": "610923",
+  "center": [
+   108.09445,
+   33.3483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092358",
+  "name": "金川镇",
+  "parentDistrictAdcode": "610923",
+  "center": [
+   108.77258,
+   33.58858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092359",
+  "name": "城关镇",
+  "parentDistrictAdcode": "610923",
+  "center": [
+   108.3101,
+   33.31105
+  ],
+  "radiusMeters": 3000
+ }
+]

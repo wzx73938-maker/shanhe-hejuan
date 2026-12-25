@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "31011650",
+  "name": "枫泾镇",
+  "parentDistrictAdcode": "310116",
+  "center": [
+   121.01452,
+   30.88864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011651",
+  "name": "朱泾镇",
+  "parentDistrictAdcode": "310116",
+  "center": [
+   121.16657,
+   30.89919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011652",
+  "name": "吕巷镇",
+  "parentDistrictAdcode": "310116",
+  "center": [
+   121.18313,
+   30.83229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011653",
+  "name": "廊下镇",
+  "parentDistrictAdcode": "310116",
+  "center": [
+   121.1927,
+   30.79069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011654",
+  "name": "张堰镇",
+  "parentDistrictAdcode": "310116",
+  "center": [
+   121.29809,
+   30.80163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011655",
+  "name": "亭林镇",
+  "parentDistrictAdcode": "310116",
+  "center": [
+   121.31345,
+   30.8825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011656",
+  "name": "漕泾镇",
+  "parentDistrictAdcode": "310116",
+  "center": [
+   121.4108,
+   30.79425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011657",
+  "name": "石化街道",
+  "parentDistrictAdcode": "310116",
+  "center": [
+   121.33668,
+   30.72567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011658",
+  "name": "山阳镇",
+  "parentDistrictAdcode": "310116",
+  "center": [
+   121.35634,
+   30.76164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011659",
+  "name": "金山卫镇",
+  "parentDistrictAdcode": "310116",
+  "center": [
+   121.31764,
+   30.72533
+  ],
+  "radiusMeters": 3000
+ }
+]

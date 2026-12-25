@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "35058150",
+  "name": "凤里街道",
+  "parentDistrictAdcode": "350581",
+  "center": [
+   118.62595,
+   24.74109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058151",
+  "name": "湖滨街道",
+  "parentDistrictAdcode": "350581",
+  "center": [
+   118.64773,
+   24.73444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058152",
+  "name": "蚶江镇",
+  "parentDistrictAdcode": "350581",
+  "center": [
+   118.69374,
+   24.79023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058153",
+  "name": "灵秀镇",
+  "parentDistrictAdcode": "350581",
+  "center": [
+   118.61517,
+   24.73166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058154",
+  "name": "祥芝镇",
+  "parentDistrictAdcode": "350581",
+  "center": [
+   118.77529,
+   24.76741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058155",
+  "name": "永宁镇",
+  "parentDistrictAdcode": "350581",
+  "center": [
+   118.69346,
+   24.68543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058156",
+  "name": "宝盖镇",
+  "parentDistrictAdcode": "350581",
+  "center": [
+   118.65744,
+   24.74362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058157",
+  "name": "鸿山镇",
+  "parentDistrictAdcode": "350581",
+  "center": [
+   118.75242,
+   24.74862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058158",
+  "name": "锦尚镇",
+  "parentDistrictAdcode": "350581",
+  "center": [
+   118.72841,
+   24.72244
+  ],
+  "radiusMeters": 3000
+ }
+]

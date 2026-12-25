@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "23071950",
+  "name": "双子河镇",
+  "parentDistrictAdcode": "230719",
+  "center": [
+   128.82327,
+   47.84018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23071951",
+  "name": "铁林镇",
+  "parentDistrictAdcode": "230719",
+  "center": [
+   128.83376,
+   47.86514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23071952",
+  "name": "友好街道",
+  "parentDistrictAdcode": "230719",
+  "center": [
+   128.84184,
+   47.85225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23071953",
+  "name": "上甘岭镇",
+  "parentDistrictAdcode": "230719",
+  "center": [
+   129.02346,
+   47.9753
+  ],
+  "radiusMeters": 3000
+ }
+]

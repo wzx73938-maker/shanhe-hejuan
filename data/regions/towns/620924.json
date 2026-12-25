@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "62092450",
+  "name": "阿勒腾乡 التىن",
+  "parentDistrictAdcode": "620924",
+  "center": [
+   95.10456,
+   38.88143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092451",
+  "name": "红柳湾镇 جىڭعىلدى قويناۋ",
+  "parentDistrictAdcode": "620924",
+  "center": [
+   94.33981,
+   39.63563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092452",
+  "name": "阿克旗乡 اقشي",
+  "parentDistrictAdcode": "620924",
+  "center": [
+   93.48071,
+   39.74613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092453",
+  "name": "和平",
+  "parentDistrictAdcode": "620924",
+  "center": [
+   93.00716,
+   39.28959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092454",
+  "name": "阿伊纳乡 اينا",
+  "parentDistrictAdcode": "620924",
+  "center": [
+   94.36185,
+   38.97041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092455",
+  "name": "阿克塞县工业园区",
+  "parentDistrictAdcode": "620924",
+  "center": [
+   94.27649,
+   39.58263
+  ],
+  "radiusMeters": 3000
+ }
+]

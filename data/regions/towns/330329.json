@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "33032950",
+  "name": "雅阳镇",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   120.04393,
+   27.38883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032951",
+  "name": "龟湖镇",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.8102,
+   27.32139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032952",
+  "name": "司前镇",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.7893,
+   27.66504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032953",
+  "name": "竹里乡",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.773,
+   27.70512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032954",
+  "name": "包垟乡",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.95186,
+   27.66194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032955",
+  "name": "南浦溪镇",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.93701,
+   27.62121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032956",
+  "name": "百丈镇",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.86206,
+   27.64679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032957",
+  "name": "大安乡",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.88603,
+   27.45079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032958",
+  "name": "东溪乡",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.96413,
+   27.42039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032959",
+  "name": "凤垟乡",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.98396,
+   27.51188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032960",
+  "name": "柳峰乡",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.99893,
+   27.38828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032961",
+  "name": "三魁镇",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.91736,
+   27.42494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032962",
+  "name": "仕阳镇",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.90101,
+   27.36505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032963",
+  "name": "筱村镇",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.91295,
+   27.56329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032964",
+  "name": "西旸镇",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.87783,
+   27.43267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032965",
+  "name": "雪溪乡",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.92068,
+   27.39285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032966",
+  "name": "罗阳镇",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   119.71204,
+   27.55698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032967",
+  "name": "彭溪镇",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   120.14266,
+   27.434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032968",
+  "name": "泗溪镇",
+  "parentDistrictAdcode": "330329",
+  "center": [
+   120.00739,
+   27.46811
+  ],
+  "radiusMeters": 3000
+ }
+]

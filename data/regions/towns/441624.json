@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "44162450",
+  "name": "上陵镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   114.99501,
+   24.60476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162451",
+  "name": "浰源镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   114.76622,
+   24.55591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162452",
+  "name": "下车镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   115.11724,
+   24.66079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162453",
+  "name": "贝墩镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   115.21117,
+   24.4526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162454",
+  "name": "长塘镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   115.16241,
+   24.56112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162455",
+  "name": "东水镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   115.17472,
+   24.25805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162456",
+  "name": "古寨镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   115.15333,
+   24.38813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162457",
+  "name": "林寨镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   115.06765,
+   24.28277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162458",
+  "name": "彭寨镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   115.08618,
+   24.35652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162459",
+  "name": "合水镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   114.93516,
+   24.38655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162460",
+  "name": "大坝镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   114.93207,
+   24.50519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162461",
+  "name": "阳明镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   114.93898,
+   24.44244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162462",
+  "name": "公白镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   114.95465,
+   24.27423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162463",
+  "name": "青州镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   114.80798,
+   24.35236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162464",
+  "name": "礼士镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   115.00144,
+   24.21992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162465",
+  "name": "优胜镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   115.09231,
+   24.50565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162466",
+  "name": "热水镇",
+  "parentDistrictAdcode": "441624",
+  "center": [
+   114.83296,
+   24.45065
+  ],
+  "radiusMeters": 3000
+ }
+]

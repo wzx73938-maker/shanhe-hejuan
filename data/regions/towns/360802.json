@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "36080250",
+  "name": "白塘街道",
+  "parentDistrictAdcode": "360802",
+  "center": [
+   114.97745,
+   27.11306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080251",
+  "name": "长塘镇",
+  "parentDistrictAdcode": "360802",
+  "center": [
+   114.97759,
+   27.1759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080252",
+  "name": "兴桥镇",
+  "parentDistrictAdcode": "360802",
+  "center": [
+   114.8809,
+   27.13542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080253",
+  "name": "曲濑镇",
+  "parentDistrictAdcode": "360802",
+  "center": [
+   114.86946,
+   27.05795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080254",
+  "name": "樟山镇",
+  "parentDistrictAdcode": "360802",
+  "center": [
+   115.04842,
+   27.1824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080255",
+  "name": "禾埠街道",
+  "parentDistrictAdcode": "360802",
+  "center": [
+   114.97358,
+   27.09816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080256",
+  "name": "古南街道",
+  "parentDistrictAdcode": "360802",
+  "center": [
+   114.98378,
+   27.09923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080257",
+  "name": "永叔街道",
+  "parentDistrictAdcode": "360802",
+  "center": [
+   114.98596,
+   27.10211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080258",
+  "name": "文山街道",
+  "parentDistrictAdcode": "360802",
+  "center": [
+   114.98593,
+   27.10741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080259",
+  "name": "习溪桥街道",
+  "parentDistrictAdcode": "360802",
+  "center": [
+   114.98901,
+   27.11314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080260",
+  "name": "北门街道",
+  "parentDistrictAdcode": "360802",
+  "center": [
+   114.99209,
+   27.11648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080261",
+  "name": "吉州区工业园小区",
+  "parentDistrictAdcode": "360802",
+  "center": [
+   115.00715,
+   27.15345
+  ],
+  "radiusMeters": 3000
+ }
+]

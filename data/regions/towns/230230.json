@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "23023050",
+  "name": "润津乡",
+  "parentDistrictAdcode": "230230",
+  "center": [
+   126.28167,
+   47.95079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023051",
+  "name": "乾丰镇",
+  "parentDistrictAdcode": "230230",
+  "center": [
+   126.25408,
+   47.7802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023052",
+  "name": "宝泉镇",
+  "parentDistrictAdcode": "230230",
+  "center": [
+   126.21885,
+   48.16007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023053",
+  "name": "蒲峪路镇",
+  "parentDistrictAdcode": "230230",
+  "center": [
+   126.12933,
+   48.02132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023054",
+  "name": "昌盛乡",
+  "parentDistrictAdcode": "230230",
+  "center": [
+   126.41083,
+   47.83267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23023055",
+  "name": "玉岗镇",
+  "parentDistrictAdcode": "230230",
+  "center": [
+   126.45978,
+   48.09143
+  ],
+  "radiusMeters": 3000
+ }
+]

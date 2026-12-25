@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41032750",
+  "name": "柳泉镇",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   112.041,
+   34.51636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032751",
+  "name": "韩城镇",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   111.92827,
+   34.48927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032752",
+  "name": "高村镇",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   111.86898,
+   34.57963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032753",
+  "name": "白杨镇",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   112.23153,
+   34.38891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032754",
+  "name": "盐镇镇",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   112.00437,
+   34.67022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032755",
+  "name": "兴宜街道",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   112.18708,
+   34.51929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032756",
+  "name": "董王庄镇",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   112.11033,
+   34.35735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032757",
+  "name": "樊村镇",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   112.2621,
+   34.46703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032758",
+  "name": "花果山乡",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   111.89393,
+   34.32006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032759",
+  "name": "锦屏镇",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   112.20097,
+   34.51826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032760",
+  "name": "莲庄镇",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   111.98909,
+   34.48739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032761",
+  "name": "三乡镇",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   111.79114,
+   34.44168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032762",
+  "name": "上观乡",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   111.96801,
+   34.40508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032763",
+  "name": "香鹿山镇",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   112.22413,
+   34.54871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032764",
+  "name": "张坞镇",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   111.82806,
+   34.42191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032765",
+  "name": "赵保镇",
+  "parentDistrictAdcode": "410327",
+  "center": [
+   112.10434,
+   34.42859
+  ],
+  "radiusMeters": 3000
+ }
+]

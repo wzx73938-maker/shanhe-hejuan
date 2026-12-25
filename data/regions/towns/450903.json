@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "45090350",
+  "name": "沙田镇",
+  "parentDistrictAdcode": "450903",
+  "center": [
+   110.05298,
+   22.37927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45090351",
+  "name": "成均镇",
+  "parentDistrictAdcode": "450903",
+  "center": [
+   109.99311,
+   22.57219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45090352",
+  "name": "石和镇",
+  "parentDistrictAdcode": "450903",
+  "center": [
+   110.08285,
+   22.46814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45090353",
+  "name": "新桥镇",
+  "parentDistrictAdcode": "450903",
+  "center": [
+   110.10447,
+   22.52079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45090354",
+  "name": "樟木镇",
+  "parentDistrictAdcode": "450903",
+  "center": [
+   110.0124,
+   22.51953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45090355",
+  "name": "福绵镇",
+  "parentDistrictAdcode": "450903",
+  "center": [
+   110.05417,
+   22.58706
+  ],
+  "radiusMeters": 3000
+ }
+]

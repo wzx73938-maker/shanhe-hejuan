@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "15042150",
+  "name": "双胜镇 ᠱᠤᠸᠠᠩ ᠱᠧᠩ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   119.8287,
+   43.67168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042151",
+  "name": "天山镇 ᠴᠢᠪᠠᠭ᠎ᠠ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   120.06774,
+   43.87464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042152",
+  "name": "新民乡 ᠰᠢᠨ ᠮᠢᠨ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   120.07121,
+   44.02429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042153",
+  "name": "罕苏木苏木 ᠬᠠᠨᠰᠦᠮ᠎ᠡ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   119.91525,
+   44.42742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042154",
+  "name": "绍根镇 ᠱᠤᠤᠭᠢᠨ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   120.81083,
+   43.64174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042155",
+  "name": "赛罕塔拉苏木 ᠰᠠᠢᠬᠠᠨᠲᠠᠯ᠎ᠠ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   120.41637,
+   44.27371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042156",
+  "name": "罕乌拉街道 ᠬᠠᠨ ᠠᠭᠤᠯᠠ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   120.06775,
+   43.86761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042157",
+  "name": "先锋乡 ᠰᠢᠶᠠᠨ ᠹᠧᠩ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   119.81551,
+   43.89151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042158",
+  "name": "扎嘎斯台镇 ᠵᠢᠭᠠᠰᠤᠲᠠᠢ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   120.52213,
+   43.92797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042159",
+  "name": "坤都镇 ᠬᠤᠨᠲᠤ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   119.99758,
+   44.2611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042160",
+  "name": "巴彦温都尔苏木 ᠪᠠᠶᠠᠨ᠌ᠠᠥᠨᠳᠥᠷ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   119.69637,
+   44.72344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042161",
+  "name": "乌兰哈达乡 ᠤᠯᠠᠭᠠᠨᠬᠠᠳᠠ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   119.86559,
+   44.00674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042162",
+  "name": "巴拉奇如德苏木 ᠪᠠᠯᠴᠢᠷᠤᠳ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   120.06696,
+   43.61932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042163",
+  "name": "欧沐沦街道 ᠤᠤ ᠮᠥᠷᠡᠨ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   120.09056,
+   43.88172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042164",
+  "name": "天山口镇 ᠲᠢᠶᠠᠨ ᠱᠠᠨ ᠺᠧᠦ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   120.16123,
+   43.75385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042165",
+  "name": "巴彦花镇 ᠪᠠᠶᠠᠨᠬᠤᠸᠠ",
+  "parentDistrictAdcode": "150421",
+  "center": [
+   119.89863,
+   44.14066
+  ],
+  "radiusMeters": 3000
+ }
+]

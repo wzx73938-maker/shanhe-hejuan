@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "41132350",
+  "name": "二郎坪镇",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.68511,
+   33.52293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132351",
+  "name": "太平镇",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.73582,
+   33.62049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132352",
+  "name": "丁河镇",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.33513,
+   33.35099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132353",
+  "name": "西坪镇",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.09444,
+   33.44763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132354",
+  "name": "双龙镇",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.54489,
+   33.45359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132355",
+  "name": "桑坪镇",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.26256,
+   33.64701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132356",
+  "name": "石界河镇",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.33632,
+   33.60742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132357",
+  "name": "米坪镇",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.41228,
+   33.56608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132358",
+  "name": "军马河镇",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.49169,
+   33.52422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132359",
+  "name": "田关镇",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.68373,
+   33.15128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132360",
+  "name": "寨根乡",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.18091,
+   33.55169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132361",
+  "name": "白羽街道",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.48874,
+   33.28771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132362",
+  "name": "重阳镇",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.25257,
+   33.38657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132363",
+  "name": "丹水镇",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.67592,
+   33.20582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132364",
+  "name": "回车镇",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.55984,
+   33.27062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132365",
+  "name": "莲花街道",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.49259,
+   33.30452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132366",
+  "name": "五里桥镇",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.48514,
+   33.31487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132367",
+  "name": "阳城镇",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.68968,
+   33.27403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132368",
+  "name": "紫金街道",
+  "parentDistrictAdcode": "411323",
+  "center": [
+   111.47835,
+   33.30315
+  ],
+  "radiusMeters": 3000
+ }
+]

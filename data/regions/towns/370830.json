@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "37083050",
+  "name": "南站街道",
+  "parentDistrictAdcode": "370830",
+  "center": [
+   116.50254,
+   35.62917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083051",
+  "name": "军屯乡",
+  "parentDistrictAdcode": "370830",
+  "center": [
+   116.59818,
+   35.8876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083052",
+  "name": "杨店镇",
+  "parentDistrictAdcode": "370830",
+  "center": [
+   116.53742,
+   35.83181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083053",
+  "name": "白石镇",
+  "parentDistrictAdcode": "370830",
+  "center": [
+   116.64328,
+   35.7984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083054",
+  "name": "南旺镇",
+  "parentDistrictAdcode": "370830",
+  "center": [
+   116.36804,
+   35.58435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083055",
+  "name": "刘楼镇",
+  "parentDistrictAdcode": "370830",
+  "center": [
+   116.39633,
+   35.61841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083056",
+  "name": "郭仓镇",
+  "parentDistrictAdcode": "370830",
+  "center": [
+   116.48797,
+   35.79208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083057",
+  "name": "义桥镇",
+  "parentDistrictAdcode": "370830",
+  "center": [
+   116.57568,
+   35.66795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083058",
+  "name": "苑庄镇",
+  "parentDistrictAdcode": "370830",
+  "center": [
+   116.59559,
+   35.74434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083059",
+  "name": "康驿镇",
+  "parentDistrictAdcode": "370830",
+  "center": [
+   116.52012,
+   35.5699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083060",
+  "name": "郭楼镇",
+  "parentDistrictAdcode": "370830",
+  "center": [
+   116.40294,
+   35.78506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083061",
+  "name": "寅寺镇",
+  "parentDistrictAdcode": "370830",
+  "center": [
+   116.40201,
+   35.74617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083062",
+  "name": "次邱镇",
+  "parentDistrictAdcode": "370830",
+  "center": [
+   116.4152,
+   35.66171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37083063",
+  "name": "中都街道",
+  "parentDistrictAdcode": "370830",
+  "center": [
+   116.46497,
+   35.72293
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "51101150",
+  "name": "双桥镇",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.13147,
+   29.80315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101151",
+  "name": "石子镇",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.37831,
+   29.65904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101152",
+  "name": "白合镇",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.29225,
+   29.6869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101153",
+  "name": "高梁镇",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.25244,
+   29.74863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101154",
+  "name": "高桥街道",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.1208,
+   29.61372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101155",
+  "name": "田家镇",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.15846,
+   29.65138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101156",
+  "name": "郭北镇",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.14553,
+   29.5451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101157",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.22541,
+   29.49792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101158",
+  "name": "同福镇",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.13166,
+   29.70294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101159",
+  "name": "双才镇",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.08381,
+   29.6743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101160",
+  "name": "顺河镇",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.23302,
+   29.58152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101161",
+  "name": "平坦镇",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.30081,
+   29.60558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101162",
+  "name": "苏家",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.35496,
+   29.70656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101163",
+  "name": "杨家镇",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.34649,
+   29.7469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101164",
+  "name": "永福镇",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.34265,
+   29.7914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101165",
+  "name": "椑木镇",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.09059,
+   29.50741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101166",
+  "name": "椑南",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.13642,
+   29.45295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101167",
+  "name": "新江街道",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.09457,
+   29.56479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101168",
+  "name": "东兴街道",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.08348,
+   29.59443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101169",
+  "name": "西林街道",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.06309,
+   29.5947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101170",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.07447,
+   29.61294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51101171",
+  "name": "富溪镇",
+  "parentDistrictAdcode": "511011",
+  "center": [
+   105.00707,
+   29.66418
+  ],
+  "radiusMeters": 3000
+ }
+]

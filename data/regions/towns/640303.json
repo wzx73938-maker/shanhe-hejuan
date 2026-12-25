@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "64030350",
+  "name": "新民街道",
+  "parentDistrictAdcode": "640303",
+  "center": [
+   106.06344,
+   37.41841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030351",
+  "name": "太阳山镇",
+  "parentDistrictAdcode": "640303",
+  "center": [
+   106.22336,
+   37.45064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030352",
+  "name": "柳泉乡",
+  "parentDistrictAdcode": "640303",
+  "center": [
+   106.19807,
+   37.44982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030353",
+  "name": "新庄集乡",
+  "parentDistrictAdcode": "640303",
+  "center": [
+   106.23545,
+   37.26364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030354",
+  "name": "大河乡",
+  "parentDistrictAdcode": "640303",
+  "center": [
+   105.96792,
+   37.39966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64030355",
+  "name": "红寺堡镇",
+  "parentDistrictAdcode": "640303",
+  "center": [
+   106.0663,
+   37.41838
+  ],
+  "radiusMeters": 3000
+ }
+]

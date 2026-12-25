@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "53012450",
+  "name": "东村镇",
+  "parentDistrictAdcode": "530124",
+  "center": [
+   102.67556,
+   25.51621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012451",
+  "name": "散旦镇",
+  "parentDistrictAdcode": "530124",
+  "center": [
+   102.65714,
+   25.301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012452",
+  "name": "款庄镇",
+  "parentDistrictAdcode": "530124",
+  "center": [
+   102.67406,
+   25.44991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012453",
+  "name": "罗免镇",
+  "parentDistrictAdcode": "530124",
+  "center": [
+   102.45989,
+   25.33428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012454",
+  "name": "赤鹫镇",
+  "parentDistrictAdcode": "530124",
+  "center": [
+   102.50939,
+   25.35183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012455",
+  "name": "大营街道",
+  "parentDistrictAdcode": "530124",
+  "center": [
+   102.5262,
+   25.22055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012456",
+  "name": "永定街道",
+  "parentDistrictAdcode": "530124",
+  "center": [
+   102.49468,
+   25.22308
+  ],
+  "radiusMeters": 3000
+ }
+]

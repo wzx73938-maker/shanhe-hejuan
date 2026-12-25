@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "52232850",
+  "name": "洒雨镇",
+  "parentDistrictAdcode": "522328",
+  "center": [
+   105.32018,
+   25.19408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232851",
+  "name": "栖凤街道",
+  "parentDistrictAdcode": "522328",
+  "center": [
+   105.44656,
+   25.09591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232852",
+  "name": "笃山镇",
+  "parentDistrictAdcode": "522328",
+  "center": [
+   105.56585,
+   25.28867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232853",
+  "name": "海子镇",
+  "parentDistrictAdcode": "522328",
+  "center": [
+   105.21542,
+   25.28248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232854",
+  "name": "龙山镇",
+  "parentDistrictAdcode": "522328",
+  "center": [
+   105.49431,
+   25.33131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232855",
+  "name": "普坪镇",
+  "parentDistrictAdcode": "522328",
+  "center": [
+   105.41041,
+   25.23607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232856",
+  "name": "万峰湖镇",
+  "parentDistrictAdcode": "522328",
+  "center": [
+   105.08406,
+   24.96514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232857",
+  "name": "德卧镇",
+  "parentDistrictAdcode": "522328",
+  "center": [
+   105.24889,
+   25.03653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232858",
+  "name": "龙广镇",
+  "parentDistrictAdcode": "522328",
+  "center": [
+   105.18317,
+   25.10338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232859",
+  "name": "招堤街道",
+  "parentDistrictAdcode": "522328",
+  "center": [
+   105.46713,
+   25.10884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232860",
+  "name": "钱相街道",
+  "parentDistrictAdcode": "522328",
+  "center": [
+   105.47128,
+   25.18885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232861",
+  "name": "木咱镇",
+  "parentDistrictAdcode": "522328",
+  "center": [
+   105.36491,
+   25.0594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232862",
+  "name": "新桥镇",
+  "parentDistrictAdcode": "522328",
+  "center": [
+   105.2801,
+   25.1193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232863",
+  "name": "春潭街道",
+  "parentDistrictAdcode": "522328",
+  "center": [
+   105.491,
+   25.08779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232864",
+  "name": "五福街道",
+  "parentDistrictAdcode": "522328",
+  "center": [
+   105.44862,
+   25.18408
+  ],
+  "radiusMeters": 3000
+ }
+]

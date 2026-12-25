@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "44031150",
+  "name": "光明街道",
+  "parentDistrictAdcode": "440311",
+  "center": [
+   113.94754,
+   22.76332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44031151",
+  "name": "公明街道",
+  "parentDistrictAdcode": "440311",
+  "center": [
+   113.89677,
+   22.77902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44031152",
+  "name": "新湖街道",
+  "parentDistrictAdcode": "440311",
+  "center": [
+   113.94736,
+   22.78987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44031153",
+  "name": "凤凰街道",
+  "parentDistrictAdcode": "440311",
+  "center": [
+   113.92157,
+   22.73176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44031154",
+  "name": "玉塘街道",
+  "parentDistrictAdcode": "440311",
+  "center": [
+   113.89822,
+   22.72777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44031155",
+  "name": "马田街道",
+  "parentDistrictAdcode": "440311",
+  "center": [
+   113.86132,
+   22.78494
+  ],
+  "radiusMeters": 3000
+ }
+]

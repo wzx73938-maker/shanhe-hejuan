@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "37090201",
+  "name": "泰前街道",
+  "parentDistrictAdcode": "370902",
+  "center": [
+   117.1167,
+   36.2
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37090202",
+  "name": "岱庙街道",
+  "parentDistrictAdcode": "370902",
+  "center": [
+   117.1167,
+   36.1833
+  ],
+  "radiusMeters": 2500
+ },
+ {
+  "adcode": "37090203",
+  "name": "大津口乡",
+  "parentDistrictAdcode": "370902",
+  "center": [
+   117.15,
+   36.2667
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "37090250",
+  "name": "上高",
+  "parentDistrictAdcode": "370902",
+  "center": [
+   117.17446,
+   36.17383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37090251",
+  "name": "邱家店镇",
+  "parentDistrictAdcode": "370902",
+  "center": [
+   117.24836,
+   36.15992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37090252",
+  "name": "孙家庄",
+  "parentDistrictAdcode": "370902",
+  "center": [
+   117.2663,
+   36.15263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37090253",
+  "name": "逯家庄",
+  "parentDistrictAdcode": "370902",
+  "center": [
+   117.28317,
+   36.15082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37090254",
+  "name": "埠阳庄",
+  "parentDistrictAdcode": "370902",
+  "center": [
+   117.30026,
+   36.14424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37090255",
+  "name": "徐家楼街道",
+  "parentDistrictAdcode": "370902",
+  "center": [
+   117.11398,
+   36.16419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37090256",
+  "name": "财源街道",
+  "parentDistrictAdcode": "370902",
+  "center": [
+   117.09059,
+   36.18843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37090257",
+  "name": "省庄镇",
+  "parentDistrictAdcode": "370902",
+  "center": [
+   117.20828,
+   36.19995
+  ],
+  "radiusMeters": 3000
+ }
+]

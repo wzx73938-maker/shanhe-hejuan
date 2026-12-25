@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "13092550",
+  "name": "小庄镇",
+  "parentDistrictAdcode": "130925",
+  "center": [
+   117.14038,
+   37.93169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092551",
+  "name": "小营乡",
+  "parentDistrictAdcode": "130925",
+  "center": [
+   117.38569,
+   37.97636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092552",
+  "name": "韩集镇",
+  "parentDistrictAdcode": "130925",
+  "center": [
+   117.18763,
+   37.89717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092553",
+  "name": "杨集镇",
+  "parentDistrictAdcode": "130925",
+  "center": [
+   117.42981,
+   37.94353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092554",
+  "name": "庆云镇",
+  "parentDistrictAdcode": "130925",
+  "center": [
+   117.40631,
+   37.85086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092555",
+  "name": "望树镇",
+  "parentDistrictAdcode": "130925",
+  "center": [
+   117.331,
+   37.9507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092556",
+  "name": "千童镇",
+  "parentDistrictAdcode": "130925",
+  "center": [
+   117.14163,
+   37.86175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092557",
+  "name": "常庄乡",
+  "parentDistrictAdcode": "130925",
+  "center": [
+   117.26892,
+   37.86497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092558",
+  "name": "圣佛镇",
+  "parentDistrictAdcode": "130925",
+  "center": [
+   117.07252,
+   37.91973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092559",
+  "name": "盐山镇",
+  "parentDistrictAdcode": "130925",
+  "center": [
+   117.23165,
+   38.05196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092560",
+  "name": "孟店镇",
+  "parentDistrictAdcode": "130925",
+  "center": [
+   117.25606,
+   37.90873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092561",
+  "name": "边务镇",
+  "parentDistrictAdcode": "130925",
+  "center": [
+   117.24912,
+   38.08585
+  ],
+  "radiusMeters": 3000
+ }
+]

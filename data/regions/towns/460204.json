@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "46020401",
+  "name": "天涯镇",
+  "parentDistrictAdcode": "460204",
+  "center": [
+   109.35,
+   18.3
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "46020402",
+  "name": "凤凰镇",
+  "parentDistrictAdcode": "460204",
+  "center": [
+   109.3,
+   18.2833
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "46020403",
+  "name": "育才镇",
+  "parentDistrictAdcode": "460204",
+  "center": [
+   109.3833,
+   18.4
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "46020450",
+  "name": "凤凰",
+  "parentDistrictAdcode": "460204",
+  "center": [
+   109.43608,
+   18.29931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46020451",
+  "name": "育才",
+  "parentDistrictAdcode": "460204",
+  "center": [
+   109.30937,
+   18.41655
+  ],
+  "radiusMeters": 3000
+ }
+]

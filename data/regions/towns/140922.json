@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "14092201",
+  "name": "台怀镇",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.6,
+   39
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "14092202",
+  "name": "金岗库乡",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.5667,
+   38.9667
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "14092203",
+  "name": "豆村镇",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.4,
+   38.85
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "14092250",
+  "name": "东冶镇",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.15324,
+   38.64235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092251",
+  "name": "门限石乡",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.69816,
+   38.78597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092252",
+  "name": "沟南乡",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.26283,
+   38.71031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092253",
+  "name": "东雷乡",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.22106,
+   38.78777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092254",
+  "name": "阳白乡",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.08977,
+   38.7251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092255",
+  "name": "建安镇",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.13023,
+   38.62131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092256",
+  "name": "蒋坊乡",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.40627,
+   38.80195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092257",
+  "name": "茹村乡",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.37116,
+   38.74384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092258",
+  "name": "石咀镇",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.71281,
+   38.86468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092259",
+  "name": "白家庄镇",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.31056,
+   38.59715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092260",
+  "name": "陈家庄乡",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.41971,
+   38.56281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092261",
+  "name": "高洪口乡",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.50239,
+   38.68286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092262",
+  "name": "耿镇镇",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.56796,
+   38.72364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092263",
+  "name": "台城镇",
+  "parentDistrictAdcode": "140922",
+  "center": [
+   113.25064,
+   38.72166
+  ],
+  "radiusMeters": 3000
+ }
+]

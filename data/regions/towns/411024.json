@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "41102450",
+  "name": "陈化店镇",
+  "parentDistrictAdcode": "411024",
+  "center": [
+   114.08228,
+   34.07895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102451",
+  "name": "安陵镇",
+  "parentDistrictAdcode": "411024",
+  "center": [
+   114.19514,
+   34.09747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102452",
+  "name": "陶城镇",
+  "parentDistrictAdcode": "411024",
+  "center": [
+   114.24389,
+   33.82547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102453",
+  "name": "南坞镇",
+  "parentDistrictAdcode": "411024",
+  "center": [
+   114.26919,
+   33.89631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102454",
+  "name": "张桥镇",
+  "parentDistrictAdcode": "411024",
+  "center": [
+   114.23423,
+   33.96847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102455",
+  "name": "马栏镇",
+  "parentDistrictAdcode": "411024",
+  "center": [
+   114.2139,
+   34.05109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102456",
+  "name": "大马镇",
+  "parentDistrictAdcode": "411024",
+  "center": [
+   114.16342,
+   34.03645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102457",
+  "name": "只乐镇",
+  "parentDistrictAdcode": "411024",
+  "center": [
+   114.15617,
+   33.96655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102458",
+  "name": "望田镇",
+  "parentDistrictAdcode": "411024",
+  "center": [
+   114.1436,
+   33.89019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102459",
+  "name": "柏梁镇",
+  "parentDistrictAdcode": "411024",
+  "center": [
+   114.13377,
+   34.0921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102460",
+  "name": "马坊镇",
+  "parentDistrictAdcode": "411024",
+  "center": [
+   114.22379,
+   34.14794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41102461",
+  "name": "彭店镇",
+  "parentDistrictAdcode": "411024",
+  "center": [
+   114.20384,
+   34.19058
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "23010350",
+  "name": "红旗满族乡",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.52727,
+   45.58122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010351",
+  "name": "保健路街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.62284,
+   45.69486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010352",
+  "name": "大成街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.6676,
+   45.76182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010353",
+  "name": "奋斗路街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.666,
+   45.74776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010354",
+  "name": "革新街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.65471,
+   45.74781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010355",
+  "name": "哈西街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.60017,
+   45.71068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010356",
+  "name": "和兴路街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.61822,
+   45.72313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010357",
+  "name": "花园街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.64576,
+   45.75096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010358",
+  "name": "燎原街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.67322,
+   45.77539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010359",
+  "name": "芦家街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.67078,
+   45.75399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010360",
+  "name": "七政街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.61528,
+   45.73744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010361",
+  "name": "曲线街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.62432,
+   45.74458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010362",
+  "name": "荣市街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.64987,
+   45.75473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010363",
+  "name": "松花江街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.6328,
+   45.75663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010364",
+  "name": "通达街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.62327,
+   45.73918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010365",
+  "name": "王岗镇",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.55984,
+   45.66821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010366",
+  "name": "文化街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.64505,
+   45.7405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010367",
+  "name": "先锋路街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.68797,
+   45.7536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010368",
+  "name": "新春街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.71088,
+   45.74892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010369",
+  "name": "跃进街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.63024,
+   45.67282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010370",
+  "name": "建筑街道",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.63755,
+   45.70671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010371",
+  "name": "哈尔滨经济技术开发区",
+  "parentDistrictAdcode": "230103",
+  "center": [
+   126.68622,
+   45.746
+  ],
+  "radiusMeters": 3000
+ }
+]

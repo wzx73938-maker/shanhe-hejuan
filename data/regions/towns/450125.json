@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "45012550",
+  "name": "明亮镇",
+  "parentDistrictAdcode": "450125",
+  "center": [
+   108.61865,
+   23.37191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012551",
+  "name": "三里镇",
+  "parentDistrictAdcode": "450125",
+  "center": [
+   108.727,
+   23.52379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012552",
+  "name": "乔贤镇",
+  "parentDistrictAdcode": "450125",
+  "center": [
+   108.69517,
+   23.67374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012553",
+  "name": "白圩镇",
+  "parentDistrictAdcode": "450125",
+  "center": [
+   108.7528,
+   23.41036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012554",
+  "name": "木山乡",
+  "parentDistrictAdcode": "450125",
+  "center": [
+   108.72931,
+   23.67373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012555",
+  "name": "塘红乡",
+  "parentDistrictAdcode": "450125",
+  "center": [
+   108.63931,
+   23.67054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012556",
+  "name": "镇圩乡",
+  "parentDistrictAdcode": "450125",
+  "center": [
+   108.42473,
+   23.62944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012557",
+  "name": "澄泰乡",
+  "parentDistrictAdcode": "450125",
+  "center": [
+   108.66935,
+   23.42606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012558",
+  "name": "西燕镇",
+  "parentDistrictAdcode": "450125",
+  "center": [
+   108.51524,
+   23.53082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012559",
+  "name": "巷贤镇",
+  "parentDistrictAdcode": "450125",
+  "center": [
+   108.68073,
+   23.26398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012560",
+  "name": "大丰镇",
+  "parentDistrictAdcode": "450125",
+  "center": [
+   108.59311,
+   23.43285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45012561",
+  "name": "上林县象山工业集中区",
+  "parentDistrictAdcode": "450125",
+  "center": [
+   108.68148,
+   23.42807
+  ],
+  "radiusMeters": 3000
+ }
+]

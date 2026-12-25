@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "62052350",
+  "name": "新兴镇",
+  "parentDistrictAdcode": "620523",
+  "center": [
+   105.32822,
+   34.76049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052351",
+  "name": "磐安镇",
+  "parentDistrictAdcode": "620523",
+  "center": [
+   105.11896,
+   34.75493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052352",
+  "name": "大庄镇",
+  "parentDistrictAdcode": "620523",
+  "center": [
+   105.35198,
+   34.97779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052353",
+  "name": "大石镇",
+  "parentDistrictAdcode": "620523",
+  "center": [
+   105.18958,
+   34.89965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052354",
+  "name": "安远镇",
+  "parentDistrictAdcode": "620523",
+  "center": [
+   105.27858,
+   34.88291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052355",
+  "name": "礼辛镇",
+  "parentDistrictAdcode": "620523",
+  "center": [
+   105.087,
+   34.91086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052356",
+  "name": "西坪镇",
+  "parentDistrictAdcode": "620523",
+  "center": [
+   105.45315,
+   34.90402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052357",
+  "name": "八里湾镇",
+  "parentDistrictAdcode": "620523",
+  "center": [
+   105.36863,
+   34.84899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052358",
+  "name": "金山镇",
+  "parentDistrictAdcode": "620523",
+  "center": [
+   105.44797,
+   34.81625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052359",
+  "name": "白家湾乡",
+  "parentDistrictAdcode": "620523",
+  "center": [
+   105.31834,
+   34.69674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052360",
+  "name": "古坡镇",
+  "parentDistrictAdcode": "620523",
+  "center": [
+   105.28252,
+   34.62481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052361",
+  "name": "六峰镇",
+  "parentDistrictAdcode": "620523",
+  "center": [
+   105.38682,
+   34.73456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052362",
+  "name": "武家河镇",
+  "parentDistrictAdcode": "620523",
+  "center": [
+   105.23468,
+   34.67672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052363",
+  "name": "谢家湾乡",
+  "parentDistrictAdcode": "620523",
+  "center": [
+   105.17038,
+   34.81331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052364",
+  "name": "大像山镇",
+  "parentDistrictAdcode": "620523",
+  "center": [
+   105.33713,
+   34.73679
+  ],
+  "radiusMeters": 3000
+ }
+]

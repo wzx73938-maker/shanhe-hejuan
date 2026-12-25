@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "62292750",
+  "name": "大河家镇",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   102.76032,
+   35.83589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292751",
+  "name": "银川镇",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   103.0743,
+   35.67904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292752",
+  "name": "石塬镇",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   102.80864,
+   35.7582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292753",
+  "name": "刘集乡",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   102.79028,
+   35.77018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292754",
+  "name": "关家川乡",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   102.93244,
+   35.76022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292755",
+  "name": "胡林家乡",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   102.91175,
+   35.73171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292756",
+  "name": "柳沟乡",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   102.8552,
+   35.74352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292757",
+  "name": "寨子沟乡",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   102.89389,
+   35.67921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292758",
+  "name": "居集镇",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   102.92957,
+   35.65228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292759",
+  "name": "徐扈家乡",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   102.94041,
+   35.66681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292760",
+  "name": "中咀岭乡",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   102.92877,
+   35.62964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292761",
+  "name": "癿藏镇",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   102.9421,
+   35.60004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292762",
+  "name": "小关乡",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   102.89412,
+   35.58586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292763",
+  "name": "郭干乡",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   102.99174,
+   35.65231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292764",
+  "name": "铺川乡",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   103.03495,
+   35.62176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292765",
+  "name": "安集镇",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   103.00816,
+   35.74387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292766",
+  "name": "吹麻滩镇",
+  "parentDistrictAdcode": "622927",
+  "center": [
+   102.87906,
+   35.71618
+  ],
+  "radiusMeters": 3000
+ }
+]

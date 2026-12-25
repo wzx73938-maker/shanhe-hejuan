@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "35020550",
+  "name": "东孚街道",
+  "parentDistrictAdcode": "350205",
+  "center": [
+   117.93206,
+   24.55444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35020551",
+  "name": "嵩屿街道",
+  "parentDistrictAdcode": "350205",
+  "center": [
+   118.03819,
+   24.45519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35020552",
+  "name": "新阳街道",
+  "parentDistrictAdcode": "350205",
+  "center": [
+   118.01008,
+   24.52263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35020553",
+  "name": "海沧街道",
+  "parentDistrictAdcode": "350205",
+  "center": [
+   117.98374,
+   24.46156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35020554",
+  "name": "海投天源",
+  "parentDistrictAdcode": "350205",
+  "center": [
+   118.03038,
+   24.47539
+  ],
+  "radiusMeters": 3000
+ }
+]

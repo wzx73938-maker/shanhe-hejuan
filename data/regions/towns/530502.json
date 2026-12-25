@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "53050250",
+  "name": "芒宽乡",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   98.86928,
+   25.44508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050251",
+  "name": "潞江镇",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   98.86989,
+   24.96812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050252",
+  "name": "杨柳白族彝族乡",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   98.9959,
+   25.18732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050253",
+  "name": "瓦马彝族白族乡",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   98.97639,
+   25.56646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050254",
+  "name": "瓦房乡",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   99.06126,
+   25.36115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050255",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   99.22416,
+   25.17005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050256",
+  "name": "丙麻乡",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   99.37343,
+   25.01269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050257",
+  "name": "汉庄镇",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   99.18059,
+   25.06861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050258",
+  "name": "河图街道",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   99.21891,
+   25.12841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050259",
+  "name": "金鸡乡",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   99.25387,
+   25.15303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050260",
+  "name": "兰城街道",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   99.16323,
+   25.10524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050261",
+  "name": "蒲缥镇",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   99.02014,
+   25.00688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050262",
+  "name": "水寨乡",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   99.33477,
+   25.26521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050263",
+  "name": "瓦渡乡",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   99.3611,
+   25.10238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050264",
+  "name": "瓦窑镇",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   99.26356,
+   25.44469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050265",
+  "name": "辛街乡",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   99.1775,
+   25.01791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050266",
+  "name": "西邑乡",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   99.32093,
+   24.90424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050267",
+  "name": "永昌街道",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   99.17299,
+   25.13328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53050268",
+  "name": "永盛街道",
+  "parentDistrictAdcode": "530502",
+  "center": [
+   99.21306,
+   25.07449
+  ],
+  "radiusMeters": 3000
+ }
+]

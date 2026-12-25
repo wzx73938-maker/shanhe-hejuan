@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "33102250",
+  "name": "横渡镇",
+  "parentDistrictAdcode": "331022",
+  "center": [
+   121.51475,
+   29.00631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102251",
+  "name": "健跳镇",
+  "parentDistrictAdcode": "331022",
+  "center": [
+   121.62672,
+   29.04219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102252",
+  "name": "花桥镇",
+  "parentDistrictAdcode": "331022",
+  "center": [
+   121.48029,
+   28.919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102253",
+  "name": "海游街道",
+  "parentDistrictAdcode": "331022",
+  "center": [
+   121.36516,
+   29.11685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102254",
+  "name": "海润街道",
+  "parentDistrictAdcode": "331022",
+  "center": [
+   121.45345,
+   29.11435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102255",
+  "name": "浦坝港镇",
+  "parentDistrictAdcode": "331022",
+  "center": [
+   121.65953,
+   28.92242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102256",
+  "name": "沙柳街道",
+  "parentDistrictAdcode": "331022",
+  "center": [
+   121.40315,
+   29.1504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102257",
+  "name": "蛇蟠乡",
+  "parentDistrictAdcode": "331022",
+  "center": [
+   121.57342,
+   29.13448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102258",
+  "name": "亭旁镇",
+  "parentDistrictAdcode": "331022",
+  "center": [
+   121.34932,
+   29.03973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102259",
+  "name": "珠岙镇",
+  "parentDistrictAdcode": "331022",
+  "center": [
+   121.29296,
+   29.06531
+  ],
+  "radiusMeters": 3000
+ }
+]

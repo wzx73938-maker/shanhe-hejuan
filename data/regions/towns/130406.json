@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13040650",
+  "name": "义井镇",
+  "parentDistrictAdcode": "130406",
+  "center": [
+   114.15745,
+   36.48461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040651",
+  "name": "和村镇",
+  "parentDistrictAdcode": "130406",
+  "center": [
+   114.11869,
+   36.53805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040652",
+  "name": "界城镇",
+  "parentDistrictAdcode": "130406",
+  "center": [
+   114.15535,
+   36.40008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040653",
+  "name": "彭城镇",
+  "parentDistrictAdcode": "130406",
+  "center": [
+   114.16873,
+   36.42016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040654",
+  "name": "临水镇",
+  "parentDistrictAdcode": "130406",
+  "center": [
+   114.22153,
+   36.42247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040655",
+  "name": "滏阳东路街道",
+  "parentDistrictAdcode": "130406",
+  "center": [
+   114.21423,
+   36.41915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040656",
+  "name": "峰峰镇",
+  "parentDistrictAdcode": "130406",
+  "center": [
+   114.21464,
+   36.48268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040657",
+  "name": "大社镇",
+  "parentDistrictAdcode": "130406",
+  "center": [
+   114.24134,
+   36.54738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040658",
+  "name": "新坡镇",
+  "parentDistrictAdcode": "130406",
+  "center": [
+   114.27303,
+   36.47652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040659",
+  "name": "大峪镇",
+  "parentDistrictAdcode": "130406",
+  "center": [
+   114.20087,
+   36.3815
+  ],
+  "radiusMeters": 3000
+ }
+]

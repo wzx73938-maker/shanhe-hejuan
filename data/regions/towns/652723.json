@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "65272350",
+  "name": "安格里格镇 ئاڭگىلىگ ᠠᠩᠭᠢᠯᠠᠭ",
+  "parentDistrictAdcode": "652723",
+  "center": [
+   81.22139,
+   44.95366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272351",
+  "name": "哈日布呼镇 خاربۇخ ᠬᠠᠷᠠᠪᠤᠬᠤ",
+  "parentDistrictAdcode": "652723",
+  "center": [
+   81.62129,
+   45.00729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272352",
+  "name": "查干屯格乡 چاغانتۈڭگى ᠴᠠᠭᠠᠨᠲᠦᠩᠬᠦ",
+  "parentDistrictAdcode": "652723",
+  "center": [
+   81.31181,
+   45.03566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272353",
+  "name": "塔秀乡 تاشۇ ᠲᠠᠰᠢᠭᠤ",
+  "parentDistrictAdcode": "652723",
+  "center": [
+   81.61082,
+   44.9922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272354",
+  "name": "扎勒木特乡 زالمۇت ᠵᠠᠯᠮᠠᠲᠤ",
+  "parentDistrictAdcode": "652723",
+  "center": [
+   81.01146,
+   44.96701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272355",
+  "name": "兵团八十七团 87-تۇەن مەيدانى",
+  "parentDistrictAdcode": "652723",
+  "center": [
+   81.69631,
+   45.00571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272356",
+  "name": "兵团八十八团 88-تۇەن مەيدانى",
+  "parentDistrictAdcode": "652723",
+  "center": [
+   81.03988,
+   44.97428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272357",
+  "name": "博格达尔镇 بۆگدۆر ᠪᠣᠭᠳᠠ᠋ᠠᠷᠤ",
+  "parentDistrictAdcode": "652723",
+  "center": [
+   81.03064,
+   44.97407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65272358",
+  "name": "昆得仑牧场 كۆندېلېن ᠬᠥᠨᠳᠡᠯᠡᠨ",
+  "parentDistrictAdcode": "652723",
+  "center": [
+   81.19772,
+   45.03663
+  ],
+  "radiusMeters": 3000
+ }
+]

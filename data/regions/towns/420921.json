@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "42092150",
+  "name": "花西乡",
+  "parentDistrictAdcode": "420921",
+  "center": [
+   113.86509,
+   31.19693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092151",
+  "name": "花园镇",
+  "parentDistrictAdcode": "420921",
+  "center": [
+   113.97332,
+   31.24745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092152",
+  "name": "季店乡",
+  "parentDistrictAdcode": "420921",
+  "center": [
+   113.90855,
+   31.28502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092153",
+  "name": "王店镇",
+  "parentDistrictAdcode": "420921",
+  "center": [
+   113.97233,
+   31.39055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092154",
+  "name": "卫店镇",
+  "parentDistrictAdcode": "420921",
+  "center": [
+   113.98128,
+   31.31478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092155",
+  "name": "丰山镇",
+  "parentDistrictAdcode": "420921",
+  "center": [
+   114.16846,
+   31.10927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092156",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "420921",
+  "center": [
+   113.89946,
+   31.13285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092157",
+  "name": "陡山乡",
+  "parentDistrictAdcode": "420921",
+  "center": [
+   114.00872,
+   31.20034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092158",
+  "name": "小河镇",
+  "parentDistrictAdcode": "420921",
+  "center": [
+   114.05931,
+   31.34516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092159",
+  "name": "小悟乡",
+  "parentDistrictAdcode": "420921",
+  "center": [
+   114.11707,
+   31.2899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092160",
+  "name": "周巷镇",
+  "parentDistrictAdcode": "420921",
+  "center": [
+   114.11859,
+   31.167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092161",
+  "name": "邹岗镇",
+  "parentDistrictAdcode": "420921",
+  "center": [
+   114.03483,
+   31.08289
+  ],
+  "radiusMeters": 3000
+ }
+]

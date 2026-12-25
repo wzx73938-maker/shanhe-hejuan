@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "45033050",
+  "name": "平乐镇",
+  "parentDistrictAdcode": "450330",
+  "center": [
+   110.6439,
+   24.62964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033051",
+  "name": "沙子镇",
+  "parentDistrictAdcode": "450330",
+  "center": [
+   110.70224,
+   24.77478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033052",
+  "name": "二塘镇",
+  "parentDistrictAdcode": "450330",
+  "center": [
+   110.77985,
+   24.65684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033053",
+  "name": "张家镇",
+  "parentDistrictAdcode": "450330",
+  "center": [
+   110.85554,
+   24.58712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033054",
+  "name": "大发乡",
+  "parentDistrictAdcode": "450330",
+  "center": [
+   110.65401,
+   24.53625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033055",
+  "name": "长滩",
+  "parentDistrictAdcode": "450330",
+  "center": [
+   110.71881,
+   24.5751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033056",
+  "name": "源头镇",
+  "parentDistrictAdcode": "450330",
+  "center": [
+   110.99707,
+   24.45551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033057",
+  "name": "阳安乡",
+  "parentDistrictAdcode": "450330",
+  "center": [
+   110.89972,
+   24.49981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033058",
+  "name": "青龙乡",
+  "parentDistrictAdcode": "450330",
+  "center": [
+   110.84421,
+   24.50831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033059",
+  "name": "桥亭乡",
+  "parentDistrictAdcode": "450330",
+  "center": [
+   110.78191,
+   24.52255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45033060",
+  "name": "同安镇",
+  "parentDistrictAdcode": "450330",
+  "center": [
+   110.93045,
+   24.57826
+  ],
+  "radiusMeters": 3000
+ }
+]

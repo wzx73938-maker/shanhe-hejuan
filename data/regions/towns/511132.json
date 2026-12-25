@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "51113250",
+  "name": "黑竹沟镇",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.07842,
+   29.01217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113251",
+  "name": "红旗镇",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.1545,
+   29.19085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113252",
+  "name": "大堡镇",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.16939,
+   29.10952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113253",
+  "name": "觉莫乡",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.10434,
+   29.15684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113254",
+  "name": "宜坪乡",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.17373,
+   29.245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113255",
+  "name": "红花乡",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.20209,
+   29.21237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113256",
+  "name": "毛坪镇",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.36779,
+   29.28707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113257",
+  "name": "五渡镇",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.49257,
+   29.27687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113258",
+  "name": "平等乡",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.52566,
+   29.13603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113259",
+  "name": "新林镇",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.25484,
+   29.17615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113260",
+  "name": "白杨乡",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.21731,
+   29.11359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113261",
+  "name": "万坪乡",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.18272,
+   29.00569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113262",
+  "name": "金岩乡",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.14471,
+   29.03559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113263",
+  "name": "杨河乡",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.39449,
+   29.22107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113264",
+  "name": "勒乌乡",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.05138,
+   28.85354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113265",
+  "name": "新场乡",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.27642,
+   29.29821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51113266",
+  "name": "沙坪镇",
+  "parentDistrictAdcode": "511132",
+  "center": [
+   103.26003,
+   29.22774
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "21011450",
+  "name": "马三家街道",
+  "parentDistrictAdcode": "210114",
+  "center": [
+   123.24237,
+   41.89636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011451",
+  "name": "平罗街道",
+  "parentDistrictAdcode": "210114",
+  "center": [
+   123.33383,
+   41.94184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011452",
+  "name": "北陵街道",
+  "parentDistrictAdcode": "210114",
+  "center": [
+   123.38634,
+   41.87562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011453",
+  "name": "城东湖街道",
+  "parentDistrictAdcode": "210114",
+  "center": [
+   123.34182,
+   41.75752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011454",
+  "name": "大兴街道",
+  "parentDistrictAdcode": "210114",
+  "center": [
+   123.24637,
+   41.85331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011455",
+  "name": "光辉街道",
+  "parentDistrictAdcode": "210114",
+  "center": [
+   123.15293,
+   41.96934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011456",
+  "name": "陵西街道",
+  "parentDistrictAdcode": "210114",
+  "center": [
+   123.41175,
+   41.86137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011457",
+  "name": "南阳湖街道",
+  "parentDistrictAdcode": "210114",
+  "center": [
+   123.31496,
+   41.74326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011458",
+  "name": "沙岭街道",
+  "parentDistrictAdcode": "210114",
+  "center": [
+   123.18996,
+   41.80914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011459",
+  "name": "迎宾路街道",
+  "parentDistrictAdcode": "210114",
+  "center": [
+   123.29755,
+   41.79039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011460",
+  "name": "于洪街道",
+  "parentDistrictAdcode": "210114",
+  "center": [
+   123.28125,
+   41.81918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011461",
+  "name": "造化街道",
+  "parentDistrictAdcode": "210114",
+  "center": [
+   123.35649,
+   41.88844
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "43122250",
+  "name": "沅陵镇",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.40074,
+   28.45453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122251",
+  "name": "五强溪镇",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   111.00734,
+   28.80113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122252",
+  "name": "七甲坪镇",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.85695,
+   28.87885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122253",
+  "name": "官庄镇",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.91852,
+   28.53165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122254",
+  "name": "火场乡",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.54875,
+   28.926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122255",
+  "name": "陈家滩乡",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.74867,
+   28.69031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122256",
+  "name": "清浪乡",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.79955,
+   28.74597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122257",
+  "name": "二酉乡",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.28441,
+   28.5246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122258",
+  "name": "杜家坪乡",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.79699,
+   28.42201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122259",
+  "name": "凉水井镇",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.47019,
+   28.4283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122260",
+  "name": "马底驿乡",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.65678,
+   28.46942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122261",
+  "name": "楠木铺乡",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.73027,
+   28.51863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122262",
+  "name": "筲箕湾镇",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.29813,
+   28.2276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122263",
+  "name": "北溶乡",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.5003,
+   28.63868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122264",
+  "name": "肖家桥乡",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.6715,
+   28.62399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122265",
+  "name": "大合坪乡",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.62773,
+   28.79335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122266",
+  "name": "借母溪乡",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.4116,
+   28.65812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122267",
+  "name": "盘古乡",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.30709,
+   28.3458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122268",
+  "name": "麻溪铺镇",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.35271,
+   28.30296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122269",
+  "name": "荔溪乡",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.46778,
+   28.22996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122270",
+  "name": "明溪口镇",
+  "parentDistrictAdcode": "431222",
+  "center": [
+   110.34757,
+   28.6342
+  ],
+  "radiusMeters": 3000
+ }
+]

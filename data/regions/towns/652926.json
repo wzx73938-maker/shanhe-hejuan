@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "65292650",
+  "name": "黑英山乡 قېيىر",
+  "parentDistrictAdcode": "652926",
+  "center": [
+   82.62757,
+   42.17126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292651",
+  "name": "克孜尔乡 قىزىل",
+  "parentDistrictAdcode": "652926",
+  "center": [
+   82.44045,
+   41.82919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292652",
+  "name": "赛里木镇 سايرام",
+  "parentDistrictAdcode": "652926",
+  "center": [
+   82.20935,
+   41.79584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292653",
+  "name": "托克逊乡 توقسۇن",
+  "parentDistrictAdcode": "652926",
+  "center": [
+   82.08786,
+   41.75969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292654",
+  "name": "布隆乡 بۇلۇڭ",
+  "parentDistrictAdcode": "652926",
+  "center": [
+   81.88044,
+   41.82442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292655",
+  "name": "康其镇 كانچى",
+  "parentDistrictAdcode": "652926",
+  "center": [
+   81.91007,
+   41.79635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292656",
+  "name": "米吉克乡 مىچىغ",
+  "parentDistrictAdcode": "652926",
+  "center": [
+   81.80519,
+   41.7625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292657",
+  "name": "温巴什乡 ئومباش",
+  "parentDistrictAdcode": "652926",
+  "center": [
+   81.7598,
+   41.66888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292658",
+  "name": "亚吐尔乡 ياتۇر",
+  "parentDistrictAdcode": "652926",
+  "center": [
+   81.97322,
+   41.82187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292659",
+  "name": "大桥乡 چوڭ كۆۋرۈك",
+  "parentDistrictAdcode": "652926",
+  "center": [
+   81.55398,
+   41.65949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292660",
+  "name": "察尔其镇 ياقىئېرىق",
+  "parentDistrictAdcode": "652926",
+  "center": [
+   81.36114,
+   41.61582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292661",
+  "name": "老虎台乡 قاراباغ",
+  "parentDistrictAdcode": "652926",
+  "center": [
+   81.19169,
+   41.84167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292662",
+  "name": "铁热克镇 تېرەك",
+  "parentDistrictAdcode": "652926",
+  "center": [
+   81.53987,
+   41.99453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292663",
+  "name": "拜城镇 باي بازىرى",
+  "parentDistrictAdcode": "652926",
+  "center": [
+   81.86914,
+   41.79952
+  ],
+  "radiusMeters": 3000
+ }
+]

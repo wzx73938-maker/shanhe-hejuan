@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "53232650",
+  "name": "湾碧傣族傈僳族乡",
+  "parentDistrictAdcode": "532326",
+  "center": [
+   101.20362,
+   26.35439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232651",
+  "name": "三岔河镇",
+  "parentDistrictAdcode": "532326",
+  "center": [
+   101.00105,
+   25.88419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232652",
+  "name": "三台乡",
+  "parentDistrictAdcode": "532326",
+  "center": [
+   101.07947,
+   26.00801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232653",
+  "name": "昙华乡",
+  "parentDistrictAdcode": "532326",
+  "center": [
+   101.22818,
+   25.94593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232654",
+  "name": "桂花镇",
+  "parentDistrictAdcode": "532326",
+  "center": [
+   101.28591,
+   26.08233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232655",
+  "name": "赵家店镇",
+  "parentDistrictAdcode": "532326",
+  "center": [
+   101.49294,
+   25.81795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232656",
+  "name": "新街镇",
+  "parentDistrictAdcode": "532326",
+  "center": [
+   101.25506,
+   25.80407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232657",
+  "name": "六苴镇",
+  "parentDistrictAdcode": "532326",
+  "center": [
+   101.35652,
+   25.90358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232658",
+  "name": "石羊镇",
+  "parentDistrictAdcode": "532326",
+  "center": [
+   101.10035,
+   25.85645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232659",
+  "name": "金碧镇",
+  "parentDistrictAdcode": "532326",
+  "center": [
+   101.32821,
+   25.71954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232660",
+  "name": "龙街镇",
+  "parentDistrictAdcode": "532326",
+  "center": [
+   101.54445,
+   25.66922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232661",
+  "name": "铁锁乡",
+  "parentDistrictAdcode": "532326",
+  "center": [
+   100.95398,
+   26.11433
+  ],
+  "radiusMeters": 3000
+ }
+]

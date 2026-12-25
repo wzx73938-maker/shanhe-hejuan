@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "32050750",
+  "name": "阳澄湖镇",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.72432,
+   31.48736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050751",
+  "name": "渭塘镇",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.64937,
+   31.46357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050752",
+  "name": "黄埭镇",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.55758,
+   31.4342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050753",
+  "name": "望亭镇",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.45166,
+   31.42227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050754",
+  "name": "苏州高铁新城",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.64234,
+   31.41966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050755",
+  "name": "阳澄湖生态休闲旅游度假区",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.77587,
+   31.45023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050756",
+  "name": "澄阳街道",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.64567,
+   31.39291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050757",
+  "name": "漕湖街道",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.62169,
+   31.45729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050758",
+  "name": "北河泾街道",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.63244,
+   31.43331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050759",
+  "name": "北桥街道",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.60674,
+   31.50626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050760",
+  "name": "黄桥街道",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.58225,
+   31.37979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050761",
+  "name": "太平街道",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.70071,
+   31.43111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050762",
+  "name": "元和街道",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.6245,
+   31.3697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050763",
+  "name": "相城高新技术产业开发区",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.59822,
+   31.3827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050764",
+  "name": "苏州工业园区相城区合作经济开发区",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.58796,
+   31.45999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050765",
+  "name": "东桥",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.51065,
+   31.43315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050766",
+  "name": "蠡口",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.61583,
+   31.40032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050767",
+  "name": "沺泾",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.78145,
+   31.46214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050768",
+  "name": "湘城",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.73422,
+   31.49131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32050769",
+  "name": "陆墓",
+  "parentDistrictAdcode": "320507",
+  "center": [
+   120.6206,
+   31.36089
+  ],
+  "radiusMeters": 3000
+ }
+]

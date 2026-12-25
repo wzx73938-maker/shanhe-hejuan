@@ -1,0 +1,32 @@
+[
+  {
+    "adcode": "50010301",
+    "name": "解放碑街道",
+    "parentDistrictAdcode": "500103",
+    "center": [
+      106.5667,
+      29.55
+    ],
+    "radiusMeters": 2000
+  },
+  {
+    "adcode": "50010302",
+    "name": "朝天门街道",
+    "parentDistrictAdcode": "500103",
+    "center": [
+      106.5833,
+      29.5667
+    ],
+    "radiusMeters": 2000
+  },
+  {
+    "adcode": "50010303",
+    "name": "南纪门街道",
+    "parentDistrictAdcode": "500103",
+    "center": [
+      106.55,
+      29.55
+    ],
+    "radiusMeters": 2000
+  }
+]

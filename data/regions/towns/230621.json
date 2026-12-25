@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "23062150",
+  "name": "丰乐镇",
+  "parentDistrictAdcode": "230621",
+  "center": [
+   125.41748,
+   45.77517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062151",
+  "name": "兴城镇",
+  "parentDistrictAdcode": "230621",
+  "center": [
+   125.32161,
+   45.9993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062152",
+  "name": "双发乡",
+  "parentDistrictAdcode": "230621",
+  "center": [
+   125.26354,
+   45.74024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062153",
+  "name": "托古乡",
+  "parentDistrictAdcode": "230621",
+  "center": [
+   125.39905,
+   45.65438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062154",
+  "name": "新福乡",
+  "parentDistrictAdcode": "230621",
+  "center": [
+   124.97169,
+   45.85928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062155",
+  "name": "朝阳乡",
+  "parentDistrictAdcode": "230621",
+  "center": [
+   125.55788,
+   45.72533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062156",
+  "name": "朝阳沟镇",
+  "parentDistrictAdcode": "230621",
+  "center": [
+   125.6637,
+   45.74293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062157",
+  "name": "榆树乡",
+  "parentDistrictAdcode": "230621",
+  "center": [
+   125.26301,
+   46.01986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062158",
+  "name": "永乐镇",
+  "parentDistrictAdcode": "230621",
+  "center": [
+   125.01633,
+   45.76976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062159",
+  "name": "永胜乡",
+  "parentDistrictAdcode": "230621",
+  "center": [
+   125.36622,
+   45.86815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062160",
+  "name": "二井镇",
+  "parentDistrictAdcode": "230621",
+  "center": [
+   125.59344,
+   45.85496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062161",
+  "name": "乐园良种场",
+  "parentDistrictAdcode": "230621",
+  "center": [
+   125.08299,
+   45.76705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062162",
+  "name": "卫星种畜场",
+  "parentDistrictAdcode": "230621",
+  "center": [
+   125.16386,
+   46.15438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062163",
+  "name": "肇州镇",
+  "parentDistrictAdcode": "230621",
+  "center": [
+   125.26873,
+   45.70816
+  ],
+  "radiusMeters": 3000
+ }
+]

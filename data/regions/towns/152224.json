@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "15222450",
+  "name": "永安镇",
+  "parentDistrictAdcode": "152224",
+  "center": [
+   121.65127,
+   45.7963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222451",
+  "name": "九龙乡",
+  "parentDistrictAdcode": "152224",
+  "center": [
+   121.92154,
+   45.6276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222452",
+  "name": "宝石镇",
+  "parentDistrictAdcode": "152224",
+  "center": [
+   121.1729,
+   45.8187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222453",
+  "name": "学田乡",
+  "parentDistrictAdcode": "152224",
+  "center": [
+   121.28702,
+   45.66964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222454",
+  "name": "东杜尔基镇",
+  "parentDistrictAdcode": "152224",
+  "center": [
+   121.72917,
+   45.61947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222455",
+  "name": "水泉镇",
+  "parentDistrictAdcode": "152224",
+  "center": [
+   121.76835,
+   45.48736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222456",
+  "name": "太平乡",
+  "parentDistrictAdcode": "152224",
+  "center": [
+   121.66578,
+   45.40406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222457",
+  "name": "六户镇",
+  "parentDistrictAdcode": "152224",
+  "center": [
+   121.40971,
+   45.66567
+  ],
+  "radiusMeters": 3000
+ }
+]

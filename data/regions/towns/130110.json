@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "13011050",
+  "name": "黄壁庄镇",
+  "parentDistrictAdcode": "130110",
+  "center": [
+   114.32135,
+   38.24807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011051",
+  "name": "李村镇",
+  "parentDistrictAdcode": "130110",
+  "center": [
+   114.34732,
+   38.19635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011052",
+  "name": "宜安镇",
+  "parentDistrictAdcode": "130110",
+  "center": [
+   114.28342,
+   38.19106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011053",
+  "name": "上寨乡",
+  "parentDistrictAdcode": "130110",
+  "center": [
+   114.32107,
+   37.93762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011054",
+  "name": "白鹿泉乡",
+  "parentDistrictAdcode": "130110",
+  "center": [
+   114.27551,
+   38.07184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011055",
+  "name": "石井乡",
+  "parentDistrictAdcode": "130110",
+  "center": [
+   114.2783,
+   38.1146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011056",
+  "name": "山尹村镇",
+  "parentDistrictAdcode": "130110",
+  "center": [
+   114.4127,
+   37.91899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011057",
+  "name": "大河镇",
+  "parentDistrictAdcode": "130110",
+  "center": [
+   114.38595,
+   38.13595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011058",
+  "name": "上庄镇",
+  "parentDistrictAdcode": "130110",
+  "center": [
+   114.38383,
+   38.03612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011059",
+  "name": "寺家庄镇",
+  "parentDistrictAdcode": "130110",
+  "center": [
+   114.45488,
+   37.9407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011060",
+  "name": "铜冶镇",
+  "parentDistrictAdcode": "130110",
+  "center": [
+   114.3853,
+   37.96846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011061",
+  "name": "获鹿镇",
+  "parentDistrictAdcode": "130110",
+  "center": [
+   114.32328,
+   38.08856
+  ],
+  "radiusMeters": 3000
+ }
+]

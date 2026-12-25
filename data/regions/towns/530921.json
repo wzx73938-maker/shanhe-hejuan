@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "53092150",
+  "name": "郭大寨彝族白族乡",
+  "parentDistrictAdcode": "530921",
+  "center": [
+   99.77498,
+   24.30605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092151",
+  "name": "鲁史镇",
+  "parentDistrictAdcode": "530921",
+  "center": [
+   100.00031,
+   24.84206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092152",
+  "name": "新华彝族苗族乡",
+  "parentDistrictAdcode": "530921",
+  "center": [
+   100.07576,
+   24.86838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092153",
+  "name": "洛党镇",
+  "parentDistrictAdcode": "530921",
+  "center": [
+   100.02271,
+   24.53033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092154",
+  "name": "诗礼乡",
+  "parentDistrictAdcode": "530921",
+  "center": [
+   99.94713,
+   24.91552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092155",
+  "name": "勐佑镇",
+  "parentDistrictAdcode": "530921",
+  "center": [
+   99.77253,
+   24.60985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092156",
+  "name": "三岔河镇",
+  "parentDistrictAdcode": "530921",
+  "center": [
+   99.86587,
+   24.43242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092157",
+  "name": "雪山镇",
+  "parentDistrictAdcode": "530921",
+  "center": [
+   99.9375,
+   24.34284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092158",
+  "name": "腰街彝族乡",
+  "parentDistrictAdcode": "530921",
+  "center": [
+   100.19072,
+   24.66544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092159",
+  "name": "小湾镇",
+  "parentDistrictAdcode": "530921",
+  "center": [
+   100.09947,
+   24.64468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092160",
+  "name": "营盘镇",
+  "parentDistrictAdcode": "530921",
+  "center": [
+   99.67033,
+   24.37582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092161",
+  "name": "大寺乡",
+  "parentDistrictAdcode": "530921",
+  "center": [
+   99.88052,
+   24.70654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092162",
+  "name": "凤山镇",
+  "parentDistrictAdcode": "530921",
+  "center": [
+   99.91486,
+   24.5898
+  ],
+  "radiusMeters": 3000
+ }
+]

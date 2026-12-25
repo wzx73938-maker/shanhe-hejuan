@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "42010750",
+  "name": "工人村街道",
+  "parentDistrictAdcode": "420107",
+  "center": [
+   114.42185,
+   30.645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010751",
+  "name": "青山镇街道",
+  "parentDistrictAdcode": "420107",
+  "center": [
+   114.43604,
+   30.65618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010752",
+  "name": "红钢城街道",
+  "parentDistrictAdcode": "420107",
+  "center": [
+   114.41219,
+   30.64619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010753",
+  "name": "钢都花园街道",
+  "parentDistrictAdcode": "420107",
+  "center": [
+   114.36702,
+   30.61413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010754",
+  "name": "红卫路街道",
+  "parentDistrictAdcode": "420107",
+  "center": [
+   114.38031,
+   30.62581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010755",
+  "name": "武东街道",
+  "parentDistrictAdcode": "420107",
+  "center": [
+   114.45889,
+   30.57617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010756",
+  "name": "白玉山街道",
+  "parentDistrictAdcode": "420107",
+  "center": [
+   114.48256,
+   30.60635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010757",
+  "name": "新沟桥街道",
+  "parentDistrictAdcode": "420107",
+  "center": [
+   114.39814,
+   30.63311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010758",
+  "name": "钢花村街道",
+  "parentDistrictAdcode": "420107",
+  "center": [
+   114.38107,
+   30.61959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010759",
+  "name": "冶金街道",
+  "parentDistrictAdcode": "420107",
+  "center": [
+   114.38904,
+   30.62651
+  ],
+  "radiusMeters": 3000
+ }
+]

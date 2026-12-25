@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "32100250",
+  "name": "头桥镇",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.63419,
+   32.30165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100251",
+  "name": "李典镇",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.57868,
+   32.32217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100252",
+  "name": "杭集镇",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.5393,
+   32.38426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100253",
+  "name": "汤汪街道",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.46352,
+   32.36561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100254",
+  "name": "沙头镇",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.52471,
+   32.30538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100255",
+  "name": "泰安镇",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.51734,
+   32.45899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100256",
+  "name": "湾头镇",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.49431,
+   32.42341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100257",
+  "name": "东关街道",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.45214,
+   32.39849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100258",
+  "name": "文峰街道",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.44674,
+   32.36676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100259",
+  "name": "汶河街道",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.43695,
+   32.39378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100260",
+  "name": "曲江街道",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.47077,
+   32.38929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100261",
+  "name": "城东",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.46322,
+   32.38915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100262",
+  "name": "城南",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.44301,
+   32.38055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100263",
+  "name": "广陵",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.44523,
+   32.38917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100264",
+  "name": "霍桥",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.51298,
+   32.33637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100265",
+  "name": "新坝",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.60827,
+   32.27858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100266",
+  "name": "红桥",
+  "parentDistrictAdcode": "321002",
+  "center": [
+   119.63953,
+   32.30375
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "36102750",
+  "name": "合市镇",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.65511,
+   28.0166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102751",
+  "name": "何源镇",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.95734,
+   27.99181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102752",
+  "name": "双塘镇",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.73815,
+   28.03272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102753",
+  "name": "陆坊乡",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.83218,
+   28.00406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102754",
+  "name": "左坊镇",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.75695,
+   27.823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102755",
+  "name": "浒湾镇",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.55406,
+   27.91727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102756",
+  "name": "琅琚镇",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.65617,
+   27.87876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102757",
+  "name": "秀谷镇",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.77983,
+   27.91716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102758",
+  "name": "黄通乡",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.89191,
+   27.90498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102759",
+  "name": "对桥镇",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.9061,
+   28.05084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102760",
+  "name": "华侨农场",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.7703,
+   27.90941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102761",
+  "name": "石门乡",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.67423,
+   27.7906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102762",
+  "name": "琉璃乡",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.59115,
+   27.98944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102763",
+  "name": "陈坊积乡",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.55758,
+   28.0544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102764",
+  "name": "沟树",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.95905,
+   27.95958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102765",
+  "name": "珊城",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.7806,
+   27.90982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102766",
+  "name": "金溪工业园区",
+  "parentDistrictAdcode": "361027",
+  "center": [
+   116.76193,
+   27.92252
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "32083050",
+  "name": "盱城街道",
+  "parentDistrictAdcode": "320830",
+  "center": [
+   118.51653,
+   32.9986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083051",
+  "name": "马坝镇",
+  "parentDistrictAdcode": "320830",
+  "center": [
+   118.78228,
+   32.97211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083052",
+  "name": "黄花塘镇",
+  "parentDistrictAdcode": "320830",
+  "center": [
+   118.78385,
+   32.91073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083053",
+  "name": "河桥镇",
+  "parentDistrictAdcode": "320830",
+  "center": [
+   118.29802,
+   32.86519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083054",
+  "name": "官滩镇",
+  "parentDistrictAdcode": "320830",
+  "center": [
+   118.57347,
+   33.09655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083055",
+  "name": "天泉湖镇",
+  "parentDistrictAdcode": "320830",
+  "center": [
+   118.59108,
+   32.78467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083056",
+  "name": "管仲镇",
+  "parentDistrictAdcode": "320830",
+  "center": [
+   118.38534,
+   33.1028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083057",
+  "name": "穆店镇",
+  "parentDistrictAdcode": "320830",
+  "center": [
+   118.62916,
+   33.0137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083058",
+  "name": "桂五镇",
+  "parentDistrictAdcode": "320830",
+  "center": [
+   118.51575,
+   32.86878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083059",
+  "name": "鲍集镇",
+  "parentDistrictAdcode": "320830",
+  "center": [
+   118.29344,
+   33.14129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083060",
+  "name": "太和街道",
+  "parentDistrictAdcode": "320830",
+  "center": [
+   118.54171,
+   32.99385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083061",
+  "name": "古桑街道",
+  "parentDistrictAdcode": "320830",
+  "center": [
+   118.50953,
+   32.95218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083062",
+  "name": "淮河镇",
+  "parentDistrictAdcode": "320830",
+  "center": [
+   118.48834,
+   33.04141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083063",
+  "name": "宁淮特别合作区",
+  "parentDistrictAdcode": "320830",
+  "center": [
+   118.71906,
+   32.8219
+  ],
+  "radiusMeters": 3000
+ }
+]

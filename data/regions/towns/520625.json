@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "52062550",
+  "name": "木黄镇",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.69383,
+   28.08415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062551",
+  "name": "新业乡",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.69482,
+   28.02892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062552",
+  "name": "板溪镇",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.48327,
+   28.08056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062553",
+  "name": "刀坝镇",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.58902,
+   28.23681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062554",
+  "name": "合水镇",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.55364,
+   28.04669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062555",
+  "name": "杉树镇",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.4164,
+   28.11088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062556",
+  "name": "沙子坡镇",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.48029,
+   28.22056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062557",
+  "name": "天堂镇",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.56005,
+   28.14735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062558",
+  "name": "紫薇镇",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.58418,
+   27.97344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062559",
+  "name": "峨岭街道",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.40513,
+   27.99561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062560",
+  "name": "朗溪镇",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.48218,
+   28.00773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062561",
+  "name": "罗场乡",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.4703,
+   27.91763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062562",
+  "name": "杨柳镇",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.44089,
+   27.67833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062563",
+  "name": "洋溪镇",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.4995,
+   27.63559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062564",
+  "name": "中兴街道",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.33841,
+   28.02417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062565",
+  "name": "缠溪镇",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.46379,
+   27.85856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062566",
+  "name": "新寨镇",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.3776,
+   27.91152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062567",
+  "name": "龙津街道",
+  "parentDistrictAdcode": "520625",
+  "center": [
+   108.40112,
+   28.00039
+  ],
+  "radiusMeters": 3000
+ }
+]

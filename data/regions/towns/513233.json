@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "51323350",
+  "name": "瓦切镇",
+  "parentDistrictAdcode": "513233",
+  "center": [
+   102.62771,
+   33.1255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323351",
+  "name": "邛溪镇",
+  "parentDistrictAdcode": "513233",
+  "center": [
+   102.54573,
+   32.79565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323352",
+  "name": "刷经寺镇",
+  "parentDistrictAdcode": "513233",
+  "center": [
+   102.61597,
+   32.01491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323353",
+  "name": "安曲镇",
+  "parentDistrictAdcode": "513233",
+  "center": [
+   102.33206,
+   32.6436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323354",
+  "name": "色地镇",
+  "parentDistrictAdcode": "513233",
+  "center": [
+   102.97541,
+   33.0077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323355",
+  "name": "查尔玛乡",
+  "parentDistrictAdcode": "513233",
+  "center": [
+   102.12139,
+   32.44336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323356",
+  "name": "江茸乡",
+  "parentDistrictAdcode": "513233",
+  "center": [
+   102.25675,
+   32.46141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323357",
+  "name": "龙日镇",
+  "parentDistrictAdcode": "513233",
+  "center": [
+   102.45689,
+   32.50611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323358",
+  "name": "阿木乡",
+  "parentDistrictAdcode": "513233",
+  "center": [
+   102.63628,
+   32.91379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323359",
+  "name": "麦洼乡",
+  "parentDistrictAdcode": "513233",
+  "center": [
+   102.91015,
+   33.05996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323360",
+  "name": "嚷口乡",
+  "parentDistrictAdcode": "513233",
+  "center": [
+   102.49529,
+   32.20801
+  ],
+  "radiusMeters": 3000
+ }
+]

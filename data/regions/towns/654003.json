@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "65400350",
+  "name": "兵团一三一团",
+  "parentDistrictAdcode": "654003",
+  "center": [
+   84.88981,
+   44.44014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400351",
+  "name": "天北新区",
+  "parentDistrictAdcode": "654003",
+  "center": [
+   84.87802,
+   44.45583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400352",
+  "name": "开干齐乡",
+  "parentDistrictAdcode": "654003",
+  "center": [
+   85.16259,
+   44.41221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400353",
+  "name": "乌东路街道",
+  "parentDistrictAdcode": "654003",
+  "center": [
+   84.9317,
+   44.42799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400354",
+  "name": "团结路街道",
+  "parentDistrictAdcode": "654003",
+  "center": [
+   84.90237,
+   44.43161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400355",
+  "name": "火车站街道",
+  "parentDistrictAdcode": "654003",
+  "center": [
+   84.90858,
+   44.40486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400356",
+  "name": "乌鲁木齐西路街道",
+  "parentDistrictAdcode": "654003",
+  "center": [
+   84.88696,
+   44.42856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65400357",
+  "name": "北京路街道",
+  "parentDistrictAdcode": "654003",
+  "center": [
+   84.90723,
+   44.41512
+  ],
+  "radiusMeters": 3000
+ }
+]

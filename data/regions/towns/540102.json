@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "54010201",
+  "name": "八廓街道",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.1167,
+   29.65
+  ],
+  "radiusMeters": 2000
+ },
+ {
+  "adcode": "54010202",
+  "name": "吉崩岗街道",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.1167,
+   29.6567
+  ],
+  "radiusMeters": 2000
+ },
+ {
+  "adcode": "54010203",
+  "name": "公德林街道",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.1,
+   29.6467
+  ],
+  "radiusMeters": 2000
+ },
+ {
+  "adcode": "54010250",
+  "name": "蔡公堂街道",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.22129,
+   29.63869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010251",
+  "name": "纳金街道",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.18384,
+   29.65769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010252",
+  "name": "八廓街道 བར་སྐོ་ཁྲོམ་གཞུང།",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.13289,
+   29.64897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010253",
+  "name": "吉日街道 སྐྱིད་རས།",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.13782,
+   29.64965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010254",
+  "name": "吉崩岗街道 རྗེ་འབུམ་སྒང་ཁྲོམ་གཞུང་།",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.13171,
+   29.65512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010255",
+  "name": "金珠西路街道",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.05121,
+   29.63705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010256",
+  "name": "嘎玛贡桑街道",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.15366,
+   29.65733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010257",
+  "name": "两岛街道",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.12807,
+   29.63942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010258",
+  "name": "娘热街道 ཉང་བྲན།",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.12003,
+   29.6975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010259",
+  "name": "夺底街道",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.16139,
+   29.70915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010260",
+  "name": "扎细街道",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.14517,
+   29.67257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010261",
+  "name": "慈觉林街道",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.14041,
+   29.62149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010262",
+  "name": "八一街道",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.16425,
+   29.66405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54010263",
+  "name": "塔玛街道",
+  "parentDistrictAdcode": "540102",
+  "center": [
+   91.17089,
+   29.64864
+  ],
+  "radiusMeters": 3000
+ }
+]

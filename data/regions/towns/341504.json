@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "34150450",
+  "name": "洪集镇",
+  "parentDistrictAdcode": "341504",
+  "center": [
+   116.18064,
+   31.91195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150451",
+  "name": "姚李镇",
+  "parentDistrictAdcode": "341504",
+  "center": [
+   116.1763,
+   31.82314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150452",
+  "name": "孙岗乡",
+  "parentDistrictAdcode": "341504",
+  "center": [
+   115.95668,
+   31.88033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150453",
+  "name": "三元镇",
+  "parentDistrictAdcode": "341504",
+  "center": [
+   116.05861,
+   31.94182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150454",
+  "name": "平岗街道",
+  "parentDistrictAdcode": "341504",
+  "center": [
+   116.00397,
+   31.82167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150455",
+  "name": "史河街道",
+  "parentDistrictAdcode": "341504",
+  "center": [
+   115.90754,
+   31.84482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150456",
+  "name": "叶集开发区",
+  "parentDistrictAdcode": "341504",
+  "center": [
+   115.94128,
+   31.86787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150457",
+  "name": "平岗",
+  "parentDistrictAdcode": "341504",
+  "center": [
+   115.99334,
+   31.83623
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "13050650",
+  "name": "史召乡",
+  "parentDistrictAdcode": "130506",
+  "center": [
+   114.85492,
+   37.07239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050651",
+  "name": "三思镇",
+  "parentDistrictAdcode": "130506",
+  "center": [
+   114.6953,
+   36.96169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050652",
+  "name": "河郭镇",
+  "parentDistrictAdcode": "130506",
+  "center": [
+   114.64133,
+   37.00776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050653",
+  "name": "阎里镇",
+  "parentDistrictAdcode": "130506",
+  "center": [
+   114.72914,
+   36.98973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050654",
+  "name": "东三召乡",
+  "parentDistrictAdcode": "130506",
+  "center": [
+   114.80184,
+   36.96502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050655",
+  "name": "郝桥镇",
+  "parentDistrictAdcode": "130506",
+  "center": [
+   114.79851,
+   37.06833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050656",
+  "name": "贾宋镇",
+  "parentDistrictAdcode": "130506",
+  "center": [
+   114.67643,
+   37.06807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050657",
+  "name": "和阳镇",
+  "parentDistrictAdcode": "130506",
+  "center": [
+   114.69906,
+   37.00061
+  ],
+  "radiusMeters": 3000
+ }
+]

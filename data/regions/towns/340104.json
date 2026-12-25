@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "34010450",
+  "name": "高刘",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   116.93452,
+   31.9342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010451",
+  "name": "合肥高新技术产业开发区",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.13564,
+   31.83134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010452",
+  "name": "小庙镇",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.01805,
+   31.84518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010453",
+  "name": "合肥经济技术开发区",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.20855,
+   31.77902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010454",
+  "name": "合肥政务文化新区",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.22748,
+   31.81551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010455",
+  "name": "井岗镇",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.1865,
+   31.8528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010456",
+  "name": "三里庵",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.25654,
+   31.85478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010457",
+  "name": "南七里店",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.26275,
+   31.82789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010458",
+  "name": "稻香村街道",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.25196,
+   31.8325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010459",
+  "name": "西园街道",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.23224,
+   31.84939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010460",
+  "name": "五里墩",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.25083,
+   31.85293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010461",
+  "name": "琥珀街道",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.25814,
+   31.86982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010462",
+  "name": "荷叶地街道",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.24085,
+   31.82204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010463",
+  "name": "笔架山街道",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.2196,
+   31.82388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010464",
+  "name": "合肥蜀山经济技术开发区",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.15088,
+   31.85747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010465",
+  "name": "天乐社区服务中心",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.19976,
+   31.84599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010466",
+  "name": "兴园社区服务中心",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.20201,
+   31.81948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010467",
+  "name": "芙蓉社区",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.20196,
+   31.78467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010468",
+  "name": "莲花社区",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.22343,
+   31.78414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010469",
+  "name": "海恒社区",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.26352,
+   31.77329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010470",
+  "name": "锦绣社区",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.21793,
+   31.74798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010471",
+  "name": "南岗镇",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.11159,
+   31.84895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010472",
+  "name": "长宁社区服务中心",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.11864,
+   31.81789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010473",
+  "name": "蜀麓社区服务中心",
+  "parentDistrictAdcode": "340104",
+  "center": [
+   117.16698,
+   31.82896
+  ],
+  "radiusMeters": 3000
+ }
+]

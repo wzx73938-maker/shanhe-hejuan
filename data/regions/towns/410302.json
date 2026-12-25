@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "41030250",
+  "name": "邙山街道",
+  "parentDistrictAdcode": "410302",
+  "center": [
+   112.42525,
+   34.72007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030251",
+  "name": "道北路街道",
+  "parentDistrictAdcode": "410302",
+  "center": [
+   112.44563,
+   34.6872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030252",
+  "name": "翠云峰街道",
+  "parentDistrictAdcode": "410302",
+  "center": [
+   112.46479,
+   34.67199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030253",
+  "name": "南关街道",
+  "parentDistrictAdcode": "410302",
+  "center": [
+   112.47945,
+   34.67715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030254",
+  "name": "建安门街道",
+  "parentDistrictAdcode": "410302",
+  "center": [
+   112.47788,
+   34.68593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030255",
+  "name": "西关街道",
+  "parentDistrictAdcode": "410302",
+  "center": [
+   112.46452,
+   34.68401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030256",
+  "name": "丽景门街道",
+  "parentDistrictAdcode": "410302",
+  "center": [
+   112.48256,
+   34.67943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030257",
+  "name": "状元红街道",
+  "parentDistrictAdcode": "410302",
+  "center": [
+   112.44282,
+   34.69725
+  ],
+  "radiusMeters": 3000
+ }
+]

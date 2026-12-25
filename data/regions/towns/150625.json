@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "15062550",
+  "name": "伊和乌素苏木",
+  "parentDistrictAdcode": "150625",
+  "center": [
+   107.84867,
+   40.04669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062551",
+  "name": "独贵塔拉镇",
+  "parentDistrictAdcode": "150625",
+  "center": [
+   108.72954,
+   40.49994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062552",
+  "name": "呼和木独镇",
+  "parentDistrictAdcode": "150625",
+  "center": [
+   107.29983,
+   40.58962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062553",
+  "name": "巴拉贡镇",
+  "parentDistrictAdcode": "150625",
+  "center": [
+   107.046,
+   40.27526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062554",
+  "name": "吉日嘎朗图镇",
+  "parentDistrictAdcode": "150625",
+  "center": [
+   107.95456,
+   40.79248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062555",
+  "name": "锡尼镇",
+  "parentDistrictAdcode": "150625",
+  "center": [
+   108.74129,
+   39.8254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062556",
+  "name": "塔然高勒乡",
+  "parentDistrictAdcode": "150625",
+  "center": [
+   109.08754,
+   39.92864
+  ],
+  "radiusMeters": 3000
+ }
+]

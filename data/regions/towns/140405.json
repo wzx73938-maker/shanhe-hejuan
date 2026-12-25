@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "14040550",
+  "name": "上村镇",
+  "parentDistrictAdcode": "140405",
+  "center": [
+   113.00016,
+   36.32511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040551",
+  "name": "丰宜镇",
+  "parentDistrictAdcode": "140405",
+  "center": [
+   112.7303,
+   36.23928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040552",
+  "name": "李高乡",
+  "parentDistrictAdcode": "140405",
+  "center": [
+   112.94119,
+   36.25824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040553",
+  "name": "渔泽镇",
+  "parentDistrictAdcode": "140405",
+  "center": [
+   112.98434,
+   36.36167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040554",
+  "name": "吾元镇",
+  "parentDistrictAdcode": "140405",
+  "center": [
+   112.70227,
+   36.424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040555",
+  "name": "张店镇",
+  "parentDistrictAdcode": "140405",
+  "center": [
+   112.61307,
+   36.35144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040556",
+  "name": "河神庙乡",
+  "parentDistrictAdcode": "140405",
+  "center": [
+   112.74132,
+   36.30591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040557",
+  "name": "余吾镇",
+  "parentDistrictAdcode": "140405",
+  "center": [
+   112.83724,
+   36.37804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040558",
+  "name": "路村乡",
+  "parentDistrictAdcode": "140405",
+  "center": [
+   112.94522,
+   36.37699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040559",
+  "name": "麟绛街道",
+  "parentDistrictAdcode": "140405",
+  "center": [
+   112.89537,
+   36.31435
+  ],
+  "radiusMeters": 3000
+ }
+]

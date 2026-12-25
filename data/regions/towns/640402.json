@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "64040250",
+  "name": "三营镇",
+  "parentDistrictAdcode": "640402",
+  "center": [
+   106.16064,
+   36.28205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64040251",
+  "name": "头营镇",
+  "parentDistrictAdcode": "640402",
+  "center": [
+   106.21921,
+   36.16355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64040252",
+  "name": "官厅镇",
+  "parentDistrictAdcode": "640402",
+  "center": [
+   106.42061,
+   36.16166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64040253",
+  "name": "黄铎堡镇",
+  "parentDistrictAdcode": "640402",
+  "center": [
+   106.07054,
+   36.30682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64040254",
+  "name": "开城镇",
+  "parentDistrictAdcode": "640402",
+  "center": [
+   106.26105,
+   35.85712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64040255",
+  "name": "张易镇",
+  "parentDistrictAdcode": "640402",
+  "center": [
+   106.0919,
+   35.81656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64040256",
+  "name": "彭堡镇",
+  "parentDistrictAdcode": "640402",
+  "center": [
+   106.15066,
+   36.09184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64040257",
+  "name": "寨科乡",
+  "parentDistrictAdcode": "640402",
+  "center": [
+   106.42787,
+   36.29161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64040258",
+  "name": "炭山乡",
+  "parentDistrictAdcode": "640402",
+  "center": [
+   106.31118,
+   36.37605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64040259",
+  "name": "河川乡",
+  "parentDistrictAdcode": "640402",
+  "center": [
+   106.43632,
+   35.99327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64040260",
+  "name": "中河乡",
+  "parentDistrictAdcode": "640402",
+  "center": [
+   106.18061,
+   36.03372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64040261",
+  "name": "南关街道",
+  "parentDistrictAdcode": "640402",
+  "center": [
+   106.28869,
+   36.0026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64040262",
+  "name": "古雁街道",
+  "parentDistrictAdcode": "640402",
+  "center": [
+   106.25855,
+   36.03236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64040263",
+  "name": "北塬街道",
+  "parentDistrictAdcode": "640402",
+  "center": [
+   106.28932,
+   36.02108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64040264",
+  "name": "西南新区",
+  "parentDistrictAdcode": "640402",
+  "center": [
+   106.22977,
+   35.99551
+  ],
+  "radiusMeters": 3000
+ }
+]

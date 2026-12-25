@@ -1,0 +1,292 @@
+[
+ {
+  "adcode": "11010850",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.18044,
+   40.04911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010851",
+  "name": "上庄镇",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.21536,
+   40.09651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010852",
+  "name": "海淀镇",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.29549,
+   39.99056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010853",
+  "name": "东升镇",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.33459,
+   39.99529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010854",
+  "name": "四季青镇",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.27478,
+   39.95415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010855",
+  "name": "西北旺镇",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.26396,
+   40.04852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010856",
+  "name": "苏家坨镇",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.15762,
+   40.08004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010857",
+  "name": "万寿路街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.26368,
+   39.90615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010858",
+  "name": "永定路街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.26038,
+   39.90846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010859",
+  "name": "羊坊店街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.32177,
+   39.90192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010860",
+  "name": "甘家口街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.32116,
+   39.92044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010861",
+  "name": "八里庄街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.30166,
+   39.92688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010862",
+  "name": "紫竹院街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.3119,
+   39.9445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010863",
+  "name": "北下关街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.33907,
+   39.958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010864",
+  "name": "北太平庄街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.36199,
+   39.9509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010865",
+  "name": "学院路街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.35222,
+   39.99359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010866",
+  "name": "中关村街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.31841,
+   39.97798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010867",
+  "name": "海淀街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.31079,
+   39.97861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010868",
+  "name": "青龙桥街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.25982,
+   39.99766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010869",
+  "name": "清华园街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.32496,
+   39.99949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010870",
+  "name": "燕园街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.30246,
+   39.99447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010871",
+  "name": "香山街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.20611,
+   39.9936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010872",
+  "name": "清河街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.33441,
+   40.0355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010873",
+  "name": "花园路街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.37262,
+   39.97768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010874",
+  "name": "西三旗街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.35058,
+   40.02946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010875",
+  "name": "马连洼街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.27517,
+   40.03235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010876",
+  "name": "田村路街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.25361,
+   39.92269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010877",
+  "name": "上地街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.29521,
+   40.04231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010878",
+  "name": "曙光街道",
+  "parentDistrictAdcode": "110108",
+  "center": [
+   116.27968,
+   39.96569
+  ],
+  "radiusMeters": 3000
+ }
+]

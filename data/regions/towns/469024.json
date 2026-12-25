@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "46902450",
+  "name": "加来镇",
+  "parentDistrictAdcode": "469024",
+  "center": [
+   109.69924,
+   19.70716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902451",
+  "name": "和舍镇",
+  "parentDistrictAdcode": "469024",
+  "center": [
+   109.72496,
+   19.5955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902452",
+  "name": "临城镇",
+  "parentDistrictAdcode": "469024",
+  "center": [
+   109.69667,
+   19.8956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902453",
+  "name": "南宝镇",
+  "parentDistrictAdcode": "469024",
+  "center": [
+   109.59622,
+   19.67852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902454",
+  "name": "多文镇",
+  "parentDistrictAdcode": "469024",
+  "center": [
+   109.76965,
+   19.7732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902455",
+  "name": "东英镇",
+  "parentDistrictAdcode": "469024",
+  "center": [
+   109.64825,
+   19.95866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902456",
+  "name": "波莲镇",
+  "parentDistrictAdcode": "469024",
+  "center": [
+   109.64722,
+   19.86786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902457",
+  "name": "博厚镇",
+  "parentDistrictAdcode": "469024",
+  "center": [
+   109.74677,
+   19.87935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902458",
+  "name": "新盈镇",
+  "parentDistrictAdcode": "469024",
+  "center": [
+   109.53264,
+   19.89202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902459",
+  "name": "皇桐镇",
+  "parentDistrictAdcode": "469024",
+  "center": [
+   109.84986,
+   19.83311
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "43010550",
+  "name": "捞刀河街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   112.99936,
+   28.30449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010551",
+  "name": "沙坪街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   113.00007,
+   28.33503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010552",
+  "name": "新港",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   112.94446,
+   28.3127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010553",
+  "name": "望麓园街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   112.9808,
+   28.20471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010554",
+  "name": "通泰街街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   112.9743,
+   28.20386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010555",
+  "name": "湘雅路街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   112.97908,
+   28.21454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010556",
+  "name": "清水塘街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   112.98872,
+   28.20133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010557",
+  "name": "洪山街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   113.02911,
+   28.24949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010558",
+  "name": "芙蓉北路街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   112.98639,
+   28.24808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010559",
+  "name": "浏阳河街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   113.00418,
+   28.24899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010560",
+  "name": "新河街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   112.97761,
+   28.22777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010561",
+  "name": "四方坪街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   113.01133,
+   28.22733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010562",
+  "name": "秀峰街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   112.97624,
+   28.30473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010563",
+  "name": "青竹湖街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   112.96488,
+   28.33643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010564",
+  "name": "伍家岭街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   112.99269,
+   28.2266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010565",
+  "name": "东风路街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   112.99251,
+   28.21745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010566",
+  "name": "月湖街道",
+  "parentDistrictAdcode": "430105",
+  "center": [
+   113.0303,
+   28.2258
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "65042150",
+  "name": "火车站镇 پويىز ئىستانسىسى",
+  "parentDistrictAdcode": "650421",
+  "center": [
+   90.49302,
+   43.08312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042151",
+  "name": "吐峪沟乡 تۇيۇق",
+  "parentDistrictAdcode": "650421",
+  "center": [
+   89.60535,
+   42.76848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042152",
+  "name": "达浪坎乡 دالانكارىز",
+  "parentDistrictAdcode": "650421",
+  "center": [
+   89.7172,
+   42.70147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042153",
+  "name": "迪坎镇 دىغار",
+  "parentDistrictAdcode": "650421",
+  "center": [
+   89.77834,
+   42.67895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042154",
+  "name": "连木沁镇 لەمجىن",
+  "parentDistrictAdcode": "650421",
+  "center": [
+   89.9893,
+   42.87863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042155",
+  "name": "七克台镇 چىقتىم",
+  "parentDistrictAdcode": "650421",
+  "center": [
+   90.53751,
+   43.0051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042156",
+  "name": "辟展镇 پىچان ئەتراپى",
+  "parentDistrictAdcode": "650421",
+  "center": [
+   90.27945,
+   42.87488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042157",
+  "name": "东巴扎回族乡 دۇڭبازار",
+  "parentDistrictAdcode": "650421",
+  "center": [
+   90.23196,
+   42.85947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042158",
+  "name": "鲁克沁镇 لۈكچۈن",
+  "parentDistrictAdcode": "650421",
+  "center": [
+   89.76041,
+   42.74597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042159",
+  "name": "鄯善镇 پىچان بازىرى",
+  "parentDistrictAdcode": "650421",
+  "center": [
+   90.21342,
+   42.86943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042160",
+  "name": "鄯善园艺场 پىچان باغۋەنچىلىك مەيدانى‎",
+  "parentDistrictAdcode": "650421",
+  "center": [
+   90.28947,
+   42.90316
+  ],
+  "radiusMeters": 3000
+ }
+]

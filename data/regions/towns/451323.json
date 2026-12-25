@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "45132350",
+  "name": "武宣镇",
+  "parentDistrictAdcode": "451323",
+  "center": [
+   109.67308,
+   23.60689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132351",
+  "name": "通挽镇",
+  "parentDistrictAdcode": "451323",
+  "center": [
+   109.54166,
+   23.35889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132352",
+  "name": "桐岭镇",
+  "parentDistrictAdcode": "451323",
+  "center": [
+   109.63736,
+   23.46282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132353",
+  "name": "三里镇",
+  "parentDistrictAdcode": "451323",
+  "center": [
+   109.7616,
+   23.57036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132354",
+  "name": "东乡镇",
+  "parentDistrictAdcode": "451323",
+  "center": [
+   109.85694,
+   23.59333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132355",
+  "name": "二塘镇",
+  "parentDistrictAdcode": "451323",
+  "center": [
+   109.6824,
+   23.67478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132356",
+  "name": "金鸡乡",
+  "parentDistrictAdcode": "451323",
+  "center": [
+   109.54463,
+   23.83432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132357",
+  "name": "禄新镇",
+  "parentDistrictAdcode": "451323",
+  "center": [
+   109.53974,
+   23.53542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132358",
+  "name": "思灵镇",
+  "parentDistrictAdcode": "451323",
+  "center": [
+   109.50775,
+   23.43855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132359",
+  "name": "黄茆镇",
+  "parentDistrictAdcode": "451323",
+  "center": [
+   109.65034,
+   23.75223
+  ],
+  "radiusMeters": 3000
+ }
+]

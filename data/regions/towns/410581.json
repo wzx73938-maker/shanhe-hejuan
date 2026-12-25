@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "41058150",
+  "name": "桂林镇",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.82318,
+   35.92598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058151",
+  "name": "原康镇",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.75331,
+   35.90893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058152",
+  "name": "姚村镇",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.81307,
+   36.17755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058153",
+  "name": "河顺镇",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.92949,
+   36.1608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058154",
+  "name": "临淇镇",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.88599,
+   35.77152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058155",
+  "name": "五龙镇",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.94397,
+   35.78064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058156",
+  "name": "采桑镇",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.90538,
+   35.99414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058157",
+  "name": "东姚镇",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.96,
+   35.91331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058158",
+  "name": "横水镇",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.92098,
+   36.05409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058159",
+  "name": "桂园街道",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.84286,
+   36.07533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058160",
+  "name": "开元街道",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.81497,
+   36.07967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058161",
+  "name": "龙山街道",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.84386,
+   36.04816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058162",
+  "name": "振林街道",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.81286,
+   36.05617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058163",
+  "name": "任村镇",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.81259,
+   36.27601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058164",
+  "name": "陵阳镇",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.85996,
+   36.12877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058165",
+  "name": "茶店镇",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.82612,
+   35.83111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058166",
+  "name": "石板岩镇",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.72581,
+   36.16596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058167",
+  "name": "合涧镇",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.74333,
+   35.97037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41058168",
+  "name": "东岗镇",
+  "parentDistrictAdcode": "410581",
+  "center": [
+   113.92616,
+   36.25738
+  ],
+  "radiusMeters": 3000
+ }
+]

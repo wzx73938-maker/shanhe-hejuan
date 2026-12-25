@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "13042450",
+  "name": "漳河店镇",
+  "parentDistrictAdcode": "130424",
+  "center": [
+   114.81348,
+   36.4151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042451",
+  "name": "李家疃镇",
+  "parentDistrictAdcode": "130424",
+  "center": [
+   114.75291,
+   36.35313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042452",
+  "name": "柏寺营乡",
+  "parentDistrictAdcode": "130424",
+  "center": [
+   114.73205,
+   36.38414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042453",
+  "name": "道东堡镇",
+  "parentDistrictAdcode": "130424",
+  "center": [
+   114.71649,
+   36.45895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042454",
+  "name": "辛义乡",
+  "parentDistrictAdcode": "130424",
+  "center": [
+   114.65265,
+   36.37573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042455",
+  "name": "长巷乡",
+  "parentDistrictAdcode": "130424",
+  "center": [
+   114.55636,
+   36.4108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042456",
+  "name": "商城镇",
+  "parentDistrictAdcode": "130424",
+  "center": [
+   114.55057,
+   36.44921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042457",
+  "name": "北乡义镇",
+  "parentDistrictAdcode": "130424",
+  "center": [
+   114.80268,
+   36.44939
+  ],
+  "radiusMeters": 3000
+ }
+]

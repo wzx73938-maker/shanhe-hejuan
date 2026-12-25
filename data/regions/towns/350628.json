@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "35062850",
+  "name": "霞寨镇",
+  "parentDistrictAdcode": "350628",
+  "center": [
+   117.176,
+   24.3468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062851",
+  "name": "长乐乡",
+  "parentDistrictAdcode": "350628",
+  "center": [
+   116.94106,
+   24.29187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062852",
+  "name": "九峰镇",
+  "parentDistrictAdcode": "350628",
+  "center": [
+   117.02101,
+   24.25085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062853",
+  "name": "南胜镇",
+  "parentDistrictAdcode": "350628",
+  "center": [
+   117.36066,
+   24.22859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062854",
+  "name": "崎岭乡",
+  "parentDistrictAdcode": "350628",
+  "center": [
+   117.07358,
+   24.3157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062855",
+  "name": "文峰镇",
+  "parentDistrictAdcode": "350628",
+  "center": [
+   117.41441,
+   24.40964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062856",
+  "name": "五寨乡",
+  "parentDistrictAdcode": "350628",
+  "center": [
+   117.404,
+   24.163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062857",
+  "name": "秀峰乡",
+  "parentDistrictAdcode": "350628",
+  "center": [
+   116.98424,
+   24.32934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062858",
+  "name": "安厚镇",
+  "parentDistrictAdcode": "350628",
+  "center": [
+   117.22348,
+   24.13645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062859",
+  "name": "坂仔镇",
+  "parentDistrictAdcode": "350628",
+  "center": [
+   117.2645,
+   24.28341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062860",
+  "name": "大溪镇",
+  "parentDistrictAdcode": "350628",
+  "center": [
+   117.11527,
+   24.11051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062861",
+  "name": "国强乡",
+  "parentDistrictAdcode": "350628",
+  "center": [
+   117.22044,
+   24.25252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062862",
+  "name": "芦溪镇",
+  "parentDistrictAdcode": "350628",
+  "center": [
+   117.0398,
+   24.48149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062863",
+  "name": "山格镇",
+  "parentDistrictAdcode": "350628",
+  "center": [
+   117.34429,
+   24.39543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062864",
+  "name": "小溪镇",
+  "parentDistrictAdcode": "350628",
+  "center": [
+   117.31208,
+   24.36163
+  ],
+  "radiusMeters": 3000
+ }
+]

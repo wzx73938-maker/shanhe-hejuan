@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "15010250",
+  "name": "毫沁营",
+  "parentDistrictAdcode": "150102",
+  "center": [
+   111.72189,
+   40.88368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010251",
+  "name": "保合少镇",
+  "parentDistrictAdcode": "150102",
+  "center": [
+   111.94371,
+   40.91786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010252",
+  "name": "大青山街街道",
+  "parentDistrictAdcode": "150102",
+  "center": [
+   111.70413,
+   40.87834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010253",
+  "name": "东风路街道",
+  "parentDistrictAdcode": "150102",
+  "center": [
+   111.70017,
+   40.83278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010254",
+  "name": "东街街道",
+  "parentDistrictAdcode": "150102",
+  "center": [
+   111.6929,
+   40.82359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010255",
+  "name": "海拉尔东路街道",
+  "parentDistrictAdcode": "150102",
+  "center": [
+   111.65868,
+   40.84011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010256",
+  "name": "西街街道",
+  "parentDistrictAdcode": "150102",
+  "center": [
+   111.67511,
+   40.82968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010257",
+  "name": "锡林郭勒北路街道",
+  "parentDistrictAdcode": "150102",
+  "center": [
+   111.66511,
+   40.83378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010258",
+  "name": "迎新路街道",
+  "parentDistrictAdcode": "150102",
+  "center": [
+   111.7265,
+   40.83689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010259",
+  "name": "呼伦北路街道",
+  "parentDistrictAdcode": "150102",
+  "center": [
+   111.66445,
+   40.86439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010260",
+  "name": "丁香北路街道",
+  "parentDistrictAdcode": "150102",
+  "center": [
+   111.73056,
+   40.86065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010261",
+  "name": "万通路街道",
+  "parentDistrictAdcode": "150102",
+  "center": [
+   111.75241,
+   40.85464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010262",
+  "name": "东河街道",
+  "parentDistrictAdcode": "150102",
+  "center": [
+   111.71624,
+   40.87267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15010263",
+  "name": "高职园区",
+  "parentDistrictAdcode": "150102",
+  "center": [
+   111.8359,
+   40.90202
+  ],
+  "radiusMeters": 3000
+ }
+]

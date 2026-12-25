@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "53012750",
+  "name": "杨林镇",
+  "parentDistrictAdcode": "530127",
+  "center": [
+   103.06621,
+   25.22324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012751",
+  "name": "嵩阳街道",
+  "parentDistrictAdcode": "530127",
+  "center": [
+   103.04071,
+   25.33171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012752",
+  "name": "牛栏江镇",
+  "parentDistrictAdcode": "530127",
+  "center": [
+   103.13334,
+   25.27206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012753",
+  "name": "小街镇",
+  "parentDistrictAdcode": "530127",
+  "center": [
+   103.12245,
+   25.30782
+  ],
+  "radiusMeters": 3000
+ }
+]

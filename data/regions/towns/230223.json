@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "23022350",
+  "name": "新兴镇",
+  "parentDistrictAdcode": "230223",
+  "center": [
+   125.01987,
+   47.73611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022351",
+  "name": "新发乡",
+  "parentDistrictAdcode": "230223",
+  "center": [
+   125.47567,
+   47.8406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022352",
+  "name": "解放乡",
+  "parentDistrictAdcode": "230223",
+  "center": [
+   125.50264,
+   47.65225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022353",
+  "name": "阳春乡",
+  "parentDistrictAdcode": "230223",
+  "center": [
+   125.49574,
+   47.76633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022354",
+  "name": "双阳镇",
+  "parentDistrictAdcode": "230223",
+  "center": [
+   125.59689,
+   47.55956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022355",
+  "name": "上游乡",
+  "parentDistrictAdcode": "230223",
+  "center": [
+   125.31729,
+   47.99419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022356",
+  "name": "先锋乡",
+  "parentDistrictAdcode": "230223",
+  "center": [
+   125.1043,
+   48.01963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022357",
+  "name": "红星乡",
+  "parentDistrictAdcode": "230223",
+  "center": [
+   125.23329,
+   47.95328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022358",
+  "name": "中心镇",
+  "parentDistrictAdcode": "230223",
+  "center": [
+   125.33941,
+   47.68681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022359",
+  "name": "依龙镇",
+  "parentDistrictAdcode": "230223",
+  "center": [
+   125.3663,
+   47.47656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022360",
+  "name": "三兴镇",
+  "parentDistrictAdcode": "230223",
+  "center": [
+   125.04615,
+   47.62025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022361",
+  "name": "富饶乡",
+  "parentDistrictAdcode": "230223",
+  "center": [
+   125.55081,
+   47.41626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022362",
+  "name": "新屯乡",
+  "parentDistrictAdcode": "230223",
+  "center": [
+   125.08527,
+   47.86692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022363",
+  "name": "太东乡",
+  "parentDistrictAdcode": "230223",
+  "center": [
+   125.47171,
+   47.90348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022364",
+  "name": "红旗马场",
+  "parentDistrictAdcode": "230223",
+  "center": [
+   125.02773,
+   47.48327
+  ],
+  "radiusMeters": 3000
+ }
+]

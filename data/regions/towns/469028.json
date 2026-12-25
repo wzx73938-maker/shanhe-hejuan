@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "46902850",
+  "name": "英州镇",
+  "parentDistrictAdcode": "469028",
+  "center": [
+   109.86056,
+   18.42332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902851",
+  "name": "新村镇",
+  "parentDistrictAdcode": "469028",
+  "center": [
+   109.97114,
+   18.4132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902852",
+  "name": "黎安镇",
+  "parentDistrictAdcode": "469028",
+  "center": [
+   110.07124,
+   18.43333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902853",
+  "name": "隆广镇",
+  "parentDistrictAdcode": "469028",
+  "center": [
+   109.90311,
+   18.50334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902854",
+  "name": "三才镇",
+  "parentDistrictAdcode": "469028",
+  "center": [
+   110.00543,
+   18.47553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902855",
+  "name": "文罗镇",
+  "parentDistrictAdcode": "469028",
+  "center": [
+   109.95693,
+   18.51603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902856",
+  "name": "群英乡",
+  "parentDistrictAdcode": "469028",
+  "center": [
+   109.87534,
+   18.58266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902857",
+  "name": "椰林镇",
+  "parentDistrictAdcode": "469028",
+  "center": [
+   110.04439,
+   18.52222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902858",
+  "name": "光坡镇",
+  "parentDistrictAdcode": "469028",
+  "center": [
+   110.04927,
+   18.54539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902859",
+  "name": "提蒙乡",
+  "parentDistrictAdcode": "469028",
+  "center": [
+   110.00994,
+   18.56615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902860",
+  "name": "本号镇",
+  "parentDistrictAdcode": "469028",
+  "center": [
+   109.96408,
+   18.60953
+  ],
+  "radiusMeters": 3000
+ }
+]

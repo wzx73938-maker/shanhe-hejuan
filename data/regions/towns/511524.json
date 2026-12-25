@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51152450",
+  "name": "长宁镇",
+  "parentDistrictAdcode": "511524",
+  "center": [
+   104.91493,
+   28.58437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152451",
+  "name": "硐底镇",
+  "parentDistrictAdcode": "511524",
+  "center": [
+   104.80736,
+   28.4446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152452",
+  "name": "双河镇",
+  "parentDistrictAdcode": "511524",
+  "center": [
+   104.88615,
+   28.37782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152453",
+  "name": "竹海镇",
+  "parentDistrictAdcode": "511524",
+  "center": [
+   104.93104,
+   28.49311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152454",
+  "name": "龙头镇",
+  "parentDistrictAdcode": "511524",
+  "center": [
+   104.89791,
+   28.41318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152455",
+  "name": "古河镇",
+  "parentDistrictAdcode": "511524",
+  "center": [
+   104.98594,
+   28.66914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152456",
+  "name": "梅白镇",
+  "parentDistrictAdcode": "511524",
+  "center": [
+   104.93424,
+   28.68162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152457",
+  "name": "富兴",
+  "parentDistrictAdcode": "511524",
+  "center": [
+   104.96572,
+   28.37322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152458",
+  "name": "梅硐镇",
+  "parentDistrictAdcode": "511524",
+  "center": [
+   105.0091,
+   28.34982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152459",
+  "name": "桃坪",
+  "parentDistrictAdcode": "511524",
+  "center": [
+   105.01723,
+   28.51961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152460",
+  "name": "老翁镇",
+  "parentDistrictAdcode": "511524",
+  "center": [
+   105.01609,
+   28.56891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152461",
+  "name": "井江镇",
+  "parentDistrictAdcode": "511524",
+  "center": [
+   104.86246,
+   28.52297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152462",
+  "name": "铜鼓镇",
+  "parentDistrictAdcode": "511524",
+  "center": [
+   104.75173,
+   28.54429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152463",
+  "name": "花滩镇",
+  "parentDistrictAdcode": "511524",
+  "center": [
+   104.77146,
+   28.4967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152464",
+  "name": "铜锣镇",
+  "parentDistrictAdcode": "511524",
+  "center": [
+   104.86591,
+   28.476
+  ],
+  "radiusMeters": 3000
+ }
+]

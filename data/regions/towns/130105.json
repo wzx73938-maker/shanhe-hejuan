@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "13010550",
+  "name": "杜北街道",
+  "parentDistrictAdcode": "130105",
+  "center": [
+   114.43729,
+   38.12746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010551",
+  "name": "大郭街道",
+  "parentDistrictAdcode": "130105",
+  "center": [
+   114.41401,
+   38.07441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010552",
+  "name": "西三庄街道",
+  "parentDistrictAdcode": "130105",
+  "center": [
+   114.45198,
+   38.07985
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "63222250",
+  "name": "央隆乡",
+  "parentDistrictAdcode": "632222",
+  "center": [
+   98.41563,
+   38.81643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222251",
+  "name": "阿柔乡",
+  "parentDistrictAdcode": "632222",
+  "center": [
+   100.43976,
+   38.06432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222252",
+  "name": "峨堡镇",
+  "parentDistrictAdcode": "632222",
+  "center": [
+   100.93593,
+   37.96823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222253",
+  "name": "扎麻什乡",
+  "parentDistrictAdcode": "632222",
+  "center": [
+   100.05692,
+   38.21451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222254",
+  "name": "默勒镇",
+  "parentDistrictAdcode": "632222",
+  "center": [
+   100.57946,
+   37.71825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222255",
+  "name": "野牛沟乡",
+  "parentDistrictAdcode": "632222",
+  "center": [
+   99.54277,
+   38.4567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222256",
+  "name": "八宝镇",
+  "parentDistrictAdcode": "632222",
+  "center": [
+   100.24515,
+   38.18325
+  ],
+  "radiusMeters": 3000
+ }
+]

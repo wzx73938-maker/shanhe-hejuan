@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "15090250",
+  "name": "常青街道",
+  "parentDistrictAdcode": "150902",
+  "center": [
+   113.13959,
+   41.02662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15090251",
+  "name": "泉山街道",
+  "parentDistrictAdcode": "150902",
+  "center": [
+   113.13705,
+   40.98168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15090252",
+  "name": "前进路街道",
+  "parentDistrictAdcode": "150902",
+  "center": [
+   113.12731,
+   41.03501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15090253",
+  "name": "马莲渠乡",
+  "parentDistrictAdcode": "150902",
+  "center": [
+   113.10555,
+   41.07232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15090254",
+  "name": "桥西街道",
+  "parentDistrictAdcode": "150902",
+  "center": [
+   113.07642,
+   41.02997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15090255",
+  "name": "虎山街道",
+  "parentDistrictAdcode": "150902",
+  "center": [
+   113.14162,
+   41.01505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15090256",
+  "name": "新华街街道",
+  "parentDistrictAdcode": "150902",
+  "center": [
+   113.07468,
+   41.02495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15090257",
+  "name": "桥东街道",
+  "parentDistrictAdcode": "150902",
+  "center": [
+   113.11506,
+   41.03444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15090258",
+  "name": "白海子镇",
+  "parentDistrictAdcode": "150902",
+  "center": [
+   113.20681,
+   41.02217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15090259",
+  "name": "新体路街道",
+  "parentDistrictAdcode": "150902",
+  "center": [
+   113.11207,
+   41.03578
+  ],
+  "radiusMeters": 3000
+ }
+]

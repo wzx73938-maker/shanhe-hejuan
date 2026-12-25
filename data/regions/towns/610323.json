@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "61032350",
+  "name": "枣林镇",
+  "parentDistrictAdcode": "610323",
+  "center": [
+   107.7025,
+   34.36263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032351",
+  "name": "蔡家坡镇",
+  "parentDistrictAdcode": "610323",
+  "center": [
+   107.61834,
+   34.3123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032352",
+  "name": "益店镇",
+  "parentDistrictAdcode": "610323",
+  "center": [
+   107.75829,
+   34.40309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032353",
+  "name": "故郡镇",
+  "parentDistrictAdcode": "610323",
+  "center": [
+   107.69669,
+   34.43859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032354",
+  "name": "雍川镇",
+  "parentDistrictAdcode": "610323",
+  "center": [
+   107.63963,
+   34.36536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032355",
+  "name": "青化镇",
+  "parentDistrictAdcode": "610323",
+  "center": [
+   107.84185,
+   34.42394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032356",
+  "name": "凤鸣镇",
+  "parentDistrictAdcode": "610323",
+  "center": [
+   107.62843,
+   34.44307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032357",
+  "name": "蒲村镇",
+  "parentDistrictAdcode": "610323",
+  "center": [
+   107.75851,
+   34.47094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032358",
+  "name": "京当镇",
+  "parentDistrictAdcode": "610323",
+  "center": [
+   107.82849,
+   34.48861
+  ],
+  "radiusMeters": 3000
+ }
+]

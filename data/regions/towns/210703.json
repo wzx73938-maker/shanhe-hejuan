@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "21070350",
+  "name": "锦铁街道",
+  "parentDistrictAdcode": "210703",
+  "center": [
+   121.15029,
+   41.11959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070351",
+  "name": "菊园街道",
+  "parentDistrictAdcode": "210703",
+  "center": [
+   121.16577,
+   41.1058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070352",
+  "name": "康宁街道",
+  "parentDistrictAdcode": "210703",
+  "center": [
+   121.15301,
+   41.13087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070353",
+  "name": "凌安街道",
+  "parentDistrictAdcode": "210703",
+  "center": [
+   121.14272,
+   41.10935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070354",
+  "name": "榴花街道",
+  "parentDistrictAdcode": "210703",
+  "center": [
+   121.17448,
+   41.11819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070355",
+  "name": "龙江街道",
+  "parentDistrictAdcode": "210703",
+  "center": [
+   121.15024,
+   41.10882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070356",
+  "name": "马家街道",
+  "parentDistrictAdcode": "210703",
+  "center": [
+   121.17009,
+   41.13511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070357",
+  "name": "石桥子街道",
+  "parentDistrictAdcode": "210703",
+  "center": [
+   121.13748,
+   41.14095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070358",
+  "name": "铁新街道",
+  "parentDistrictAdcode": "210703",
+  "center": [
+   121.17774,
+   41.12708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070359",
+  "name": "正大街道",
+  "parentDistrictAdcode": "210703",
+  "center": [
+   121.13768,
+   41.12937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070360",
+  "name": "紫荆街道",
+  "parentDistrictAdcode": "210703",
+  "center": [
+   121.19785,
+   41.13166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21070361",
+  "name": "锦州北山农工商总公司",
+  "parentDistrictAdcode": "210703",
+  "center": [
+   121.22016,
+   41.13173
+  ],
+  "radiusMeters": 3000
+ }
+]

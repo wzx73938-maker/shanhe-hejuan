@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "51018350",
+  "name": "平乐镇",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.33688,
+   30.34427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018351",
+  "name": "卧龙",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.42028,
+   30.33588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018352",
+  "name": "羊安街道",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.70179,
+   30.39703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018353",
+  "name": "牟礼",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.67073,
+   30.34934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018354",
+  "name": "宝林",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.50335,
+   30.38138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018355",
+  "name": "夹关镇",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.22214,
+   30.25626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018356",
+  "name": "高埂街道",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.62291,
+   30.40307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018357",
+  "name": "冉义",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.66245,
+   30.43247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018358",
+  "name": "临济镇",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.29111,
+   30.26444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018359",
+  "name": "南宝",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.18091,
+   30.40866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018360",
+  "name": "孔明街道",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.3993,
+   30.37439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018361",
+  "name": "道佐",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.28358,
+   30.30961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018362",
+  "name": "水口",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.29921,
+   30.45146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018363",
+  "name": "大同镇",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.33799,
+   30.50043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018364",
+  "name": "桑园镇",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.45991,
+   30.47554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018365",
+  "name": "茶园",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.42228,
+   30.52035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018366",
+  "name": "南宝山镇",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.25898,
+   30.40188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018367",
+  "name": "火井镇",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.23942,
+   30.382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018368",
+  "name": "高何",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.15819,
+   30.32315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018369",
+  "name": "天台山镇",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.158,
+   30.32365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018370",
+  "name": "文君街道",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.46455,
+   30.40437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018371",
+  "name": "临邛街道",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.478,
+   30.40732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018372",
+  "name": "前进",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.54177,
+   30.40084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018373",
+  "name": "固驿街道",
+  "parentDistrictAdcode": "510183",
+  "center": [
+   103.58449,
+   30.3815
+  ],
+  "radiusMeters": 3000
+ }
+]

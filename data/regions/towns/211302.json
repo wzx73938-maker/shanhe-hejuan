@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "21130250",
+  "name": "桃花吐镇",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.5752,
+   41.68181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130251",
+  "name": "他拉皋镇",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.51046,
+   41.62687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130252",
+  "name": "柳城镇",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.42275,
+   41.53666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130253",
+  "name": "长宝营子乡",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.56181,
+   41.60773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130254",
+  "name": "孙家湾镇",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.48515,
+   41.49542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130255",
+  "name": "光明街道",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.44477,
+   41.5711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130256",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.45103,
+   41.59317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130257",
+  "name": "凌凤街道",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.46921,
+   41.56314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130258",
+  "name": "凌河街道",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.46897,
+   41.60314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130259",
+  "name": "龙山街道",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.44841,
+   41.54711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130260",
+  "name": "双塔街道",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.45548,
+   41.57224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130261",
+  "name": "前进街道",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.44398,
+   41.5853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130262",
+  "name": "燕北街道",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.46992,
+   41.58905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130263",
+  "name": "燕都街道",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.50125,
+   41.6061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130264",
+  "name": "站南街道",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.43335,
+   41.56166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130265",
+  "name": "海龙街道",
+  "parentDistrictAdcode": "211302",
+  "center": [
+   120.41734,
+   41.5643
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "44140250",
+  "name": "金山街道",
+  "parentDistrictAdcode": "441402",
+  "center": [
+   116.13295,
+   24.31284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140251",
+  "name": "三角镇",
+  "parentDistrictAdcode": "441402",
+  "center": [
+   116.11549,
+   24.2658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140252",
+  "name": "长沙镇",
+  "parentDistrictAdcode": "441402",
+  "center": [
+   116.12608,
+   24.21315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140253",
+  "name": "西阳镇",
+  "parentDistrictAdcode": "441402",
+  "center": [
+   116.20118,
+   24.27825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140254",
+  "name": "江南街道",
+  "parentDistrictAdcode": "441402",
+  "center": [
+   116.13448,
+   24.2917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140255",
+  "name": "西郊街道",
+  "parentDistrictAdcode": "441402",
+  "center": [
+   116.09964,
+   24.30856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140256",
+  "name": "城北镇",
+  "parentDistrictAdcode": "441402",
+  "center": [
+   116.10026,
+   24.3261
+  ],
+  "radiusMeters": 3000
+ }
+]

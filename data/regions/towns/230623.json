@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "23062350",
+  "name": "东兴乡",
+  "parentDistrictAdcode": "230623",
+  "center": [
+   125.03098,
+   47.26869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062351",
+  "name": "宏伟乡",
+  "parentDistrictAdcode": "230623",
+  "center": [
+   124.91816,
+   47.21912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062352",
+  "name": "红旗镇",
+  "parentDistrictAdcode": "230623",
+  "center": [
+   124.6812,
+   47.03331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062353",
+  "name": "花园镇",
+  "parentDistrictAdcode": "230623",
+  "center": [
+   124.92243,
+   46.98191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062354",
+  "name": "鹤鸣湖镇",
+  "parentDistrictAdcode": "230623",
+  "center": [
+   124.72138,
+   47.23361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062355",
+  "name": "四合乡",
+  "parentDistrictAdcode": "230623",
+  "center": [
+   124.88455,
+   47.31106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062356",
+  "name": "四季青镇",
+  "parentDistrictAdcode": "230623",
+  "center": [
+   125.01319,
+   47.13605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062357",
+  "name": "国营苇场",
+  "parentDistrictAdcode": "230623",
+  "center": [
+   124.45936,
+   47.07555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23062358",
+  "name": "巨浪牧场",
+  "parentDistrictAdcode": "230623",
+  "center": [
+   124.67813,
+   47.07454
+  ],
+  "radiusMeters": 3000
+ }
+]

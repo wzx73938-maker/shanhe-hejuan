@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "13020350",
+  "name": "韩城镇",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.05483,
+   39.64046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020351",
+  "name": "果园镇",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.12936,
+   39.63064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020352",
+  "name": "乔屯街道",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.2032,
+   39.62601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020353",
+  "name": "文化路街道",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.16928,
+   39.64112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020354",
+  "name": "东新村街道",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.22297,
+   39.63623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020355",
+  "name": "缸窑街道",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.21068,
+   39.66319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020356",
+  "name": "机场路街道",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.16656,
+   39.65261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020357",
+  "name": "河北路街道",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.20102,
+   39.68478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020358",
+  "name": "龙东街道",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.20003,
+   39.67415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020359",
+  "name": "大里街道",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.15191,
+   39.62851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020360",
+  "name": "光明街道",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.12987,
+   39.62767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020361",
+  "name": "翔云道街道",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.15839,
+   39.65655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020362",
+  "name": "郑庄子镇",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.20773,
+   39.70087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020363",
+  "name": "钓鱼台街道",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.20784,
+   39.65225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020364",
+  "name": "唐山高新技术产业开发区",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.1783,
+   39.6764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020365",
+  "name": "高新区街道",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.17981,
+   39.67559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020366",
+  "name": "庆北办事处",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.17456,
+   39.69522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020367",
+  "name": "街道办事处",
+  "parentDistrictAdcode": "130203",
+  "center": [
+   118.17968,
+   39.67568
+  ],
+  "radiusMeters": 3000
+ }
+]

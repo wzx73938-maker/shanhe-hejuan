@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "41050650",
+  "name": "东风乡",
+  "parentDistrictAdcode": "410506",
+  "center": [
+   114.29967,
+   36.09082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050651",
+  "name": "马投涧镇",
+  "parentDistrictAdcode": "410506",
+  "center": [
+   114.25694,
+   36.01057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050652",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "410506",
+  "center": [
+   114.18254,
+   36.0628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050653",
+  "name": "太行小区街道",
+  "parentDistrictAdcode": "410506",
+  "center": [
+   114.3197,
+   36.09296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050654",
+  "name": "田村街道",
+  "parentDistrictAdcode": "410506",
+  "center": [
+   114.34167,
+   35.99009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050655",
+  "name": "文昌大道街道",
+  "parentDistrictAdcode": "410506",
+  "center": [
+   114.33381,
+   36.07349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050656",
+  "name": "文明大道街道",
+  "parentDistrictAdcode": "410506",
+  "center": [
+   114.3165,
+   36.08676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050657",
+  "name": "彰武街道",
+  "parentDistrictAdcode": "410506",
+  "center": [
+   114.13519,
+   36.09985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41050658",
+  "name": "中州路街道",
+  "parentDistrictAdcode": "410506",
+  "center": [
+   114.30407,
+   36.10411
+  ],
+  "radiusMeters": 3000
+ }
+]

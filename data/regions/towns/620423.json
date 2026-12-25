@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "62042350",
+  "name": "芦阳镇",
+  "parentDistrictAdcode": "620423",
+  "center": [
+   104.15725,
+   37.14124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042351",
+  "name": "寺滩镇",
+  "parentDistrictAdcode": "620423",
+  "center": [
+   103.9575,
+   37.1876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042352",
+  "name": "喜泉镇",
+  "parentDistrictAdcode": "620423",
+  "center": [
+   104.0291,
+   37.07917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042353",
+  "name": "草窝滩镇",
+  "parentDistrictAdcode": "620423",
+  "center": [
+   104.10639,
+   37.27171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042354",
+  "name": "上沙沃镇",
+  "parentDistrictAdcode": "620423",
+  "center": [
+   104.03598,
+   37.41336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042355",
+  "name": "红水镇",
+  "parentDistrictAdcode": "620423",
+  "center": [
+   103.91268,
+   37.54609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042356",
+  "name": "正路镇",
+  "parentDistrictAdcode": "620423",
+  "center": [
+   103.69626,
+   36.89489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042357",
+  "name": "中泉镇",
+  "parentDistrictAdcode": "620423",
+  "center": [
+   104.2417,
+   36.80911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042358",
+  "name": "五佛乡",
+  "parentDistrictAdcode": "620423",
+  "center": [
+   104.28999,
+   37.17233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042359",
+  "name": "漫水滩乡",
+  "parentDistrictAdcode": "620423",
+  "center": [
+   104.0106,
+   37.49967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042360",
+  "name": "条山农场",
+  "parentDistrictAdcode": "620423",
+  "center": [
+   104.05785,
+   37.20456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62042361",
+  "name": "一条山镇",
+  "parentDistrictAdcode": "620423",
+  "center": [
+   104.07388,
+   37.19794
+  ],
+  "radiusMeters": 3000
+ }
+]

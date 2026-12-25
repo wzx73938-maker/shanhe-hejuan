@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "32092150",
+  "name": "陈家港镇",
+  "parentDistrictAdcode": "320921",
+  "center": [
+   119.81203,
+   34.37918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092151",
+  "name": "南河镇",
+  "parentDistrictAdcode": "320921",
+  "center": [
+   119.76883,
+   34.23293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092152",
+  "name": "双港镇",
+  "parentDistrictAdcode": "320921",
+  "center": [
+   119.68468,
+   34.26195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092153",
+  "name": "大有镇",
+  "parentDistrictAdcode": "320921",
+  "center": [
+   119.92895,
+   34.20806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092154",
+  "name": "小尖镇",
+  "parentDistrictAdcode": "320921",
+  "center": [
+   119.66387,
+   34.12375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092155",
+  "name": "运河镇",
+  "parentDistrictAdcode": "320921",
+  "center": [
+   119.72645,
+   34.07703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092156",
+  "name": "黄圩镇",
+  "parentDistrictAdcode": "320921",
+  "center": [
+   119.61839,
+   33.99668
+  ],
+  "radiusMeters": 3000
+ }
+]

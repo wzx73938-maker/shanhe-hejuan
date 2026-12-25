@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "43011250",
+  "name": "丁字湾街道",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.90276,
+   28.37176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011251",
+  "name": "乔口镇",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.7362,
+   28.5052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011252",
+  "name": "茶亭镇",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.92692,
+   28.49538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011253",
+  "name": "桥驿镇",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.93144,
+   28.40893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011254",
+  "name": "靖港镇",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.79451,
+   28.46032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011255",
+  "name": "铜官街道",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.80994,
+   28.4751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011256",
+  "name": "白箬铺镇",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.75082,
+   28.20256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011257",
+  "name": "雷锋街道",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.84676,
+   28.20213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011258",
+  "name": "乌山街道",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.7558,
+   28.32634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011259",
+  "name": "星城",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.87742,
+   28.32749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011260",
+  "name": "高塘岭街道",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.814,
+   28.37416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011261",
+  "name": "白沙洲街道",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.86493,
+   28.31333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011262",
+  "name": "大泽湖街道",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.87776,
+   28.31749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011263",
+  "name": "月亮岛街道",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.92646,
+   28.29119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011264",
+  "name": "金山桥街道",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.83385,
+   28.26337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011265",
+  "name": "黄金园街道",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.82595,
+   28.27429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011266",
+  "name": "白马街道",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.80111,
+   28.2326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43011267",
+  "name": "望城经开区",
+  "parentDistrictAdcode": "430112",
+  "center": [
+   112.84991,
+   28.32652
+  ],
+  "radiusMeters": 3000
+ }
+]

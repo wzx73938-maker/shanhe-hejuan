@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "37132950",
+  "name": "店头镇",
+  "parentDistrictAdcode": "371329",
+  "center": [
+   118.59872,
+   34.82617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132951",
+  "name": "玉山镇",
+  "parentDistrictAdcode": "371329",
+  "center": [
+   118.82803,
+   34.96215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132952",
+  "name": "青云镇",
+  "parentDistrictAdcode": "371329",
+  "center": [
+   118.66673,
+   35.03187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132953",
+  "name": "大兴镇",
+  "parentDistrictAdcode": "371329",
+  "center": [
+   118.70895,
+   34.79214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132954",
+  "name": "郑山街道",
+  "parentDistrictAdcode": "371329",
+  "center": [
+   118.62287,
+   34.92479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132955",
+  "name": "临沭街道",
+  "parentDistrictAdcode": "371329",
+  "center": [
+   118.65186,
+   34.92122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132956",
+  "name": "曹庄镇",
+  "parentDistrictAdcode": "371329",
+  "center": [
+   118.51713,
+   34.84262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132957",
+  "name": "白旄",
+  "parentDistrictAdcode": "371329",
+  "center": [
+   118.59651,
+   35.01047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132958",
+  "name": "石门镇",
+  "parentDistrictAdcode": "371329",
+  "center": [
+   118.59106,
+   34.73496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132959",
+  "name": "蛟龙镇",
+  "parentDistrictAdcode": "371329",
+  "center": [
+   118.73747,
+   34.86668
+  ],
+  "radiusMeters": 3000
+ }
+]

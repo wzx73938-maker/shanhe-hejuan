@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "45020250",
+  "name": "河东街道",
+  "parentDistrictAdcode": "450202",
+  "center": [
+   109.43289,
+   24.35992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020251",
+  "name": "静兰街道",
+  "parentDistrictAdcode": "450202",
+  "center": [
+   109.46147,
+   24.32388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020252",
+  "name": "潭中街道",
+  "parentDistrictAdcode": "450202",
+  "center": [
+   109.43666,
+   24.3294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020253",
+  "name": "中南街道",
+  "parentDistrictAdcode": "450202",
+  "center": [
+   109.40663,
+   24.31442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020254",
+  "name": "城中街道",
+  "parentDistrictAdcode": "450202",
+  "center": [
+   109.41187,
+   24.31309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020255",
+  "name": "公园街道",
+  "parentDistrictAdcode": "450202",
+  "center": [
+   109.41904,
+   24.31715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020256",
+  "name": "沿江街道",
+  "parentDistrictAdcode": "450202",
+  "center": [
+   109.43102,
+   24.34264
+  ],
+  "radiusMeters": 3000
+ }
+]

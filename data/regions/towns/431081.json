@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "43108150",
+  "name": "黄草镇",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.50241,
+   25.66294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43108151",
+  "name": "兴宁镇",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.40884,
+   25.96695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43108152",
+  "name": "东江街道",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.25895,
+   25.94979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43108153",
+  "name": "鲤鱼江",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.22254,
+   25.94191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43108154",
+  "name": "唐洞街道",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.23068,
+   25.9726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43108155",
+  "name": "汤溪镇",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.67189,
+   26.20048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43108156",
+  "name": "州门司镇",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.5394,
+   26.09479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43108157",
+  "name": "蓼江镇",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.27554,
+   26.0748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43108158",
+  "name": "三都镇",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.27325,
+   26.02968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43108159",
+  "name": "回龙山乡",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.35553,
+   26.07666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43108160",
+  "name": "清江镇",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.30246,
+   25.7363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43108161",
+  "name": "滁口镇",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.37816,
+   25.68443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43108162",
+  "name": "青腰",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.57748,
+   25.99265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43108163",
+  "name": "八面山乡",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.57884,
+   25.99313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43108164",
+  "name": "白廊镇",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.4003,
+   25.91678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43108165",
+  "name": "程水",
+  "parentDistrictAdcode": "431081",
+  "center": [
+   113.22509,
+   25.97192
+  ],
+  "radiusMeters": 3000
+ }
+]

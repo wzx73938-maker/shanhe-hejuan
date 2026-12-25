@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "65292750",
+  "name": "阿克托海乡 ئاقتوقاي",
+  "parentDistrictAdcode": "652927",
+  "center": [
+   79.26044,
+   41.22127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292751",
+  "name": "奥特贝希乡 ئوتبېشى",
+  "parentDistrictAdcode": "652927",
+  "center": [
+   79.14594,
+   41.18381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292752",
+  "name": "亚曼苏乡 يامانسۇ / جامانسۇۇ",
+  "parentDistrictAdcode": "652927",
+  "center": [
+   79.09032,
+   41.21294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292753",
+  "name": "阿合雅镇 ئاقيار",
+  "parentDistrictAdcode": "652927",
+  "center": [
+   79.70913,
+   41.21037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292754",
+  "name": "阿恰塔格乡 ئاچىتاغ",
+  "parentDistrictAdcode": "652927",
+  "center": [
+   79.5716,
+   41.24639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292755",
+  "name": "亚科瑞克乡 ياكۆۋرۈك",
+  "parentDistrictAdcode": "652927",
+  "center": [
+   79.43137,
+   41.20712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292756",
+  "name": "前进镇 ئىماملىرىم",
+  "parentDistrictAdcode": "652927",
+  "center": [
+   79.46795,
+   41.27241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292757",
+  "name": "英阿瓦提乡 يېڭىئاۋات",
+  "parentDistrictAdcode": "652927",
+  "center": [
+   79.48927,
+   41.41547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292758",
+  "name": "永宁镇",
+  "parentDistrictAdcode": "652927",
+  "center": [
+   79.47674,
+   41.40841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65292759",
+  "name": "乌什镇 ئۇچتۇرپان بازىرى",
+  "parentDistrictAdcode": "652927",
+  "center": [
+   79.23334,
+   41.2153
+  ],
+  "radiusMeters": 3000
+ }
+]

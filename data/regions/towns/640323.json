@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "64032350",
+  "name": "高沙窝镇",
+  "parentDistrictAdcode": "640323",
+  "center": [
+   107.04343,
+   38.0036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032351",
+  "name": "惠安堡镇",
+  "parentDistrictAdcode": "640323",
+  "center": [
+   106.67022,
+   37.45361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032352",
+  "name": "王乐井乡",
+  "parentDistrictAdcode": "640323",
+  "center": [
+   107.15205,
+   37.77954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032353",
+  "name": "大水坑镇",
+  "parentDistrictAdcode": "640323",
+  "center": [
+   106.95979,
+   37.4414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032354",
+  "name": "青山乡",
+  "parentDistrictAdcode": "640323",
+  "center": [
+   107.17704,
+   37.56635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032355",
+  "name": "麻黄山乡",
+  "parentDistrictAdcode": "640323",
+  "center": [
+   107.10827,
+   37.17546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032356",
+  "name": "冯记沟乡",
+  "parentDistrictAdcode": "640323",
+  "center": [
+   106.86471,
+   37.67878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032357",
+  "name": "花马池镇",
+  "parentDistrictAdcode": "640323",
+  "center": [
+   107.39543,
+   37.79113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64032358",
+  "name": "盐州路街道",
+  "parentDistrictAdcode": "640323",
+  "center": [
+   107.40625,
+   37.77948
+  ],
+  "radiusMeters": 3000
+ }
+]

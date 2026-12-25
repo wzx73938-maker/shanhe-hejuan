@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "23052150",
+  "name": "升昌镇",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   131.40214,
+   46.71363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052151",
+  "name": "丰乐镇",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   130.8726,
+   46.81651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052152",
+  "name": "集贤镇",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   131.248,
+   46.81518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052153",
+  "name": "太平镇",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   130.70266,
+   46.76289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052154",
+  "name": "兴安乡",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   131.02901,
+   46.84935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052155",
+  "name": "腰屯乡",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   131.40029,
+   46.83647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052156",
+  "name": "永安乡",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   131.24701,
+   46.87091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052157",
+  "name": "丰乐林场",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   130.89555,
+   46.74061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052158",
+  "name": "二九一农场",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   131.44154,
+   46.88641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052159",
+  "name": "升平煤矿",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   131.20292,
+   46.79263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052160",
+  "name": "峻山林场",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   131.03847,
+   46.73144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052161",
+  "name": "果树示范场",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   131.09423,
+   46.68837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052162",
+  "name": "爱林林场",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   131.4415,
+   46.63599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052163",
+  "name": "种畜场",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   131.17767,
+   46.80408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052164",
+  "name": "腰屯林场",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   131.38285,
+   46.80292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052165",
+  "name": "良种场",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   131.11306,
+   46.76886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052166",
+  "name": "东荣街道",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   131.41942,
+   46.93437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052167",
+  "name": "福利镇",
+  "parentDistrictAdcode": "230521",
+  "center": [
+   131.1254,
+   46.73607
+  ],
+  "radiusMeters": 3000
+ }
+]

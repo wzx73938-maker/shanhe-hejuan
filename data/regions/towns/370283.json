@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "37028350",
+  "name": "大泽山镇",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   119.92158,
+   36.98784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028351",
+  "name": "旧店镇",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   120.20559,
+   36.99316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028352",
+  "name": "新河化工园区",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   119.61455,
+   36.98302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028353",
+  "name": "新河镇",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   119.71192,
+   36.99436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028354",
+  "name": "店子镇",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   119.86744,
+   36.90117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028355",
+  "name": "凤台街道",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   120.01662,
+   36.76369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028356",
+  "name": "白沙河街道",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   120.10129,
+   36.75417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028357",
+  "name": "东阁街道",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   120.0096,
+   36.79328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028358",
+  "name": "同和街道",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   119.93545,
+   36.74085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028359",
+  "name": "李园街道",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   119.9366,
+   36.79261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028360",
+  "name": "蓼兰镇",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   119.88417,
+   36.67249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028361",
+  "name": "崔家集镇",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   119.71979,
+   36.62643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028362",
+  "name": "南村镇",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   120.13261,
+   36.53174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028363",
+  "name": "田庄镇",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   119.74539,
+   36.79753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028364",
+  "name": "明村镇",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   119.64718,
+   36.7569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028365",
+  "name": "古岘镇",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   120.2256,
+   36.73444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028366",
+  "name": "仁兆镇",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   120.20216,
+   36.63867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028367",
+  "name": "云山镇",
+  "parentDistrictAdcode": "370283",
+  "center": [
+   120.20737,
+   36.82645
+  ],
+  "radiusMeters": 3000
+ }
+]

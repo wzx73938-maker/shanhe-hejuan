@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "37050350",
+  "name": "新户镇",
+  "parentDistrictAdcode": "370503",
+  "center": [
+   118.29694,
+   37.98736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050351",
+  "name": "义和镇",
+  "parentDistrictAdcode": "370503",
+  "center": [
+   118.35497,
+   37.89153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050352",
+  "name": "孤岛镇",
+  "parentDistrictAdcode": "370503",
+  "center": [
+   118.80146,
+   37.85891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050353",
+  "name": "仙河镇",
+  "parentDistrictAdcode": "370503",
+  "center": [
+   118.86299,
+   37.93993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050354",
+  "name": "河口街道",
+  "parentDistrictAdcode": "370503",
+  "center": [
+   118.50958,
+   37.8967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050355",
+  "name": "六合街道",
+  "parentDistrictAdcode": "370503",
+  "center": [
+   118.54731,
+   37.8216
+  ],
+  "radiusMeters": 3000
+ }
+]

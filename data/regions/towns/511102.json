@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "51110250",
+  "name": "茅桥镇",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.88321,
+   29.52966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110251",
+  "name": "安谷镇",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.69325,
+   29.51231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110252",
+  "name": "青平镇",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.92864,
+   29.60731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110253",
+  "name": "白马镇",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.95709,
+   29.67382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110254",
+  "name": "土主镇",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.84888,
+   29.65548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110255",
+  "name": "剑峰镇",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.87378,
+   29.69942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110256",
+  "name": "全福街道",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.80208,
+   29.61655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110257",
+  "name": "大佛街道",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.77767,
+   29.54669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110258",
+  "name": "车子",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.74135,
+   29.53181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110259",
+  "name": "水口镇",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.67863,
+   29.55418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110260",
+  "name": "罗汉",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.63204,
+   29.51207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110261",
+  "name": "临江",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.56177,
+   29.51076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110262",
+  "name": "平兴镇",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.61149,
+   29.55782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110263",
+  "name": "苏稽镇",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.66388,
+   29.59156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110264",
+  "name": "杨湾",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.66544,
+   29.62919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110265",
+  "name": "棉竹镇",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.6931,
+   29.62706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110266",
+  "name": "牟子镇",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.77002,
+   29.63436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110267",
+  "name": "关庙",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.77535,
+   29.66139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110268",
+  "name": "悦来镇",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.74464,
+   29.71429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110269",
+  "name": "柏杨街道",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.75718,
+   29.58938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110270",
+  "name": "绿心街道",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.7376,
+   29.55686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110271",
+  "name": "通江街道",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.74722,
+   29.6105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51110272",
+  "name": "海棠街道",
+  "parentDistrictAdcode": "511102",
+  "center": [
+   103.76165,
+   29.5625
+  ],
+  "radiusMeters": 3000
+ }
+]

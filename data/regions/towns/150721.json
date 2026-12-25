@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "15072150",
+  "name": "查巴奇乡",
+  "parentDistrictAdcode": "150721",
+  "center": [
+   123.07899,
+   48.52446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072151",
+  "name": "霍尔奇镇",
+  "parentDistrictAdcode": "150721",
+  "center": [
+   123.33564,
+   48.34055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072152",
+  "name": "新发朝鲜族乡 ᠰᠢᠨᠹᠠ 신발향",
+  "parentDistrictAdcode": "150721",
+  "center": [
+   123.42751,
+   48.14326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072153",
+  "name": "音河乡",
+  "parentDistrictAdcode": "150721",
+  "center": [
+   123.02027,
+   48.03087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072154",
+  "name": "亚东镇",
+  "parentDistrictAdcode": "150721",
+  "center": [
+   123.80187,
+   48.5057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072155",
+  "name": "那吉镇",
+  "parentDistrictAdcode": "150721",
+  "center": [
+   123.45111,
+   48.12361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072156",
+  "name": "得力其尔鄂温克族乡",
+  "parentDistrictAdcode": "150721",
+  "center": [
+   123.71182,
+   48.6404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072157",
+  "name": "复兴镇",
+  "parentDistrictAdcode": "150721",
+  "center": [
+   123.26383,
+   48.20107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072158",
+  "name": "三岔河镇",
+  "parentDistrictAdcode": "150721",
+  "center": [
+   123.44927,
+   48.69075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072159",
+  "name": "向阳峪镇",
+  "parentDistrictAdcode": "150721",
+  "center": [
+   123.27181,
+   48.03323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072160",
+  "name": "兴安镇",
+  "parentDistrictAdcode": "150721",
+  "center": [
+   124.0311,
+   48.48709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072161",
+  "name": "六合镇",
+  "parentDistrictAdcode": "150721",
+  "center": [
+   123.78302,
+   48.33028
+  ],
+  "radiusMeters": 3000
+ }
+]

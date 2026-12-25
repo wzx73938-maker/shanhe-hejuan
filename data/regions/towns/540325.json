@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "54032550",
+  "name": "烟多镇",
+  "parentDistrictAdcode": "540325",
+  "center": [
+   97.56403,
+   30.65242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032551",
+  "name": "吉塘镇",
+  "parentDistrictAdcode": "540325",
+  "center": [
+   97.34663,
+   30.73554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032552",
+  "name": "新卡乡",
+  "parentDistrictAdcode": "540325",
+  "center": [
+   97.40713,
+   30.91448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032553",
+  "name": "阿孜乡",
+  "parentDistrictAdcode": "540325",
+  "center": [
+   98.17763,
+   30.23555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032554",
+  "name": "宗沙乡",
+  "parentDistrictAdcode": "540325",
+  "center": [
+   98.2087,
+   30.4899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032555",
+  "name": "荣周乡",
+  "parentDistrictAdcode": "540325",
+  "center": [
+   97.8373,
+   30.54584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032556",
+  "name": "察拉乡",
+  "parentDistrictAdcode": "540325",
+  "center": [
+   97.63676,
+   30.33835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032557",
+  "name": "香堆镇",
+  "parentDistrictAdcode": "540325",
+  "center": [
+   97.97428,
+   30.57032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032558",
+  "name": "卡贡乡",
+  "parentDistrictAdcode": "540325",
+  "center": [
+   97.50657,
+   30.62276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032559",
+  "name": "肯通乡",
+  "parentDistrictAdcode": "540325",
+  "center": [
+   97.66104,
+   31.03717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032560",
+  "name": "扩达乡",
+  "parentDistrictAdcode": "540325",
+  "center": [
+   97.85685,
+   30.80253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032561",
+  "name": "巴日乡",
+  "parentDistrictAdcode": "540325",
+  "center": [
+   97.96032,
+   30.28052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032562",
+  "name": "王卡乡",
+  "parentDistrictAdcode": "540325",
+  "center": [
+   97.64055,
+   30.84437
+  ],
+  "radiusMeters": 3000
+ }
+]

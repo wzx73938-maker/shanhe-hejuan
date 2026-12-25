@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "43061150",
+  "name": "许市镇",
+  "parentDistrictAdcode": "430611",
+  "center": [
+   112.81843,
+   29.57008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43061151",
+  "name": "钱粮湖镇",
+  "parentDistrictAdcode": "430611",
+  "center": [
+   112.69065,
+   29.44816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43061152",
+  "name": "广兴洲镇",
+  "parentDistrictAdcode": "430611",
+  "center": [
+   112.90551,
+   29.54548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43061153",
+  "name": "柳林洲街道",
+  "parentDistrictAdcode": "430611",
+  "center": [
+   113.00525,
+   29.44005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43061154",
+  "name": "良心堡镇",
+  "parentDistrictAdcode": "430611",
+  "center": [
+   112.74465,
+   29.35557
+  ],
+  "radiusMeters": 3000
+ }
+]

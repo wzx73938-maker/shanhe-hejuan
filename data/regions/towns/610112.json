@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "61011250",
+  "name": "未央宫街道",
+  "parentDistrictAdcode": "610112",
+  "center": [
+   108.90097,
+   34.29492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011251",
+  "name": "大明宫街道",
+  "parentDistrictAdcode": "610112",
+  "center": [
+   108.96426,
+   34.31174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011252",
+  "name": "张家堡街道",
+  "parentDistrictAdcode": "610112",
+  "center": [
+   108.94513,
+   34.32709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011253",
+  "name": "徐家湾街道",
+  "parentDistrictAdcode": "610112",
+  "center": [
+   108.96517,
+   34.34776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011254",
+  "name": "辛家庙街道",
+  "parentDistrictAdcode": "610112",
+  "center": [
+   109.00852,
+   34.3112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011255",
+  "name": "汉城街道",
+  "parentDistrictAdcode": "610112",
+  "center": [
+   108.91324,
+   34.3359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011256",
+  "name": "草滩街道",
+  "parentDistrictAdcode": "610112",
+  "center": [
+   108.96802,
+   34.38921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011257",
+  "name": "建章路街道",
+  "parentDistrictAdcode": "610112",
+  "center": [
+   108.84249,
+   34.33149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011258",
+  "name": "谭家街道",
+  "parentDistrictAdcode": "610112",
+  "center": [
+   108.9664,
+   34.34177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011259",
+  "name": "三桥街道",
+  "parentDistrictAdcode": "610112",
+  "center": [
+   108.83063,
+   34.29169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011260",
+  "name": "未央湖街道",
+  "parentDistrictAdcode": "610112",
+  "center": [
+   108.99005,
+   34.40069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011261",
+  "name": "六村堡街道",
+  "parentDistrictAdcode": "610112",
+  "center": [
+   108.87153,
+   34.32322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011262",
+  "name": "经开区",
+  "parentDistrictAdcode": "610112",
+  "center": [
+   108.92927,
+   34.36097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011263",
+  "name": "汉长安城遗址保护区",
+  "parentDistrictAdcode": "610112",
+  "center": [
+   108.8867,
+   34.3246
+  ],
+  "radiusMeters": 3000
+ }
+]

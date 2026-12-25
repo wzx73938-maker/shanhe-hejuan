@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "62072150",
+  "name": "红湾寺镇",
+  "parentDistrictAdcode": "620721",
+  "center": [
+   99.61675,
+   38.83806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072151",
+  "name": "马蹄藏族乡 མཱ་ཐིས།",
+  "parentDistrictAdcode": "620721",
+  "center": [
+   100.43061,
+   38.50786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072152",
+  "name": "大河乡",
+  "parentDistrictAdcode": "620721",
+  "center": [
+   99.50293,
+   39.00217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072153",
+  "name": "皇城镇",
+  "parentDistrictAdcode": "620721",
+  "center": [
+   101.81143,
+   37.90943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072154",
+  "name": "康乐镇",
+  "parentDistrictAdcode": "620721",
+  "center": [
+   99.91583,
+   38.96592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072155",
+  "name": "白银蒙古族乡 ᠪᠠᠶᠠᠨ",
+  "parentDistrictAdcode": "620721",
+  "center": [
+   99.92593,
+   38.96077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072156",
+  "name": "祁丰藏族乡 ཆུའུ་ཧྥིན།",
+  "parentDistrictAdcode": "620721",
+  "center": [
+   98.34979,
+   39.65285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62072157",
+  "name": "明花镇",
+  "parentDistrictAdcode": "620721",
+  "center": [
+   99.44839,
+   39.39007
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "37110250",
+  "name": "陈疃镇",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.26728,
+   35.50861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110251",
+  "name": "三庄镇",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.17791,
+   35.50379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110252",
+  "name": "后村镇",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.29464,
+   35.38564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110253",
+  "name": "南湖镇",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.34968,
+   35.48174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110254",
+  "name": "西湖镇",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.24047,
+   35.44963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110255",
+  "name": "两城街道",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.573,
+   35.57594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110256",
+  "name": "涛雒镇",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.37994,
+   35.27838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110257",
+  "name": "日照街道",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.45175,
+   35.43253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110258",
+  "name": "奎山街道",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.426,
+   35.37371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110259",
+  "name": "秦楼街道",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.5239,
+   35.46173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110260",
+  "name": "北京路街道",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.50497,
+   35.36596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110261",
+  "name": "石臼街道",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.54755,
+   35.39038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110262",
+  "name": "卧龙山街道",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.57281,
+   35.45896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110263",
+  "name": "河山镇",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.51059,
+   35.52476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110264",
+  "name": "山海天旅游度假区",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.56994,
+   35.44185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110265",
+  "name": "经济开发区",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.49327,
+   35.37104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110266",
+  "name": "日照高新区",
+  "parentDistrictAdcode": "371102",
+  "center": [
+   119.49692,
+   35.4636
+  ],
+  "radiusMeters": 3000
+ }
+]

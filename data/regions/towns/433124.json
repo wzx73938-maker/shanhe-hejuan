@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "43312450",
+  "name": "边城镇",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.27933,
+   28.50144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312451",
+  "name": "花垣镇",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.47352,
+   28.57941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312452",
+  "name": "石栏镇",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.42532,
+   28.41331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312453",
+  "name": "双龙镇",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.57009,
+   28.42844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312454",
+  "name": "麻栗场镇",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.49651,
+   28.43106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312455",
+  "name": "排碧",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.53793,
+   28.37986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312456",
+  "name": "排料",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.60876,
+   28.37272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312457",
+  "name": "雅酉镇",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.37995,
+   28.19803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312458",
+  "name": "猫儿乡",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.36034,
+   28.41855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312459",
+  "name": "民乐镇",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.30512,
+   28.38264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312460",
+  "name": "两河",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.29953,
+   28.3328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312461",
+  "name": "团结镇",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.38227,
+   28.54541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312462",
+  "name": "龙潭镇",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.39691,
+   28.48733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312463",
+  "name": "补抽乡",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.42486,
+   28.28978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312464",
+  "name": "吉卫镇",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.42287,
+   28.33029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312465",
+  "name": "长乐乡",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.54166,
+   28.54377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312466",
+  "name": "清水",
+  "parentDistrictAdcode": "433124",
+  "center": [
+   109.49397,
+   28.58953
+  ],
+  "radiusMeters": 3000
+ }
+]

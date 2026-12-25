@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "41010350",
+  "name": "长江路街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.64539,
+   34.71419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010351",
+  "name": "大学路街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.64687,
+   34.73922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010352",
+  "name": "德化街街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.66693,
+   34.75022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010353",
+  "name": "淮河路街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.63229,
+   34.72887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010354",
+  "name": "建中街街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.64815,
+   34.7322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010355",
+  "name": "解放路街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.66427,
+   34.75416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010356",
+  "name": "蜜蜂张街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.65409,
+   34.74988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010357",
+  "name": "铭功路街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.65727,
+   34.75659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010358",
+  "name": "嵩山路街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.64062,
+   34.69474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010359",
+  "name": "五里堡街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.63904,
+   34.75433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010360",
+  "name": "一马路街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.66284,
+   34.74606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010361",
+  "name": "侯寨街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.58834,
+   34.66732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010362",
+  "name": "马寨镇",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.53246,
+   34.71409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010363",
+  "name": "京广路街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.66683,
+   34.71061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010364",
+  "name": "福华街街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.65654,
+   34.73074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010365",
+  "name": "樱桃沟街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.58596,
+   34.62284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010366",
+  "name": "人和路街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.64864,
+   34.70036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010367",
+  "name": "金水源街道",
+  "parentDistrictAdcode": "410103",
+  "center": [
+   113.63097,
+   34.67778
+  ],
+  "radiusMeters": 3000
+ }
+]

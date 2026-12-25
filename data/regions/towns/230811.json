@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "23081150",
+  "name": "东风区",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.38343,
+   46.75056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081151",
+  "name": "敖其镇",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.1011,
+   46.74505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081152",
+  "name": "莲江口镇",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.31963,
+   46.86436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081153",
+  "name": "平安乡",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.31959,
+   46.86847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081154",
+  "name": "四丰镇",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.35285,
+   46.75905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081155",
+  "name": "长发镇",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.47581,
+   46.73601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081156",
+  "name": "长青乡",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.30374,
+   46.79738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081157",
+  "name": "大来镇",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   129.9515,
+   46.68334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081158",
+  "name": "佳西街道",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.27803,
+   46.80701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081159",
+  "name": "群胜乡",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.15687,
+   46.65032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081160",
+  "name": "望江镇",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.16888,
+   46.85508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081161",
+  "name": "西格木镇",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.27268,
+   46.74872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081162",
+  "name": "沿江镇",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.21773,
+   46.79437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081163",
+  "name": "友谊街道",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.32317,
+   46.79435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081164",
+  "name": "汤原农场",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.05722,
+   46.91187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081165",
+  "name": "郊区农垦",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.28947,
+   46.88354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23081166",
+  "name": "建国镇",
+  "parentDistrictAdcode": "230811",
+  "center": [
+   130.55652,
+   46.87816
+  ],
+  "radiusMeters": 3000
+ }
+]

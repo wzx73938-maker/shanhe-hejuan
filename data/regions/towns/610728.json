@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "61072850",
+  "name": "巴山镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   108.11616,
+   32.25539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072851",
+  "name": "盐场镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   107.96082,
+   32.19319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072852",
+  "name": "小洋镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   107.93813,
+   32.48644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072853",
+  "name": "杨家河镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   107.886,
+   32.71486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072854",
+  "name": "青水镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   107.75454,
+   32.64197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072855",
+  "name": "碾子镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   108.20467,
+   32.66331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072856",
+  "name": "黎坝镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   107.75409,
+   32.3939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072857",
+  "name": "三元镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   107.72525,
+   32.45576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072858",
+  "name": "渔渡镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   107.99881,
+   32.31956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072859",
+  "name": "观音镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   108.0872,
+   32.48798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072860",
+  "name": "长岭镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   107.82794,
+   32.41077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072861",
+  "name": "大池镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   107.57238,
+   32.526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072862",
+  "name": "简池镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   107.55493,
+   32.43489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072863",
+  "name": "永乐镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   107.48398,
+   32.46526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072864",
+  "name": "仁村镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   107.82357,
+   32.31319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072865",
+  "name": "赤南镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   107.89697,
+   32.25604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072866",
+  "name": "巴庙镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   108.19653,
+   32.52653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072867",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   108.04055,
+   32.58897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072868",
+  "name": "平安镇",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   107.9913,
+   32.73079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072869",
+  "name": "泾洋街道",
+  "parentDistrictAdcode": "610728",
+  "center": [
+   107.89725,
+   32.53349
+  ],
+  "radiusMeters": 3000
+ }
+]

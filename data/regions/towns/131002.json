@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "13100250",
+  "name": "廊坊高新技术产业开发区",
+  "parentDistrictAdcode": "131002",
+  "center": [
+   116.76943,
+   39.26836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100251",
+  "name": "永华道街道",
+  "parentDistrictAdcode": "131002",
+  "center": [
+   116.69141,
+   39.50705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100252",
+  "name": "银河南路街道",
+  "parentDistrictAdcode": "131002",
+  "center": [
+   116.70184,
+   39.5042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100253",
+  "name": "东沽港镇",
+  "parentDistrictAdcode": "131002",
+  "center": [
+   116.83832,
+   39.17856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100254",
+  "name": "仇庄镇",
+  "parentDistrictAdcode": "131002",
+  "center": [
+   116.74192,
+   39.37086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100255",
+  "name": "光明西道街道",
+  "parentDistrictAdcode": "131002",
+  "center": [
+   116.69862,
+   39.5142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100256",
+  "name": "龙港经济开发区",
+  "parentDistrictAdcode": "131002",
+  "center": [
+   116.85333,
+   39.17798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100257",
+  "name": "安次经济开发区",
+  "parentDistrictAdcode": "131002",
+  "center": [
+   116.66477,
+   39.47731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100258",
+  "name": "葛渔城镇",
+  "parentDistrictAdcode": "131002",
+  "center": [
+   116.83274,
+   39.25154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100259",
+  "name": "码头镇",
+  "parentDistrictAdcode": "131002",
+  "center": [
+   116.76841,
+   39.30463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100260",
+  "name": "落垡镇",
+  "parentDistrictAdcode": "131002",
+  "center": [
+   116.80231,
+   39.41987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100261",
+  "name": "调河头镇",
+  "parentDistrictAdcode": "131002",
+  "center": [
+   116.72014,
+   39.27698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13100262",
+  "name": "杨税务镇",
+  "parentDistrictAdcode": "131002",
+  "center": [
+   116.68157,
+   39.4651
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "43068150",
+  "name": "神鼎山镇",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   113.14598,
+   28.65499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068151",
+  "name": "弼时镇",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   113.1497,
+   28.52342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068152",
+  "name": "白水镇",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   113.05274,
+   28.662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068153",
+  "name": "古培镇",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   113.07288,
+   28.77772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068154",
+  "name": "长乐镇",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   113.28917,
+   28.84496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068155",
+  "name": "河市镇",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   112.98765,
+   28.8356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068156",
+  "name": "营田镇",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   112.91671,
+   28.86017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068157",
+  "name": "新市街道",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   113.1582,
+   28.77418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068158",
+  "name": "罗江镇",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   113.13442,
+   28.82085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068159",
+  "name": "屈子祠镇",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   113.09105,
+   28.88287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068160",
+  "name": "白塘镇",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   113.00167,
+   28.93353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068161",
+  "name": "桃林寺镇",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   113.1087,
+   28.939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068162",
+  "name": "川山坪镇",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   112.99738,
+   28.50137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068163",
+  "name": "三江镇",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   113.32712,
+   28.95496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068164",
+  "name": "大荆镇",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   113.26528,
+   28.95184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068165",
+  "name": "归义街道",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   113.09158,
+   28.79948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068166",
+  "name": "汨罗镇",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   113.04169,
+   28.79444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068167",
+  "name": "凤凰乡",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   112.92544,
+   28.97448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068168",
+  "name": "屈原管理区",
+  "parentDistrictAdcode": "430681",
+  "center": [
+   112.90767,
+   28.85426
+  ],
+  "radiusMeters": 3000
+ }
+]

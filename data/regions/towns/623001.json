@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "62300150",
+  "name": "勒秀镇 ཀླུ་ཤོད།",
+  "parentDistrictAdcode": "623001",
+  "center": [
+   103.00588,
+   34.70736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62300151",
+  "name": "伊合昂街道 གཡག་སྙིང༌།",
+  "parentDistrictAdcode": "623001",
+  "center": [
+   102.90828,
+   34.99125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62300152",
+  "name": "卡加道乡 ཁ་གྱ་སྟོད།",
+  "parentDistrictAdcode": "623001",
+  "center": [
+   103.00356,
+   35.11936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62300153",
+  "name": "佐盖曼玛镇 མཛོད་དགེ་སྨད་མ།",
+  "parentDistrictAdcode": "623001",
+  "center": [
+   103.04938,
+   34.99677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62300154",
+  "name": "佐盖多玛乡 མཛོད་དགེ་སྟོད་མ",
+  "parentDistrictAdcode": "623001",
+  "center": [
+   103.13363,
+   35.05435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62300155",
+  "name": "当周街道 དུང་ཕྲུག",
+  "parentDistrictAdcode": "623001",
+  "center": [
+   102.9051,
+   34.96761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62300156",
+  "name": "坚木克尔街道 རྒྱ་མཁར།",
+  "parentDistrictAdcode": "623001",
+  "center": [
+   102.91418,
+   35.00016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62300157",
+  "name": "卡加曼乡 ཁ་གྱ་སྨད།",
+  "parentDistrictAdcode": "623001",
+  "center": [
+   102.91566,
+   35.08749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62300158",
+  "name": "那吾镇 སྣ་འོག",
+  "parentDistrictAdcode": "623001",
+  "center": [
+   102.94484,
+   35.00383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62300159",
+  "name": "通钦街道 ཐོད་ཆིངས།",
+  "parentDistrictAdcode": "623001",
+  "center": [
+   102.91334,
+   34.97809
+  ],
+  "radiusMeters": 3000
+ }
+]

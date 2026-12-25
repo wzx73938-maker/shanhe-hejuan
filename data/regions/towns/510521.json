@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "51052150",
+  "name": "得胜镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.41422,
+   29.09242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052151",
+  "name": "兆雅镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.58089,
+   28.98689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052152",
+  "name": "嘉明镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.33354,
+   29.25291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052153",
+  "name": "立石镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.68667,
+   29.14544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052154",
+  "name": "百和镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.71933,
+   29.03953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052155",
+  "name": "云锦镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.649,
+   29.0797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052156",
+  "name": "奇峰镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.52476,
+   29.1281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052157",
+  "name": "云龙镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.48693,
+   29.05937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052158",
+  "name": "海潮镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.28443,
+   28.97036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052159",
+  "name": "牛滩镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.34071,
+   29.07948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052160",
+  "name": "福集镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.36259,
+   29.20364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052161",
+  "name": "玉蟾街道",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.38022,
+   29.15016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052162",
+  "name": "玄滩镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.57499,
+   29.20373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052163",
+  "name": "毗卢镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.64831,
+   29.24064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052164",
+  "name": "喻寺镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.40344,
+   29.24321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052165",
+  "name": "太伏镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.64226,
+   28.97749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052166",
+  "name": "石桥镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.56156,
+   29.24555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052167",
+  "name": "潮河镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.23225,
+   29.04819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052168",
+  "name": "天兴镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.29189,
+   29.10373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052169",
+  "name": "方洞镇",
+  "parentDistrictAdcode": "510521",
+  "center": [
+   105.44917,
+   29.2593
+  ],
+  "radiusMeters": 3000
+ }
+]

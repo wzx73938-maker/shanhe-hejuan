@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "53252350",
+  "name": "白云乡",
+  "parentDistrictAdcode": "532523",
+  "center": [
+   103.80082,
+   23.16077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252351",
+  "name": "和平镇",
+  "parentDistrictAdcode": "532523",
+  "center": [
+   103.79147,
+   23.25564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252352",
+  "name": "新华乡",
+  "parentDistrictAdcode": "532523",
+  "center": [
+   103.69605,
+   23.25635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252353",
+  "name": "白河镇",
+  "parentDistrictAdcode": "532523",
+  "center": [
+   103.79908,
+   22.97352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252354",
+  "name": "湾塘乡",
+  "parentDistrictAdcode": "532523",
+  "center": [
+   103.7444,
+   23.0992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252355",
+  "name": "新现镇",
+  "parentDistrictAdcode": "532523",
+  "center": [
+   103.55003,
+   23.13958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252356",
+  "name": "玉屏镇",
+  "parentDistrictAdcode": "532523",
+  "center": [
+   103.68731,
+   22.98608
+  ],
+  "radiusMeters": 3000
+ }
+]

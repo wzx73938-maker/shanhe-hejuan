@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "35082450",
+  "name": "东留镇",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.00231,
+   25.14337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082451",
+  "name": "中山镇",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.04061,
+   25.02465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082452",
+  "name": "民主乡",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   115.94438,
+   24.99954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082453",
+  "name": "桃溪镇",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.19288,
+   25.36158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082454",
+  "name": "万安镇",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.09687,
+   25.1323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082455",
+  "name": "武东镇",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.25066,
+   25.10649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082456",
+  "name": "永平镇",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.11907,
+   25.27949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082457",
+  "name": "湘店镇",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.21457,
+   25.44082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082458",
+  "name": "岩前镇",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.23132,
+   24.86685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082459",
+  "name": "十方镇",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.2301,
+   25.03206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082460",
+  "name": "平川街道",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.09834,
+   25.09381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082461",
+  "name": "城厢镇",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.10504,
+   25.09769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082462",
+  "name": "象洞镇",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.33959,
+   24.91145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082463",
+  "name": "中赤镇",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.13758,
+   24.92568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082464",
+  "name": "下坝乡",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.04717,
+   24.88134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082465",
+  "name": "中堡镇",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.26922,
+   25.19385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35082466",
+  "name": "大禾镇",
+  "parentDistrictAdcode": "350824",
+  "center": [
+   116.10629,
+   25.39799
+  ],
+  "radiusMeters": 3000
+ }
+]

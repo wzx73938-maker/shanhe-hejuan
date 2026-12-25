@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "21040250",
+  "name": "千金乡",
+  "parentDistrictAdcode": "210402",
+  "center": [
+   123.94063,
+   41.80827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040251",
+  "name": "东公园街道",
+  "parentDistrictAdcode": "210402",
+  "center": [
+   123.92976,
+   41.86937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040252",
+  "name": "福民街道",
+  "parentDistrictAdcode": "210402",
+  "center": [
+   123.8846,
+   41.86348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040253",
+  "name": "刘山街道",
+  "parentDistrictAdcode": "210402",
+  "center": [
+   123.89341,
+   41.82578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040254",
+  "name": "南花园街道",
+  "parentDistrictAdcode": "210402",
+  "center": [
+   123.91591,
+   41.83215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040255",
+  "name": "南阳街道",
+  "parentDistrictAdcode": "210402",
+  "center": [
+   123.92016,
+   41.85665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040256",
+  "name": "千金街道",
+  "parentDistrictAdcode": "210402",
+  "center": [
+   123.89327,
+   41.85867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040257",
+  "name": "新抚街道",
+  "parentDistrictAdcode": "210402",
+  "center": [
+   123.85546,
+   41.85653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040258",
+  "name": "永安台街道",
+  "parentDistrictAdcode": "210402",
+  "center": [
+   123.91542,
+   41.86513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040259",
+  "name": "榆林街道",
+  "parentDistrictAdcode": "210402",
+  "center": [
+   123.96196,
+   41.86456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040260",
+  "name": "站前街道",
+  "parentDistrictAdcode": "210402",
+  "center": [
+   123.90204,
+   41.86342
+  ],
+  "radiusMeters": 3000
+ }
+]

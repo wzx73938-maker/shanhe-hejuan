@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "62302450",
+  "name": "阿夏乡 འ་ཞ།",
+  "parentDistrictAdcode": "623024",
+  "center": [
+   103.77008,
+   33.8262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302451",
+  "name": "达拉乡 རྟ་ར།",
+  "parentDistrictAdcode": "623024",
+  "center": [
+   103.34155,
+   33.86521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302452",
+  "name": "卡坝乡 ཁ་པ།",
+  "parentDistrictAdcode": "623024",
+  "center": [
+   103.49669,
+   33.97654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302453",
+  "name": "腊子口镇 ལ་གཟར་འགག",
+  "parentDistrictAdcode": "623024",
+  "center": [
+   103.93163,
+   34.13003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302454",
+  "name": "洛大镇 རི་དྭངས།",
+  "parentDistrictAdcode": "623024",
+  "center": [
+   103.98288,
+   33.98403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302455",
+  "name": "尼傲乡 ཉིན་ངོ་།",
+  "parentDistrictAdcode": "623024",
+  "center": [
+   103.5527,
+   33.95908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302456",
+  "name": "桑坝乡 བྱ་འབབ།",
+  "parentDistrictAdcode": "623024",
+  "center": [
+   103.7932,
+   34.03887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302457",
+  "name": "旺藏镇 དབང་བཟང་།",
+  "parentDistrictAdcode": "623024",
+  "center": [
+   103.60721,
+   33.95267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302458",
+  "name": "益哇镇 གཡི་བ།",
+  "parentDistrictAdcode": "623024",
+  "center": [
+   103.17233,
+   34.13679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302459",
+  "name": "多儿乡",
+  "parentDistrictAdcode": "623024",
+  "center": [
+   103.87694,
+   33.81289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302460",
+  "name": "电尕镇 སྟེང་ཀ",
+  "parentDistrictAdcode": "623024",
+  "center": [
+   103.20971,
+   34.05731
+  ],
+  "radiusMeters": 3000
+ }
+]

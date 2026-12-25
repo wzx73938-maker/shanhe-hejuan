@@ -1,0 +1,322 @@
+[
+ {
+  "adcode": "65312550",
+  "name": "喀群乡 كاچۇڭ",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   76.86717,
+   37.98476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312551",
+  "name": "库斯拉甫乡 كوسراپ",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   76.51918,
+   37.98847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312552",
+  "name": "艾里西湖镇 ئېلىشقۇ",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.31388,
+   38.67991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312553",
+  "name": "达木斯乡 دامسى",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   76.60879,
+   37.75659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312554",
+  "name": "恰热克镇 چارەك",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   76.99764,
+   38.37606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312555",
+  "name": "阿扎特巴格镇 ئازاتباغ",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.47087,
+   38.65901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312556",
+  "name": "阿拉买提镇 ئالامەت",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.47879,
+   38.58277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312557",
+  "name": "阿瓦提镇 ئاۋات",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.39763,
+   38.60744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312558",
+  "name": "孜热甫普夏提乡 زەرەپشات",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.03036,
+   38.21536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312559",
+  "name": "亚喀艾日克乡 ياقائېرىق",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   76.97063,
+   38.19369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312560",
+  "name": "喀拉苏乡 قاراسۇ",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.50646,
+   38.30757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312561",
+  "name": "依盖尔其镇 ئىگەرچى",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.46976,
+   38.34156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312562",
+  "name": "托木吾斯塘镇 تومئۆستەڭ",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.23243,
+   38.36243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312563",
+  "name": "英吾斯塘乡 يىڭى ئۆستەڭ",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.22872,
+   38.314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312564",
+  "name": "白什坎特镇 بەشكەن",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.47901,
+   38.45867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312565",
+  "name": "米夏镇 مىشا",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.24993,
+   38.45335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312566",
+  "name": "古勒巴格镇 گۈلباغ",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.22999,
+   38.41468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312567",
+  "name": "阿热勒乡 ئارال",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.31403,
+   38.38112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312568",
+  "name": "巴格阿瓦提乡 باغئاۋات",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.54249,
+   38.48697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312569",
+  "name": "荒地镇 خاڭدى",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.44917,
+   38.80808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312570",
+  "name": "阔什艾日克乡 قوشئىرىق",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.28038,
+   38.6218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312571",
+  "name": "拍克其乡 پەكىچى",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.20842,
+   38.5497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312572",
+  "name": "塔尕尔其镇 تاغارچى",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.25724,
+   38.54431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312573",
+  "name": "伊什库力乡 ئىشقۇل",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.20353,
+   38.48957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312574",
+  "name": "墩巴格乡 دۆڭباغ",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.50411,
+   38.85771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312575",
+  "name": "阿热斯兰巴格乡 ﺋﺎﺭﺳﻼنباغ",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.1921,
+   38.27875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312576",
+  "name": "恰热巴格乡 چارباغ",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.30515,
+   38.34089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312577",
+  "name": "乌达力克镇 ئودانلىق",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.13165,
+   38.36157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312578",
+  "name": "藿什拉甫乡 قوشىراپ",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   76.70144,
+   37.86712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312579",
+  "name": "叶尔羌街道 زەرەپشان",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.22968,
+   38.38797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312580",
+  "name": "兴安镇",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.09672,
+   38.60087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312581",
+  "name": "广安镇",
+  "parentDistrictAdcode": "653125",
+  "center": [
+   77.26966,
+   38.83582
+  ],
+  "radiusMeters": 3000
+ }
+]

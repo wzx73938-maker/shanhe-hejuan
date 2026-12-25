@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "32021150",
+  "name": "胡埭镇",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.12161,
+   31.54573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021151",
+  "name": "蠡园经济开发区",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.25734,
+   31.54403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021152",
+  "name": "马山街道",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.12283,
+   31.46368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021153",
+  "name": "华庄街道",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.34705,
+   31.47783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021154",
+  "name": "东鿍",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.30153,
+   31.51409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021155",
+  "name": "雪浪街道",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.26572,
+   31.45863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021156",
+  "name": "太湖街道",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.29904,
+   31.50054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021157",
+  "name": "蠡湖街道",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.26676,
+   31.53037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021158",
+  "name": "河埒街道",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.2726,
+   31.55583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021159",
+  "name": "荣巷街道",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.23743,
+   31.56475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021160",
+  "name": "蠡园街道",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.25028,
+   31.54425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021161",
+  "name": "青山",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.27094,
+   31.57157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021162",
+  "name": "溪南",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.27448,
+   31.54567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021163",
+  "name": "梅梁",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.11402,
+   31.45818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021164",
+  "name": "马山",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.10607,
+   31.43578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021165",
+  "name": "渔港",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.20896,
+   31.54807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021166",
+  "name": "大浮",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.24917,
+   31.50235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021167",
+  "name": "南泉",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.26082,
+   31.42969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021168",
+  "name": "军嶂",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.23902,
+   31.45132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021169",
+  "name": "梅园",
+  "parentDistrictAdcode": "320211",
+  "center": [
+   120.21558,
+   31.55179
+  ],
+  "radiusMeters": 3000
+ }
+]

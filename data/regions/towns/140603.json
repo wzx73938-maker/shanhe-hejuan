@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "14060350",
+  "name": "白堂乡",
+  "parentDistrictAdcode": "140603",
+  "center": [
+   112.30842,
+   39.47359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060351",
+  "name": "井坪镇",
+  "parentDistrictAdcode": "140603",
+  "center": [
+   112.29026,
+   39.51947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060352",
+  "name": "陶村乡",
+  "parentDistrictAdcode": "140603",
+  "center": [
+   112.45963,
+   39.44893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060353",
+  "name": "下面高乡",
+  "parentDistrictAdcode": "140603",
+  "center": [
+   112.51832,
+   39.4928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060354",
+  "name": "榆岭乡",
+  "parentDistrictAdcode": "140603",
+  "center": [
+   112.48042,
+   39.5442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060355",
+  "name": "下水头乡",
+  "parentDistrictAdcode": "140603",
+  "center": [
+   112.08349,
+   39.50748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060356",
+  "name": "高石庄乡",
+  "parentDistrictAdcode": "140603",
+  "center": [
+   112.07313,
+   39.80392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060357",
+  "name": "阻虎乡",
+  "parentDistrictAdcode": "140603",
+  "center": [
+   112.04021,
+   39.7331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060358",
+  "name": "双碾乡",
+  "parentDistrictAdcode": "140603",
+  "center": [
+   112.10945,
+   39.6354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060359",
+  "name": "西水界乡",
+  "parentDistrictAdcode": "140603",
+  "center": [
+   112.24307,
+   39.66336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060360",
+  "name": "凤凰城镇",
+  "parentDistrictAdcode": "140603",
+  "center": [
+   112.18462,
+   39.76083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14060361",
+  "name": "向阳堡乡",
+  "parentDistrictAdcode": "140603",
+  "center": [
+   112.3581,
+   39.60737
+  ],
+  "radiusMeters": 3000
+ }
+]

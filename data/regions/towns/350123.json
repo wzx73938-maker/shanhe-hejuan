@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "35012350",
+  "name": "鉴江镇",
+  "parentDistrictAdcode": "350123",
+  "center": [
+   119.75859,
+   26.54718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012351",
+  "name": "碧里乡",
+  "parentDistrictAdcode": "350123",
+  "center": [
+   119.71854,
+   26.46459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012352",
+  "name": "中房镇",
+  "parentDistrictAdcode": "350123",
+  "center": [
+   119.43044,
+   26.60034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012353",
+  "name": "霍口乡",
+  "parentDistrictAdcode": "350123",
+  "center": [
+   119.27686,
+   26.44522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012354",
+  "name": "飞竹镇",
+  "parentDistrictAdcode": "350123",
+  "center": [
+   119.34508,
+   26.45467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012355",
+  "name": "洪洋乡",
+  "parentDistrictAdcode": "350123",
+  "center": [
+   119.468,
+   26.52718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012356",
+  "name": "白塔乡",
+  "parentDistrictAdcode": "350123",
+  "center": [
+   119.50336,
+   26.46832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012357",
+  "name": "松山镇",
+  "parentDistrictAdcode": "350123",
+  "center": [
+   119.56902,
+   26.47775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012358",
+  "name": "西兰乡",
+  "parentDistrictAdcode": "350123",
+  "center": [
+   119.40784,
+   26.46919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012359",
+  "name": "凤山镇",
+  "parentDistrictAdcode": "350123",
+  "center": [
+   119.54534,
+   26.48684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012360",
+  "name": "起步镇",
+  "parentDistrictAdcode": "350123",
+  "center": [
+   119.54768,
+   26.50504
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "22062350",
+  "name": "金华乡 금화향",
+  "parentDistrictAdcode": "220623",
+  "center": [
+   128.03318,
+   41.43053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062351",
+  "name": "马鹿沟镇 마록구진",
+  "parentDistrictAdcode": "220623",
+  "center": [
+   128.21483,
+   41.44237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062352",
+  "name": "十二道沟镇 십이도구진",
+  "parentDistrictAdcode": "220623",
+  "center": [
+   127.54841,
+   41.46671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062353",
+  "name": "十四道沟镇 십사도구진",
+  "parentDistrictAdcode": "220623",
+  "center": [
+   127.92647,
+   41.45647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062354",
+  "name": "宝泉山镇 보천산진",
+  "parentDistrictAdcode": "220623",
+  "center": [
+   127.46202,
+   41.51559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062355",
+  "name": "八道沟镇 팔도구진",
+  "parentDistrictAdcode": "220623",
+  "center": [
+   127.26446,
+   41.51583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062356",
+  "name": "新房子镇 신방자진",
+  "parentDistrictAdcode": "220623",
+  "center": [
+   127.36513,
+   41.55644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062357",
+  "name": "长白镇 장백진",
+  "parentDistrictAdcode": "220623",
+  "center": [
+   128.19601,
+   41.4193
+  ],
+  "radiusMeters": 3000
+ }
+]

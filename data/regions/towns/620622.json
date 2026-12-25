@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "62062250",
+  "name": "大靖镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.42372,
+   37.48666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062251",
+  "name": "海子滩镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.59106,
+   37.57894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062252",
+  "name": "黄花滩镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.13052,
+   37.66906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062253",
+  "name": "裴家营镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.52824,
+   37.47395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062254",
+  "name": "黑松驿镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   102.91263,
+   37.35457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062255",
+  "name": "黄羊川镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.06597,
+   37.38105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062256",
+  "name": "十八里堡乡",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   102.92577,
+   37.39808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062257",
+  "name": "古丰镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   102.83456,
+   37.43424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062258",
+  "name": "泗水镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   102.93984,
+   37.5878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062259",
+  "name": "土门镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.07437,
+   37.61636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062260",
+  "name": "定宁镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   102.96766,
+   37.5496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062261",
+  "name": "永丰滩镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.01959,
+   37.73118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062262",
+  "name": "民权镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.39776,
+   37.46078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062263",
+  "name": "直滩镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.73754,
+   37.54804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062264",
+  "name": "古浪镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   102.89914,
+   37.47673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062265",
+  "name": "西靖镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.2687,
+   37.63839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062266",
+  "name": "干城镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.33584,
+   37.61906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062267",
+  "name": "新堡镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.38876,
+   37.59811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062268",
+  "name": "兴民新村",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.39624,
+   37.60285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062269",
+  "name": "富民新村",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.35458,
+   37.61362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062270",
+  "name": "绿洲小城镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.14455,
+   37.68503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062271",
+  "name": "横梁镇",
+  "parentDistrictAdcode": "620622",
+  "center": [
+   103.14058,
+   37.68623
+  ],
+  "radiusMeters": 3000
+ }
+]

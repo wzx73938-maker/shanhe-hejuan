@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "32010550",
+  "name": "江心洲街道",
+  "parentDistrictAdcode": "320105",
+  "center": [
+   118.701,
+   32.00774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010551",
+  "name": "莫愁湖街道",
+  "parentDistrictAdcode": "320105",
+  "center": [
+   118.75895,
+   32.02683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010552",
+  "name": "南苑街道",
+  "parentDistrictAdcode": "320105",
+  "center": [
+   118.75018,
+   32.019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010553",
+  "name": "兴隆街道",
+  "parentDistrictAdcode": "320105",
+  "center": [
+   118.72641,
+   32.01876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010554",
+  "name": "沙洲街道",
+  "parentDistrictAdcode": "320105",
+  "center": [
+   118.72158,
+   31.9849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32010555",
+  "name": "双闸街道",
+  "parentDistrictAdcode": "320105",
+  "center": [
+   118.70672,
+   31.98587
+  ],
+  "radiusMeters": 3000
+ }
+]

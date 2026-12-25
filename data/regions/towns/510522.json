@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "51052250",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.75567,
+   28.91826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052251",
+  "name": "福宝镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   106.07543,
+   28.77255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052252",
+  "name": "临港街道",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.92171,
+   28.85853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052253",
+  "name": "符阳街道",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.82831,
+   28.81644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052254",
+  "name": "尧坝镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.64405,
+   28.73949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052255",
+  "name": "九支镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.68895,
+   28.57942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052256",
+  "name": "先市镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.71938,
+   28.7088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052257",
+  "name": "真龙镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.77796,
+   28.78214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052258",
+  "name": "车辋镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.75488,
+   28.65378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052259",
+  "name": "凤鸣镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.88452,
+   28.70998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052260",
+  "name": "大桥镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.71638,
+   28.83119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052261",
+  "name": "望龙镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.84713,
+   28.89792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052262",
+  "name": "神臂城镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.66712,
+   28.90555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052263",
+  "name": "白米镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.85573,
+   28.8596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052264",
+  "name": "白鹿镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.98056,
+   28.91266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052265",
+  "name": "法王寺镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.69867,
+   28.6677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052266",
+  "name": "甘雨镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   106.02503,
+   28.85747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052267",
+  "name": "先滩镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   106.19367,
+   28.81755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052268",
+  "name": "荔江镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.816,
+   28.78524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052269",
+  "name": "榕山镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   105.96905,
+   28.77508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51052270",
+  "name": "石龙镇",
+  "parentDistrictAdcode": "510522",
+  "center": [
+   106.06061,
+   28.89002
+  ],
+  "radiusMeters": 3000
+ }
+]

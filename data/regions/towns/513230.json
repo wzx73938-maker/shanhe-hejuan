@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "51323050",
+  "name": "尕多乡",
+  "parentDistrictAdcode": "513230",
+  "center": [
+   101.11323,
+   32.39201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323051",
+  "name": "南木达镇",
+  "parentDistrictAdcode": "513230",
+  "center": [
+   101.07373,
+   32.40939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323052",
+  "name": "茸木达乡",
+  "parentDistrictAdcode": "513230",
+  "center": [
+   101.05332,
+   32.51305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323053",
+  "name": "吾依乡",
+  "parentDistrictAdcode": "513230",
+  "center": [
+   100.98243,
+   32.06814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323054",
+  "name": "岗木达镇",
+  "parentDistrictAdcode": "513230",
+  "center": [
+   100.98356,
+   32.26534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323055",
+  "name": "上壤塘乡",
+  "parentDistrictAdcode": "513230",
+  "center": [
+   101.27152,
+   32.30395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323056",
+  "name": "中壤塘镇",
+  "parentDistrictAdcode": "513230",
+  "center": [
+   101.17834,
+   32.3473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323057",
+  "name": "蒲西乡",
+  "parentDistrictAdcode": "513230",
+  "center": [
+   101.31333,
+   31.77558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323058",
+  "name": "石里乡",
+  "parentDistrictAdcode": "513230",
+  "center": [
+   101.11292,
+   31.89367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323059",
+  "name": "宗科乡",
+  "parentDistrictAdcode": "513230",
+  "center": [
+   101.06363,
+   31.79608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323060",
+  "name": "上杜柯乡",
+  "parentDistrictAdcode": "513230",
+  "center": [
+   100.80941,
+   32.44314
+  ],
+  "radiusMeters": 3000
+ }
+]

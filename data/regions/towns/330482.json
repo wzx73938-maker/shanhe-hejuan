@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "33048250",
+  "name": "新埭镇",
+  "parentDistrictAdcode": "330482",
+  "center": [
+   121.0812,
+   30.81962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048251",
+  "name": "林埭镇",
+  "parentDistrictAdcode": "330482",
+  "center": [
+   121.09824,
+   30.65265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048252",
+  "name": "广陈镇",
+  "parentDistrictAdcode": "330482",
+  "center": [
+   121.13442,
+   30.75013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048253",
+  "name": "新仓镇",
+  "parentDistrictAdcode": "330482",
+  "center": [
+   121.19012,
+   30.72237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048254",
+  "name": "乍浦镇",
+  "parentDistrictAdcode": "330482",
+  "center": [
+   121.09563,
+   30.60379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048255",
+  "name": "曹桥街道",
+  "parentDistrictAdcode": "330482",
+  "center": [
+   120.97335,
+   30.66849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048256",
+  "name": "钟埭街道",
+  "parentDistrictAdcode": "330482",
+  "center": [
+   120.99869,
+   30.70545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048257",
+  "name": "当湖街道",
+  "parentDistrictAdcode": "330482",
+  "center": [
+   121.01481,
+   30.69886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33048258",
+  "name": "独山港镇",
+  "parentDistrictAdcode": "330482",
+  "center": [
+   121.2283,
+   30.67897
+  ],
+  "radiusMeters": 3000
+ }
+]

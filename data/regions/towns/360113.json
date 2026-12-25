@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "36011350",
+  "name": "生米街道",
+  "parentDistrictAdcode": "360113",
+  "center": [
+   115.79784,
+   28.57012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011351",
+  "name": "红角洲街道",
+  "parentDistrictAdcode": "360113",
+  "center": [
+   115.78393,
+   28.6293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011352",
+  "name": "九龙湖街道",
+  "parentDistrictAdcode": "360113",
+  "center": [
+   115.80025,
+   28.61536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011353",
+  "name": "凤凰洲街道",
+  "parentDistrictAdcode": "360113",
+  "center": [
+   115.87539,
+   28.72142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011354",
+  "name": "沙井街道",
+  "parentDistrictAdcode": "360113",
+  "center": [
+   115.8565,
+   28.6964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36011355",
+  "name": "卫东街道",
+  "parentDistrictAdcode": "360113",
+  "center": [
+   115.83637,
+   28.67957
+  ],
+  "radiusMeters": 3000
+ }
+]

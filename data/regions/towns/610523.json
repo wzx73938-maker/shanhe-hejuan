@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "61052350",
+  "name": "许庄镇",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   109.94384,
+   34.86423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052351",
+  "name": "下寨镇",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   109.77038,
+   34.71291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052352",
+  "name": "羌白镇",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   109.81554,
+   34.74703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052353",
+  "name": "官池镇",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   109.94388,
+   34.70577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052354",
+  "name": "范家镇",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   110.17085,
+   34.95689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052355",
+  "name": "安仁镇",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   110.08053,
+   34.86726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052356",
+  "name": "两宜镇",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   110.12221,
+   34.95988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052357",
+  "name": "朝邑镇",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   110.10337,
+   34.7929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052358",
+  "name": "赵渡镇",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   110.15903,
+   34.75577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052359",
+  "name": "韦林镇",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   110.07609,
+   34.69238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052360",
+  "name": "苏村镇",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   109.86539,
+   34.64573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052361",
+  "name": "东城街道",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   109.94661,
+   34.7963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052362",
+  "name": "埝桥镇",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   109.87326,
+   34.80722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052363",
+  "name": "双泉镇",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   110.01657,
+   34.93706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052364",
+  "name": "冯村镇",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   109.83225,
+   34.85151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052365",
+  "name": "段家镇",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   109.82387,
+   34.8716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052366",
+  "name": "西城街道",
+  "parentDistrictAdcode": "610523",
+  "center": [
+   109.93582,
+   34.8119
+  ],
+  "radiusMeters": 3000
+ }
+]

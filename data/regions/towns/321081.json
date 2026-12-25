@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "32108150",
+  "name": "朴席镇",
+  "parentDistrictAdcode": "321081",
+  "center": [
+   119.32072,
+   32.29604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32108151",
+  "name": "真州镇",
+  "parentDistrictAdcode": "321081",
+  "center": [
+   119.18308,
+   32.26629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32108152",
+  "name": "刘集镇",
+  "parentDistrictAdcode": "321081",
+  "center": [
+   119.25737,
+   32.43382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32108153",
+  "name": "大仪镇",
+  "parentDistrictAdcode": "321081",
+  "center": [
+   119.24194,
+   32.53779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32108154",
+  "name": "新城镇",
+  "parentDistrictAdcode": "321081",
+  "center": [
+   119.23776,
+   32.28688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32108155",
+  "name": "新集镇",
+  "parentDistrictAdcode": "321081",
+  "center": [
+   119.29801,
+   32.32762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32108156",
+  "name": "月塘镇",
+  "parentDistrictAdcode": "321081",
+  "center": [
+   119.13703,
+   32.42457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32108157",
+  "name": "陈集镇",
+  "parentDistrictAdcode": "321081",
+  "center": [
+   119.19632,
+   32.47965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32108158",
+  "name": "青山镇",
+  "parentDistrictAdcode": "321081",
+  "center": [
+   119.07346,
+   32.2523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32108159",
+  "name": "马集镇",
+  "parentDistrictAdcode": "321081",
+  "center": [
+   119.17543,
+   32.34737
+  ],
+  "radiusMeters": 3000
+ }
+]

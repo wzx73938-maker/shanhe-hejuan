@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "53032650",
+  "name": "大桥乡",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.33449,
+   26.68258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032651",
+  "name": "驾车乡",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.36797,
+   25.98489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032652",
+  "name": "纸厂乡",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.46679,
+   26.94083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032653",
+  "name": "老厂乡",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.17128,
+   26.59379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032654",
+  "name": "待补镇",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.42793,
+   26.19238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032655",
+  "name": "田坝乡",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.50428,
+   25.96106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032656",
+  "name": "新街回族乡",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.53875,
+   26.39026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032657",
+  "name": "雨碌乡",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.58481,
+   26.36739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032658",
+  "name": "者海镇",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.62398,
+   26.55246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032659",
+  "name": "火红乡",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.65419,
+   26.82142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032660",
+  "name": "马路乡",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.64652,
+   26.91591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032661",
+  "name": "矿山镇",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.70244,
+   26.62582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032662",
+  "name": "宝云街道",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.30197,
+   26.41017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032663",
+  "name": "大海乡",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.23086,
+   26.28997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032664",
+  "name": "大井镇",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.82501,
+   26.47051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032665",
+  "name": "古城街道",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.30345,
+   26.41054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032666",
+  "name": "金钟街道",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.28205,
+   26.4159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032667",
+  "name": "乐业镇",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.54921,
+   26.71202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032668",
+  "name": "鲁纳乡",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.61965,
+   26.25221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032669",
+  "name": "娜姑镇",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.14963,
+   26.51164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032670",
+  "name": "上村乡",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.57005,
+   26.12301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032671",
+  "name": "五星乡",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.26233,
+   26.55031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032672",
+  "name": "迤车镇",
+  "parentDistrictAdcode": "530326",
+  "center": [
+   103.51395,
+   26.81099
+  ],
+  "radiusMeters": 3000
+ }
+]

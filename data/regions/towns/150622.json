@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "15062250",
+  "name": "薛家湾镇",
+  "parentDistrictAdcode": "150622",
+  "center": [
+   111.2364,
+   39.86503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062251",
+  "name": "沙圪堵镇",
+  "parentDistrictAdcode": "150622",
+  "center": [
+   110.88722,
+   39.64144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062252",
+  "name": "龙口镇",
+  "parentDistrictAdcode": "150622",
+  "center": [
+   111.2132,
+   39.43524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062253",
+  "name": "纳日松镇",
+  "parentDistrictAdcode": "150622",
+  "center": [
+   110.63066,
+   39.34187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062254",
+  "name": "大路镇",
+  "parentDistrictAdcode": "150622",
+  "center": [
+   111.38656,
+   40.02902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062255",
+  "name": "大路新区",
+  "parentDistrictAdcode": "150622",
+  "center": [
+   111.27414,
+   40.07798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062256",
+  "name": "布尔陶亥苏木",
+  "parentDistrictAdcode": "150622",
+  "center": [
+   110.80539,
+   40.04801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062257",
+  "name": "准格尔召镇",
+  "parentDistrictAdcode": "150622",
+  "center": [
+   110.20555,
+   39.69763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062258",
+  "name": "蓝天街道",
+  "parentDistrictAdcode": "150622",
+  "center": [
+   111.24856,
+   39.85995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062259",
+  "name": "暖水乡",
+  "parentDistrictAdcode": "150622",
+  "center": [
+   110.50921,
+   39.69825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062260",
+  "name": "十二连城乡",
+  "parentDistrictAdcode": "150622",
+  "center": [
+   110.98669,
+   40.20018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062261",
+  "name": "魏家峁镇",
+  "parentDistrictAdcode": "150622",
+  "center": [
+   111.36055,
+   39.57545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062262",
+  "name": "兴隆街道",
+  "parentDistrictAdcode": "150622",
+  "center": [
+   111.24244,
+   39.86423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062263",
+  "name": "迎泽街道",
+  "parentDistrictAdcode": "150622",
+  "center": [
+   111.22698,
+   39.86717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062264",
+  "name": "友谊街道",
+  "parentDistrictAdcode": "150622",
+  "center": [
+   111.24995,
+   39.84982
+  ],
+  "radiusMeters": 3000
+ }
+]

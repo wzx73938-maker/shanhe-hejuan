@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "43022550",
+  "name": "中村乡",
+  "parentDistrictAdcode": "430225",
+  "center": [
+   113.76715,
+   26.20662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022551",
+  "name": "沔渡镇",
+  "parentDistrictAdcode": "430225",
+  "center": [
+   113.86455,
+   26.57506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022552",
+  "name": "下村乡",
+  "parentDistrictAdcode": "430225",
+  "center": [
+   113.90331,
+   26.22319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022553",
+  "name": "垄溪乡",
+  "parentDistrictAdcode": "430225",
+  "center": [
+   113.80241,
+   26.43701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022554",
+  "name": "水口镇",
+  "parentDistrictAdcode": "430225",
+  "center": [
+   113.80888,
+   26.32073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022555",
+  "name": "鹿原镇",
+  "parentDistrictAdcode": "430225",
+  "center": [
+   113.66897,
+   26.43781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022556",
+  "name": "策源乡",
+  "parentDistrictAdcode": "430225",
+  "center": [
+   113.90612,
+   26.35236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022557",
+  "name": "船形乡",
+  "parentDistrictAdcode": "430225",
+  "center": [
+   113.67138,
+   26.29911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022558",
+  "name": "十都镇",
+  "parentDistrictAdcode": "430225",
+  "center": [
+   113.94298,
+   26.54674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43022559",
+  "name": "霞阳镇",
+  "parentDistrictAdcode": "430225",
+  "center": [
+   113.7764,
+   26.48744
+  ],
+  "radiusMeters": 3000
+ }
+]

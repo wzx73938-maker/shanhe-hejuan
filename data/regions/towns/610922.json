@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "61092250",
+  "name": "池河镇",
+  "parentDistrictAdcode": "610922",
+  "center": [
+   108.33417,
+   32.95455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092251",
+  "name": "两河镇",
+  "parentDistrictAdcode": "610922",
+  "center": [
+   108.09223,
+   33.26924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092252",
+  "name": "饶峰镇",
+  "parentDistrictAdcode": "610922",
+  "center": [
+   108.16457,
+   33.16673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092253",
+  "name": "喜河镇",
+  "parentDistrictAdcode": "610922",
+  "center": [
+   108.22994,
+   32.85738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092254",
+  "name": "后柳镇",
+  "parentDistrictAdcode": "610922",
+  "center": [
+   108.22503,
+   32.9247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092255",
+  "name": "熨斗镇",
+  "parentDistrictAdcode": "610922",
+  "center": [
+   108.1586,
+   32.79663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092256",
+  "name": "曾溪镇",
+  "parentDistrictAdcode": "610922",
+  "center": [
+   108.15155,
+   32.99831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092257",
+  "name": "迎丰镇",
+  "parentDistrictAdcode": "610922",
+  "center": [
+   108.40967,
+   33.10009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092258",
+  "name": "云雾山镇",
+  "parentDistrictAdcode": "610922",
+  "center": [
+   108.28166,
+   33.09658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092259",
+  "name": "中池镇",
+  "parentDistrictAdcode": "610922",
+  "center": [
+   108.39273,
+   33.00224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092260",
+  "name": "城关镇",
+  "parentDistrictAdcode": "610922",
+  "center": [
+   108.25049,
+   33.0371
+  ],
+  "radiusMeters": 3000
+ }
+]

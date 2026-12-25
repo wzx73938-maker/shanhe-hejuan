@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "51118101",
+  "name": "黄湾镇",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.3833,
+   29.5333
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "51118102",
+  "name": "绥山镇",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.4833,
+   29.6
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "51118103",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.4167,
+   29.5833
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "51118150",
+  "name": "九里镇",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.50386,
+   29.50228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51118151",
+  "name": "双福镇",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.52604,
+   29.67228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51118152",
+  "name": "龙池镇",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.31759,
+   29.40571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51118153",
+  "name": "大为镇",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.28804,
+   29.3646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51118154",
+  "name": "龙门乡",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.36451,
+   29.33975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51118155",
+  "name": "乐都",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.52407,
+   29.48372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51118156",
+  "name": "桂花桥镇",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.52196,
+   29.5522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51118157",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.50987,
+   29.588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51118158",
+  "name": "新坪",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.52793,
+   29.6309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51118159",
+  "name": "符溪镇",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.5657,
+   29.60085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51118160",
+  "name": "川主镇",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.45146,
+   29.59742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51118161",
+  "name": "罗目镇",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.45992,
+   29.51468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51118162",
+  "name": "峨山街道",
+  "parentDistrictAdcode": "511181",
+  "center": [
+   103.45964,
+   29.57461
+  ],
+  "radiusMeters": 3000
+ }
+]

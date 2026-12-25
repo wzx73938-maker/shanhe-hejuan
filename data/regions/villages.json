@@ -1,0 +1,102 @@
+[
+  {
+    "adcode": "3304830101",
+    "name": "乌镇西栅景区村",
+    "parentTownAdcode": "33048301",
+    "center": [
+      120.4871,
+      30.7433
+    ],
+    "radiusMeters": 1500
+  },
+  {
+    "adcode": "3307810101",
+    "name": "诸葛八卦村",
+    "parentTownAdcode": "33078101",
+    "center": [
+      119.4401,
+      29.225
+    ],
+    "radiusMeters": 800
+  },
+  {
+    "adcode": "3305030101",
+    "name": "南浔古镇村",
+    "parentTownAdcode": "33050301",
+    "center": [
+      120.4214,
+      30.8791
+    ],
+    "radiusMeters": 1200
+  },
+  {
+    "adcode": "3306020101",
+    "name": "鲁迅故里街区（村）",
+    "parentTownAdcode": "33060201",
+    "center": [
+      120.5794,
+      29.9977
+    ],
+    "radiusMeters": 900
+  },
+  {
+    "adcode": "3311250101",
+    "name": "云和梯田景区村",
+    "parentTownAdcode": "33112501",
+    "center": [
+      119.5737,
+      28.1234
+    ],
+    "radiusMeters": 2000
+  },
+  {
+    "adcode": "3303240101",
+    "name": "苍坡古村",
+    "parentTownAdcode": "33032401",
+    "center": [
+      120.6893,
+      28.3721
+    ],
+    "radiusMeters": 600
+  },
+  {
+    "adcode": "3301110101",
+    "name": "龙门古镇村",
+    "parentTownAdcode": "33011101",
+    "center": [
+      119.96,
+      29.9213
+    ],
+    "radiusMeters": 900
+  },
+  {
+    "adcode": "3302830101",
+    "name": "溪口古镇村",
+    "parentTownAdcode": "33028301",
+    "center": [
+      121.2797,
+      29.6897
+    ],
+    "radiusMeters": 1200
+  },
+  {
+    "adcode": "3308240101",
+    "name": "钱江源景区村",
+    "parentTownAdcode": "33082401",
+    "center": [
+      118.3023,
+      29.2683
+    ],
+    "radiusMeters": 1500
+  },
+  {
+    "adcode": "3310230101",
+    "name": "国清寺景区村",
+    "parentTownAdcode": "33102301",
+    "center": [
+      121.027,
+      29.1685
+    ],
+    "radiusMeters": 800
+  }
+]

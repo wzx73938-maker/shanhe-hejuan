@@ -1,0 +1,362 @@
+[
+ {
+  "adcode": "31011550",
+  "name": "合庆镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.72341,
+   31.23743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011551",
+  "name": "周浦镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.57499,
+   31.11397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011552",
+  "name": "浦兴路街道",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.58821,
+   31.2666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011553",
+  "name": "大团镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.74826,
+   30.97085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011554",
+  "name": "川沙新镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.69694,
+   31.19313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011555",
+  "name": "曹路镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.66685,
+   31.27836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011556",
+  "name": "高东镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.62277,
+   31.32675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011557",
+  "name": "三林镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.50238,
+   31.14522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011558",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.57545,
+   31.34161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011559",
+  "name": "高行镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.60653,
+   31.29261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011560",
+  "name": "金桥镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.61128,
+   31.26602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011561",
+  "name": "张江镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.61438,
+   31.20514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011562",
+  "name": "唐镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.65529,
+   31.2082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011563",
+  "name": "北蔡镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.55454,
+   31.18172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011564",
+  "name": "惠南镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.74945,
+   31.04764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011565",
+  "name": "新场镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.65342,
+   31.02591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011566",
+  "name": "航头镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.58719,
+   31.03308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011567",
+  "name": "康桥镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.63562,
+   31.13311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011568",
+  "name": "宣桥镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.69453,
+   31.03552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011569",
+  "name": "祝桥镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.75698,
+   31.11522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011570",
+  "name": "泥城镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.83047,
+   30.90421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011571",
+  "name": "万祥镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.81569,
+   30.97298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011572",
+  "name": "老港镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.84008,
+   31.03925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011573",
+  "name": "洋泾街道",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.54571,
+   31.24121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011574",
+  "name": "南汇新城镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.92592,
+   30.89749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011575",
+  "name": "书院镇",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.86835,
+   30.98314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011576",
+  "name": "花木街道",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.54784,
+   31.2064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011577",
+  "name": "潍坊新村街道",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.52971,
+   31.229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011578",
+  "name": "陆家嘴街道",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.52562,
+   31.23726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011579",
+  "name": "塘桥街道",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.52478,
+   31.21491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011580",
+  "name": "南码头路街道",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.51908,
+   31.19648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011581",
+  "name": "周家渡街道",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.50301,
+   31.1776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011582",
+  "name": "上钢新村街道",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.48261,
+   31.17204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011583",
+  "name": "金杨新村街道",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.57337,
+   31.2563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011584",
+  "name": "沪东新村街道",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.58219,
+   31.2672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011585",
+  "name": "东明路街道",
+  "parentDistrictAdcode": "310115",
+  "center": [
+   121.52293,
+   31.1457
+  ],
+  "radiusMeters": 3000
+ }
+]

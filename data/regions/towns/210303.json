@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "21030350",
+  "name": "大阳气镇",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.89589,
+   41.13276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030351",
+  "name": "达道湾镇",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.89454,
+   41.16697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030352",
+  "name": "八家子街道",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.96893,
+   41.12329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030353",
+  "name": "北陶官街道",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.97085,
+   41.10039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030354",
+  "name": "达道湾街道",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.93815,
+   41.16621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030355",
+  "name": "大陆街道",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.95604,
+   41.10869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030356",
+  "name": "繁荣街道",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.97767,
+   41.11201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030357",
+  "name": "共和街道",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.95366,
+   41.12873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030358",
+  "name": "南华街道",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.96358,
+   41.09254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030359",
+  "name": "宁远街道",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.88406,
+   41.11775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030360",
+  "name": "启明街道",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.98246,
+   41.11675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030361",
+  "name": "兴盛街道",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.96527,
+   41.11673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030362",
+  "name": "新陶官街道",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.97412,
+   41.10567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030363",
+  "name": "永发街道",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.95175,
+   41.0903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030364",
+  "name": "永乐街道",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.95133,
+   41.11946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030365",
+  "name": "旧堡街道",
+  "parentDistrictAdcode": "210303",
+  "center": [
+   122.95282,
+   41.07053
+  ],
+  "radiusMeters": 3000
+ }
+]

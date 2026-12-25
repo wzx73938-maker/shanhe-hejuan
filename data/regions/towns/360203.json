@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "36020350",
+  "name": "竟成街道",
+  "parentDistrictAdcode": "360203",
+  "center": [
+   117.22465,
+   29.2811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36020351",
+  "name": "石狮埠街道",
+  "parentDistrictAdcode": "360203",
+  "center": [
+   117.21595,
+   29.31208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36020352",
+  "name": "新厂街道",
+  "parentDistrictAdcode": "360203",
+  "center": [
+   117.24429,
+   29.2946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36020353",
+  "name": "里村街道",
+  "parentDistrictAdcode": "360203",
+  "center": [
+   117.22188,
+   29.29065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36020354",
+  "name": "周路口街道",
+  "parentDistrictAdcode": "360203",
+  "center": [
+   117.21964,
+   29.28612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36020355",
+  "name": "昌江街道",
+  "parentDistrictAdcode": "360203",
+  "center": [
+   117.20785,
+   29.29089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36020356",
+  "name": "新村街道",
+  "parentDistrictAdcode": "360203",
+  "center": [
+   117.21117,
+   29.30854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36020357",
+  "name": "珠山街道",
+  "parentDistrictAdcode": "360203",
+  "center": [
+   117.20807,
+   29.29725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36020358",
+  "name": "昌河街道",
+  "parentDistrictAdcode": "360203",
+  "center": [
+   117.26058,
+   29.30723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36020359",
+  "name": "太白园街道",
+  "parentDistrictAdcode": "360203",
+  "center": [
+   117.2121,
+   29.28602
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "51011850",
+  "name": "五津街道",
+  "parentDistrictAdcode": "510118",
+  "center": [
+   103.81807,
+   30.40898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011851",
+  "name": "兴义镇",
+  "parentDistrictAdcode": "510118",
+  "center": [
+   103.81146,
+   30.48536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011852",
+  "name": "安西镇",
+  "parentDistrictAdcode": "510118",
+  "center": [
+   103.74854,
+   30.39483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011853",
+  "name": "金华",
+  "parentDistrictAdcode": "510118",
+  "center": [
+   103.88471,
+   30.3794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011854",
+  "name": "普兴街道",
+  "parentDistrictAdcode": "510118",
+  "center": [
+   103.89635,
+   30.4029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011855",
+  "name": "花源街道",
+  "parentDistrictAdcode": "510118",
+  "center": [
+   103.88516,
+   30.48398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011856",
+  "name": "花桥街道",
+  "parentDistrictAdcode": "510118",
+  "center": [
+   103.85634,
+   30.44615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011857",
+  "name": "邓双",
+  "parentDistrictAdcode": "510118",
+  "center": [
+   103.83515,
+   30.38756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011858",
+  "name": "宝墩镇",
+  "parentDistrictAdcode": "510118",
+  "center": [
+   103.78109,
+   30.40701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011859",
+  "name": "永商镇",
+  "parentDistrictAdcode": "510118",
+  "center": [
+   103.80252,
+   30.39545
+  ],
+  "radiusMeters": 3000
+ }
+]

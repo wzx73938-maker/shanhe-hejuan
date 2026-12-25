@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "13090250",
+  "name": "小赵庄镇",
+  "parentDistrictAdcode": "130902",
+  "center": [
+   116.89118,
+   38.29646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13090251",
+  "name": "南大街街道",
+  "parentDistrictAdcode": "130902",
+  "center": [
+   116.86797,
+   38.29914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13090252",
+  "name": "建设北街街道",
+  "parentDistrictAdcode": "130902",
+  "center": [
+   116.87002,
+   38.3222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13090253",
+  "name": "车站街道",
+  "parentDistrictAdcode": "130902",
+  "center": [
+   116.86883,
+   38.3085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13090254",
+  "name": "东环中街街道",
+  "parentDistrictAdcode": "130902",
+  "center": [
+   116.90215,
+   38.29001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13090255",
+  "name": "道东街道",
+  "parentDistrictAdcode": "130902",
+  "center": [
+   116.8885,
+   38.32713
+  ],
+  "radiusMeters": 3000
+ }
+]

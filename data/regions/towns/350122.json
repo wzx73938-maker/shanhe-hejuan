@@ -1,0 +1,252 @@
+[
+ {
+  "adcode": "35012250",
+  "name": "南竿鄉",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.94287,
+   26.14974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012251",
+  "name": "北竿鄉",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   120.00169,
+   26.22181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012252",
+  "name": "東引鄉",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   120.49449,
+   26.36356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012253",
+  "name": "敖江镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.54451,
+   26.20543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012254",
+  "name": "长龙镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.57622,
+   26.31498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012255",
+  "name": "丹阳镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.48605,
+   26.3508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012256",
+  "name": "东岱镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.61839,
+   26.2419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012257",
+  "name": "东湖镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.51355,
+   26.23685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012258",
+  "name": "官坂镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.67713,
+   26.30819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012259",
+  "name": "江南镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.54084,
+   26.18624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012260",
+  "name": "蓼沿乡",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.42864,
+   26.3636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012261",
+  "name": "马鼻镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.66311,
+   26.37708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012262",
+  "name": "潘渡镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.45594,
+   26.23296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012263",
+  "name": "浦口镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.601,
+   26.24307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012264",
+  "name": "透堡镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.63249,
+   26.34885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012265",
+  "name": "晓澳镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.65753,
+   26.21624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012266",
+  "name": "安凯乡",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.84997,
+   26.34012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012267",
+  "name": "小沧乡",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.32021,
+   26.37528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012268",
+  "name": "黄岐镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.88269,
+   26.32202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012269",
+  "name": "筱埕镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.79425,
+   26.29185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012270",
+  "name": "苔菉镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.93592,
+   26.35403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012271",
+  "name": "坑园镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.76752,
+   26.33731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012272",
+  "name": "琯头镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.5605,
+   26.13778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012273",
+  "name": "下宫镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.80337,
+   26.3781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012274",
+  "name": "凤城镇",
+  "parentDistrictAdcode": "350122",
+  "center": [
+   119.5396,
+   26.19599
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "35072350",
+  "name": "司前乡",
+  "parentDistrictAdcode": "350723",
+  "center": [
+   117.5296,
+   27.90534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072351",
+  "name": "寨里镇",
+  "parentDistrictAdcode": "350723",
+  "center": [
+   117.41594,
+   27.69345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072352",
+  "name": "崇仁镇",
+  "parentDistrictAdcode": "350723",
+  "center": [
+   117.34596,
+   27.59661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072353",
+  "name": "杭川镇",
+  "parentDistrictAdcode": "350723",
+  "center": [
+   117.34178,
+   27.54485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072354",
+  "name": "止马镇",
+  "parentDistrictAdcode": "350723",
+  "center": [
+   117.17142,
+   27.47201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072355",
+  "name": "鸾凤镇",
+  "parentDistrictAdcode": "350723",
+  "center": [
+   117.37182,
+   27.52544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072356",
+  "name": "华桥乡",
+  "parentDistrictAdcode": "350723",
+  "center": [
+   117.20905,
+   27.56176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072357",
+  "name": "李坊乡",
+  "parentDistrictAdcode": "350723",
+  "center": [
+   117.14074,
+   27.38224
+  ],
+  "radiusMeters": 3000
+ }
+]

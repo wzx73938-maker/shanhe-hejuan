@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "51081150",
+  "name": "昭化镇",
+  "parentDistrictAdcode": "510811",
+  "center": [
+   105.71639,
+   32.3341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51081151",
+  "name": "张家乡",
+  "parentDistrictAdcode": "510811",
+  "center": [
+   105.79726,
+   32.01247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51081152",
+  "name": "红岩镇",
+  "parentDistrictAdcode": "510811",
+  "center": [
+   105.7381,
+   32.20683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51081153",
+  "name": "虎跳镇",
+  "parentDistrictAdcode": "510811",
+  "center": [
+   105.72657,
+   32.00402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51081154",
+  "name": "元坝镇",
+  "parentDistrictAdcode": "510811",
+  "center": [
+   105.96552,
+   32.32325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51081155",
+  "name": "卫子镇",
+  "parentDistrictAdcode": "510811",
+  "center": [
+   105.88864,
+   32.17139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51081156",
+  "name": "柏林沟镇",
+  "parentDistrictAdcode": "510811",
+  "center": [
+   105.88182,
+   32.08581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51081157",
+  "name": "清水镇",
+  "parentDistrictAdcode": "510811",
+  "center": [
+   105.87601,
+   32.0419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51081158",
+  "name": "射箭镇",
+  "parentDistrictAdcode": "510811",
+  "center": [
+   105.74114,
+   32.29367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51081159",
+  "name": "磨滩镇",
+  "parentDistrictAdcode": "510811",
+  "center": [
+   106.05834,
+   32.15834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51081160",
+  "name": "王家镇",
+  "parentDistrictAdcode": "510811",
+  "center": [
+   105.97113,
+   32.14928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51081161",
+  "name": "太公镇",
+  "parentDistrictAdcode": "510811",
+  "center": [
+   105.80999,
+   32.07397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51081162",
+  "name": "石井铺镇",
+  "parentDistrictAdcode": "510811",
+  "center": [
+   105.8371,
+   32.16465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51081163",
+  "name": "拣银岩街道",
+  "parentDistrictAdcode": "510811",
+  "center": [
+   105.973,
+   32.32104
+  ],
+  "radiusMeters": 3000
+ }
+]

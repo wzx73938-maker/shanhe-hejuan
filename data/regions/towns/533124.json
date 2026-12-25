@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53312450",
+  "name": "户撒乡",
+  "parentDistrictAdcode": "533124",
+  "center": [
+   97.89743,
+   24.46664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312451",
+  "name": "城子镇",
+  "parentDistrictAdcode": "533124",
+  "center": [
+   97.95512,
+   24.35533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312452",
+  "name": "陇把镇",
+  "parentDistrictAdcode": "533124",
+  "center": [
+   97.83952,
+   24.28674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312453",
+  "name": "景罕镇",
+  "parentDistrictAdcode": "533124",
+  "center": [
+   97.87695,
+   24.24838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312454",
+  "name": "勐约乡",
+  "parentDistrictAdcode": "533124",
+  "center": [
+   98.04004,
+   24.23897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312455",
+  "name": "护国乡",
+  "parentDistrictAdcode": "533124",
+  "center": [
+   98.06106,
+   24.56044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312456",
+  "name": "清平乡",
+  "parentDistrictAdcode": "533124",
+  "center": [
+   98.02608,
+   24.46227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312457",
+  "name": "王子树乡",
+  "parentDistrictAdcode": "533124",
+  "center": [
+   98.11368,
+   24.46998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312458",
+  "name": "章凤镇",
+  "parentDistrictAdcode": "533124",
+  "center": [
+   97.79627,
+   24.18865
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,312 @@
+[
+ {
+  "adcode": "13020950",
+  "name": "中国(河北)自由贸易试验区曹妃甸片区",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.54792,
+   39.12663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020951",
+  "name": "滨海镇",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.20377,
+   39.2498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020952",
+  "name": "柳赞镇",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.65964,
+   39.21792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020953",
+  "name": "唐山南堡经济开发区",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.20841,
+   39.24364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020954",
+  "name": "唐海镇",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.43569,
+   39.26816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020955",
+  "name": "一农场",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.57741,
+   39.26175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020956",
+  "name": "七农场",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.34492,
+   39.21222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020957",
+  "name": "三农场",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.51391,
+   39.2589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020958",
+  "name": "九农场",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.65978,
+   39.29352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020959",
+  "name": "八农场",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.28897,
+   39.39262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020960",
+  "name": "八里滩养殖场",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.56963,
+   39.20886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020961",
+  "name": "六农场",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.41812,
+   39.37567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020962",
+  "name": "十一农场",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.31808,
+   39.27495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020963",
+  "name": "十农场",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.35043,
+   39.31406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020964",
+  "name": "十里海养殖场",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.48703,
+   39.1597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020965",
+  "name": "曹妃甸新城",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.56746,
+   39.16159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020966",
+  "name": "四农场",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.39913,
+   39.23109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020967",
+  "name": "曹妃甸综合保税区",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.54207,
+   39.12873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020968",
+  "name": "五农场",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.43527,
+   39.20419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020969",
+  "name": "唐山曹妃甸经济技术开发区",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.46965,
+   39.05385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020970",
+  "name": "希望路街道",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.20697,
+   39.2478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020971",
+  "name": "曹妃甸工业区 中小企业园区",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.43695,
+   39.13232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020972",
+  "name": "曹妃甸工业区 装备制造园区",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.48292,
+   39.09979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020973",
+  "name": "曹妃甸工业区 钢铁电力产业园区",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.5076,
+   39.00283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020974",
+  "name": "曹妃甸工业区 化学产业园区",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.56028,
+   38.98498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020975",
+  "name": "曹妃甸工业区 新兴产业园区",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.42889,
+   39.06785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020976",
+  "name": "曹妃甸临港商务区",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.46615,
+   39.05687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020977",
+  "name": "孙塘庄镇",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.25956,
+   39.39511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020978",
+  "name": "双井镇",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.65979,
+   39.29332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020979",
+  "name": "垦丰街道",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.43551,
+   39.2681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13020980",
+  "name": "中山路街道",
+  "parentDistrictAdcode": "130209",
+  "center": [
+   118.46557,
+   39.05717
+  ],
+  "radiusMeters": 3000
+ }
+]

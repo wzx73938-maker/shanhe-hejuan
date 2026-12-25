@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "37068650",
+  "name": "西城镇",
+  "parentDistrictAdcode": "370686",
+  "center": [
+   120.7581,
+   37.31585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068651",
+  "name": "杨础镇",
+  "parentDistrictAdcode": "370686",
+  "center": [
+   120.78483,
+   37.18828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068652",
+  "name": "唐家泊镇",
+  "parentDistrictAdcode": "370686",
+  "center": [
+   120.99234,
+   37.22396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068653",
+  "name": "官道镇",
+  "parentDistrictAdcode": "370686",
+  "center": [
+   120.62559,
+   37.21229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068654",
+  "name": "观里镇",
+  "parentDistrictAdcode": "370686",
+  "center": [
+   120.69638,
+   37.18582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068655",
+  "name": "桃村镇",
+  "parentDistrictAdcode": "370686",
+  "center": [
+   121.14915,
+   37.18434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068656",
+  "name": "寺口镇",
+  "parentDistrictAdcode": "370686",
+  "center": [
+   120.64501,
+   37.31847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068657",
+  "name": "亭口镇",
+  "parentDistrictAdcode": "370686",
+  "center": [
+   121.01568,
+   37.31807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068658",
+  "name": "苏家店镇",
+  "parentDistrictAdcode": "370686",
+  "center": [
+   120.68042,
+   37.41771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068659",
+  "name": "松山街道",
+  "parentDistrictAdcode": "370686",
+  "center": [
+   120.86346,
+   37.39787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068660",
+  "name": "庄园街道",
+  "parentDistrictAdcode": "370686",
+  "center": [
+   120.81845,
+   37.3071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068661",
+  "name": "翠屏街道",
+  "parentDistrictAdcode": "370686",
+  "center": [
+   120.83467,
+   37.30016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068662",
+  "name": "庙后镇",
+  "parentDistrictAdcode": "370686",
+  "center": [
+   121.08517,
+   37.37115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068663",
+  "name": "蛇窝泊镇",
+  "parentDistrictAdcode": "370686",
+  "center": [
+   120.87072,
+   37.13537
+  ],
+  "radiusMeters": 3000
+ }
+]

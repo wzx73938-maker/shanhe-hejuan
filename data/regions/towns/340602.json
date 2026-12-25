@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "34060250",
+  "name": "高岳街道",
+  "parentDistrictAdcode": "340602",
+  "center": [
+   116.82461,
+   33.98275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34060251",
+  "name": "矿山集",
+  "parentDistrictAdcode": "340602",
+  "center": [
+   116.89246,
+   33.98162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34060252",
+  "name": "段园镇",
+  "parentDistrictAdcode": "340602",
+  "center": [
+   117.0007,
+   34.20626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34060253",
+  "name": "朔里镇",
+  "parentDistrictAdcode": "340602",
+  "center": [
+   116.90528,
+   34.04853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34060254",
+  "name": "石台镇",
+  "parentDistrictAdcode": "340602",
+  "center": [
+   116.92029,
+   34.03956
+  ],
+  "radiusMeters": 3000
+ }
+]

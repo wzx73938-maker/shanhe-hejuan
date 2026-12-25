@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "21071150",
+  "name": "女儿河街道",
+  "parentDistrictAdcode": "210711",
+  "center": [
+   121.03137,
+   41.05858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21071151",
+  "name": "娘娘宫街道",
+  "parentDistrictAdcode": "210711",
+  "center": [
+   121.22956,
+   40.99748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21071152",
+  "name": "杏山街道",
+  "parentDistrictAdcode": "210711",
+  "center": [
+   121.08059,
+   40.94964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21071153",
+  "name": "兴隆街道",
+  "parentDistrictAdcode": "210711",
+  "center": [
+   121.25883,
+   41.27791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21071154",
+  "name": "汤河子镇",
+  "parentDistrictAdcode": "210711",
+  "center": [
+   120.98152,
+   41.06106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21071155",
+  "name": "松山新区",
+  "parentDistrictAdcode": "210711",
+  "center": [
+   121.14966,
+   41.02734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21071156",
+  "name": "建业镇",
+  "parentDistrictAdcode": "210711",
+  "center": [
+   121.3395,
+   41.00445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21071157",
+  "name": "天桥街道",
+  "parentDistrictAdcode": "210711",
+  "center": [
+   121.07097,
+   40.8364
+  ],
+  "radiusMeters": 3000
+ }
+]

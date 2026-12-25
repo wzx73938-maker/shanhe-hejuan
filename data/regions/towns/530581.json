@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "53058150",
+  "name": "界头镇",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.6549,
+   25.42388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058151",
+  "name": "和顺镇",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.45597,
+   25.00906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058152",
+  "name": "中和镇",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.39302,
+   25.0629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058153",
+  "name": "猴桥镇",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.27812,
+   25.32012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058154",
+  "name": "荷花镇",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.3962,
+   24.97224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058155",
+  "name": "固东镇",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.48218,
+   25.34266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058156",
+  "name": "马站乡",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.48254,
+   25.20978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058157",
+  "name": "曲石镇",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.60364,
+   25.22821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058158",
+  "name": "团田乡",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.64921,
+   24.68146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058159",
+  "name": "北海镇",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.57377,
+   25.08105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058160",
+  "name": "滇滩镇",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.41019,
+   25.52641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058161",
+  "name": "芒棒镇",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.66868,
+   24.93326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058162",
+  "name": "明光镇",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.54032,
+   25.48768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058163",
+  "name": "蒲川乡",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.57116,
+   24.70002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058164",
+  "name": "清水镇",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.46099,
+   24.93648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058165",
+  "name": "腾越街道",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.49918,
+   25.0233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058166",
+  "name": "五合乡",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.66679,
+   24.86029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058167",
+  "name": "新华乡",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.48287,
+   24.75104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53058168",
+  "name": "西源街道",
+  "parentDistrictAdcode": "530581",
+  "center": [
+   98.49511,
+   25.04675
+  ],
+  "radiusMeters": 3000
+ }
+]

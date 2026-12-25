@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "44098250",
+  "name": "平定镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.41472,
+   22.02392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098251",
+  "name": "长岐镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.72754,
+   21.5293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098252",
+  "name": "中垌镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.47613,
+   21.83743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098253",
+  "name": "宝圩镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.66963,
+   22.16523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098254",
+  "name": "播扬镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.5926,
+   22.11484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098255",
+  "name": "合江镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.56389,
+   21.93173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098256",
+  "name": "江湖镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.60399,
+   21.86869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098257",
+  "name": "丽岗镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.63398,
+   21.74714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098258",
+  "name": "林尘镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.57006,
+   21.83182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098259",
+  "name": "那务镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.59168,
+   22.00095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098260",
+  "name": "良光镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.55526,
+   21.58558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098261",
+  "name": "同庆镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.69568,
+   21.59249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098262",
+  "name": "杨梅镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.61508,
+   21.54906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098263",
+  "name": "官桥镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.50396,
+   21.73306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098264",
+  "name": "南盛街道",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.71664,
+   21.73045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098265",
+  "name": "鉴江街道",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.65401,
+   21.66203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098266",
+  "name": "文楼镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.41714,
+   22.1034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098267",
+  "name": "石湾街道",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.54272,
+   21.65848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098268",
+  "name": "新安镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.42765,
+   21.65055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098269",
+  "name": "笪桥镇",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.49116,
+   21.56529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098270",
+  "name": "河西街道",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.63073,
+   21.65377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098271",
+  "name": "东山街道",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.64467,
+   21.65306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44098272",
+  "name": "下郭街道",
+  "parentDistrictAdcode": "440982",
+  "center": [
+   110.63773,
+   21.63716
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "13018450",
+  "name": "东王镇",
+  "parentDistrictAdcode": "130184",
+  "center": [
+   114.89226,
+   38.32143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018451",
+  "name": "马头铺镇",
+  "parentDistrictAdcode": "130184",
+  "center": [
+   114.72388,
+   38.32064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018452",
+  "name": "木村乡",
+  "parentDistrictAdcode": "130184",
+  "center": [
+   114.68704,
+   38.39203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018453",
+  "name": "协神乡",
+  "parentDistrictAdcode": "130184",
+  "center": [
+   114.56933,
+   38.3579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018454",
+  "name": "邯邰镇",
+  "parentDistrictAdcode": "130184",
+  "center": [
+   114.8468,
+   38.31885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018455",
+  "name": "正莫镇",
+  "parentDistrictAdcode": "130184",
+  "center": [
+   114.74353,
+   38.47032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018456",
+  "name": "承安镇",
+  "parentDistrictAdcode": "130184",
+  "center": [
+   114.79278,
+   38.40088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018457",
+  "name": "杜固镇",
+  "parentDistrictAdcode": "130184",
+  "center": [
+   114.86655,
+   38.40031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018458",
+  "name": "化皮镇",
+  "parentDistrictAdcode": "130184",
+  "center": [
+   114.56496,
+   38.31089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018459",
+  "name": "长寿街道",
+  "parentDistrictAdcode": "130184",
+  "center": [
+   114.67867,
+   38.34608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018460",
+  "name": "南大岳镇",
+  "parentDistrictAdcode": "130184",
+  "center": [
+   114.80118,
+   38.46538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018461",
+  "name": "彭家庄乡",
+  "parentDistrictAdcode": "130184",
+  "center": [
+   114.74927,
+   38.3715
+  ],
+  "radiusMeters": 3000
+ }
+]

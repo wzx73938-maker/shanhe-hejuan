@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "34032350",
+  "name": "新马桥镇",
+  "parentDistrictAdcode": "340323",
+  "center": [
+   117.34738,
+   33.18182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032351",
+  "name": "连城镇",
+  "parentDistrictAdcode": "340323",
+  "center": [
+   117.3348,
+   33.25252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032352",
+  "name": "谷阳镇",
+  "parentDistrictAdcode": "340323",
+  "center": [
+   117.32119,
+   33.32085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032353",
+  "name": "蚌埠铜陵现代产业园区",
+  "parentDistrictAdcode": "340323",
+  "center": [
+   117.37022,
+   33.12355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032354",
+  "name": "任桥镇",
+  "parentDistrictAdcode": "340323",
+  "center": [
+   117.20784,
+   33.41567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032355",
+  "name": "湖沟镇",
+  "parentDistrictAdcode": "340323",
+  "center": [
+   117.13688,
+   33.36166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032356",
+  "name": "濠城镇",
+  "parentDistrictAdcode": "340323",
+  "center": [
+   117.55472,
+   33.31613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032357",
+  "name": "杨庙镇",
+  "parentDistrictAdcode": "340323",
+  "center": [
+   117.24018,
+   33.29914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032358",
+  "name": "仲兴镇",
+  "parentDistrictAdcode": "340323",
+  "center": [
+   117.31054,
+   33.41955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032359",
+  "name": "王庄镇",
+  "parentDistrictAdcode": "340323",
+  "center": [
+   117.46796,
+   33.09837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032360",
+  "name": "石湖乡",
+  "parentDistrictAdcode": "340323",
+  "center": [
+   117.43116,
+   33.30844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032361",
+  "name": "刘集镇",
+  "parentDistrictAdcode": "340323",
+  "center": [
+   117.47633,
+   33.25282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34032362",
+  "name": "连城",
+  "parentDistrictAdcode": "340323",
+  "center": [
+   117.38689,
+   33.22177
+  ],
+  "radiusMeters": 3000
+ }
+]

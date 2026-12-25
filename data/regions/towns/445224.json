@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "44522450",
+  "name": "惠城镇",
+  "parentDistrictAdcode": "445224",
+  "center": [
+   116.29191,
+   23.03596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522451",
+  "name": "葵潭镇",
+  "parentDistrictAdcode": "445224",
+  "center": [
+   115.97567,
+   23.06357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522452",
+  "name": "神泉镇",
+  "parentDistrictAdcode": "445224",
+  "center": [
+   116.3229,
+   22.96624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522453",
+  "name": "隆江镇",
+  "parentDistrictAdcode": "445224",
+  "center": [
+   116.18648,
+   22.99531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522454",
+  "name": "靖海镇",
+  "parentDistrictAdcode": "445224",
+  "center": [
+   116.52269,
+   23.00506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522455",
+  "name": "鳌江镇",
+  "parentDistrictAdcode": "445224",
+  "center": [
+   116.04353,
+   22.93817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522456",
+  "name": "岐石镇",
+  "parentDistrictAdcode": "445224",
+  "center": [
+   116.11944,
+   22.92968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522457",
+  "name": "溪西镇",
+  "parentDistrictAdcode": "445224",
+  "center": [
+   116.16705,
+   22.98535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522458",
+  "name": "仙庵镇",
+  "parentDistrictAdcode": "445224",
+  "center": [
+   116.50631,
+   23.05829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522459",
+  "name": "前詹镇",
+  "parentDistrictAdcode": "445224",
+  "center": [
+   116.42853,
+   22.94398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522460",
+  "name": "周田镇",
+  "parentDistrictAdcode": "445224",
+  "center": [
+   116.44545,
+   23.01261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522461",
+  "name": "华湖镇",
+  "parentDistrictAdcode": "445224",
+  "center": [
+   116.33618,
+   23.0302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522462",
+  "name": "东陇镇",
+  "parentDistrictAdcode": "445224",
+  "center": [
+   116.27921,
+   23.00535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522463",
+  "name": "东港镇",
+  "parentDistrictAdcode": "445224",
+  "center": [
+   115.96175,
+   22.96582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522464",
+  "name": "侨园镇",
+  "parentDistrictAdcode": "445224",
+  "center": [
+   116.08547,
+   23.01379
+  ],
+  "radiusMeters": 3000
+ }
+]

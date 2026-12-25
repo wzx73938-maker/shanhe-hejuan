@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "42098450",
+  "name": "城隍镇",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.76738,
+   30.61969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098451",
+  "name": "沉湖镇",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.53432,
+   30.44734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098452",
+  "name": "分水镇",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.65501,
+   30.581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098453",
+  "name": "回龙镇",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.51765,
+   30.50663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098454",
+  "name": "里潭乡",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.56887,
+   30.57771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098455",
+  "name": "脉旺镇",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.60316,
+   30.49671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098456",
+  "name": "庙头镇",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.79333,
+   30.59118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098457",
+  "name": "南河乡",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.77615,
+   30.49723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098458",
+  "name": "湾潭乡",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.68434,
+   30.57901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098459",
+  "name": "西江乡",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.67247,
+   30.47862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098460",
+  "name": "杨林沟镇",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.64688,
+   30.53155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098461",
+  "name": "马口镇",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.82861,
+   30.55406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098462",
+  "name": "刘家隔镇",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.8161,
+   30.753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098463",
+  "name": "垌塚镇",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.43761,
+   30.77268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098464",
+  "name": "新堰镇",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.51893,
+   30.70757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098465",
+  "name": "仙女山街道",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.84008,
+   30.64245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098466",
+  "name": "麻河镇",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.69329,
+   30.77614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098467",
+  "name": "韩集乡",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.6032,
+   30.67082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098468",
+  "name": "田二河镇",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.44859,
+   30.53407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098469",
+  "name": "马鞍乡",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.87313,
+   30.60295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098470",
+  "name": "汈东街道",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.83526,
+   30.69014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098471",
+  "name": "新河镇",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.91852,
+   30.66835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098472",
+  "name": "中洲农场",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.50234,
+   30.6359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098473",
+  "name": "华严农场",
+  "parentDistrictAdcode": "420984",
+  "center": [
+   113.70698,
+   30.61741
+  ],
+  "radiusMeters": 3000
+ }
+]

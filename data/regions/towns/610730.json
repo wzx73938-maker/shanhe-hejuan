@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61073050",
+  "name": "长角坝镇",
+  "parentDistrictAdcode": "610730",
+  "center": [
+   107.99322,
+   33.54852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61073051",
+  "name": "西岔河镇",
+  "parentDistrictAdcode": "610730",
+  "center": [
+   107.97355,
+   33.459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61073052",
+  "name": "岳坝镇",
+  "parentDistrictAdcode": "610730",
+  "center": [
+   107.82664,
+   33.54455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61073053",
+  "name": "大河坝镇",
+  "parentDistrictAdcode": "610730",
+  "center": [
+   108.04445,
+   33.30639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61073054",
+  "name": "石墩河镇",
+  "parentDistrictAdcode": "610730",
+  "center": [
+   108.07773,
+   33.39511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61073055",
+  "name": "四亩地镇",
+  "parentDistrictAdcode": "610730",
+  "center": [
+   108.11615,
+   33.48034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61073056",
+  "name": "袁家庄街道",
+  "parentDistrictAdcode": "610730",
+  "center": [
+   107.98478,
+   33.50309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61073057",
+  "name": "陈家坝镇",
+  "parentDistrictAdcode": "610730",
+  "center": [
+   108.11402,
+   33.47366
+  ],
+  "radiusMeters": 3000
+ }
+]

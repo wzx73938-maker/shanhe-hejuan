@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "45122950",
+  "name": "大化镇",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.99356,
+   23.74548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122951",
+  "name": "七百弄乡",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.69241,
+   24.1234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122952",
+  "name": "都阳镇",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.65726,
+   23.97638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122953",
+  "name": "百马乡",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.74891,
+   23.87857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122954",
+  "name": "贡川乡",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.8872,
+   23.68051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122955",
+  "name": "共和乡",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.78817,
+   23.60382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122956",
+  "name": "古河乡",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.7551,
+   23.88719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122957",
+  "name": "六也乡",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.84684,
+   23.8355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122958",
+  "name": "雅龙乡",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.81921,
+   23.97541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122959",
+  "name": "板升乡",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.66294,
+   24.29257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122960",
+  "name": "江南乡",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.5869,
+   23.90217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122961",
+  "name": "羌圩乡",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.46944,
+   23.98154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122962",
+  "name": "岩滩镇",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.53236,
+   24.02482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122963",
+  "name": "乙圩乡",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.45225,
+   24.06745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122964",
+  "name": "古文乡",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.68255,
+   23.82801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45122965",
+  "name": "北景镇",
+  "parentDistrictAdcode": "451229",
+  "center": [
+   107.48735,
+   24.15418
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "65232550",
+  "name": "吉布库镇",
+  "parentDistrictAdcode": "652325",
+  "center": [
+   89.52506,
+   43.75742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232551",
+  "name": "兵团奇台农场",
+  "parentDistrictAdcode": "652325",
+  "center": [
+   89.77538,
+   43.90429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232552",
+  "name": "东湾镇",
+  "parentDistrictAdcode": "652325",
+  "center": [
+   89.3538,
+   43.83152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232553",
+  "name": "半截沟镇",
+  "parentDistrictAdcode": "652325",
+  "center": [
+   89.74093,
+   43.6697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232554",
+  "name": "老奇台镇",
+  "parentDistrictAdcode": "652325",
+  "center": [
+   89.89281,
+   43.81144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232555",
+  "name": "碧流河镇",
+  "parentDistrictAdcode": "652325",
+  "center": [
+   89.59686,
+   43.70641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232556",
+  "name": "三个庄子镇",
+  "parentDistrictAdcode": "652325",
+  "center": [
+   89.97549,
+   43.96274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232557",
+  "name": "西地镇",
+  "parentDistrictAdcode": "652325",
+  "center": [
+   89.74304,
+   44.06779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232558",
+  "name": "西北湾镇",
+  "parentDistrictAdcode": "652325",
+  "center": [
+   89.5772,
+   44.0423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232559",
+  "name": "乔仁哈萨克族乡",
+  "parentDistrictAdcode": "652325",
+  "center": [
+   90.06021,
+   44.06088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232560",
+  "name": "大泉塔塔尔族乡",
+  "parentDistrictAdcode": "652325",
+  "center": [
+   89.41524,
+   43.95775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232561",
+  "name": "古城乡",
+  "parentDistrictAdcode": "652325",
+  "center": [
+   89.61516,
+   44.00133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232562",
+  "name": "坎尔孜乡",
+  "parentDistrictAdcode": "652325",
+  "center": [
+   89.77826,
+   43.98682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232563",
+  "name": "七户乡",
+  "parentDistrictAdcode": "652325",
+  "center": [
+   89.88265,
+   43.67534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232564",
+  "name": "五马场哈萨克族乡",
+  "parentDistrictAdcode": "652325",
+  "center": [
+   89.86565,
+   43.99821
+  ],
+  "radiusMeters": 3000
+ }
+]

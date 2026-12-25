@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "61032850",
+  "name": "崔家头镇",
+  "parentDistrictAdcode": "610328",
+  "center": [
+   107.23723,
+   34.63549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032851",
+  "name": "南寨镇",
+  "parentDistrictAdcode": "610328",
+  "center": [
+   107.17336,
+   34.65248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032852",
+  "name": "水沟镇",
+  "parentDistrictAdcode": "610328",
+  "center": [
+   107.01855,
+   34.74854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032853",
+  "name": "草碧镇",
+  "parentDistrictAdcode": "610328",
+  "center": [
+   107.03351,
+   34.75556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032854",
+  "name": "张家塬镇",
+  "parentDistrictAdcode": "610328",
+  "center": [
+   107.11796,
+   34.69935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032855",
+  "name": "城关镇",
+  "parentDistrictAdcode": "610328",
+  "center": [
+   107.13911,
+   34.64085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032856",
+  "name": "高崖镇",
+  "parentDistrictAdcode": "610328",
+  "center": [
+   107.31953,
+   34.8948
+  ],
+  "radiusMeters": 3000
+ }
+]

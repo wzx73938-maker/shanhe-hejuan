@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "34082550",
+  "name": "晋熙镇",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   116.29373,
+   30.44985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082551",
+  "name": "北中镇",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   115.88328,
+   30.65731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082552",
+  "name": "天华镇",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   116.13597,
+   30.46898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082553",
+  "name": "新仓镇",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   116.4298,
+   30.42802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082554",
+  "name": "百里镇",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   115.96341,
+   30.66836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082555",
+  "name": "牛镇镇",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   116.0669,
+   30.55481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082556",
+  "name": "汤泉乡",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   116.13673,
+   30.58001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082557",
+  "name": "寺前镇",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   116.22223,
+   30.55455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082558",
+  "name": "小池镇",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   116.40323,
+   30.52699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082559",
+  "name": "刘畈乡",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   116.02816,
+   30.48231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082560",
+  "name": "城西乡",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   116.2623,
+   30.41416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082561",
+  "name": "江塘乡",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   116.3246,
+   30.35476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082562",
+  "name": "徐桥镇",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   116.38852,
+   30.28124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082563",
+  "name": "弥陀镇",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   115.93622,
+   30.54183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082564",
+  "name": "经济开发区",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   116.34249,
+   30.45119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082565",
+  "name": "大石乡",
+  "parentDistrictAdcode": "340825",
+  "center": [
+   116.45619,
+   30.24462
+  ],
+  "radiusMeters": 3000
+ }
+]

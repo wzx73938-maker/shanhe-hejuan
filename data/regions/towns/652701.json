@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "65270150",
+  "name": "贝林哈日莫墩乡 بىلىن خارمودۇن ᠪᠡᠢᠯᠡ ᠶᠢᠨ ᠬᠠᠷᠠᠮᠣᠳᠣᠨ",
+  "parentDistrictAdcode": "652701",
+  "center": [
+   82.41201,
+   44.71431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65270151",
+  "name": "达勒特镇 دالتۇ ᠳᠠᠯᠤᠲᠤ",
+  "parentDistrictAdcode": "652701",
+  "center": [
+   82.26634,
+   44.81125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65270152",
+  "name": "乌图布拉格镇 ئۇتبۇلاق ᠤᠷᠲᠤᠪᠤᠯᠠᠭ",
+  "parentDistrictAdcode": "652701",
+  "center": [
+   82.21028,
+   44.9103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65270153",
+  "name": "顾力木图街道 گۈلىمتۇ ᠭᠥᠯᠢᠮᠲᠦ",
+  "parentDistrictAdcode": "652701",
+  "center": [
+   82.0722,
+   44.90626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65270154",
+  "name": "克尔根卓街道 غۇرىنجۆ ᠬᠥᠭᠥᠷᠭᠡ ᠶᠢᠨ ᠵᠦ᠋",
+  "parentDistrictAdcode": "652701",
+  "center": [
+   82.07413,
+   44.89584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65270155",
+  "name": "南城区街道 جەنۇبىي شەھەر ᠡᠮᠦᠨ᠎ᠡ ᠬᠣᠲᠠ",
+  "parentDistrictAdcode": "652701",
+  "center": [
+   82.05812,
+   44.86512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65270156",
+  "name": "青得里镇 چىندېل بازىرى ᠴᠢᠨᠳᠡᠯ ᠪᠠᠯᠭᠠᠰᠤ",
+  "parentDistrictAdcode": "652701",
+  "center": [
+   82.00763,
+   44.92317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65270157",
+  "name": "青得里街道 چىندېل ᠴᠢᠩᠳᠡᠯ",
+  "parentDistrictAdcode": "652701",
+  "center": [
+   82.07773,
+   44.90335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65270158",
+  "name": "小营盘镇 شويىڭپەن ᠰᠢᠶᠣᠤᠶᠢᠩᠫᠠᠨ",
+  "parentDistrictAdcode": "652701",
+  "center": [
+   81.88216,
+   44.93996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65270159",
+  "name": "阿热勒托海牧场 ئارالتوخا ᠠᠷᠠᠯ ᠲᠣᠬᠣᠢ",
+  "parentDistrictAdcode": "652701",
+  "center": [
+   81.72547,
+   44.94953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65270160",
+  "name": "香班哈日根牧场",
+  "parentDistrictAdcode": "652701",
+  "center": [
+   82.07892,
+   44.92909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65270161",
+  "name": "青达拉街道 چىندالا ᠴᠢᠨᠳᠠᠯᠠᠢ",
+  "parentDistrictAdcode": "652701",
+  "center": [
+   82.07777,
+   44.88348
+  ],
+  "radiusMeters": 3000
+ }
+]

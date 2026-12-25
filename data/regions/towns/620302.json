@@ -1,0 +1,22 @@
+[
+ {
+  "adcode": "62030250",
+  "name": "宁远堡镇",
+  "parentDistrictAdcode": "620302",
+  "center": [
+   102.18425,
+   38.44233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62030251",
+  "name": "双湾镇",
+  "parentDistrictAdcode": "620302",
+  "center": [
+   102.33866,
+   38.62517
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "36010250",
+  "name": "扬子洲镇",
+  "parentDistrictAdcode": "360102",
+  "center": [
+   115.9162,
+   28.72216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010251",
+  "name": "彭家桥街道",
+  "parentDistrictAdcode": "360102",
+  "center": [
+   115.91882,
+   28.71008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010252",
+  "name": "董家窑街道",
+  "parentDistrictAdcode": "360102",
+  "center": [
+   115.9049,
+   28.69209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010253",
+  "name": "墩子塘街道",
+  "parentDistrictAdcode": "360102",
+  "center": [
+   115.89934,
+   28.6849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010254",
+  "name": "滕王阁街道",
+  "parentDistrictAdcode": "360102",
+  "center": [
+   115.88567,
+   28.67819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010255",
+  "name": "百花洲街道",
+  "parentDistrictAdcode": "360102",
+  "center": [
+   115.8899,
+   28.68134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010256",
+  "name": "豫章街道",
+  "parentDistrictAdcode": "360102",
+  "center": [
+   115.89394,
+   28.68947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010257",
+  "name": "大院街道",
+  "parentDistrictAdcode": "360102",
+  "center": [
+   115.91198,
+   28.6743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010258",
+  "name": "贤士湖管理处",
+  "parentDistrictAdcode": "360102",
+  "center": [
+   115.91319,
+   28.70689
+  ],
+  "radiusMeters": 3000
+ }
+]

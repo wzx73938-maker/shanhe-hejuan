@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "33032401",
+  "name": "岩头镇",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.7435,
+   28.4302
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "33032402",
+  "name": "枫林镇",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.6961,
+   28.3805
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "33032403",
+  "name": "瓯北街道",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.6481,
+   28.0386
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "33032450",
+  "name": "碧莲镇",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.56007,
+   28.31054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032451",
+  "name": "大箬岩镇",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.61827,
+   28.27974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032452",
+  "name": "鹤盛镇",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.83881,
+   28.37208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032453",
+  "name": "云岭乡",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.91812,
+   28.43173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032454",
+  "name": "茗岙乡",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.52617,
+   28.27844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032455",
+  "name": "桥头镇",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.47798,
+   28.16714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032456",
+  "name": "金溪镇",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.52731,
+   28.21015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032457",
+  "name": "巽宅镇",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.48552,
+   28.34462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032458",
+  "name": "岩坦镇",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.72911,
+   28.44469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032459",
+  "name": "沙头镇",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.76142,
+   28.19562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032460",
+  "name": "乌牛街道",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.79604,
+   28.03495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032461",
+  "name": "桥下镇",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.55945,
+   28.16579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032462",
+  "name": "溪下乡",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.4891,
+   28.49593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032463",
+  "name": "三江街道",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.68734,
+   28.04674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032464",
+  "name": "黄田街道",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.6906,
+   28.07355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032465",
+  "name": "北城街道",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.69049,
+   28.15501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032466",
+  "name": "南城街道",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.68369,
+   28.14801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032467",
+  "name": "东城街道",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.70232,
+   28.15481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032468",
+  "name": "界坑乡",
+  "parentDistrictAdcode": "330324",
+  "center": [
+   120.40904,
+   28.44399
+  ],
+  "radiusMeters": 3000
+ }
+]

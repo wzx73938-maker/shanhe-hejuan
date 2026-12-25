@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "22062250",
+  "name": "花园口镇",
+  "parentDistrictAdcode": "220622",
+  "center": [
+   127.0623,
+   42.28627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062251",
+  "name": "景山镇",
+  "parentDistrictAdcode": "220622",
+  "center": [
+   126.77302,
+   42.53573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062252",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "220622",
+  "center": [
+   126.61932,
+   42.43319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062253",
+  "name": "三道湖镇",
+  "parentDistrictAdcode": "220622",
+  "center": [
+   126.89523,
+   42.34634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062254",
+  "name": "赤松镇",
+  "parentDistrictAdcode": "220622",
+  "center": [
+   127.0057,
+   42.57856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062255",
+  "name": "那尔轰镇",
+  "parentDistrictAdcode": "220622",
+  "center": [
+   126.99552,
+   42.71523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22062256",
+  "name": "靖宇镇",
+  "parentDistrictAdcode": "220622",
+  "center": [
+   126.80757,
+   42.38401
+  ],
+  "radiusMeters": 3000
+ }
+]

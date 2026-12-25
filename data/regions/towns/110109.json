@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "11010950",
+  "name": "王平镇",
+  "parentDistrictAdcode": "110109",
+  "center": [
+   115.99105,
+   39.97082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010951",
+  "name": "斋堂镇",
+  "parentDistrictAdcode": "110109",
+  "center": [
+   115.69475,
+   39.97223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010952",
+  "name": "清水镇",
+  "parentDistrictAdcode": "110109",
+  "center": [
+   115.62142,
+   39.94438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010953",
+  "name": "雁翅镇",
+  "parentDistrictAdcode": "110109",
+  "center": [
+   115.83416,
+   40.01807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010954",
+  "name": "军庄镇",
+  "parentDistrictAdcode": "110109",
+  "center": [
+   116.1035,
+   40.00393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010955",
+  "name": "永定镇",
+  "parentDistrictAdcode": "110109",
+  "center": [
+   116.10274,
+   39.9068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010956",
+  "name": "潭柘寺镇",
+  "parentDistrictAdcode": "110109",
+  "center": [
+   116.03102,
+   39.87859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010957",
+  "name": "大台街道",
+  "parentDistrictAdcode": "110109",
+  "center": [
+   115.94183,
+   39.96604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010958",
+  "name": "大峪街道",
+  "parentDistrictAdcode": "110109",
+  "center": [
+   116.11417,
+   39.93041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010959",
+  "name": "城子街道",
+  "parentDistrictAdcode": "110109",
+  "center": [
+   116.07948,
+   39.94528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010960",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "110109",
+  "center": [
+   116.0939,
+   39.9447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010961",
+  "name": "东辛房街道",
+  "parentDistrictAdcode": "110109",
+  "center": [
+   116.10463,
+   39.88623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010962",
+  "name": "妙峰山镇",
+  "parentDistrictAdcode": "110109",
+  "center": [
+   116.04988,
+   39.97561
+  ],
+  "radiusMeters": 3000
+ }
+]

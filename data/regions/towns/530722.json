@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "53072250",
+  "name": "六德乡",
+  "parentDistrictAdcode": "530722",
+  "center": [
+   100.84704,
+   26.55206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072251",
+  "name": "仁和镇",
+  "parentDistrictAdcode": "530722",
+  "center": [
+   101.02046,
+   26.4652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072252",
+  "name": "永北镇",
+  "parentDistrictAdcode": "530722",
+  "center": [
+   100.74756,
+   26.68537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072253",
+  "name": "顺州镇",
+  "parentDistrictAdcode": "530722",
+  "center": [
+   100.56114,
+   26.61892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072254",
+  "name": "羊坪彝族乡",
+  "parentDistrictAdcode": "530722",
+  "center": [
+   100.81545,
+   26.73503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072255",
+  "name": "光华傈僳族彝族乡",
+  "parentDistrictAdcode": "530722",
+  "center": [
+   100.62055,
+   26.85254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072256",
+  "name": "三川镇",
+  "parentDistrictAdcode": "530722",
+  "center": [
+   100.661,
+   26.74626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072257",
+  "name": "大安彝族纳西族乡",
+  "parentDistrictAdcode": "530722",
+  "center": [
+   100.49213,
+   26.75307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072258",
+  "name": "松坪傈僳族彝族乡",
+  "parentDistrictAdcode": "530722",
+  "center": [
+   100.53694,
+   26.89607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072259",
+  "name": "期纳镇",
+  "parentDistrictAdcode": "530722",
+  "center": [
+   100.62648,
+   26.30567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072260",
+  "name": "鲁地拉镇",
+  "parentDistrictAdcode": "530722",
+  "center": [
+   100.76174,
+   26.21273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072261",
+  "name": "涛源镇",
+  "parentDistrictAdcode": "530722",
+  "center": [
+   100.57774,
+   26.22246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072262",
+  "name": "程海镇",
+  "parentDistrictAdcode": "530722",
+  "center": [
+   100.67977,
+   26.45866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072263",
+  "name": "东山傈僳族彝族乡",
+  "parentDistrictAdcode": "530722",
+  "center": [
+   100.89545,
+   26.3544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53072264",
+  "name": "片角镇",
+  "parentDistrictAdcode": "530722",
+  "center": [
+   100.58393,
+   26.0043
+  ],
+  "radiusMeters": 3000
+ }
+]

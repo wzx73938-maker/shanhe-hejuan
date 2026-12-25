@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "13012550",
+  "name": "南桥镇",
+  "parentDistrictAdcode": "130125",
+  "center": [
+   114.56888,
+   38.51776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012551",
+  "name": "只里乡",
+  "parentDistrictAdcode": "130125",
+  "center": [
+   114.58333,
+   38.40884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012552",
+  "name": "安香乡",
+  "parentDistrictAdcode": "130125",
+  "center": [
+   114.4934,
+   38.39611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012553",
+  "name": "口头镇",
+  "parentDistrictAdcode": "130125",
+  "center": [
+   114.39153,
+   38.60759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012554",
+  "name": "市同乡",
+  "parentDistrictAdcode": "130125",
+  "center": [
+   114.53023,
+   38.43229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012555",
+  "name": "城寨乡",
+  "parentDistrictAdcode": "130125",
+  "center": [
+   114.36613,
+   38.53057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012556",
+  "name": "上碑镇",
+  "parentDistrictAdcode": "130125",
+  "center": [
+   114.45949,
+   38.48523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012557",
+  "name": "翟营乡",
+  "parentDistrictAdcode": "130125",
+  "center": [
+   114.45097,
+   38.43302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012558",
+  "name": "独羊岗乡",
+  "parentDistrictAdcode": "130125",
+  "center": [
+   114.59677,
+   38.45518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012559",
+  "name": "九口子乡",
+  "parentDistrictAdcode": "130125",
+  "center": [
+   114.36334,
+   38.64559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012560",
+  "name": "上闫庄乡",
+  "parentDistrictAdcode": "130125",
+  "center": [
+   114.27306,
+   38.58284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012561",
+  "name": "北河乡",
+  "parentDistrictAdcode": "130125",
+  "center": [
+   114.50712,
+   38.62827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012562",
+  "name": "玉亭乡",
+  "parentDistrictAdcode": "130125",
+  "center": [
+   114.5185,
+   38.53309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012563",
+  "name": "上方镇",
+  "parentDistrictAdcode": "130125",
+  "center": [
+   114.46607,
+   38.53092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012564",
+  "name": "龙州镇",
+  "parentDistrictAdcode": "130125",
+  "center": [
+   114.5442,
+   38.46064
+  ],
+  "radiusMeters": 3000
+ }
+]

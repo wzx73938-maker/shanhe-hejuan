@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "53312350",
+  "name": "卡场镇",
+  "parentDistrictAdcode": "533123",
+  "center": [
+   97.80179,
+   24.98358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312351",
+  "name": "那邦镇",
+  "parentDistrictAdcode": "533123",
+  "center": [
+   97.5606,
+   24.74903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312352",
+  "name": "铜壁关乡",
+  "parentDistrictAdcode": "533123",
+  "center": [
+   97.65805,
+   24.60956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312353",
+  "name": "旧城镇",
+  "parentDistrictAdcode": "533123",
+  "center": [
+   98.07694,
+   24.74364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312354",
+  "name": "新城乡",
+  "parentDistrictAdcode": "533123",
+  "center": [
+   98.07784,
+   24.77805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312355",
+  "name": "芒章乡",
+  "parentDistrictAdcode": "533123",
+  "center": [
+   98.12473,
+   24.97092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312356",
+  "name": "油松岭乡",
+  "parentDistrictAdcode": "533123",
+  "center": [
+   98.18121,
+   24.70684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312357",
+  "name": "勐弄乡",
+  "parentDistrictAdcode": "533123",
+  "center": [
+   97.90443,
+   24.90371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312358",
+  "name": "弄璋镇",
+  "parentDistrictAdcode": "533123",
+  "center": [
+   97.88234,
+   24.6145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312359",
+  "name": "平原镇",
+  "parentDistrictAdcode": "533123",
+  "center": [
+   97.93653,
+   24.70603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312360",
+  "name": "苏典傈僳族乡",
+  "parentDistrictAdcode": "533123",
+  "center": [
+   97.93645,
+   25.10386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312361",
+  "name": "太平镇",
+  "parentDistrictAdcode": "533123",
+  "center": [
+   97.85169,
+   24.65834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312362",
+  "name": "昔马镇",
+  "parentDistrictAdcode": "533123",
+  "center": [
+   97.69982,
+   24.75473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312363",
+  "name": "盏西镇",
+  "parentDistrictAdcode": "533123",
+  "center": [
+   98.14904,
+   25.06315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53312364",
+  "name": "姐那乡",
+  "parentDistrictAdcode": "533123",
+  "center": [
+   98.12859,
+   25.14962
+  ],
+  "radiusMeters": 3000
+ }
+]

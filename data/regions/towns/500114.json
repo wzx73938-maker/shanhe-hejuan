@@ -1,0 +1,332 @@
+[
+ {
+  "adcode": "50011450",
+  "name": "阿蓬江镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.74767,
+   29.14916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011451",
+  "name": "白土乡",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.64678,
+   29.37501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011452",
+  "name": "太极镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.66638,
+   29.32618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011453",
+  "name": "鹅池镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.59411,
+   29.13492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011454",
+  "name": "金洞乡",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.85154,
+   29.20034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011455",
+  "name": "金溪镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.69226,
+   29.39102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011456",
+  "name": "马喇镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.85469,
+   29.27966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011457",
+  "name": "蓬东乡",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.82872,
+   29.38609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011458",
+  "name": "石家镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.61801,
+   29.23457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011459",
+  "name": "水市镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.70378,
+   29.24049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011460",
+  "name": "水田乡",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.74078,
+   29.39878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011461",
+  "name": "五里镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.87967,
+   29.3558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011462",
+  "name": "新华乡",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.60805,
+   29.32064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011463",
+  "name": "濯水镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.77434,
+   29.30049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011464",
+  "name": "联合",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.78307,
+   29.52503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011465",
+  "name": "石会镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.62003,
+   29.57082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011466",
+  "name": "环城",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.80235,
+   29.52587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011467",
+  "name": "西泡",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.56613,
+   29.51144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011468",
+  "name": "正阳街道",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.79214,
+   29.45684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011469",
+  "name": "沙坝镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.57847,
+   29.49306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011470",
+  "name": "小南海镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.76735,
+   29.65937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011471",
+  "name": "中塘镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.82957,
+   29.60829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011472",
+  "name": "黄溪镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.60329,
+   29.76301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011473",
+  "name": "杉岭乡",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.62403,
+   29.73266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011474",
+  "name": "城南街道",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.77192,
+   29.52741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011475",
+  "name": "城西街道",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.77569,
+   29.5312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011476",
+  "name": "城东街道",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.79567,
+   29.52327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011477",
+  "name": "舟白街道",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.83221,
+   29.53411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011478",
+  "name": "冯家街道",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.78928,
+   29.39033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011479",
+  "name": "黎水镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.64786,
+   29.8259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011480",
+  "name": "黑溪镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.54534,
+   29.61755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011481",
+  "name": "白石镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.56672,
+   29.68042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011482",
+  "name": "邻鄂镇",
+  "parentDistrictAdcode": "500114",
+  "center": [
+   108.9187,
+   29.43102
+  ],
+  "radiusMeters": 3000
+ }
+]

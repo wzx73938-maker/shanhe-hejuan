@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "13053250",
+  "name": "寻召乡",
+  "parentDistrictAdcode": "130532",
+  "center": [
+   115.04193,
+   37.10809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053251",
+  "name": "田付村镇",
+  "parentDistrictAdcode": "130532",
+  "center": [
+   115.03246,
+   37.00471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053252",
+  "name": "油召乡",
+  "parentDistrictAdcode": "130532",
+  "center": [
+   114.96282,
+   37.06
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053253",
+  "name": "节固镇",
+  "parentDistrictAdcode": "130532",
+  "center": [
+   114.9551,
+   37.10345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053254",
+  "name": "河古庙镇",
+  "parentDistrictAdcode": "130532",
+  "center": [
+   115.11383,
+   36.98131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053255",
+  "name": "平乡镇",
+  "parentDistrictAdcode": "130532",
+  "center": [
+   114.92003,
+   36.98292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053256",
+  "name": "丰州镇",
+  "parentDistrictAdcode": "130532",
+  "center": [
+   115.0483,
+   37.05961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053257",
+  "name": "中华路街道",
+  "parentDistrictAdcode": "130532",
+  "center": [
+   115.03645,
+   37.06395
+  ],
+  "radiusMeters": 3000
+ }
+]

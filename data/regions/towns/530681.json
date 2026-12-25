@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "53068150",
+  "name": "向家坝镇",
+  "parentDistrictAdcode": "530681",
+  "center": [
+   104.35173,
+   28.56061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53068151",
+  "name": "两碗镇",
+  "parentDistrictAdcode": "530681",
+  "center": [
+   104.25728,
+   28.44307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53068152",
+  "name": "太平镇",
+  "parentDistrictAdcode": "530681",
+  "center": [
+   104.20688,
+   28.53784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53068153",
+  "name": "云富街道",
+  "parentDistrictAdcode": "530681",
+  "center": [
+   104.41547,
+   28.6306
+  ],
+  "radiusMeters": 3000
+ }
+]

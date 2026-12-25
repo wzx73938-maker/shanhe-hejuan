@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "34031150",
+  "name": "沫河口镇",
+  "parentDistrictAdcode": "340311",
+  "center": [
+   117.5464,
+   32.98994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34031151",
+  "name": "曹老集镇",
+  "parentDistrictAdcode": "340311",
+  "center": [
+   117.36999,
+   33.05562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34031152",
+  "name": "梅桥镇",
+  "parentDistrictAdcode": "340311",
+  "center": [
+   117.30152,
+   33.03237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34031153",
+  "name": "小蚌埠镇",
+  "parentDistrictAdcode": "340311",
+  "center": [
+   117.34665,
+   32.9701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34031154",
+  "name": "吴小街镇",
+  "parentDistrictAdcode": "340311",
+  "center": [
+   117.40863,
+   32.97213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34031155",
+  "name": "淮滨",
+  "parentDistrictAdcode": "340311",
+  "center": [
+   117.34891,
+   32.96228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34031156",
+  "name": "淮上区工业园区",
+  "parentDistrictAdcode": "340311",
+  "center": [
+   117.32628,
+   32.96305
+  ],
+  "radiusMeters": 3000
+ }
+]

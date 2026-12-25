@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "37011250",
+  "name": "董家街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.24095,
+   36.75487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011251",
+  "name": "山大路街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.05631,
+   36.67413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011252",
+  "name": "洪家楼街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.05782,
+   36.68485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011253",
+  "name": "东风街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.08161,
+   36.68875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011254",
+  "name": "全福街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.05654,
+   36.69948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011255",
+  "name": "孙村街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.30421,
+   36.69009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011256",
+  "name": "巨野河街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.32715,
+   36.68414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011257",
+  "name": "华山街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.0517,
+   36.71803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011258",
+  "name": "荷花路街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.10665,
+   36.75564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011259",
+  "name": "王舍人街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.14699,
+   36.72136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011260",
+  "name": "鲍山街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.19008,
+   36.71559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011261",
+  "name": "郭店街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.23127,
+   36.72337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011262",
+  "name": "唐冶街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.23126,
+   36.68586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011263",
+  "name": "港沟街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.20549,
+   36.67554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011264",
+  "name": "遥墙街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.19211,
+   36.81961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011265",
+  "name": "临港街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.2077,
+   36.8236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011266",
+  "name": "仲宫街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.02648,
+   36.49927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011267",
+  "name": "柳埠街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.1208,
+   36.43636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011268",
+  "name": "彩石街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.27928,
+   36.64174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011269",
+  "name": "南部山区",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.10706,
+   36.44199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011270",
+  "name": "高而办事处",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.03584,
+   36.40627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011271",
+  "name": "东区街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.32042,
+   36.68136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011272",
+  "name": "章锦",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.22076,
+   36.65782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011273",
+  "name": "西营街道",
+  "parentDistrictAdcode": "370112",
+  "center": [
+   117.22527,
+   36.50207
+  ],
+  "radiusMeters": 3000
+ }
+]

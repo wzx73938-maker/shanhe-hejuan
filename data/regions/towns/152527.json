@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "15252750",
+  "name": "千斤沟镇 ᠴᠢᠶᠠᠨ ᠵᠢᠨ ᠭᠧᠦ",
+  "parentDistrictAdcode": "152527",
+  "center": [
+   115.59893,
+   41.89928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252751",
+  "name": "万寿滩良种场 ᠸᠠᠨ ᠱᠧᠦ ᠲᠠᠨ",
+  "parentDistrictAdcode": "152527",
+  "center": [
+   115.15954,
+   42.04661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252752",
+  "name": "永丰镇 ᠶᠦᠩ ᠹᠧᠩ",
+  "parentDistrictAdcode": "152527",
+  "center": [
+   115.41517,
+   41.95146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252753",
+  "name": "贡宝拉格苏木 ᠭᠦᠨᠪᠤᠯᠠᠭ",
+  "parentDistrictAdcode": "152527",
+  "center": [
+   115.16978,
+   41.71101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252754",
+  "name": "骆驼山镇 ᠯᠦᠸᠧ ᠲᠦᠸᠧ ᠱᠠᠨ",
+  "parentDistrictAdcode": "152527",
+  "center": [
+   115.73216,
+   41.99867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252755",
+  "name": "红旗镇 ᠬᠤᠩ ᠴᠢ",
+  "parentDistrictAdcode": "152527",
+  "center": [
+   115.03776,
+   42.00428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252756",
+  "name": "宝昌镇 ᠪᠣᠣᠴᠠᠩ",
+  "parentDistrictAdcode": "152527",
+  "center": [
+   115.28499,
+   41.89069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252757",
+  "name": "幸福乡 ᠰᠢᠩ ᠹᠦ᠋",
+  "parentDistrictAdcode": "152527",
+  "center": [
+   115.0198,
+   41.62887
+  ],
+  "radiusMeters": 3000
+ }
+]

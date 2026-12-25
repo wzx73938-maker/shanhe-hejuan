@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "21120250",
+  "name": "柴河街道",
+  "parentDistrictAdcode": "211202",
+  "center": [
+   123.86643,
+   42.3086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21120251",
+  "name": "工人街道",
+  "parentDistrictAdcode": "211202",
+  "center": [
+   123.84119,
+   42.29236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21120252",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "211202",
+  "center": [
+   123.85231,
+   42.29351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21120253",
+  "name": "辽海街道",
+  "parentDistrictAdcode": "211202",
+  "center": [
+   123.83644,
+   42.27829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21120254",
+  "name": "岭东街道",
+  "parentDistrictAdcode": "211202",
+  "center": [
+   123.86999,
+   42.2875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21120255",
+  "name": "龙山乡",
+  "parentDistrictAdcode": "211202",
+  "center": [
+   123.8903,
+   42.28149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21120256",
+  "name": "铁西街道",
+  "parentDistrictAdcode": "211202",
+  "center": [
+   123.83049,
+   42.30042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21120257",
+  "name": "铜钟街道",
+  "parentDistrictAdcode": "211202",
+  "center": [
+   123.85104,
+   42.31238
+  ],
+  "radiusMeters": 3000
+ }
+]

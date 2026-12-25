@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "41048150",
+  "name": "寺坡街道",
+  "parentDistrictAdcode": "410481",
+  "center": [
+   113.52329,
+   33.27936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048151",
+  "name": "铁山街道",
+  "parentDistrictAdcode": "410481",
+  "center": [
+   113.5524,
+   33.33378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048152",
+  "name": "武功乡",
+  "parentDistrictAdcode": "410481",
+  "center": [
+   113.57194,
+   33.33287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048153",
+  "name": "垭口街道",
+  "parentDistrictAdcode": "410481",
+  "center": [
+   113.52957,
+   33.29473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048154",
+  "name": "朱兰街道",
+  "parentDistrictAdcode": "410481",
+  "center": [
+   113.54082,
+   33.32113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048155",
+  "name": "尚店镇",
+  "parentDistrictAdcode": "410481",
+  "center": [
+   113.44844,
+   33.22476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048156",
+  "name": "杨庄乡",
+  "parentDistrictAdcode": "410481",
+  "center": [
+   113.48945,
+   33.2699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048157",
+  "name": "院岭街道",
+  "parentDistrictAdcode": "410481",
+  "center": [
+   113.47366,
+   33.27781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048158",
+  "name": "尹集镇",
+  "parentDistrictAdcode": "410481",
+  "center": [
+   113.58224,
+   33.25028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048159",
+  "name": "八台镇",
+  "parentDistrictAdcode": "410481",
+  "center": [
+   113.49935,
+   33.38669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048160",
+  "name": "枣林镇",
+  "parentDistrictAdcode": "410481",
+  "center": [
+   113.58716,
+   33.36394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048161",
+  "name": "庙街乡",
+  "parentDistrictAdcode": "410481",
+  "center": [
+   113.47518,
+   33.35935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41048162",
+  "name": "矿建街道",
+  "parentDistrictAdcode": "410481",
+  "center": [
+   113.5019,
+   33.37711
+  ],
+  "radiusMeters": 3000
+ }
+]

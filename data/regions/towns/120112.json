@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "12011250",
+  "name": "双港镇",
+  "parentDistrictAdcode": "120112",
+  "center": [
+   117.31837,
+   39.04284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011251",
+  "name": "小站镇",
+  "parentDistrictAdcode": "120112",
+  "center": [
+   117.44425,
+   38.92435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011252",
+  "name": "辛庄镇",
+  "parentDistrictAdcode": "120112",
+  "center": [
+   117.34368,
+   39.02274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011253",
+  "name": "葛沽镇",
+  "parentDistrictAdcode": "120112",
+  "center": [
+   117.50817,
+   38.98858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011254",
+  "name": "八里台镇",
+  "parentDistrictAdcode": "120112",
+  "center": [
+   117.34363,
+   38.94721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011255",
+  "name": "咸水沽镇",
+  "parentDistrictAdcode": "120112",
+  "center": [
+   117.39515,
+   38.97934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011256",
+  "name": "海棠街道",
+  "parentDistrictAdcode": "120112",
+  "center": [
+   117.35658,
+   38.98229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011257",
+  "name": "双林街道",
+  "parentDistrictAdcode": "120112",
+  "center": [
+   117.29519,
+   39.04859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011258",
+  "name": "双新街道",
+  "parentDistrictAdcode": "120112",
+  "center": [
+   117.28078,
+   39.01647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011259",
+  "name": "北闸口镇",
+  "parentDistrictAdcode": "120112",
+  "center": [
+   117.4063,
+   38.95039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011260",
+  "name": "海河教育园区",
+  "parentDistrictAdcode": "120112",
+  "center": [
+   117.35381,
+   39.00476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011261",
+  "name": "双桥河镇",
+  "parentDistrictAdcode": "120112",
+  "center": [
+   117.44455,
+   38.99169
+  ],
+  "radiusMeters": 3000
+ }
+]

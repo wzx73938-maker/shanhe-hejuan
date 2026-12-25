@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53332550",
+  "name": "金顶街道",
+  "parentDistrictAdcode": "533325",
+  "center": [
+   99.42349,
+   26.45457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332551",
+  "name": "通甸镇",
+  "parentDistrictAdcode": "533325",
+  "center": [
+   99.52769,
+   26.69122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332552",
+  "name": "河西乡",
+  "parentDistrictAdcode": "533325",
+  "center": [
+   99.38258,
+   26.86552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332553",
+  "name": "中排乡",
+  "parentDistrictAdcode": "533325",
+  "center": [
+   99.19432,
+   26.86949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332554",
+  "name": "石登乡",
+  "parentDistrictAdcode": "533325",
+  "center": [
+   99.15634,
+   26.73447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332555",
+  "name": "营盘镇",
+  "parentDistrictAdcode": "533325",
+  "center": [
+   99.15503,
+   26.46693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332556",
+  "name": "啦井镇",
+  "parentDistrictAdcode": "533325",
+  "center": [
+   99.27567,
+   26.48922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332557",
+  "name": "兔峨乡",
+  "parentDistrictAdcode": "533325",
+  "center": [
+   99.13262,
+   26.1988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332558",
+  "name": "81经济开发区",
+  "parentDistrictAdcode": "533325",
+  "center": [
+   99.55709,
+   26.60429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332559",
+  "name": "翠屏街道",
+  "parentDistrictAdcode": "533325",
+  "center": [
+   99.42623,
+   26.47183
+  ],
+  "radiusMeters": 3000
+ }
+]

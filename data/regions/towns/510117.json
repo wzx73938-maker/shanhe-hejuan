@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "51011750",
+  "name": "安德街道",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.80297,
+   30.87359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011751",
+  "name": "犀浦街道",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.96475,
+   30.75843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011752",
+  "name": "友爱镇",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.79612,
+   30.82286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011753",
+  "name": "三道堰镇",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.91673,
+   30.868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011754",
+  "name": "红光街道",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.94469,
+   30.77761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011755",
+  "name": "德源街道",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.85745,
+   30.7785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011756",
+  "name": "合作街道",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.9162,
+   30.75089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011757",
+  "name": "西园街道",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.90292,
+   30.75985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011758",
+  "name": "高新区（西区）",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.97598,
+   30.72919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011759",
+  "name": "唐昌镇",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.82165,
+   30.91975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011760",
+  "name": "安靖街道",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   104.01803,
+   30.7683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011761",
+  "name": "团结街道",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.98128,
+   30.8213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011762",
+  "name": "郫筒街道",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.88638,
+   30.80652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011763",
+  "name": "花园",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.75049,
+   30.85892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011764",
+  "name": "古城",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.92465,
+   30.89464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011765",
+  "name": "新民场",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.86159,
+   30.88042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011766",
+  "name": "唐元",
+  "parentDistrictAdcode": "510117",
+  "center": [
+   103.87812,
+   30.90318
+  ],
+  "radiusMeters": 3000
+ }
+]

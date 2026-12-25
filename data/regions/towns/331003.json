@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "33100350",
+  "name": "江口街道",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.31887,
+   28.67247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100351",
+  "name": "沙埠镇",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.19985,
+   28.56189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100352",
+  "name": "院桥镇",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.25311,
+   28.54964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100353",
+  "name": "高桥街道",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.23833,
+   28.5834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100354",
+  "name": "澄江街道",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.20367,
+   28.62801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100355",
+  "name": "头陀镇",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.14579,
+   28.62585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100356",
+  "name": "北洋镇",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.11142,
+   28.61481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100357",
+  "name": "宁溪镇",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   120.97571,
+   28.58854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100358",
+  "name": "屿头乡",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.01228,
+   28.63398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100359",
+  "name": "上垟乡",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.0115,
+   28.50773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100360",
+  "name": "上郑乡",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   120.93097,
+   28.59494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100361",
+  "name": "富山乡",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   120.89031,
+   28.52812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100362",
+  "name": "茅畲乡",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.12486,
+   28.57304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100363",
+  "name": "平田乡",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.07684,
+   28.54026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100364",
+  "name": "东城街道",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.26653,
+   28.64481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100365",
+  "name": "西城街道",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.25808,
+   28.64518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100366",
+  "name": "北城街道",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.25075,
+   28.66812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100367",
+  "name": "南城街道",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.2667,
+   28.61308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33100368",
+  "name": "新前街道",
+  "parentDistrictAdcode": "331003",
+  "center": [
+   121.2159,
+   28.65826
+  ],
+  "radiusMeters": 3000
+ }
+]

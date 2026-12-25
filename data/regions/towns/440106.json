@@ -1,0 +1,252 @@
+[
+ {
+  "adcode": "44010650",
+  "name": "员村街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.36594,
+   23.11987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010651",
+  "name": "黄村街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.40803,
+   23.12635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010652",
+  "name": "五山街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.35357,
+   23.15248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010653",
+  "name": "沙河街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.31104,
+   23.15036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010654",
+  "name": "天园街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.36939,
+   23.124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010655",
+  "name": "天河南街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.32675,
+   23.12959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010656",
+  "name": "冼村街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.31939,
+   23.12353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010657",
+  "name": "猎德街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.33781,
+   23.11455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010658",
+  "name": "长兴街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.35806,
+   23.16808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010659",
+  "name": "新塘街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.40736,
+   23.1517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010660",
+  "name": "凤凰街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.3865,
+   23.19824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010661",
+  "name": "龙洞街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.37039,
+   23.20073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010662",
+  "name": "元岗街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.34026,
+   23.17326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010663",
+  "name": "沙东街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.31663,
+   23.16263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010664",
+  "name": "林和街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.32251,
+   23.14676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010665",
+  "name": "石牌街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.33986,
+   23.13965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010666",
+  "name": "棠下街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.38677,
+   23.13297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010667",
+  "name": "前进街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.41095,
+   23.11172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010668",
+  "name": "车陂街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.39979,
+   23.11339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010669",
+  "name": "珠吉街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.42514,
+   23.11906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010670",
+  "name": "广棠科创城",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.38914,
+   23.14124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010671",
+  "name": "牛奶厂",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.42971,
+   23.14344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010672",
+  "name": "智慧城",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.40325,
+   23.16547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010673",
+  "name": "广州国际金融城",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.38528,
+   23.11367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44010674",
+  "name": "兴华街道",
+  "parentDistrictAdcode": "440106",
+  "center": [
+   113.32689,
+   23.16541
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "51042150",
+  "name": "丙谷镇",
+  "parentDistrictAdcode": "510421",
+  "center": [
+   102.07083,
+   26.8132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042151",
+  "name": "攀莲镇",
+  "parentDistrictAdcode": "510421",
+  "center": [
+   102.11312,
+   26.89461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042152",
+  "name": "湾丘彝族乡",
+  "parentDistrictAdcode": "510421",
+  "center": [
+   102.19728,
+   27.08248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042153",
+  "name": "撒莲镇",
+  "parentDistrictAdcode": "510421",
+  "center": [
+   102.03234,
+   26.81512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042154",
+  "name": "白马镇",
+  "parentDistrictAdcode": "510421",
+  "center": [
+   102.16524,
+   27.01088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042155",
+  "name": "新山傈僳族乡",
+  "parentDistrictAdcode": "510421",
+  "center": [
+   102.11877,
+   26.82404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042156",
+  "name": "草场镇",
+  "parentDistrictAdcode": "510421",
+  "center": [
+   102.07949,
+   26.93402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042157",
+  "name": "白坡彝族乡",
+  "parentDistrictAdcode": "510421",
+  "center": [
+   101.90853,
+   27.11347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042158",
+  "name": "得石镇",
+  "parentDistrictAdcode": "510421",
+  "center": [
+   101.84146,
+   26.75237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042159",
+  "name": "麻陇彝族乡",
+  "parentDistrictAdcode": "510421",
+  "center": [
+   101.86889,
+   26.92187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042160",
+  "name": "普威镇",
+  "parentDistrictAdcode": "510421",
+  "center": [
+   101.9722,
+   27.04327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042161",
+  "name": "新河",
+  "parentDistrictAdcode": "510421",
+  "center": [
+   102.08881,
+   26.76543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042162",
+  "name": "头碾",
+  "parentDistrictAdcode": "510421",
+  "center": [
+   102.10009,
+   26.71368
+  ],
+  "radiusMeters": 3000
+ }
+]

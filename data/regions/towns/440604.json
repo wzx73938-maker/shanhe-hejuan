@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "44060450",
+  "name": "张槎街道",
+  "parentDistrictAdcode": "440604",
+  "center": [
+   113.08084,
+   23.03863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060451",
+  "name": "石湾镇街道",
+  "parentDistrictAdcode": "440604",
+  "center": [
+   113.12423,
+   22.99163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060452",
+  "name": "祖庙街道",
+  "parentDistrictAdcode": "440604",
+  "center": [
+   113.13445,
+   23.02578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060453",
+  "name": "南庄镇",
+  "parentDistrictAdcode": "440604",
+  "center": [
+   113.01071,
+   22.98205
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "33032850",
+  "name": "西坑镇",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   119.93162,
+   27.84129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032851",
+  "name": "玉壶镇",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   120.14856,
+   27.87144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032852",
+  "name": "南田镇",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   119.96125,
+   27.91757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032853",
+  "name": "百丈漈镇",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   120.00648,
+   27.83389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032854",
+  "name": "珊溪镇",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   120.05751,
+   27.66499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032855",
+  "name": "铜铃山镇",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   119.83257,
+   27.86066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032856",
+  "name": "周壤镇",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   120.13478,
+   27.82857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032857",
+  "name": "二源镇",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   120.02039,
+   27.87391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032858",
+  "name": "黄坦镇",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   119.99624,
+   27.76041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032859",
+  "name": "巨屿镇",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   120.08888,
+   27.69358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032860",
+  "name": "峃口镇",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   120.15449,
+   27.75229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032861",
+  "name": "双桂乡",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   120.1571,
+   27.70598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032862",
+  "name": "周山乡",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   120.16776,
+   27.72231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032863",
+  "name": "公阳乡",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   120.19758,
+   27.71759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032864",
+  "name": "平和乡",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   120.2198,
+   27.74405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032865",
+  "name": "桂山乡",
+  "parentDistrictAdcode": "330328",
+  "center": [
+   120.0809,
+   27.58781
+  ],
+  "radiusMeters": 3000
+ }
+]

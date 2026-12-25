@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "15078550",
+  "name": "满归镇",
+  "parentDistrictAdcode": "150785",
+  "center": [
+   122.05626,
+   52.04079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078551",
+  "name": "阿龙山镇",
+  "parentDistrictAdcode": "150785",
+  "center": [
+   121.87424,
+   51.70213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078552",
+  "name": "金河镇",
+  "parentDistrictAdcode": "150785",
+  "center": [
+   121.50565,
+   51.33277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078553",
+  "name": "得耳布尔镇",
+  "parentDistrictAdcode": "150785",
+  "center": [
+   121.05434,
+   50.99445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078554",
+  "name": "河东街道",
+  "parentDistrictAdcode": "150785",
+  "center": [
+   121.52764,
+   50.78588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078555",
+  "name": "河西街道",
+  "parentDistrictAdcode": "150785",
+  "center": [
+   121.51403,
+   50.77959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078556",
+  "name": "森工路街道",
+  "parentDistrictAdcode": "150785",
+  "center": [
+   121.54808,
+   50.78769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078557",
+  "name": "敖鲁古雅乡",
+  "parentDistrictAdcode": "150785",
+  "center": [
+   121.47611,
+   50.77937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078558",
+  "name": "好里堡街道",
+  "parentDistrictAdcode": "150785",
+  "center": [
+   121.48503,
+   50.7395
+  ],
+  "radiusMeters": 3000
+ }
+]

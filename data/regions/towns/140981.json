@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "14098150",
+  "name": "轩岗镇",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.43458,
+   38.90237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098151",
+  "name": "苏龙口镇",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.85209,
+   38.94279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098152",
+  "name": "闫庄镇",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.61811,
+   38.62484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098153",
+  "name": "大牛店镇",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.61637,
+   38.80218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098154",
+  "name": "同川镇",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   113.00715,
+   38.70957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098155",
+  "name": "大林乡",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.72355,
+   38.85699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098156",
+  "name": "崞阳镇",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.74938,
+   38.89022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098157",
+  "name": "中阳乡",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.81458,
+   38.84458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098158",
+  "name": "段家堡乡",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.52657,
+   38.9846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098159",
+  "name": "吉祥街道",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.45246,
+   38.91087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098160",
+  "name": "沿沟乡",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.7733,
+   38.96222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098161",
+  "name": "王家庄乡",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.69322,
+   38.65264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098162",
+  "name": "云水镇",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.67162,
+   38.71439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098163",
+  "name": "子干乡",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.81953,
+   38.69448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098164",
+  "name": "西镇乡",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.69544,
+   38.75144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098165",
+  "name": "北城街道",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.72004,
+   38.73883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098166",
+  "name": "南城街道",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.71274,
+   38.72444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14098167",
+  "name": "新原街道",
+  "parentDistrictAdcode": "140981",
+  "center": [
+   112.72041,
+   38.72618
+  ],
+  "radiusMeters": 3000
+ }
+]

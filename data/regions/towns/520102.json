@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "52010250",
+  "name": "永乐乡",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.87418,
+   26.59757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010251",
+  "name": "油榨街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.72564,
+   26.56357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010252",
+  "name": "兴关路街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.71272,
+   26.56329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010253",
+  "name": "河滨街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.70502,
+   26.57287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010254",
+  "name": "新华路街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.71964,
+   26.56536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010255",
+  "name": "西湖路街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.72319,
+   26.57115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010256",
+  "name": "水口寺街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.7319,
+   26.57586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010257",
+  "name": "中华南路街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.70943,
+   26.57452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010258",
+  "name": "遵义路街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.69952,
+   26.55642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010259",
+  "name": "沙冲路街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.70136,
+   26.5492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010260",
+  "name": "望城街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.69904,
+   26.53856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010261",
+  "name": "太慈桥街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.68264,
+   26.55003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010262",
+  "name": "湘雅街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.69345,
+   26.56428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010263",
+  "name": "中曹司街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.6776,
+   26.52416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010264",
+  "name": "二戈街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.73264,
+   26.51372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010265",
+  "name": "花果园街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.68799,
+   26.56437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010266",
+  "name": "小车河街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.67123,
+   26.55262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010267",
+  "name": "五里冲街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.67913,
+   26.56702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010268",
+  "name": "兰花都街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.67868,
+   26.5563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010269",
+  "name": "小碧乡",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.7934,
+   26.53499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010270",
+  "name": "云关乡",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.726,
+   26.56106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010271",
+  "name": "后巢乡",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.71907,
+   26.54376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52010272",
+  "name": "龙洞堡街道",
+  "parentDistrictAdcode": "520102",
+  "center": [
+   106.76831,
+   26.55978
+  ],
+  "radiusMeters": 3000
+ }
+]

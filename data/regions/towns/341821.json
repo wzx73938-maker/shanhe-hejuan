@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "34182150",
+  "name": "毕桥镇",
+  "parentDistrictAdcode": "341821",
+  "center": [
+   119.02788,
+   31.01259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182151",
+  "name": "飞鲤镇",
+  "parentDistrictAdcode": "341821",
+  "center": [
+   119.09746,
+   31.06935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182152",
+  "name": "凌笪镇",
+  "parentDistrictAdcode": "341821",
+  "center": [
+   119.30134,
+   31.20174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182153",
+  "name": "十字镇",
+  "parentDistrictAdcode": "341821",
+  "center": [
+   119.13343,
+   30.97843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182154",
+  "name": "涛城镇",
+  "parentDistrictAdcode": "341821",
+  "center": [
+   119.25935,
+   31.10528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182155",
+  "name": "姚村镇",
+  "parentDistrictAdcode": "341821",
+  "center": [
+   119.10819,
+   30.89006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182156",
+  "name": "梅渚镇",
+  "parentDistrictAdcode": "341821",
+  "center": [
+   119.21942,
+   31.25741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182157",
+  "name": "新发镇",
+  "parentDistrictAdcode": "341821",
+  "center": [
+   119.12315,
+   31.22689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182158",
+  "name": "建平镇",
+  "parentDistrictAdcode": "341821",
+  "center": [
+   119.17961,
+   31.12687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182159",
+  "name": "郎步街道",
+  "parentDistrictAdcode": "341821",
+  "center": [
+   119.1774,
+   31.12641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182160",
+  "name": "郎川街道",
+  "parentDistrictAdcode": "341821",
+  "center": [
+   119.21355,
+   31.14945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182161",
+  "name": "钟桥街道",
+  "parentDistrictAdcode": "341821",
+  "center": [
+   119.19404,
+   31.18298
+  ],
+  "radiusMeters": 3000
+ }
+]

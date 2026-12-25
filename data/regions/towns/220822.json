@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "22082250",
+  "name": "兴隆山镇",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   122.43642,
+   44.8252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082251",
+  "name": "乌兰花镇",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   122.64844,
+   44.72002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082252",
+  "name": "新兴乡",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   122.84831,
+   44.72639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082253",
+  "name": "十花道乡",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   123.25445,
+   44.92012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082254",
+  "name": "八面乡",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   123.26148,
+   45.08507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082255",
+  "name": "向海乡",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   122.35698,
+   45.04263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082256",
+  "name": "包拉温都乡",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   122.38829,
+   44.26254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082257",
+  "name": "边昭镇",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   123.16663,
+   44.59845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082258",
+  "name": "鸿兴镇",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   123.04272,
+   44.9795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082259",
+  "name": "双岗镇",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   122.93496,
+   45.1024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082260",
+  "name": "苏公坨乡",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   123.32444,
+   44.6801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082261",
+  "name": "团结乡",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   122.32107,
+   44.59699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082262",
+  "name": "新发乡",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   122.48308,
+   44.57101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082263",
+  "name": "新华镇",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   122.89055,
+   44.58189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082264",
+  "name": "瞻榆镇",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   122.65494,
+   44.51352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082265",
+  "name": "四井子村",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   122.81856,
+   44.90504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082266",
+  "name": "同发牧场",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   122.15705,
+   44.8819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082267",
+  "name": "长青街道",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   123.08268,
+   44.81816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082268",
+  "name": "树满街道",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   123.09828,
+   44.8337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082269",
+  "name": "迎新街道",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   123.06336,
+   44.80254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22082270",
+  "name": "八区街道",
+  "parentDistrictAdcode": "220822",
+  "center": [
+   123.09236,
+   44.8011
+  ],
+  "radiusMeters": 3000
+ }
+]

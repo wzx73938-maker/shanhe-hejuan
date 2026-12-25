@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "42032350",
+  "name": "宝丰镇",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   110.00401,
+   32.30225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032351",
+  "name": "溢水镇",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   110.09429,
+   32.26465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032352",
+  "name": "官渡镇",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   110.09257,
+   31.99962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032353",
+  "name": "上庸镇",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   110.16878,
+   32.16684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032354",
+  "name": "大庙乡",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   109.73633,
+   32.53436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032355",
+  "name": "得胜镇",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   109.8529,
+   32.45052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032356",
+  "name": "秦古镇",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   109.83257,
+   32.42362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032357",
+  "name": "竹坪乡",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   109.71869,
+   32.46191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032358",
+  "name": "双台乡",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   110.23844,
+   32.45521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032359",
+  "name": "楼台乡",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   110.22335,
+   32.29355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032360",
+  "name": "深河乡",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   110.22852,
+   32.10376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032361",
+  "name": "麻家渡镇",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   110.04206,
+   32.28975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032362",
+  "name": "柳林乡",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   110.06087,
+   31.71928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032363",
+  "name": "擂鼓镇",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   109.93389,
+   32.3653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032364",
+  "name": "文峰乡",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   110.29238,
+   32.19868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032365",
+  "name": "潘口乡",
+  "parentDistrictAdcode": "420323",
+  "center": [
+   110.21039,
+   32.23266
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "62102550",
+  "name": "榆林子镇",
+  "parentDistrictAdcode": "621025",
+  "center": [
+   108.203,
+   35.38349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102551",
+  "name": "宫河镇",
+  "parentDistrictAdcode": "621025",
+  "center": [
+   108.09569,
+   35.32795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102552",
+  "name": "五顷塬乡",
+  "parentDistrictAdcode": "621025",
+  "center": [
+   108.46612,
+   35.40016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102553",
+  "name": "西坡镇",
+  "parentDistrictAdcode": "621025",
+  "center": [
+   108.42242,
+   35.49618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102554",
+  "name": "永正镇",
+  "parentDistrictAdcode": "621025",
+  "center": [
+   108.25485,
+   35.42451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102555",
+  "name": "周家镇",
+  "parentDistrictAdcode": "621025",
+  "center": [
+   108.04363,
+   35.29859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102556",
+  "name": "三嘉乡",
+  "parentDistrictAdcode": "621025",
+  "center": [
+   108.43564,
+   35.28476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102557",
+  "name": "永和镇",
+  "parentDistrictAdcode": "621025",
+  "center": [
+   108.31525,
+   35.32033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102558",
+  "name": "湫头镇",
+  "parentDistrictAdcode": "621025",
+  "center": [
+   108.43862,
+   35.37955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102559",
+  "name": "山河镇",
+  "parentDistrictAdcode": "621025",
+  "center": [
+   108.35854,
+   35.49482
+  ],
+  "radiusMeters": 3000
+ }
+]

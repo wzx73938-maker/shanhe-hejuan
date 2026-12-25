@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "21060350",
+  "name": "浪头镇",
+  "parentDistrictAdcode": "210603",
+  "center": [
+   124.33966,
+   40.03856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060351",
+  "name": "汤池镇",
+  "parentDistrictAdcode": "210603",
+  "center": [
+   124.29596,
+   40.06582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060352",
+  "name": "安民镇",
+  "parentDistrictAdcode": "210603",
+  "center": [
+   124.30809,
+   39.99538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060353",
+  "name": "花园街道",
+  "parentDistrictAdcode": "210603",
+  "center": [
+   124.34882,
+   40.12807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060354",
+  "name": "临江街道",
+  "parentDistrictAdcode": "210603",
+  "center": [
+   124.38332,
+   40.1169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060355",
+  "name": "六道沟街道",
+  "parentDistrictAdcode": "210603",
+  "center": [
+   124.36839,
+   40.10714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060356",
+  "name": "帽盔山街道",
+  "parentDistrictAdcode": "210603",
+  "center": [
+   124.34681,
+   40.10962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060357",
+  "name": "头道桥街道",
+  "parentDistrictAdcode": "210603",
+  "center": [
+   124.39586,
+   40.1252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060358",
+  "name": "纤维街道",
+  "parentDistrictAdcode": "210603",
+  "center": [
+   124.35408,
+   40.09464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060359",
+  "name": "西城街道",
+  "parentDistrictAdcode": "210603",
+  "center": [
+   124.32993,
+   40.07627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060360",
+  "name": "永昌街道",
+  "parentDistrictAdcode": "210603",
+  "center": [
+   124.37335,
+   40.12353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060361",
+  "name": "站前街道",
+  "parentDistrictAdcode": "210603",
+  "center": [
+   124.38434,
+   40.13088
+  ],
+  "radiusMeters": 3000
+ }
+]

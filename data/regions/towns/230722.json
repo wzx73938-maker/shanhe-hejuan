@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "23072250",
+  "name": "乌云镇",
+  "parentDistrictAdcode": "230722",
+  "center": [
+   129.6444,
+   49.28131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072251",
+  "name": "乌拉嘎镇",
+  "parentDistrictAdcode": "230722",
+  "center": [
+   130.24967,
+   48.37837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072252",
+  "name": "常胜乡",
+  "parentDistrictAdcode": "230722",
+  "center": [
+   129.5251,
+   49.41064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072253",
+  "name": "朝阳镇",
+  "parentDistrictAdcode": "230722",
+  "center": [
+   130.398,
+   48.88958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072254",
+  "name": "嘉荫农场",
+  "parentDistrictAdcode": "230722",
+  "center": [
+   130.04424,
+   48.86321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072255",
+  "name": "保兴镇",
+  "parentDistrictAdcode": "230722",
+  "center": [
+   130.46163,
+   48.60197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072256",
+  "name": "沪嘉乡",
+  "parentDistrictAdcode": "230722",
+  "center": [
+   129.46333,
+   49.09616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072257",
+  "name": "青山乡",
+  "parentDistrictAdcode": "230722",
+  "center": [
+   130.00385,
+   48.73871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072258",
+  "name": "向阳乡",
+  "parentDistrictAdcode": "230722",
+  "center": [
+   129.76626,
+   49.18085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072259",
+  "name": "红光乡",
+  "parentDistrictAdcode": "230722",
+  "center": [
+   130.27572,
+   48.83328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072260",
+  "name": "泉石林场",
+  "parentDistrictAdcode": "230722",
+  "center": [
+   129.86809,
+   48.65769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072261",
+  "name": "磨石山经营所",
+  "parentDistrictAdcode": "230722",
+  "center": [
+   130.02209,
+   48.76726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072262",
+  "name": "守虎山林场",
+  "parentDistrictAdcode": "230722",
+  "center": [
+   129.90796,
+   48.60558
+  ],
+  "radiusMeters": 3000
+ }
+]

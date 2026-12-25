@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "37020250",
+  "name": "八大峡街道",
+  "parentDistrictAdcode": "370202",
+  "center": [
+   120.29784,
+   36.05703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020251",
+  "name": "云南路街道",
+  "parentDistrictAdcode": "370202",
+  "center": [
+   120.30634,
+   36.06749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020252",
+  "name": "中山路街道",
+  "parentDistrictAdcode": "370202",
+  "center": [
+   120.32294,
+   36.06536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020253",
+  "name": "八大关街道",
+  "parentDistrictAdcode": "370202",
+  "center": [
+   120.35032,
+   36.05784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020254",
+  "name": "湛山街道",
+  "parentDistrictAdcode": "370202",
+  "center": [
+   120.37144,
+   36.06409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020255",
+  "name": "香港中路街道",
+  "parentDistrictAdcode": "370202",
+  "center": [
+   120.38451,
+   36.07355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020256",
+  "name": "八大湖街道",
+  "parentDistrictAdcode": "370202",
+  "center": [
+   120.38957,
+   36.07983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020257",
+  "name": "金门路街道",
+  "parentDistrictAdcode": "370202",
+  "center": [
+   120.41264,
+   36.07191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020258",
+  "name": "珠海路街道",
+  "parentDistrictAdcode": "370202",
+  "center": [
+   120.40795,
+   36.06161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020259",
+  "name": "江苏路街道",
+  "parentDistrictAdcode": "370202",
+  "center": [
+   120.33699,
+   36.0687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37020260",
+  "name": "金湖路街道",
+  "parentDistrictAdcode": "370202",
+  "center": [
+   120.37929,
+   36.07578
+  ],
+  "radiusMeters": 3000
+ }
+]

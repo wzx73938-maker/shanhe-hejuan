@@ -1,0 +1,382 @@
+[
+ {
+  "adcode": "32021350",
+  "name": "惠山街道",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.26788,
+   31.58815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021351",
+  "name": "北大街街道",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.29203,
+   31.58452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021352",
+  "name": "广益街道",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.32916,
+   31.59491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021353",
+  "name": "扬名街道",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.31222,
+   31.52408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021354",
+  "name": "黄巷街道",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.28473,
+   31.61425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021355",
+  "name": "瞻江街道",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.31256,
+   31.60029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021356",
+  "name": "崇安寺街道",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.29434,
+   31.57612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021357",
+  "name": "山北街道",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.25062,
+   31.6227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021358",
+  "name": "清名桥街道",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.31236,
+   31.55889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021359",
+  "name": "复兴路",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.29696,
+   31.57735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021360",
+  "name": "学前街",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.302,
+   31.56908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021361",
+  "name": "崇安",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.30071,
+   31.5778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021362",
+  "name": "人民路",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.30581,
+   31.57795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021363",
+  "name": "亭子桥",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.31032,
+   31.57956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021364",
+  "name": "工运桥",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.30149,
+   31.58301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021365",
+  "name": "周山浜",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.30605,
+   31.59062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021366",
+  "name": "广瑞",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.33138,
+   31.59148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021367",
+  "name": "上马墩",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.32519,
+   31.582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021368",
+  "name": "槐古桥",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.311,
+   31.5704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021369",
+  "name": "长街",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.31086,
+   31.56116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021370",
+  "name": "通扬桥",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.30272,
+   31.55797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021371",
+  "name": "清扬路",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.31537,
+   31.54589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021372",
+  "name": "谈渡桥",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.30135,
+   31.56306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021373",
+  "name": "迎龙桥",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.29057,
+   31.57306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021374",
+  "name": "金星",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.2995,
+   31.53702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021375",
+  "name": "南禅寺",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.30895,
+   31.56373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021376",
+  "name": "西新",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.29023,
+   31.5773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021377",
+  "name": "顾桥",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.29752,
+   31.59225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021378",
+  "name": "北塘",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.29447,
+   31.58749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021379",
+  "name": "吴桥",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.28419,
+   31.59013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021380",
+  "name": "盛岸",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.26794,
+   31.59128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021381",
+  "name": "惠龙",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.25558,
+   31.60276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021382",
+  "name": "通江",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.30917,
+   31.58329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021383",
+  "name": "江海街道",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.33389,
+   31.57987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021384",
+  "name": "五河",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.28123,
+   31.60642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021385",
+  "name": "中桥",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.2942,
+   31.53559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021386",
+  "name": "刘潭",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.2999,
+   31.62226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32021387",
+  "name": "芦庄",
+  "parentDistrictAdcode": "320213",
+  "center": [
+   120.30379,
+   31.52823
+  ],
+  "radiusMeters": 3000
+ }
+]

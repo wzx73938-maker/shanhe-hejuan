@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "14072250",
+  "name": "寒王乡",
+  "parentDistrictAdcode": "140722",
+  "center": [
+   113.46341,
+   37.21521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072251",
+  "name": "桐峪镇",
+  "parentDistrictAdcode": "140722",
+  "center": [
+   113.46746,
+   36.85229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072252",
+  "name": "石匣乡",
+  "parentDistrictAdcode": "140722",
+  "center": [
+   113.29862,
+   37.10842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072253",
+  "name": "麻田镇",
+  "parentDistrictAdcode": "140722",
+  "center": [
+   113.51748,
+   36.79024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072254",
+  "name": "拐儿镇",
+  "parentDistrictAdcode": "140722",
+  "center": [
+   113.6313,
+   37.07761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072255",
+  "name": "芹泉镇",
+  "parentDistrictAdcode": "140722",
+  "center": [
+   113.61028,
+   36.98243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072256",
+  "name": "粟城乡",
+  "parentDistrictAdcode": "140722",
+  "center": [
+   113.53842,
+   36.98152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072257",
+  "name": "羊角乡",
+  "parentDistrictAdcode": "140722",
+  "center": [
+   113.75614,
+   36.90102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072258",
+  "name": "城区",
+  "parentDistrictAdcode": "140722",
+  "center": [
+   113.37466,
+   37.07962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072259",
+  "name": "辽阳镇",
+  "parentDistrictAdcode": "140722",
+  "center": [
+   113.39693,
+   37.07038
+  ],
+  "radiusMeters": 3000
+ }
+]

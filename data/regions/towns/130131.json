@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "13013150",
+  "name": "小觉镇",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   113.71903,
+   38.39166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013151",
+  "name": "合河口乡",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   113.79426,
+   38.61745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013152",
+  "name": "两河乡",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   114.16602,
+   38.34063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013153",
+  "name": "上三汲乡",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   114.2408,
+   38.32384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013154",
+  "name": "东回舍镇",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   114.09724,
+   38.26678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013155",
+  "name": "北冶乡",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   113.81123,
+   38.25261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013156",
+  "name": "营里乡",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   113.66188,
+   38.48444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013157",
+  "name": "杨家桥乡",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   113.61783,
+   38.41045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013158",
+  "name": "上观音堂乡",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   113.83672,
+   38.54165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013159",
+  "name": "宅北乡",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   113.99837,
+   38.50016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013160",
+  "name": "苏家庄乡",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   114.00446,
+   38.40441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013161",
+  "name": "东王坡乡",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   114.13546,
+   38.44908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013162",
+  "name": "西大吾乡",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   114.09708,
+   38.31124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013163",
+  "name": "下口镇",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   113.65339,
+   38.26884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013164",
+  "name": "西柏坡镇",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   113.94065,
+   38.3535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013165",
+  "name": "蛟潭庄镇",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   113.75725,
+   38.52872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013166",
+  "name": "孟家庄镇",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   113.89055,
+   38.4281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013167",
+  "name": "下槐镇",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   113.86018,
+   38.35857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013168",
+  "name": "古月镇",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   113.87943,
+   38.28715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013169",
+  "name": "岗南镇",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   114.02046,
+   38.32119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013170",
+  "name": "南甸镇",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   114.12397,
+   38.38656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013171",
+  "name": "温塘镇",
+  "parentDistrictAdcode": "130131",
+  "center": [
+   113.99496,
+   38.26467
+  ],
+  "radiusMeters": 3000
+ }
+]

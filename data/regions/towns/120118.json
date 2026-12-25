@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "12011850",
+  "name": "中旺镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   117.13658,
+   38.63797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011851",
+  "name": "王口镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   116.76011,
+   38.93372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011852",
+  "name": "大邱庄镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   117.06432,
+   38.83272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011853",
+  "name": "沿庄镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   116.8328,
+   38.81623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011854",
+  "name": "大丰堆镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   117.00662,
+   38.89692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011855",
+  "name": "良王庄乡",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   116.97536,
+   39.02591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011856",
+  "name": "陈官屯镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   116.91318,
+   38.82063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011857",
+  "name": "独流镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   116.9111,
+   39.0217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011858",
+  "name": "西翟庄镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   117.01214,
+   38.76537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011859",
+  "name": "台头镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   116.78865,
+   39.02215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011860",
+  "name": "蔡公庄镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   117.08212,
+   38.78957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011861",
+  "name": "唐官屯镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   116.90993,
+   38.70813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011862",
+  "name": "杨成庄乡",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   117.05266,
+   38.94554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011863",
+  "name": "静海镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   116.92241,
+   38.92998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011864",
+  "name": "静海经济开发区",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   116.99753,
+   38.94665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011865",
+  "name": "梁头镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   116.85486,
+   38.93527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011866",
+  "name": "子牙镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   116.77546,
+   38.82328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011867",
+  "name": "团泊镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   117.16399,
+   38.90328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011868",
+  "name": "双塘镇",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   116.91211,
+   38.87216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011869",
+  "name": "华康街道",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   117.09136,
+   38.97703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011870",
+  "name": "朝阳街道",
+  "parentDistrictAdcode": "120118",
+  "center": [
+   116.94634,
+   38.9256
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "51320150",
+  "name": "康山乡",
+  "parentDistrictAdcode": "513201",
+  "center": [
+   101.70549,
+   32.14791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51320151",
+  "name": "卓克基镇",
+  "parentDistrictAdcode": "513201",
+  "center": [
+   102.2924,
+   31.86665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51320152",
+  "name": "草登乡",
+  "parentDistrictAdcode": "513201",
+  "center": [
+   101.83136,
+   32.21421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51320153",
+  "name": "沙尔宗镇",
+  "parentDistrictAdcode": "513201",
+  "center": [
+   102.15988,
+   32.16681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51320154",
+  "name": "梭磨乡",
+  "parentDistrictAdcode": "513201",
+  "center": [
+   102.48545,
+   31.8639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51320155",
+  "name": "松岗镇",
+  "parentDistrictAdcode": "513201",
+  "center": [
+   102.10509,
+   31.91804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51320156",
+  "name": "日部乡",
+  "parentDistrictAdcode": "513201",
+  "center": [
+   101.61216,
+   32.22036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51320157",
+  "name": "龙尔甲乡",
+  "parentDistrictAdcode": "513201",
+  "center": [
+   102.03328,
+   32.248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51320158",
+  "name": "大藏乡",
+  "parentDistrictAdcode": "513201",
+  "center": [
+   102.20433,
+   32.15549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51320159",
+  "name": "脚木足乡",
+  "parentDistrictAdcode": "513201",
+  "center": [
+   102.03429,
+   31.9904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51320160",
+  "name": "木尔宗乡",
+  "parentDistrictAdcode": "513201",
+  "center": [
+   101.70682,
+   31.85848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51320161",
+  "name": "马尔康镇",
+  "parentDistrictAdcode": "513201",
+  "center": [
+   102.21935,
+   31.90208
+  ],
+  "radiusMeters": 3000
+ }
+]

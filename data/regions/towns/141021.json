@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "14102150",
+  "name": "北董乡",
+  "parentDistrictAdcode": "141021",
+  "center": [
+   111.54703,
+   35.61495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102151",
+  "name": "高显镇",
+  "parentDistrictAdcode": "141021",
+  "center": [
+   111.4281,
+   35.70667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102152",
+  "name": "里村镇",
+  "parentDistrictAdcode": "141021",
+  "center": [
+   111.46504,
+   35.75965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102153",
+  "name": "曲村镇",
+  "parentDistrictAdcode": "141021",
+  "center": [
+   111.55114,
+   35.73305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102154",
+  "name": "杨谈乡",
+  "parentDistrictAdcode": "141021",
+  "center": [
+   111.54865,
+   35.77315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102155",
+  "name": "史村镇",
+  "parentDistrictAdcode": "141021",
+  "center": [
+   111.5593,
+   35.66526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102156",
+  "name": "乐昌镇",
+  "parentDistrictAdcode": "141021",
+  "center": [
+   111.46968,
+   35.64145
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "33108250",
+  "name": "东塍镇",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.26698,
+   28.92571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108251",
+  "name": "汛桥镇",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.17859,
+   28.79456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108252",
+  "name": "永丰镇",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.07168,
+   28.89022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108253",
+  "name": "桃渚镇",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.58809,
+   28.82333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108254",
+  "name": "上盘镇",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.5909,
+   28.7494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108255",
+  "name": "杜桥镇",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.49132,
+   28.76189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108256",
+  "name": "小芝镇",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.45788,
+   28.85177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108257",
+  "name": "古城街道",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.11682,
+   28.84426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108258",
+  "name": "台州湾经济技术开发区",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.63563,
+   28.75336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108259",
+  "name": "尤溪镇",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.1008,
+   28.73807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108260",
+  "name": "河头镇",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.10107,
+   28.99303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108261",
+  "name": "汇溪镇",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.21716,
+   28.95516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108262",
+  "name": "白水洋镇",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   120.90829,
+   28.89527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108263",
+  "name": "大洋街道",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.15248,
+   28.8627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108264",
+  "name": "大田街道",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.20203,
+   28.90357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108265",
+  "name": "邵家渡街道",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.22201,
+   28.86029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108266",
+  "name": "江南街道",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.12681,
+   28.83206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108267",
+  "name": "括苍镇",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   120.98895,
+   28.85532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108268",
+  "name": "沿江镇",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.24092,
+   28.74163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108269",
+  "name": "涌泉镇",
+  "parentDistrictAdcode": "331082",
+  "center": [
+   121.31875,
+   28.75989
+  ],
+  "radiusMeters": 3000
+ }
+]

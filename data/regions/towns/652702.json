@@ -1,0 +1,22 @@
+[
+ {
+  "adcode": "65270250",
+  "name": "艾比湖镇 ئېبنۇر كۆلى ᠡᠪᠢ ᠨᠠᠭᠤᠷ",
+  "parentDistrictAdcode": "652702",
+  "center": [
+   82.56844,
+   45.18097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65270251",
+  "name": "阿拉套街道 ئالاتاۋ ᠠᠯᠠᠭ ᠠᠭᠤᠯᠠ",
+  "parentDistrictAdcode": "652702",
+  "center": [
+   82.56303,
+   45.17228
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "42068450",
+  "name": "孔湾镇",
+  "parentDistrictAdcode": "420684",
+  "center": [
+   112.27216,
+   31.5689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068451",
+  "name": "郑集镇",
+  "parentDistrictAdcode": "420684",
+  "center": [
+   112.30687,
+   31.6461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068452",
+  "name": "刘猴镇",
+  "parentDistrictAdcode": "420684",
+  "center": [
+   112.02818,
+   31.48245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068453",
+  "name": "王集镇",
+  "parentDistrictAdcode": "420684",
+  "center": [
+   112.21865,
+   31.83085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068454",
+  "name": "小河镇",
+  "parentDistrictAdcode": "420684",
+  "center": [
+   112.15823,
+   31.80194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068455",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "420684",
+  "center": [
+   112.51516,
+   31.74842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068456",
+  "name": "流水镇",
+  "parentDistrictAdcode": "420684",
+  "center": [
+   112.45832,
+   31.56857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068457",
+  "name": "南营街道",
+  "parentDistrictAdcode": "420684",
+  "center": [
+   112.30198,
+   31.72972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068458",
+  "name": "鄢城街道",
+  "parentDistrictAdcode": "420684",
+  "center": [
+   112.26335,
+   31.70553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068459",
+  "name": "雷河镇",
+  "parentDistrictAdcode": "420684",
+  "center": [
+   112.19528,
+   31.62363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068460",
+  "name": "龙头街道",
+  "parentDistrictAdcode": "420684",
+  "center": [
+   112.23347,
+   31.7216
+  ],
+  "radiusMeters": 3000
+ }
+]

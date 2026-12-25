@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "42050250",
+  "name": "夜明珠街道",
+  "parentDistrictAdcode": "420502",
+  "center": [
+   111.30933,
+   30.74248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050251",
+  "name": "窑湾街道",
+  "parentDistrictAdcode": "420502",
+  "center": [
+   111.30862,
+   30.73084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050252",
+  "name": "葛洲坝街道",
+  "parentDistrictAdcode": "420502",
+  "center": [
+   111.2878,
+   30.71639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050253",
+  "name": "西坝街道",
+  "parentDistrictAdcode": "420502",
+  "center": [
+   111.2776,
+   30.72288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050254",
+  "name": "西陵街道",
+  "parentDistrictAdcode": "420502",
+  "center": [
+   111.30219,
+   30.7067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050255",
+  "name": "南苑街道",
+  "parentDistrictAdcode": "420502",
+  "center": [
+   111.32338,
+   30.70459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050256",
+  "name": "东苑街道",
+  "parentDistrictAdcode": "420502",
+  "center": [
+   111.33088,
+   30.71096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050257",
+  "name": "云集街道",
+  "parentDistrictAdcode": "420502",
+  "center": [
+   111.29757,
+   30.69617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050258",
+  "name": "学院街道",
+  "parentDistrictAdcode": "420502",
+  "center": [
+   111.27882,
+   30.70115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050259",
+  "name": "北苑街道",
+  "parentDistrictAdcode": "420502",
+  "center": [
+   111.32979,
+   30.72071
+  ],
+  "radiusMeters": 3000
+ }
+]

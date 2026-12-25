@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "14093050",
+  "name": "刘家塔镇",
+  "parentDistrictAdcode": "140930",
+  "center": [
+   111.31619,
+   39.40076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093051",
+  "name": "楼子营镇",
+  "parentDistrictAdcode": "140930",
+  "center": [
+   111.24114,
+   39.41423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093052",
+  "name": "巡镇镇",
+  "parentDistrictAdcode": "140930",
+  "center": [
+   111.26021,
+   39.30337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093053",
+  "name": "旧县镇",
+  "parentDistrictAdcode": "140930",
+  "center": [
+   111.22246,
+   39.16907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093054",
+  "name": "沙泉镇",
+  "parentDistrictAdcode": "140930",
+  "center": [
+   111.3547,
+   39.04284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093055",
+  "name": "赵家沟乡",
+  "parentDistrictAdcode": "140930",
+  "center": [
+   111.38878,
+   38.98675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093056",
+  "name": "沙坪乡",
+  "parentDistrictAdcode": "140930",
+  "center": [
+   111.26495,
+   39.19933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093057",
+  "name": "鹿固乡",
+  "parentDistrictAdcode": "140930",
+  "center": [
+   111.30703,
+   39.2515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093058",
+  "name": "单寨乡",
+  "parentDistrictAdcode": "140930",
+  "center": [
+   111.42385,
+   39.19109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093059",
+  "name": "土沟乡",
+  "parentDistrictAdcode": "140930",
+  "center": [
+   111.51035,
+   39.18219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093060",
+  "name": "前川乡",
+  "parentDistrictAdcode": "140930",
+  "center": [
+   111.43583,
+   39.26101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093061",
+  "name": "社梁乡",
+  "parentDistrictAdcode": "140930",
+  "center": [
+   111.27048,
+   39.11365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14093062",
+  "name": "西口镇",
+  "parentDistrictAdcode": "140930",
+  "center": [
+   111.15615,
+   39.38341
+  ],
+  "radiusMeters": 3000
+ }
+]

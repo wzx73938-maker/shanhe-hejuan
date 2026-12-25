@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "13090350",
+  "name": "南陈屯镇",
+  "parentDistrictAdcode": "130903",
+  "center": [
+   116.84271,
+   38.29307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13090351",
+  "name": "南环中路街道",
+  "parentDistrictAdcode": "130903",
+  "center": [
+   116.84277,
+   38.29484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13090352",
+  "name": "南湖街道",
+  "parentDistrictAdcode": "130903",
+  "center": [
+   116.86198,
+   38.29417
+  ],
+  "radiusMeters": 3000
+ }
+]

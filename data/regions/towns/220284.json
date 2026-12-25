@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "22028450",
+  "name": "明城镇",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   126.01598,
+   43.19141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028451",
+  "name": "取柴河镇",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   126.16728,
+   43.34804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028452",
+  "name": "烟筒山镇",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   126.02306,
+   43.29039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028453",
+  "name": "宝山乡",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   126.04767,
+   42.89121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028454",
+  "name": "朝阳山镇",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   125.73142,
+   43.02884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028455",
+  "name": "驿马镇",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   126.2393,
+   43.12984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028456",
+  "name": "呼兰镇",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   126.44716,
+   43.02154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028457",
+  "name": "富太镇",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   126.26779,
+   42.97214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028458",
+  "name": "吉昌镇",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   125.86685,
+   43.21056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028459",
+  "name": "松山镇",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   126.56182,
+   42.76852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028460",
+  "name": "牛心镇",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   126.14562,
+   42.87608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028461",
+  "name": "石嘴镇",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   126.157,
+   43.06139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028462",
+  "name": "东宁街道",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   126.06255,
+   42.94619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028463",
+  "name": "红旗岭镇",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   126.43582,
+   42.91998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028464",
+  "name": "黑石镇",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   126.50329,
+   42.83827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028465",
+  "name": "福安街道",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   126.04356,
+   42.94702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028466",
+  "name": "河南街道",
+  "parentDistrictAdcode": "220284",
+  "center": [
+   126.06615,
+   42.93736
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "13043050",
+  "name": "梁二庄镇",
+  "parentDistrictAdcode": "130430",
+  "center": [
+   115.26547,
+   36.72892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043051",
+  "name": "陈村乡",
+  "parentDistrictAdcode": "130430",
+  "center": [
+   115.14532,
+   36.73554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043052",
+  "name": "邱城镇",
+  "parentDistrictAdcode": "130430",
+  "center": [
+   115.16732,
+   36.72509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043053",
+  "name": "香城固镇",
+  "parentDistrictAdcode": "130430",
+  "center": [
+   115.24675,
+   36.8094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043054",
+  "name": "南辛店乡",
+  "parentDistrictAdcode": "130430",
+  "center": [
+   115.27338,
+   36.78385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043055",
+  "name": "新马头镇",
+  "parentDistrictAdcode": "130430",
+  "center": [
+   115.16732,
+   36.81211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043056",
+  "name": "古城营镇",
+  "parentDistrictAdcode": "130430",
+  "center": [
+   115.10372,
+   36.89371
+  ],
+  "radiusMeters": 3000
+ }
+]

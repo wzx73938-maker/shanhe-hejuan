@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "54052850",
+  "name": "安绕镇",
+  "parentDistrictAdcode": "540528",
+  "center": [
+   92.58163,
+   29.14057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052851",
+  "name": "加查镇",
+  "parentDistrictAdcode": "540528",
+  "center": [
+   92.66546,
+   29.13958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052852",
+  "name": "洛林乡",
+  "parentDistrictAdcode": "540528",
+  "center": [
+   92.54186,
+   28.9882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052853",
+  "name": "坝乡",
+  "parentDistrictAdcode": "540528",
+  "center": [
+   92.92896,
+   29.47431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052854",
+  "name": "拉绥乡",
+  "parentDistrictAdcode": "540528",
+  "center": [
+   92.47715,
+   29.06828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052855",
+  "name": "崔久乡",
+  "parentDistrictAdcode": "540528",
+  "center": [
+   92.73637,
+   29.30345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052856",
+  "name": "冷达乡",
+  "parentDistrictAdcode": "540528",
+  "center": [
+   92.70674,
+   29.09836
+  ],
+  "radiusMeters": 3000
+ }
+]

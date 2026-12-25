@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "45103150",
+  "name": "介廷乡",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   105.55355,
+   24.43185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103151",
+  "name": "革步乡",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   105.03498,
+   24.78169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103152",
+  "name": "金钟山乡",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   104.88093,
+   24.66357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103153",
+  "name": "猪场乡",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   105.11251,
+   24.65076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103154",
+  "name": "隆或镇",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   105.57617,
+   24.58461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103155",
+  "name": "沙梨乡",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   105.61766,
+   24.73726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103156",
+  "name": "德峨镇",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   105.16609,
+   24.63816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103157",
+  "name": "平班镇",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   105.47356,
+   24.74933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103158",
+  "name": "者浪乡",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   105.26635,
+   24.78642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103159",
+  "name": "蛇场乡",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   105.30569,
+   24.51866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103160",
+  "name": "克长乡",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   105.40703,
+   24.57404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103161",
+  "name": "岩茶乡",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   105.43867,
+   24.50145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103162",
+  "name": "天生桥镇",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   105.09956,
+   24.91875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103163",
+  "name": "桠杈镇",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   105.25513,
+   24.9613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103164",
+  "name": "者保乡",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   105.37308,
+   24.88487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103165",
+  "name": "新州镇",
+  "parentDistrictAdcode": "451031",
+  "center": [
+   105.33302,
+   24.78294
+  ],
+  "radiusMeters": 3000
+ }
+]

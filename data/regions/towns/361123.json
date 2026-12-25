@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "36112350",
+  "name": "双明镇",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.27872,
+   28.7985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112351",
+  "name": "紫湖镇",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.15513,
+   28.90227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112352",
+  "name": "三清乡",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.09753,
+   28.9238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112353",
+  "name": "必姆镇",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.1043,
+   28.67247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112354",
+  "name": "下塘乡",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.10397,
+   28.61614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112355",
+  "name": "南山乡",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.08866,
+   28.79552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112356",
+  "name": "樟村镇",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   117.9651,
+   28.7744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112357",
+  "name": "童坊",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.00057,
+   28.81267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112358",
+  "name": "下镇镇",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.40142,
+   28.6399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112359",
+  "name": "六都乡",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.30308,
+   28.64385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112360",
+  "name": "岩瑞镇",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.32742,
+   28.75402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112361",
+  "name": "横街镇",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.14837,
+   28.69906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112362",
+  "name": "仙岩镇",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.39152,
+   28.56614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112363",
+  "name": "文成街道",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.20793,
+   28.65134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112364",
+  "name": "四股桥乡",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.27256,
+   28.7442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112365",
+  "name": "冰溪街道",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.23457,
+   28.67002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112366",
+  "name": "枫林镇",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.04301,
+   28.84847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112367",
+  "name": "白云",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   118.3291,
+   28.75628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112368",
+  "name": "临湖镇",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   117.9478,
+   28.65311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112369",
+  "name": "怀玉乡",
+  "parentDistrictAdcode": "361123",
+  "center": [
+   117.99784,
+   28.81045
+  ],
+  "radiusMeters": 3000
+ }
+]

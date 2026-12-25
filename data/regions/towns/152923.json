@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "15292301",
+  "name": "达来呼布镇",
+  "parentDistrictAdcode": "152923",
+  "center": [
+   101.0667,
+   41.95
+  ],
+  "radiusMeters": 6000
+ },
+ {
+  "adcode": "15292302",
+  "name": "东风镇",
+  "parentDistrictAdcode": "152923",
+  "center": [
+   100.95,
+   41.8
+  ],
+  "radiusMeters": 8000
+ },
+ {
+  "adcode": "15292303",
+  "name": "苏泊淖尔苏木",
+  "parentDistrictAdcode": "152923",
+  "center": [
+   101.15,
+   42.05
+  ],
+  "radiusMeters": 8000
+ },
+ {
+  "adcode": "15292350",
+  "name": "达来呼布镇 ᠳᠠᠯᠠᠢᠬᠥ᠋ᠪ",
+  "parentDistrictAdcode": "152923",
+  "center": [
+   101.06192,
+   41.97167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292351",
+  "name": "赛汉陶来苏木 ᠰᠠᠢᠬᠠᠨᠲᠣᠣᠷᠠᠢ",
+  "parentDistrictAdcode": "152923",
+  "center": [
+   100.56025,
+   41.86822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292352",
+  "name": "巴彦陶来苏木 ᠪᠠᠶᠠᠨᠲᠣᠣᠷᠠᠢ",
+  "parentDistrictAdcode": "152923",
+  "center": [
+   101.15931,
+   41.98618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292353",
+  "name": "马鬃山苏木 ᠮᠠᠽᠦ᠋ᠩᠱᠠᠨ",
+  "parentDistrictAdcode": "152923",
+  "center": [
+   98.53943,
+   40.95971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292354",
+  "name": "温图高勒苏木 ᠦᠩᠲᠦᠭᠣᠣᠯ",
+  "parentDistrictAdcode": "152923",
+  "center": [
+   102.36227,
+   41.36445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292355",
+  "name": "哈日布日格德音乌拉镇 ᠬᠠᠷ᠎ᠠ ᠪᠦᠷᠭᠦᠳ ᠦᠨ ᠠᠭᠤᠯᠠ",
+  "parentDistrictAdcode": "152923",
+  "center": [
+   98.40589,
+   42.28914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292356",
+  "name": "东风镇 ᠳ᠋ᠦᠩ ᠹᠧᠩ ᠪᠠᠯᠭᠠᠰᠤ",
+  "parentDistrictAdcode": "152923",
+  "center": [
+   100.48935,
+   41.24787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292357",
+  "name": "苏泊淖尔苏木 ᠰᠤᠪᠨᠠᠭᠤᠷ",
+  "parentDistrictAdcode": "152923",
+  "center": [
+   101.07288,
+   42.12835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292358",
+  "name": "策克镇 ᠴᠡᠺᠡ",
+  "parentDistrictAdcode": "152923",
+  "center": [
+   101.27572,
+   42.56055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292359",
+  "name": "东风街道 ᠳ᠋ᠦᠩ ᠹᠧᠩ",
+  "parentDistrictAdcode": "152923",
+  "center": [
+   100.20907,
+   40.98201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292360",
+  "name": "巴音陶海苏木 ᠪᠠᠶᠠᠨᠲᠣᠬᠣᠢ",
+  "parentDistrictAdcode": "152923",
+  "center": [
+   100.24971,
+   41.04744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292361",
+  "name": "航空街道 ᠠᠭᠠᠷ ᠤᠨ ᠠᠶᠠᠯᠠᠯ",
+  "parentDistrictAdcode": "152923",
+  "center": [
+   100.2674,
+   41.11391
+  ],
+  "radiusMeters": 3000
+ }
+]

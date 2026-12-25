@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "54042150",
+  "name": "加兴乡",
+  "parentDistrictAdcode": "540421",
+  "center": [
+   92.79025,
+   29.92384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042151",
+  "name": "娘蒲乡",
+  "parentDistrictAdcode": "540421",
+  "center": [
+   93.12187,
+   30.20294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042152",
+  "name": "金达镇",
+  "parentDistrictAdcode": "540421",
+  "center": [
+   92.90219,
+   30.02458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042153",
+  "name": "江达乡",
+  "parentDistrictAdcode": "540421",
+  "center": [
+   93.1476,
+   29.9371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042154",
+  "name": "巴河镇",
+  "parentDistrictAdcode": "540421",
+  "center": [
+   93.66591,
+   29.85881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042155",
+  "name": "仲萨乡",
+  "parentDistrictAdcode": "540421",
+  "center": [
+   93.36287,
+   29.88961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042156",
+  "name": "朱拉乡",
+  "parentDistrictAdcode": "540421",
+  "center": [
+   93.60385,
+   30.06158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042157",
+  "name": "错高乡",
+  "parentDistrictAdcode": "540421",
+  "center": [
+   93.88034,
+   29.98717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042158",
+  "name": "工布江达镇",
+  "parentDistrictAdcode": "540421",
+  "center": [
+   93.24873,
+   29.88156
+  ],
+  "radiusMeters": 3000
+ }
+]

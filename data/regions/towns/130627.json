@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "13062750",
+  "name": "南店头乡",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.89779,
+   38.72497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062751",
+  "name": "大洋乡",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.81779,
+   38.7738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062752",
+  "name": "北罗镇",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.86385,
+   38.7153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062753",
+  "name": "罗庄镇",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.80577,
+   38.70797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062754",
+  "name": "雹水乡",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.83545,
+   38.72315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062755",
+  "name": "都亭乡",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.94115,
+   38.73349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062756",
+  "name": "军城镇",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.70243,
+   38.93891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062757",
+  "name": "北店头镇",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.89881,
+   38.80026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062758",
+  "name": "石门乡",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.57857,
+   38.95806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062759",
+  "name": "迷城乡",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.77593,
+   38.8627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062760",
+  "name": "王京镇",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   115.04202,
+   38.6337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062761",
+  "name": "川里镇",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.72378,
+   39.06905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062762",
+  "name": "白合镇",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.83529,
+   38.85049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062763",
+  "name": "黄石口镇",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.74893,
+   39.04804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062764",
+  "name": "倒马关乡",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.63719,
+   39.08939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062765",
+  "name": "高昌镇",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   115.04317,
+   38.78218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062766",
+  "name": "齐家佐镇",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.84674,
+   38.93226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062767",
+  "name": "长古城镇",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.98159,
+   38.70253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062768",
+  "name": "羊角乡",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.70723,
+   38.98424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13062769",
+  "name": "仁厚镇",
+  "parentDistrictAdcode": "130627",
+  "center": [
+   114.98262,
+   38.73624
+  ],
+  "radiusMeters": 3000
+ }
+]

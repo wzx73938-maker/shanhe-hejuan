@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "54023650",
+  "name": "昌果乡",
+  "parentDistrictAdcode": "540236",
+  "center": [
+   84.43883,
+   29.2956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023651",
+  "name": "拉藏乡",
+  "parentDistrictAdcode": "540236",
+  "center": [
+   84.62333,
+   29.54172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023652",
+  "name": "雄如乡",
+  "parentDistrictAdcode": "540236",
+  "center": [
+   84.95489,
+   29.36341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023653",
+  "name": "加加镇",
+  "parentDistrictAdcode": "540236",
+  "center": [
+   85.23287,
+   29.3335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023654",
+  "name": "如角乡",
+  "parentDistrictAdcode": "540236",
+  "center": [
+   84.91361,
+   29.59166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023655",
+  "name": "夏如乡",
+  "parentDistrictAdcode": "540236",
+  "center": [
+   86.16569,
+   29.16295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023656",
+  "name": "旦嘎乡",
+  "parentDistrictAdcode": "540236",
+  "center": [
+   85.85366,
+   29.23459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023657",
+  "name": "达吉岭乡",
+  "parentDistrictAdcode": "540236",
+  "center": [
+   85.10594,
+   29.48982
+  ],
+  "radiusMeters": 3000
+ }
+]

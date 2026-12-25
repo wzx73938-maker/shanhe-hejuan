@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "35090250",
+  "name": "赤溪镇",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.4878,
+   26.90991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35090251",
+  "name": "九都镇",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.47167,
+   26.80867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35090252",
+  "name": "飞鸾镇",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.5989,
+   26.56344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35090253",
+  "name": "洪口乡",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.34225,
+   26.88023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35090254",
+  "name": "霍童镇",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.42194,
+   26.84889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35090255",
+  "name": "七都镇",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.54895,
+   26.76315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35090256",
+  "name": "三都镇",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.67316,
+   26.63765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35090257",
+  "name": "石后乡",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.42262,
+   26.70135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35090258",
+  "name": "洋中镇",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.38121,
+   26.7042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35090259",
+  "name": "漳湾镇",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.59807,
+   26.70701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35090260",
+  "name": "虎浿镇",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.28433,
+   26.7633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35090261",
+  "name": "八都镇",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.56917,
+   26.81055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35090262",
+  "name": "蕉南街道",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.52973,
+   26.65591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35090263",
+  "name": "蕉北街道",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.5213,
+   26.66011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35090264",
+  "name": "城南镇",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.53716,
+   26.64189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35090265",
+  "name": "金涵乡",
+  "parentDistrictAdcode": "350902",
+  "center": [
+   119.50761,
+   26.67639
+  ],
+  "radiusMeters": 3000
+ }
+]

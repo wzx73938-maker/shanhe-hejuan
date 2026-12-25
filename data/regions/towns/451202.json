@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "45120250",
+  "name": "六甲镇",
+  "parentDistrictAdcode": "451202",
+  "center": [
+   107.92489,
+   24.74539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120251",
+  "name": "拔贡镇",
+  "parentDistrictAdcode": "451202",
+  "center": [
+   107.87096,
+   24.84099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120252",
+  "name": "东江镇",
+  "parentDistrictAdcode": "451202",
+  "center": [
+   108.15675,
+   24.72212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120253",
+  "name": "白土乡",
+  "parentDistrictAdcode": "451202",
+  "center": [
+   108.12972,
+   24.58134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120254",
+  "name": "九圩镇",
+  "parentDistrictAdcode": "451202",
+  "center": [
+   107.76432,
+   24.52989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120255",
+  "name": "五圩镇",
+  "parentDistrictAdcode": "451202",
+  "center": [
+   107.89342,
+   24.56015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120256",
+  "name": "保平乡",
+  "parentDistrictAdcode": "451202",
+  "center": [
+   107.83663,
+   24.43619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120257",
+  "name": "河池镇",
+  "parentDistrictAdcode": "451202",
+  "center": [
+   107.84641,
+   24.69539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120258",
+  "name": "六圩镇",
+  "parentDistrictAdcode": "451202",
+  "center": [
+   108.03306,
+   24.67115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120259",
+  "name": "侧岭乡",
+  "parentDistrictAdcode": "451202",
+  "center": [
+   107.78202,
+   24.82724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120260",
+  "name": "长老乡",
+  "parentDistrictAdcode": "451202",
+  "center": [
+   107.60941,
+   24.71656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120261",
+  "name": "金城江街道",
+  "parentDistrictAdcode": "451202",
+  "center": [
+   108.05866,
+   24.69386
+  ],
+  "radiusMeters": 3000
+ }
+]

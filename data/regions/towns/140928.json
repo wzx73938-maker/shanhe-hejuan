@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "14092850",
+  "name": "韩家楼乡",
+  "parentDistrictAdcode": "140928",
+  "center": [
+   111.56907,
+   39.0882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092851",
+  "name": "前所乡",
+  "parentDistrictAdcode": "140928",
+  "center": [
+   111.85051,
+   38.93643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092852",
+  "name": "小河头镇",
+  "parentDistrictAdcode": "140928",
+  "center": [
+   111.77468,
+   39.04051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092853",
+  "name": "杏岭子乡",
+  "parentDistrictAdcode": "140928",
+  "center": [
+   111.65098,
+   38.95629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092854",
+  "name": "东秀庄乡",
+  "parentDistrictAdcode": "140928",
+  "center": [
+   111.68736,
+   39.001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092855",
+  "name": "梁家坪乡",
+  "parentDistrictAdcode": "140928",
+  "center": [
+   111.76844,
+   38.88967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092856",
+  "name": "孙家坪乡",
+  "parentDistrictAdcode": "140928",
+  "center": [
+   111.79099,
+   38.90714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092857",
+  "name": "胡会乡",
+  "parentDistrictAdcode": "140928",
+  "center": [
+   111.81261,
+   38.98423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092858",
+  "name": "李家坪乡",
+  "parentDistrictAdcode": "140928",
+  "center": [
+   111.92877,
+   39.00437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092859",
+  "name": "三岔镇",
+  "parentDistrictAdcode": "140928",
+  "center": [
+   111.67355,
+   39.14377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092860",
+  "name": "新寨乡",
+  "parentDistrictAdcode": "140928",
+  "center": [
+   111.75369,
+   39.10666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092861",
+  "name": "砚城镇",
+  "parentDistrictAdcode": "140928",
+  "center": [
+   111.84305,
+   38.91224
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "41032950",
+  "name": "水寨镇",
+  "parentDistrictAdcode": "410329",
+  "center": [
+   112.47605,
+   34.42205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032951",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "410329",
+  "center": [
+   112.53044,
+   34.37916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032952",
+  "name": "吕店镇",
+  "parentDistrictAdcode": "410329",
+  "center": [
+   112.62844,
+   34.43609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032953",
+  "name": "彭婆镇",
+  "parentDistrictAdcode": "410329",
+  "center": [
+   112.48736,
+   34.49104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032954",
+  "name": "江左镇",
+  "parentDistrictAdcode": "410329",
+  "center": [
+   112.69101,
+   34.40676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032955",
+  "name": "白元镇",
+  "parentDistrictAdcode": "410329",
+  "center": [
+   112.41629,
+   34.35655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032956",
+  "name": "半坡镇",
+  "parentDistrictAdcode": "410329",
+  "center": [
+   112.71007,
+   34.36894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032957",
+  "name": "城关街道",
+  "parentDistrictAdcode": "410329",
+  "center": [
+   112.42438,
+   34.42065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032958",
+  "name": "高山镇",
+  "parentDistrictAdcode": "410329",
+  "center": [
+   112.29412,
+   34.42413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032959",
+  "name": "葛寨镇",
+  "parentDistrictAdcode": "410329",
+  "center": [
+   112.36525,
+   34.3146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032960",
+  "name": "酒后镇",
+  "parentDistrictAdcode": "410329",
+  "center": [
+   112.29711,
+   34.27756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032961",
+  "name": "鸣皋镇",
+  "parentDistrictAdcode": "410329",
+  "center": [
+   112.29611,
+   34.31828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032962",
+  "name": "平等乡",
+  "parentDistrictAdcode": "410329",
+  "center": [
+   112.37527,
+   34.37774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032963",
+  "name": "鸦岭镇",
+  "parentDistrictAdcode": "410329",
+  "center": [
+   112.38129,
+   34.47221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032964",
+  "name": "河滨街道",
+  "parentDistrictAdcode": "410329",
+  "center": [
+   112.45081,
+   34.49109
+  ],
+  "radiusMeters": 3000
+ }
+]

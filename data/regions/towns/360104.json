@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "36010450",
+  "name": "洪都街道",
+  "parentDistrictAdcode": "360104",
+  "center": [
+   115.92372,
+   28.63782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010451",
+  "name": "京山街道",
+  "parentDistrictAdcode": "360104",
+  "center": [
+   115.90566,
+   28.63597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010452",
+  "name": "三家店街道",
+  "parentDistrictAdcode": "360104",
+  "center": [
+   115.91661,
+   28.62991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010453",
+  "name": "岱山街道",
+  "parentDistrictAdcode": "360104",
+  "center": [
+   115.90664,
+   28.61414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010454",
+  "name": "徐家坊街道",
+  "parentDistrictAdcode": "360104",
+  "center": [
+   115.91347,
+   28.6534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010455",
+  "name": "青云谱镇",
+  "parentDistrictAdcode": "360104",
+  "center": [
+   115.94141,
+   28.62019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010456",
+  "name": "昌南工业园",
+  "parentDistrictAdcode": "360104",
+  "center": [
+   115.92933,
+   28.61927
+  ],
+  "radiusMeters": 3000
+ }
+]

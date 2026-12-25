@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "44142750",
+  "name": "三圳镇",
+  "parentDistrictAdcode": "441427",
+  "center": [
+   116.13254,
+   24.59037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142751",
+  "name": "文福镇",
+  "parentDistrictAdcode": "441427",
+  "center": [
+   116.19866,
+   24.73866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142752",
+  "name": "南磜镇",
+  "parentDistrictAdcode": "441427",
+  "center": [
+   116.31748,
+   24.72181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142753",
+  "name": "广福镇",
+  "parentDistrictAdcode": "441427",
+  "center": [
+   116.18495,
+   24.82707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142754",
+  "name": "长潭镇",
+  "parentDistrictAdcode": "441427",
+  "center": [
+   116.15557,
+   24.65023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142755",
+  "name": "蕉城镇",
+  "parentDistrictAdcode": "441427",
+  "center": [
+   116.16671,
+   24.65395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142756",
+  "name": "蓝坊镇",
+  "parentDistrictAdcode": "441427",
+  "center": [
+   116.22028,
+   24.63983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142757",
+  "name": "新铺镇",
+  "parentDistrictAdcode": "441427",
+  "center": [
+   116.13556,
+   24.51717
+  ],
+  "radiusMeters": 3000
+ }
+]

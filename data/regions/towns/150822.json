@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "15082250",
+  "name": "巴彦高勒镇",
+  "parentDistrictAdcode": "150822",
+  "center": [
+   107.0106,
+   40.32458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082251",
+  "name": "哈腾套海农场",
+  "parentDistrictAdcode": "150822",
+  "center": [
+   106.54556,
+   40.57492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082252",
+  "name": "渡口镇",
+  "parentDistrictAdcode": "150822",
+  "center": [
+   107.11522,
+   40.42346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082253",
+  "name": "隆盛合镇",
+  "parentDistrictAdcode": "150822",
+  "center": [
+   106.92823,
+   40.68101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082254",
+  "name": "补隆淖镇",
+  "parentDistrictAdcode": "150822",
+  "center": [
+   107.09712,
+   40.49712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082255",
+  "name": "沙金套海苏木",
+  "parentDistrictAdcode": "150822",
+  "center": [
+   106.75137,
+   40.7012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082256",
+  "name": "包尔盖农场",
+  "parentDistrictAdcode": "150822",
+  "center": [
+   106.57784,
+   40.55477
+  ],
+  "radiusMeters": 3000
+ }
+]

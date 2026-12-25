@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "32100350",
+  "name": "八里镇",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.40538,
+   32.28952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100351",
+  "name": "公道镇",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.34942,
+   32.58686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100352",
+  "name": "双桥街道",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.41949,
+   32.3861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100353",
+  "name": "城北街道",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.46139,
+   32.42576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100354",
+  "name": "方巷镇",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.38954,
+   32.50458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100355",
+  "name": "施桥镇",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.46022,
+   32.31095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100356",
+  "name": "杨寿镇",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.31385,
+   32.51132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100357",
+  "name": "杨庙镇",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.33156,
+   32.41627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100358",
+  "name": "槐泗镇",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.44454,
+   32.4819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100359",
+  "name": "瓜洲镇",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.38908,
+   32.2511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100360",
+  "name": "西湖街道",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.39516,
+   32.42536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100361",
+  "name": "文汇街道",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.41703,
+   32.37974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100362",
+  "name": "汊河街道",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.38533,
+   32.34068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100363",
+  "name": "蒋王街道",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.35812,
+   32.35612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100364",
+  "name": "邗上街道",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.3931,
+   32.37816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100365",
+  "name": "甘泉街道",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.34439,
+   32.48238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100366",
+  "name": "竹西街道",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.46767,
+   32.43873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100367",
+  "name": "梅岭街道",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.44013,
+   32.41456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100368",
+  "name": "瘦西湖街道",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.42221,
+   32.42798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100369",
+  "name": "平山乡",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.44359,
+   32.45264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100370",
+  "name": "六圩",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.4613,
+   32.28981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32100371",
+  "name": "运西",
+  "parentDistrictAdcode": "321003",
+  "center": [
+   119.38797,
+   32.29198
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "62062350",
+  "name": "安远镇",
+  "parentDistrictAdcode": "620623",
+  "center": [
+   102.85437,
+   37.257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062351",
+  "name": "天堂镇 མཆོད་རྟེན་ཐང་།",
+  "parentDistrictAdcode": "620623",
+  "center": [
+   102.51424,
+   36.9432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062352",
+  "name": "打柴沟镇",
+  "parentDistrictAdcode": "620623",
+  "center": [
+   102.9925,
+   37.08816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062353",
+  "name": "炭山岭镇",
+  "parentDistrictAdcode": "620623",
+  "center": [
+   102.68447,
+   36.94969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062354",
+  "name": "朵什镇 རྡོ་ཤི།",
+  "parentDistrictAdcode": "620623",
+  "center": [
+   103.0015,
+   37.32007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062355",
+  "name": "西大滩镇",
+  "parentDistrictAdcode": "620623",
+  "center": [
+   103.1744,
+   37.29833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062356",
+  "name": "松山镇",
+  "parentDistrictAdcode": "620623",
+  "center": [
+   103.29326,
+   36.96702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062357",
+  "name": "哈溪镇 ཧ་ཤིས།",
+  "parentDistrictAdcode": "620623",
+  "center": [
+   102.59585,
+   37.44086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062358",
+  "name": "大红沟镇",
+  "parentDistrictAdcode": "620623",
+  "center": [
+   102.57561,
+   37.48384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062359",
+  "name": "旦马乡 འདན་མ།",
+  "parentDistrictAdcode": "620623",
+  "center": [
+   102.27465,
+   37.7876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062360",
+  "name": "祁连镇 ཆི་ལེན།",
+  "parentDistrictAdcode": "620623",
+  "center": [
+   102.41989,
+   37.6762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062361",
+  "name": "抓喜秀龙镇 བཀྲ་ཤིས་ལུང་།",
+  "parentDistrictAdcode": "620623",
+  "center": [
+   102.80015,
+   37.18611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062362",
+  "name": "石门镇",
+  "parentDistrictAdcode": "620623",
+  "center": [
+   103.04249,
+   37.0004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062363",
+  "name": "赛什斯镇 སེར་ཤིས།",
+  "parentDistrictAdcode": "620623",
+  "center": [
+   102.78853,
+   36.84664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62062364",
+  "name": "华藏寺镇 རབ་རྒྱས་དགོན།",
+  "parentDistrictAdcode": "620623",
+  "center": [
+   103.13719,
+   36.97788
+  ],
+  "radiusMeters": 3000
+ }
+]

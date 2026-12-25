@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "14112550",
+  "name": "王家沟乡",
+  "parentDistrictAdcode": "141125",
+  "center": [
+   110.85973,
+   37.6019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112551",
+  "name": "成家庄镇",
+  "parentDistrictAdcode": "141125",
+  "center": [
+   110.91013,
+   37.55639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112552",
+  "name": "贾家垣乡",
+  "parentDistrictAdcode": "141125",
+  "center": [
+   110.8867,
+   37.49015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112553",
+  "name": "李家湾乡",
+  "parentDistrictAdcode": "141125",
+  "center": [
+   111.07331,
+   37.48741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112554",
+  "name": "庄上镇",
+  "parentDistrictAdcode": "141125",
+  "center": [
+   110.93911,
+   37.40387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112555",
+  "name": "薛村镇",
+  "parentDistrictAdcode": "141125",
+  "center": [
+   110.79541,
+   37.41279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112556",
+  "name": "高家沟乡",
+  "parentDistrictAdcode": "141125",
+  "center": [
+   110.7442,
+   37.35203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112557",
+  "name": "石西乡",
+  "parentDistrictAdcode": "141125",
+  "center": [
+   110.66284,
+   37.40627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112558",
+  "name": "穆村镇",
+  "parentDistrictAdcode": "141125",
+  "center": [
+   110.84572,
+   37.41948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112559",
+  "name": "孟门镇",
+  "parentDistrictAdcode": "141125",
+  "center": [
+   110.7938,
+   37.54971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112560",
+  "name": "留誉镇",
+  "parentDistrictAdcode": "141125",
+  "center": [
+   110.90335,
+   37.23799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112561",
+  "name": "金家庄乡",
+  "parentDistrictAdcode": "141125",
+  "center": [
+   110.91714,
+   37.30036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112562",
+  "name": "三交镇",
+  "parentDistrictAdcode": "141125",
+  "center": [
+   110.69209,
+   37.29873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112563",
+  "name": "陈家湾乡",
+  "parentDistrictAdcode": "141125",
+  "center": [
+   111.01288,
+   37.37411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112564",
+  "name": "柳林镇",
+  "parentDistrictAdcode": "141125",
+  "center": [
+   110.89527,
+   37.43268
+  ],
+  "radiusMeters": 3000
+ }
+]

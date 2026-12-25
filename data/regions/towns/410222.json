@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "41022250",
+  "name": "四所楼镇",
+  "parentDistrictAdcode": "410222",
+  "center": [
+   114.57173,
+   34.4242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022251",
+  "name": "竖岗镇",
+  "parentDistrictAdcode": "410222",
+  "center": [
+   114.3446,
+   34.43844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022252",
+  "name": "长智镇",
+  "parentDistrictAdcode": "410222",
+  "center": [
+   114.56645,
+   34.47022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022253",
+  "name": "大岗李乡",
+  "parentDistrictAdcode": "410222",
+  "center": [
+   114.4159,
+   34.3799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022254",
+  "name": "邸阁乡",
+  "parentDistrictAdcode": "410222",
+  "center": [
+   114.46878,
+   34.35771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022255",
+  "name": "冯庄乡",
+  "parentDistrictAdcode": "410222",
+  "center": [
+   114.46481,
+   34.53613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022256",
+  "name": "练城乡",
+  "parentDistrictAdcode": "410222",
+  "center": [
+   114.55546,
+   34.37078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022257",
+  "name": "厉庄乡",
+  "parentDistrictAdcode": "410222",
+  "center": [
+   114.46879,
+   34.43746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022258",
+  "name": "孙营乡",
+  "parentDistrictAdcode": "410222",
+  "center": [
+   114.35789,
+   34.49753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022259",
+  "name": "咸平街道",
+  "parentDistrictAdcode": "410222",
+  "center": [
+   114.46414,
+   34.47611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022260",
+  "name": "玉皇庙镇",
+  "parentDistrictAdcode": "410222",
+  "center": [
+   114.56544,
+   34.33094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022261",
+  "name": "朱砂镇",
+  "parentDistrictAdcode": "410222",
+  "center": [
+   114.53028,
+   34.51484
+  ],
+  "radiusMeters": 3000
+ }
+]

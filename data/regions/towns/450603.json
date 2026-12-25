@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "45060350",
+  "name": "扶隆镇",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   107.95537,
+   21.8135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060351",
+  "name": "华石镇",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   108.24838,
+   21.75305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060352",
+  "name": "峒中镇",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   107.53167,
+   21.61488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060353",
+  "name": "那良镇",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   107.85175,
+   21.68155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060354",
+  "name": "那梭镇",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   108.11662,
+   21.71862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060355",
+  "name": "大菉镇",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   108.12891,
+   21.86154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060356",
+  "name": "江山镇",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   108.27761,
+   21.63785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060357",
+  "name": "十万山乡",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   108.17912,
+   21.92611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060358",
+  "name": "滩营乡",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   108.34347,
+   21.87027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060359",
+  "name": "茅岭镇",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   108.45718,
+   21.86098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060360",
+  "name": "珠河街道",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   108.3537,
+   21.76829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060361",
+  "name": "水营街道",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   108.35101,
+   21.75179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060362",
+  "name": "文昌街道",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   108.36377,
+   21.73567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060363",
+  "name": "河西新区",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   108.34388,
+   21.7435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060364",
+  "name": "九龙湖生态科技产业园",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   108.38959,
+   21.79349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060365",
+  "name": "江山半岛科教园区",
+  "parentDistrictAdcode": "450603",
+  "center": [
+   108.30212,
+   21.62673
+  ],
+  "radiusMeters": 3000
+ }
+]

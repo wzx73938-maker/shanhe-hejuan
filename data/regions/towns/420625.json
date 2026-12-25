@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "42062550",
+  "name": "南河镇",
+  "parentDistrictAdcode": "420625",
+  "center": [
+   111.50239,
+   32.16514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062551",
+  "name": "紫金镇",
+  "parentDistrictAdcode": "420625",
+  "center": [
+   111.31175,
+   32.13249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062552",
+  "name": "冷集镇",
+  "parentDistrictAdcode": "420625",
+  "center": [
+   111.59884,
+   32.36507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062553",
+  "name": "石花镇",
+  "parentDistrictAdcode": "420625",
+  "center": [
+   111.46888,
+   32.27643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062554",
+  "name": "五山镇",
+  "parentDistrictAdcode": "420625",
+  "center": [
+   111.36214,
+   32.3059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062555",
+  "name": "茨河镇",
+  "parentDistrictAdcode": "420625",
+  "center": [
+   111.84518,
+   32.04424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062556",
+  "name": "庙滩镇",
+  "parentDistrictAdcode": "420625",
+  "center": [
+   111.75409,
+   32.13867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062557",
+  "name": "赵湾乡",
+  "parentDistrictAdcode": "420625",
+  "center": [
+   111.43951,
+   31.98841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062558",
+  "name": "盛𡐓镇",
+  "parentDistrictAdcode": "420625",
+  "center": [
+   111.55322,
+   32.19021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062559",
+  "name": "城关镇",
+  "parentDistrictAdcode": "420625",
+  "center": [
+   111.65539,
+   32.26228
+  ],
+  "radiusMeters": 3000
+ }
+]

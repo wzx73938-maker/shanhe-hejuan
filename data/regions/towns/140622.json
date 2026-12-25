@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "14062250",
+  "name": "镇子梁乡",
+  "parentDistrictAdcode": "140622",
+  "center": [
+   113.28283,
+   39.57495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062251",
+  "name": "金城镇",
+  "parentDistrictAdcode": "140622",
+  "center": [
+   113.18059,
+   39.55423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062252",
+  "name": "下社镇",
+  "parentDistrictAdcode": "140622",
+  "center": [
+   113.30315,
+   39.52044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062253",
+  "name": "臧寨乡",
+  "parentDistrictAdcode": "140622",
+  "center": [
+   113.11765,
+   39.62919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062254",
+  "name": "南泉乡",
+  "parentDistrictAdcode": "140622",
+  "center": [
+   113.18634,
+   39.41844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062255",
+  "name": "下马峪乡",
+  "parentDistrictAdcode": "140622",
+  "center": [
+   113.11512,
+   39.40133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062256",
+  "name": "南河种镇",
+  "parentDistrictAdcode": "140622",
+  "center": [
+   113.25662,
+   39.48486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062257",
+  "name": "大黄巍乡",
+  "parentDistrictAdcode": "140622",
+  "center": [
+   113.07603,
+   39.53358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062258",
+  "name": "大临河乡",
+  "parentDistrictAdcode": "140622",
+  "center": [
+   113.3699,
+   39.56293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062259",
+  "name": "义井乡",
+  "parentDistrictAdcode": "140622",
+  "center": [
+   113.218,
+   39.64099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062260",
+  "name": "杏寨乡",
+  "parentDistrictAdcode": "140622",
+  "center": [
+   113.10113,
+   39.44156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14062261",
+  "name": "白马石乡",
+  "parentDistrictAdcode": "140622",
+  "center": [
+   113.42498,
+   39.40651
+  ],
+  "radiusMeters": 3000
+ }
+]

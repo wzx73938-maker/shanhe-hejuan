@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "15042850",
+  "name": "王爷府镇",
+  "parentDistrictAdcode": "150428",
+  "center": [
+   118.5139,
+   41.84251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042851",
+  "name": "河南街道",
+  "parentDistrictAdcode": "150428",
+  "center": [
+   118.71248,
+   41.9231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042852",
+  "name": "乃林镇",
+  "parentDistrictAdcode": "150428",
+  "center": [
+   119.28012,
+   41.91312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042853",
+  "name": "美林镇",
+  "parentDistrictAdcode": "150428",
+  "center": [
+   118.35974,
+   41.65487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042854",
+  "name": "马鞍山羊场",
+  "parentDistrictAdcode": "150428",
+  "center": [
+   118.82432,
+   41.87665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042855",
+  "name": "牛家营子镇",
+  "parentDistrictAdcode": "150428",
+  "center": [
+   118.79305,
+   42.10872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042856",
+  "name": "锦山镇",
+  "parentDistrictAdcode": "150428",
+  "center": [
+   118.71094,
+   41.93611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042857",
+  "name": "南台子乡",
+  "parentDistrictAdcode": "150428",
+  "center": [
+   118.43895,
+   42.05129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042858",
+  "name": "河北街道",
+  "parentDistrictAdcode": "150428",
+  "center": [
+   118.70053,
+   41.92911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042859",
+  "name": "西桥镇",
+  "parentDistrictAdcode": "150428",
+  "center": [
+   119.13862,
+   41.86407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042860",
+  "name": "小牛群镇",
+  "parentDistrictAdcode": "150428",
+  "center": [
+   118.43766,
+   41.99164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042861",
+  "name": "十家乡",
+  "parentDistrictAdcode": "150428",
+  "center": [
+   119.08014,
+   42.00731
+  ],
+  "radiusMeters": 3000
+ }
+]

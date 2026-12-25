@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "33112501",
+  "name": "崇头镇",
+  "parentDistrictAdcode": "331125",
+  "center": [
+   119.5737,
+   28.1234
+  ],
+  "radiusMeters": 6000
+ },
+ {
+  "adcode": "33112502",
+  "name": "浮云街道",
+  "parentDistrictAdcode": "331125",
+  "center": [
+   119.568,
+   28.118
+  ],
+  "radiusMeters": 2500
+ },
+ {
+  "adcode": "33112550",
+  "name": "赤石乡",
+  "parentDistrictAdcode": "331125",
+  "center": [
+   119.44758,
+   28.13182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112551",
+  "name": "元和街道",
+  "parentDistrictAdcode": "331125",
+  "center": [
+   119.57733,
+   28.11322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112552",
+  "name": "白龙山街道",
+  "parentDistrictAdcode": "331125",
+  "center": [
+   119.57688,
+   28.0963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112553",
+  "name": "凤凰山街道",
+  "parentDistrictAdcode": "331125",
+  "center": [
+   119.56231,
+   28.10993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112554",
+  "name": "紧水滩镇",
+  "parentDistrictAdcode": "331125",
+  "center": [
+   119.53834,
+   28.20196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112555",
+  "name": "雾溪乡",
+  "parentDistrictAdcode": "331125",
+  "center": [
+   119.54881,
+   28.05077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112556",
+  "name": "安溪乡",
+  "parentDistrictAdcode": "331125",
+  "center": [
+   119.58592,
+   28.05041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112557",
+  "name": "石塘镇",
+  "parentDistrictAdcode": "331125",
+  "center": [
+   119.67818,
+   28.23793
+  ],
+  "radiusMeters": 3000
+ }
+]

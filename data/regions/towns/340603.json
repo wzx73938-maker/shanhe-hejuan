@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "34060350",
+  "name": "相南街道",
+  "parentDistrictAdcode": "340603",
+  "center": [
+   116.80041,
+   33.95776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34060351",
+  "name": "东街道",
+  "parentDistrictAdcode": "340603",
+  "center": [
+   116.8041,
+   33.97969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34060352",
+  "name": "西街道",
+  "parentDistrictAdcode": "340603",
+  "center": [
+   116.79752,
+   33.96957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34060353",
+  "name": "东山街道",
+  "parentDistrictAdcode": "340603",
+  "center": [
+   116.81539,
+   33.98001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34060354",
+  "name": "任圩街道",
+  "parentDistrictAdcode": "340603",
+  "center": [
+   116.82362,
+   33.96813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34060355",
+  "name": "渠沟镇",
+  "parentDistrictAdcode": "340603",
+  "center": [
+   116.75317,
+   33.96914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34060356",
+  "name": "南黎街道",
+  "parentDistrictAdcode": "340603",
+  "center": [
+   116.81974,
+   33.94895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34060357",
+  "name": "曲阳街道",
+  "parentDistrictAdcode": "340603",
+  "center": [
+   116.76094,
+   33.95431
+  ],
+  "radiusMeters": 3000
+ }
+]

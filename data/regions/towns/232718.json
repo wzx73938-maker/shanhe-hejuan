@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "23271850",
+  "name": "白桦乡",
+  "parentDistrictAdcode": "232718",
+  "center": [
+   124.18862,
+   50.25109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23271851",
+  "name": "长虹镇",
+  "parentDistrictAdcode": "232718",
+  "center": [
+   124.10061,
+   50.42249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23271852",
+  "name": "东山镇",
+  "parentDistrictAdcode": "232718",
+  "center": [
+   124.15557,
+   50.42289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23271853",
+  "name": "光明街道",
+  "parentDistrictAdcode": "232718",
+  "center": [
+   124.15328,
+   50.41312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23271854",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "232718",
+  "center": [
+   124.12349,
+   50.42395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23271855",
+  "name": "加北乡",
+  "parentDistrictAdcode": "232718",
+  "center": [
+   124.18649,
+   50.45713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23271856",
+  "name": "曙光街道",
+  "parentDistrictAdcode": "232718",
+  "center": [
+   124.11422,
+   50.41509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23271857",
+  "name": "卫东街道",
+  "parentDistrictAdcode": "232718",
+  "center": [
+   124.14105,
+   50.42339
+  ],
+  "radiusMeters": 3000
+ }
+]

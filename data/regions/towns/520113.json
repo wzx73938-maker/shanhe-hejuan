@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "52011350",
+  "name": "都拉乡",
+  "parentDistrictAdcode": "520113",
+  "center": [
+   106.7177,
+   26.6921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011351",
+  "name": "牛场乡",
+  "parentDistrictAdcode": "520113",
+  "center": [
+   106.73982,
+   26.75409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011352",
+  "name": "沙文镇",
+  "parentDistrictAdcode": "520113",
+  "center": [
+   106.69148,
+   26.7288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011353",
+  "name": "麦架镇",
+  "parentDistrictAdcode": "520113",
+  "center": [
+   106.62155,
+   26.72202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011354",
+  "name": "艳山红镇",
+  "parentDistrictAdcode": "520113",
+  "center": [
+   106.6115,
+   26.6697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011355",
+  "name": "都拉营街道",
+  "parentDistrictAdcode": "520113",
+  "center": [
+   106.72962,
+   26.6831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011356",
+  "name": "龚家寨街道",
+  "parentDistrictAdcode": "520113",
+  "center": [
+   106.65336,
+   26.68458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011357",
+  "name": "云城街道",
+  "parentDistrictAdcode": "520113",
+  "center": [
+   106.64974,
+   26.67716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011358",
+  "name": "大山洞街道",
+  "parentDistrictAdcode": "520113",
+  "center": [
+   106.62693,
+   26.68414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52011359",
+  "name": "泉湖街道",
+  "parentDistrictAdcode": "520113",
+  "center": [
+   106.61267,
+   26.67473
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "13040450",
+  "name": "康庄乡",
+  "parentDistrictAdcode": "130404",
+  "center": [
+   114.33184,
+   36.62369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040451",
+  "name": "户村镇",
+  "parentDistrictAdcode": "130404",
+  "center": [
+   114.38556,
+   36.62951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040452",
+  "name": "彭家寨乡",
+  "parentDistrictAdcode": "130404",
+  "center": [
+   114.44644,
+   36.61162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040453",
+  "name": "四季青街道",
+  "parentDistrictAdcode": "130404",
+  "center": [
+   114.47464,
+   36.62849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040454",
+  "name": "百家村街道",
+  "parentDistrictAdcode": "130404",
+  "center": [
+   114.44974,
+   36.60456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040455",
+  "name": "化林路街道",
+  "parentDistrictAdcode": "130404",
+  "center": [
+   114.4606,
+   36.6284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040456",
+  "name": "庞村街道",
+  "parentDistrictAdcode": "130404",
+  "center": [
+   114.46855,
+   36.58738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040457",
+  "name": "胜利桥街道",
+  "parentDistrictAdcode": "130404",
+  "center": [
+   114.46297,
+   36.61541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040458",
+  "name": "石化街道",
+  "parentDistrictAdcode": "130404",
+  "center": [
+   114.42585,
+   36.59956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040459",
+  "name": "铁路大院街道",
+  "parentDistrictAdcode": "130404",
+  "center": [
+   114.47109,
+   36.60296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040460",
+  "name": "南城乡",
+  "parentDistrictAdcode": "130404",
+  "center": [
+   114.38057,
+   36.50328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040461",
+  "name": "林坛镇",
+  "parentDistrictAdcode": "130404",
+  "center": [
+   114.31964,
+   36.48355
+  ],
+  "radiusMeters": 3000
+ }
+]

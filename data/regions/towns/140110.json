@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "14011050",
+  "name": "金胜镇",
+  "parentDistrictAdcode": "140110",
+  "center": [
+   112.49201,
+   37.78362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14011051",
+  "name": "晋祠镇",
+  "parentDistrictAdcode": "140110",
+  "center": [
+   112.44268,
+   37.69866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14011052",
+  "name": "罗城街道",
+  "parentDistrictAdcode": "140110",
+  "center": [
+   112.48421,
+   37.7666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14011053",
+  "name": "义井街道",
+  "parentDistrictAdcode": "140110",
+  "center": [
+   112.52326,
+   37.79804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14011054",
+  "name": "姚村镇",
+  "parentDistrictAdcode": "140110",
+  "center": [
+   112.3904,
+   37.6503
+  ],
+  "radiusMeters": 3000
+ }
+]

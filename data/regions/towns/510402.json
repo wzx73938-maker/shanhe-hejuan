@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "51040250",
+  "name": "大渡口街道",
+  "parentDistrictAdcode": "510402",
+  "center": [
+   101.70627,
+   26.54578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51040251",
+  "name": "炳草岗街道",
+  "parentDistrictAdcode": "510402",
+  "center": [
+   101.7174,
+   26.57748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51040252",
+  "name": "瓜子坪街道",
+  "parentDistrictAdcode": "510402",
+  "center": [
+   101.74206,
+   26.58906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51040253",
+  "name": "弄弄坪街道",
+  "parentDistrictAdcode": "510402",
+  "center": [
+   101.69352,
+   26.56285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51040254",
+  "name": "南山街道",
+  "parentDistrictAdcode": "510402",
+  "center": [
+   101.69539,
+   26.54787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51040255",
+  "name": "银江镇",
+  "parentDistrictAdcode": "510402",
+  "center": [
+   101.78962,
+   26.60018
+  ],
+  "radiusMeters": 3000
+ }
+]

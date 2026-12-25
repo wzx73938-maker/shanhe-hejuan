@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "15060250",
+  "name": "市装备制造基地",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   109.86392,
+   39.6994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060251",
+  "name": "巴音门克街道",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   109.95264,
+   39.82812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060252",
+  "name": "诃额伦街道",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   109.96282,
+   39.8351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060253",
+  "name": "天骄街道",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   109.96866,
+   39.82442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060254",
+  "name": "富兴街道",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   110.04241,
+   39.80891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060255",
+  "name": "建设街道",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   109.98035,
+   39.80567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060256",
+  "name": "林荫街道",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   110.00125,
+   39.80685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060257",
+  "name": "公园街道",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   110.01628,
+   39.81437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060258",
+  "name": "交通街道",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   109.98447,
+   39.81834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060259",
+  "name": "民族街道",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   109.99317,
+   39.83618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060260",
+  "name": "兴胜街道",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   109.94007,
+   39.80047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060261",
+  "name": "纺织街道",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   110.00538,
+   39.797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060262",
+  "name": "幸福街道",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   110.07792,
+   39.80147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060263",
+  "name": "铜川镇",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   110.10224,
+   39.78161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060264",
+  "name": "罕台镇",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   109.85207,
+   39.83691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060265",
+  "name": "泊尔江海子镇",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   109.37046,
+   39.85124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060266",
+  "name": "铜川汽车博览园",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   110.1042,
+   39.7893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060267",
+  "name": "东胜轻纺工业园区",
+  "parentDistrictAdcode": "150602",
+  "center": [
+   109.83967,
+   39.80984
+  ],
+  "radiusMeters": 3000
+ }
+]

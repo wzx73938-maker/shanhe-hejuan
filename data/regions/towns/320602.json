@@ -1,0 +1,442 @@
+[
+ {
+  "adcode": "32060250",
+  "name": "南通经济技术开发区",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.95263,
+   31.93207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060251",
+  "name": "港闸经济开发区",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.81464,
+   32.03255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060252",
+  "name": "竹行街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.9894,
+   31.89835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060253",
+  "name": "幸福街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.84063,
+   32.08664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060254",
+  "name": "陈桥街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.80224,
+   32.0948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060255",
+  "name": "江海街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.99924,
+   31.85116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060256",
+  "name": "观音山街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.93556,
+   32.02693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060257",
+  "name": "新开街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.95012,
+   31.90745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060258",
+  "name": "市北高新技术产业开发区",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.82878,
+   32.07844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060259",
+  "name": "崇川新区",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.92503,
+   31.99072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060260",
+  "name": "南通创新区",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.93098,
+   31.96674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060261",
+  "name": "任港街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.83622,
+   32.01648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060262",
+  "name": "永兴街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.82181,
+   32.03091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060263",
+  "name": "虹桥街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.84551,
+   32.00381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060264",
+  "name": "新城桥街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.87749,
+   31.99496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060265",
+  "name": "和平桥街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.86073,
+   32.02867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060266",
+  "name": "城东街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.89289,
+   32.02028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060267",
+  "name": "钟秀街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.89397,
+   32.03201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060268",
+  "name": "学田街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.88845,
+   32.01504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060269",
+  "name": "文峰街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.89978,
+   31.99825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060270",
+  "name": "中兴街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.93408,
+   31.9216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060271",
+  "name": "钟秀",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.88049,
+   32.02536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060272",
+  "name": "观河",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.94413,
+   32.0296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060273",
+  "name": "城东新区",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.92126,
+   32.01674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060274",
+  "name": "市北新城",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.87519,
+   32.04403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060275",
+  "name": "苏锡通科技产业园区",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.99476,
+   31.84053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060276",
+  "name": "狼山镇街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.89116,
+   31.9521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060277",
+  "name": "小海街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.96278,
+   31.94875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060278",
+  "name": "秦灶街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.89234,
+   32.0527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060279",
+  "name": "唐闸镇街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.84646,
+   32.04324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060280",
+  "name": "天生港镇街道",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.79176,
+   32.04834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060281",
+  "name": "袁桥",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.89702,
+   32.06813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060282",
+  "name": "唐闸",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.81327,
+   32.06256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060283",
+  "name": "天生港",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.76117,
+   32.03542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060284",
+  "name": "八厂",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.87812,
+   32.00382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060285",
+  "name": "东沙",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.93643,
+   32.00597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060286",
+  "name": "闸东",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.82522,
+   32.05402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060287",
+  "name": "人民西路",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.84728,
+   32.01599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060288",
+  "name": "芦泾港",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.79362,
+   32.03879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060289",
+  "name": "闸西",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.78999,
+   32.05921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060290",
+  "name": "西公园",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.8594,
+   32.0078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060291",
+  "name": "城中",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.86449,
+   32.01509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060292",
+  "name": "城西",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.85298,
+   32.01758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32060293",
+  "name": "北濠",
+  "parentDistrictAdcode": "320602",
+  "center": [
+   120.8631,
+   32.01799
+  ],
+  "radiusMeters": 3000
+ }
+]

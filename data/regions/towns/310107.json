@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "31010750",
+  "name": "长征镇",
+  "parentDistrictAdcode": "310107",
+  "center": [
+   121.37317,
+   31.23798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010751",
+  "name": "桃浦镇",
+  "parentDistrictAdcode": "310107",
+  "center": [
+   121.36362,
+   31.27894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010752",
+  "name": "万里街道",
+  "parentDistrictAdcode": "310107",
+  "center": [
+   121.40508,
+   31.27204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010753",
+  "name": "真如镇街道",
+  "parentDistrictAdcode": "310107",
+  "center": [
+   121.40097,
+   31.25676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010754",
+  "name": "宜川路街道",
+  "parentDistrictAdcode": "310107",
+  "center": [
+   121.44134,
+   31.25868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010755",
+  "name": "石泉路街道",
+  "parentDistrictAdcode": "310107",
+  "center": [
+   121.42427,
+   31.25535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010756",
+  "name": "甘泉路街道",
+  "parentDistrictAdcode": "310107",
+  "center": [
+   121.4307,
+   31.2617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010757",
+  "name": "长寿路街道",
+  "parentDistrictAdcode": "310107",
+  "center": [
+   121.43428,
+   31.23942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010758",
+  "name": "长风新村街道",
+  "parentDistrictAdcode": "310107",
+  "center": [
+   121.4108,
+   31.22999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010759",
+  "name": "曹杨新村街道",
+  "parentDistrictAdcode": "310107",
+  "center": [
+   121.41029,
+   31.24187
+  ],
+  "radiusMeters": 3000
+ }
+]

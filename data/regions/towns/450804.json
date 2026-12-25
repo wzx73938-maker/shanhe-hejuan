@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "45080450",
+  "name": "三里镇",
+  "parentDistrictAdcode": "450804",
+  "center": [
+   109.39632,
+   23.05359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080451",
+  "name": "五里镇",
+  "parentDistrictAdcode": "450804",
+  "center": [
+   109.39838,
+   22.95923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080452",
+  "name": "大岭乡",
+  "parentDistrictAdcode": "450804",
+  "center": [
+   109.54207,
+   22.87566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080453",
+  "name": "黄练镇",
+  "parentDistrictAdcode": "450804",
+  "center": [
+   109.31618,
+   23.15551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080454",
+  "name": "蒙公镇",
+  "parentDistrictAdcode": "450804",
+  "center": [
+   109.41227,
+   23.24213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080455",
+  "name": "覃塘街道",
+  "parentDistrictAdcode": "450804",
+  "center": [
+   109.42038,
+   23.13487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080456",
+  "name": "东龙镇",
+  "parentDistrictAdcode": "450804",
+  "center": [
+   109.47668,
+   23.29854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080457",
+  "name": "山北乡",
+  "parentDistrictAdcode": "450804",
+  "center": [
+   109.42028,
+   23.29274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080458",
+  "name": "石卡镇",
+  "parentDistrictAdcode": "450804",
+  "center": [
+   109.53328,
+   22.95483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45080459",
+  "name": "樟木镇",
+  "parentDistrictAdcode": "450804",
+  "center": [
+   109.32272,
+   23.32949
+  ],
+  "radiusMeters": 3000
+ }
+]

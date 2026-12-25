@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "62098201",
+  "name": "沙州镇",
+  "parentDistrictAdcode": "620982",
+  "center": [
+   94.6667,
+   40.1333
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "62098202",
+  "name": "莫高镇",
+  "parentDistrictAdcode": "620982",
+  "center": [
+   94.8167,
+   40.0667
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "62098203",
+  "name": "月牙泉镇",
+  "parentDistrictAdcode": "620982",
+  "center": [
+   94.6833,
+   40.0833
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "62098250",
+  "name": "七里镇",
+  "parentDistrictAdcode": "620982",
+  "center": [
+   94.59792,
+   40.1159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62098251",
+  "name": "肃州镇",
+  "parentDistrictAdcode": "620982",
+  "center": [
+   94.64365,
+   40.14481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62098252",
+  "name": "阳关镇",
+  "parentDistrictAdcode": "620982",
+  "center": [
+   94.09619,
+   39.90308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62098253",
+  "name": "郭家堡镇",
+  "parentDistrictAdcode": "620982",
+  "center": [
+   94.76764,
+   40.19725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62098254",
+  "name": "机关农场",
+  "parentDistrictAdcode": "620982",
+  "center": [
+   94.81123,
+   40.23885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62098255",
+  "name": "转渠口镇",
+  "parentDistrictAdcode": "620982",
+  "center": [
+   94.74311,
+   40.24864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62098256",
+  "name": "黄渠镇",
+  "parentDistrictAdcode": "620982",
+  "center": [
+   94.70721,
+   40.28039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62098257",
+  "name": "国营敦煌农场",
+  "parentDistrictAdcode": "620982",
+  "center": [
+   94.69973,
+   40.38066
+  ],
+  "radiusMeters": 3000
+ }
+]

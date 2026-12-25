@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "21040450",
+  "name": "拉古乡",
+  "parentDistrictAdcode": "210404",
+  "center": [
+   123.82038,
+   41.72387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040451",
+  "name": "塔峪镇",
+  "parentDistrictAdcode": "210404",
+  "center": [
+   123.87494,
+   41.79641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040452",
+  "name": "工农街道",
+  "parentDistrictAdcode": "210404",
+  "center": [
+   123.76776,
+   41.84086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040453",
+  "name": "光明街道",
+  "parentDistrictAdcode": "210404",
+  "center": [
+   123.81488,
+   41.84921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040454",
+  "name": "古城子街道",
+  "parentDistrictAdcode": "210404",
+  "center": [
+   123.85867,
+   41.83415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040455",
+  "name": "和平街道",
+  "parentDistrictAdcode": "210404",
+  "center": [
+   123.80454,
+   41.84517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040456",
+  "name": "建设街道",
+  "parentDistrictAdcode": "210404",
+  "center": [
+   123.7881,
+   41.8527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040457",
+  "name": "李石街道",
+  "parentDistrictAdcode": "210404",
+  "center": [
+   123.72662,
+   41.82371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040458",
+  "name": "朴屯街道",
+  "parentDistrictAdcode": "210404",
+  "center": [
+   123.82659,
+   41.84727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040459",
+  "name": "田屯街道",
+  "parentDistrictAdcode": "210404",
+  "center": [
+   123.76832,
+   41.82023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040460",
+  "name": "五老屯街道",
+  "parentDistrictAdcode": "210404",
+  "center": [
+   123.87665,
+   41.82392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040461",
+  "name": "新民街道",
+  "parentDistrictAdcode": "210404",
+  "center": [
+   123.81184,
+   41.85912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040462",
+  "name": "演武街道",
+  "parentDistrictAdcode": "210404",
+  "center": [
+   123.81493,
+   41.82403
+  ],
+  "radiusMeters": 3000
+ }
+]

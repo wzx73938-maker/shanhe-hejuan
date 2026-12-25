@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "44132350",
+  "name": "平山街道",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   114.72336,
+   22.97694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132351",
+  "name": "平海镇",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   114.8729,
+   22.61666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132352",
+  "name": "港口滨海旅游度假区",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   114.90145,
+   22.56934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132353",
+  "name": "吉隆镇",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   114.92381,
+   22.80026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132354",
+  "name": "黄埠镇",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   114.96387,
+   22.74814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132355",
+  "name": "白盆珠镇",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   115.02813,
+   23.07014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132356",
+  "name": "多祝镇",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   114.94867,
+   23.0274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132357",
+  "name": "宝口镇",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   115.19791,
+   23.21565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132358",
+  "name": "高潭镇",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   115.31078,
+   23.18577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132359",
+  "name": "梁化镇",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   114.67823,
+   23.10908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132360",
+  "name": "安墩镇",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   115.00386,
+   23.18987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132361",
+  "name": "白花镇",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   114.65016,
+   22.94057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132362",
+  "name": "大岭街道",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   114.71032,
+   22.99709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132363",
+  "name": "铁涌镇",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   114.84268,
+   22.72286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132364",
+  "name": "稔山镇",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   114.8082,
+   22.83967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132365",
+  "name": "巽寮滨海旅游度假区",
+  "parentDistrictAdcode": "441323",
+  "center": [
+   114.75942,
+   22.69617
+  ],
+  "radiusMeters": 3000
+ }
+]

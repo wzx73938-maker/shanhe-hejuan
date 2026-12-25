@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "61092650",
+  "name": "洛河镇",
+  "parentDistrictAdcode": "610926",
+  "center": [
+   109.20156,
+   32.30289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092651",
+  "name": "广佛镇",
+  "parentDistrictAdcode": "610926",
+  "center": [
+   109.3672,
+   32.23954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092652",
+  "name": "八仙镇",
+  "parentDistrictAdcode": "610926",
+  "center": [
+   109.2543,
+   32.09096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092653",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "610926",
+  "center": [
+   109.32847,
+   32.51772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092654",
+  "name": "大贵镇",
+  "parentDistrictAdcode": "610926",
+  "center": [
+   109.1638,
+   32.46727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092655",
+  "name": "老县镇",
+  "parentDistrictAdcode": "610926",
+  "center": [
+   109.14865,
+   32.54365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092656",
+  "name": "西河镇",
+  "parentDistrictAdcode": "610926",
+  "center": [
+   109.30929,
+   32.57086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092657",
+  "name": "长安镇",
+  "parentDistrictAdcode": "610926",
+  "center": [
+   109.43974,
+   32.35995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092658",
+  "name": "正阳镇",
+  "parentDistrictAdcode": "610926",
+  "center": [
+   109.18219,
+   32.02837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092659",
+  "name": "三阳镇",
+  "parentDistrictAdcode": "610926",
+  "center": [
+   109.03724,
+   32.45087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092660",
+  "name": "城关镇",
+  "parentDistrictAdcode": "610926",
+  "center": [
+   109.35951,
+   32.3883
+  ],
+  "radiusMeters": 3000
+ }
+]

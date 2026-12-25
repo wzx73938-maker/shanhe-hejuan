@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "51068150",
+  "name": "向阳镇",
+  "parentDistrictAdcode": "510681",
+  "center": [
+   104.22291,
+   30.90604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068151",
+  "name": "金轮镇",
+  "parentDistrictAdcode": "510681",
+  "center": [
+   104.27615,
+   31.13149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068152",
+  "name": "南兴",
+  "parentDistrictAdcode": "510681",
+  "center": [
+   104.19803,
+   30.96169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068153",
+  "name": "南丰镇",
+  "parentDistrictAdcode": "510681",
+  "center": [
+   104.27737,
+   31.04644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068154",
+  "name": "高坪镇",
+  "parentDistrictAdcode": "510681",
+  "center": [
+   104.22047,
+   31.04667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068155",
+  "name": "小汉镇",
+  "parentDistrictAdcode": "510681",
+  "center": [
+   104.3412,
+   31.05176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068156",
+  "name": "连山镇",
+  "parentDistrictAdcode": "510681",
+  "center": [
+   104.40811,
+   30.99642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068157",
+  "name": "金鱼镇",
+  "parentDistrictAdcode": "510681",
+  "center": [
+   104.34503,
+   30.9931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068158",
+  "name": "三水镇",
+  "parentDistrictAdcode": "510681",
+  "center": [
+   104.33602,
+   30.92035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068159",
+  "name": "雒城街道",
+  "parentDistrictAdcode": "510681",
+  "center": [
+   104.28323,
+   30.97782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068160",
+  "name": "西外",
+  "parentDistrictAdcode": "510681",
+  "center": [
+   104.24929,
+   30.98236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068161",
+  "name": "三星堆镇",
+  "parentDistrictAdcode": "510681",
+  "center": [
+   104.20303,
+   30.96103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068162",
+  "name": "汉州街道",
+  "parentDistrictAdcode": "510681",
+  "center": [
+   104.26278,
+   30.9377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068163",
+  "name": "金雁街道",
+  "parentDistrictAdcode": "510681",
+  "center": [
+   104.29434,
+   30.98752
+  ],
+  "radiusMeters": 3000
+ }
+]

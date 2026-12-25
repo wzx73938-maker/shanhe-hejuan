@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "44080450",
+  "name": "官渡镇",
+  "parentDistrictAdcode": "440804",
+  "center": [
+   110.44019,
+   21.38135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080451",
+  "name": "龙头镇",
+  "parentDistrictAdcode": "440804",
+  "center": [
+   110.52433,
+   21.35547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080452",
+  "name": "南三镇",
+  "parentDistrictAdcode": "440804",
+  "center": [
+   110.55416,
+   21.15018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080453",
+  "name": "乾塘镇",
+  "parentDistrictAdcode": "440804",
+  "center": [
+   110.61178,
+   21.22892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080454",
+  "name": "麻斜街道",
+  "parentDistrictAdcode": "440804",
+  "center": [
+   110.43866,
+   21.20063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080455",
+  "name": "南调街道",
+  "parentDistrictAdcode": "440804",
+  "center": [
+   110.46578,
+   21.23869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44080456",
+  "name": "坡头镇",
+  "parentDistrictAdcode": "440804",
+  "center": [
+   110.50497,
+   21.25995
+  ],
+  "radiusMeters": 3000
+ }
+]

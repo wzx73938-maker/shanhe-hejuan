@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "45100250",
+  "name": "四塘镇",
+  "parentDistrictAdcode": "451002",
+  "center": [
+   106.72874,
+   23.8101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100251",
+  "name": "永乐镇",
+  "parentDistrictAdcode": "451002",
+  "center": [
+   106.61022,
+   23.97987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100252",
+  "name": "龙川镇",
+  "parentDistrictAdcode": "451002",
+  "center": [
+   106.80993,
+   24.1141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100253",
+  "name": "汪甸乡",
+  "parentDistrictAdcode": "451002",
+  "center": [
+   106.34587,
+   24.18399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100254",
+  "name": "大楞乡",
+  "parentDistrictAdcode": "451002",
+  "center": [
+   106.36339,
+   23.78891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100255",
+  "name": "阳圩镇",
+  "parentDistrictAdcode": "451002",
+  "center": [
+   106.46112,
+   23.9093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100256",
+  "name": "泮水乡",
+  "parentDistrictAdcode": "451002",
+  "center": [
+   106.14963,
+   23.61862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100257",
+  "name": "龙景街道",
+  "parentDistrictAdcode": "451002",
+  "center": [
+   106.62659,
+   23.88895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100258",
+  "name": "百城街道",
+  "parentDistrictAdcode": "451002",
+  "center": [
+   106.62539,
+   23.90193
+  ],
+  "radiusMeters": 3000
+ }
+]

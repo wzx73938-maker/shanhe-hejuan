@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "61102650",
+  "name": "下梁镇",
+  "parentDistrictAdcode": "611026",
+  "center": [
+   109.13531,
+   33.64917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102651",
+  "name": "营盘镇",
+  "parentDistrictAdcode": "611026",
+  "center": [
+   109.03788,
+   33.7866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102652",
+  "name": "杏坪镇",
+  "parentDistrictAdcode": "611026",
+  "center": [
+   109.43004,
+   33.50249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102653",
+  "name": "小岭镇",
+  "parentDistrictAdcode": "611026",
+  "center": [
+   109.2823,
+   33.57635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102654",
+  "name": "红岩寺镇",
+  "parentDistrictAdcode": "611026",
+  "center": [
+   109.53819,
+   33.71607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102655",
+  "name": "凤凰镇",
+  "parentDistrictAdcode": "611026",
+  "center": [
+   109.3794,
+   33.52747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102656",
+  "name": "瓦房口镇",
+  "parentDistrictAdcode": "611026",
+  "center": [
+   109.4229,
+   33.62266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102657",
+  "name": "曹坪镇",
+  "parentDistrictAdcode": "611026",
+  "center": [
+   109.41187,
+   33.74523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102658",
+  "name": "乾佑街道",
+  "parentDistrictAdcode": "611026",
+  "center": [
+   109.1128,
+   33.68641
+  ],
+  "radiusMeters": 3000
+ }
+]

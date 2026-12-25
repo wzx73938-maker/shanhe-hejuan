@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "62092350",
+  "name": "盐池湾乡 ᠶᠠᠨᠴᠢ ᠶᠢᠨ",
+  "parentDistrictAdcode": "620923",
+  "center": [
+   96.06349,
+   38.97351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092351",
+  "name": "石包城乡 ᠱᠢᠪᠠᠤᠴᠧᠩ",
+  "parentDistrictAdcode": "620923",
+  "center": [
+   96.02168,
+   39.81016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092352",
+  "name": "马鬃山镇 ᠮᠠᠽᠦ᠋ᠩᠱᠠᠨ",
+  "parentDistrictAdcode": "620923",
+  "center": [
+   97.02861,
+   41.81039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092353",
+  "name": "党城湾镇 ᠳ᠋ᠠᠩ ᠴᠡᠩ ᠸᠠᠨ",
+  "parentDistrictAdcode": "620923",
+  "center": [
+   94.87357,
+   39.51654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62092354",
+  "name": "别盖",
+  "parentDistrictAdcode": "620923",
+  "center": [
+   94.87013,
+   39.50902
+  ],
+  "radiusMeters": 3000
+ }
+]

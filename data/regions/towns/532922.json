@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53292250",
+  "name": "漾江镇",
+  "parentDistrictAdcode": "532922",
+  "center": [
+   99.9224,
+   25.77974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292251",
+  "name": "瓦厂乡",
+  "parentDistrictAdcode": "532922",
+  "center": [
+   99.96621,
+   25.41791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292252",
+  "name": "平坡镇",
+  "parentDistrictAdcode": "532922",
+  "center": [
+   100.0505,
+   25.58036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292253",
+  "name": "富恒乡",
+  "parentDistrictAdcode": "532922",
+  "center": [
+   99.68439,
+   25.6466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292254",
+  "name": "顺濞镇",
+  "parentDistrictAdcode": "532922",
+  "center": [
+   99.92374,
+   25.48087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292255",
+  "name": "苍山西镇",
+  "parentDistrictAdcode": "532922",
+  "center": [
+   99.95767,
+   25.66606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292256",
+  "name": "鸡街乡",
+  "parentDistrictAdcode": "532922",
+  "center": [
+   99.91384,
+   25.27373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292257",
+  "name": "龙潭乡",
+  "parentDistrictAdcode": "532922",
+  "center": [
+   99.87932,
+   25.37926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292258",
+  "name": "太平乡",
+  "parentDistrictAdcode": "532922",
+  "center": [
+   99.84905,
+   25.60103
+  ],
+  "radiusMeters": 3000
+ }
+]

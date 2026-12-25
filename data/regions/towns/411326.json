@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "41132650",
+  "name": "仓房镇",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.47902,
+   32.77461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132651",
+  "name": "毛堂乡",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.38133,
+   33.21769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132652",
+  "name": "老城镇",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.38933,
+   33.00927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132653",
+  "name": "大石桥乡",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.26549,
+   33.05694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132654",
+  "name": "寺湾镇",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.13919,
+   33.16883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132655",
+  "name": "香花镇",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.70995,
+   32.76144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132656",
+  "name": "金河镇",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.47033,
+   33.12957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132657",
+  "name": "荆紫关镇",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.02512,
+   33.24387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132658",
+  "name": "西簧乡",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.17104,
+   33.23981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132659",
+  "name": "厚坡镇",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.76671,
+   32.77546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132660",
+  "name": "盛湾镇",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.4069,
+   32.91802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132661",
+  "name": "马蹬镇",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.58037,
+   32.9255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132662",
+  "name": "龙城街道",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.48911,
+   33.14349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132663",
+  "name": "滔河乡",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.2147,
+   33.05483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132664",
+  "name": "商圣街道",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.48527,
+   33.13396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132665",
+  "name": "上集镇",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.54276,
+   33.10654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132666",
+  "name": "丹阳镇",
+  "parentDistrictAdcode": "411326",
+  "center": [
+   111.79595,
+   32.69845
+  ],
+  "radiusMeters": 3000
+ }
+]

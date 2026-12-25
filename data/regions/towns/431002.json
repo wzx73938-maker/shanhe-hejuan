@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "43100250",
+  "name": "鲁塘镇",
+  "parentDistrictAdcode": "431002",
+  "center": [
+   112.72033,
+   25.56108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100251",
+  "name": "华塘镇",
+  "parentDistrictAdcode": "431002",
+  "center": [
+   112.89354,
+   25.76141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100252",
+  "name": "仰天湖乡",
+  "parentDistrictAdcode": "431002",
+  "center": [
+   112.78229,
+   25.51567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100253",
+  "name": "石盖塘街道",
+  "parentDistrictAdcode": "431002",
+  "center": [
+   112.98127,
+   25.68972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100254",
+  "name": "增福街道",
+  "parentDistrictAdcode": "431002",
+  "center": [
+   112.9751,
+   25.73843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100255",
+  "name": "保和乡",
+  "parentDistrictAdcode": "431002",
+  "center": [
+   112.87023,
+   25.69078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100256",
+  "name": "人民路街道",
+  "parentDistrictAdcode": "431002",
+  "center": [
+   113.02316,
+   25.7947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100257",
+  "name": "北湖街道",
+  "parentDistrictAdcode": "431002",
+  "center": [
+   113.03298,
+   25.80575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100258",
+  "name": "安和街道",
+  "parentDistrictAdcode": "431002",
+  "center": [
+   112.95097,
+   25.74651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100259",
+  "name": "骆仙街道",
+  "parentDistrictAdcode": "431002",
+  "center": [
+   112.98845,
+   25.79095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100260",
+  "name": "郴江街道",
+  "parentDistrictAdcode": "431002",
+  "center": [
+   113.02437,
+   25.78718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100261",
+  "name": "涌泉街道",
+  "parentDistrictAdcode": "431002",
+  "center": [
+   112.99286,
+   25.75467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100262",
+  "name": "下湄桥街道",
+  "parentDistrictAdcode": "431002",
+  "center": [
+   113.01791,
+   25.82038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100263",
+  "name": "燕泉街道",
+  "parentDistrictAdcode": "431002",
+  "center": [
+   113.01475,
+   25.77689
+  ],
+  "radiusMeters": 3000
+ }
+]

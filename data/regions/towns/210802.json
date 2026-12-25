@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "21080250",
+  "name": "八田地街道",
+  "parentDistrictAdcode": "210802",
+  "center": [
+   122.23765,
+   40.67417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080251",
+  "name": "东风",
+  "parentDistrictAdcode": "210802",
+  "center": [
+   122.2846,
+   40.70222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080252",
+  "name": "建丰街道",
+  "parentDistrictAdcode": "210802",
+  "center": [
+   122.24719,
+   40.65991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080253",
+  "name": "建设街道",
+  "parentDistrictAdcode": "210802",
+  "center": [
+   122.25168,
+   40.67553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080254",
+  "name": "东兴街道",
+  "parentDistrictAdcode": "210802",
+  "center": [
+   122.26167,
+   40.72235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080255",
+  "name": "跃进街道",
+  "parentDistrictAdcode": "210802",
+  "center": [
+   122.26442,
+   40.67813
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "43070250",
+  "name": "丹洲乡",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.64132,
+   29.00761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070251",
+  "name": "河洑镇",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.64185,
+   29.05697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070252",
+  "name": "南坪街道",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.69058,
+   29.06228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070253",
+  "name": "长庚街道",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.66234,
+   29.04504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070254",
+  "name": "东江街道",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.75267,
+   29.03112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070255",
+  "name": "永安街道",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.71563,
+   29.01798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070256",
+  "name": "芦荻山乡",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.74312,
+   29.00385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070257",
+  "name": "德山街道",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.706,
+   28.94958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070258",
+  "name": "七里桥街道",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.7199,
+   29.06415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070259",
+  "name": "柳叶湖街道",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.70768,
+   29.10623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070260",
+  "name": "芙蓉街道",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.65204,
+   29.03362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070261",
+  "name": "芷兰街道",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.7043,
+   29.06052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070262",
+  "name": "穿紫河街道",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.68976,
+   29.05102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070263",
+  "name": "白马湖街道",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.67333,
+   29.03794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070264",
+  "name": "樟木桥街道",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.71762,
+   28.95133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070265",
+  "name": "府坪街道",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.69896,
+   29.02462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070266",
+  "name": "启明街道",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.70481,
+   29.01937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070267",
+  "name": "丹阳街道",
+  "parentDistrictAdcode": "430702",
+  "center": [
+   111.70361,
+   29.0416
+  ],
+  "radiusMeters": 3000
+ }
+]

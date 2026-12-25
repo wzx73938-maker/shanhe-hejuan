@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "42052650",
+  "name": "昭君镇",
+  "parentDistrictAdcode": "420526",
+  "center": [
+   110.75957,
+   31.22927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052651",
+  "name": "黄粮镇",
+  "parentDistrictAdcode": "420526",
+  "center": [
+   110.8392,
+   31.26398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052652",
+  "name": "古夫镇",
+  "parentDistrictAdcode": "420526",
+  "center": [
+   110.75569,
+   31.34186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052653",
+  "name": "峡口镇",
+  "parentDistrictAdcode": "420526",
+  "center": [
+   110.78031,
+   31.11654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052654",
+  "name": "南阳镇",
+  "parentDistrictAdcode": "420526",
+  "center": [
+   110.68233,
+   31.30788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052655",
+  "name": "水月寺镇",
+  "parentDistrictAdcode": "420526",
+  "center": [
+   111.0212,
+   31.23473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052656",
+  "name": "高桥乡",
+  "parentDistrictAdcode": "420526",
+  "center": [
+   110.54221,
+   31.22121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052657",
+  "name": "榛子乡",
+  "parentDistrictAdcode": "420526",
+  "center": [
+   110.98759,
+   31.44861
+  ],
+  "radiusMeters": 3000
+ }
+]

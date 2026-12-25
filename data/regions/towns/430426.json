@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "43042650",
+  "name": "河洲镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   112.30918,
+   26.49661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042651",
+  "name": "白地市镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   111.93929,
+   26.7795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042652",
+  "name": "风石堰镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   112.00246,
+   26.79695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042653",
+  "name": "洪桥街道",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   112.12436,
+   26.78381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042654",
+  "name": "粮市镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   112.30902,
+   26.56012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042655",
+  "name": "鸟江镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   112.20397,
+   26.62069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042656",
+  "name": "白鹤街道",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   112.17216,
+   26.77433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042657",
+  "name": "归阳镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   112.19204,
+   26.54468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042658",
+  "name": "过水坪镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   112.10407,
+   26.66289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042659",
+  "name": "金桥镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   112.1783,
+   26.69614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042660",
+  "name": "城连墟乡",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   111.6854,
+   26.87079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042661",
+  "name": "黄土铺镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   111.8793,
+   26.88771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042662",
+  "name": "灵官镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   111.96434,
+   26.72034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042663",
+  "name": "马杜桥乡",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   111.95934,
+   26.90676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042664",
+  "name": "石亭子镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   111.86033,
+   26.83602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042665",
+  "name": "双桥镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   112.04057,
+   26.71215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042666",
+  "name": "太和堂镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   111.65133,
+   26.89233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042667",
+  "name": "砖塘镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   111.76349,
+   26.82416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042668",
+  "name": "蒋家桥镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   111.68964,
+   26.92201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042669",
+  "name": "步云桥镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   111.76231,
+   26.92376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042670",
+  "name": "官家嘴镇",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   111.84529,
+   26.93373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042671",
+  "name": "永昌街道",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   112.08611,
+   26.77811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042672",
+  "name": "玉合街道",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   112.09088,
+   26.79212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042673",
+  "name": "凤歧坪乡",
+  "parentDistrictAdcode": "430426",
+  "center": [
+   111.67345,
+   27.02066
+  ],
+  "radiusMeters": 3000
+ }
+]

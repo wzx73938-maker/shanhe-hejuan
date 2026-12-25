@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13018350",
+  "name": "晋州镇",
+  "parentDistrictAdcode": "130183",
+  "center": [
+   115.03704,
+   38.03133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018351",
+  "name": "总十庄镇",
+  "parentDistrictAdcode": "130183",
+  "center": [
+   115.06463,
+   37.86076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018352",
+  "name": "营里镇",
+  "parentDistrictAdcode": "130183",
+  "center": [
+   115.09825,
+   37.82432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018353",
+  "name": "周家庄乡",
+  "parentDistrictAdcode": "130183",
+  "center": [
+   115.09893,
+   38.02311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018354",
+  "name": "桃园镇",
+  "parentDistrictAdcode": "130183",
+  "center": [
+   115.02174,
+   37.9612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018355",
+  "name": "槐树镇",
+  "parentDistrictAdcode": "130183",
+  "center": [
+   115.06859,
+   38.08483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018356",
+  "name": "东卓宿镇",
+  "parentDistrictAdcode": "130183",
+  "center": [
+   115.14879,
+   38.01644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018357",
+  "name": "小樵镇",
+  "parentDistrictAdcode": "130183",
+  "center": [
+   115.14439,
+   38.07092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018358",
+  "name": "东里庄镇",
+  "parentDistrictAdcode": "130183",
+  "center": [
+   115.08433,
+   37.9367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018359",
+  "name": "马于镇",
+  "parentDistrictAdcode": "130183",
+  "center": [
+   115.12578,
+   37.97632
+  ],
+  "radiusMeters": 3000
+ }
+]

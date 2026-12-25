@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "42112350",
+  "name": "大崎镇",
+  "parentDistrictAdcode": "421123",
+  "center": [
+   115.19008,
+   30.81764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112351",
+  "name": "三里畈镇",
+  "parentDistrictAdcode": "421123",
+  "center": [
+   115.27195,
+   30.83321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112352",
+  "name": "凤山镇",
+  "parentDistrictAdcode": "421123",
+  "center": [
+   115.4022,
+   30.78528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112353",
+  "name": "骆驼坳镇",
+  "parentDistrictAdcode": "421123",
+  "center": [
+   115.39813,
+   30.68419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112354",
+  "name": "白莲河乡",
+  "parentDistrictAdcode": "421123",
+  "center": [
+   115.44132,
+   30.59628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112355",
+  "name": "大河岸镇",
+  "parentDistrictAdcode": "421123",
+  "center": [
+   115.48246,
+   30.83776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112356",
+  "name": "匡河镇",
+  "parentDistrictAdcode": "421123",
+  "center": [
+   115.56051,
+   30.70217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112357",
+  "name": "河铺镇",
+  "parentDistrictAdcode": "421123",
+  "center": [
+   115.39014,
+   30.99104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112358",
+  "name": "胜利镇",
+  "parentDistrictAdcode": "421123",
+  "center": [
+   115.46804,
+   31.13069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112359",
+  "name": "九资河镇",
+  "parentDistrictAdcode": "421123",
+  "center": [
+   115.67842,
+   31.13797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112360",
+  "name": "白庙河镇",
+  "parentDistrictAdcode": "421123",
+  "center": [
+   115.60639,
+   30.99764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112361",
+  "name": "平湖乡",
+  "parentDistrictAdcode": "421123",
+  "center": [
+   115.36478,
+   30.90827
+  ],
+  "radiusMeters": 3000
+ }
+]

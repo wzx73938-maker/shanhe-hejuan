@@ -1,0 +1,422 @@
+[
+ {
+  "adcode": "42900650",
+  "name": "皂市镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.34946,
+   30.85602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900651",
+  "name": "小板镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.2282,
+   30.60866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900652",
+  "name": "多祥镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.44533,
+   30.40227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900653",
+  "name": "横林镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.18637,
+   30.5319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900654",
+  "name": "黄潭镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.09087,
+   30.65852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900655",
+  "name": "蒋场镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   112.94494,
+   30.60555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900656",
+  "name": "麻洋镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.27076,
+   30.43387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900657",
+  "name": "彭市镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.18885,
+   30.45098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900658",
+  "name": "汪场镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.03953,
+   30.61369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900659",
+  "name": "渔薪镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   112.99677,
+   30.67046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900660",
+  "name": "九真镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.21892,
+   30.74146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900661",
+  "name": "石家河镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.08651,
+   30.75797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900662",
+  "name": "岳口镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.08715,
+   30.50815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900663",
+  "name": "胡市镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.39024,
+   30.77686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900664",
+  "name": "多宝镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   112.6952,
+   30.66749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900665",
+  "name": "苗子湖农场",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   112.75477,
+   30.74536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900666",
+  "name": "杨林街道",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.19272,
+   30.63964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900667",
+  "name": "侯口街道",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.15486,
+   30.63491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900668",
+  "name": "竟陵街道",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.1625,
+   30.66451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900669",
+  "name": "干驿镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.38634,
+   30.54146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900670",
+  "name": "马湾镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.33474,
+   30.5728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900671",
+  "name": "净潭乡",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.39818,
+   30.65488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900672",
+  "name": "卢市镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.3416,
+   30.66718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900673",
+  "name": "佛子山镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.00895,
+   30.75398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900674",
+  "name": "拖市镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   112.83307,
+   30.72407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900675",
+  "name": "张港镇",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   112.88226,
+   30.56938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900676",
+  "name": "白茅湖棉花原种场",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.10179,
+   30.60679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900677",
+  "name": "蒋湖农场",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   112.85459,
+   30.6327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900678",
+  "name": "天门高新园",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.14765,
+   30.62294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900679",
+  "name": "岳口工业园",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.11093,
+   30.5606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900680",
+  "name": "天门工业园",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.43501,
+   30.4168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900681",
+  "name": "陈场林场",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.02596,
+   30.55903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900682",
+  "name": "蒋湖农场白湖分场",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.32787,
+   30.80401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900683",
+  "name": "皂市工业园",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.26641,
+   30.84501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900684",
+  "name": "长寿林场",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.2238,
+   30.84471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900685",
+  "name": "长寿原种场",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.236,
+   30.84269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900686",
+  "name": "小板工业园",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.18606,
+   30.59612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900687",
+  "name": "黄潭工业园",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.1292,
+   30.66247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900688",
+  "name": "沉湖农场",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.42028,
+   30.47432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900689",
+  "name": "横林工业园",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.24376,
+   30.54053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900690",
+  "name": "多宝工业园",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   112.72856,
+   30.66462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42900691",
+  "name": "天门新区",
+  "parentDistrictAdcode": "429006",
+  "center": [
+   113.18431,
+   30.62078
+  ],
+  "radiusMeters": 3000
+ }
+]

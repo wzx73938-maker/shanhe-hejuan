@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "22032250",
+  "name": "四棵树乡",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.16423,
+   43.35274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032251",
+  "name": "喇嘛甸镇",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.13125,
+   43.29516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032252",
+  "name": "胜利乡",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.21636,
+   43.41751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032253",
+  "name": "沈洋镇",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.09301,
+   43.6313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032254",
+  "name": "孤家子镇",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.24365,
+   43.66915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032255",
+  "name": "小宽镇",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.33473,
+   43.7076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032256",
+  "name": "榆树台镇",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.29271,
+   43.47802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032257",
+  "name": "郭家店镇",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.58083,
+   43.34657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032258",
+  "name": "白山乡",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.30139,
+   43.37999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032259",
+  "name": "十家堡镇",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.50153,
+   43.26229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032260",
+  "name": "蔡家镇",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.66919,
+   43.40988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032261",
+  "name": "万发镇",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.51792,
+   43.47117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032262",
+  "name": "东河镇",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.6304,
+   43.54463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032263",
+  "name": "林海镇",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   123.97829,
+   43.43422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032264",
+  "name": "刘家馆子镇",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   123.87386,
+   43.51886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032265",
+  "name": "小城子镇",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.52135,
+   43.66012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032266",
+  "name": "金山乡",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.40368,
+   43.58944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032267",
+  "name": "泉眼岭乡",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.38021,
+   43.533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032268",
+  "name": "双河乡",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.63382,
+   43.61818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032269",
+  "name": "四平市新型工业化经济开发区",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.60123,
+   43.32319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032270",
+  "name": "霍家店街道",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.33878,
+   43.32011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032271",
+  "name": "富强街道",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.34018,
+   43.29859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032272",
+  "name": "梨树镇",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.34671,
+   43.29189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032273",
+  "name": "康平街道",
+  "parentDistrictAdcode": "220322",
+  "center": [
+   124.3861,
+   43.32367
+  ],
+  "radiusMeters": 3000
+ }
+]

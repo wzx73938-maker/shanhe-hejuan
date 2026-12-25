@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "52272550",
+  "name": "天文镇",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.44396,
+   27.26535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272551",
+  "name": "雍阳街道",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.47338,
+   27.06666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272552",
+  "name": "白沙乡",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.2162,
+   27.067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272553",
+  "name": "猴场镇",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.56912,
+   27.17804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272554",
+  "name": "建中镇",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.28523,
+   27.03778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272555",
+  "name": "岚关乡",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.5701,
+   26.97949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272556",
+  "name": "老坟嘴乡",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.65054,
+   27.09739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272557",
+  "name": "江界河镇",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.39277,
+   27.25786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272558",
+  "name": "木老坪乡",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.48535,
+   27.19366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272559",
+  "name": "平定营镇",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.41846,
+   26.97003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272560",
+  "name": "松坪乡",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.6121,
+   27.22523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272561",
+  "name": "小河山乡",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.65916,
+   27.15297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272562",
+  "name": "银盏镇",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.47039,
+   27.10768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272563",
+  "name": "永和镇",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.57111,
+   27.06581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272564",
+  "name": "玉华乡",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.41446,
+   27.06255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272565",
+  "name": "玉山镇",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.34237,
+   27.21732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272566",
+  "name": "中坪镇",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.2542,
+   27.14959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272567",
+  "name": "珠藏镇",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.28639,
+   27.37183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272568",
+  "name": "瓮水街道",
+  "parentDistrictAdcode": "522725",
+  "center": [
+   107.48041,
+   27.08548
+  ],
+  "radiusMeters": 3000
+ }
+]

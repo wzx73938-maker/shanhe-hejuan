@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "51011550",
+  "name": "金马街道",
+  "parentDistrictAdcode": "510115",
+  "center": [
+   103.818,
+   30.64782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011551",
+  "name": "永宁街道",
+  "parentDistrictAdcode": "510115",
+  "center": [
+   103.90751,
+   30.72744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011552",
+  "name": "成都医学城",
+  "parentDistrictAdcode": "510115",
+  "center": [
+   103.9044,
+   30.71811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011553",
+  "name": "寿安镇",
+  "parentDistrictAdcode": "510115",
+  "center": [
+   103.75272,
+   30.81166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011554",
+  "name": "柳城街道",
+  "parentDistrictAdcode": "510115",
+  "center": [
+   103.83986,
+   30.69732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011555",
+  "name": "天府街道",
+  "parentDistrictAdcode": "510115",
+  "center": [
+   103.79682,
+   30.68313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011556",
+  "name": "永盛",
+  "parentDistrictAdcode": "510115",
+  "center": [
+   103.77234,
+   30.66744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011557",
+  "name": "涌泉街道",
+  "parentDistrictAdcode": "510115",
+  "center": [
+   103.87451,
+   30.67532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011558",
+  "name": "公平街道",
+  "parentDistrictAdcode": "510115",
+  "center": [
+   103.8821,
+   30.69626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011559",
+  "name": "万春镇",
+  "parentDistrictAdcode": "510115",
+  "center": [
+   103.81082,
+   30.73708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011560",
+  "name": "和盛镇",
+  "parentDistrictAdcode": "510115",
+  "center": [
+   103.77236,
+   30.74947
+  ],
+  "radiusMeters": 3000
+ }
+]

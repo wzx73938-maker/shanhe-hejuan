@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "21130350",
+  "name": "召都巴镇",
+  "parentDistrictAdcode": "211303",
+  "center": [
+   120.40245,
+   41.688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130351",
+  "name": "边杖子镇",
+  "parentDistrictAdcode": "211303",
+  "center": [
+   120.34428,
+   41.63395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130352",
+  "name": "七道泉子镇",
+  "parentDistrictAdcode": "211303",
+  "center": [
+   120.39075,
+   41.60865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130353",
+  "name": "联合镇",
+  "parentDistrictAdcode": "211303",
+  "center": [
+   120.19548,
+   41.53667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130354",
+  "name": "西大营子镇",
+  "parentDistrictAdcode": "211303",
+  "center": [
+   120.37595,
+   41.54994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130355",
+  "name": "大平房镇",
+  "parentDistrictAdcode": "211303",
+  "center": [
+   120.17036,
+   41.4328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130356",
+  "name": "半拉山街道",
+  "parentDistrictAdcode": "211303",
+  "center": [
+   120.31321,
+   41.4651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130357",
+  "name": "龙泉街道",
+  "parentDistrictAdcode": "211303",
+  "center": [
+   120.41591,
+   41.60506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130358",
+  "name": "马山街道",
+  "parentDistrictAdcode": "211303",
+  "center": [
+   120.32454,
+   41.62754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130359",
+  "name": "向阳街道",
+  "parentDistrictAdcode": "211303",
+  "center": [
+   120.37628,
+   41.62442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21130360",
+  "name": "新华街道",
+  "parentDistrictAdcode": "211303",
+  "center": [
+   120.43535,
+   41.59703
+  ],
+  "radiusMeters": 3000
+ }
+]

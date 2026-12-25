@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53052350",
+  "name": "勐糯镇",
+  "parentDistrictAdcode": "530523",
+  "center": [
+   99.04128,
+   24.31837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052351",
+  "name": "碧寨乡",
+  "parentDistrictAdcode": "530523",
+  "center": [
+   99.03472,
+   24.55978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052352",
+  "name": "腊勐镇",
+  "parentDistrictAdcode": "530523",
+  "center": [
+   98.92719,
+   24.72514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052353",
+  "name": "镇安镇",
+  "parentDistrictAdcode": "530523",
+  "center": [
+   98.82679,
+   24.69516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052354",
+  "name": "龙新乡",
+  "parentDistrictAdcode": "530523",
+  "center": [
+   98.82299,
+   24.56153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052355",
+  "name": "象达镇",
+  "parentDistrictAdcode": "530523",
+  "center": [
+   98.72119,
+   24.44335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052356",
+  "name": "平达乡",
+  "parentDistrictAdcode": "530523",
+  "center": [
+   98.9304,
+   24.33377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052357",
+  "name": "龙山镇",
+  "parentDistrictAdcode": "530523",
+  "center": [
+   98.68855,
+   24.58539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052358",
+  "name": "龙江乡",
+  "parentDistrictAdcode": "530523",
+  "center": [
+   98.68343,
+   24.75401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052359",
+  "name": "木城乡",
+  "parentDistrictAdcode": "530523",
+  "center": [
+   98.76305,
+   24.1498
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "41052750",
+  "name": "东庄镇",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.81196,
+   35.93092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052751",
+  "name": "井店镇",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.71597,
+   35.82099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052752",
+  "name": "楚旺镇",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.86682,
+   36.07438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052753",
+  "name": "后河镇",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.88005,
+   35.81558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052754",
+  "name": "梁庄镇",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.8345,
+   35.7076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052755",
+  "name": "田氏镇",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.76224,
+   36.08713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052756",
+  "name": "豆公镇",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.7283,
+   36.00953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052757",
+  "name": "高堤乡",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.68058,
+   35.92136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052758",
+  "name": "亳城镇",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.78877,
+   35.88318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052759",
+  "name": "二安镇",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.65705,
+   35.82495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052760",
+  "name": "中召镇",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.89357,
+   35.67807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052761",
+  "name": "六村镇",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.76029,
+   35.81354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052762",
+  "name": "宋村乡",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.88755,
+   36.12431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052763",
+  "name": "龙庆街道",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.88532,
+   35.99119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052764",
+  "name": "马上乡",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.93957,
+   35.99526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052765",
+  "name": "石盘屯乡",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.8085,
+   36.04797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41052766",
+  "name": "繁阳街道",
+  "parentDistrictAdcode": "410527",
+  "center": [
+   114.90678,
+   35.95042
+  ],
+  "radiusMeters": 3000
+ }
+]

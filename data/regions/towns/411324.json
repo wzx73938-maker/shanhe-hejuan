@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "41132450",
+  "name": "枣园镇",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.02785,
+   32.98395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132451",
+  "name": "贾宋镇",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.07876,
+   32.9445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132452",
+  "name": "高丘镇",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.08287,
+   33.15626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132453",
+  "name": "安字营镇",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.27795,
+   32.94216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132454",
+  "name": "晁陂镇",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.1082,
+   33.0406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132455",
+  "name": "二龙乡",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.18907,
+   33.21561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132456",
+  "name": "郭庄乡",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.22596,
+   32.87192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132457",
+  "name": "侯集镇",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.21299,
+   32.94008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132458",
+  "name": "老庄镇",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.27997,
+   33.13409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132459",
+  "name": "柳泉铺镇",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.33807,
+   33.04562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132460",
+  "name": "卢医镇",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.05215,
+   33.09798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132461",
+  "name": "马庄乡",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.06198,
+   32.89427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132462",
+  "name": "涅阳街道",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.23917,
+   33.03125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132463",
+  "name": "彭营镇",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.32881,
+   32.95175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132464",
+  "name": "曲屯镇",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.03008,
+   33.03798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132465",
+  "name": "石佛寺镇",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.15913,
+   33.07857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132466",
+  "name": "王岗乡",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.09421,
+   33.09894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132467",
+  "name": "雪枫街道",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.26067,
+   33.03989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132468",
+  "name": "杨营镇",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.17209,
+   33.00129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132469",
+  "name": "玉都街道",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.22529,
+   33.04747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132470",
+  "name": "张林镇",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.14614,
+   32.92438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41132471",
+  "name": "遮山镇",
+  "parentDistrictAdcode": "411324",
+  "center": [
+   112.35778,
+   33.0429
+  ],
+  "radiusMeters": 3000
+ }
+]

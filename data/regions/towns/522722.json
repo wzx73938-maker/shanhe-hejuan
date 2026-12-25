@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "52272250",
+  "name": "佳荣镇",
+  "parentDistrictAdcode": "522722",
+  "center": [
+   108.18216,
+   25.49416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272251",
+  "name": "茂兰镇",
+  "parentDistrictAdcode": "522722",
+  "center": [
+   108.07165,
+   25.3915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272252",
+  "name": "水尧乡",
+  "parentDistrictAdcode": "522722",
+  "center": [
+   107.96902,
+   25.4142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272253",
+  "name": "瑶麓乡",
+  "parentDistrictAdcode": "522722",
+  "center": [
+   108.0619,
+   25.44996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272254",
+  "name": "玉屏街道",
+  "parentDistrictAdcode": "522722",
+  "center": [
+   107.88397,
+   25.41222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272255",
+  "name": "小七孔镇",
+  "parentDistrictAdcode": "522722",
+  "center": [
+   107.67771,
+   25.4168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272256",
+  "name": "朝阳镇",
+  "parentDistrictAdcode": "522722",
+  "center": [
+   107.82707,
+   25.36202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272257",
+  "name": "捞村乡",
+  "parentDistrictAdcode": "522722",
+  "center": [
+   107.82866,
+   25.16116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272258",
+  "name": "黎明关乡",
+  "parentDistrictAdcode": "522722",
+  "center": [
+   107.90503,
+   25.24822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272259",
+  "name": "瑶山乡",
+  "parentDistrictAdcode": "522722",
+  "center": [
+   107.77053,
+   25.23018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272260",
+  "name": "甲良镇",
+  "parentDistrictAdcode": "522722",
+  "center": [
+   107.72518,
+   25.57433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272261",
+  "name": "立化镇",
+  "parentDistrictAdcode": "522722",
+  "center": [
+   108.12527,
+   25.35108
+  ],
+  "radiusMeters": 3000
+ }
+]

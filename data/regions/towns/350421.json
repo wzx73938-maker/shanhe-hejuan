@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "35042150",
+  "name": "瀚仙镇",
+  "parentDistrictAdcode": "350421",
+  "center": [
+   117.29517,
+   26.35644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042151",
+  "name": "胡坊镇",
+  "parentDistrictAdcode": "350421",
+  "center": [
+   117.23413,
+   26.21479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042152",
+  "name": "沙溪乡",
+  "parentDistrictAdcode": "350421",
+  "center": [
+   117.35236,
+   26.33123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042153",
+  "name": "夏坊乡",
+  "parentDistrictAdcode": "350421",
+  "center": [
+   116.93875,
+   26.56892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042154",
+  "name": "雪峰镇",
+  "parentDistrictAdcode": "350421",
+  "center": [
+   117.20074,
+   26.35935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042155",
+  "name": "盖洋镇",
+  "parentDistrictAdcode": "350421",
+  "center": [
+   117.06625,
+   26.43558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042156",
+  "name": "城关乡",
+  "parentDistrictAdcode": "350421",
+  "center": [
+   117.19974,
+   26.35373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042157",
+  "name": "枫溪乡",
+  "parentDistrictAdcode": "350421",
+  "center": [
+   116.8558,
+   26.5077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042158",
+  "name": "夏阳乡",
+  "parentDistrictAdcode": "350421",
+  "center": [
+   117.46174,
+   26.42531
+  ],
+  "radiusMeters": 3000
+ }
+]

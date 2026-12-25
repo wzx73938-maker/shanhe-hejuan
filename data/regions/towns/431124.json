@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "43112450",
+  "name": "寿雁镇",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.50125,
+   25.57959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112451",
+  "name": "清塘镇",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.4541,
+   25.50521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112452",
+  "name": "道江",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.58979,
+   25.5202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112453",
+  "name": "东门街道",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.61068,
+   25.52816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112454",
+  "name": "万家庄街道",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.59572,
+   25.50055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112455",
+  "name": "祥霖铺镇",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.55477,
+   25.3559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112456",
+  "name": "审章塘乡",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.61399,
+   25.35069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112457",
+  "name": "仙子脚镇",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.38209,
+   25.64298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112458",
+  "name": "桥头镇",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.43966,
+   25.74482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112459",
+  "name": "乐福堂镇",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.49619,
+   25.65144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112460",
+  "name": "梅花镇",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.60848,
+   25.61422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112461",
+  "name": "洪塘营乡",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.80775,
+   25.28909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112462",
+  "name": "富塘街道",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.59758,
+   25.54805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112463",
+  "name": "蚣坝镇",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.68528,
+   25.38983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112464",
+  "name": "上关街道",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.60361,
+   25.5138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112465",
+  "name": "横岭乡",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.74203,
+   25.32696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112466",
+  "name": "白马渡镇",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.6862,
+   25.55019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112467",
+  "name": "四马桥镇",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.77216,
+   25.4044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112468",
+  "name": "柑子园镇",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.8129,
+   25.54652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112469",
+  "name": "西洲街道",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.59406,
+   25.49481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112470",
+  "name": "濂溪街道",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.59058,
+   25.53125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112471",
+  "name": "营江街道",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.57312,
+   25.52463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112472",
+  "name": "白芒铺镇",
+  "parentDistrictAdcode": "431124",
+  "center": [
+   111.71469,
+   25.52108
+  ],
+  "radiusMeters": 3000
+ }
+]

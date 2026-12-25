@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "44510201",
+  "name": "湘桥街道",
+  "parentDistrictAdcode": "445102",
+  "center": [
+   116.65,
+   23.6667
+  ],
+  "radiusMeters": 2500
+ },
+ {
+  "adcode": "44510202",
+  "name": "城西街道",
+  "parentDistrictAdcode": "445102",
+  "center": [
+   116.6333,
+   23.65
+  ],
+  "radiusMeters": 2500
+ },
+ {
+  "adcode": "44510203",
+  "name": "桥东街道",
+  "parentDistrictAdcode": "445102",
+  "center": [
+   116.6667,
+   23.6667
+  ],
+  "radiusMeters": 2500
+ },
+ {
+  "adcode": "44510250",
+  "name": "磷溪镇",
+  "parentDistrictAdcode": "445102",
+  "center": [
+   116.70431,
+   23.64293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510251",
+  "name": "铁铺镇",
+  "parentDistrictAdcode": "445102",
+  "center": [
+   116.76828,
+   23.62393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510252",
+  "name": "意溪镇",
+  "parentDistrictAdcode": "445102",
+  "center": [
+   116.65521,
+   23.6926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510253",
+  "name": "官塘镇",
+  "parentDistrictAdcode": "445102",
+  "center": [
+   116.7275,
+   23.61666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510254",
+  "name": "西新街道",
+  "parentDistrictAdcode": "445102",
+  "center": [
+   116.64426,
+   23.66003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510255",
+  "name": "太平街道",
+  "parentDistrictAdcode": "445102",
+  "center": [
+   116.65063,
+   23.67081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44510256",
+  "name": "凤新街道",
+  "parentDistrictAdcode": "445102",
+  "center": [
+   116.61762,
+   23.66496
+  ],
+  "radiusMeters": 3000
+ }
+]

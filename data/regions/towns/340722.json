@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "34072250",
+  "name": "横埠镇",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.50732,
+   30.89721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34072251",
+  "name": "汤沟镇",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.49417,
+   30.80668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34072252",
+  "name": "官埠桥镇",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.22821,
+   30.78035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34072253",
+  "name": "钱桥镇",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.23294,
+   30.97618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34072254",
+  "name": "白柳镇",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.31109,
+   30.95275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34072255",
+  "name": "雨坛镇",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.15363,
+   30.80921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34072256",
+  "name": "会宫镇",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.25576,
+   30.81963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34072257",
+  "name": "浮山镇",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.2684,
+   30.90304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34072258",
+  "name": "义津镇",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.19416,
+   30.91762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34072259",
+  "name": "麒麟镇",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.14024,
+   30.9956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34072260",
+  "name": "枞阳镇",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.25596,
+   30.69847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34072261",
+  "name": "项铺镇",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.34309,
+   30.87366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34072262",
+  "name": "金社镇",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.40156,
+   30.8661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34072263",
+  "name": "钱铺镇",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.45138,
+   30.93023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34072264",
+  "name": "𠙶山镇",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.39638,
+   30.7225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34072265",
+  "name": "白梅乡",
+  "parentDistrictAdcode": "340722",
+  "center": [
+   117.39465,
+   30.90672
+  ],
+  "radiusMeters": 3000
+ }
+]

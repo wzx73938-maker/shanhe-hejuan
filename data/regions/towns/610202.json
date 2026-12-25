@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "61020250",
+  "name": "王家河街道",
+  "parentDistrictAdcode": "610202",
+  "center": [
+   109.0512,
+   35.07265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020251",
+  "name": "黄堡镇",
+  "parentDistrictAdcode": "610202",
+  "center": [
+   109.02622,
+   35.00339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020252",
+  "name": "王益街道",
+  "parentDistrictAdcode": "610202",
+  "center": [
+   109.09453,
+   35.07354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020253",
+  "name": "青年路街道",
+  "parentDistrictAdcode": "610202",
+  "center": [
+   109.10316,
+   35.08433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020254",
+  "name": "红旗街街道",
+  "parentDistrictAdcode": "610202",
+  "center": [
+   109.07129,
+   35.06446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020255",
+  "name": "桃园街道",
+  "parentDistrictAdcode": "610202",
+  "center": [
+   109.07433,
+   35.06445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61020256",
+  "name": "七一路街道",
+  "parentDistrictAdcode": "610202",
+  "center": [
+   109.09026,
+   35.07293
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "22052150",
+  "name": "二密镇",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   125.87979,
+   41.83303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052151",
+  "name": "西江镇",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   125.70652,
+   41.47273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052152",
+  "name": "英额布镇",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   125.55904,
+   41.73295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052153",
+  "name": "光华镇",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   125.99097,
+   41.9479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052154",
+  "name": "三棵榆树镇",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   125.39812,
+   41.74475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052155",
+  "name": "四棚乡",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   125.57782,
+   41.86474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052156",
+  "name": "兴林镇",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   126.13256,
+   42.05332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052157",
+  "name": "富江乡",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   125.33933,
+   41.77716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052158",
+  "name": "大泉源乡",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   125.61473,
+   41.55584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052159",
+  "name": "大安镇",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   126.12446,
+   41.79187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052160",
+  "name": "东来乡",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   126.15485,
+   41.65682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052161",
+  "name": "果松镇",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   126.25792,
+   41.61041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052162",
+  "name": "石湖镇",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   126.28589,
+   41.51141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052163",
+  "name": "东宝新村",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   125.88407,
+   41.79001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052164",
+  "name": "金斗乡",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   125.69641,
+   41.7068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052165",
+  "name": "快大茂镇",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   125.82451,
+   41.6793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052166",
+  "name": "茂山街道",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   125.75725,
+   41.67536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052167",
+  "name": "东安街道",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   125.76435,
+   41.6796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052168",
+  "name": "陆港街道",
+  "parentDistrictAdcode": "220521",
+  "center": [
+   125.81067,
+   41.79532
+  ],
+  "radiusMeters": 3000
+ }
+]

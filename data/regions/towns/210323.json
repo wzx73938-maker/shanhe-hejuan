@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "21032350",
+  "name": "红旗营子乡",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.44198,
+   40.3448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032351",
+  "name": "大营子镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.6131,
+   40.31581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032352",
+  "name": "洋河镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.41205,
+   40.06095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032353",
+  "name": "杨家堡镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.31825,
+   40.16848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032354",
+  "name": "新甸镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.1292,
+   40.09338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032355",
+  "name": "偏岭镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.16167,
+   40.47805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032356",
+  "name": "哨子河乡",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.52957,
+   40.17086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032357",
+  "name": "雅河街道",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.29162,
+   40.24441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032358",
+  "name": "岭沟乡",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.43484,
+   40.17753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032359",
+  "name": "龙潭镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.12454,
+   40.14223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032360",
+  "name": "前营镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.19158,
+   40.20483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032361",
+  "name": "兴隆街道",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.28905,
+   40.30476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032362",
+  "name": "石灰窑镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.09596,
+   40.31449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032363",
+  "name": "药山镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.40053,
+   40.60399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032364",
+  "name": "黄花甸镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.47967,
+   40.55517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032365",
+  "name": "石庙子镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.52279,
+   40.65819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032366",
+  "name": "清凉山镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.61642,
+   40.60194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032367",
+  "name": "三家子镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.33992,
+   40.67209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032368",
+  "name": "牧牛镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.24033,
+   40.66182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032369",
+  "name": "苏子沟镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.41439,
+   40.40285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032370",
+  "name": "朝阳镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.55837,
+   40.45906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032371",
+  "name": "阜昌街道",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.28107,
+   40.29044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032372",
+  "name": "大房身镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.33248,
+   40.49811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032373",
+  "name": "哈达碑镇",
+  "parentDistrictAdcode": "210323",
+  "center": [
+   123.16313,
+   40.35931
+  ],
+  "radiusMeters": 3000
+ }
+]

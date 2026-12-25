@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "42038101",
+  "name": "武当山街道",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111,
+   32.4
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "42038102",
+  "name": "六里坪镇",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   110.95,
+   32.55
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "42038103",
+  "name": "均县镇",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111.1167,
+   32.5833
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "42038150",
+  "name": "凉水河镇",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111.47247,
+   32.64587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42038151",
+  "name": "玉皇顶乡",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111.45267,
+   32.71161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42038152",
+  "name": "蒿坪镇",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111.26507,
+   32.74309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42038153",
+  "name": "石鼓镇",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111.36195,
+   32.75097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42038154",
+  "name": "习家店镇",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111.18389,
+   32.75014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42038155",
+  "name": "浪河镇",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111.26548,
+   32.41585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42038156",
+  "name": "土关垭镇",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111.3701,
+   32.41862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42038157",
+  "name": "龙山镇",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111.25966,
+   32.58141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42038158",
+  "name": "官山镇",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   110.87644,
+   32.37514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42038159",
+  "name": "盐池河镇",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111.05615,
+   32.32848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42038160",
+  "name": "丹赵路街道",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111.532,
+   32.54743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42038161",
+  "name": "三官殿街道",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111.49145,
+   32.51055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42038162",
+  "name": "均州路街道",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111.51789,
+   32.52948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42038163",
+  "name": "大坝街道",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111.50977,
+   32.54899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42038164",
+  "name": "丁家营镇",
+  "parentDistrictAdcode": "420381",
+  "center": [
+   111.22045,
+   32.46602
+  ],
+  "radiusMeters": 3000
+ }
+]

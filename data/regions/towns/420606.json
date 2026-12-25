@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "42060650",
+  "name": "牛首镇",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   111.97658,
+   32.09685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060651",
+  "name": "太平店镇",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   111.80875,
+   32.13336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060652",
+  "name": "王寨街道",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   112.12614,
+   32.05393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060653",
+  "name": "汉江街道",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   112.13759,
+   32.0326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060654",
+  "name": "柿铺街道",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   112.07874,
+   32.05646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060655",
+  "name": "米庄镇",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   112.169,
+   32.14381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060656",
+  "name": "团山镇",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   112.1383,
+   32.10069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060657",
+  "name": "襄阳市高新技术产业开发区",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   112.18965,
+   32.11207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060658",
+  "name": "屏襄门街道",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   112.16162,
+   32.03974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060659",
+  "name": "定中门街道",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   112.15484,
+   32.0364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060660",
+  "name": "米公街道",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   112.14031,
+   32.03531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060661",
+  "name": "紫贞街道",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   112.13719,
+   32.06253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060662",
+  "name": "中原街道",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   112.15381,
+   32.06999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060663",
+  "name": "七里河街道",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   112.1398,
+   32.05534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060664",
+  "name": "清河口街道",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   112.1665,
+   32.06055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42060665",
+  "name": "东风街道",
+  "parentDistrictAdcode": "420606",
+  "center": [
+   112.19243,
+   32.12855
+  ],
+  "radiusMeters": 3000
+ }
+]

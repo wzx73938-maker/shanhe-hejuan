@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "14042750",
+  "name": "鹅屋乡",
+  "parentDistrictAdcode": "140427",
+  "center": [
+   113.56921,
+   35.88394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042751",
+  "name": "大峡谷镇",
+  "parentDistrictAdcode": "140427",
+  "center": [
+   113.57724,
+   35.91887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042752",
+  "name": "树掌镇",
+  "parentDistrictAdcode": "140427",
+  "center": [
+   113.41966,
+   35.8908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042753",
+  "name": "黄山乡",
+  "parentDistrictAdcode": "140427",
+  "center": [
+   113.18354,
+   36.00533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042754",
+  "name": "东井岭乡",
+  "parentDistrictAdcode": "140427",
+  "center": [
+   113.34951,
+   35.94192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042755",
+  "name": "店上镇",
+  "parentDistrictAdcode": "140427",
+  "center": [
+   113.27633,
+   35.99042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042756",
+  "name": "百尺镇",
+  "parentDistrictAdcode": "140427",
+  "center": [
+   113.2299,
+   35.93656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042757",
+  "name": "石坡乡",
+  "parentDistrictAdcode": "140427",
+  "center": [
+   113.41368,
+   35.98353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042758",
+  "name": "晋庄镇",
+  "parentDistrictAdcode": "140427",
+  "center": [
+   113.33558,
+   36.07956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042759",
+  "name": "五龙山乡",
+  "parentDistrictAdcode": "140427",
+  "center": [
+   113.27234,
+   36.0727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042760",
+  "name": "集店镇",
+  "parentDistrictAdcode": "140427",
+  "center": [
+   113.20751,
+   36.15042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042761",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "140427",
+  "center": [
+   113.20692,
+   36.11339
+  ],
+  "radiusMeters": 3000
+ }
+]

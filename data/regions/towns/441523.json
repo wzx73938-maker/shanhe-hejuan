@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "44152350",
+  "name": "河田镇",
+  "parentDistrictAdcode": "441523",
+  "center": [
+   115.65612,
+   23.3042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152351",
+  "name": "水唇镇",
+  "parentDistrictAdcode": "441523",
+  "center": [
+   115.72573,
+   23.32028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152352",
+  "name": "河口镇",
+  "parentDistrictAdcode": "441523",
+  "center": [
+   115.60589,
+   23.17677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152353",
+  "name": "南万镇",
+  "parentDistrictAdcode": "441523",
+  "center": [
+   115.52142,
+   23.35415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152354",
+  "name": "上护镇",
+  "parentDistrictAdcode": "441523",
+  "center": [
+   115.58783,
+   23.25232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152355",
+  "name": "新田镇",
+  "parentDistrictAdcode": "441523",
+  "center": [
+   115.55372,
+   23.18287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152356",
+  "name": "东坑镇",
+  "parentDistrictAdcode": "441523",
+  "center": [
+   115.7057,
+   23.29118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44152357",
+  "name": "螺溪镇",
+  "parentDistrictAdcode": "441523",
+  "center": [
+   115.62423,
+   23.38324
+  ],
+  "radiusMeters": 3000
+ }
+]

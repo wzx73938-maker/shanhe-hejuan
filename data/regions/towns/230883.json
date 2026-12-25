@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "23088350",
+  "name": "Уссурийский",
+  "parentDistrictAdcode": "230883",
+  "center": [
+   135.0721,
+   48.43894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088351",
+  "name": "别拉洪乡",
+  "parentDistrictAdcode": "230883",
+  "center": [
+   134.38398,
+   47.9276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088352",
+  "name": "浓桥镇",
+  "parentDistrictAdcode": "230883",
+  "center": [
+   134.29297,
+   48.19161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088353",
+  "name": "海青镇",
+  "parentDistrictAdcode": "230883",
+  "center": [
+   134.65756,
+   47.87211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088354",
+  "name": "寒葱沟镇",
+  "parentDistrictAdcode": "230883",
+  "center": [
+   134.15577,
+   48.00378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088355",
+  "name": "鸭南乡",
+  "parentDistrictAdcode": "230883",
+  "center": [
+   134.06166,
+   48.03152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088356",
+  "name": "二道河农场",
+  "parentDistrictAdcode": "230883",
+  "center": [
+   134.16072,
+   47.71236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088357",
+  "name": "前锋农场",
+  "parentDistrictAdcode": "230883",
+  "center": [
+   133.89039,
+   47.59779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088358",
+  "name": "浓江乡",
+  "parentDistrictAdcode": "230883",
+  "center": [
+   134.29165,
+   48.2854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088359",
+  "name": "通江镇",
+  "parentDistrictAdcode": "230883",
+  "center": [
+   134.4149,
+   48.35824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088360",
+  "name": "乌苏镇",
+  "parentDistrictAdcode": "230883",
+  "center": [
+   134.65441,
+   48.16964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088361",
+  "name": "黑瞎子岛镇",
+  "parentDistrictAdcode": "230883",
+  "center": [
+   134.65451,
+   48.23892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23088362",
+  "name": "前哨农场",
+  "parentDistrictAdcode": "230883",
+  "center": [
+   134.13145,
+   47.99887
+  ],
+  "radiusMeters": 3000
+ }
+]

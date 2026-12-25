@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "14042350",
+  "name": "王桥镇",
+  "parentDistrictAdcode": "140423",
+  "center": [
+   113.06135,
+   36.49043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042351",
+  "name": "夏店镇",
+  "parentDistrictAdcode": "140423",
+  "center": [
+   112.92447,
+   36.51297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042352",
+  "name": "虒亭镇",
+  "parentDistrictAdcode": "140423",
+  "center": [
+   112.81576,
+   36.56887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042353",
+  "name": "侯堡镇",
+  "parentDistrictAdcode": "140423",
+  "center": [
+   112.97856,
+   36.43699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042354",
+  "name": "善福镇",
+  "parentDistrictAdcode": "140423",
+  "center": [
+   113.00717,
+   36.60671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042355",
+  "name": "下良镇",
+  "parentDistrictAdcode": "140423",
+  "center": [
+   113.05521,
+   36.65525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042356",
+  "name": "西营镇",
+  "parentDistrictAdcode": "140423",
+  "center": [
+   113.07776,
+   36.7104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042357",
+  "name": "王村镇",
+  "parentDistrictAdcode": "140423",
+  "center": [
+   112.94751,
+   36.66249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042358",
+  "name": "古韩镇",
+  "parentDistrictAdcode": "140423",
+  "center": [
+   113.04864,
+   36.51263
+  ],
+  "radiusMeters": 3000
+ }
+]

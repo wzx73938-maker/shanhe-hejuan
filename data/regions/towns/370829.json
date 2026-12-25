@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "37082950",
+  "name": "嘉祥街道",
+  "parentDistrictAdcode": "370829",
+  "center": [
+   116.34484,
+   35.39665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082951",
+  "name": "金屯镇",
+  "parentDistrictAdcode": "370829",
+  "center": [
+   116.45261,
+   35.26465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082952",
+  "name": "满硐镇",
+  "parentDistrictAdcode": "370829",
+  "center": [
+   116.3114,
+   35.21485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082953",
+  "name": "纸坊镇",
+  "parentDistrictAdcode": "370829",
+  "center": [
+   116.31425,
+   35.28934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082954",
+  "name": "仲山镇",
+  "parentDistrictAdcode": "370829",
+  "center": [
+   116.25774,
+   35.33489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082955",
+  "name": "卧龙山街道",
+  "parentDistrictAdcode": "370829",
+  "center": [
+   116.2918,
+   35.40157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082956",
+  "name": "孟姑集镇",
+  "parentDistrictAdcode": "370829",
+  "center": [
+   116.20388,
+   35.47068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082957",
+  "name": "老僧堂镇",
+  "parentDistrictAdcode": "370829",
+  "center": [
+   116.16671,
+   35.53743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082958",
+  "name": "黄垓镇",
+  "parentDistrictAdcode": "370829",
+  "center": [
+   116.14909,
+   35.60033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082959",
+  "name": "梁宝寺镇",
+  "parentDistrictAdcode": "370829",
+  "center": [
+   116.21589,
+   35.58241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082960",
+  "name": "大张楼镇",
+  "parentDistrictAdcode": "370829",
+  "center": [
+   116.26578,
+   35.53433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082961",
+  "name": "马村镇",
+  "parentDistrictAdcode": "370829",
+  "center": [
+   116.27906,
+   35.49834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082962",
+  "name": "万张",
+  "parentDistrictAdcode": "370829",
+  "center": [
+   116.32421,
+   35.45586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082963",
+  "name": "疃里镇",
+  "parentDistrictAdcode": "370829",
+  "center": [
+   116.39892,
+   35.44433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082964",
+  "name": "马集镇",
+  "parentDistrictAdcode": "370829",
+  "center": [
+   116.38486,
+   35.35269
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "65230201",
+  "name": "博峰街街道",
+  "parentDistrictAdcode": "652302",
+  "center": [
+   87.9667,
+   44.15
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "65230202",
+  "name": "阜新街道",
+  "parentDistrictAdcode": "652302",
+  "center": [
+   87.95,
+   44.1667
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "65230203",
+  "name": "三工河哈萨克族乡",
+  "parentDistrictAdcode": "652302",
+  "center": [
+   88,
+   44.05
+  ],
+  "radiusMeters": 6000
+ },
+ {
+  "adcode": "65230250",
+  "name": "九运街镇",
+  "parentDistrictAdcode": "652302",
+  "center": [
+   88.08387,
+   44.17029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230251",
+  "name": "滋泥泉子镇",
+  "parentDistrictAdcode": "652302",
+  "center": [
+   88.48118,
+   44.19624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230252",
+  "name": "甘河子镇",
+  "parentDistrictAdcode": "652302",
+  "center": [
+   88.35773,
+   44.09847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230253",
+  "name": "城关镇",
+  "parentDistrictAdcode": "652302",
+  "center": [
+   88.00824,
+   44.15727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230254",
+  "name": "准东街道",
+  "parentDistrictAdcode": "652302",
+  "center": [
+   87.89835,
+   44.15488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230255",
+  "name": "水磨沟乡",
+  "parentDistrictAdcode": "652302",
+  "center": [
+   87.98169,
+   44.14277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230256",
+  "name": "阜新街街道",
+  "parentDistrictAdcode": "652302",
+  "center": [
+   87.96881,
+   44.14555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230257",
+  "name": "上户沟哈萨克族乡",
+  "parentDistrictAdcode": "652302",
+  "center": [
+   88.43249,
+   44.19355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230258",
+  "name": "六运湖农场",
+  "parentDistrictAdcode": "652302",
+  "center": [
+   87.96646,
+   44.24766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230259",
+  "name": "土墩子农场",
+  "parentDistrictAdcode": "652302",
+  "center": [
+   88.29867,
+   44.17603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230260",
+  "name": "二二二团",
+  "parentDistrictAdcode": "652302",
+  "center": [
+   87.92117,
+   44.29434
+  ],
+  "radiusMeters": 3000
+ }
+]

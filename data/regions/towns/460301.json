@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "46030150",
+  "name": "七连屿",
+  "parentDistrictAdcode": "460301",
+  "center": [
+   112.27354,
+   16.97723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46030151",
+  "name": "永乐群岛",
+  "parentDistrictAdcode": "460301",
+  "center": [
+   111.74794,
+   16.4632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46030152",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "460301",
+  "center": [
+   112.33883,
+   16.83056
+  ],
+  "radiusMeters": 3000
+ }
+]

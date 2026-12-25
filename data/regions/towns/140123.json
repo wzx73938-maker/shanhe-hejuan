@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "14012350",
+  "name": "庙湾乡",
+  "parentDistrictAdcode": "140123",
+  "center": [
+   111.89945,
+   38.09397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012351",
+  "name": "杜交曲镇",
+  "parentDistrictAdcode": "140123",
+  "center": [
+   111.94642,
+   38.03708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012352",
+  "name": "静游镇",
+  "parentDistrictAdcode": "140123",
+  "center": [
+   111.84044,
+   38.15178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012353",
+  "name": "米峪镇乡",
+  "parentDistrictAdcode": "140123",
+  "center": [
+   111.68175,
+   37.94588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012354",
+  "name": "马家庄乡",
+  "parentDistrictAdcode": "140123",
+  "center": [
+   111.70881,
+   38.02919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012355",
+  "name": "盖家庄乡",
+  "parentDistrictAdcode": "140123",
+  "center": [
+   111.64328,
+   38.09437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012356",
+  "name": "天池店乡",
+  "parentDistrictAdcode": "140123",
+  "center": [
+   111.85721,
+   37.94105
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "51342650",
+  "name": "铅锌镇",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.81729,
+   26.67528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342651",
+  "name": "松坪镇",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.99036,
+   26.56211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342652",
+  "name": "淌塘镇",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.74747,
+   26.38495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342653",
+  "name": "野租乡",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.67522,
+   26.49737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342654",
+  "name": "嘎吉镇",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.62592,
+   26.45236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342655",
+  "name": "姜州镇",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.4676,
+   26.55918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342656",
+  "name": "乌东德镇",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.67391,
+   26.35421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342657",
+  "name": "铁柳镇",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.5168,
+   26.4366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342658",
+  "name": "鲹鱼河镇",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.57719,
+   26.63264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342659",
+  "name": "大崇镇",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.9545,
+   26.82745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342660",
+  "name": "堵格镇",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.66821,
+   26.72261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342661",
+  "name": "江西街乡",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.81178,
+   26.73492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342662",
+  "name": "老君滩乡",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.91782,
+   26.3856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342663",
+  "name": "溜姑乡",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   103.02107,
+   26.65832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342664",
+  "name": "鲁吉镇",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.99843,
+   26.6934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342665",
+  "name": "满银沟镇",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.78436,
+   26.5463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342666",
+  "name": "新街镇",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.7436,
+   26.82179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342667",
+  "name": "金江街道",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.58523,
+   26.62783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342668",
+  "name": "鱼城街道",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.57795,
+   26.63277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342669",
+  "name": "大崇街社区",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.95243,
+   26.82581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342670",
+  "name": "姜州街社区",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.46932,
+   26.55844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342671",
+  "name": "铅锌路社区",
+  "parentDistrictAdcode": "513426",
+  "center": [
+   102.82075,
+   26.67346
+  ],
+  "radiusMeters": 3000
+ }
+]

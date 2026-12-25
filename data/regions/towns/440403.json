@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "44040350",
+  "name": "乾务镇",
+  "parentDistrictAdcode": "440403",
+  "center": [
+   113.23235,
+   22.15883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040351",
+  "name": "白藤街道",
+  "parentDistrictAdcode": "440403",
+  "center": [
+   113.36048,
+   22.14752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040352",
+  "name": "莲洲镇",
+  "parentDistrictAdcode": "440403",
+  "center": [
+   113.2083,
+   22.31529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040353",
+  "name": "白蕉镇",
+  "parentDistrictAdcode": "440403",
+  "center": [
+   113.3362,
+   22.25407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040354",
+  "name": "井岸镇",
+  "parentDistrictAdcode": "440403",
+  "center": [
+   113.29862,
+   22.19891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040355",
+  "name": "斗门镇",
+  "parentDistrictAdcode": "440403",
+  "center": [
+   113.19816,
+   22.23265
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "23072650",
+  "name": "晨明镇",
+  "parentDistrictAdcode": "230726",
+  "center": [
+   129.49078,
+   46.97946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072651",
+  "name": "浩良河镇",
+  "parentDistrictAdcode": "230726",
+  "center": [
+   129.63748,
+   46.72893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072652",
+  "name": "梧桐镇",
+  "parentDistrictAdcode": "230726",
+  "center": [
+   129.17031,
+   47.12237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072653",
+  "name": "南岔镇",
+  "parentDistrictAdcode": "230726",
+  "center": [
+   129.28275,
+   47.13884
+  ],
+  "radiusMeters": 3000
+ }
+]

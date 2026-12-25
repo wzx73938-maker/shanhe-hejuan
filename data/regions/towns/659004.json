@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "65900450",
+  "name": "蔡家湖镇",
+  "parentDistrictAdcode": "659004",
+  "center": [
+   87.53887,
+   44.40645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900451",
+  "name": "军垦路街道",
+  "parentDistrictAdcode": "659004",
+  "center": [
+   87.52165,
+   44.15907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900452",
+  "name": "青湖路街道",
+  "parentDistrictAdcode": "659004",
+  "center": [
+   87.53411,
+   44.16918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900453",
+  "name": "人民路街道",
+  "parentDistrictAdcode": "659004",
+  "center": [
+   87.5473,
+   44.1567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900454",
+  "name": "梧桐镇",
+  "parentDistrictAdcode": "659004",
+  "center": [
+   87.65046,
+   44.26265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900455",
+  "name": "青湖镇",
+  "parentDistrictAdcode": "659004",
+  "center": [
+   87.51532,
+   44.05137
+  ],
+  "radiusMeters": 3000
+ }
+]

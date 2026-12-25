@@ -1,0 +1,664 @@
+{
+  "110000": [
+    {
+      "url": "/media/provinces/110000-1.jpg",
+      "alt": "北京市 · 故宫",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · User:kallgan · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Sunset_of_the_Forbidden_City_2006.JPG",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/110000-2.jpg",
+      "alt": "北京市 · 八达岭长城",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · 刘灼盛 · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E5%85%AB%E8%BE%BE%E5%B2%AD%E9%95%BF%E5%9F%8E%E5%8C%97%E6%AE%B5.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "120000": [
+    {
+      "url": "/media/provinces/120000-1.jpg",
+      "alt": "天津市 · 天津之眼",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Comer Zhao · CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E4%B9%8B%E7%9C%BC%E6%91%A9%E5%A4%A9%E8%BD%AE.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/120000-2.jpg",
+      "alt": "天津市 · 天津五大道",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Alex Keene · CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E4%BA%94%E5%A4%A7%E9%81%93IMG_8576.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "130000": [
+    {
+      "url": "/media/provinces/130000-1.jpg",
+      "alt": "河北省 · 承德避暑山庄",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Gisling · CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E6%89%BF%E5%BE%B7%E9%81%BF%E6%9A%91%E5%B1%B1%E5%BA%84%E7%83%9F%E9%9B%A8%E6%A5%BC.JPG",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    }
+  ],
+  "140000": [
+    {
+      "url": "/media/provinces/140000-1.jpg",
+      "alt": "山西省 · 平遥古城",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Gisling · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E9%81%A5%E5%8F%A4%E5%9F%8E%E6%BA%90%E5%9F%8E%E8%A3%95%E6%A0%BC%E5%AD%90%E9%97%A8.JPG",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    }
+  ],
+  "150000": [
+    {
+      "url": "/media/provinces/150000-1.jpg",
+      "alt": "内蒙古自治区 · 呼伦贝尔草原",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Longbowswift · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E5%91%BC%E4%BC%A6%E8%B4%9D%E5%B0%94%E7%AB%99%E5%A4%A7%E9%97%A8.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/150000-2.jpg",
+      "alt": "内蒙古自治区 · 额济纳胡杨林",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Nyx Ning · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E5%86%85%E8%92%99%E5%8F%A4_%E9%A2%9D%E6%B5%8E%E7%BA%B3_%E6%97%A9%E6%99%A8%E7%9A%84%E8%83%A1%E6%9D%A8%E6%9E%97_-_panoramio.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "210000": [
+    {
+      "url": "/media/provinces/210000-2.jpg",
+      "alt": "辽宁省 · 沈阳故宫",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Ann Gary · CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E6%B2%88%E9%98%B3%E6%95%85%E5%AE%AB_-_panoramio_(46).jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "220000": [
+    {
+      "url": "/media/provinces/220000-1.jpg",
+      "alt": "吉林省 · 长白山天池",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Bdpmax · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Baitou_Mountain_Tianchi.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/220000-2.jpg",
+      "alt": "吉林省 · 吉林雾凇",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · 阳之下光 · CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E6%9E%97%E9%9B%BE%E5%87%87.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "230000": [
+    {
+      "url": "/media/provinces/230000-1.jpg",
+      "alt": "黑龙江省 · 哈尔滨圣索菲亚教堂",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Nemo-captian · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:3-%E5%93%88%E5%B0%94%E6%BB%A8%E5%9C%A3%C2%B7%E7%B4%A2%E8%8F%B2%E4%BA%9A%E6%95%99%E5%A0%82.JPG",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    }
+  ],
+  "310000": [
+    {
+      "url": "/media/provinces/310000-1.jpg",
+      "alt": "上海市 · 上海外滩",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Dainis Matisons from Mezares, Latvia, EU · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E5%A4%9C%E6%99%AF.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    }
+  ],
+  "320000": [
+    {
+      "url": "/media/provinces/320000-2.jpg",
+      "alt": "江苏省 · 南京中山陵",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Jiong Sheng from London, United Kingdom · CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Hall_of_Sun_Yat-sen_Mausoleum.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "330000": [
+    {
+      "url": "/media/provinces/330000-1.jpg",
+      "alt": "浙江省 · 杭州西湖",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Louisa Salazar · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:West_Lake_-_Hangzhou,_China.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/330000-2.jpg",
+      "alt": "浙江省 · 乌镇",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Gisling · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E4%B9%8C%E9%95%87%E8%93%9D%E5%8D%B0%E8%8A%B1%E5%B8%83.JPG",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "340000": [
+    {
+      "url": "/media/provinces/340000-1.jpg",
+      "alt": "安徽省 · 黄山",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Huangshan_fengjing.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/340000-2.jpg",
+      "alt": "安徽省 · 宏村",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Michele · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E7%9C%81%E5%AE%8F%E6%9D%91%E9%A2%A8%E5%85%89.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "350000": [
+    {
+      "url": "/media/provinces/350000-1.jpg",
+      "alt": "福建省 · 厦门鼓浪屿",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Tiger@西北 · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E5%8E%A6%E9%97%A8%E9%BC%93%E6%B5%AA%E5%B1%BF%EF%BC%8C%E5%8E%A6%E9%97%A8%E6%95%85%E4%BA%8B_-_panoramio.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/350000-2.jpg",
+      "alt": "福建省 · 武夷山",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · 老过 · CC BY 2.5 cn",
+        "url": "https://commons.wikimedia.org/wiki/File:Wuyi_Mountains_Sea_of_clouds.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "360000": [
+    {
+      "url": "/media/provinces/360000-1.jpg",
+      "alt": "江西省 · 庐山",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · me (w:User:pfctdayelise) · CC BY-SA 2.5",
+        "url": "https://commons.wikimedia.org/wiki/File:Mount_Lushan_-_fog.JPG",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/360000-2.jpg",
+      "alt": "江西省 · 婺源",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · YaPEX · CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Wuyuan_jiangling.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "370000": [
+    {
+      "url": "/media/provinces/370000-2.jpg",
+      "alt": "山东省 · 青岛栈桥",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Antigng · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E6%A0%88%E6%A1%A5-20160719.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "410000": [
+    {
+      "url": "/media/provinces/410000-2.jpg",
+      "alt": "河南省 · 洛阳龙门石窟",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Rialfver\n\nOriginal uploader was Rialfver at nl.wikipedia · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Longmen_Grottoes_3.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "420000": [
+    {
+      "url": "/media/provinces/420000-2.jpg",
+      "alt": "湖北省 · 武当山",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Wudangshan_2003_10.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    },
+    {
+      "url": "/media/provinces/420000-1.jpg",
+      "alt": "湖北省 · 武汉黄鹤楼",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Kevintown · Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:%E9%BB%84%E9%B9%A4%E6%A5%BC%E7%9C%BA%E6%9C%9B%E6%AD%A6%E6%B1%89%E9%95%BF%E6%B1%9F%E5%A4%A7%E6%A1%A5.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    }
+  ],
+  "430000": [
+    {
+      "url": "/media/provinces/430000-1.jpg",
+      "alt": "湖南省 · 张家界",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · chensiyuan · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:1_zhangjiajie_huangshizhai_wulingyuan_panorama_2012.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    }
+  ],
+  "440000": [
+    {
+      "url": "/media/provinces/440000-1.jpg",
+      "alt": "广东省 · 广州塔",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Colin Zhu from Guangzhou, China · CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Canton_tower_in_asian_games_opening_ceremony.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/attractions/gd-danxiashan-official-20261112.jpg",
+      "alt": "广东省 · 丹霞山红色砂岩山体与绿色山林景观",
+      "source": {
+        "kind": "gov",
+        "title": "中华人民共和国文化和旅游部",
+        "url": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35007",
+        "accessed": "2026-11-12"
+      },
+      "isHero": false
+    }
+  ],
+  "450000": [
+    {
+      "url": "/media/provinces/450000-1.jpg",
+      "alt": "广西壮族自治区 · 桂林漓江",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Fanghong · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:LijiangRiver7.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/450000-2.jpg",
+      "alt": "广西壮族自治区 · 德天瀑布",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · jankgo · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Ban_Gioc_-_Detian_Falls2.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "460000": [
+    {
+      "url": "/media/provinces/460000-2.jpg",
+      "alt": "海南省 · 海南天涯海角",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Huangdan2060 · CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Tianya_Haijiao_020.JPG",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    },
+    {
+      "url": "/media/provinces/460000-1.jpg",
+      "alt": "海南省 · 三亚亚龙湾",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · User:czhongwu · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E5%8D%81%E4%B8%80%E9%BB%84%E9%87%91%E5%91%A8%E7%9A%84%E4%BA%9A%E9%BE%99%E6%B9%BE.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    }
+  ],
+  "500000": [
+    {
+      "url": "/media/provinces/500000-1.jpg",
+      "alt": "重庆市 · 重庆洪崖洞",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · 杨志强Zhiqiang · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E6%B2%A7%E7%99%BD%E8%B7%AF%E6%B4%AA%E5%B4%96%E6%B4%9E_-_panoramio.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/500000-2.jpg",
+      "alt": "重庆市 · 长江三峡",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Zbingo · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E6%B1%9F%E4%B8%89%E5%B3%A1%E6%9C%80%E7%BE%8E%E7%9A%84%E5%9C%B0%E6%96%B9-%E4%B8%89%E5%B3%A1%E4%BA%BA%E5%AE%B6.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "510000": [
+    {
+      "url": "/media/provinces/510000-1.jpg",
+      "alt": "四川省 · 九寨沟",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Chensiyuan · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    }
+  ],
+  "520000": [
+    {
+      "url": "/media/provinces/520000-1.jpg",
+      "alt": "贵州省 · 黄果树瀑布",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · No machine-readable author provided. Chenyun~commonswiki assumed (based on copyright claims). · CC BY-SA 2.5",
+        "url": "https://commons.wikimedia.org/wiki/File:%E9%BB%84%E6%9E%9C%E6%A0%91%E7%80%91%E5%B8%83.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/520000-2.jpg",
+      "alt": "贵州省 · 西江千户苗寨",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · sung ming whang · CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B1%9F%E5%8D%83%E6%88%B7%E8%8B%97%E5%AF%A8%EF%BC%88China%EF%BC%89.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "530000": [
+    {
+      "url": "/media/provinces/530000-1.jpg",
+      "alt": "云南省 · 丽江古城",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · chensiyuan · CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:1_lijiang_old_town_night.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/530000-2.jpg",
+      "alt": "云南省 · 大理洱海",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · wanghongliu · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%90%86%E6%B4%B1%E6%B5%B7_-_panoramio.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "540000": [
+    {
+      "url": "/media/provinces/540000-1.jpg",
+      "alt": "西藏自治区 · 布达拉宫",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · nathan · CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Chinese_stone_lion_at_the_entrance_to_the_Potala_Pallace.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/540000-2.jpg",
+      "alt": "西藏自治区 · 纳木错",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Peter Vigier · CC BY 2.5",
+        "url": "https://commons.wikimedia.org/wiki/File:Namtso-and-holy-rock.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "610000": [
+    {
+      "url": "/media/provinces/610000-1.jpg",
+      "alt": "陕西省 · 秦始皇兵马俑",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Gisling · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E5%A7%8B%E7%9A%87%E5%85%B5%E9%A9%AC%E4%BF%91%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/610000-2.jpg",
+      "alt": "陕西省 · 华山",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Micah Sittig from Changning District, Shanghai · CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Huashan_hospital_food.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "620000": [
+    {
+      "url": "/media/provinces/620000-1.jpg",
+      "alt": "甘肃省 · 敦煌莫高窟",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Kunwang1990 · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E6%95%A6%E7%85%8C%E8%8E%AB%E9%AB%98%E7%AA%9F.JPG",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    }
+  ],
+  "630000": [
+    {
+      "url": "/media/provinces/630000-1.jpg",
+      "alt": "青海省 · 青海湖",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Andreas Gruschke (Freiburg) · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:QinghaiHu1.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/630000-2.jpg",
+      "alt": "青海省 · 茶卡盐湖",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · sylvannus · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Chaka_Salt_Lake_%E8%8C%B6%E5%8D%A1%E7%9B%90%E6%B9%96_-_panoramio.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "640000": [
+    {
+      "url": "/media/provinces/640000-1.jpg",
+      "alt": "宁夏回族自治区 · 中卫沙坡头",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · 罗布泊 · CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E5%AE%81%E5%A4%8F%E4%B8%AD%E5%8D%AB%E5%B8%82%E6%B2%99%E5%9D%A1%E5%A4%B4%E5%8C%BA_China_Ningxia_Zhongwei_Shapotou_China_Xinji_-_panoramio.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    }
+  ],
+  "650000": [
+    {
+      "url": "/media/provinces/650000-1.jpg",
+      "alt": "新疆维吾尔自治区 · 天山天池",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · No machine-readable author provided. Yaoleilei assumed (based on copyright claims). · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Tianshan_tianchi.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    }
+  ],
+  "710000": [
+    {
+      "url": "/media/provinces/710000-1.jpg",
+      "alt": "台湾省 · 台北101",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Alton.arts at English Wikipedia · CC BY 2.5",
+        "url": "https://commons.wikimedia.org/wiki/File:101.portrait.altonthompson.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/710000-2.jpg",
+      "alt": "台湾省 · 日月潭",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · CC BY-SA 2.0 tw",
+        "url": "https://commons.wikimedia.org/wiki/File:Kandance2005_sun_moon_lake.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "810000": [
+    {
+      "url": "/media/provinces/810000-1.jpg",
+      "alt": "香港特别行政区 · 香港维多利亚港",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Diego Delso · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Vista_del_Puerto_de_Victoria_desde_Sky100,_Hong_Kong,_2013-08-09,_DD_10.JPG",
+        "accessed": "2026-08-18"
+      },
+      "isHero": true
+    },
+    {
+      "url": "/media/provinces/810000-2.jpg",
+      "alt": "香港特别行政区 · 香港太平山",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Fungenix · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:HK_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E5%A4%AA%E5%B9%B3%E5%B1%B1%E8%A1%97_Tai_Ping_Shan_Street_Joyce_-_shop_waiter_Jan-2012.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ],
+  "820000": [
+    {
+      "url": "/media/provinces/820000-2.jpg",
+      "alt": "澳门特别行政区 · 澳门旅游塔",
+      "source": {
+        "kind": "wiki",
+        "title": "Wikimedia/维基 · Iidxplus · CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Nightview_of_mtower.jpg",
+        "accessed": "2026-08-18"
+      },
+      "isHero": false
+    }
+  ]
+}

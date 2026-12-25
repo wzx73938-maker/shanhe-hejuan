@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "33038150",
+  "name": "高楼镇",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.28793,
+   27.76068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038151",
+  "name": "湖岭镇",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.39289,
+   27.90257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038152",
+  "name": "仙降街道",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.54755,
+   27.78687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038153",
+  "name": "陶山镇",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.49264,
+   27.84184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038154",
+  "name": "安阳街道",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.63984,
+   27.77703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038155",
+  "name": "北麂乡",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   121.19875,
+   27.62098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038156",
+  "name": "马屿镇",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.45776,
+   27.78167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038157",
+  "name": "上望街道",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.68804,
+   27.74974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038158",
+  "name": "南滨街道",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.63069,
+   27.72372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038159",
+  "name": "云周街道",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.58076,
+   27.78934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038160",
+  "name": "飞云街道",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.61988,
+   27.76093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038161",
+  "name": "汀田街道",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.69432,
+   27.79754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038162",
+  "name": "莘塍街道",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.67913,
+   27.77917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038163",
+  "name": "东山街道",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.64555,
+   27.76033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038164",
+  "name": "潘岱街道",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.59155,
+   27.83583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038165",
+  "name": "锦湖街道",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.63482,
+   27.78764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038166",
+  "name": "玉海街道",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.63777,
+   27.78197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038167",
+  "name": "曹村镇",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.45566,
+   27.73043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038168",
+  "name": "林川镇",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.44209,
+   27.91519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038169",
+  "name": "平阳坑镇",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.37446,
+   27.74644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038170",
+  "name": "芳庄乡",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.38479,
+   27.9219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038171",
+  "name": "桐浦镇",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.5599,
+   27.84975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038172",
+  "name": "塘下镇",
+  "parentDistrictAdcode": "330381",
+  "center": [
+   120.69395,
+   27.82121
+  ],
+  "radiusMeters": 3000
+ }
+]

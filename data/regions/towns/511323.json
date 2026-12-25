@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "51132350",
+  "name": "锦屏镇",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.38416,
+   31.03148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132351",
+  "name": "河舒镇",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.44071,
+   30.96322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132352",
+  "name": "罗家镇",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.56297,
+   30.8322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132353",
+  "name": "福德镇",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.65517,
+   30.86946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132354",
+  "name": "杨家镇",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.53649,
+   30.90592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132355",
+  "name": "徐家镇",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.43339,
+   31.19305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132356",
+  "name": "金甲乡",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.44892,
+   31.10172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132357",
+  "name": "相如街道",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.41525,
+   31.02834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132358",
+  "name": "利溪镇",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.35497,
+   30.95698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132359",
+  "name": "新园乡",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.39555,
+   30.90545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132360",
+  "name": "金溪镇",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.34548,
+   31.12478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132361",
+  "name": "银汉镇",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.59698,
+   30.7767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132362",
+  "name": "石孔乡",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.5615,
+   30.99378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132363",
+  "name": "睦坝镇",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.25252,
+   31.1317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132364",
+  "name": "巨龙镇",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.25322,
+   31.0664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132365",
+  "name": "龙蚕镇",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.3661,
+   30.88026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132366",
+  "name": "平头乡",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.3117,
+   31.18894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132367",
+  "name": "兴旺镇",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.45059,
+   30.81226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132368",
+  "name": "正源镇",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.25945,
+   30.99398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132369",
+  "name": "周口街道",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.41017,
+   31.03284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51132370",
+  "name": "鲜店乡",
+  "parentDistrictAdcode": "511323",
+  "center": [
+   106.34628,
+   31.22934
+  ],
+  "radiusMeters": 3000
+ }
+]

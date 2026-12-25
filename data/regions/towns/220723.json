@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "22072350",
+  "name": "大布苏镇",
+  "parentDistrictAdcode": "220723",
+  "center": [
+   123.64717,
+   44.86543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072351",
+  "name": "安字镇",
+  "parentDistrictAdcode": "220723",
+  "center": [
+   124.03923,
+   44.83481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072352",
+  "name": "赞字乡",
+  "parentDistrictAdcode": "220723",
+  "center": [
+   124.04512,
+   44.9054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072353",
+  "name": "水字镇",
+  "parentDistrictAdcode": "220723",
+  "center": [
+   123.88344,
+   45.09479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072354",
+  "name": "道字乡",
+  "parentDistrictAdcode": "220723",
+  "center": [
+   123.80569,
+   44.9195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072355",
+  "name": "让字镇",
+  "parentDistrictAdcode": "220723",
+  "center": [
+   124.26803,
+   45.03077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072356",
+  "name": "所字镇",
+  "parentDistrictAdcode": "220723",
+  "center": [
+   123.76409,
+   44.80633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072357",
+  "name": "严字乡",
+  "parentDistrictAdcode": "220723",
+  "center": [
+   123.91384,
+   44.84695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072358",
+  "name": "余字乡",
+  "parentDistrictAdcode": "220723",
+  "center": [
+   124.08301,
+   45.14309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072359",
+  "name": "荣业街道",
+  "parentDistrictAdcode": "220723",
+  "center": [
+   124.03602,
+   45.00096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072360",
+  "name": "驰誉街道",
+  "parentDistrictAdcode": "220723",
+  "center": [
+   124.01308,
+   44.99363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072361",
+  "name": "如松街道",
+  "parentDistrictAdcode": "220723",
+  "center": [
+   124.01254,
+   45.00603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22072362",
+  "name": "大布苏居委会",
+  "parentDistrictAdcode": "220723",
+  "center": [
+   123.64381,
+   44.86349
+  ],
+  "radiusMeters": 3000
+ }
+]

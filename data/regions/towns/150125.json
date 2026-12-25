@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "15012550",
+  "name": "大青山乡",
+  "parentDistrictAdcode": "150125",
+  "center": [
+   111.44339,
+   41.00331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012551",
+  "name": "西乌兰不浪镇",
+  "parentDistrictAdcode": "150125",
+  "center": [
+   110.96616,
+   41.11873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012552",
+  "name": "哈乐镇",
+  "parentDistrictAdcode": "150125",
+  "center": [
+   111.68154,
+   41.22499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012553",
+  "name": "德胜沟乡",
+  "parentDistrictAdcode": "150125",
+  "center": [
+   111.16278,
+   40.99999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012554",
+  "name": "二份子乡",
+  "parentDistrictAdcode": "150125",
+  "center": [
+   110.72619,
+   41.36381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012555",
+  "name": "耗赖山乡",
+  "parentDistrictAdcode": "150125",
+  "center": [
+   111.55078,
+   41.30749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012556",
+  "name": "哈拉合少乡",
+  "parentDistrictAdcode": "150125",
+  "center": [
+   110.92012,
+   40.97505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012557",
+  "name": "上秃亥乡",
+  "parentDistrictAdcode": "150125",
+  "center": [
+   111.30844,
+   41.18504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012558",
+  "name": "可可以力更镇",
+  "parentDistrictAdcode": "150125",
+  "center": [
+   111.457,
+   41.08583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012559",
+  "name": "西红山",
+  "parentDistrictAdcode": "150125",
+  "center": [
+   110.68148,
+   41.19604
+  ],
+  "radiusMeters": 3000
+ }
+]

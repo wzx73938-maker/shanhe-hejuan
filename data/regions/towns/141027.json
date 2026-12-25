@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "14102750",
+  "name": "槐埝乡",
+  "parentDistrictAdcode": "141027",
+  "center": [
+   111.71014,
+   35.92522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102751",
+  "name": "响水河镇",
+  "parentDistrictAdcode": "141027",
+  "center": [
+   111.77563,
+   35.92121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102752",
+  "name": "张庄镇",
+  "parentDistrictAdcode": "141027",
+  "center": [
+   111.83698,
+   35.95171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102753",
+  "name": "东张乡",
+  "parentDistrictAdcode": "141027",
+  "center": [
+   111.76555,
+   35.89726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102754",
+  "name": "寨圪塔乡",
+  "parentDistrictAdcode": "141027",
+  "center": [
+   112.10399,
+   35.88487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102755",
+  "name": "北王镇",
+  "parentDistrictAdcode": "141027",
+  "center": [
+   111.87754,
+   36.03559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102756",
+  "name": "天坛镇",
+  "parentDistrictAdcode": "141027",
+  "center": [
+   111.86515,
+   35.96812
+  ],
+  "radiusMeters": 3000
+ }
+]

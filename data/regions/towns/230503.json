@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "23050350",
+  "name": "北山街道",
+  "parentDistrictAdcode": "230503",
+  "center": [
+   131.15414,
+   46.58009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050351",
+  "name": "长胜乡",
+  "parentDistrictAdcode": "230503",
+  "center": [
+   131.15891,
+   46.58701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050352",
+  "name": "东山街道",
+  "parentDistrictAdcode": "230503",
+  "center": [
+   131.12943,
+   46.59991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050353",
+  "name": "南山街道",
+  "parentDistrictAdcode": "230503",
+  "center": [
+   131.14946,
+   46.55698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050354",
+  "name": "中山街道",
+  "parentDistrictAdcode": "230503",
+  "center": [
+   131.14704,
+   46.5661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050355",
+  "name": "西山街道",
+  "parentDistrictAdcode": "230503",
+  "center": [
+   131.06688,
+   46.59617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050356",
+  "name": "中心街道",
+  "parentDistrictAdcode": "230503",
+  "center": [
+   131.11203,
+   46.60128
+  ],
+  "radiusMeters": 3000
+ }
+]

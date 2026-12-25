@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "12011150",
+  "name": "津门湖街道",
+  "parentDistrictAdcode": "120111",
+  "center": [
+   117.20182,
+   39.04712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011151",
+  "name": "王稳庄镇",
+  "parentDistrictAdcode": "120111",
+  "center": [
+   117.26516,
+   38.89556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011152",
+  "name": "和苑街道",
+  "parentDistrictAdcode": "120111",
+  "center": [
+   117.10833,
+   39.15926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011153",
+  "name": "赤龙北街道",
+  "parentDistrictAdcode": "120111",
+  "center": [
+   117.26246,
+   39.00789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011154",
+  "name": "赤龙南街道",
+  "parentDistrictAdcode": "120111",
+  "center": [
+   117.26782,
+   39.00145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011155",
+  "name": "大寺镇",
+  "parentDistrictAdcode": "120111",
+  "center": [
+   117.24008,
+   39.02004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011156",
+  "name": "西营门街道",
+  "parentDistrictAdcode": "120111",
+  "center": [
+   117.09929,
+   39.16682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011157",
+  "name": "中北镇",
+  "parentDistrictAdcode": "120111",
+  "center": [
+   117.09098,
+   39.11584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011158",
+  "name": "张家窝镇",
+  "parentDistrictAdcode": "120111",
+  "center": [
+   117.04273,
+   39.05387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011159",
+  "name": "杨柳青镇",
+  "parentDistrictAdcode": "120111",
+  "center": [
+   117.0141,
+   39.12829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011160",
+  "name": "精武镇",
+  "parentDistrictAdcode": "120111",
+  "center": [
+   117.11471,
+   39.04325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011161",
+  "name": "辛口镇",
+  "parentDistrictAdcode": "120111",
+  "center": [
+   116.96909,
+   39.08942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12011162",
+  "name": "李七庄街道",
+  "parentDistrictAdcode": "120111",
+  "center": [
+   117.17182,
+   39.04338
+  ],
+  "radiusMeters": 3000
+ }
+]

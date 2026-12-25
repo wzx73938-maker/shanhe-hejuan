@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "37142550",
+  "name": "刘桥镇",
+  "parentDistrictAdcode": "371425",
+  "center": [
+   116.60327,
+   36.73819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142551",
+  "name": "表白寺镇",
+  "parentDistrictAdcode": "371425",
+  "center": [
+   116.92936,
+   36.87745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142552",
+  "name": "潘店镇",
+  "parentDistrictAdcode": "371425",
+  "center": [
+   116.46407,
+   36.63203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142553",
+  "name": "胡官屯镇",
+  "parentDistrictAdcode": "371425",
+  "center": [
+   116.58668,
+   36.55915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142554",
+  "name": "焦庙镇",
+  "parentDistrictAdcode": "371425",
+  "center": [
+   116.65357,
+   36.65523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142555",
+  "name": "赵官镇",
+  "parentDistrictAdcode": "371425",
+  "center": [
+   116.55423,
+   36.50689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142556",
+  "name": "马集镇",
+  "parentDistrictAdcode": "371425",
+  "center": [
+   116.53666,
+   36.45159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142557",
+  "name": "大黄乡",
+  "parentDistrictAdcode": "371425",
+  "center": [
+   116.77888,
+   36.98066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142558",
+  "name": "宣章屯镇",
+  "parentDistrictAdcode": "371425",
+  "center": [
+   116.79952,
+   36.93844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142559",
+  "name": "安头乡",
+  "parentDistrictAdcode": "371425",
+  "center": [
+   116.84065,
+   36.89603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142560",
+  "name": "仁里集镇",
+  "parentDistrictAdcode": "371425",
+  "center": [
+   116.47616,
+   36.54729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142561",
+  "name": "华店镇",
+  "parentDistrictAdcode": "371425",
+  "center": [
+   116.66225,
+   36.79593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142562",
+  "name": "祝阿镇",
+  "parentDistrictAdcode": "371425",
+  "center": [
+   116.76997,
+   36.73989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142563",
+  "name": "晏城街道",
+  "parentDistrictAdcode": "371425",
+  "center": [
+   116.76647,
+   36.79945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142564",
+  "name": "晏北街道",
+  "parentDistrictAdcode": "371425",
+  "center": [
+   116.77459,
+   36.80487
+  ],
+  "radiusMeters": 3000
+ }
+]

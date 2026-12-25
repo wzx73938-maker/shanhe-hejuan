@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14110250",
+  "name": "信义镇",
+  "parentDistrictAdcode": "141102",
+  "center": [
+   111.2952,
+   37.55586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14110251",
+  "name": "城北街道",
+  "parentDistrictAdcode": "141102",
+  "center": [
+   111.15187,
+   37.5554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14110252",
+  "name": "田家会街道",
+  "parentDistrictAdcode": "141102",
+  "center": [
+   111.2123,
+   37.52926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14110253",
+  "name": "西属巴街道",
+  "parentDistrictAdcode": "141102",
+  "center": [
+   111.14229,
+   37.59944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14110254",
+  "name": "枣林乡",
+  "parentDistrictAdcode": "141102",
+  "center": [
+   111.06272,
+   37.55499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14110255",
+  "name": "坪头乡",
+  "parentDistrictAdcode": "141102",
+  "center": [
+   111.00464,
+   37.69762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14110256",
+  "name": "吴城镇",
+  "parentDistrictAdcode": "141102",
+  "center": [
+   111.47312,
+   37.43041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14110257",
+  "name": "滨河街道",
+  "parentDistrictAdcode": "141102",
+  "center": [
+   111.17575,
+   37.5258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14110258",
+  "name": "凤山街道",
+  "parentDistrictAdcode": "141102",
+  "center": [
+   111.14026,
+   37.52491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14110259",
+  "name": "交口街道",
+  "parentDistrictAdcode": "141102",
+  "center": [
+   111.10105,
+   37.49236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14110260",
+  "name": "莲花池街道",
+  "parentDistrictAdcode": "141102",
+  "center": [
+   111.12813,
+   37.5019
+  ],
+  "radiusMeters": 3000
+ }
+]

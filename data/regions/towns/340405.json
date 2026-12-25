@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "34040550",
+  "name": "山王镇",
+  "parentDistrictAdcode": "340405",
+  "center": [
+   116.81496,
+   32.66284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040551",
+  "name": "新庄孜",
+  "parentDistrictAdcode": "340405",
+  "center": [
+   116.84254,
+   32.62758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040552",
+  "name": "土坝孜",
+  "parentDistrictAdcode": "340405",
+  "center": [
+   116.84961,
+   32.61773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040553",
+  "name": "毕家岗",
+  "parentDistrictAdcode": "340405",
+  "center": [
+   116.83311,
+   32.64506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34040554",
+  "name": "八公山镇",
+  "parentDistrictAdcode": "340405",
+  "center": [
+   116.84759,
+   32.61948
+  ],
+  "radiusMeters": 3000
+ }
+]

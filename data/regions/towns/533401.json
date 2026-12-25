@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "53340150",
+  "name": "小中甸镇",
+  "parentDistrictAdcode": "533401",
+  "center": [
+   99.81332,
+   27.5541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53340151",
+  "name": "五境乡",
+  "parentDistrictAdcode": "533401",
+  "center": [
+   99.46137,
+   27.69815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53340152",
+  "name": "东旺乡",
+  "parentDistrictAdcode": "533401",
+  "center": [
+   99.68714,
+   28.57358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53340153",
+  "name": "格咱乡",
+  "parentDistrictAdcode": "533401",
+  "center": [
+   99.73319,
+   28.20842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53340154",
+  "name": "虎跳峡镇",
+  "parentDistrictAdcode": "533401",
+  "center": [
+   100.05179,
+   27.18324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53340155",
+  "name": "上江乡",
+  "parentDistrictAdcode": "533401",
+  "center": [
+   99.65337,
+   27.37168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53340156",
+  "name": "金江镇",
+  "parentDistrictAdcode": "533401",
+  "center": [
+   99.83861,
+   27.15162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53340157",
+  "name": "洛吉乡",
+  "parentDistrictAdcode": "533401",
+  "center": [
+   100.20713,
+   27.79323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53340158",
+  "name": "尼西乡",
+  "parentDistrictAdcode": "533401",
+  "center": [
+   99.50676,
+   28.04604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53340159",
+  "name": "三坝纳西族乡",
+  "parentDistrictAdcode": "533401",
+  "center": [
+   100.03881,
+   27.50336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53340160",
+  "name": "建塘镇 རྒྱལ་ཐང་གྲོང་བརྡལ།",
+  "parentDistrictAdcode": "533401",
+  "center": [
+   99.70869,
+   27.79901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53340161",
+  "name": "香格里拉经济开发区",
+  "parentDistrictAdcode": "533401",
+  "center": [
+   100.07405,
+   27.04945
+  ],
+  "radiusMeters": 3000
+ }
+]

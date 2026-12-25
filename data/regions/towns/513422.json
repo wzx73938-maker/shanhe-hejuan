@@ -1,0 +1,282 @@
+[
+ {
+  "adcode": "51342250",
+  "name": "乔瓦镇",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   101.28025,
+   27.9266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342251",
+  "name": "东朗乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   100.67533,
+   28.84981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342252",
+  "name": "麦日乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   100.59126,
+   28.72659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342253",
+  "name": "博科乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   100.9288,
+   28.13188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342254",
+  "name": "固增苗族乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   100.86389,
+   28.28082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342255",
+  "name": "沙湾乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   100.91453,
+   28.50214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342256",
+  "name": "水洛镇",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   100.6582,
+   28.28344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342257",
+  "name": "唐央乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   100.88943,
+   28.74871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342258",
+  "name": "瓦厂镇",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   100.84369,
+   28.14444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342259",
+  "name": "依吉乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   100.5492,
+   27.92125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342260",
+  "name": "俄亚纳西族乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   100.38162,
+   27.92979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342261",
+  "name": "宁朗乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   100.50956,
+   28.05174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342262",
+  "name": "屋脚蒙古族乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   100.74897,
+   27.9591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342263",
+  "name": "茶布朗镇",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   100.86839,
+   28.53997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342264",
+  "name": "三桷垭乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   101.491,
+   28.08477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342265",
+  "name": "卡拉乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   101.3502,
+   28.33539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342266",
+  "name": "雅砻江镇",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   101.2258,
+   28.58924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342267",
+  "name": "李子坪乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   101.22184,
+   27.98859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342268",
+  "name": "白碉苗族乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   101.46052,
+   28.0503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342269",
+  "name": "克尔乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   101.02104,
+   28.04794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342270",
+  "name": "项脚蒙古族乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   101.36056,
+   27.8983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342271",
+  "name": "列瓦镇",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   101.26707,
+   27.83943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342272",
+  "name": "后所乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   101.12919,
+   27.85946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342273",
+  "name": "西秋乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   101.08794,
+   27.95469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342274",
+  "name": "博窝乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   101.12577,
+   28.77469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342275",
+  "name": "牦牛坪乡",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   100.99913,
+   27.93239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342276",
+  "name": "乔瓦社区",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   101.27868,
+   27.93176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342277",
+  "name": "倮波",
+  "parentDistrictAdcode": "513422",
+  "center": [
+   101.60766,
+   28.31555
+  ],
+  "radiusMeters": 3000
+ }
+]

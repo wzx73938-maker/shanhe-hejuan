@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "53032550",
+  "name": "大河镇",
+  "parentDistrictAdcode": "530325",
+  "center": [
+   104.29991,
+   25.55023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032551",
+  "name": "营上镇",
+  "parentDistrictAdcode": "530325",
+  "center": [
+   104.32365,
+   25.47795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032552",
+  "name": "富村镇",
+  "parentDistrictAdcode": "530325",
+  "center": [
+   104.4592,
+   25.36854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032553",
+  "name": "黄泥河镇",
+  "parentDistrictAdcode": "530325",
+  "center": [
+   104.70246,
+   25.26851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032554",
+  "name": "古敢水族乡",
+  "parentDistrictAdcode": "530325",
+  "center": [
+   104.79921,
+   25.21858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032555",
+  "name": "墨红镇",
+  "parentDistrictAdcode": "530325",
+  "center": [
+   104.15373,
+   25.37529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032556",
+  "name": "后所镇",
+  "parentDistrictAdcode": "530325",
+  "center": [
+   104.29623,
+   25.79902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032557",
+  "name": "老厂镇",
+  "parentDistrictAdcode": "530325",
+  "center": [
+   104.52478,
+   25.22339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032558",
+  "name": "胜境街道",
+  "parentDistrictAdcode": "530325",
+  "center": [
+   104.16837,
+   25.70571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032559",
+  "name": "十八连山镇",
+  "parentDistrictAdcode": "530325",
+  "center": [
+   104.57583,
+   25.1335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032560",
+  "name": "中安街道",
+  "parentDistrictAdcode": "530325",
+  "center": [
+   104.25466,
+   25.66324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032561",
+  "name": "竹园镇",
+  "parentDistrictAdcode": "530325",
+  "center": [
+   104.30724,
+   25.40851
+  ],
+  "radiusMeters": 3000
+ }
+]

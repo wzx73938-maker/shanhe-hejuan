@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "54032650",
+  "name": "然乌镇",
+  "parentDistrictAdcode": "540326",
+  "center": [
+   96.75121,
+   29.50272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032651",
+  "name": "林卡乡",
+  "parentDistrictAdcode": "540326",
+  "center": [
+   97.16927,
+   30.00612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032652",
+  "name": "邦达镇",
+  "parentDistrictAdcode": "540326",
+  "center": [
+   97.293,
+   30.20767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032653",
+  "name": "白玛镇",
+  "parentDistrictAdcode": "540326",
+  "center": [
+   96.92301,
+   30.05485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032654",
+  "name": "拉根乡",
+  "parentDistrictAdcode": "540326",
+  "center": [
+   97.01562,
+   30.03087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032655",
+  "name": "吉达乡",
+  "parentDistrictAdcode": "540326",
+  "center": [
+   96.67617,
+   29.91393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032656",
+  "name": "集中乡",
+  "parentDistrictAdcode": "540326",
+  "center": [
+   97.2412,
+   30.34157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032657",
+  "name": "郭庆乡",
+  "parentDistrictAdcode": "540326",
+  "center": [
+   96.84146,
+   30.73321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032658",
+  "name": "益庆乡",
+  "parentDistrictAdcode": "540326",
+  "center": [
+   97.10326,
+   30.54923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032659",
+  "name": "卡瓦白庆乡",
+  "parentDistrictAdcode": "540326",
+  "center": [
+   97.09973,
+   30.22037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032660",
+  "name": "拥乡",
+  "parentDistrictAdcode": "540326",
+  "center": [
+   96.48492,
+   30.43607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032661",
+  "name": "同卡镇",
+  "parentDistrictAdcode": "540326",
+  "center": [
+   96.62989,
+   30.5545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032662",
+  "name": "夏里乡",
+  "parentDistrictAdcode": "540326",
+  "center": [
+   96.56416,
+   30.35491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032663",
+  "name": "瓦乡",
+  "parentDistrictAdcode": "540326",
+  "center": [
+   96.62452,
+   30.24208
+  ],
+  "radiusMeters": 3000
+ }
+]

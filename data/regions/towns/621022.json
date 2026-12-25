@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "62102250",
+  "name": "罗山川乡",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   106.94131,
+   36.79566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102251",
+  "name": "洪德镇",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   107.1873,
+   36.77007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102252",
+  "name": "虎洞镇",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   106.98035,
+   36.55
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102253",
+  "name": "小南沟乡",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   106.82381,
+   36.62441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102254",
+  "name": "车道镇",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   106.73959,
+   36.4007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102255",
+  "name": "芦家湾乡",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   106.59243,
+   36.37447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102256",
+  "name": "毛井镇",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   106.61072,
+   36.46425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102257",
+  "name": "南湫乡",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   106.70974,
+   36.90831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102258",
+  "name": "演武乡",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   107.08047,
+   36.15743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102259",
+  "name": "合道镇",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   107.1933,
+   36.29869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102260",
+  "name": "曲子镇",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   107.5188,
+   36.29208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102261",
+  "name": "八珠乡",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   107.55913,
+   36.54519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102262",
+  "name": "樊家川镇",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   107.46724,
+   36.5804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102263",
+  "name": "木钵镇",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   107.44249,
+   36.44637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102264",
+  "name": "耿湾乡",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   107.26275,
+   36.88156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102265",
+  "name": "山城乡",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   107.0325,
+   36.95805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102266",
+  "name": "甜水镇",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   106.78914,
+   37.14895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102267",
+  "name": "秦团庄乡",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   107.17886,
+   37.05829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102268",
+  "name": "天池乡",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   107.3219,
+   36.23723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102269",
+  "name": "环城镇",
+  "parentDistrictAdcode": "621022",
+  "center": [
+   107.30053,
+   36.5789
+  ],
+  "radiusMeters": 3000
+ }
+]

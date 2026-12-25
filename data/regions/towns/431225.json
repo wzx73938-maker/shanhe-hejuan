@@ -1,0 +1,252 @@
+[
+ {
+  "adcode": "43122550",
+  "name": "林城镇",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.722,
+   26.87066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122551",
+  "name": "堡子镇",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.77892,
+   26.9845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122552",
+  "name": "金子岩乡",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   110.00413,
+   26.71815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122553",
+  "name": "金龙",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.83756,
+   27.00488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122554",
+  "name": "若水镇",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.97642,
+   26.99765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122555",
+  "name": "团河镇",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.94664,
+   26.86915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122556",
+  "name": "高椅乡",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   110.01689,
+   26.94882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122557",
+  "name": "沙溪乡",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.92744,
+   26.77496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122558",
+  "name": "连山乡",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.70903,
+   26.80043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122559",
+  "name": "岩头",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.76563,
+   26.83324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122560",
+  "name": "坪村镇",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.74439,
+   26.95018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122561",
+  "name": "洒溪",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.83054,
+   26.92867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122562",
+  "name": "炮团乡",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.53475,
+   26.87503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122563",
+  "name": "广坪镇",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.62762,
+   26.7827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122564",
+  "name": "漠滨乡",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.55777,
+   27.06636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122565",
+  "name": "朗江镇",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.61719,
+   26.95048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122566",
+  "name": "青朗乡",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.62332,
+   26.90481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122567",
+  "name": "蒲稳乡",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.56643,
+   26.94952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122568",
+  "name": "地灵乡",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.59938,
+   26.7244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122569",
+  "name": "王家坪",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.99888,
+   26.83149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122570",
+  "name": "长寨",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   110.05027,
+   26.88381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122571",
+  "name": "黄茅",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.98659,
+   27.07165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122572",
+  "name": "肖家",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.92526,
+   27.10434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122573",
+  "name": "宝田乡",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.66987,
+   27.01797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43122574",
+  "name": "马鞍镇",
+  "parentDistrictAdcode": "431225",
+  "center": [
+   109.74656,
+   27.05025
+  ],
+  "radiusMeters": 3000
+ }
+]

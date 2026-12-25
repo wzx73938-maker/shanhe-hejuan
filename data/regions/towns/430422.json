@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "43042250",
+  "name": "车江街道",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.5829,
+   26.76886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042251",
+  "name": "栗江镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.49273,
+   26.59253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042252",
+  "name": "硫市镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.46209,
+   26.70741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042253",
+  "name": "近尾洲镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.40827,
+   26.58233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042254",
+  "name": "宝盖镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   113.00442,
+   26.71998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042255",
+  "name": "花桥镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   113.00052,
+   26.82546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042256",
+  "name": "岐山镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.24643,
+   26.84387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042257",
+  "name": "泉湖镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.29116,
+   26.84183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042258",
+  "name": "谭子山镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.33759,
+   26.83651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042259",
+  "name": "三塘镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.49177,
+   26.86677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042260",
+  "name": "茶市镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.75815,
+   26.76385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042261",
+  "name": "冠市镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.89136,
+   26.71153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042262",
+  "name": "廖田镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.76547,
+   26.67095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042263",
+  "name": "向阳桥街道",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.73067,
+   26.71477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042264",
+  "name": "云集街道",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.67171,
+   26.73983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042265",
+  "name": "江口镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.87194,
+   26.66866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042266",
+  "name": "洪山镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.86091,
+   26.83074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042267",
+  "name": "泉溪镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.7471,
+   26.86849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042268",
+  "name": "柞市镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.3059,
+   26.73193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042269",
+  "name": "茅市镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.35852,
+   26.6907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042270",
+  "name": "铁丝塘镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.8979,
+   26.90428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042271",
+  "name": "相市乡",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.81717,
+   26.6979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042272",
+  "name": "松江镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.57193,
+   26.59717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042273",
+  "name": "咸塘镇",
+  "parentDistrictAdcode": "430422",
+  "center": [
+   112.71354,
+   26.9264
+  ],
+  "radiusMeters": 3000
+ }
+]

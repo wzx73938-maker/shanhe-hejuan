@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "14072750",
+  "name": "峪口乡",
+  "parentDistrictAdcode": "140727",
+  "center": [
+   112.47196,
+   37.3145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072751",
+  "name": "城赵镇",
+  "parentDistrictAdcode": "140727",
+  "center": [
+   112.27498,
+   37.37281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072752",
+  "name": "来远镇",
+  "parentDistrictAdcode": "140727",
+  "center": [
+   112.5172,
+   37.17183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072753",
+  "name": "古县镇",
+  "parentDistrictAdcode": "140727",
+  "center": [
+   112.39462,
+   37.31487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072754",
+  "name": "东观镇",
+  "parentDistrictAdcode": "140727",
+  "center": [
+   112.4492,
+   37.3875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072755",
+  "name": "贾令镇",
+  "parentDistrictAdcode": "140727",
+  "center": [
+   112.35858,
+   37.41467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072756",
+  "name": "昭馀镇",
+  "parentDistrictAdcode": "140727",
+  "center": [
+   112.3238,
+   37.36324
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "13040250",
+  "name": "北张庄镇",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.4644,
+   36.5568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040251",
+  "name": "滏东街道",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.51181,
+   36.59384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040252",
+  "name": "火磨街道",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.48022,
+   36.6008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040253",
+  "name": "陵园路街道",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.48927,
+   36.60101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040254",
+  "name": "罗城头街道",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.50236,
+   36.57698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040255",
+  "name": "贸东街道",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.4881,
+   36.59477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040256",
+  "name": "贸西街道",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.47914,
+   36.59393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040257",
+  "name": "农林路街道",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.48766,
+   36.58979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040258",
+  "name": "渚河路街道",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.4994,
+   36.59274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040259",
+  "name": "冀南新区",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.3934,
+   36.46493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040260",
+  "name": "花官营乡",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.44386,
+   36.50748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040261",
+  "name": "光禄镇",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.36212,
+   36.42866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040262",
+  "name": "高臾镇",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.41982,
+   36.42316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040263",
+  "name": "辛庄营乡",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.46337,
+   36.45372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040264",
+  "name": "马头镇",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.43222,
+   36.4742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040265",
+  "name": "台城乡",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.42293,
+   36.50562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040266",
+  "name": "代召乡",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.60355,
+   36.58597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040267",
+  "name": "河沙镇镇",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.586,
+   36.52034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040268",
+  "name": "南堡乡",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.51917,
+   36.55626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040269",
+  "name": "光明路街道",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.50059,
+   36.59921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040270",
+  "name": "盛和路街道",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.4772,
+   36.5777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040271",
+  "name": "浴新南街道",
+  "parentDistrictAdcode": "130402",
+  "center": [
+   114.48268,
+   36.5753
+  ],
+  "radiusMeters": 3000
+ }
+]

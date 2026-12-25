@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "45102750",
+  "name": "泗城镇",
+  "parentDistrictAdcode": "451027",
+  "center": [
+   106.56566,
+   24.34612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102751",
+  "name": "伶站乡",
+  "parentDistrictAdcode": "451027",
+  "center": [
+   106.59842,
+   24.16441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102752",
+  "name": "逻楼镇",
+  "parentDistrictAdcode": "451027",
+  "center": [
+   106.81386,
+   24.39193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102753",
+  "name": "沙里乡",
+  "parentDistrictAdcode": "451027",
+  "center": [
+   106.82131,
+   24.24566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102754",
+  "name": "下甲镇",
+  "parentDistrictAdcode": "451027",
+  "center": [
+   106.63545,
+   24.28835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102755",
+  "name": "加尤镇",
+  "parentDistrictAdcode": "451027",
+  "center": [
+   106.6652,
+   24.50515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102756",
+  "name": "玉洪乡",
+  "parentDistrictAdcode": "451027",
+  "center": [
+   106.53482,
+   24.50832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102757",
+  "name": "朝里乡",
+  "parentDistrictAdcode": "451027",
+  "center": [
+   106.50453,
+   24.24028
+  ],
+  "radiusMeters": 3000
+ }
+]

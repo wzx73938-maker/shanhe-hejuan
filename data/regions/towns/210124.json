@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "21012450",
+  "name": "包家屯镇",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   122.94336,
+   42.47768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012451",
+  "name": "叶茂台镇",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   122.88773,
+   42.32758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012452",
+  "name": "丁家房镇",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.18672,
+   42.3439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012453",
+  "name": "登仕堡子镇",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.12799,
+   42.28806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012454",
+  "name": "秀水河子镇",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.02989,
+   42.35712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012455",
+  "name": "四家子乡",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.17422,
+   42.50031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012456",
+  "name": "双台子乡",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.18813,
+   42.41052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012457",
+  "name": "龙山街道",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.29641,
+   42.45156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012458",
+  "name": "三面船镇",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.30474,
+   42.19786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012459",
+  "name": "和平乡",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.60742,
+   42.63849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012460",
+  "name": "柏家沟镇",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.61665,
+   42.55954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012461",
+  "name": "大孤家子镇",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.38417,
+   42.32676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012462",
+  "name": "冯贝堡镇",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.46207,
+   42.31554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012463",
+  "name": "依牛堡子镇",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.36471,
+   42.20746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012464",
+  "name": "十间房镇",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.40222,
+   42.4241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012465",
+  "name": "孟家镇",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.42894,
+   42.54985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012466",
+  "name": "卧牛石乡",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.05843,
+   42.52357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012467",
+  "name": "慈恩寺乡",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.3421,
+   42.55792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21012468",
+  "name": "吉祥街道",
+  "parentDistrictAdcode": "210124",
+  "center": [
+   123.43045,
+   42.50276
+  ],
+  "radiusMeters": 3000
+ }
+]

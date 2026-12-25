@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "35012450",
+  "name": "白樟镇",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.81128,
+   26.17841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012451",
+  "name": "白中镇",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.74246,
+   26.13286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012452",
+  "name": "坂东镇",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.77238,
+   26.10916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012453",
+  "name": "池园镇",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.68293,
+   26.09472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012454",
+  "name": "金沙镇",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.70631,
+   26.1809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012455",
+  "name": "三溪乡",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.81767,
+   26.1067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012456",
+  "name": "上莲乡",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.65292,
+   26.03818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012457",
+  "name": "省璜镇",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.73081,
+   25.98715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012458",
+  "name": "塔庄镇",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.77476,
+   26.05056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012459",
+  "name": "云龙乡",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.8379,
+   26.17024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012460",
+  "name": "东桥镇",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.89852,
+   26.37083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012461",
+  "name": "桔林乡",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.77343,
+   26.39814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012462",
+  "name": "下祝乡",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.99457,
+   26.49002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012463",
+  "name": "雄江镇",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.75632,
+   26.32625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012464",
+  "name": "梅溪镇",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.88421,
+   26.20504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012465",
+  "name": "梅城镇",
+  "parentDistrictAdcode": "350124",
+  "center": [
+   118.86217,
+   26.21863
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "13098150",
+  "name": "郝村镇",
+  "parentDistrictAdcode": "130981",
+  "center": [
+   116.31557,
+   38.11524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098151",
+  "name": "齐桥镇",
+  "parentDistrictAdcode": "130981",
+  "center": [
+   116.51165,
+   38.15299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098152",
+  "name": "西辛店乡",
+  "parentDistrictAdcode": "130981",
+  "center": [
+   116.1428,
+   37.9597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098153",
+  "name": "四营镇",
+  "parentDistrictAdcode": "130981",
+  "center": [
+   116.21857,
+   38.00581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098154",
+  "name": "富镇",
+  "parentDistrictAdcode": "130981",
+  "center": [
+   116.14673,
+   38.03047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098155",
+  "name": "交河镇",
+  "parentDistrictAdcode": "130981",
+  "center": [
+   116.2901,
+   38.01993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098156",
+  "name": "营子镇",
+  "parentDistrictAdcode": "130981",
+  "center": [
+   116.45327,
+   38.15984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098157",
+  "name": "寺门村镇",
+  "parentDistrictAdcode": "130981",
+  "center": [
+   116.40662,
+   38.09458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098158",
+  "name": "王武庄乡",
+  "parentDistrictAdcode": "130981",
+  "center": [
+   116.46413,
+   38.03012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098159",
+  "name": "洼里王镇",
+  "parentDistrictAdcode": "130981",
+  "center": [
+   116.48382,
+   38.08826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098160",
+  "name": "文庙镇",
+  "parentDistrictAdcode": "130981",
+  "center": [
+   116.60857,
+   38.17371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098161",
+  "name": "泊镇",
+  "parentDistrictAdcode": "130981",
+  "center": [
+   116.61357,
+   38.08194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098162",
+  "name": "解放街道",
+  "parentDistrictAdcode": "130981",
+  "center": [
+   116.58007,
+   38.07808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098163",
+  "name": "河东街道",
+  "parentDistrictAdcode": "130981",
+  "center": [
+   116.58013,
+   38.06886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13098164",
+  "name": "鼓楼街道",
+  "parentDistrictAdcode": "130981",
+  "center": [
+   116.57423,
+   38.06881
+  ],
+  "radiusMeters": 3000
+ }
+]

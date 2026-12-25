@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "14052550",
+  "name": "金村镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.92612,
+   35.5079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052551",
+  "name": "柳树口镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   113.09505,
+   35.43919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052552",
+  "name": "周村镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.62599,
+   35.47463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052553",
+  "name": "南岭镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.68154,
+   35.42628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052554",
+  "name": "川底镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.68321,
+   35.52608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052555",
+  "name": "高都镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.95722,
+   35.59738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052556",
+  "name": "巴公镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.89208,
+   35.61742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052557",
+  "name": "晋庙铺镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.84811,
+   35.33187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052558",
+  "name": "山河镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.77188,
+   35.32375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052559",
+  "name": "犁川镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.76063,
+   35.37833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052560",
+  "name": "大箕镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.80319,
+   35.40167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052561",
+  "name": "大东沟镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.70949,
+   35.56304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052562",
+  "name": "下村镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.74211,
+   35.6467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052563",
+  "name": "大阳镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.79524,
+   35.6651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052564",
+  "name": "北义城镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.95665,
+   35.63829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052565",
+  "name": "南村镇",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.79889,
+   35.46376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052566",
+  "name": "晋普山",
+  "parentDistrictAdcode": "140525",
+  "center": [
+   112.79173,
+   35.43539
+  ],
+  "radiusMeters": 3000
+ }
+]

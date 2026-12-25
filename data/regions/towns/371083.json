@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "37108350",
+  "name": "崖子镇",
+  "parentDistrictAdcode": "371083",
+  "center": [
+   121.3109,
+   37.08597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108351",
+  "name": "下初镇",
+  "parentDistrictAdcode": "371083",
+  "center": [
+   121.60971,
+   37.03367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108352",
+  "name": "冯家镇",
+  "parentDistrictAdcode": "371083",
+  "center": [
+   121.68896,
+   37.03378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108353",
+  "name": "诸往镇",
+  "parentDistrictAdcode": "371083",
+  "center": [
+   121.3796,
+   36.97935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108354",
+  "name": "育黎镇",
+  "parentDistrictAdcode": "371083",
+  "center": [
+   121.43584,
+   37.01829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108355",
+  "name": "乳山口镇",
+  "parentDistrictAdcode": "371083",
+  "center": [
+   121.50953,
+   36.87128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108356",
+  "name": "海阳所镇",
+  "parentDistrictAdcode": "371083",
+  "center": [
+   121.6199,
+   36.81426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108357",
+  "name": "白沙滩镇",
+  "parentDistrictAdcode": "371083",
+  "center": [
+   121.65666,
+   36.84582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108358",
+  "name": "午极镇",
+  "parentDistrictAdcode": "371083",
+  "center": [
+   121.48637,
+   37.06621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108359",
+  "name": "徐家镇",
+  "parentDistrictAdcode": "371083",
+  "center": [
+   121.76621,
+   36.91361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108360",
+  "name": "南黄镇",
+  "parentDistrictAdcode": "371083",
+  "center": [
+   121.79392,
+   36.97429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108361",
+  "name": "城区街道",
+  "parentDistrictAdcode": "371083",
+  "center": [
+   121.54099,
+   36.91672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108362",
+  "name": "夏村镇",
+  "parentDistrictAdcode": "371083",
+  "center": [
+   121.54636,
+   36.91216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108363",
+  "name": "乳山寨镇",
+  "parentDistrictAdcode": "371083",
+  "center": [
+   121.4551,
+   36.88676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37108364",
+  "name": "大孤山镇",
+  "parentDistrictAdcode": "371083",
+  "center": [
+   121.63513,
+   36.91873
+  ],
+  "radiusMeters": 3000
+ }
+]

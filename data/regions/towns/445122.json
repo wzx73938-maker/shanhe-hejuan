@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "44512250",
+  "name": "柘林镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   117.09479,
+   23.57572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512251",
+  "name": "浮山镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.89658,
+   23.8541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512252",
+  "name": "汤溪镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.86873,
+   23.89482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512253",
+  "name": "黄冈镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   117.00578,
+   23.66576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512254",
+  "name": "海山镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.95128,
+   23.53099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512255",
+  "name": "钱东镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.9193,
+   23.66883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512256",
+  "name": "汫洲镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.94075,
+   23.62225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512257",
+  "name": "饶洋镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.88348,
+   24.10259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512258",
+  "name": "上饶镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.90999,
+   24.14631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512259",
+  "name": "建饶镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.91352,
+   24.01566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512260",
+  "name": "三饶镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.83157,
+   23.98277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512261",
+  "name": "新丰镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.85836,
+   24.04772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512262",
+  "name": "新塘镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.7907,
+   23.94025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512263",
+  "name": "大埕镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   117.14569,
+   23.6072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512264",
+  "name": "所城镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   117.11286,
+   23.61129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512265",
+  "name": "东山镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.93723,
+   23.90083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512266",
+  "name": "高堂镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.94069,
+   23.70674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512267",
+  "name": "联饶镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.9854,
+   23.72756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512268",
+  "name": "新圩镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.9465,
+   23.80593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512269",
+  "name": "樟溪镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.89163,
+   23.74069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44512270",
+  "name": "浮滨镇",
+  "parentDistrictAdcode": "445122",
+  "center": [
+   116.87699,
+   23.8522
+  ],
+  "radiusMeters": 3000
+ }
+]

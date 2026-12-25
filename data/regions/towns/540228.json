@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "54022850",
+  "name": "洛江镇",
+  "parentDistrictAdcode": "540228",
+  "center": [
+   89.26264,
+   29.1056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022851",
+  "name": "巴扎乡",
+  "parentDistrictAdcode": "540228",
+  "center": [
+   89.14379,
+   29.17347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022852",
+  "name": "嘎东镇",
+  "parentDistrictAdcode": "540228",
+  "center": [
+   89.18122,
+   29.20918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022853",
+  "name": "强堆乡",
+  "parentDistrictAdcode": "540228",
+  "center": [
+   89.36763,
+   29.08671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022854",
+  "name": "曲奴乡",
+  "parentDistrictAdcode": "540228",
+  "center": [
+   89.19801,
+   29.06096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022855",
+  "name": "杜琼乡",
+  "parentDistrictAdcode": "540228",
+  "center": [
+   89.25103,
+   29.03367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022856",
+  "name": "玛乡",
+  "parentDistrictAdcode": "540228",
+  "center": [
+   89.10944,
+   28.97957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022857",
+  "name": "者下乡",
+  "parentDistrictAdcode": "540228",
+  "center": [
+   88.96355,
+   28.93533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022858",
+  "name": "嘎普乡",
+  "parentDistrictAdcode": "540228",
+  "center": [
+   89.14199,
+   28.76199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022859",
+  "name": "旺丹乡",
+  "parentDistrictAdcode": "540228",
+  "center": [
+   89.1581,
+   28.87002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54022860",
+  "name": "东喜乡",
+  "parentDistrictAdcode": "540228",
+  "center": [
+   89.12218,
+   28.64517
+  ],
+  "radiusMeters": 3000
+ }
+]

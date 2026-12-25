@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13102550",
+  "name": "平舒镇",
+  "parentDistrictAdcode": "131025",
+  "center": [
+   116.64034,
+   38.69423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102551",
+  "name": "广安镇",
+  "parentDistrictAdcode": "131025",
+  "center": [
+   116.52908,
+   38.62676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102552",
+  "name": "权村镇",
+  "parentDistrictAdcode": "131025",
+  "center": [
+   116.53078,
+   38.565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102553",
+  "name": "旺村镇",
+  "parentDistrictAdcode": "131025",
+  "center": [
+   116.68017,
+   38.80165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102554",
+  "name": "北魏镇",
+  "parentDistrictAdcode": "131025",
+  "center": [
+   116.39653,
+   38.63973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102555",
+  "name": "留各庄镇",
+  "parentDistrictAdcode": "131025",
+  "center": [
+   116.51152,
+   38.56302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102556",
+  "name": "南赵扶镇",
+  "parentDistrictAdcode": "131025",
+  "center": [
+   116.7095,
+   38.68589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102557",
+  "name": "臧屯镇",
+  "parentDistrictAdcode": "131025",
+  "center": [
+   116.62382,
+   38.6254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102558",
+  "name": "里坦镇",
+  "parentDistrictAdcode": "131025",
+  "center": [
+   116.59496,
+   38.51131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102559",
+  "name": "大尚屯镇",
+  "parentDistrictAdcode": "131025",
+  "center": [
+   116.49899,
+   38.68619
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "52018150",
+  "name": "卫城镇",
+  "parentDistrictAdcode": "520181",
+  "center": [
+   106.35012,
+   26.76179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52018151",
+  "name": "新店镇",
+  "parentDistrictAdcode": "520181",
+  "center": [
+   106.22517,
+   26.82155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52018152",
+  "name": "站街镇",
+  "parentDistrictAdcode": "520181",
+  "center": [
+   106.36195,
+   26.63417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52018153",
+  "name": "犁倭镇",
+  "parentDistrictAdcode": "520181",
+  "center": [
+   106.29164,
+   26.63032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52018154",
+  "name": "流长乡",
+  "parentDistrictAdcode": "520181",
+  "center": [
+   106.21943,
+   26.66889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52018155",
+  "name": "王庄乡",
+  "parentDistrictAdcode": "520181",
+  "center": [
+   106.29304,
+   26.77773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52018156",
+  "name": "暗流镇",
+  "parentDistrictAdcode": "520181",
+  "center": [
+   106.35861,
+   26.81084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52018157",
+  "name": "麦格",
+  "parentDistrictAdcode": "520181",
+  "center": [
+   106.46569,
+   26.70283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52018158",
+  "name": "红枫湖镇",
+  "parentDistrictAdcode": "520181",
+  "center": [
+   106.46559,
+   26.54988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52018159",
+  "name": "巢凤街道",
+  "parentDistrictAdcode": "520181",
+  "center": [
+   106.48824,
+   26.5399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52018160",
+  "name": "滨湖街道",
+  "parentDistrictAdcode": "520181",
+  "center": [
+   106.47213,
+   26.58132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52018161",
+  "name": "青龙山街道",
+  "parentDistrictAdcode": "520181",
+  "center": [
+   106.46202,
+   26.54981
+  ],
+  "radiusMeters": 3000
+ }
+]

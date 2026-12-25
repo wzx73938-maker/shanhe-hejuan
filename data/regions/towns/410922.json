@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41092250",
+  "name": "马庄桥镇",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   115.08005,
+   35.82678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092251",
+  "name": "瓦屋头镇",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   115.3064,
+   35.84657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092252",
+  "name": "六塔镇",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   115.2633,
+   35.84251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092253",
+  "name": "阳邵镇",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   114.99609,
+   36.03477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092254",
+  "name": "大屯乡",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   115.06924,
+   35.94577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092255",
+  "name": "固城乡",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   115.04364,
+   35.86129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092256",
+  "name": "古城乡",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   115.08891,
+   35.98233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092257",
+  "name": "韩村镇",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   115.02985,
+   35.9169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092258",
+  "name": "高堡乡",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   115.1683,
+   35.96447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092259",
+  "name": "巩营乡",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   115.33218,
+   35.98102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092260",
+  "name": "仙庄镇",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   115.31164,
+   35.94246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092261",
+  "name": "马村乡",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   115.22192,
+   35.95294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092262",
+  "name": "双庙乡",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   115.17489,
+   35.81998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092263",
+  "name": "大流乡",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   115.12018,
+   35.99005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092264",
+  "name": "纸房乡",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   115.20078,
+   35.88712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092265",
+  "name": "柳格镇",
+  "parentDistrictAdcode": "410922",
+  "center": [
+   115.13814,
+   35.84264
+  ],
+  "radiusMeters": 3000
+ }
+]

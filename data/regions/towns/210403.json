@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "21040350",
+  "name": "章党镇",
+  "parentDistrictAdcode": "210403",
+  "center": [
+   124.13587,
+   41.91872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040351",
+  "name": "哈达镇",
+  "parentDistrictAdcode": "210403",
+  "center": [
+   124.14809,
+   41.97469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040352",
+  "name": "搭连街道",
+  "parentDistrictAdcode": "210403",
+  "center": [
+   124.01919,
+   41.86188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040353",
+  "name": "东洲街道",
+  "parentDistrictAdcode": "210403",
+  "center": [
+   124.05037,
+   41.86595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040354",
+  "name": "老虎台街道",
+  "parentDistrictAdcode": "210403",
+  "center": [
+   123.94894,
+   41.83478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040355",
+  "name": "龙凤街道",
+  "parentDistrictAdcode": "210403",
+  "center": [
+   124.01143,
+   41.8427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040356",
+  "name": "碾盘乡",
+  "parentDistrictAdcode": "210403",
+  "center": [
+   124.04655,
+   41.80066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040357",
+  "name": "平山街道",
+  "parentDistrictAdcode": "210403",
+  "center": [
+   123.93375,
+   41.83331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040358",
+  "name": "兰山乡",
+  "parentDistrictAdcode": "210403",
+  "center": [
+   124.08584,
+   41.81052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040359",
+  "name": "万新街道",
+  "parentDistrictAdcode": "210403",
+  "center": [
+   123.96474,
+   41.84522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040360",
+  "name": "新屯街道",
+  "parentDistrictAdcode": "210403",
+  "center": [
+   123.98107,
+   41.83781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040361",
+  "name": "章党街道",
+  "parentDistrictAdcode": "210403",
+  "center": [
+   124.08089,
+   41.91447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21040362",
+  "name": "张甸街道",
+  "parentDistrictAdcode": "210403",
+  "center": [
+   124.05462,
+   41.81811
+  ],
+  "radiusMeters": 3000
+ }
+]

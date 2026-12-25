@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "43042450",
+  "name": "草市镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   113.19351,
+   26.90293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042451",
+  "name": "杨桥镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   113.13562,
+   27.16271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042452",
+  "name": "荣桓镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   113.1478,
+   27.10329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042453",
+  "name": "高湖镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   113.17683,
+   26.96031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042454",
+  "name": "洣水镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   112.9508,
+   27.08431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042455",
+  "name": "吴集镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   112.95739,
+   27.0683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042456",
+  "name": "甘溪镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   113.03128,
+   27.07448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042457",
+  "name": "霞流镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   112.83048,
+   27.0643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042458",
+  "name": "白莲镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   113.0291,
+   27.21252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042459",
+  "name": "石湾镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   112.95482,
+   27.29586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042460",
+  "name": "新塘镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   112.88529,
+   27.21764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042461",
+  "name": "南湾乡",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   113.14251,
+   26.80266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042462",
+  "name": "蓬源镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   113.20662,
+   27.21197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042463",
+  "name": "大浦镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   112.78039,
+   26.99251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042464",
+  "name": "石滩乡",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   112.8456,
+   26.93625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042465",
+  "name": "杨林镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   113.13077,
+   26.94257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042466",
+  "name": "大桥镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   112.99676,
+   27.3561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43042467",
+  "name": "三樟镇",
+  "parentDistrictAdcode": "430424",
+  "center": [
+   112.92846,
+   27.37235
+  ],
+  "radiusMeters": 3000
+ }
+]

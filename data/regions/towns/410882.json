@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "41088250",
+  "name": "山王庄镇",
+  "parentDistrictAdcode": "410882",
+  "center": [
+   112.97814,
+   35.19436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088251",
+  "name": "西万镇",
+  "parentDistrictAdcode": "410882",
+  "center": [
+   112.94126,
+   35.18938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088252",
+  "name": "常平乡",
+  "parentDistrictAdcode": "410882",
+  "center": [
+   112.93399,
+   35.24054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088253",
+  "name": "西向镇",
+  "parentDistrictAdcode": "410882",
+  "center": [
+   112.87405,
+   35.16356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088254",
+  "name": "紫陵镇",
+  "parentDistrictAdcode": "410882",
+  "center": [
+   112.79818,
+   35.1709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088255",
+  "name": "柏香镇",
+  "parentDistrictAdcode": "410882",
+  "center": [
+   112.7762,
+   35.07172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088256",
+  "name": "崇义镇",
+  "parentDistrictAdcode": "410882",
+  "center": [
+   112.85107,
+   35.01143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088257",
+  "name": "怀庆街道",
+  "parentDistrictAdcode": "410882",
+  "center": [
+   112.94558,
+   35.09606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088258",
+  "name": "覃怀街道",
+  "parentDistrictAdcode": "410882",
+  "center": [
+   112.95205,
+   35.0839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088259",
+  "name": "沁园街道",
+  "parentDistrictAdcode": "410882",
+  "center": [
+   112.93681,
+   35.08378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088260",
+  "name": "太行街道",
+  "parentDistrictAdcode": "410882",
+  "center": [
+   112.92784,
+   35.09848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088261",
+  "name": "王曲乡",
+  "parentDistrictAdcode": "410882",
+  "center": [
+   112.84709,
+   35.12056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088262",
+  "name": "王召乡",
+  "parentDistrictAdcode": "410882",
+  "center": [
+   112.97717,
+   35.05633
+  ],
+  "radiusMeters": 3000
+ }
+]

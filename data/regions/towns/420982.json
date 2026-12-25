@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "42098250",
+  "name": "陈店乡",
+  "parentDistrictAdcode": "420982",
+  "center": [
+   113.82366,
+   31.26614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098251",
+  "name": "洑水镇",
+  "parentDistrictAdcode": "420982",
+  "center": [
+   113.69783,
+   31.33389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098252",
+  "name": "接官乡",
+  "parentDistrictAdcode": "420982",
+  "center": [
+   113.76015,
+   31.43271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098253",
+  "name": "李店镇",
+  "parentDistrictAdcode": "420982",
+  "center": [
+   113.76369,
+   31.21389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098254",
+  "name": "赵棚镇",
+  "parentDistrictAdcode": "420982",
+  "center": [
+   113.85422,
+   31.411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098255",
+  "name": "雷公镇",
+  "parentDistrictAdcode": "420982",
+  "center": [
+   113.51668,
+   31.29273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098256",
+  "name": "府城街道",
+  "parentDistrictAdcode": "420982",
+  "center": [
+   113.69939,
+   31.281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098257",
+  "name": "辛榨乡",
+  "parentDistrictAdcode": "420982",
+  "center": [
+   113.63505,
+   31.11431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098258",
+  "name": "巡店镇",
+  "parentDistrictAdcode": "420982",
+  "center": [
+   113.63951,
+   31.15956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098259",
+  "name": "南城街道",
+  "parentDistrictAdcode": "420982",
+  "center": [
+   113.70018,
+   31.20588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098260",
+  "name": "棠棣镇",
+  "parentDistrictAdcode": "420982",
+  "center": [
+   113.59234,
+   31.23673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098261",
+  "name": "木梓乡",
+  "parentDistrictAdcode": "420982",
+  "center": [
+   113.5533,
+   31.22892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098262",
+  "name": "烟店镇",
+  "parentDistrictAdcode": "420982",
+  "center": [
+   113.57651,
+   31.33239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098263",
+  "name": "孛畈镇",
+  "parentDistrictAdcode": "420982",
+  "center": [
+   113.52521,
+   31.38964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42098264",
+  "name": "王义贞镇",
+  "parentDistrictAdcode": "420982",
+  "center": [
+   113.38761,
+   31.32721
+  ],
+  "radiusMeters": 3000
+ }
+]

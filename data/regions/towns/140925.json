@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "14092550",
+  "name": "涔山乡",
+  "parentDistrictAdcode": "140925",
+  "center": [
+   112.08645,
+   38.86772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092551",
+  "name": "东寨镇",
+  "parentDistrictAdcode": "140925",
+  "center": [
+   112.10621,
+   38.80654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092552",
+  "name": "宁化镇",
+  "parentDistrictAdcode": "140925",
+  "center": [
+   112.10942,
+   38.7006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092553",
+  "name": "怀道乡",
+  "parentDistrictAdcode": "140925",
+  "center": [
+   112.24763,
+   38.67636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092554",
+  "name": "石家庄镇",
+  "parentDistrictAdcode": "140925",
+  "center": [
+   112.02259,
+   38.57599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092555",
+  "name": "西马坊乡",
+  "parentDistrictAdcode": "140925",
+  "center": [
+   112.02277,
+   38.66619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092556",
+  "name": "阳方口镇",
+  "parentDistrictAdcode": "140925",
+  "center": [
+   112.33686,
+   39.10696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092557",
+  "name": "薛家洼乡",
+  "parentDistrictAdcode": "140925",
+  "center": [
+   112.45065,
+   39.05139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092558",
+  "name": "余庄乡",
+  "parentDistrictAdcode": "140925",
+  "center": [
+   112.21265,
+   38.90838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092559",
+  "name": "迭台寺乡",
+  "parentDistrictAdcode": "140925",
+  "center": [
+   112.20841,
+   38.80958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092560",
+  "name": "东马坊乡",
+  "parentDistrictAdcode": "140925",
+  "center": [
+   112.33432,
+   38.67938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092561",
+  "name": "凤凰镇",
+  "parentDistrictAdcode": "140925",
+  "center": [
+   112.31548,
+   39.00655
+  ],
+  "radiusMeters": 3000
+ }
+]

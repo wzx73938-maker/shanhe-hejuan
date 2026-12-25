@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "33112350",
+  "name": "大柘镇",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   119.11179,
+   28.52978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112351",
+  "name": "妙高街道",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   119.27082,
+   28.59657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112352",
+  "name": "三仁乡",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   119.22136,
+   28.57298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112353",
+  "name": "新路湾镇",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   119.25771,
+   28.70048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112354",
+  "name": "北界镇",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   119.22557,
+   28.76039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112355",
+  "name": "金竹镇",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   119.04218,
+   28.61246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112356",
+  "name": "石练镇",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   119.06382,
+   28.5001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112357",
+  "name": "垵口乡",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   119.17863,
+   28.41009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112358",
+  "name": "蔡源乡",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   118.94405,
+   28.43914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112359",
+  "name": "黄沙腰镇",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   118.82582,
+   28.41526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112360",
+  "name": "焦滩乡",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   118.98668,
+   28.44709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112361",
+  "name": "龙洋乡",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   118.94475,
+   28.30407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112362",
+  "name": "王村口镇",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   118.98566,
+   28.35436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112363",
+  "name": "柘岱口乡",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   118.7924,
+   28.37162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112364",
+  "name": "应村乡",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   119.16443,
+   28.70172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112365",
+  "name": "濂竹乡",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   119.43059,
+   28.612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112366",
+  "name": "高坪乡",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   119.07218,
+   28.70888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112367",
+  "name": "湖山乡",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   119.01137,
+   28.58259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112368",
+  "name": "西畈乡",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   118.81154,
+   28.49686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112369",
+  "name": "云峰街道",
+  "parentDistrictAdcode": "331123",
+  "center": [
+   119.38267,
+   28.63619
+  ],
+  "radiusMeters": 3000
+ }
+]

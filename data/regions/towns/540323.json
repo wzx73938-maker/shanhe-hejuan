@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "54032350",
+  "name": "宾达乡",
+  "parentDistrictAdcode": "540323",
+  "center": [
+   96.79979,
+   31.11242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032351",
+  "name": "卡玛多乡",
+  "parentDistrictAdcode": "540323",
+  "center": [
+   96.47434,
+   31.15825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032352",
+  "name": "岗色乡",
+  "parentDistrictAdcode": "540323",
+  "center": [
+   96.17599,
+   31.55488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032353",
+  "name": "长毛岭乡",
+  "parentDistrictAdcode": "540323",
+  "center": [
+   96.35365,
+   31.34746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032354",
+  "name": "吉多乡",
+  "parentDistrictAdcode": "540323",
+  "center": [
+   96.31656,
+   31.69398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032355",
+  "name": "伊日乡",
+  "parentDistrictAdcode": "540323",
+  "center": [
+   96.57236,
+   31.57976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032356",
+  "name": "尚卡乡",
+  "parentDistrictAdcode": "540323",
+  "center": [
+   96.73941,
+   31.57362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032357",
+  "name": "类乌齐镇",
+  "parentDistrictAdcode": "540323",
+  "center": [
+   96.50492,
+   31.36861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032358",
+  "name": "甲桑卡乡",
+  "parentDistrictAdcode": "540323",
+  "center": [
+   96.31668,
+   31.81781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032359",
+  "name": "桑多镇",
+  "parentDistrictAdcode": "540323",
+  "center": [
+   96.59842,
+   31.22835
+  ],
+  "radiusMeters": 3000
+ }
+]

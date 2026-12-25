@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "21021150",
+  "name": "南关岭街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.59365,
+   39.01561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021151",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.54796,
+   38.92377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021152",
+  "name": "凌水街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.52258,
+   38.8774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021153",
+  "name": "营城子街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.38703,
+   38.98534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021154",
+  "name": "辛寨子街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.51995,
+   38.96212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021155",
+  "name": "革镇堡街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.53347,
+   39.00764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021156",
+  "name": "大连湾街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.70285,
+   39.03873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021157",
+  "name": "椒金山街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.6032,
+   38.97298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021158",
+  "name": "周水子街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.57126,
+   38.94979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021159",
+  "name": "甘井子街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.64065,
+   38.98245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021160",
+  "name": "机场街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.54641,
+   38.9579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021161",
+  "name": "泡崖街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.54833,
+   38.97947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021162",
+  "name": "泉水街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.61573,
+   39.00686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021163",
+  "name": "兴华街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.57609,
+   38.97172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021164",
+  "name": "中华路街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.58371,
+   38.9947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021165",
+  "name": "大连华侨果树农场",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.42676,
+   38.9652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021166",
+  "name": "七贤岭街道",
+  "parentDistrictAdcode": "210211",
+  "center": [
+   121.51221,
+   38.85876
+  ],
+  "radiusMeters": 3000
+ }
+]

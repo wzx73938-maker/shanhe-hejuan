@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "14010950",
+  "name": "王化街道",
+  "parentDistrictAdcode": "140109",
+  "center": [
+   112.35653,
+   37.89715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010951",
+  "name": "西铭街道",
+  "parentDistrictAdcode": "140109",
+  "center": [
+   112.43927,
+   37.8634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010952",
+  "name": "小井峪街道",
+  "parentDistrictAdcode": "140109",
+  "center": [
+   112.4978,
+   37.85046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010953",
+  "name": "白家庄街道",
+  "parentDistrictAdcode": "140109",
+  "center": [
+   112.43573,
+   37.83704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010954",
+  "name": "长风西街街道",
+  "parentDistrictAdcode": "140109",
+  "center": [
+   112.5255,
+   37.82503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010955",
+  "name": "东社街道",
+  "parentDistrictAdcode": "140109",
+  "center": [
+   112.46266,
+   37.88936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010956",
+  "name": "杜儿坪街道",
+  "parentDistrictAdcode": "140109",
+  "center": [
+   112.42056,
+   37.84137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010957",
+  "name": "和平街道",
+  "parentDistrictAdcode": "140109",
+  "center": [
+   112.49154,
+   37.87006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010958",
+  "name": "南寒街道",
+  "parentDistrictAdcode": "140109",
+  "center": [
+   112.46093,
+   37.85305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010959",
+  "name": "千峰街道",
+  "parentDistrictAdcode": "140109",
+  "center": [
+   112.51444,
+   37.86271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010960",
+  "name": "神堂沟街道",
+  "parentDistrictAdcode": "140109",
+  "center": [
+   112.46854,
+   37.82037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010961",
+  "name": "万柏林街道",
+  "parentDistrictAdcode": "140109",
+  "center": [
+   112.50829,
+   37.88653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010962",
+  "name": "下元街道",
+  "parentDistrictAdcode": "140109",
+  "center": [
+   112.52363,
+   37.84873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010963",
+  "name": "兴华街道",
+  "parentDistrictAdcode": "140109",
+  "center": [
+   112.52549,
+   37.8751
+  ],
+  "radiusMeters": 3000
+ }
+]

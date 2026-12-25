@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51030450",
+  "name": "大山铺镇",
+  "parentDistrictAdcode": "510304",
+  "center": [
+   104.82371,
+   29.38969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030451",
+  "name": "牛佛镇",
+  "parentDistrictAdcode": "510304",
+  "center": [
+   105.02464,
+   29.37613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030452",
+  "name": "凤凰街道",
+  "parentDistrictAdcode": "510304",
+  "center": [
+   104.73855,
+   29.33477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030453",
+  "name": "凉高山街道",
+  "parentDistrictAdcode": "510304",
+  "center": [
+   104.80527,
+   29.38519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030454",
+  "name": "新民镇",
+  "parentDistrictAdcode": "510304",
+  "center": [
+   104.77351,
+   29.3957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030455",
+  "name": "团结镇",
+  "parentDistrictAdcode": "510304",
+  "center": [
+   104.8081,
+   29.40847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030456",
+  "name": "龙井街道",
+  "parentDistrictAdcode": "510304",
+  "center": [
+   104.77874,
+   29.36185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030457",
+  "name": "大安街道",
+  "parentDistrictAdcode": "510304",
+  "center": [
+   104.78444,
+   29.36947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030458",
+  "name": "马冲口街道",
+  "parentDistrictAdcode": "510304",
+  "center": [
+   104.76942,
+   29.37126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030459",
+  "name": "回龙镇",
+  "parentDistrictAdcode": "510304",
+  "center": [
+   105.04696,
+   29.30266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030460",
+  "name": "何市镇",
+  "parentDistrictAdcode": "510304",
+  "center": [
+   104.92892,
+   29.38611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030461",
+  "name": "新店镇",
+  "parentDistrictAdcode": "510304",
+  "center": [
+   104.94661,
+   29.34279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030462",
+  "name": "庙坝镇",
+  "parentDistrictAdcode": "510304",
+  "center": [
+   105.06109,
+   29.43714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030463",
+  "name": "三多寨镇",
+  "parentDistrictAdcode": "510304",
+  "center": [
+   104.87537,
+   29.44992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030464",
+  "name": "永嘉",
+  "parentDistrictAdcode": "510304",
+  "center": [
+   104.99654,
+   29.42422
+  ],
+  "radiusMeters": 3000
+ }
+]

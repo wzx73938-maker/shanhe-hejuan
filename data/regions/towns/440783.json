@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "44078350",
+  "name": "西宁里",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.70077,
+   22.35724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078351",
+  "name": "果园",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.70373,
+   22.3568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078352",
+  "name": "三埠街道",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.6907,
+   22.35176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078353",
+  "name": "赤坎镇",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.59289,
+   22.32156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078354",
+  "name": "墩和",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.65479,
+   22.37156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078355",
+  "name": "潮溪",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.65573,
+   22.37209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078356",
+  "name": "河清",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.65308,
+   22.36945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078357",
+  "name": "陈边",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.65757,
+   22.36944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078358",
+  "name": "长沙街道",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.67924,
+   22.38413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078359",
+  "name": "沙湾",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.72804,
+   22.40688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078360",
+  "name": "水口镇",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.77329,
+   22.44327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078361",
+  "name": "蚬冈镇",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.53596,
+   22.26513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078362",
+  "name": "赤水镇",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.58904,
+   22.13909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078363",
+  "name": "金鸡镇",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.48969,
+   22.15797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078364",
+  "name": "沙塘镇",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.58959,
+   22.45036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078365",
+  "name": "马冈镇",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.49796,
+   22.47225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078366",
+  "name": "大沙镇",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.35545,
+   22.51288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078367",
+  "name": "塘口镇",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.61932,
+   22.3706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078368",
+  "name": "月山镇",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.72995,
+   22.47315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078369",
+  "name": "百合镇",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.54684,
+   22.31207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078370",
+  "name": "苍城镇",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.55715,
+   22.4749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078371",
+  "name": "龙胜镇",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.45931,
+   22.53577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078372",
+  "name": "古社",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.65126,
+   22.36749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078373",
+  "name": "高安里",
+  "parentDistrictAdcode": "440783",
+  "center": [
+   112.70357,
+   22.34667
+  ],
+  "radiusMeters": 3000
+ }
+]

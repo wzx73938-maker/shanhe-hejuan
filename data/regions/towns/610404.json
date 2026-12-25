@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "61040450",
+  "name": "窑店街道",
+  "parentDistrictAdcode": "610404",
+  "center": [
+   108.8596,
+   34.40684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040451",
+  "name": "渭城街道",
+  "parentDistrictAdcode": "610404",
+  "center": [
+   108.77824,
+   34.37326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040452",
+  "name": "底张街道",
+  "parentDistrictAdcode": "610404",
+  "center": [
+   108.78208,
+   34.4239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040453",
+  "name": "周陵街道",
+  "parentDistrictAdcode": "610404",
+  "center": [
+   108.73136,
+   34.40457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040454",
+  "name": "北杜街道",
+  "parentDistrictAdcode": "610404",
+  "center": [
+   108.73828,
+   34.46151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040455",
+  "name": "正阳街道",
+  "parentDistrictAdcode": "610404",
+  "center": [
+   108.93034,
+   34.42186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040456",
+  "name": "秦汉新城",
+  "parentDistrictAdcode": "610404",
+  "center": [
+   108.84878,
+   34.39117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040457",
+  "name": "空港新城",
+  "parentDistrictAdcode": "610404",
+  "center": [
+   108.73223,
+   34.41825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040458",
+  "name": "中山街道",
+  "parentDistrictAdcode": "610404",
+  "center": [
+   108.73134,
+   34.3335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040459",
+  "name": "新兴路街道",
+  "parentDistrictAdcode": "610404",
+  "center": [
+   108.73173,
+   34.34259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040460",
+  "name": "文汇路街道",
+  "parentDistrictAdcode": "610404",
+  "center": [
+   108.72702,
+   34.34987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040461",
+  "name": "渭阳街道",
+  "parentDistrictAdcode": "610404",
+  "center": [
+   108.7261,
+   34.353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61040462",
+  "name": "人民路街道",
+  "parentDistrictAdcode": "610404",
+  "center": [
+   108.71629,
+   34.33462
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "23080350",
+  "name": "保卫街道",
+  "parentDistrictAdcode": "230803",
+  "center": [
+   130.36137,
+   46.81162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23080351",
+  "name": "长安街道",
+  "parentDistrictAdcode": "230803",
+  "center": [
+   130.35033,
+   46.80459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23080352",
+  "name": "建设街道",
+  "parentDistrictAdcode": "230803",
+  "center": [
+   130.34201,
+   46.81554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23080353",
+  "name": "桥南街道",
+  "parentDistrictAdcode": "230803",
+  "center": [
+   130.36572,
+   46.80605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23080354",
+  "name": "西林街道",
+  "parentDistrictAdcode": "230803",
+  "center": [
+   130.35887,
+   46.81876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23080355",
+  "name": "西南岗街道",
+  "parentDistrictAdcode": "230803",
+  "center": [
+   130.3649,
+   46.79285
+  ],
+  "radiusMeters": 3000
+ }
+]

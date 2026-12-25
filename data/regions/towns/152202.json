@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "15220250",
+  "name": "林海街道",
+  "parentDistrictAdcode": "152202",
+  "center": [
+   119.87849,
+   47.30116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220251",
+  "name": "白狼镇",
+  "parentDistrictAdcode": "152202",
+  "center": [
+   120.10528,
+   47.06093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220252",
+  "name": "明水河镇",
+  "parentDistrictAdcode": "152202",
+  "center": [
+   120.80998,
+   46.71536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220253",
+  "name": "伊尔施街道",
+  "parentDistrictAdcode": "152202",
+  "center": [
+   119.82153,
+   47.28603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220254",
+  "name": "天池镇",
+  "parentDistrictAdcode": "152202",
+  "center": [
+   120.41845,
+   47.29583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220255",
+  "name": "温泉街道",
+  "parentDistrictAdcode": "152202",
+  "center": [
+   119.94153,
+   47.17844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220256",
+  "name": "五岔沟镇",
+  "parentDistrictAdcode": "152202",
+  "center": [
+   120.314,
+   46.77214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220257",
+  "name": "新城街道",
+  "parentDistrictAdcode": "152202",
+  "center": [
+   119.85773,
+   47.29483
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "53042450",
+  "name": "盘溪镇",
+  "parentDistrictAdcode": "530424",
+  "center": [
+   103.1003,
+   24.22264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042451",
+  "name": "华溪镇",
+  "parentDistrictAdcode": "530424",
+  "center": [
+   103.01954,
+   24.05854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042452",
+  "name": "宁州街道",
+  "parentDistrictAdcode": "530424",
+  "center": [
+   102.9289,
+   24.18875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042453",
+  "name": "青龙镇",
+  "parentDistrictAdcode": "530424",
+  "center": [
+   102.98355,
+   24.43729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042454",
+  "name": "通红甸彝族苗族乡",
+  "parentDistrictAdcode": "530424",
+  "center": [
+   103.07192,
+   24.33332
+  ],
+  "radiusMeters": 3000
+ }
+]

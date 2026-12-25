@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "37032150",
+  "name": "荆家镇",
+  "parentDistrictAdcode": "370321",
+  "center": [
+   117.9889,
+   37.0506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032151",
+  "name": "马桥镇",
+  "parentDistrictAdcode": "370321",
+  "center": [
+   117.90977,
+   37.04105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032152",
+  "name": "田庄镇",
+  "parentDistrictAdcode": "370321",
+  "center": [
+   117.99491,
+   36.99768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032153",
+  "name": "新城镇",
+  "parentDistrictAdcode": "370321",
+  "center": [
+   117.94478,
+   36.95422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032154",
+  "name": "起凤镇",
+  "parentDistrictAdcode": "370321",
+  "center": [
+   118.10599,
+   37.06551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032155",
+  "name": "唐山镇",
+  "parentDistrictAdcode": "370321",
+  "center": [
+   118.0494,
+   36.96329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032156",
+  "name": "果里镇",
+  "parentDistrictAdcode": "370321",
+  "center": [
+   118.08842,
+   36.90661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032157",
+  "name": "索镇街道",
+  "parentDistrictAdcode": "370321",
+  "center": [
+   118.11144,
+   36.95915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032158",
+  "name": "少海街道",
+  "parentDistrictAdcode": "370321",
+  "center": [
+   118.09517,
+   36.95724
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "32131150",
+  "name": "仰化镇",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.47773,
+   33.82444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131151",
+  "name": "皂河镇",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.11455,
+   34.03451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131152",
+  "name": "陆集街道",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.38842,
+   33.88304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131153",
+  "name": "大兴镇",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.50022,
+   33.90152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131154",
+  "name": "关庙镇",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.52437,
+   33.94306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131155",
+  "name": "来龙镇",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.49475,
+   34.04385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131156",
+  "name": "新庄镇",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.45863,
+   33.96375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131157",
+  "name": "曹集乡",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.39658,
+   33.99528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131158",
+  "name": "井头街道",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.30534,
+   33.99519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131159",
+  "name": "宿迁高新技术产业开发区",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.33332,
+   33.89858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131160",
+  "name": "宿迁电子商务产业园区",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.35171,
+   33.95495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131161",
+  "name": "下相街道",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.35211,
+   33.89659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131162",
+  "name": "顺河街道",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.35864,
+   33.93142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131163",
+  "name": "豫新街道",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.32257,
+   33.95926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131164",
+  "name": "晓店街道",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.30784,
+   34.0662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131165",
+  "name": "嶂山林场",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.32724,
+   34.04516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131166",
+  "name": "宿迁生态化工科技产业园",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.37013,
+   34.1063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131167",
+  "name": "塘湖",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.36889,
+   34.03312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131168",
+  "name": "张家港宿豫工业园区",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.37338,
+   33.9254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131169",
+  "name": "湖滨新区",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.28879,
+   34.05109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32131170",
+  "name": "宿豫现代农业产业园区",
+  "parentDistrictAdcode": "321311",
+  "center": [
+   118.42407,
+   33.96024
+  ],
+  "radiusMeters": 3000
+ }
+]

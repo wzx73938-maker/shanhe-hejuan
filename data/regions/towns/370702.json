@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "37070250",
+  "name": "望留街道",
+  "parentDistrictAdcode": "370702",
+  "center": [
+   119.04302,
+   36.65551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070251",
+  "name": "城关街道",
+  "parentDistrictAdcode": "370702",
+  "center": [
+   119.10031,
+   36.71362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070252",
+  "name": "于河街道",
+  "parentDistrictAdcode": "370702",
+  "center": [
+   119.03193,
+   36.75228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070253",
+  "name": "北城街道",
+  "parentDistrictAdcode": "370702",
+  "center": [
+   119.10452,
+   36.76968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070254",
+  "name": "北关街道",
+  "parentDistrictAdcode": "370702",
+  "center": [
+   119.08864,
+   36.72552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070255",
+  "name": "潍坊经济区",
+  "parentDistrictAdcode": "370702",
+  "center": [
+   119.10284,
+   36.76963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070256",
+  "name": "南关街道",
+  "parentDistrictAdcode": "370702",
+  "center": [
+   119.10377,
+   36.70479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37070257",
+  "name": "西关街道",
+  "parentDistrictAdcode": "370702",
+  "center": [
+   119.09444,
+   36.71664
+  ],
+  "radiusMeters": 3000
+ }
+]

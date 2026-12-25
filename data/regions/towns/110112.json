@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "11011250",
+  "name": "马驹桥镇",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.56067,
+   39.74939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011251",
+  "name": "台湖镇",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.65212,
+   39.83238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011252",
+  "name": "漷县镇",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.79349,
+   39.78008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011253",
+  "name": "于家务乡",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.69885,
+   39.71893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011254",
+  "name": "宋庄镇",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.72745,
+   39.94089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011255",
+  "name": "张家湾镇",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.7202,
+   39.85862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011256",
+  "name": "西集镇",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.83976,
+   39.79981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011257",
+  "name": "永乐店镇",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.7966,
+   39.70917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011258",
+  "name": "北京城市副中心行政办公区",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.72459,
+   39.90293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011259",
+  "name": "永顺镇",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.65494,
+   39.91791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011260",
+  "name": "梨园镇",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.66285,
+   39.86634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011261",
+  "name": "潞城镇",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.78662,
+   39.85442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011262",
+  "name": "中仓街道",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.66358,
+   39.90564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011263",
+  "name": "新华街道",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.66501,
+   39.91045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011264",
+  "name": "北苑街道",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.6493,
+   39.9032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011265",
+  "name": "玉桥街道",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.68201,
+   39.89379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011266",
+  "name": "潞源街道",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.7247,
+   39.91648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011267",
+  "name": "通运街道",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.69774,
+   39.91334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011268",
+  "name": "文景街道",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.65375,
+   39.85274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011269",
+  "name": "九棵树街道",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.64803,
+   39.89015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011270",
+  "name": "临河里街道",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.68632,
+   39.88156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011271",
+  "name": "杨庄街道",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.63161,
+   39.90527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011272",
+  "name": "潞邑街道",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.67284,
+   39.93455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011273",
+  "name": "觅子店开发区",
+  "parentDistrictAdcode": "110112",
+  "center": [
+   116.87129,
+   39.72312
+  ],
+  "radiusMeters": 3000
+ }
+]

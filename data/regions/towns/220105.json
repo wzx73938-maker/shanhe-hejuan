@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "22010550",
+  "name": "泉眼镇",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.57768,
+   43.85045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010551",
+  "name": "劝农山镇",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.64821,
+   43.81949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010552",
+  "name": "八里堡街道",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.3729,
+   43.9339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010553",
+  "name": "长青街道",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.40863,
+   43.90093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010554",
+  "name": "东方广场街道",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.44192,
+   43.87932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010555",
+  "name": "东盛街道",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.37458,
+   43.87657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010556",
+  "name": "东站街道",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.3712,
+   43.89223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010557",
+  "name": "吉林街道",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.36056,
+   43.88071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010558",
+  "name": "荣光街道",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.38756,
+   43.88488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010559",
+  "name": "世纪街道",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.39738,
+   43.86438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010560",
+  "name": "四家乡",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.77918,
+   43.82874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010561",
+  "name": "英俊镇",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.46611,
+   43.86463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010562",
+  "name": "远达街道",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.39307,
+   43.92022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010563",
+  "name": "长春经济技术开发区",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.42725,
+   43.87942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010564",
+  "name": "东惠街道",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.3691,
+   43.9032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010565",
+  "name": "莲花山生态旅游度假区",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.54643,
+   43.88471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010566",
+  "name": "长春国际物流经济开发区",
+  "parentDistrictAdcode": "220105",
+  "center": [
+   125.50362,
+   43.88082
+  ],
+  "radiusMeters": 3000
+ }
+]

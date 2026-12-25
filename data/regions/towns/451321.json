@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "45132150",
+  "name": "大塘镇",
+  "parentDistrictAdcode": "451321",
+  "center": [
+   108.91957,
+   24.12867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132151",
+  "name": "红渡镇",
+  "parentDistrictAdcode": "451321",
+  "center": [
+   108.61583,
+   23.94134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132152",
+  "name": "欧洞乡",
+  "parentDistrictAdcode": "451321",
+  "center": [
+   108.83091,
+   24.27285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132153",
+  "name": "马泗乡",
+  "parentDistrictAdcode": "451321",
+  "center": [
+   108.75682,
+   24.21141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132154",
+  "name": "果遂镇",
+  "parentDistrictAdcode": "451321",
+  "center": [
+   108.83112,
+   23.84975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132155",
+  "name": "安东乡",
+  "parentDistrictAdcode": "451321",
+  "center": [
+   108.99941,
+   24.03201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132156",
+  "name": "思练镇",
+  "parentDistrictAdcode": "451321",
+  "center": [
+   108.90891,
+   24.03249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132157",
+  "name": "新圩乡",
+  "parentDistrictAdcode": "451321",
+  "center": [
+   108.68416,
+   23.8852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132158",
+  "name": "北更乡",
+  "parentDistrictAdcode": "451321",
+  "center": [
+   108.56155,
+   23.79813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132159",
+  "name": "遂意乡",
+  "parentDistrictAdcode": "451321",
+  "center": [
+   108.54199,
+   23.89879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132160",
+  "name": "古蓬镇",
+  "parentDistrictAdcode": "451321",
+  "center": [
+   108.59803,
+   23.82121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45132161",
+  "name": "城关镇",
+  "parentDistrictAdcode": "451321",
+  "center": [
+   108.67052,
+   24.06349
+  ],
+  "radiusMeters": 3000
+ }
+]

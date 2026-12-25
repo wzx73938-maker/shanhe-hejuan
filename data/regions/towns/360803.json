@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "36080350",
+  "name": "天玉镇",
+  "parentDistrictAdcode": "360803",
+  "center": [
+   115.06053,
+   27.13882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080351",
+  "name": "东固乡",
+  "parentDistrictAdcode": "360803",
+  "center": [
+   115.39695,
+   26.72305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080352",
+  "name": "河东街道",
+  "parentDistrictAdcode": "360803",
+  "center": [
+   115.02731,
+   27.09191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080353",
+  "name": "值夏镇",
+  "parentDistrictAdcode": "360803",
+  "center": [
+   115.11295,
+   26.98046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080354",
+  "name": "富滩镇",
+  "parentDistrictAdcode": "360803",
+  "center": [
+   115.12173,
+   27.00983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080355",
+  "name": "富田镇",
+  "parentDistrictAdcode": "360803",
+  "center": [
+   115.24897,
+   26.8189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080356",
+  "name": "文陂镇",
+  "parentDistrictAdcode": "360803",
+  "center": [
+   115.11588,
+   26.9384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080357",
+  "name": "新圩镇",
+  "parentDistrictAdcode": "360803",
+  "center": [
+   115.13786,
+   26.90187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36080358",
+  "name": "滨江街道",
+  "parentDistrictAdcode": "360803",
+  "center": [
+   115.01161,
+   27.10963
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "35062250",
+  "name": "云陵镇",
+  "parentDistrictAdcode": "350622",
+  "center": [
+   117.34205,
+   23.95424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062251",
+  "name": "陈岱镇",
+  "parentDistrictAdcode": "350622",
+  "center": [
+   117.40641,
+   23.79223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062252",
+  "name": "列屿镇",
+  "parentDistrictAdcode": "350622",
+  "center": [
+   117.46738,
+   23.82144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062253",
+  "name": "莆美镇",
+  "parentDistrictAdcode": "350622",
+  "center": [
+   117.34204,
+   23.93298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062254",
+  "name": "东厦镇",
+  "parentDistrictAdcode": "350622",
+  "center": [
+   117.38328,
+   23.94812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062255",
+  "name": "火田镇",
+  "parentDistrictAdcode": "350622",
+  "center": [
+   117.38486,
+   24.0059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062256",
+  "name": "和平乡",
+  "parentDistrictAdcode": "350622",
+  "center": [
+   117.27026,
+   23.95464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062257",
+  "name": "下河乡",
+  "parentDistrictAdcode": "350622",
+  "center": [
+   117.31433,
+   23.97099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062258",
+  "name": "马铺乡",
+  "parentDistrictAdcode": "350622",
+  "center": [
+   117.28183,
+   24.12173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062259",
+  "name": "常山华侨经济开发区",
+  "parentDistrictAdcode": "350622",
+  "center": [
+   117.3879,
+   23.85232
+  ],
+  "radiusMeters": 3000
+ }
+]

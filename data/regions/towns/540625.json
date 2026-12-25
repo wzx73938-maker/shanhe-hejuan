@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "54062550",
+  "name": "雄梅镇",
+  "parentDistrictAdcode": "540625",
+  "center": [
+   89.01258,
+   31.39769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062551",
+  "name": "马跃乡",
+  "parentDistrictAdcode": "540625",
+  "center": [
+   88.43652,
+   31.55741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062552",
+  "name": "下过乡",
+  "parentDistrictAdcode": "540625",
+  "center": [
+   88.23635,
+   30.9751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062553",
+  "name": "申扎镇",
+  "parentDistrictAdcode": "540625",
+  "center": [
+   88.70856,
+   30.92653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062554",
+  "name": "卡乡",
+  "parentDistrictAdcode": "540625",
+  "center": [
+   88.32335,
+   30.74688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062555",
+  "name": "巴扎乡",
+  "parentDistrictAdcode": "540625",
+  "center": [
+   88.65596,
+   30.50293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062556",
+  "name": "买巴乡",
+  "parentDistrictAdcode": "540625",
+  "center": [
+   89.11699,
+   30.99343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062557",
+  "name": "塔尔玛乡",
+  "parentDistrictAdcode": "540625",
+  "center": [
+   89.10004,
+   30.7288
+  ],
+  "radiusMeters": 3000
+ }
+]

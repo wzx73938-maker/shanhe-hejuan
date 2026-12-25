@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "33032750",
+  "name": "金乡镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.61331,
+   27.42999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032751",
+  "name": "岱岭乡",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.43266,
+   27.27467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032752",
+  "name": "凤阳乡",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.45338,
+   27.33679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032753",
+  "name": "藻溪镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.45001,
+   27.45983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032754",
+  "name": "桥墩镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.30907,
+   27.46098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032755",
+  "name": "灵溪镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.40219,
+   27.50372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032756",
+  "name": "马站镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.46325,
+   27.26401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032757",
+  "name": "钱库镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.57141,
+   27.47937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032758",
+  "name": "宜山镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.54513,
+   27.51318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032759",
+  "name": "矾山镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.40666,
+   27.34197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032760",
+  "name": "赤溪镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.51319,
+   27.33509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032761",
+  "name": "沿浦镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.46058,
+   27.22818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032762",
+  "name": "霞关镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.47074,
+   27.17089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032763",
+  "name": "南宋镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.39316,
+   27.38535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032764",
+  "name": "莒溪镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.19483,
+   27.50174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032765",
+  "name": "大渔镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.60392,
+   27.38826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032766",
+  "name": "炎亭镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.65317,
+   27.44969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032767",
+  "name": "望里镇",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.52708,
+   27.47291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33032768",
+  "name": "蒲城",
+  "parentDistrictAdcode": "330327",
+  "center": [
+   120.44651,
+   27.23458
+  ],
+  "radiusMeters": 3000
+ }
+]

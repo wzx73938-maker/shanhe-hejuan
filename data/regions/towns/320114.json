@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "32011450",
+  "name": "梅山街道",
+  "parentDistrictAdcode": "320114",
+  "center": [
+   118.63161,
+   31.90098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011451",
+  "name": "板桥街道",
+  "parentDistrictAdcode": "320114",
+  "center": [
+   118.65901,
+   31.92167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011452",
+  "name": "古雄街道",
+  "parentDistrictAdcode": "320114",
+  "center": [
+   118.66666,
+   31.91193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011453",
+  "name": "西善桥街道",
+  "parentDistrictAdcode": "320114",
+  "center": [
+   118.71762,
+   31.95883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011454",
+  "name": "铁心桥街道",
+  "parentDistrictAdcode": "320114",
+  "center": [
+   118.74417,
+   31.93585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011455",
+  "name": "赛虹桥街道",
+  "parentDistrictAdcode": "320114",
+  "center": [
+   118.76102,
+   32.01248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011456",
+  "name": "雨花街道",
+  "parentDistrictAdcode": "320114",
+  "center": [
+   118.77686,
+   31.99218
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "63010550",
+  "name": "大堡子镇",
+  "parentDistrictAdcode": "630105",
+  "center": [
+   101.64279,
+   36.66974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010551",
+  "name": "朝阳街道",
+  "parentDistrictAdcode": "630105",
+  "center": [
+   101.78212,
+   36.65155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010552",
+  "name": "马坊街道",
+  "parentDistrictAdcode": "630105",
+  "center": [
+   101.69208,
+   36.6706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010553",
+  "name": "廿里铺镇",
+  "parentDistrictAdcode": "630105",
+  "center": [
+   101.75777,
+   36.72044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63010554",
+  "name": "小桥大街街道",
+  "parentDistrictAdcode": "630105",
+  "center": [
+   101.7503,
+   36.66365
+  ],
+  "radiusMeters": 3000
+ }
+]

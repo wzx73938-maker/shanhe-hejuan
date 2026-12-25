@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "51050450",
+  "name": "胡市镇",
+  "parentDistrictAdcode": "510504",
+  "center": [
+   105.36242,
+   28.94674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050451",
+  "name": "金龙镇",
+  "parentDistrictAdcode": "510504",
+  "center": [
+   105.3934,
+   29.03549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050452",
+  "name": "石洞街道",
+  "parentDistrictAdcode": "510504",
+  "center": [
+   105.45375,
+   28.99434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050453",
+  "name": "双加镇",
+  "parentDistrictAdcode": "510504",
+  "center": [
+   105.43359,
+   29.02498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050454",
+  "name": "小市街道",
+  "parentDistrictAdcode": "510504",
+  "center": [
+   105.45102,
+   28.90615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050455",
+  "name": "红星街道",
+  "parentDistrictAdcode": "510504",
+  "center": [
+   105.43341,
+   28.8885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050456",
+  "name": "莲花池街道",
+  "parentDistrictAdcode": "510504",
+  "center": [
+   105.43441,
+   28.91044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050457",
+  "name": "罗汉街道",
+  "parentDistrictAdcode": "510504",
+  "center": [
+   105.4995,
+   28.89318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050458",
+  "name": "鱼塘街道",
+  "parentDistrictAdcode": "510504",
+  "center": [
+   105.47457,
+   28.91802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050459",
+  "name": "安宁街道",
+  "parentDistrictAdcode": "510504",
+  "center": [
+   105.45016,
+   28.94866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050460",
+  "name": "特兴街道",
+  "parentDistrictAdcode": "510504",
+  "center": [
+   105.51908,
+   28.95645
+  ],
+  "radiusMeters": 3000
+ }
+]

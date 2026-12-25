@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "15030350",
+  "name": "公乌素镇",
+  "parentDistrictAdcode": "150303",
+  "center": [
+   106.90722,
+   39.34247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030351",
+  "name": "拉僧庙镇",
+  "parentDistrictAdcode": "150303",
+  "center": [
+   106.83558,
+   39.32912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030352",
+  "name": "巴音陶亥镇",
+  "parentDistrictAdcode": "150303",
+  "center": [
+   106.87615,
+   39.15561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030353",
+  "name": "拉僧仲街道",
+  "parentDistrictAdcode": "150303",
+  "center": [
+   106.88756,
+   39.44091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030354",
+  "name": "西卓子山街道",
+  "parentDistrictAdcode": "150303",
+  "center": [
+   106.82322,
+   39.42734
+  ],
+  "radiusMeters": 3000
+ }
+]

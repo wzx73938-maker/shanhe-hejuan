@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "15042950",
+  "name": "天义镇",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   119.30859,
+   41.59784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042951",
+  "name": "大明镇",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   119.12619,
+   41.59672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042952",
+  "name": "忙农镇",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   119.2524,
+   41.51861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042953",
+  "name": "五化镇",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   119.27149,
+   41.35903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042954",
+  "name": "小城子镇",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   118.99052,
+   41.76845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042955",
+  "name": "大城子镇",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   118.89783,
+   41.71238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042956",
+  "name": "三座店镇",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   118.88033,
+   41.63543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042957",
+  "name": "存金沟乡",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   118.76226,
+   41.55256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042958",
+  "name": "八里罕镇",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   118.75046,
+   41.51684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042959",
+  "name": "右北平镇",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   118.83946,
+   41.41872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042960",
+  "name": "汐子镇",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   119.26481,
+   41.79372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042961",
+  "name": "黑里河镇",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   118.45857,
+   41.41024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042962",
+  "name": "一肯中乡",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   119.03394,
+   41.58231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042963",
+  "name": "必斯营子镇",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   119.01073,
+   41.47675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042964",
+  "name": "大双庙镇",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   118.99817,
+   41.49029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042965",
+  "name": "温泉街道",
+  "parentDistrictAdcode": "150429",
+  "center": [
+   118.72806,
+   41.47345
+  ],
+  "radiusMeters": 3000
+ }
+]

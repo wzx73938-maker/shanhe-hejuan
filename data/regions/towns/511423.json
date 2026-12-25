@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51142350",
+  "name": "汉王",
+  "parentDistrictAdcode": "511423",
+  "center": [
+   103.23244,
+   29.9405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142351",
+  "name": "柳江镇",
+  "parentDistrictAdcode": "511423",
+  "center": [
+   103.231,
+   29.71891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142352",
+  "name": "东岳镇",
+  "parentDistrictAdcode": "511423",
+  "center": [
+   103.24921,
+   29.82607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142353",
+  "name": "花溪",
+  "parentDistrictAdcode": "511423",
+  "center": [
+   103.22737,
+   29.7561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142354",
+  "name": "瓦屋山镇",
+  "parentDistrictAdcode": "511423",
+  "center": [
+   103.087,
+   29.63471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142355",
+  "name": "高庙镇",
+  "parentDistrictAdcode": "511423",
+  "center": [
+   103.22542,
+   29.60435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142356",
+  "name": "止戈镇",
+  "parentDistrictAdcode": "511423",
+  "center": [
+   103.33027,
+   29.89201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142357",
+  "name": "三宝",
+  "parentDistrictAdcode": "511423",
+  "center": [
+   103.42326,
+   29.83299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142358",
+  "name": "余坪镇",
+  "parentDistrictAdcode": "511423",
+  "center": [
+   103.48916,
+   29.87358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142359",
+  "name": "洪川镇",
+  "parentDistrictAdcode": "511423",
+  "center": [
+   103.37172,
+   29.91418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142360",
+  "name": "中山镇",
+  "parentDistrictAdcode": "511423",
+  "center": [
+   103.29398,
+   29.95582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142361",
+  "name": "将军镇",
+  "parentDistrictAdcode": "511423",
+  "center": [
+   103.38894,
+   29.88523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142362",
+  "name": "槽渔滩镇",
+  "parentDistrictAdcode": "511423",
+  "center": [
+   103.19686,
+   29.87428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142363",
+  "name": "中保镇",
+  "parentDistrictAdcode": "511423",
+  "center": [
+   103.26856,
+   29.87014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142364",
+  "name": "七里坪镇",
+  "parentDistrictAdcode": "511423",
+  "center": [
+   103.24209,
+   29.57916
+  ],
+  "radiusMeters": 3000
+ }
+]

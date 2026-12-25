@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "14112150",
+  "name": "南庄镇",
+  "parentDistrictAdcode": "141121",
+  "center": [
+   112.22831,
+   37.45641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112151",
+  "name": "南安镇",
+  "parentDistrictAdcode": "141121",
+  "center": [
+   112.25487,
+   37.48773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112152",
+  "name": "开栅镇",
+  "parentDistrictAdcode": "141121",
+  "center": [
+   112.06866,
+   37.51021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112153",
+  "name": "刘胡兰镇",
+  "parentDistrictAdcode": "141121",
+  "center": [
+   112.1955,
+   37.39728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112154",
+  "name": "南武乡",
+  "parentDistrictAdcode": "141121",
+  "center": [
+   112.10019,
+   37.41988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112155",
+  "name": "西城乡",
+  "parentDistrictAdcode": "141121",
+  "center": [
+   112.13265,
+   37.45351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112156",
+  "name": "西槽头乡",
+  "parentDistrictAdcode": "141121",
+  "center": [
+   112.01548,
+   37.32181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112157",
+  "name": "下曲镇",
+  "parentDistrictAdcode": "141121",
+  "center": [
+   112.12765,
+   37.35478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112158",
+  "name": "北张乡",
+  "parentDistrictAdcode": "141121",
+  "center": [
+   112.04778,
+   37.37652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112159",
+  "name": "孝义镇",
+  "parentDistrictAdcode": "141121",
+  "center": [
+   112.00245,
+   37.387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112160",
+  "name": "马西乡",
+  "parentDistrictAdcode": "141121",
+  "center": [
+   111.95229,
+   37.39217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112161",
+  "name": "凤城镇",
+  "parentDistrictAdcode": "141121",
+  "center": [
+   112.03376,
+   37.43632
+  ],
+  "radiusMeters": 3000
+ }
+]

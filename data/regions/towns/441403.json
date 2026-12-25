@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "44140350",
+  "name": "畲江镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   115.98286,
+   24.03655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140351",
+  "name": "丙村镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   116.27683,
+   24.36244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140352",
+  "name": "松口镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   116.412,
+   24.50076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140353",
+  "name": "梅南镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   116.08937,
+   24.15482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140354",
+  "name": "雁洋镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   116.33191,
+   24.41388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140355",
+  "name": "白渡镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   116.20017,
+   24.49507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140356",
+  "name": "松源镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   116.38691,
+   24.73227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140357",
+  "name": "隆文镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   116.35155,
+   24.59191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140358",
+  "name": "桃尧镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   116.44236,
+   24.63381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140359",
+  "name": "城东镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   116.14242,
+   24.37648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140360",
+  "name": "石扇镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   116.09074,
+   24.44489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140361",
+  "name": "梅西镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   115.85958,
+   24.45746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140362",
+  "name": "石坑镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   115.83131,
+   24.38887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140363",
+  "name": "大坪镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   115.96404,
+   24.36789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140364",
+  "name": "扶大",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   116.06827,
+   24.26708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140365",
+  "name": "新城街道",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   116.10085,
+   24.28737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140366",
+  "name": "程江镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   116.08773,
+   24.28419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140367",
+  "name": "南口镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   115.98936,
+   24.27186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44140368",
+  "name": "水车镇",
+  "parentDistrictAdcode": "441403",
+  "center": [
+   116.02213,
+   24.08768
+  ],
+  "radiusMeters": 3000
+ }
+]

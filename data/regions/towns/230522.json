@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "23052250",
+  "name": "龙山镇",
+  "parentDistrictAdcode": "230522",
+  "center": [
+   131.58268,
+   46.53402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052251",
+  "name": "凤岗镇",
+  "parentDistrictAdcode": "230522",
+  "center": [
+   131.79141,
+   46.7097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052252",
+  "name": "庆丰乡",
+  "parentDistrictAdcode": "230522",
+  "center": [
+   131.8715,
+   46.73388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052253",
+  "name": "东建乡",
+  "parentDistrictAdcode": "230522",
+  "center": [
+   131.92851,
+   46.78361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052254",
+  "name": "友邻乡",
+  "parentDistrictAdcode": "230522",
+  "center": [
+   131.99606,
+   46.91831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052255",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "230522",
+  "center": [
+   131.59753,
+   46.73154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052256",
+  "name": "成富乡",
+  "parentDistrictAdcode": "230522",
+  "center": [
+   131.88257,
+   46.65844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052257",
+  "name": "建设乡",
+  "parentDistrictAdcode": "230522",
+  "center": [
+   131.7459,
+   46.80488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052258",
+  "name": "兴盛乡",
+  "parentDistrictAdcode": "230522",
+  "center": [
+   131.64873,
+   46.75922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052259",
+  "name": "新镇乡",
+  "parentDistrictAdcode": "230522",
+  "center": [
+   132.10789,
+   46.79398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052260",
+  "name": "红兴隆",
+  "parentDistrictAdcode": "230522",
+  "center": [
+   131.57621,
+   46.71417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23052261",
+  "name": "友谊镇",
+  "parentDistrictAdcode": "230522",
+  "center": [
+   131.81004,
+   46.76815
+  ],
+  "radiusMeters": 3000
+ }
+]

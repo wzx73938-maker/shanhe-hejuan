@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "36060250",
+  "name": "夏埠街道",
+  "parentDistrictAdcode": "360602",
+  "center": [
+   117.02984,
+   28.27242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36060251",
+  "name": "童家",
+  "parentDistrictAdcode": "360602",
+  "center": [
+   117.09208,
+   28.24831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36060252",
+  "name": "白露",
+  "parentDistrictAdcode": "360602",
+  "center": [
+   117.02405,
+   28.23177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36060253",
+  "name": "江边街道",
+  "parentDistrictAdcode": "360602",
+  "center": [
+   117.03645,
+   28.23851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36060254",
+  "name": "交通街道",
+  "parentDistrictAdcode": "360602",
+  "center": [
+   117.02255,
+   28.24251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36060255",
+  "name": "东湖街道",
+  "parentDistrictAdcode": "360602",
+  "center": [
+   117.04039,
+   28.23413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36060256",
+  "name": "梅园街道",
+  "parentDistrictAdcode": "360602",
+  "center": [
+   117.05912,
+   28.25273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36060257",
+  "name": "四青街道",
+  "parentDistrictAdcode": "360602",
+  "center": [
+   117.03613,
+   28.2361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36060258",
+  "name": "白露街道",
+  "parentDistrictAdcode": "360602",
+  "center": [
+   117.00825,
+   28.21842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36060259",
+  "name": "夏埠",
+  "parentDistrictAdcode": "360602",
+  "center": [
+   117.03539,
+   28.2576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36060260",
+  "name": "童家镇",
+  "parentDistrictAdcode": "360602",
+  "center": [
+   117.11233,
+   28.26198
+  ],
+  "radiusMeters": 3000
+ }
+]

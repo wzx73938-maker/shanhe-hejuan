@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "41030650",
+  "name": "吉利高新区",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.60704,
+   34.89383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030651",
+  "name": "白鹤镇",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.56054,
+   34.85999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030652",
+  "name": "朝阳镇",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.47367,
+   34.75982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030653",
+  "name": "麻屯镇",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.36877,
+   34.74086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030654",
+  "name": "会盟镇",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.63616,
+   34.8147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030655",
+  "name": "马屯镇",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.35443,
+   34.85845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030656",
+  "name": "常袋镇",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.36996,
+   34.79461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030657",
+  "name": "平乐镇",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.59011,
+   34.74689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030658",
+  "name": "横水镇",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.2916,
+   34.85834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030659",
+  "name": "送庄镇",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.56703,
+   34.79341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030660",
+  "name": "河图街道",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.43183,
+   34.82817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030661",
+  "name": "西霞院街道",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.57989,
+   34.89686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030662",
+  "name": "康乐街道",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.57663,
+   34.89969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030663",
+  "name": "吉利街道",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.59813,
+   34.89665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030664",
+  "name": "河阳街道",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.60801,
+   34.90022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030665",
+  "name": "河源街道",
+  "parentDistrictAdcode": "410306",
+  "center": [
+   112.46153,
+   34.8048
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "41062150",
+  "name": "小河镇",
+  "parentDistrictAdcode": "410621",
+  "center": [
+   114.43635,
+   35.59243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062151",
+  "name": "屯子镇",
+  "parentDistrictAdcode": "410621",
+  "center": [
+   114.49023,
+   35.76823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062152",
+  "name": "善堂镇",
+  "parentDistrictAdcode": "410621",
+  "center": [
+   114.68558,
+   35.76258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062153",
+  "name": "新镇镇",
+  "parentDistrictAdcode": "410621",
+  "center": [
+   114.36747,
+   35.50853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062154",
+  "name": "卫贤镇",
+  "parentDistrictAdcode": "410621",
+  "center": [
+   114.29994,
+   35.60503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062155",
+  "name": "王庄镇",
+  "parentDistrictAdcode": "410621",
+  "center": [
+   114.58344,
+   35.77867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062156",
+  "name": "白寺镇",
+  "parentDistrictAdcode": "410621",
+  "center": [
+   114.43712,
+   35.6851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062157",
+  "name": "浚州街道",
+  "parentDistrictAdcode": "410621",
+  "center": [
+   114.54652,
+   35.69182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062158",
+  "name": "黎阳街道",
+  "parentDistrictAdcode": "410621",
+  "center": [
+   114.57327,
+   35.67889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062159",
+  "name": "卫溪街道",
+  "parentDistrictAdcode": "410621",
+  "center": [
+   114.53036,
+   35.66235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41062160",
+  "name": "伾山街道",
+  "parentDistrictAdcode": "410621",
+  "center": [
+   114.55088,
+   35.659
+  ],
+  "radiusMeters": 3000
+ }
+]

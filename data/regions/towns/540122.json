@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "54012250",
+  "name": "羊八井镇 ཡངས་པ་ཅན།",
+  "parentDistrictAdcode": "540122",
+  "center": [
+   90.53765,
+   30.09499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012251",
+  "name": "纳木湖镇",
+  "parentDistrictAdcode": "540122",
+  "center": [
+   91.0874,
+   30.7305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012252",
+  "name": "龙仁乡",
+  "parentDistrictAdcode": "540122",
+  "center": [
+   91.29001,
+   30.52613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012253",
+  "name": "乌玛塘乡",
+  "parentDistrictAdcode": "540122",
+  "center": [
+   91.40475,
+   30.55693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012254",
+  "name": "格达乡",
+  "parentDistrictAdcode": "540122",
+  "center": [
+   90.36381,
+   29.88552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012255",
+  "name": "公塘乡",
+  "parentDistrictAdcode": "540122",
+  "center": [
+   91.10871,
+   30.48532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012256",
+  "name": "宁中乡",
+  "parentDistrictAdcode": "540122",
+  "center": [
+   90.91426,
+   30.37551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012257",
+  "name": "当曲卡镇",
+  "parentDistrictAdcode": "540122",
+  "center": [
+   91.11078,
+   30.47708
+  ],
+  "radiusMeters": 3000
+ }
+]

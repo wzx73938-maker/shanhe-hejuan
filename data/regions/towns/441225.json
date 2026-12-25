@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "44122550",
+  "name": "江口街道",
+  "parentDistrictAdcode": "441225",
+  "center": [
+   111.51056,
+   23.42921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122551",
+  "name": "渔涝镇",
+  "parentDistrictAdcode": "441225",
+  "center": [
+   111.74745,
+   23.49894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122552",
+  "name": "河儿口镇",
+  "parentDistrictAdcode": "441225",
+  "center": [
+   111.79552,
+   23.51531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122553",
+  "name": "南丰镇",
+  "parentDistrictAdcode": "441225",
+  "center": [
+   111.79949,
+   23.74529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122554",
+  "name": "都平镇",
+  "parentDistrictAdcode": "441225",
+  "center": [
+   111.6983,
+   23.64429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122555",
+  "name": "长安镇",
+  "parentDistrictAdcode": "441225",
+  "center": [
+   111.90206,
+   23.88415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122556",
+  "name": "大玉口镇",
+  "parentDistrictAdcode": "441225",
+  "center": [
+   111.73524,
+   23.68436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122557",
+  "name": "金装镇",
+  "parentDistrictAdcode": "441225",
+  "center": [
+   111.86962,
+   23.80377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122558",
+  "name": "莲都镇",
+  "parentDistrictAdcode": "441225",
+  "center": [
+   111.829,
+   23.59847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122559",
+  "name": "白垢镇",
+  "parentDistrictAdcode": "441225",
+  "center": [
+   111.63103,
+   23.52001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122560",
+  "name": "大洲镇",
+  "parentDistrictAdcode": "441225",
+  "center": [
+   111.55285,
+   23.51847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122561",
+  "name": "平凤镇",
+  "parentDistrictAdcode": "441225",
+  "center": [
+   111.48281,
+   23.30516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122562",
+  "name": "杏花镇",
+  "parentDistrictAdcode": "441225",
+  "center": [
+   111.71286,
+   23.39781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122563",
+  "name": "罗董镇",
+  "parentDistrictAdcode": "441225",
+  "center": [
+   111.6288,
+   23.3748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44122564",
+  "name": "长岗镇",
+  "parentDistrictAdcode": "441225",
+  "center": [
+   111.58312,
+   23.26777
+  ],
+  "radiusMeters": 3000
+ }
+]

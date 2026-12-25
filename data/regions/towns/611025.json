@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "61102550",
+  "name": "云盖寺镇",
+  "parentDistrictAdcode": "611025",
+  "center": [
+   109.01571,
+   33.49017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102551",
+  "name": "月河镇",
+  "parentDistrictAdcode": "611025",
+  "center": [
+   108.85478,
+   33.54386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102552",
+  "name": "木王镇",
+  "parentDistrictAdcode": "611025",
+  "center": [
+   108.71758,
+   33.3259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102553",
+  "name": "柴坪镇",
+  "parentDistrictAdcode": "611025",
+  "center": [
+   108.9728,
+   33.30615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102554",
+  "name": "达仁镇",
+  "parentDistrictAdcode": "611025",
+  "center": [
+   108.98159,
+   33.22313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102555",
+  "name": "茅坪镇",
+  "parentDistrictAdcode": "611025",
+  "center": [
+   109.46149,
+   33.18468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102556",
+  "name": "西口镇",
+  "parentDistrictAdcode": "611025",
+  "center": [
+   109.33999,
+   33.24452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102557",
+  "name": "青铜关镇",
+  "parentDistrictAdcode": "611025",
+  "center": [
+   109.16898,
+   33.23358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102558",
+  "name": "张家镇",
+  "parentDistrictAdcode": "611025",
+  "center": [
+   109.3667,
+   33.30371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102559",
+  "name": "铁厂镇",
+  "parentDistrictAdcode": "611025",
+  "center": [
+   109.29017,
+   33.37351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102560",
+  "name": "大坪镇",
+  "parentDistrictAdcode": "611025",
+  "center": [
+   109.45076,
+   33.37917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102561",
+  "name": "庙沟镇",
+  "parentDistrictAdcode": "611025",
+  "center": [
+   108.95337,
+   33.38282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102562",
+  "name": "米粮镇",
+  "parentDistrictAdcode": "611025",
+  "center": [
+   109.51942,
+   33.32689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102563",
+  "name": "回龙镇",
+  "parentDistrictAdcode": "611025",
+  "center": [
+   109.1695,
+   33.51631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102564",
+  "name": "永乐街道",
+  "parentDistrictAdcode": "611025",
+  "center": [
+   109.16148,
+   33.42162
+  ],
+  "radiusMeters": 3000
+ }
+]

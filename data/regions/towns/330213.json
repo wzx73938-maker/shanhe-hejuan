@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "33021350",
+  "name": "溪口镇",
+  "parentDistrictAdcode": "330213",
+  "center": [
+   121.2825,
+   29.6898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021351",
+  "name": "莼湖街道",
+  "parentDistrictAdcode": "330213",
+  "center": [
+   121.52227,
+   29.56483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021352",
+  "name": "大堰镇",
+  "parentDistrictAdcode": "330213",
+  "center": [
+   121.30749,
+   29.5048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021353",
+  "name": "江口街道",
+  "parentDistrictAdcode": "330213",
+  "center": [
+   121.40645,
+   29.72479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021354",
+  "name": "裘村镇",
+  "parentDistrictAdcode": "330213",
+  "center": [
+   121.6211,
+   29.60158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021355",
+  "name": "尚田街道",
+  "parentDistrictAdcode": "330213",
+  "center": [
+   121.40887,
+   29.62286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021356",
+  "name": "松岙镇",
+  "parentDistrictAdcode": "330213",
+  "center": [
+   121.68552,
+   29.60089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021357",
+  "name": "萧王庙街道",
+  "parentDistrictAdcode": "330213",
+  "center": [
+   121.37088,
+   29.69683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021358",
+  "name": "西坞街道",
+  "parentDistrictAdcode": "330213",
+  "center": [
+   121.48492,
+   29.67604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021359",
+  "name": "锦屏街道",
+  "parentDistrictAdcode": "330213",
+  "center": [
+   121.40985,
+   29.67588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021360",
+  "name": "方桥街道",
+  "parentDistrictAdcode": "330213",
+  "center": [
+   121.43816,
+   29.76432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021361",
+  "name": "岳林街道",
+  "parentDistrictAdcode": "330213",
+  "center": [
+   121.4404,
+   29.66036
+  ],
+  "radiusMeters": 3000
+ }
+]

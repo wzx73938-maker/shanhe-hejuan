@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "34132350",
+  "name": "朝阳镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.59426,
+   33.94062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132351",
+  "name": "渔沟镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.5799,
+   33.85611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132352",
+  "name": "冯庙镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.64934,
+   33.71139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132353",
+  "name": "尹集镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.46031,
+   33.76918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132354",
+  "name": "浍沟镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.55929,
+   33.75611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132355",
+  "name": "高楼镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.70633,
+   33.82989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132356",
+  "name": "游集镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.48566,
+   33.90114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132357",
+  "name": "灵璧经济开发区",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.57209,
+   33.52984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132358",
+  "name": "杨疃镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.49279,
+   33.67
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132359",
+  "name": "禅堂镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.58848,
+   33.67809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132360",
+  "name": "向阳镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.58233,
+   33.46259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132361",
+  "name": "韦集镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.5595,
+   33.38978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132362",
+  "name": "黄湾镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.46868,
+   33.41812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132363",
+  "name": "下楼镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.48506,
+   33.99893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132364",
+  "name": "虞姬镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.5959,
+   33.55573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132365",
+  "name": "大庙镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.702,
+   33.76205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132366",
+  "name": "大路镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.60808,
+   33.79545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132367",
+  "name": "朱集镇",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.48765,
+   33.85373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34132368",
+  "name": "娄庄",
+  "parentDistrictAdcode": "341323",
+  "center": [
+   117.40745,
+   33.56136
+  ],
+  "radiusMeters": 3000
+ }
+]

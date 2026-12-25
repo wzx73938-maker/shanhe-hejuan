@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "13030301",
+  "name": "第一关镇",
+  "parentDistrictAdcode": "130303",
+  "center": [
+   119.7667,
+   40
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "13030302",
+  "name": "石河镇",
+  "parentDistrictAdcode": "130303",
+  "center": [
+   119.7833,
+   40.0333
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "13030303",
+  "name": "孟姜镇",
+  "parentDistrictAdcode": "130303",
+  "center": [
+   119.8167,
+   40.0167
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "13030350",
+  "name": "渤海乡",
+  "parentDistrictAdcode": "130303",
+  "center": [
+   119.80498,
+   39.99252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030351",
+  "name": "船厂路街道",
+  "parentDistrictAdcode": "130303",
+  "center": [
+   119.85081,
+   39.97909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030352",
+  "name": "路南街道",
+  "parentDistrictAdcode": "130303",
+  "center": [
+   119.76568,
+   39.98893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030353",
+  "name": "南关街道",
+  "parentDistrictAdcode": "130303",
+  "center": [
+   119.76428,
+   40.0019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030354",
+  "name": "西街街道",
+  "parentDistrictAdcode": "130303",
+  "center": [
+   119.74129,
+   40.01012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13030355",
+  "name": "古城街道",
+  "parentDistrictAdcode": "130303",
+  "center": [
+   119.75904,
+   40.008
+  ],
+  "radiusMeters": 3000
+ }
+]

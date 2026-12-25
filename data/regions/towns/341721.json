@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "34172150",
+  "name": "张溪镇",
+  "parentDistrictAdcode": "341721",
+  "center": [
+   117.06558,
+   30.2655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172151",
+  "name": "洋湖镇",
+  "parentDistrictAdcode": "341721",
+  "center": [
+   117.17672,
+   30.17499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172152",
+  "name": "葛公镇",
+  "parentDistrictAdcode": "341721",
+  "center": [
+   117.18538,
+   30.08537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172153",
+  "name": "花园乡",
+  "parentDistrictAdcode": "341721",
+  "center": [
+   117.02025,
+   29.96254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172154",
+  "name": "香隅镇",
+  "parentDistrictAdcode": "341721",
+  "center": [
+   116.86877,
+   30.06513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172155",
+  "name": "泥溪镇",
+  "parentDistrictAdcode": "341721",
+  "center": [
+   116.86862,
+   29.78696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172156",
+  "name": "官港镇",
+  "parentDistrictAdcode": "341721",
+  "center": [
+   116.93344,
+   29.90693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172157",
+  "name": "东流镇",
+  "parentDistrictAdcode": "341721",
+  "center": [
+   116.91877,
+   30.20891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172158",
+  "name": "胜利镇",
+  "parentDistrictAdcode": "341721",
+  "center": [
+   116.98864,
+   30.4048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172159",
+  "name": "青山乡",
+  "parentDistrictAdcode": "341721",
+  "center": [
+   116.70251,
+   29.69495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172160",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "341721",
+  "center": [
+   116.78853,
+   29.57749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172161",
+  "name": "大渡口镇",
+  "parentDistrictAdcode": "341721",
+  "center": [
+   117.05532,
+   30.48521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172162",
+  "name": "昭潭镇",
+  "parentDistrictAdcode": "341721",
+  "center": [
+   116.82274,
+   29.68393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172163",
+  "name": "木塔乡",
+  "parentDistrictAdcode": "341721",
+  "center": [
+   117.0532,
+   29.77284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172164",
+  "name": "尧渡镇",
+  "parentDistrictAdcode": "341721",
+  "center": [
+   117.02079,
+   30.10621
+  ],
+  "radiusMeters": 3000
+ }
+]

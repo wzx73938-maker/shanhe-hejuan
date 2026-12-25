@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "34012450",
+  "name": "郭河镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.15558,
+   31.42293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012451",
+  "name": "金牛镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.20886,
+   31.39658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012452",
+  "name": "汤池镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.09363,
+   31.32925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012453",
+  "name": "同大镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.26783,
+   31.49815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012454",
+  "name": "白山镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.37939,
+   31.46731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012455",
+  "name": "白湖镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.39996,
+   31.22173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012456",
+  "name": "石头镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.27075,
+   31.42087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012457",
+  "name": "泥河镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.31726,
+   31.08347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012458",
+  "name": "万山镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.18153,
+   31.32775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012459",
+  "name": "冶父山镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.34305,
+   31.27557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012460",
+  "name": "盛桥镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.5007,
+   31.39145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012461",
+  "name": "柯坦镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.13865,
+   31.23376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012462",
+  "name": "罗河镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.28675,
+   31.01175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012463",
+  "name": "乐桥镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.18661,
+   31.14195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012464",
+  "name": "龙桥镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.43902,
+   31.14509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012465",
+  "name": "矾山镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.42582,
+   31.11357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012466",
+  "name": "庐城镇",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.2791,
+   31.25907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012467",
+  "name": "裴岗",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.40405,
+   31.2206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012468",
+  "name": "庐江台湾农民创业园",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.27606,
+   31.45706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012469",
+  "name": "东顾山街道",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.31734,
+   31.25487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012470",
+  "name": "岗湾街道",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.28983,
+   31.23847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012471",
+  "name": "移湖街道",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.26046,
+   31.25371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34012472",
+  "name": "白湖监狱",
+  "parentDistrictAdcode": "340124",
+  "center": [
+   117.46345,
+   31.23895
+  ],
+  "radiusMeters": 3000
+ }
+]

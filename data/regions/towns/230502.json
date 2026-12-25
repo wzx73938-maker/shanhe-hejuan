@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "23050250",
+  "name": "安邦乡",
+  "parentDistrictAdcode": "230502",
+  "center": [
+   131.13258,
+   46.66751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050251",
+  "name": "八马路街道",
+  "parentDistrictAdcode": "230502",
+  "center": [
+   131.16978,
+   46.64787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050252",
+  "name": "长安街道",
+  "parentDistrictAdcode": "230502",
+  "center": [
+   131.20819,
+   46.62727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050253",
+  "name": "二马路街道",
+  "parentDistrictAdcode": "230502",
+  "center": [
+   131.17119,
+   46.63725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050254",
+  "name": "富安街道",
+  "parentDistrictAdcode": "230502",
+  "center": [
+   131.17541,
+   46.629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050255",
+  "name": "铁西街道",
+  "parentDistrictAdcode": "230502",
+  "center": [
+   131.15242,
+   46.66511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050256",
+  "name": "窑地街道",
+  "parentDistrictAdcode": "230502",
+  "center": [
+   131.16597,
+   46.60989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050257",
+  "name": "中心站街道",
+  "parentDistrictAdcode": "230502",
+  "center": [
+   131.13966,
+   46.6323
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "22060550",
+  "name": "松树镇",
+  "parentDistrictAdcode": "220605",
+  "center": [
+   127.11042,
+   42.04589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060551",
+  "name": "湾沟镇",
+  "parentDistrictAdcode": "220605",
+  "center": [
+   126.92133,
+   42.0649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060552",
+  "name": "砟子镇",
+  "parentDistrictAdcode": "220605",
+  "center": [
+   126.54094,
+   41.99283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060553",
+  "name": "大阳岔镇",
+  "parentDistrictAdcode": "220605",
+  "center": [
+   126.68608,
+   42.05373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060554",
+  "name": "大石人镇",
+  "parentDistrictAdcode": "220605",
+  "center": [
+   126.5534,
+   41.93551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060555",
+  "name": "石人镇",
+  "parentDistrictAdcode": "220605",
+  "center": [
+   126.57352,
+   41.96451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060556",
+  "name": "正岔街道",
+  "parentDistrictAdcode": "220605",
+  "center": [
+   126.60946,
+   42.08742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060557",
+  "name": "城墙街道",
+  "parentDistrictAdcode": "220605",
+  "center": [
+   126.60246,
+   42.07261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060558",
+  "name": "江源街道",
+  "parentDistrictAdcode": "220605",
+  "center": [
+   126.58994,
+   42.05404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060559",
+  "name": "孙家堡子街道",
+  "parentDistrictAdcode": "220605",
+  "center": [
+   126.58854,
+   42.04679
+  ],
+  "radiusMeters": 3000
+ }
+]

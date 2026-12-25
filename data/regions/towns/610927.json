@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "61092750",
+  "name": "上竹镇",
+  "parentDistrictAdcode": "610927",
+  "center": [
+   109.43616,
+   31.91466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092751",
+  "name": "牛头店镇",
+  "parentDistrictAdcode": "610927",
+  "center": [
+   109.54434,
+   32.08285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092752",
+  "name": "钟宝镇",
+  "parentDistrictAdcode": "610927",
+  "center": [
+   109.53709,
+   31.82463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092753",
+  "name": "曙坪镇",
+  "parentDistrictAdcode": "610927",
+  "center": [
+   109.43258,
+   31.85372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092754",
+  "name": "华坪镇",
+  "parentDistrictAdcode": "610927",
+  "center": [
+   109.44365,
+   31.75217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092755",
+  "name": "曾家镇",
+  "parentDistrictAdcode": "610927",
+  "center": [
+   109.47754,
+   32.12294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092756",
+  "name": "城关镇",
+  "parentDistrictAdcode": "610927",
+  "center": [
+   109.52957,
+   31.88065
+  ],
+  "radiusMeters": 3000
+ }
+]

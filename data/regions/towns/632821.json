@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "63282101",
+  "name": "茶卡镇",
+  "parentDistrictAdcode": "632821",
+  "center": [
+   99.0833,
+   36.7833
+  ],
+  "radiusMeters": 6000
+ },
+ {
+  "adcode": "63282102",
+  "name": "希里沟镇",
+  "parentDistrictAdcode": "632821",
+  "center": [
+   98.4833,
+   36.9167
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "63282103",
+  "name": "柯柯镇",
+  "parentDistrictAdcode": "632821",
+  "center": [
+   98.6667,
+   36.85
+  ],
+  "radiusMeters": 5500
+ },
+ {
+  "adcode": "63282150",
+  "name": "铜普镇",
+  "parentDistrictAdcode": "632821",
+  "center": [
+   98.53509,
+   36.9965
+  ],
+  "radiusMeters": 3000
+ }
+]

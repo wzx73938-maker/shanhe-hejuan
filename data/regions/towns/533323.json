@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "53332350",
+  "name": "匹河怒族乡",
+  "parentDistrictAdcode": "533323",
+  "center": [
+   98.89843,
+   26.52341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332351",
+  "name": "石月亮乡",
+  "parentDistrictAdcode": "533323",
+  "center": [
+   98.89184,
+   27.24934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332352",
+  "name": "马吉乡",
+  "parentDistrictAdcode": "533323",
+  "center": [
+   98.8298,
+   27.39376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332353",
+  "name": "鹿马登乡",
+  "parentDistrictAdcode": "533323",
+  "center": [
+   98.86747,
+   27.02721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332354",
+  "name": "子里甲乡",
+  "parentDistrictAdcode": "533323",
+  "center": [
+   98.89464,
+   26.7148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332355",
+  "name": "架科底乡",
+  "parentDistrictAdcode": "533323",
+  "center": [
+   98.8855,
+   26.75451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53332356",
+  "name": "上帕镇",
+  "parentDistrictAdcode": "533323",
+  "center": [
+   98.86712,
+   26.90536
+  ],
+  "radiusMeters": 3000
+ }
+]

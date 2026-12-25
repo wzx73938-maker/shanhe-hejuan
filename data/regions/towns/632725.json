@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "63272550",
+  "name": "尕羊乡",
+  "parentDistrictAdcode": "632725",
+  "center": [
+   95.66025,
+   32.06417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272551",
+  "name": "毛庄乡",
+  "parentDistrictAdcode": "632725",
+  "center": [
+   96.82058,
+   32.26725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272552",
+  "name": "东坝乡",
+  "parentDistrictAdcode": "632725",
+  "center": [
+   95.59362,
+   32.31268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272553",
+  "name": "吉尼赛乡",
+  "parentDistrictAdcode": "632725",
+  "center": [
+   96.00392,
+   32.064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272554",
+  "name": "吉曲乡",
+  "parentDistrictAdcode": "632725",
+  "center": [
+   96.12792,
+   31.8951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272555",
+  "name": "娘拉乡",
+  "parentDistrictAdcode": "632725",
+  "center": [
+   96.84086,
+   32.03877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272556",
+  "name": "觉拉乡",
+  "parentDistrictAdcode": "632725",
+  "center": [
+   96.15679,
+   32.56592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272557",
+  "name": "着晓乡",
+  "parentDistrictAdcode": "632725",
+  "center": [
+   95.72731,
+   32.52844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272558",
+  "name": "白扎乡",
+  "parentDistrictAdcode": "632725",
+  "center": [
+   96.51478,
+   32.07269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272559",
+  "name": "着晓",
+  "parentDistrictAdcode": "632725",
+  "center": [
+   95.97408,
+   32.32853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272560",
+  "name": "香达镇",
+  "parentDistrictAdcode": "632725",
+  "center": [
+   96.47363,
+   32.20336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272561",
+  "name": "曲涌村",
+  "parentDistrictAdcode": "632725",
+  "center": [
+   95.81885,
+   32.4071
+  ],
+  "radiusMeters": 3000
+ }
+]

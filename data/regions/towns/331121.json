@@ -1,0 +1,322 @@
+[
+ {
+  "adcode": "33112150",
+  "name": "贵岙乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.35744,
+   28.17051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112151",
+  "name": "黄垟乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.35732,
+   28.29321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112152",
+  "name": "仁宫乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.17765,
+   28.16634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112153",
+  "name": "万山乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.31129,
+   28.33409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112154",
+  "name": "温溪镇",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.39005,
+   28.15623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112155",
+  "name": "吴坑乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.40708,
+   28.24087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112156",
+  "name": "小舟山乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.38981,
+   28.20465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112157",
+  "name": "章旦乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.25765,
+   28.12377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112158",
+  "name": "阜山乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.1877,
+   28.07417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112159",
+  "name": "方山乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.31783,
+   28.02042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112160",
+  "name": "仁庄镇",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.25186,
+   28.04203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112161",
+  "name": "山口镇",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.32088,
+   28.06762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112162",
+  "name": "汤垟乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.22295,
+   27.99394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112163",
+  "name": "北山镇",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.00993,
+   28.07879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112164",
+  "name": "巨浦乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.07347,
+   28.13005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112165",
+  "name": "腊口镇",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   119.96638,
+   28.37202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112166",
+  "name": "海溪乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.09406,
+   28.39349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112167",
+  "name": "海口镇",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.08837,
+   28.32195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112168",
+  "name": "高市乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.13069,
+   28.26165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112169",
+  "name": "船寮镇",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.21637,
+   28.25286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112170",
+  "name": "东源镇",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.23644,
+   28.31545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112171",
+  "name": "高湖镇",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.22218,
+   28.33375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112172",
+  "name": "季宅乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.20142,
+   28.3874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112173",
+  "name": "祯旺乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   119.93439,
+   28.25427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112174",
+  "name": "祯埠镇",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.03675,
+   28.31127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112175",
+  "name": "鹤城街道",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.28625,
+   28.13934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112176",
+  "name": "油竹街道",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.32159,
+   28.09503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112177",
+  "name": "三溪口街道",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.23697,
+   28.17682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112178",
+  "name": "舒桥乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.07027,
+   28.42372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112179",
+  "name": "瓯南街道",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.28223,
+   28.1339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112180",
+  "name": "万阜乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   120.02694,
+   27.95995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33112181",
+  "name": "章村乡",
+  "parentDistrictAdcode": "331121",
+  "center": [
+   119.89085,
+   28.28777
+  ],
+  "radiusMeters": 3000
+ }
+]

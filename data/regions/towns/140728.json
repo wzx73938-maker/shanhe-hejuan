@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "14072801",
+  "name": "古陶镇",
+  "parentDistrictAdcode": "140728",
+  "center": [
+   112.1833,
+   37.2
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "14072802",
+  "name": "中都乡",
+  "parentDistrictAdcode": "140728",
+  "center": [
+   112.15,
+   37.1833
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "14072803",
+  "name": "岳壁乡",
+  "parentDistrictAdcode": "140728",
+  "center": [
+   112.2167,
+   37.2167
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "14072850",
+  "name": "朱坑乡",
+  "parentDistrictAdcode": "140728",
+  "center": [
+   112.31445,
+   37.18638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072851",
+  "name": "洪善镇",
+  "parentDistrictAdcode": "140728",
+  "center": [
+   112.2504,
+   37.27867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072852",
+  "name": "襄垣乡",
+  "parentDistrictAdcode": "140728",
+  "center": [
+   112.29343,
+   37.27269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072853",
+  "name": "南政乡",
+  "parentDistrictAdcode": "140728",
+  "center": [
+   112.17103,
+   37.23092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072854",
+  "name": "段村镇",
+  "parentDistrictAdcode": "140728",
+  "center": [
+   112.18921,
+   37.09264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072855",
+  "name": "卜宜乡",
+  "parentDistrictAdcode": "140728",
+  "center": [
+   112.227,
+   37.10126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072856",
+  "name": "东泉镇",
+  "parentDistrictAdcode": "140728",
+  "center": [
+   112.2894,
+   37.1229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072857",
+  "name": "香乐乡",
+  "parentDistrictAdcode": "140728",
+  "center": [
+   111.97812,
+   37.23574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072858",
+  "name": "宁固镇",
+  "parentDistrictAdcode": "140728",
+  "center": [
+   112.05578,
+   37.2241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072859",
+  "name": "杜家庄乡",
+  "parentDistrictAdcode": "140728",
+  "center": [
+   112.08977,
+   37.27607
+  ],
+  "radiusMeters": 3000
+ }
+]

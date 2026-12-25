@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "35048150",
+  "name": "安砂镇",
+  "parentDistrictAdcode": "350481",
+  "center": [
+   117.13198,
+   26.03091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35048151",
+  "name": "曹远镇",
+  "parentDistrictAdcode": "350481",
+  "center": [
+   117.33818,
+   26.02965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35048152",
+  "name": "大湖镇",
+  "parentDistrictAdcode": "350481",
+  "center": [
+   117.32943,
+   26.04873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35048153",
+  "name": "贡川镇",
+  "parentDistrictAdcode": "350481",
+  "center": [
+   117.4472,
+   26.08288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35048154",
+  "name": "洪田镇",
+  "parentDistrictAdcode": "350481",
+  "center": [
+   117.25399,
+   25.8535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35048155",
+  "name": "小陶镇",
+  "parentDistrictAdcode": "350481",
+  "center": [
+   117.12915,
+   25.73182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35048156",
+  "name": "罗坊乡",
+  "parentDistrictAdcode": "350481",
+  "center": [
+   117.01514,
+   25.91424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35048157",
+  "name": "上坪乡",
+  "parentDistrictAdcode": "350481",
+  "center": [
+   117.51241,
+   25.96018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35048158",
+  "name": "槐南镇",
+  "parentDistrictAdcode": "350481",
+  "center": [
+   117.73329,
+   25.98485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35048159",
+  "name": "燕北街道",
+  "parentDistrictAdcode": "350481",
+  "center": [
+   117.36321,
+   25.97741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35048160",
+  "name": "燕南街道",
+  "parentDistrictAdcode": "350481",
+  "center": [
+   117.36346,
+   25.96946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35048161",
+  "name": "燕西街道",
+  "parentDistrictAdcode": "350481",
+  "center": [
+   117.35827,
+   25.97303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35048162",
+  "name": "燕东街道",
+  "parentDistrictAdcode": "350481",
+  "center": [
+   117.37265,
+   25.96646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35048163",
+  "name": "青水乡",
+  "parentDistrictAdcode": "350481",
+  "center": [
+   117.62486,
+   25.87784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35048164",
+  "name": "西洋镇",
+  "parentDistrictAdcode": "350481",
+  "center": [
+   117.4392,
+   25.81123
+  ],
+  "radiusMeters": 3000
+ }
+]

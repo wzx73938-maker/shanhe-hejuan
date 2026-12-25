@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "41142350",
+  "name": "柳河镇",
+  "parentDistrictAdcode": "411423",
+  "center": [
+   115.31313,
+   34.57424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142351",
+  "name": "华堡镇",
+  "parentDistrictAdcode": "411423",
+  "center": [
+   115.2719,
+   34.29249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142352",
+  "name": "张弓镇",
+  "parentDistrictAdcode": "411423",
+  "center": [
+   115.24384,
+   34.33636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142353",
+  "name": "黄岗镇",
+  "parentDistrictAdcode": "411423",
+  "center": [
+   115.20684,
+   34.28392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142354",
+  "name": "孔集乡",
+  "parentDistrictAdcode": "411423",
+  "center": [
+   115.39983,
+   34.54517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142355",
+  "name": "赵村乡",
+  "parentDistrictAdcode": "411423",
+  "center": [
+   115.39485,
+   34.4937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142356",
+  "name": "石桥镇",
+  "parentDistrictAdcode": "411423",
+  "center": [
+   115.31741,
+   34.5034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142357",
+  "name": "城关镇",
+  "parentDistrictAdcode": "411423",
+  "center": [
+   115.3259,
+   34.44716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142358",
+  "name": "城郊乡",
+  "parentDistrictAdcode": "411423",
+  "center": [
+   115.30358,
+   34.44446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142359",
+  "name": "程楼乡",
+  "parentDistrictAdcode": "411423",
+  "center": [
+   115.31576,
+   34.36588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142360",
+  "name": "产业集聚区",
+  "parentDistrictAdcode": "411423",
+  "center": [
+   115.32117,
+   34.47204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142361",
+  "name": "刘楼乡",
+  "parentDistrictAdcode": "411423",
+  "center": [
+   115.24868,
+   34.37383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142362",
+  "name": "逻岗镇",
+  "parentDistrictAdcode": "411423",
+  "center": [
+   115.19078,
+   34.54421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142363",
+  "name": "乔楼乡",
+  "parentDistrictAdcode": "411423",
+  "center": [
+   115.38291,
+   34.42583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41142364",
+  "name": "阳驿镇",
+  "parentDistrictAdcode": "411423",
+  "center": [
+   115.2287,
+   34.44218
+  ],
+  "radiusMeters": 3000
+ }
+]

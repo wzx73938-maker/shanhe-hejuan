@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "37081150",
+  "name": "接庄街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.70244,
+   35.37582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081151",
+  "name": "石桥镇",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.70666,
+   35.31421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081152",
+  "name": "喻屯镇",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.51291,
+   35.22877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081153",
+  "name": "长沟镇",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.44269,
+   35.49313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081154",
+  "name": "洸河街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.62413,
+   35.42788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081155",
+  "name": "柳行街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.65294,
+   35.43218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081156",
+  "name": "南张街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.51339,
+   35.45794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081157",
+  "name": "廿里铺街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.53903,
+   35.49743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081158",
+  "name": "南苑街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.57533,
+   35.38719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081159",
+  "name": "金城街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.56913,
+   35.42192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081160",
+  "name": "观音阁街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.6107,
+   35.3972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081161",
+  "name": "古槐街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.58155,
+   35.41398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081162",
+  "name": "越河街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.58615,
+   35.39807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081163",
+  "name": "阜桥街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.5963,
+   35.40631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081164",
+  "name": "济阳街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.57209,
+   35.4027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081165",
+  "name": "仙营街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.59793,
+   35.42436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081166",
+  "name": "安居街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.49231,
+   35.36906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081167",
+  "name": "唐口街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.49326,
+   35.30958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081168",
+  "name": "李营街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.61309,
+   35.47949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37081169",
+  "name": "许庄街道",
+  "parentDistrictAdcode": "370811",
+  "center": [
+   116.58028,
+   35.36299
+  ],
+  "radiusMeters": 3000
+ }
+]

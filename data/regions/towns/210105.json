@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "21010550",
+  "name": "黄河街道",
+  "parentDistrictAdcode": "210105",
+  "center": [
+   123.41898,
+   41.82556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010551",
+  "name": "华山街道",
+  "parentDistrictAdcode": "210105",
+  "center": [
+   123.39856,
+   41.8188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010552",
+  "name": "北塔街道",
+  "parentDistrictAdcode": "210105",
+  "center": [
+   123.4325,
+   41.82629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010553",
+  "name": "陵东街道",
+  "parentDistrictAdcode": "210105",
+  "center": [
+   123.45281,
+   41.87629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010554",
+  "name": "明廉街道",
+  "parentDistrictAdcode": "210105",
+  "center": [
+   123.36503,
+   41.83035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010555",
+  "name": "四台子街道",
+  "parentDistrictAdcode": "210105",
+  "center": [
+   123.40503,
+   41.90199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010556",
+  "name": "舍利塔街道",
+  "parentDistrictAdcode": "210105",
+  "center": [
+   123.37969,
+   41.84043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010557",
+  "name": "新乐街道",
+  "parentDistrictAdcode": "210105",
+  "center": [
+   123.41799,
+   41.83527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010558",
+  "name": "鸭绿江街道",
+  "parentDistrictAdcode": "210105",
+  "center": [
+   123.43826,
+   41.89684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21010559",
+  "name": "三台子街道",
+  "parentDistrictAdcode": "210105",
+  "center": [
+   123.42494,
+   41.88252
+  ],
+  "radiusMeters": 3000
+ }
+]

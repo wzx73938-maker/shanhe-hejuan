@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "23012450",
+  "name": "大罗密镇",
+  "parentDistrictAdcode": "230124",
+  "center": [
+   129.21674,
+   45.95981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012451",
+  "name": "方正林业局有限公司",
+  "parentDistrictAdcode": "230124",
+  "center": [
+   129.25681,
+   46.00592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012452",
+  "name": "宝兴乡",
+  "parentDistrictAdcode": "230124",
+  "center": [
+   128.76677,
+   45.75476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012453",
+  "name": "德善乡",
+  "parentDistrictAdcode": "230124",
+  "center": [
+   128.8477,
+   45.80663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012454",
+  "name": "会发镇",
+  "parentDistrictAdcode": "230124",
+  "center": [
+   128.66954,
+   45.79363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012455",
+  "name": "松南乡",
+  "parentDistrictAdcode": "230124",
+  "center": [
+   128.80777,
+   45.88028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012456",
+  "name": "天门乡",
+  "parentDistrictAdcode": "230124",
+  "center": [
+   128.66855,
+   45.8835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012457",
+  "name": "得莫利镇",
+  "parentDistrictAdcode": "230124",
+  "center": [
+   128.89867,
+   45.87754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012458",
+  "name": "沙河农场",
+  "parentDistrictAdcode": "230124",
+  "center": [
+   129.36835,
+   46.11924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012459",
+  "name": "高楞镇",
+  "parentDistrictAdcode": "230124",
+  "center": [
+   129.24546,
+   46.00488
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "61072350",
+  "name": "关帝镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.5093,
+   33.3132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072351",
+  "name": "槐树关镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.71973,
+   33.24743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072352",
+  "name": "黄安镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.61718,
+   33.18822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072353",
+  "name": "金水镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.86492,
+   33.27286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072354",
+  "name": "龙亭镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.65342,
+   33.20937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072355",
+  "name": "磨子桥镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.52425,
+   33.19014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072356",
+  "name": "戚氏街道",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.51652,
+   33.22815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072357",
+  "name": "四郎镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.56107,
+   33.30922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072358",
+  "name": "谢村镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.45083,
+   33.18644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072359",
+  "name": "华阳镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.54274,
+   33.58932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072360",
+  "name": "黄家营镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.73576,
+   33.12266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072361",
+  "name": "黄金峡镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.8558,
+   33.1823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072362",
+  "name": "茅坪镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.68469,
+   33.4348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072363",
+  "name": "马畅镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.38015,
+   33.18886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072364",
+  "name": "洋州街道",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.55016,
+   33.22586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072365",
+  "name": "桑溪镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   108.01207,
+   33.20148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072366",
+  "name": "纸坊街道",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.54868,
+   33.24515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072367",
+  "name": "八里关镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.59918,
+   33.40779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61072368",
+  "name": "溢水镇",
+  "parentDistrictAdcode": "610723",
+  "center": [
+   107.45091,
+   33.25184
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "43112850",
+  "name": "新隆镇",
+  "parentDistrictAdcode": "431128",
+  "center": [
+   112.36056,
+   25.78879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112851",
+  "name": "骥村镇",
+  "parentDistrictAdcode": "431128",
+  "center": [
+   112.16211,
+   25.96246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112852",
+  "name": "大坪塘镇",
+  "parentDistrictAdcode": "431128",
+  "center": [
+   112.30521,
+   25.86251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112853",
+  "name": "枧头镇",
+  "parentDistrictAdcode": "431128",
+  "center": [
+   112.14647,
+   25.80881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112854",
+  "name": "金盆镇",
+  "parentDistrictAdcode": "431128",
+  "center": [
+   112.18286,
+   25.71296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112855",
+  "name": "三井镇",
+  "parentDistrictAdcode": "431128",
+  "center": [
+   112.21988,
+   25.79079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112856",
+  "name": "石羊镇",
+  "parentDistrictAdcode": "431128",
+  "center": [
+   112.24415,
+   25.74925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112857",
+  "name": "门楼下乡",
+  "parentDistrictAdcode": "431128",
+  "center": [
+   112.21023,
+   26.02857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112858",
+  "name": "金陵镇",
+  "parentDistrictAdcode": "431128",
+  "center": [
+   112.29334,
+   26.01063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112859",
+  "name": "陶岭镇",
+  "parentDistrictAdcode": "431128",
+  "center": [
+   112.32743,
+   25.74239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112860",
+  "name": "新圩镇",
+  "parentDistrictAdcode": "431128",
+  "center": [
+   112.27794,
+   25.80455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112861",
+  "name": "龙泉街道",
+  "parentDistrictAdcode": "431128",
+  "center": [
+   112.2091,
+   25.90667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112862",
+  "name": "中山街道",
+  "parentDistrictAdcode": "431128",
+  "center": [
+   112.22183,
+   25.90647
+  ],
+  "radiusMeters": 3000
+ }
+]

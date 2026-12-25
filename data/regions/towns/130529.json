@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "13052950",
+  "name": "堤村乡",
+  "parentDistrictAdcode": "130529",
+  "center": [
+   115.09406,
+   37.16179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052951",
+  "name": "王虎寨镇",
+  "parentDistrictAdcode": "130529",
+  "center": [
+   114.95976,
+   37.20389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052952",
+  "name": "张王疃乡",
+  "parentDistrictAdcode": "130529",
+  "center": [
+   115.09946,
+   37.21341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052953",
+  "name": "西郭城镇",
+  "parentDistrictAdcode": "130529",
+  "center": [
+   114.89823,
+   37.24345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052954",
+  "name": "小吕寨镇",
+  "parentDistrictAdcode": "130529",
+  "center": [
+   114.95181,
+   37.25193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052955",
+  "name": "官亭镇",
+  "parentDistrictAdcode": "130529",
+  "center": [
+   115.05927,
+   37.35188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052956",
+  "name": "观寨镇",
+  "parentDistrictAdcode": "130529",
+  "center": [
+   115.01911,
+   37.34616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052957",
+  "name": "阎疃镇",
+  "parentDistrictAdcode": "130529",
+  "center": [
+   115.13978,
+   37.28279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13052958",
+  "name": "苏家营镇",
+  "parentDistrictAdcode": "130529",
+  "center": [
+   115.13315,
+   37.34351
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "31010550",
+  "name": "虹桥街道",
+  "parentDistrictAdcode": "310105",
+  "center": [
+   121.40915,
+   31.19725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010551",
+  "name": "江苏路街道",
+  "parentDistrictAdcode": "310105",
+  "center": [
+   121.43173,
+   31.21944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010552",
+  "name": "周家桥街道",
+  "parentDistrictAdcode": "310105",
+  "center": [
+   121.40721,
+   31.21743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010553",
+  "name": "天山路街道",
+  "parentDistrictAdcode": "310105",
+  "center": [
+   121.40701,
+   31.20902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010554",
+  "name": "程家桥街道",
+  "parentDistrictAdcode": "310105",
+  "center": [
+   121.3685,
+   31.19451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010555",
+  "name": "新泾镇",
+  "parentDistrictAdcode": "310105",
+  "center": [
+   121.37257,
+   31.21217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010556",
+  "name": "北新泾街道",
+  "parentDistrictAdcode": "310105",
+  "center": [
+   121.37456,
+   31.21875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010557",
+  "name": "新华路街道",
+  "parentDistrictAdcode": "310105",
+  "center": [
+   121.42616,
+   31.20506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010558",
+  "name": "华阳路街道",
+  "parentDistrictAdcode": "310105",
+  "center": [
+   121.42223,
+   31.21558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010559",
+  "name": "仙霞新村街道",
+  "parentDistrictAdcode": "310105",
+  "center": [
+   121.3948,
+   31.20404
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "22052350",
+  "name": "辉南镇",
+  "parentDistrictAdcode": "220523",
+  "center": [
+   126.2619,
+   42.63026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052351",
+  "name": "抚民镇",
+  "parentDistrictAdcode": "220523",
+  "center": [
+   126.39784,
+   42.51321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052352",
+  "name": "金川镇",
+  "parentDistrictAdcode": "220523",
+  "center": [
+   126.39524,
+   42.35033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052353",
+  "name": "庆阳镇",
+  "parentDistrictAdcode": "220523",
+  "center": [
+   126.35578,
+   42.64305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052354",
+  "name": "石道河镇",
+  "parentDistrictAdcode": "220523",
+  "center": [
+   126.52117,
+   42.64015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052355",
+  "name": "杉松岗镇",
+  "parentDistrictAdcode": "220523",
+  "center": [
+   126.19571,
+   42.50413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052356",
+  "name": "样子哨镇",
+  "parentDistrictAdcode": "220523",
+  "center": [
+   126.16241,
+   42.44866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052357",
+  "name": "辉发城镇",
+  "parentDistrictAdcode": "220523",
+  "center": [
+   126.24989,
+   42.75191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052358",
+  "name": "楼街乡",
+  "parentDistrictAdcode": "220523",
+  "center": [
+   126.10515,
+   42.5558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052359",
+  "name": "团林镇",
+  "parentDistrictAdcode": "220523",
+  "center": [
+   126.1566,
+   42.72125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052360",
+  "name": "西凤街道",
+  "parentDistrictAdcode": "220523",
+  "center": [
+   126.03035,
+   42.67799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052361",
+  "name": "朝辉街道",
+  "parentDistrictAdcode": "220523",
+  "center": [
+   126.04717,
+   42.68222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22052362",
+  "name": "东凤街道",
+  "parentDistrictAdcode": "220523",
+  "center": [
+   126.06545,
+   42.68905
+  ],
+  "radiusMeters": 3000
+ }
+]

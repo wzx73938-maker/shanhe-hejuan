@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "35060350",
+  "name": "景山街道",
+  "parentDistrictAdcode": "350603",
+  "center": [
+   117.72178,
+   24.51803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35060351",
+  "name": "碧湖街道",
+  "parentDistrictAdcode": "350603",
+  "center": [
+   117.67431,
+   24.49431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35060352",
+  "name": "郭坑镇",
+  "parentDistrictAdcode": "350603",
+  "center": [
+   117.74152,
+   24.56053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35060353",
+  "name": "朝阳街道",
+  "parentDistrictAdcode": "350603",
+  "center": [
+   117.71822,
+   24.53474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35060354",
+  "name": "步文街道",
+  "parentDistrictAdcode": "350603",
+  "center": [
+   117.6918,
+   24.50932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35060355",
+  "name": "蓝田街道",
+  "parentDistrictAdcode": "350603",
+  "center": [
+   117.7224,
+   24.5002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35060356",
+  "name": "东岳街道",
+  "parentDistrictAdcode": "350603",
+  "center": [
+   117.72398,
+   24.50601
+  ],
+  "radiusMeters": 3000
+ }
+]

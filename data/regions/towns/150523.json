@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "15052350",
+  "name": "保安农场",
+  "parentDistrictAdcode": "150523",
+  "center": [
+   121.69469,
+   43.47568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052351",
+  "name": "辽河农场",
+  "parentDistrictAdcode": "150523",
+  "center": [
+   121.60051,
+   43.44779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052352",
+  "name": "东来镇",
+  "parentDistrictAdcode": "150523",
+  "center": [
+   121.65371,
+   43.39919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052353",
+  "name": "东风镇",
+  "parentDistrictAdcode": "150523",
+  "center": [
+   121.56973,
+   43.66632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052354",
+  "name": "清河牧场",
+  "parentDistrictAdcode": "150523",
+  "center": [
+   121.11653,
+   44.02955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052355",
+  "name": "麦新镇",
+  "parentDistrictAdcode": "150523",
+  "center": [
+   120.74359,
+   43.49523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052356",
+  "name": "黑龙坝镇",
+  "parentDistrictAdcode": "150523",
+  "center": [
+   120.92848,
+   43.55571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052357",
+  "name": "开鲁镇",
+  "parentDistrictAdcode": "150523",
+  "center": [
+   121.30923,
+   43.60125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052358",
+  "name": "吉日嘎郎吐镇",
+  "parentDistrictAdcode": "150523",
+  "center": [
+   121.59447,
+   43.51598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052359",
+  "name": "小街基镇",
+  "parentDistrictAdcode": "150523",
+  "center": [
+   121.52038,
+   43.88093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052360",
+  "name": "建华镇",
+  "parentDistrictAdcode": "150523",
+  "center": [
+   121.39199,
+   43.77339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052361",
+  "name": "义和塔拉镇",
+  "parentDistrictAdcode": "150523",
+  "center": [
+   121.16881,
+   43.67544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052362",
+  "name": "大榆树镇",
+  "parentDistrictAdcode": "150523",
+  "center": [
+   121.07225,
+   43.57097
+  ],
+  "radiusMeters": 3000
+ }
+]

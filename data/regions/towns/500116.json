@@ -1,0 +1,312 @@
+[
+ {
+  "adcode": "50011650",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.12416,
+   29.05915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011651",
+  "name": "油溪镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.14572,
+   29.20283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011652",
+  "name": "龙华镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.21215,
+   29.20548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011653",
+  "name": "蔡家镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.34337,
+   28.90563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011654",
+  "name": "中山镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.32786,
+   28.83933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011655",
+  "name": "珞璜镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.46743,
+   29.31377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011656",
+  "name": "先锋镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.30368,
+   29.20791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011657",
+  "name": "石门镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.03556,
+   29.10024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011658",
+  "name": "杜市镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.53456,
+   29.14755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011659",
+  "name": "李市镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.26687,
+   29.07632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011660",
+  "name": "慈云镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.20979,
+   29.07302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011661",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.18004,
+   28.98969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011662",
+  "name": "四面山镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.4102,
+   28.65266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011663",
+  "name": "柏林镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.46416,
+   28.73297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011664",
+  "name": "珞璜工业园",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.46531,
+   29.31277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011665",
+  "name": "广兴镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.55569,
+   29.05424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011666",
+  "name": "贾嗣镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.45206,
+   29.11363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011667",
+  "name": "德感街道",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.23599,
+   29.27369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011668",
+  "name": "鼎山街道",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.26659,
+   29.27762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011669",
+  "name": "嘉平镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.35256,
+   28.98918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011670",
+  "name": "几江街道",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.25927,
+   29.28998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011671",
+  "name": "石蟆镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   105.93052,
+   28.98298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011672",
+  "name": "双福街道",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.27519,
+   29.41241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011673",
+  "name": "四屏镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.47343,
+   28.62883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011674",
+  "name": "塘河镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.04894,
+   28.95481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011675",
+  "name": "吴滩镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.06801,
+   29.25383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011676",
+  "name": "夏坝镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.51385,
+   29.11383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011677",
+  "name": "西湖镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.39975,
+   29.09771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011678",
+  "name": "支坪镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.38999,
+   29.23739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011679",
+  "name": "朱杨镇",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   105.93984,
+   29.05958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011680",
+  "name": "圣泉街道",
+  "parentDistrictAdcode": "500116",
+  "center": [
+   106.25343,
+   29.31545
+  ],
+  "radiusMeters": 3000
+ }
+]

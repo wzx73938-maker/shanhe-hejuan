@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13102450",
+  "name": "刘宋镇",
+  "parentDistrictAdcode": "131024",
+  "center": [
+   117.13814,
+   39.6725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102451",
+  "name": "安头屯镇",
+  "parentDistrictAdcode": "131024",
+  "center": [
+   117.09142,
+   39.71881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102452",
+  "name": "钱旺镇",
+  "parentDistrictAdcode": "131024",
+  "center": [
+   117.06535,
+   39.76903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102453",
+  "name": "五百户镇",
+  "parentDistrictAdcode": "131024",
+  "center": [
+   117.0188,
+   39.67186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102454",
+  "name": "钳屯镇",
+  "parentDistrictAdcode": "131024",
+  "center": [
+   116.98738,
+   39.71532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102455",
+  "name": "淑阳镇",
+  "parentDistrictAdcode": "131024",
+  "center": [
+   116.98781,
+   39.75389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102456",
+  "name": "渠口镇",
+  "parentDistrictAdcode": "131024",
+  "center": [
+   117.13452,
+   39.76527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102457",
+  "name": "蒋辛屯镇",
+  "parentDistrictAdcode": "131024",
+  "center": [
+   116.9923,
+   39.82562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102458",
+  "name": "安平镇",
+  "parentDistrictAdcode": "131024",
+  "center": [
+   116.90091,
+   39.70494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102459",
+  "name": "香河新兴产业示范区",
+  "parentDistrictAdcode": "131024",
+  "center": [
+   116.99745,
+   39.80613
+  ],
+  "radiusMeters": 3000
+ }
+]

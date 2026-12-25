@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "44040250",
+  "name": "拱北街道",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.53854,
+   22.2175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040251",
+  "name": "吉大街道",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.57626,
+   22.24781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040252",
+  "name": "金鼎镇",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.53407,
+   22.38326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040253",
+  "name": "前山街道",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.52373,
+   22.25017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040254",
+  "name": "南屏镇",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.50974,
+   22.21875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040255",
+  "name": "湾仔街道",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.52761,
+   22.19536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040256",
+  "name": "桂山镇",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.82464,
+   22.13776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040257",
+  "name": "万山镇",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.72702,
+   21.93226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040258",
+  "name": "担杆镇",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   114.03045,
+   22.10025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040259",
+  "name": "梅华街道",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.54721,
+   22.27196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040260",
+  "name": "翠香街道",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.55544,
+   22.27265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040261",
+  "name": "横琴镇",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.52249,
+   22.13911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040262",
+  "name": "唐家湾镇",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.54013,
+   22.3806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040263",
+  "name": "香湾街道",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.57403,
+   22.29401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040264",
+  "name": "狮山街道",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.57088,
+   22.26953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040265",
+  "name": "担杆列岛",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   114.19986,
+   21.99815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040266",
+  "name": "横琴粤澳深度合作区",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.52258,
+   22.13913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040267",
+  "name": "珠海保税区",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.48899,
+   22.16369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44040268",
+  "name": "凤山街道",
+  "parentDistrictAdcode": "440402",
+  "center": [
+   113.51221,
+   22.28645
+  ],
+  "radiusMeters": 3000
+ }
+]

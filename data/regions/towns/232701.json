@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "23270101",
+  "name": "北极镇",
+  "parentDistrictAdcode": "232701",
+  "center": [
+   122.5333,
+   53.4667
+  ],
+  "radiusMeters": 8000
+ },
+ {
+  "adcode": "23270102",
+  "name": "西林吉镇",
+  "parentDistrictAdcode": "232701",
+  "center": [
+   122.5333,
+   52.9667
+  ],
+  "radiusMeters": 6000
+ },
+ {
+  "adcode": "23270103",
+  "name": "兴安镇",
+  "parentDistrictAdcode": "232701",
+  "center": [
+   123.05,
+   53.2833
+  ],
+  "radiusMeters": 7000
+ },
+ {
+  "adcode": "23270150",
+  "name": "古莲镇",
+  "parentDistrictAdcode": "232701",
+  "center": [
+   122.34824,
+   52.95317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23270151",
+  "name": "图强镇",
+  "parentDistrictAdcode": "232701",
+  "center": [
+   122.80309,
+   52.92546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23270152",
+  "name": "长缨林场",
+  "parentDistrictAdcode": "232701",
+  "center": [
+   123.32931,
+   52.87492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23270153",
+  "name": "阿木尔镇",
+  "parentDistrictAdcode": "232701",
+  "center": [
+   123.16423,
+   52.85413
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "32068150",
+  "name": "启隆镇",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.45647,
+   31.77422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068151",
+  "name": "吕四港镇",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.60248,
+   32.06007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068152",
+  "name": "海复镇",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.69152,
+   31.98608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068153",
+  "name": "合作镇",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.63653,
+   31.92081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068154",
+  "name": "王鲍镇",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.56621,
+   31.90688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068155",
+  "name": "北新镇",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.50897,
+   31.82339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068156",
+  "name": "汇龙镇",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.67177,
+   31.80364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068157",
+  "name": "南阳镇",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.70725,
+   31.87316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068158",
+  "name": "近海",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.78495,
+   31.91556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068159",
+  "name": "惠萍镇",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.76207,
+   31.76434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068160",
+  "name": "启东海工船舶工业园",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.79542,
+   31.71874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068161",
+  "name": "东海镇",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.78453,
+   31.79823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068162",
+  "name": "民主",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.5906,
+   31.82789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068163",
+  "name": "启东高新区",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.83243,
+   31.90587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068164",
+  "name": "久隆",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.57299,
+   31.90712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068165",
+  "name": "寅阳镇",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.80851,
+   31.73516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068166",
+  "name": "和合",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.79921,
+   31.73729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068167",
+  "name": "圆陀角旅游度假区",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.91275,
+   31.74359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068168",
+  "name": "启东经济开发区",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.62558,
+   31.82158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068169",
+  "name": "新安",
+  "parentDistrictAdcode": "320681",
+  "center": [
+   121.78076,
+   31.79594
+  ],
+  "radiusMeters": 3000
+ }
+]

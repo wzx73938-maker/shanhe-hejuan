@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "51342450",
+  "name": "德州街道",
+  "parentDistrictAdcode": "513424",
+  "center": [
+   102.18268,
+   27.40366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342451",
+  "name": "乐跃镇",
+  "parentDistrictAdcode": "513424",
+  "center": [
+   102.33443,
+   27.29105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342452",
+  "name": "永郎镇",
+  "parentDistrictAdcode": "513424",
+  "center": [
+   102.24732,
+   27.15261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342453",
+  "name": "热河镇",
+  "parentDistrictAdcode": "513424",
+  "center": [
+   101.95469,
+   27.32059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342454",
+  "name": "昌州街道",
+  "parentDistrictAdcode": "513424",
+  "center": [
+   102.17224,
+   27.37135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342455",
+  "name": "黑龙潭镇",
+  "parentDistrictAdcode": "513424",
+  "center": [
+   102.02087,
+   27.43126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342456",
+  "name": "麻栗镇",
+  "parentDistrictAdcode": "513424",
+  "center": [
+   102.19183,
+   27.51647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342457",
+  "name": "南山傈僳族乡",
+  "parentDistrictAdcode": "513424",
+  "center": [
+   102.20785,
+   27.29238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342458",
+  "name": "铁炉镇",
+  "parentDistrictAdcode": "513424",
+  "center": [
+   102.03398,
+   27.50267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342459",
+  "name": "巴洞镇",
+  "parentDistrictAdcode": "513424",
+  "center": [
+   102.15226,
+   27.31851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342460",
+  "name": "茨达镇",
+  "parentDistrictAdcode": "513424",
+  "center": [
+   102.08132,
+   27.19271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51342461",
+  "name": "金沙傈僳族乡",
+  "parentDistrictAdcode": "513424",
+  "center": [
+   102.31184,
+   27.25596
+  ],
+  "radiusMeters": 3000
+ }
+]

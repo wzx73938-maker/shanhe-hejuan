@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "35078150",
+  "name": "城郊镇",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.49948,
+   27.29946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078151",
+  "name": "水北镇",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.4905,
+   27.34492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078152",
+  "name": "沙溪街道",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.57336,
+   27.31582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078153",
+  "name": "沿山镇",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.36375,
+   27.30038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078154",
+  "name": "大竹镇",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.57848,
+   27.18579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078155",
+  "name": "吴家塘镇",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.61702,
+   27.24748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078156",
+  "name": "卫闽镇",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.68649,
+   27.06405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078157",
+  "name": "洪墩镇",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.66741,
+   26.97015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078158",
+  "name": "拿口镇",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.64801,
+   27.13777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078159",
+  "name": "金坑乡",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.19126,
+   27.25073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078160",
+  "name": "和平镇",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.30278,
+   27.15648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078161",
+  "name": "肖家坊镇",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.26091,
+   27.12323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078162",
+  "name": "桂林乡",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.16972,
+   27.13595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078163",
+  "name": "通泰街道",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.48826,
+   27.33299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078164",
+  "name": "水北街道",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.48734,
+   27.34708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078165",
+  "name": "昭阳街道",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.49864,
+   27.33637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078166",
+  "name": "张厝乡",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.51912,
+   27.03923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078167",
+  "name": "大埠岗镇",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.35271,
+   27.15309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078168",
+  "name": "城南街道",
+  "parentDistrictAdcode": "350781",
+  "center": [
+   117.48017,
+   27.3173
+  ],
+  "radiusMeters": 3000
+ }
+]

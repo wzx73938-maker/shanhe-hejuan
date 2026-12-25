@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "45032650",
+  "name": "百寿镇",
+  "parentDistrictAdcode": "450326",
+  "center": [
+   109.7744,
+   25.15889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032651",
+  "name": "龙江乡",
+  "parentDistrictAdcode": "450326",
+  "center": [
+   109.83132,
+   25.24488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032652",
+  "name": "三皇镇",
+  "parentDistrictAdcode": "450326",
+  "center": [
+   109.65864,
+   24.93824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032653",
+  "name": "罗锦镇",
+  "parentDistrictAdcode": "450326",
+  "center": [
+   110.10247,
+   25.01958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032654",
+  "name": "堡里镇",
+  "parentDistrictAdcode": "450326",
+  "center": [
+   110.0722,
+   24.84137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032655",
+  "name": "广福乡",
+  "parentDistrictAdcode": "450326",
+  "center": [
+   109.98269,
+   24.91742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032656",
+  "name": "永安乡",
+  "parentDistrictAdcode": "450326",
+  "center": [
+   109.78226,
+   24.91524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032657",
+  "name": "苏桥镇",
+  "parentDistrictAdcode": "450326",
+  "center": [
+   110.0587,
+   25.10162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032658",
+  "name": "永福镇",
+  "parentDistrictAdcode": "450326",
+  "center": [
+   110.00139,
+   24.99877
+  ],
+  "radiusMeters": 3000
+ }
+]

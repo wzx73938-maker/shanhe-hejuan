@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "44142250",
+  "name": "大东镇",
+  "parentDistrictAdcode": "441422",
+  "center": [
+   116.8935,
+   24.30825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142251",
+  "name": "枫朗镇",
+  "parentDistrictAdcode": "441422",
+  "center": [
+   116.80631,
+   24.25817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142252",
+  "name": "百侯镇",
+  "parentDistrictAdcode": "441422",
+  "center": [
+   116.77079,
+   24.29952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142253",
+  "name": "茶阳镇",
+  "parentDistrictAdcode": "441422",
+  "center": [
+   116.68095,
+   24.51552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142254",
+  "name": "银江镇",
+  "parentDistrictAdcode": "441422",
+  "center": [
+   116.44545,
+   24.26284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142255",
+  "name": "西河镇",
+  "parentDistrictAdcode": "441422",
+  "center": [
+   116.75214,
+   24.48196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142256",
+  "name": "三河镇",
+  "parentDistrictAdcode": "441422",
+  "center": [
+   116.56787,
+   24.39894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142257",
+  "name": "青溪镇",
+  "parentDistrictAdcode": "441422",
+  "center": [
+   116.59503,
+   24.52692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142258",
+  "name": "大麻镇",
+  "parentDistrictAdcode": "441422",
+  "center": [
+   116.5338,
+   24.34099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142259",
+  "name": "湖寮镇",
+  "parentDistrictAdcode": "441422",
+  "center": [
+   116.69268,
+   24.35548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142260",
+  "name": "光德镇",
+  "parentDistrictAdcode": "441422",
+  "center": [
+   116.73783,
+   24.14128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142261",
+  "name": "桃源镇",
+  "parentDistrictAdcode": "441422",
+  "center": [
+   116.64744,
+   24.08351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142262",
+  "name": "高陂镇",
+  "parentDistrictAdcode": "441422",
+  "center": [
+   116.63921,
+   24.18938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142263",
+  "name": "洲瑞镇",
+  "parentDistrictAdcode": "441422",
+  "center": [
+   116.55444,
+   24.20185
+  ],
+  "radiusMeters": 3000
+ }
+]

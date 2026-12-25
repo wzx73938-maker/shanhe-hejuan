@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "65020250",
+  "name": "金山路街道",
+  "parentDistrictAdcode": "650202",
+  "center": [
+   84.86636,
+   44.32259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65020251",
+  "name": "西宁路街道",
+  "parentDistrictAdcode": "650202",
+  "center": [
+   84.8983,
+   44.33332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65020252",
+  "name": "新北区街道",
+  "parentDistrictAdcode": "650202",
+  "center": [
+   84.90616,
+   44.38311
+  ],
+  "radiusMeters": 3000
+ }
+]

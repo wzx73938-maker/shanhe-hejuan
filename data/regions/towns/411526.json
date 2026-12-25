@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "41152650",
+  "name": "仁和镇",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.11533,
+   31.93665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152651",
+  "name": "付店镇",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   114.94771,
+   32.11733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152652",
+  "name": "卜塔集镇",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.00559,
+   32.04879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152653",
+  "name": "白店乡",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.07763,
+   32.05208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152654",
+  "name": "伞陂镇",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.16691,
+   32.12734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152655",
+  "name": "桃林铺镇",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.29889,
+   32.17
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152656",
+  "name": "黄寺岗镇",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.24665,
+   32.14031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152657",
+  "name": "传流店乡",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.18227,
+   32.03029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152658",
+  "name": "双柳树镇",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.18955,
+   31.92207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152659",
+  "name": "江家集镇",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.27792,
+   31.97874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152660",
+  "name": "张集乡",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.30703,
+   32.06371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152661",
+  "name": "上油岗乡",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.25298,
+   32.30487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152662",
+  "name": "踅孜镇",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.20154,
+   32.33126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152663",
+  "name": "来龙乡",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.14322,
+   32.29603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152664",
+  "name": "谈店乡",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.15033,
+   32.18166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152665",
+  "name": "隆古乡",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.00369,
+   32.16737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152666",
+  "name": "黄湖农场",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.34913,
+   32.2233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152667",
+  "name": "春申街道",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.02339,
+   32.13447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152668",
+  "name": "定城街道",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.05853,
+   32.16242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152669",
+  "name": "潢川经济技术开发区",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.10282,
+   32.12048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152670",
+  "name": "老城街道",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.04927,
+   32.10098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152671",
+  "name": "魏岗镇",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.09567,
+   32.21316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152672",
+  "name": "弋阳街道",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.0885,
+   32.13064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152673",
+  "name": "豫东南高新区",
+  "parentDistrictAdcode": "411526",
+  "center": [
+   115.03475,
+   32.09503
+  ],
+  "radiusMeters": 3000
+ }
+]

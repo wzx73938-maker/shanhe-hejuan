@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "45032801",
+  "name": "龙脊镇",
+  "parentDistrictAdcode": "450328",
+  "center": [
+   110.1167,
+   25.75
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "45032802",
+  "name": "龙胜镇",
+  "parentDistrictAdcode": "450328",
+  "center": [
+   110.0167,
+   25.8
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "45032803",
+  "name": "和平乡",
+  "parentDistrictAdcode": "450328",
+  "center": [
+   110.0833,
+   25.7833
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "45032850",
+  "name": "江底乡",
+  "parentDistrictAdcode": "450328",
+  "center": [
+   110.25333,
+   25.91491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032851",
+  "name": "泗水乡",
+  "parentDistrictAdcode": "450328",
+  "center": [
+   110.09349,
+   25.85773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032852",
+  "name": "乐江镇",
+  "parentDistrictAdcode": "450328",
+  "center": [
+   109.8754,
+   25.91291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032853",
+  "name": "瓢里镇",
+  "parentDistrictAdcode": "450328",
+  "center": [
+   109.84411,
+   25.84526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032854",
+  "name": "三门镇",
+  "parentDistrictAdcode": "450328",
+  "center": [
+   109.8652,
+   25.72834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032855",
+  "name": "平等镇",
+  "parentDistrictAdcode": "450328",
+  "center": [
+   109.92815,
+   26.05322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032856",
+  "name": "马堤乡",
+  "parentDistrictAdcode": "450328",
+  "center": [
+   110.11532,
+   25.92422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032857",
+  "name": "伟江乡",
+  "parentDistrictAdcode": "450328",
+  "center": [
+   110.09415,
+   26.00295
+  ],
+  "radiusMeters": 3000
+ }
+]

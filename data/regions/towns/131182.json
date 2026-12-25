@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "13118250",
+  "name": "穆村镇",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.47343,
+   38.03317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13118251",
+  "name": "北溪村镇",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.77418,
+   38.07621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13118252",
+  "name": "大冯营镇",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.73275,
+   38.00243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13118253",
+  "name": "乔屯乡",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.70471,
+   37.85624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13118254",
+  "name": "护驾迟镇",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.71222,
+   37.89205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13118255",
+  "name": "高古庄镇",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.5114,
+   37.84961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13118256",
+  "name": "大屯镇",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.3823,
+   37.79566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13118257",
+  "name": "王家井镇",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.39475,
+   37.8287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13118258",
+  "name": "前磨头镇",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.5003,
+   37.78968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13118259",
+  "name": "大堤镇",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.5855,
+   37.91278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13118260",
+  "name": "魏家桥镇",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.52415,
+   37.89533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13118261",
+  "name": "榆科镇",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.681,
+   37.96906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13118262",
+  "name": "辰时镇",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.70354,
+   38.05598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13118263",
+  "name": "唐奉镇",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.51649,
+   38.12025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13118264",
+  "name": "兵曹乡",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.54962,
+   38.05594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13118265",
+  "name": "东安庄乡",
+  "parentDistrictAdcode": "131182",
+  "center": [
+   115.53041,
+   37.99192
+  ],
+  "radiusMeters": 3000
+ }
+]

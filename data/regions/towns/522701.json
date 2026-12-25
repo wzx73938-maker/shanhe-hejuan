@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "52270150",
+  "name": "小围寨街道",
+  "parentDistrictAdcode": "522701",
+  "center": [
+   107.51705,
+   26.22586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52270151",
+  "name": "墨冲镇",
+  "parentDistrictAdcode": "522701",
+  "center": [
+   107.4663,
+   26.04928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52270152",
+  "name": "良亩乡",
+  "parentDistrictAdcode": "522701",
+  "center": [
+   107.49453,
+   26.01864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52270153",
+  "name": "归兰乡",
+  "parentDistrictAdcode": "522701",
+  "center": [
+   107.65219,
+   26.07254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52270154",
+  "name": "新华街道",
+  "parentDistrictAdcode": "522701",
+  "center": [
+   107.51867,
+   26.24488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52270155",
+  "name": "毛尖镇",
+  "parentDistrictAdcode": "522701",
+  "center": [
+   107.35734,
+   26.17961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52270156",
+  "name": "平浪镇",
+  "parentDistrictAdcode": "522701",
+  "center": [
+   107.40773,
+   26.06436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52270157",
+  "name": "绿茵湖街道",
+  "parentDistrictAdcode": "522701",
+  "center": [
+   107.50605,
+   26.38081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52270158",
+  "name": "沙包堡街道",
+  "parentDistrictAdcode": "522701",
+  "center": [
+   107.51733,
+   26.30164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52270159",
+  "name": "匀东镇",
+  "parentDistrictAdcode": "522701",
+  "center": [
+   107.72339,
+   26.25146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52270160",
+  "name": "杉木湖街道",
+  "parentDistrictAdcode": "522701",
+  "center": [
+   107.60415,
+   26.19979
+  ],
+  "radiusMeters": 3000
+ }
+]

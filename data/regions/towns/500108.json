@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "50010850",
+  "name": "广阳镇",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.75604,
+   29.57628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010851",
+  "name": "黄桷垭",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.60572,
+   29.53475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010852",
+  "name": "长生桥镇",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.6628,
+   29.50665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010853",
+  "name": "弹子石街道",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.59006,
+   29.58394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010854",
+  "name": "花园路街道",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.55356,
+   29.50754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010855",
+  "name": "鸡冠石镇",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.61238,
+   29.59189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010856",
+  "name": "龙门浩街道",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.59554,
+   29.54861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010857",
+  "name": "南坪镇",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.56858,
+   29.50594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010858",
+  "name": "南坪街道",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.56885,
+   29.5308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010859",
+  "name": "南山街道",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.63769,
+   29.55921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010860",
+  "name": "天文街道",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.65386,
+   29.51591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010861",
+  "name": "铜元局街道",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.54523,
+   29.52902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010862",
+  "name": "涂山镇",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.59969,
+   29.57791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010863",
+  "name": "峡口镇",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.66982,
+   29.56169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010864",
+  "name": "迎龙镇",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.71127,
+   29.52014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010865",
+  "name": "海棠溪街道",
+  "parentDistrictAdcode": "500108",
+  "center": [
+   106.58794,
+   29.5429
+  ],
+  "radiusMeters": 3000
+ }
+]

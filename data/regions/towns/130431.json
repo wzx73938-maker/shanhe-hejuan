@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "13043150",
+  "name": "吴官营镇",
+  "parentDistrictAdcode": "130431",
+  "center": [
+   114.92663,
+   36.92318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043151",
+  "name": "浮图店镇",
+  "parentDistrictAdcode": "130431",
+  "center": [
+   114.77487,
+   36.8852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043152",
+  "name": "风正乡",
+  "parentDistrictAdcode": "130431",
+  "center": [
+   114.86051,
+   36.87151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043153",
+  "name": "双塔镇",
+  "parentDistrictAdcode": "130431",
+  "center": [
+   114.79788,
+   36.81148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043154",
+  "name": "小寨镇",
+  "parentDistrictAdcode": "130431",
+  "center": [
+   114.88974,
+   36.84586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13043155",
+  "name": "曹庄镇",
+  "parentDistrictAdcode": "130431",
+  "center": [
+   114.88034,
+   36.76203
+  ],
+  "radiusMeters": 3000
+ }
+]

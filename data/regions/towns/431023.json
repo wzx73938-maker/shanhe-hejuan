@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "43102350",
+  "name": "便江街道",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   113.11204,
+   26.12768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102351",
+  "name": "太和镇",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   113.23181,
+   26.30834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102352",
+  "name": "柏林镇",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   113.28385,
+   26.34163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102353",
+  "name": "金龟镇",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   113.18315,
+   26.28282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102354",
+  "name": "黄泥镇",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   113.15117,
+   26.20491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102355",
+  "name": "鲤鱼塘镇",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   113.34267,
+   26.17954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102356",
+  "name": "湘阴渡街道",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   113.03441,
+   26.05342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102357",
+  "name": "马田镇",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   112.89729,
+   26.09415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102358",
+  "name": "油麻镇",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   112.80599,
+   26.07843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102359",
+  "name": "悦来镇",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   112.82688,
+   26.1148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102360",
+  "name": "高亭司镇",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   112.90524,
+   26.07381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102361",
+  "name": "洋塘乡",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   112.87126,
+   26.03026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102362",
+  "name": "龙形市乡",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   113.42361,
+   26.30537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102363",
+  "name": "七甲乡",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   113.46721,
+   26.29003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102364",
+  "name": "大布江乡",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   113.44966,
+   26.20717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102365",
+  "name": "樟树镇",
+  "parentDistrictAdcode": "431023",
+  "center": [
+   113.20846,
+   26.38145
+  ],
+  "radiusMeters": 3000
+ }
+]

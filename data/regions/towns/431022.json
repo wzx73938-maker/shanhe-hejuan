@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "43102250",
+  "name": "栗源镇",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   112.95797,
+   25.22135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102251",
+  "name": "岩泉镇",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   112.90616,
+   25.17856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102252",
+  "name": "梅田镇",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   112.81694,
+   25.32312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102253",
+  "name": "一六镇",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   112.86609,
+   25.15584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102254",
+  "name": "麻田镇",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   112.78552,
+   25.36949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102255",
+  "name": "城南",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   112.94643,
+   25.40717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102256",
+  "name": "迎春镇",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   112.68524,
+   25.22678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102257",
+  "name": "莽山乡",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   112.85679,
+   24.9873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102258",
+  "name": "笆篱镇",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   112.88368,
+   25.12437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102259",
+  "name": "关溪乡",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   112.96226,
+   25.11584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102260",
+  "name": "黄沙镇",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   112.72931,
+   25.14834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102261",
+  "name": "天塘镇",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   112.81826,
+   25.09809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102262",
+  "name": "白石渡镇",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   113.02622,
+   25.40222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102263",
+  "name": "里田镇",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   113.25314,
+   25.5287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102264",
+  "name": "长村乡",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   112.77456,
+   25.21272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102265",
+  "name": "浆水乡",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   112.76818,
+   25.28207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102266",
+  "name": "五岭镇",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   113.03416,
+   25.49274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102267",
+  "name": "杨梅山镇",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   113.124,
+   25.46876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102268",
+  "name": "赤石乡",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   113.17638,
+   25.5129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102269",
+  "name": "瑶岗仙镇",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   113.32058,
+   25.64414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102270",
+  "name": "玉溪镇",
+  "parentDistrictAdcode": "431022",
+  "center": [
+   112.93242,
+   25.40777
+  ],
+  "radiusMeters": 3000
+ }
+]

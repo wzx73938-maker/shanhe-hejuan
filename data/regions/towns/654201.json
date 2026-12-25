@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "65420150",
+  "name": "博孜达克农场 بوزداق",
+  "parentDistrictAdcode": "654201",
+  "center": [
+   83.24296,
+   46.68166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420151",
+  "name": "杜别克街道 دۋبەك",
+  "parentDistrictAdcode": "654201",
+  "center": [
+   82.97351,
+   46.7481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420152",
+  "name": "二工镇 ارگۇڭ",
+  "parentDistrictAdcode": "654201",
+  "center": [
+   82.99942,
+   46.7302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420153",
+  "name": "和平街道 بەيبىت",
+  "parentDistrictAdcode": "654201",
+  "center": [
+   82.98558,
+   46.74723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420154",
+  "name": "喀拉哈巴克乡 قاراقاباق",
+  "parentDistrictAdcode": "654201",
+  "center": [
+   83.15916,
+   46.75265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420155",
+  "name": "恰合吉牧场",
+  "parentDistrictAdcode": "654201",
+  "center": [
+   83.3547,
+   46.72057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420156",
+  "name": "窝依加依劳牧场",
+  "parentDistrictAdcode": "654201",
+  "center": [
+   83.12893,
+   47.01311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420157",
+  "name": "新城街道 جاڭا قالا",
+  "parentDistrictAdcode": "654201",
+  "center": [
+   82.99857,
+   46.74532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420158",
+  "name": "金玉镇",
+  "parentDistrictAdcode": "654201",
+  "center": [
+   82.94975,
+   46.84306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420159",
+  "name": "富兴镇",
+  "parentDistrictAdcode": "654201",
+  "center": [
+   82.89649,
+   46.72788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420160",
+  "name": "兵团一六二团 162-تۋان الاڭىنداعى",
+  "parentDistrictAdcode": "654201",
+  "center": [
+   82.94212,
+   46.64314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65420161",
+  "name": "地区种牛场 ايماقتىق مال شارۋاشىلىق",
+  "parentDistrictAdcode": "654201",
+  "center": [
+   82.95085,
+   46.71854
+  ],
+  "radiusMeters": 3000
+ }
+]

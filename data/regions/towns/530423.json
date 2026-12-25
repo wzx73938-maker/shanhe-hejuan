@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53042350",
+  "name": "秀山街道",
+  "parentDistrictAdcode": "530423",
+  "center": [
+   102.7629,
+   24.11453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042351",
+  "name": "河西镇",
+  "parentDistrictAdcode": "530423",
+  "center": [
+   102.64931,
+   24.14203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042352",
+  "name": "兴蒙蒙古族乡",
+  "parentDistrictAdcode": "530423",
+  "center": [
+   102.66526,
+   24.148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042353",
+  "name": "高大傣族彝族乡",
+  "parentDistrictAdcode": "530423",
+  "center": [
+   102.71393,
+   23.98848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042354",
+  "name": "杨广镇",
+  "parentDistrictAdcode": "530423",
+  "center": [
+   102.79545,
+   24.13511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042355",
+  "name": "纳古镇",
+  "parentDistrictAdcode": "530423",
+  "center": [
+   102.73545,
+   24.17752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042356",
+  "name": "里山彝族乡",
+  "parentDistrictAdcode": "530423",
+  "center": [
+   102.7548,
+   24.06713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042357",
+  "name": "九龙街道",
+  "parentDistrictAdcode": "530423",
+  "center": [
+   102.68745,
+   24.11175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042358",
+  "name": "四街镇",
+  "parentDistrictAdcode": "530423",
+  "center": [
+   102.70752,
+   24.16349
+  ],
+  "radiusMeters": 3000
+ }
+]

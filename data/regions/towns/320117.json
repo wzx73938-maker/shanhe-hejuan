@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "32011750",
+  "name": "晶桥镇",
+  "parentDistrictAdcode": "320117",
+  "center": [
+   119.0675,
+   31.53152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011751",
+  "name": "和凤镇",
+  "parentDistrictAdcode": "320117",
+  "center": [
+   118.99678,
+   31.39922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011752",
+  "name": "东屏街道",
+  "parentDistrictAdcode": "320117",
+  "center": [
+   119.10923,
+   31.69697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011753",
+  "name": "石湫街道",
+  "parentDistrictAdcode": "320117",
+  "center": [
+   118.90618,
+   31.64932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011754",
+  "name": "洪蓝街道",
+  "parentDistrictAdcode": "320117",
+  "center": [
+   118.98374,
+   31.60888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011755",
+  "name": "柘塘街道",
+  "parentDistrictAdcode": "320117",
+  "center": [
+   119.02729,
+   31.68857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011756",
+  "name": "永阳街道",
+  "parentDistrictAdcode": "320117",
+  "center": [
+   119.04401,
+   31.65993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011757",
+  "name": "白马镇",
+  "parentDistrictAdcode": "320117",
+  "center": [
+   119.17688,
+   31.57933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011758",
+  "name": "柘塘",
+  "parentDistrictAdcode": "320117",
+  "center": [
+   118.91938,
+   31.75372
+  ],
+  "radiusMeters": 3000
+ }
+]

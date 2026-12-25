@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "13102350",
+  "name": "后奕镇",
+  "parentDistrictAdcode": "131023",
+  "center": [
+   116.55651,
+   39.22721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102351",
+  "name": "刘街镇",
+  "parentDistrictAdcode": "131023",
+  "center": [
+   116.54387,
+   39.16862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102352",
+  "name": "永清镇",
+  "parentDistrictAdcode": "131023",
+  "center": [
+   116.49552,
+   39.29714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102353",
+  "name": "北京亦庄永清高新区",
+  "parentDistrictAdcode": "131023",
+  "center": [
+   116.55216,
+   39.35074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102354",
+  "name": "管家务乡",
+  "parentDistrictAdcode": "131023",
+  "center": [
+   116.55011,
+   39.44951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102355",
+  "name": "别古庄镇",
+  "parentDistrictAdcode": "131023",
+  "center": [
+   116.67028,
+   39.31555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102356",
+  "name": "韩村镇",
+  "parentDistrictAdcode": "131023",
+  "center": [
+   116.61079,
+   39.40553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102357",
+  "name": "三圣口乡",
+  "parentDistrictAdcode": "131023",
+  "center": [
+   116.65144,
+   39.21005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102358",
+  "name": "里澜城镇",
+  "parentDistrictAdcode": "131023",
+  "center": [
+   116.72183,
+   39.20256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102359",
+  "name": "曹家务镇",
+  "parentDistrictAdcode": "131023",
+  "center": [
+   116.5193,
+   39.40199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102360",
+  "name": "龙虎庄乡",
+  "parentDistrictAdcode": "131023",
+  "center": [
+   116.43059,
+   39.23103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102361",
+  "name": "城区街道",
+  "parentDistrictAdcode": "131023",
+  "center": [
+   116.50817,
+   39.3232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102362",
+  "name": "永清经济开发区",
+  "parentDistrictAdcode": "131023",
+  "center": [
+   116.542,
+   39.3541
+  ],
+  "radiusMeters": 3000
+ }
+]

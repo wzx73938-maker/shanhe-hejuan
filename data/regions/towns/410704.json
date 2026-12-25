@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "41070450",
+  "name": "潞王坟乡",
+  "parentDistrictAdcode": "410704",
+  "center": [
+   113.91949,
+   35.41205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070451",
+  "name": "耿黄镇",
+  "parentDistrictAdcode": "410704",
+  "center": [
+   113.90469,
+   35.3812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070452",
+  "name": "大块镇",
+  "parentDistrictAdcode": "410704",
+  "center": [
+   113.80022,
+   35.36618
+  ],
+  "radiusMeters": 3000
+ }
+]

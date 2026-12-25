@@ -1,0 +1,22 @@
+[
+ {
+  "adcode": "63282550",
+  "name": "锡铁山镇",
+  "parentDistrictAdcode": "632825",
+  "center": [
+   95.55843,
+   37.32147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282551",
+  "name": "柴旦镇",
+  "parentDistrictAdcode": "632825",
+  "center": [
+   95.3614,
+   37.84915
+  ],
+  "radiusMeters": 3000
+ }
+]

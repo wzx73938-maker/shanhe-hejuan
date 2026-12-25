@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "35078350",
+  "name": "东游镇",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.63827,
+   27.1607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078351",
+  "name": "水源乡",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.74434,
+   27.15786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078352",
+  "name": "顺阳乡",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.58964,
+   27.08651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078353",
+  "name": "玉山镇",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.57244,
+   26.90448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078354",
+  "name": "小松镇",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.39147,
+   27.16975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078355",
+  "name": "东峰镇",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.50335,
+   27.1011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078356",
+  "name": "小桥镇",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.47242,
+   26.9503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078357",
+  "name": "南雅镇",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.31333,
+   26.873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078358",
+  "name": "迪口镇",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.46905,
+   26.74647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078359",
+  "name": "徐墩镇",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.23959,
+   27.13504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078360",
+  "name": "龙村乡",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.49834,
+   27.25483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078361",
+  "name": "房道镇",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.1319,
+   27.00751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078362",
+  "name": "吉阳镇",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.13681,
+   27.13619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078363",
+  "name": "瓯宁街道",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.31238,
+   27.02443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078364",
+  "name": "芝山街道",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.32362,
+   27.04458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078365",
+  "name": "川石乡",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.68937,
+   27.24877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078366",
+  "name": "建安街道",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.32427,
+   27.03406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078367",
+  "name": "通济街道",
+  "parentDistrictAdcode": "350783",
+  "center": [
+   118.32557,
+   27.03135
+  ],
+  "radiusMeters": 3000
+ }
+]

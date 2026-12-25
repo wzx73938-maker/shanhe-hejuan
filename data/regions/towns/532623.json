@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53262350",
+  "name": "兴街镇",
+  "parentDistrictAdcode": "532623",
+  "center": [
+   104.58897,
+   23.23963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262351",
+  "name": "西洒镇",
+  "parentDistrictAdcode": "532623",
+  "center": [
+   104.67238,
+   23.43401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262352",
+  "name": "蚌谷乡",
+  "parentDistrictAdcode": "532623",
+  "center": [
+   104.57896,
+   23.37631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262353",
+  "name": "董马乡",
+  "parentDistrictAdcode": "532623",
+  "center": [
+   104.90146,
+   23.41916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262354",
+  "name": "鸡街乡",
+  "parentDistrictAdcode": "532623",
+  "center": [
+   104.81886,
+   23.52334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262355",
+  "name": "法斗乡",
+  "parentDistrictAdcode": "532623",
+  "center": [
+   104.78445,
+   23.38071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262356",
+  "name": "莲花塘乡",
+  "parentDistrictAdcode": "532623",
+  "center": [
+   104.48526,
+   23.25435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262357",
+  "name": "新马街乡",
+  "parentDistrictAdcode": "532623",
+  "center": [
+   104.5044,
+   23.1721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262358",
+  "name": "柏林乡",
+  "parentDistrictAdcode": "532623",
+  "center": [
+   104.73252,
+   23.23422
+  ],
+  "radiusMeters": 3000
+ }
+]

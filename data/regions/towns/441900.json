@@ -1,0 +1,342 @@
+[
+ {
+  "adcode": "44190050",
+  "name": "大朗镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.93894,
+   22.94661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190051",
+  "name": "沙田镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.61823,
+   22.91979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190052",
+  "name": "寮步镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.87727,
+   22.9953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190053",
+  "name": "石龙镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.87427,
+   23.10409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190054",
+  "name": "横沥镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.96602,
+   23.01845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190055",
+  "name": "常平镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.99251,
+   22.97532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190056",
+  "name": "厚街镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.66989,
+   22.93574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190057",
+  "name": "长安镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.80268,
+   22.81294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190058",
+  "name": "塘厦镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   114.07248,
+   22.80699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190059",
+  "name": "樟木头镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   114.08334,
+   22.9148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190060",
+  "name": "桥头镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   114.10455,
+   23.0243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190061",
+  "name": "中堂镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.65661,
+   23.09311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190062",
+  "name": "松山湖",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.88621,
+   22.92211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190063",
+  "name": "清溪镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   114.16442,
+   22.84446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190064",
+  "name": "滨海湾新区",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.74439,
+   22.75284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190065",
+  "name": "石排镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.94043,
+   23.09056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190066",
+  "name": "虎门镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.67354,
+   22.81334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190067",
+  "name": "道滘镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.67572,
+   23.00475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190068",
+  "name": "凤岗镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   114.13689,
+   22.74731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190069",
+  "name": "望牛墩镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.65594,
+   23.05562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190070",
+  "name": "高埗镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.7463,
+   23.09001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190071",
+  "name": "大岭山镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.84332,
+   22.90055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190072",
+  "name": "谢岗镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   114.1487,
+   22.96154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190073",
+  "name": "黄江镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   114.00365,
+   22.91564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190074",
+  "name": "企石镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   114.02261,
+   23.07294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190075",
+  "name": "洪梅镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.60905,
+   22.99501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190076",
+  "name": "麻涌镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.58157,
+   23.05125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190077",
+  "name": "东坑镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.93372,
+   22.99593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190078",
+  "name": "石碣镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.81314,
+   23.09968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190079",
+  "name": "茶山镇",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.8697,
+   23.07682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190080",
+  "name": "东城街道",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.7832,
+   23.02788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190081",
+  "name": "南城街道",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.74391,
+   23.0185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190082",
+  "name": "万江街道",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.7385,
+   23.04712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44190083",
+  "name": "莞城街道",
+  "parentDistrictAdcode": "441900",
+  "center": [
+   113.74924,
+   23.03869
+  ],
+  "radiusMeters": 3000
+ }
+]

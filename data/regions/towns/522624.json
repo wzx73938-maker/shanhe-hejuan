@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "52262450",
+  "name": "台烈镇",
+  "parentDistrictAdcode": "522624",
+  "center": [
+   108.61959,
+   26.87016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262451",
+  "name": "雪洞镇",
+  "parentDistrictAdcode": "522624",
+  "center": [
+   108.85312,
+   27.00883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262452",
+  "name": "长吉镇",
+  "parentDistrictAdcode": "522624",
+  "center": [
+   108.75653,
+   26.94448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262453",
+  "name": "瓦寨镇",
+  "parentDistrictAdcode": "522624",
+  "center": [
+   108.79219,
+   26.92832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262454",
+  "name": "桐林镇",
+  "parentDistrictAdcode": "522624",
+  "center": [
+   108.87208,
+   26.94149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262455",
+  "name": "文笔街道",
+  "parentDistrictAdcode": "522624",
+  "center": [
+   108.68293,
+   26.95554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262456",
+  "name": "武笔街道",
+  "parentDistrictAdcode": "522624",
+  "center": [
+   108.67857,
+   26.94004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262457",
+  "name": "八弓镇",
+  "parentDistrictAdcode": "522624",
+  "center": [
+   108.683,
+   26.97656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262458",
+  "name": "良上镇",
+  "parentDistrictAdcode": "522624",
+  "center": [
+   108.70673,
+   26.83076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262459",
+  "name": "滾马乡",
+  "parentDistrictAdcode": "522624",
+  "center": [
+   108.60395,
+   26.96306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262460",
+  "name": "款场乡",
+  "parentDistrictAdcode": "522624",
+  "center": [
+   109.04393,
+   26.93429
+  ],
+  "radiusMeters": 3000
+ }
+]

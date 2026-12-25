@@ -1,0 +1,522 @@
+[
+ {
+  "adcode": "51343750",
+  "name": "黄琅镇",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.79414,
+   28.44096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343751",
+  "name": "上田坝镇",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.45021,
+   28.09562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343752",
+  "name": "谷米",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.84875,
+   28.40304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343753",
+  "name": "马湖",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.76795,
+   28.37634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343754",
+  "name": "箐口乡",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.67149,
+   28.33182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343755",
+  "name": "双河口",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.71788,
+   28.46787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343756",
+  "name": "中田",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.79948,
+   28.4581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343757",
+  "name": "渡口镇",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.84919,
+   28.2923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343758",
+  "name": "白铁坝",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.64944,
+   28.26614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343759",
+  "name": "海湾",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.57873,
+   28.27086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343760",
+  "name": "回龙场",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.76917,
+   28.23676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343761",
+  "name": "南田",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.57069,
+   28.25533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343762",
+  "name": "杉树堡",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.60191,
+   28.26824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343763",
+  "name": "顺河",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.71741,
+   28.22301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343764",
+  "name": "汶水镇",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.64335,
+   28.31858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343765",
+  "name": "溪洛米",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.68032,
+   28.26224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343766",
+  "name": "永盛镇",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.72403,
+   28.2469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343767",
+  "name": "谷堆乡",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.32962,
+   28.40912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343768",
+  "name": "长河",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.35532,
+   28.32923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343769",
+  "name": "山棱岗乡",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.41959,
+   28.28525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343770",
+  "name": "松树",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.41987,
+   28.24795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343771",
+  "name": "马颈子镇",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.4341,
+   28.22707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343772",
+  "name": "五官",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.55503,
+   28.20765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343773",
+  "name": "帕哈",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.54174,
+   28.24735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343774",
+  "name": "拉咪乡",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.36887,
+   28.24797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343775",
+  "name": "曲依",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.45024,
+   28.19626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343776",
+  "name": "千万贯乡",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.50222,
+   28.15063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343777",
+  "name": "簸箕梁子",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.41803,
+   28.14788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343778",
+  "name": "烂坝子",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.46222,
+   28.39407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343779",
+  "name": "桂花乡",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.52612,
+   28.44787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343780",
+  "name": "罗山溪",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.54926,
+   28.48364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343781",
+  "name": "西宁镇",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.61,
+   28.50939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343782",
+  "name": "沙沱",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.67638,
+   28.54403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343783",
+  "name": "岩脚",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.48177,
+   27.85931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343784",
+  "name": "巴姑乡",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.38747,
+   28.00964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343785",
+  "name": "大坪子",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.41,
+   28.06144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343786",
+  "name": "大岩洞",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.44243,
+   27.93013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343787",
+  "name": "柑子乡",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.75758,
+   28.52168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343788",
+  "name": "锦城镇",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.57074,
+   28.26302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343789",
+  "name": "金沙镇",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.60964,
+   28.24602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343790",
+  "name": "卡哈洛乡",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.47972,
+   27.96521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343791",
+  "name": "克觉",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.33013,
+   28.08643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343792",
+  "name": "瓦岗镇",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.35036,
+   27.96291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343793",
+  "name": "莫红乡",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.33448,
+   28.06194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343794",
+  "name": "坪头",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.29446,
+   28.05653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343795",
+  "name": "斯古溪",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.43753,
+   28.02124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343796",
+  "name": "小沟",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.39096,
+   28.15611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343797",
+  "name": "一车",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.34544,
+   28.0099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343798",
+  "name": "宝山镇",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.48906,
+   27.93981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51343799",
+  "name": "雷池",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.34815,
+   27.961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "513437100",
+  "name": "第二社区",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.57079,
+   28.26461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "513437101",
+  "name": "第一社区",
+  "parentDistrictAdcode": "513437",
+  "center": [
+   103.57026,
+   28.26452
+  ],
+  "radiusMeters": 3000
+ }
+]

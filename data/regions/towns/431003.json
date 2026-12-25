@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "43100350",
+  "name": "飞天山镇",
+  "parentDistrictAdcode": "431003",
+  "center": [
+   113.17518,
+   25.83205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100351",
+  "name": "五盖山镇",
+  "parentDistrictAdcode": "431003",
+  "center": [
+   113.14565,
+   25.6732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100352",
+  "name": "白露塘镇",
+  "parentDistrictAdcode": "431003",
+  "center": [
+   113.11408,
+   25.82315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100353",
+  "name": "许家洞镇",
+  "parentDistrictAdcode": "431003",
+  "center": [
+   113.07477,
+   25.88388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100354",
+  "name": "良田镇",
+  "parentDistrictAdcode": "431003",
+  "center": [
+   113.01013,
+   25.6188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100355",
+  "name": "坳上镇",
+  "parentDistrictAdcode": "431003",
+  "center": [
+   113.02469,
+   25.6817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100356",
+  "name": "栖凤渡镇",
+  "parentDistrictAdcode": "431003",
+  "center": [
+   113.00957,
+   25.98327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100357",
+  "name": "五里牌镇",
+  "parentDistrictAdcode": "431003",
+  "center": [
+   113.07195,
+   25.9818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100358",
+  "name": "观山洞街道",
+  "parentDistrictAdcode": "431003",
+  "center": [
+   113.11107,
+   25.79016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100359",
+  "name": "卜里坪街道",
+  "parentDistrictAdcode": "431003",
+  "center": [
+   113.042,
+   25.80835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100360",
+  "name": "王仙岭街道",
+  "parentDistrictAdcode": "431003",
+  "center": [
+   113.07566,
+   25.77568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100361",
+  "name": "苏仙岭街道",
+  "parentDistrictAdcode": "431003",
+  "center": [
+   113.04352,
+   25.79618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100362",
+  "name": "白鹿洞街道",
+  "parentDistrictAdcode": "431003",
+  "center": [
+   113.05255,
+   25.78433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43100363",
+  "name": "南塔街道",
+  "parentDistrictAdcode": "431003",
+  "center": [
+   113.04533,
+   25.78763
+  ],
+  "radiusMeters": 3000
+ }
+]

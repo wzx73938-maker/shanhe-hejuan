@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "41082550",
+  "name": "赵堡镇",
+  "parentDistrictAdcode": "410825",
+  "center": [
+   113.16933,
+   34.96432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082551",
+  "name": "北冷乡",
+  "parentDistrictAdcode": "410825",
+  "center": [
+   113.10253,
+   35.00274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082552",
+  "name": "番田镇",
+  "parentDistrictAdcode": "410825",
+  "center": [
+   112.92002,
+   34.98555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082553",
+  "name": "黄庄镇",
+  "parentDistrictAdcode": "410825",
+  "center": [
+   112.99021,
+   34.98358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082554",
+  "name": "温泉街道",
+  "parentDistrictAdcode": "410825",
+  "center": [
+   113.07984,
+   34.93463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082555",
+  "name": "武德镇",
+  "parentDistrictAdcode": "410825",
+  "center": [
+   113.15445,
+   35.0306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082556",
+  "name": "祥云镇",
+  "parentDistrictAdcode": "410825",
+  "center": [
+   112.99734,
+   34.91607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082557",
+  "name": "岳村街道",
+  "parentDistrictAdcode": "410825",
+  "center": [
+   113.05043,
+   34.9342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082558",
+  "name": "张羌街道",
+  "parentDistrictAdcode": "410825",
+  "center": [
+   113.12552,
+   34.95067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082559",
+  "name": "招贤乡",
+  "parentDistrictAdcode": "410825",
+  "center": [
+   112.95609,
+   34.91452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082560",
+  "name": "杨垒镇",
+  "parentDistrictAdcode": "410825",
+  "center": [
+   112.95731,
+   34.96628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082561",
+  "name": "徐堡镇",
+  "parentDistrictAdcode": "410825",
+  "center": [
+   113.08999,
+   35.03665
+  ],
+  "radiusMeters": 3000
+ }
+]

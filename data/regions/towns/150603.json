@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "15060350",
+  "name": "哈巴格希街道",
+  "parentDistrictAdcode": "150603",
+  "center": [
+   109.73801,
+   39.65466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060351",
+  "name": "青春山街道",
+  "parentDistrictAdcode": "150603",
+  "center": [
+   109.80052,
+   39.6141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060352",
+  "name": "滨河街道",
+  "parentDistrictAdcode": "150603",
+  "center": [
+   109.79411,
+   39.59744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15060353",
+  "name": "市高新技术产业园区",
+  "parentDistrictAdcode": "150603",
+  "center": [
+   109.84776,
+   39.66396
+  ],
+  "radiusMeters": 3000
+ }
+]

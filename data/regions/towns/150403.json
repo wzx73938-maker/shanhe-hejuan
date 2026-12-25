@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "15040350",
+  "name": "元宝山工业园",
+  "parentDistrictAdcode": "150403",
+  "center": [
+   119.23708,
+   42.26023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040351",
+  "name": "小五家乡",
+  "parentDistrictAdcode": "150403",
+  "center": [
+   119.20716,
+   42.1623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040352",
+  "name": "元宝山镇",
+  "parentDistrictAdcode": "150403",
+  "center": [
+   119.31527,
+   42.29786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040353",
+  "name": "平庄西城街道",
+  "parentDistrictAdcode": "150403",
+  "center": [
+   119.25324,
+   42.03842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040354",
+  "name": "平庄城区街道",
+  "parentDistrictAdcode": "150403",
+  "center": [
+   119.2864,
+   42.04837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040355",
+  "name": "平庄东城街道",
+  "parentDistrictAdcode": "150403",
+  "center": [
+   119.30171,
+   42.04287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040356",
+  "name": "美丽河镇",
+  "parentDistrictAdcode": "150403",
+  "center": [
+   119.27521,
+   42.13283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040357",
+  "name": "风水沟镇",
+  "parentDistrictAdcode": "150403",
+  "center": [
+   119.37181,
+   42.37081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040358",
+  "name": "马林街道",
+  "parentDistrictAdcode": "150403",
+  "center": [
+   119.20501,
+   42.26719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040359",
+  "name": "西露天街道",
+  "parentDistrictAdcode": "150403",
+  "center": [
+   119.25087,
+   42.02399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040360",
+  "name": "五家镇",
+  "parentDistrictAdcode": "150403",
+  "center": [
+   119.17964,
+   41.96398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040361",
+  "name": "云杉路街道",
+  "parentDistrictAdcode": "150403",
+  "center": [
+   119.31007,
+   42.29698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040362",
+  "name": "平庄镇",
+  "parentDistrictAdcode": "150403",
+  "center": [
+   119.27366,
+   42.03744
+  ],
+  "radiusMeters": 3000
+ }
+]

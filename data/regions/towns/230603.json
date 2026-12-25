@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "23060350",
+  "name": "东光街道",
+  "parentDistrictAdcode": "230603",
+  "center": [
+   125.08315,
+   46.52019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060351",
+  "name": "黎明街道",
+  "parentDistrictAdcode": "230603",
+  "center": [
+   125.15629,
+   46.57599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060352",
+  "name": "龙凤镇",
+  "parentDistrictAdcode": "230603",
+  "center": [
+   125.10981,
+   46.51976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060353",
+  "name": "龙凤街道",
+  "parentDistrictAdcode": "230603",
+  "center": [
+   125.12078,
+   46.53005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060354",
+  "name": "三永街道",
+  "parentDistrictAdcode": "230603",
+  "center": [
+   125.13258,
+   46.56096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060355",
+  "name": "兴化街道",
+  "parentDistrictAdcode": "230603",
+  "center": [
+   125.21853,
+   46.44795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060356",
+  "name": "高新区农场",
+  "parentDistrictAdcode": "230603",
+  "center": [
+   125.25325,
+   46.51573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060357",
+  "name": "卧里屯街道",
+  "parentDistrictAdcode": "230603",
+  "center": [
+   125.21193,
+   46.46636
+  ],
+  "radiusMeters": 3000
+ }
+]

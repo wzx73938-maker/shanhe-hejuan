@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "45022650",
+  "name": "斗江镇",
+  "parentDistrictAdcode": "450226",
+  "center": [
+   109.68284,
+   25.76348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022651",
+  "name": "程村乡",
+  "parentDistrictAdcode": "450226",
+  "center": [
+   109.54406,
+   25.76726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022652",
+  "name": "古宜镇",
+  "parentDistrictAdcode": "450226",
+  "center": [
+   109.60818,
+   25.78217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022653",
+  "name": "林溪镇",
+  "parentDistrictAdcode": "450226",
+  "center": [
+   109.67063,
+   25.97375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022654",
+  "name": "丹洲镇",
+  "parentDistrictAdcode": "450226",
+  "center": [
+   109.45189,
+   25.37366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022655",
+  "name": "和平乡",
+  "parentDistrictAdcode": "450226",
+  "center": [
+   109.60934,
+   25.56898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022656",
+  "name": "高基乡",
+  "parentDistrictAdcode": "450226",
+  "center": [
+   109.69422,
+   25.66482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022657",
+  "name": "同乐乡",
+  "parentDistrictAdcode": "450226",
+  "center": [
+   109.43453,
+   25.77764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022658",
+  "name": "独峒镇",
+  "parentDistrictAdcode": "450226",
+  "center": [
+   109.47556,
+   25.95662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022659",
+  "name": "八江镇",
+  "parentDistrictAdcode": "450226",
+  "center": [
+   109.55914,
+   25.88102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022660",
+  "name": "梅林乡",
+  "parentDistrictAdcode": "450226",
+  "center": [
+   108.96357,
+   25.71728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022661",
+  "name": "富禄乡",
+  "parentDistrictAdcode": "450226",
+  "center": [
+   109.17687,
+   25.74307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022662",
+  "name": "老堡乡",
+  "parentDistrictAdcode": "450226",
+  "center": [
+   109.47161,
+   25.66082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022663",
+  "name": "良口乡",
+  "parentDistrictAdcode": "450226",
+  "center": [
+   109.40909,
+   25.70276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022664",
+  "name": "洋溪乡",
+  "parentDistrictAdcode": "450226",
+  "center": [
+   109.35552,
+   25.6956
+  ],
+  "radiusMeters": 3000
+ }
+]

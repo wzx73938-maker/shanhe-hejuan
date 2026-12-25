@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "52262550",
+  "name": "大地乡",
+  "parentDistrictAdcode": "522625",
+  "center": [
+   108.21719,
+   27.35214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262551",
+  "name": "都坪镇",
+  "parentDistrictAdcode": "522625",
+  "center": [
+   108.42934,
+   27.28371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262552",
+  "name": "尚寨乡",
+  "parentDistrictAdcode": "522625",
+  "center": [
+   108.32019,
+   27.32114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262553",
+  "name": "羊场镇",
+  "parentDistrictAdcode": "522625",
+  "center": [
+   108.28718,
+   27.20964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262554",
+  "name": "羊坪镇",
+  "parentDistrictAdcode": "522625",
+  "center": [
+   108.82366,
+   27.1724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262555",
+  "name": "涌溪乡",
+  "parentDistrictAdcode": "522625",
+  "center": [
+   108.34151,
+   27.00905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262556",
+  "name": "蕉溪镇",
+  "parentDistrictAdcode": "522625",
+  "center": [
+   108.56198,
+   27.08644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262557",
+  "name": "江古镇",
+  "parentDistrictAdcode": "522625",
+  "center": [
+   108.54303,
+   27.1642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262558",
+  "name": "青溪镇",
+  "parentDistrictAdcode": "522625",
+  "center": [
+   108.74121,
+   27.1232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262559",
+  "name": "㵲阳镇",
+  "parentDistrictAdcode": "522625",
+  "center": [
+   108.40029,
+   27.05383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262560",
+  "name": "金堡镇",
+  "parentDistrictAdcode": "522625",
+  "center": [
+   108.45566,
+   26.91538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262561",
+  "name": "报京乡",
+  "parentDistrictAdcode": "522625",
+  "center": [
+   108.51697,
+   26.84434
+  ],
+  "radiusMeters": 3000
+ }
+]

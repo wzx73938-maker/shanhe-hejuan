@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "35050250",
+  "name": "临江街道",
+  "parentDistrictAdcode": "350502",
+  "center": [
+   118.58792,
+   24.89515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050251",
+  "name": "江南街道",
+  "parentDistrictAdcode": "350502",
+  "center": [
+   118.55959,
+   24.8925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050252",
+  "name": "开元街道",
+  "parentDistrictAdcode": "350502",
+  "center": [
+   118.59286,
+   24.91777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050253",
+  "name": "常泰街道",
+  "parentDistrictAdcode": "350502",
+  "center": [
+   118.51945,
+   24.91324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050254",
+  "name": "浮桥街道",
+  "parentDistrictAdcode": "350502",
+  "center": [
+   118.55169,
+   24.93282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050255",
+  "name": "金龙街道",
+  "parentDistrictAdcode": "350502",
+  "center": [
+   118.54127,
+   24.90259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050256",
+  "name": "海滨街道",
+  "parentDistrictAdcode": "350502",
+  "center": [
+   118.57896,
+   24.90571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050257",
+  "name": "鲤中街道",
+  "parentDistrictAdcode": "350502",
+  "center": [
+   118.59045,
+   24.91072
+  ],
+  "radiusMeters": 3000
+ }
+]

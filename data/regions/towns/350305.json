@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "35030550",
+  "name": "烏坵鄉",
+  "parentDistrictAdcode": "350305",
+  "center": [
+   119.45794,
+   24.98893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030551",
+  "name": "埭头镇",
+  "parentDistrictAdcode": "350305",
+  "center": [
+   119.23055,
+   25.25526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030552",
+  "name": "东峤镇",
+  "parentDistrictAdcode": "350305",
+  "center": [
+   119.17206,
+   25.26513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030553",
+  "name": "平海镇",
+  "parentDistrictAdcode": "350305",
+  "center": [
+   119.27322,
+   25.1826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030554",
+  "name": "东庄镇",
+  "parentDistrictAdcode": "350305",
+  "center": [
+   119.03709,
+   25.25127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030555",
+  "name": "忠门镇",
+  "parentDistrictAdcode": "350305",
+  "center": [
+   119.08622,
+   25.1908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030556",
+  "name": "南日镇",
+  "parentDistrictAdcode": "350305",
+  "center": [
+   119.48039,
+   25.21881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030557",
+  "name": "东埔镇",
+  "parentDistrictAdcode": "350305",
+  "center": [
+   119.05694,
+   25.15688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030558",
+  "name": "笏石街道",
+  "parentDistrictAdcode": "350305",
+  "center": [
+   119.09333,
+   25.31518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030559",
+  "name": "月塘镇",
+  "parentDistrictAdcode": "350305",
+  "center": [
+   119.09703,
+   25.23646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030560",
+  "name": "湄洲镇",
+  "parentDistrictAdcode": "350305",
+  "center": [
+   119.12601,
+   25.08187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030561",
+  "name": "山亭镇",
+  "parentDistrictAdcode": "350305",
+  "center": [
+   119.11991,
+   25.15915
+  ],
+  "radiusMeters": 3000
+ }
+]

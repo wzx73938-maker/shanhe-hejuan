@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "13018150",
+  "name": "新垒头镇",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.22195,
+   37.98023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018151",
+  "name": "和睦井乡",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.33552,
+   37.92147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018152",
+  "name": "小辛庄乡",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.25725,
+   38.0962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018153",
+  "name": "王口镇",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.28893,
+   37.66199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018154",
+  "name": "辛集镇",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.20941,
+   37.91867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018155",
+  "name": "田家庄乡",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.18891,
+   37.88044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018156",
+  "name": "马庄乡",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.30419,
+   37.78974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018157",
+  "name": "张古庄镇",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.28718,
+   38.05739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018158",
+  "name": "位伯镇",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.2247,
+   38.03288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018159",
+  "name": "旧城镇",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.38882,
+   38.00259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018160",
+  "name": "新城镇",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.31099,
+   37.86213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018161",
+  "name": "辛集经济开发区",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.25043,
+   37.97264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018162",
+  "name": "中里厢乡",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.34871,
+   38.07862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018163",
+  "name": "前营乡",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.35347,
+   37.95882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018164",
+  "name": "南智邱镇",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.24219,
+   37.75522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13018165",
+  "name": "天宫营乡",
+  "parentDistrictAdcode": "130181",
+  "center": [
+   115.4254,
+   38.06678
+  ],
+  "radiusMeters": 3000
+ }
+]

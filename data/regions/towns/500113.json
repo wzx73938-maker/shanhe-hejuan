@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "50011350",
+  "name": "木洞镇",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.83723,
+   29.57347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011351",
+  "name": "石龙镇",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.89113,
+   29.28449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011352",
+  "name": "麻柳嘴镇",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.94255,
+   29.69595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011353",
+  "name": "一品街道",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.56553,
+   29.28377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011354",
+  "name": "安澜镇",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.58316,
+   29.2515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011355",
+  "name": "天星寺镇",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.76701,
+   29.34808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011356",
+  "name": "南彭街道",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.65353,
+   29.34296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011357",
+  "name": "二圣镇",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.77468,
+   29.46375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011358",
+  "name": "惠民街道",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.70755,
+   29.45833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011359",
+  "name": "东温泉镇",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.86223,
+   29.45298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011360",
+  "name": "丰盛镇",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.93339,
+   29.52824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011361",
+  "name": "花溪街道",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.54402,
+   29.44151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011362",
+  "name": "姜家镇",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.82208,
+   29.38951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011363",
+  "name": "接龙镇",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.7916,
+   29.24551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011364",
+  "name": "界石镇",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.60373,
+   29.3866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011365",
+  "name": "李家沱街道",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.55193,
+   29.46401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011366",
+  "name": "龙洲湾街道",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.53875,
+   29.40702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011367",
+  "name": "南泉街道",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.58068,
+   29.42225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011368",
+  "name": "圣灯山镇",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.64701,
+   29.2738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011369",
+  "name": "石滩镇",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.87987,
+   29.18281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011370",
+  "name": "双河口镇",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.91851,
+   29.61595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011371",
+  "name": "鱼洞街道",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.5153,
+   29.37914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011372",
+  "name": "南龙",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.60393,
+   29.16346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011373",
+  "name": "莲花街道",
+  "parentDistrictAdcode": "500113",
+  "center": [
+   106.50447,
+   29.38585
+  ],
+  "radiusMeters": 3000
+ }
+]

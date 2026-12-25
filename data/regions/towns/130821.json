@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "13082150",
+  "name": "下板城镇",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.1767,
+   40.77189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082151",
+  "name": "六沟镇",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.27765,
+   40.94664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082152",
+  "name": "孟家院乡",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.1476,
+   40.86276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082153",
+  "name": "甲山镇",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.25958,
+   40.78977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082154",
+  "name": "上谷镇",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.47071,
+   40.79582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082155",
+  "name": "东小白旗乡",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   117.5581,
+   40.69361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082156",
+  "name": "三沟镇",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.24633,
+   41.02646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082157",
+  "name": "仓子乡",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.0923,
+   41.01365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082158",
+  "name": "两家乡",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.04099,
+   41.31211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082159",
+  "name": "磴上镇",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.17592,
+   41.34781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082160",
+  "name": "岗子乡",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.03288,
+   41.24752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082161",
+  "name": "岔沟乡",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.1993,
+   41.08395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082162",
+  "name": "五道河乡",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.34812,
+   41.0941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082163",
+  "name": "石灰窑镇",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.24499,
+   40.88104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082164",
+  "name": "满杖子乡",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.42091,
+   40.73996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082165",
+  "name": "八家乡",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.26826,
+   40.65998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082166",
+  "name": "大营子乡",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   117.90646,
+   40.69249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082167",
+  "name": "新杖子镇",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   117.87762,
+   40.77626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082168",
+  "name": "刘杖子乡",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   117.74301,
+   40.72898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082169",
+  "name": "三家镇",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.23658,
+   41.26058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082170",
+  "name": "鞍匠镇",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   117.71684,
+   40.75857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082171",
+  "name": "高寺台镇",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   117.96453,
+   41.15407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082172",
+  "name": "头沟镇",
+  "parentDistrictAdcode": "130821",
+  "center": [
+   118.0678,
+   41.1559
+  ],
+  "radiusMeters": 3000
+ }
+]

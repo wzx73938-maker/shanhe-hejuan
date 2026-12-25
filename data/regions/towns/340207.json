@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "34020750",
+  "name": "白茆镇",
+  "parentDistrictAdcode": "340207",
+  "center": [
+   118.0672,
+   31.287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020751",
+  "name": "沈巷镇",
+  "parentDistrictAdcode": "340207",
+  "center": [
+   118.23132,
+   31.46457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020752",
+  "name": "龙山街道",
+  "parentDistrictAdcode": "340207",
+  "center": [
+   118.40858,
+   31.46791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020753",
+  "name": "二坝镇",
+  "parentDistrictAdcode": "340207",
+  "center": [
+   118.32695,
+   31.35541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020754",
+  "name": "汤沟镇",
+  "parentDistrictAdcode": "340207",
+  "center": [
+   118.17963,
+   31.32606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020755",
+  "name": "芜湖经济技术开发区",
+  "parentDistrictAdcode": "340207",
+  "center": [
+   118.37777,
+   31.42551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020756",
+  "name": "四褐山街道",
+  "parentDistrictAdcode": "340207",
+  "center": [
+   118.36046,
+   31.43328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020757",
+  "name": "湾里街道",
+  "parentDistrictAdcode": "340207",
+  "center": [
+   118.38533,
+   31.39561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020758",
+  "name": "官陡街道",
+  "parentDistrictAdcode": "340207",
+  "center": [
+   118.3946,
+   31.36717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020759",
+  "name": "鸠江经济开发区",
+  "parentDistrictAdcode": "340207",
+  "center": [
+   118.47217,
+   31.37549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020760",
+  "name": "清水街道",
+  "parentDistrictAdcode": "340207",
+  "center": [
+   118.48076,
+   31.31829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020761",
+  "name": "万春街道",
+  "parentDistrictAdcode": "340207",
+  "center": [
+   118.49816,
+   31.36874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020762",
+  "name": "裕溪口街道",
+  "parentDistrictAdcode": "340207",
+  "center": [
+   118.31118,
+   31.42519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020763",
+  "name": "赭麓街道",
+  "parentDistrictAdcode": "340207",
+  "center": [
+   118.41396,
+   31.3633
+  ],
+  "radiusMeters": 3000
+ }
+]

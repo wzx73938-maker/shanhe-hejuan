@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "61052250",
+  "name": "秦东镇",
+  "parentDistrictAdcode": "610522",
+  "center": [
+   110.28819,
+   34.60668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052251",
+  "name": "太要镇",
+  "parentDistrictAdcode": "610522",
+  "center": [
+   110.31731,
+   34.50163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052252",
+  "name": "桐峪镇",
+  "parentDistrictAdcode": "610522",
+  "center": [
+   110.35562,
+   34.48427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052253",
+  "name": "代字营镇",
+  "parentDistrictAdcode": "610522",
+  "center": [
+   110.32227,
+   34.5349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052254",
+  "name": "城关街道",
+  "parentDistrictAdcode": "610522",
+  "center": [
+   110.25208,
+   34.54423
+  ],
+  "radiusMeters": 3000
+ }
+]

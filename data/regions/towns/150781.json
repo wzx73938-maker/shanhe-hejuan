@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "15078150",
+  "name": "道北街道",
+  "parentDistrictAdcode": "150781",
+  "center": [
+   117.45697,
+   49.5906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078151",
+  "name": "兴华街道",
+  "parentDistrictAdcode": "150781",
+  "center": [
+   117.45093,
+   49.59452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078152",
+  "name": "新开河镇",
+  "parentDistrictAdcode": "150781",
+  "center": [
+   117.76397,
+   49.43939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078153",
+  "name": "道南街道",
+  "parentDistrictAdcode": "150781",
+  "center": [
+   117.44182,
+   49.57985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078154",
+  "name": "东山街道",
+  "parentDistrictAdcode": "150781",
+  "center": [
+   117.48851,
+   49.58737
+  ],
+  "radiusMeters": 3000
+ }
+]

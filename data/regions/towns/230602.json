@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "23060250",
+  "name": "东安街道",
+  "parentDistrictAdcode": "230602",
+  "center": [
+   125.08795,
+   46.58898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060251",
+  "name": "东风街道",
+  "parentDistrictAdcode": "230602",
+  "center": [
+   125.10336,
+   46.5968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060252",
+  "name": "富强街道",
+  "parentDistrictAdcode": "230602",
+  "center": [
+   125.0578,
+   46.58497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060253",
+  "name": "会战街道",
+  "parentDistrictAdcode": "230602",
+  "center": [
+   125.01309,
+   46.59906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060254",
+  "name": "火炬街道",
+  "parentDistrictAdcode": "230602",
+  "center": [
+   125.12417,
+   46.65064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060255",
+  "name": "萨尔图街道",
+  "parentDistrictAdcode": "230602",
+  "center": [
+   125.00638,
+   46.58555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060256",
+  "name": "铁人街道",
+  "parentDistrictAdcode": "230602",
+  "center": [
+   124.97224,
+   46.61095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060257",
+  "name": "拥军街道",
+  "parentDistrictAdcode": "230602",
+  "center": [
+   125.02524,
+   46.67691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060258",
+  "name": "友谊街道",
+  "parentDistrictAdcode": "230602",
+  "center": [
+   124.9874,
+   46.62431
+  ],
+  "radiusMeters": 3000
+ }
+]

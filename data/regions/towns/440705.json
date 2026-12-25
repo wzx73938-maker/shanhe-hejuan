@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "44070550",
+  "name": "睦洲镇",
+  "parentDistrictAdcode": "440705",
+  "center": [
+   113.16238,
+   22.45269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070551",
+  "name": "古井镇",
+  "parentDistrictAdcode": "440705",
+  "center": [
+   113.1171,
+   22.35652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070552",
+  "name": "崖门镇",
+  "parentDistrictAdcode": "440705",
+  "center": [
+   113.05638,
+   22.29899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070553",
+  "name": "沙堆镇",
+  "parentDistrictAdcode": "440705",
+  "center": [
+   113.15056,
+   22.3028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070554",
+  "name": "大鳌镇",
+  "parentDistrictAdcode": "440705",
+  "center": [
+   113.20973,
+   22.48412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070555",
+  "name": "三江镇",
+  "parentDistrictAdcode": "440705",
+  "center": [
+   113.10817,
+   22.42893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070556",
+  "name": "双水镇",
+  "parentDistrictAdcode": "440705",
+  "center": [
+   113.00583,
+   22.43062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070557",
+  "name": "会城街道",
+  "parentDistrictAdcode": "440705",
+  "center": [
+   113.03273,
+   22.51232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070558",
+  "name": "罗坑镇",
+  "parentDistrictAdcode": "440705",
+  "center": [
+   112.92364,
+   22.46031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070559",
+  "name": "大泽镇",
+  "parentDistrictAdcode": "440705",
+  "center": [
+   112.94013,
+   22.51819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070560",
+  "name": "司前镇",
+  "parentDistrictAdcode": "440705",
+  "center": [
+   112.85884,
+   22.49079
+  ],
+  "radiusMeters": 3000
+ }
+]

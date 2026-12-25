@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "61011150",
+  "name": "灞桥街道",
+  "parentDistrictAdcode": "610111",
+  "center": [
+   109.08165,
+   34.31298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011151",
+  "name": "狄寨街道",
+  "parentDistrictAdcode": "610111",
+  "center": [
+   109.11811,
+   34.20916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011152",
+  "name": "新筑街道",
+  "parentDistrictAdcode": "610111",
+  "center": [
+   109.04992,
+   34.37772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011153",
+  "name": "新合街道",
+  "parentDistrictAdcode": "610111",
+  "center": [
+   109.10529,
+   34.41735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011154",
+  "name": "洪庆街道",
+  "parentDistrictAdcode": "610111",
+  "center": [
+   109.11734,
+   34.31432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011155",
+  "name": "霸陵乡",
+  "parentDistrictAdcode": "610111",
+  "center": [
+   109.12883,
+   34.25368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011156",
+  "name": "席王街道",
+  "parentDistrictAdcode": "610111",
+  "center": [
+   109.06345,
+   34.28805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011157",
+  "name": "十里铺街道",
+  "parentDistrictAdcode": "610111",
+  "center": [
+   109.02542,
+   34.28858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011158",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "610111",
+  "center": [
+   109.05577,
+   34.24281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011159",
+  "name": "纺织城街道",
+  "parentDistrictAdcode": "610111",
+  "center": [
+   109.06432,
+   34.26853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011160",
+  "name": "港务区",
+  "parentDistrictAdcode": "610111",
+  "center": [
+   109.06561,
+   34.3667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011161",
+  "name": "浐灞生态区",
+  "parentDistrictAdcode": "610111",
+  "center": [
+   109.04469,
+   34.31835
+  ],
+  "radiusMeters": 3000
+ }
+]

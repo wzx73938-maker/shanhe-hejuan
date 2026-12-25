@@ -1,0 +1,32 @@
+[
+  {
+    "adcode": "12022501",
+    "name": "官庄镇",
+    "parentDistrictAdcode": "120225",
+    "center": [
+      117.3167,
+      40.0667
+    ],
+    "radiusMeters": 5000
+  },
+  {
+    "adcode": "12022502",
+    "name": "下营镇",
+    "parentDistrictAdcode": "120225",
+    "center": [
+      117.4667,
+      40.2167
+    ],
+    "radiusMeters": 5500
+  },
+  {
+    "adcode": "12022503",
+    "name": "渔阳镇",
+    "parentDistrictAdcode": "120225",
+    "center": [
+      117.4,
+      40.0333
+    ],
+    "radiusMeters": 4000
+  }
+]

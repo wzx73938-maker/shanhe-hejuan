@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "34188250",
+  "name": "誓节镇",
+  "parentDistrictAdcode": "341882",
+  "center": [
+   119.22515,
+   30.94038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188251",
+  "name": "卢村镇",
+  "parentDistrictAdcode": "341882",
+  "center": [
+   119.43006,
+   30.81812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188252",
+  "name": "邱村镇",
+  "parentDistrictAdcode": "341882",
+  "center": [
+   119.44124,
+   31.00724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188253",
+  "name": "桃州镇",
+  "parentDistrictAdcode": "341882",
+  "center": [
+   119.46422,
+   30.88511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188254",
+  "name": "柏垫镇",
+  "parentDistrictAdcode": "341882",
+  "center": [
+   119.24794,
+   30.76649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188255",
+  "name": "东亭镇",
+  "parentDistrictAdcode": "341882",
+  "center": [
+   119.52502,
+   30.86979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188256",
+  "name": "新杭镇",
+  "parentDistrictAdcode": "341882",
+  "center": [
+   119.56527,
+   31.06796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188257",
+  "name": "杨滩镇",
+  "parentDistrictAdcode": "341882",
+  "center": [
+   119.17455,
+   30.70405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188258",
+  "name": "四合镇",
+  "parentDistrictAdcode": "341882",
+  "center": [
+   119.26729,
+   30.69727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188259",
+  "name": "祠山街道",
+  "parentDistrictAdcode": "341882",
+  "center": [
+   119.40642,
+   30.89914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188260",
+  "name": "桐汭街道",
+  "parentDistrictAdcode": "341882",
+  "center": [
+   119.41733,
+   30.89441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188261",
+  "name": "升平街道",
+  "parentDistrictAdcode": "341882",
+  "center": [
+   119.41326,
+   30.87811
+  ],
+  "radiusMeters": 3000
+ }
+]

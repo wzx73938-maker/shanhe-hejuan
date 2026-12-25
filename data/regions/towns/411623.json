@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "41162350",
+  "name": "胡吉镇",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.68842,
+   33.35339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162351",
+  "name": "巴村镇",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.37381,
+   33.54162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162352",
+  "name": "大武乡",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.34845,
+   33.50073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162353",
+  "name": "魏集镇",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.7765,
+   33.38137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162354",
+  "name": "化河乡",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.63207,
+   33.48345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162355",
+  "name": "舒庄乡",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.45374,
+   33.51128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162356",
+  "name": "白寺镇",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.50571,
+   33.47192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162357",
+  "name": "平店乡",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.71648,
+   33.4762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162358",
+  "name": "固墙镇",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.65135,
+   33.38744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162359",
+  "name": "袁老乡",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.71548,
+   33.43188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162360",
+  "name": "姚集镇",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.55139,
+   33.45849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162361",
+  "name": "郝岗镇",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.28891,
+   33.70261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162362",
+  "name": "阳城街道",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.62132,
+   33.56939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162363",
+  "name": "邓城镇",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.47024,
+   33.64123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162364",
+  "name": "东城街道",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.62082,
+   33.53235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162365",
+  "name": "黄寨镇",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.79549,
+   33.49031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162366",
+  "name": "老城街道",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.58618,
+   33.52883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162367",
+  "name": "练集镇",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.73051,
+   33.53324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162368",
+  "name": "汤庄乡",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.56038,
+   33.56932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162369",
+  "name": "谭庄镇",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.33877,
+   33.59788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162370",
+  "name": "新城街道",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.59647,
+   33.55421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162371",
+  "name": "张明乡",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.32875,
+   33.64668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162372",
+  "name": "张庄乡",
+  "parentDistrictAdcode": "411623",
+  "center": [
+   114.46372,
+   33.59739
+  ],
+  "radiusMeters": 3000
+ }
+]

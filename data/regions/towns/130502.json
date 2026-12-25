@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "13050250",
+  "name": "王快镇",
+  "parentDistrictAdcode": "130502",
+  "center": [
+   114.56839,
+   37.01149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050251",
+  "name": "祝村镇",
+  "parentDistrictAdcode": "130502",
+  "center": [
+   114.60384,
+   37.07782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050252",
+  "name": "东汪镇",
+  "parentDistrictAdcode": "130502",
+  "center": [
+   114.56265,
+   37.03956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050253",
+  "name": "晏家屯镇",
+  "parentDistrictAdcode": "130502",
+  "center": [
+   114.57054,
+   37.10812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050254",
+  "name": "豫让桥街道",
+  "parentDistrictAdcode": "130502",
+  "center": [
+   114.51568,
+   37.10323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050255",
+  "name": "大梁庄乡",
+  "parentDistrictAdcode": "130502",
+  "center": [
+   114.53495,
+   37.06773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050256",
+  "name": "东郭村镇",
+  "parentDistrictAdcode": "130502",
+  "center": [
+   114.51126,
+   37.03329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050257",
+  "name": "泉东街道",
+  "parentDistrictAdcode": "130502",
+  "center": [
+   114.51167,
+   37.09239
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,282 @@
+[
+ {
+  "adcode": "22018250",
+  "name": "五棵树镇",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.15286,
+   44.78671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018251",
+  "name": "大坡镇",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.47641,
+   44.60662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018252",
+  "name": "大岭镇",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.64001,
+   45.03525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018253",
+  "name": "弓棚镇",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.31811,
+   44.98527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018254",
+  "name": "秀水镇",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.43869,
+   44.66114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018255",
+  "name": "保寿镇",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.60545,
+   44.62648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018256",
+  "name": "新立镇",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.7421,
+   44.68016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018257",
+  "name": "黑林镇",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.68192,
+   44.55249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018258",
+  "name": "土桥镇",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.95719,
+   44.71109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018259",
+  "name": "八号镇",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.36447,
+   45.08457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018260",
+  "name": "城发乡",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.68948,
+   44.85189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018261",
+  "name": "城郊街道",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.55576,
+   44.83312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018262",
+  "name": "恩育乡",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.42117,
+   44.92738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018263",
+  "name": "红星乡",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.41882,
+   45.13266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018264",
+  "name": "华昌街道",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.52721,
+   44.83017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018265",
+  "name": "环城乡",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.58941,
+   44.8039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018266",
+  "name": "刘家镇",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.30293,
+   44.8001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018267",
+  "name": "闵家镇",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.43362,
+   44.78075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018268",
+  "name": "培英街道",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.56398,
+   44.82593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018269",
+  "name": "青山乡",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.90445,
+   45.0888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018270",
+  "name": "泗河镇",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.88886,
+   44.97652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018271",
+  "name": "太安乡",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.50047,
+   45.01685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018272",
+  "name": "先锋乡",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.26256,
+   44.86062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018273",
+  "name": "于家镇",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.89867,
+   44.86861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018274",
+  "name": "新庄镇",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.76747,
+   45.02946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018275",
+  "name": "延和乡 연화향",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.92684,
+   45.11824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018276",
+  "name": "育民乡",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.55419,
+   45.1651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22018277",
+  "name": "正阳街道",
+  "parentDistrictAdcode": "220182",
+  "center": [
+   126.55152,
+   44.81516
+  ],
+  "radiusMeters": 3000
+ }
+]

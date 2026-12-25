@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "54062950",
+  "name": "阿索乡",
+  "parentDistrictAdcode": "540629",
+  "center": [
+   86.06389,
+   31.87457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062951",
+  "name": "来多乡",
+  "parentDistrictAdcode": "540629",
+  "center": [
+   86.4256,
+   31.25264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062952",
+  "name": "达果乡",
+  "parentDistrictAdcode": "540629",
+  "center": [
+   86.67419,
+   30.7642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062953",
+  "name": "甲谷乡",
+  "parentDistrictAdcode": "540629",
+  "center": [
+   86.94171,
+   30.95126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062954",
+  "name": "卓瓦乡",
+  "parentDistrictAdcode": "540629",
+  "center": [
+   87.69929,
+   30.92439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062955",
+  "name": "卓尼乡",
+  "parentDistrictAdcode": "540629",
+  "center": [
+   87.38877,
+   31.17405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062956",
+  "name": "俄久乡",
+  "parentDistrictAdcode": "540629",
+  "center": [
+   86.79206,
+   32.16717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062957",
+  "name": "荣玛乡",
+  "parentDistrictAdcode": "540629",
+  "center": [
+   86.6656,
+   32.98842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062958",
+  "name": "中仓乡",
+  "parentDistrictAdcode": "540629",
+  "center": [
+   85.3963,
+   32.0174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062959",
+  "name": "吉瓦乡",
+  "parentDistrictAdcode": "540629",
+  "center": [
+   87.43073,
+   30.72181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062960",
+  "name": "文布乡",
+  "parentDistrictAdcode": "540629",
+  "center": [
+   86.81319,
+   31.57845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062961",
+  "name": "申亚乡",
+  "parentDistrictAdcode": "540629",
+  "center": [
+   87.78953,
+   31.24077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062962",
+  "name": "军仓乡",
+  "parentDistrictAdcode": "540629",
+  "center": [
+   86.01738,
+   31.25036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062963",
+  "name": "尼玛镇",
+  "parentDistrictAdcode": "540629",
+  "center": [
+   87.23778,
+   31.78448
+  ],
+  "radiusMeters": 3000
+ }
+]

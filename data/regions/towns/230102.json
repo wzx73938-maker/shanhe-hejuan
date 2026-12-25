@@ -1,0 +1,262 @@
+[
+ {
+  "adcode": "23010250",
+  "name": "新农镇",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.3527,
+   45.64012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010251",
+  "name": "榆树镇",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.46632,
+   45.59204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010252",
+  "name": "太平镇",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.19138,
+   45.63178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010253",
+  "name": "爱建街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.59965,
+   45.7625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010254",
+  "name": "安和街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.61093,
+   45.75569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010255",
+  "name": "安静街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.61292,
+   45.76397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010256",
+  "name": "城乡路街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.58042,
+   45.72464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010257",
+  "name": "抚顺街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.618,
+   45.75458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010258",
+  "name": "工程街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.61013,
+   45.77129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010259",
+  "name": "共乐街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.61079,
+   45.75075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010260",
+  "name": "工农街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.56067,
+   45.73743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010261",
+  "name": "建国街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.59734,
+   45.74538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010262",
+  "name": "经纬街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.61935,
+   45.76511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010263",
+  "name": "康安街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.58254,
+   45.74135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010264",
+  "name": "群力街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.53634,
+   45.72438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010265",
+  "name": "尚志街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.62283,
+   45.7702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010266",
+  "name": "斯大林街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.62807,
+   45.77911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010267",
+  "name": "通江街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.61521,
+   45.77542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010268",
+  "name": "新发镇",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.4846,
+   45.66867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010269",
+  "name": "新华街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.58982,
+   45.73462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010270",
+  "name": "新阳路街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.61775,
+   45.75892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010271",
+  "name": "兆麟街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.62902,
+   45.77093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010272",
+  "name": "正阳河街道",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.58824,
+   45.75689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010273",
+  "name": "闫家岗农场",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.31414,
+   45.63148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010274",
+  "name": "哈尔滨临空经济区",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.27349,
+   45.61845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23010275",
+  "name": "哈尔滨高新技术产业开发区迎宾路集中区",
+  "parentDistrictAdcode": "230102",
+  "center": [
+   126.51379,
+   45.70505
+  ],
+  "radiusMeters": 3000
+ }
+]

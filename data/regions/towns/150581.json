@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "15058150",
+  "name": "莫斯台街道",
+  "parentDistrictAdcode": "150581",
+  "center": [
+   119.66396,
+   45.53183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15058151",
+  "name": "珠斯花街道",
+  "parentDistrictAdcode": "150581",
+  "center": [
+   119.70687,
+   45.5827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15058152",
+  "name": "沙尔呼热街道",
+  "parentDistrictAdcode": "150581",
+  "center": [
+   119.62336,
+   45.43971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15058153",
+  "name": "宝日呼吉尔街道",
+  "parentDistrictAdcode": "150581",
+  "center": [
+   119.6893,
+   45.56128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15058154",
+  "name": "达来胡硕苏木",
+  "parentDistrictAdcode": "150581",
+  "center": [
+   119.64238,
+   45.52389
+  ],
+  "radiusMeters": 3000
+ }
+]

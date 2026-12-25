@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "37172350",
+  "name": "孙寺镇",
+  "parentDistrictAdcode": "371723",
+  "center": [
+   115.95825,
+   34.86304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172351",
+  "name": "天宫庙镇",
+  "parentDistrictAdcode": "371723",
+  "center": [
+   115.85472,
+   34.84836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172352",
+  "name": "九女集镇",
+  "parentDistrictAdcode": "371723",
+  "center": [
+   115.80957,
+   34.94145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172353",
+  "name": "伯乐集镇",
+  "parentDistrictAdcode": "371723",
+  "center": [
+   115.84457,
+   35.01223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172354",
+  "name": "党集镇",
+  "parentDistrictAdcode": "371723",
+  "center": [
+   115.95822,
+   35.01182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172355",
+  "name": "白浮图镇",
+  "parentDistrictAdcode": "371723",
+  "center": [
+   116.10911,
+   34.97956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172356",
+  "name": "张楼镇",
+  "parentDistrictAdcode": "371723",
+  "center": [
+   116.07144,
+   35.01038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172357",
+  "name": "苟村集镇",
+  "parentDistrictAdcode": "371723",
+  "center": [
+   115.98412,
+   34.96426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172358",
+  "name": "大田集镇",
+  "parentDistrictAdcode": "371723",
+  "center": [
+   116.06453,
+   35.08275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172359",
+  "name": "南鲁集镇",
+  "parentDistrictAdcode": "371723",
+  "center": [
+   115.92762,
+   35.07881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172360",
+  "name": "汶上集镇",
+  "parentDistrictAdcode": "371723",
+  "center": [
+   115.85107,
+   35.08278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172361",
+  "name": "文亭街道",
+  "parentDistrictAdcode": "371723",
+  "center": [
+   115.877,
+   34.94619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172362",
+  "name": "永昌街道",
+  "parentDistrictAdcode": "371723",
+  "center": [
+   115.8974,
+   34.94152
+  ],
+  "radiusMeters": 3000
+ }
+]

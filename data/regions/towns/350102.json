@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "35010250",
+  "name": "洪山镇",
+  "parentDistrictAdcode": "350102",
+  "center": [
+   119.27501,
+   26.06426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010251",
+  "name": "五凤街道",
+  "parentDistrictAdcode": "350102",
+  "center": [
+   119.27982,
+   26.10736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010252",
+  "name": "华大街道",
+  "parentDistrictAdcode": "350102",
+  "center": [
+   119.30242,
+   26.10766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010253",
+  "name": "鼓东街道",
+  "parentDistrictAdcode": "350102",
+  "center": [
+   119.30216,
+   26.09287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010254",
+  "name": "东街街道",
+  "parentDistrictAdcode": "350102",
+  "center": [
+   119.30418,
+   26.0844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010255",
+  "name": "鼓西街道",
+  "parentDistrictAdcode": "350102",
+  "center": [
+   119.28979,
+   26.0885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010256",
+  "name": "南街街道",
+  "parentDistrictAdcode": "350102",
+  "center": [
+   119.29159,
+   26.08065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010257",
+  "name": "安泰街道",
+  "parentDistrictAdcode": "350102",
+  "center": [
+   119.30176,
+   26.07572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010258",
+  "name": "水部街道",
+  "parentDistrictAdcode": "350102",
+  "center": [
+   119.31583,
+   26.07629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010259",
+  "name": "温泉街道",
+  "parentDistrictAdcode": "350102",
+  "center": [
+   119.31136,
+   26.09084
+  ],
+  "radiusMeters": 3000
+ }
+]

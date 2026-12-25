@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "21090350",
+  "name": "长营子镇",
+  "parentDistrictAdcode": "210903",
+  "center": [
+   121.7706,
+   42.0702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090351",
+  "name": "新发屯街道",
+  "parentDistrictAdcode": "210903",
+  "center": [
+   121.79149,
+   42.08262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090352",
+  "name": "街基街道",
+  "parentDistrictAdcode": "210903",
+  "center": [
+   121.78558,
+   42.08733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090353",
+  "name": "益民街道",
+  "parentDistrictAdcode": "210903",
+  "center": [
+   121.78651,
+   42.07762
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "37011550",
+  "name": "曲堤街道",
+  "parentDistrictAdcode": "370115",
+  "center": [
+   117.26467,
+   37.10342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011551",
+  "name": "仁风镇",
+  "parentDistrictAdcode": "370115",
+  "center": [
+   117.38068,
+   37.16264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011552",
+  "name": "太平街道",
+  "parentDistrictAdcode": "370115",
+  "center": [
+   116.96322,
+   36.97872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011553",
+  "name": "崔寨街道",
+  "parentDistrictAdcode": "370115",
+  "center": [
+   117.0974,
+   36.83763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011554",
+  "name": "孙耿街道",
+  "parentDistrictAdcode": "370115",
+  "center": [
+   116.99636,
+   36.89003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011555",
+  "name": "回河街道",
+  "parentDistrictAdcode": "370115",
+  "center": [
+   117.12258,
+   36.93045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011556",
+  "name": "济北街道",
+  "parentDistrictAdcode": "370115",
+  "center": [
+   117.18645,
+   36.97614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011557",
+  "name": "济阳街道",
+  "parentDistrictAdcode": "370115",
+  "center": [
+   117.21945,
+   36.97718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011558",
+  "name": "垛石街道",
+  "parentDistrictAdcode": "370115",
+  "center": [
+   117.09485,
+   37.05977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37011559",
+  "name": "新市镇",
+  "parentDistrictAdcode": "370115",
+  "center": [
+   117.0136,
+   37.08459
+  ],
+  "radiusMeters": 3000
+ }
+]

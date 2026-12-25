@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "23022750",
+  "name": "富路镇",
+  "parentDistrictAdcode": "230227",
+  "center": [
+   124.67975,
+   47.64755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022751",
+  "name": "塔哈镇",
+  "parentDistrictAdcode": "230227",
+  "center": [
+   124.2216,
+   47.55953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022752",
+  "name": "二道湾镇",
+  "parentDistrictAdcode": "230227",
+  "center": [
+   124.54255,
+   47.95988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022753",
+  "name": "龙安桥镇",
+  "parentDistrictAdcode": "230227",
+  "center": [
+   124.45254,
+   47.52491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022754",
+  "name": "繁荣乡",
+  "parentDistrictAdcode": "230227",
+  "center": [
+   124.61045,
+   47.39156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022755",
+  "name": "富海镇",
+  "parentDistrictAdcode": "230227",
+  "center": [
+   124.85416,
+   47.86998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022756",
+  "name": "忠厚乡",
+  "parentDistrictAdcode": "230227",
+  "center": [
+   124.82678,
+   47.95693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022757",
+  "name": "绍文乡",
+  "parentDistrictAdcode": "230227",
+  "center": [
+   124.90059,
+   47.5373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022758",
+  "name": "友谊达斡尔族满族柯尔克孜族乡",
+  "parentDistrictAdcode": "230227",
+  "center": [
+   124.47736,
+   47.78115
+  ],
+  "radiusMeters": 3000
+ }
+]

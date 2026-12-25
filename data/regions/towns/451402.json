@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "45140250",
+  "name": "板利乡",
+  "parentDistrictAdcode": "451402",
+  "center": [
+   107.53364,
+   22.23236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45140251",
+  "name": "新和镇",
+  "parentDistrictAdcode": "451402",
+  "center": [
+   107.22098,
+   22.55924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45140252",
+  "name": "罗白乡",
+  "parentDistrictAdcode": "451402",
+  "center": [
+   107.52604,
+   22.32378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45140253",
+  "name": "濑湍镇",
+  "parentDistrictAdcode": "451402",
+  "center": [
+   107.50249,
+   22.44403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45140254",
+  "name": "江州镇",
+  "parentDistrictAdcode": "451402",
+  "center": [
+   107.38621,
+   22.32259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45140255",
+  "name": "太平街道",
+  "parentDistrictAdcode": "451402",
+  "center": [
+   107.35908,
+   22.41711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45140256",
+  "name": "那隆镇",
+  "parentDistrictAdcode": "451402",
+  "center": [
+   107.54891,
+   22.75756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45140257",
+  "name": "驮卢镇",
+  "parentDistrictAdcode": "451402",
+  "center": [
+   107.64321,
+   22.65636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45140258",
+  "name": "左州镇",
+  "parentDistrictAdcode": "451402",
+  "center": [
+   107.50099,
+   22.68573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45140259",
+  "name": "左江华侨农场",
+  "parentDistrictAdcode": "451402",
+  "center": [
+   107.62499,
+   22.68576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45140260",
+  "name": "石景林街道",
+  "parentDistrictAdcode": "451402",
+  "center": [
+   107.38129,
+   22.37582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45140261",
+  "name": "江南街道",
+  "parentDistrictAdcode": "451402",
+  "center": [
+   107.34719,
+   22.40782
+  ],
+  "radiusMeters": 3000
+ }
+]

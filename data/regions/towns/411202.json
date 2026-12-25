@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "41120250",
+  "name": "交口乡",
+  "parentDistrictAdcode": "411202",
+  "center": [
+   111.27585,
+   34.72109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41120251",
+  "name": "车站街道",
+  "parentDistrictAdcode": "411202",
+  "center": [
+   111.22282,
+   34.76898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41120252",
+  "name": "磁钟乡",
+  "parentDistrictAdcode": "411202",
+  "center": [
+   111.27901,
+   34.75516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41120253",
+  "name": "大安街道",
+  "parentDistrictAdcode": "411202",
+  "center": [
+   111.34506,
+   34.82797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41120254",
+  "name": "高庙乡",
+  "parentDistrictAdcode": "411202",
+  "center": [
+   111.31811,
+   34.80937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41120255",
+  "name": "湖滨街道",
+  "parentDistrictAdcode": "411202",
+  "center": [
+   111.20781,
+   34.78041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41120256",
+  "name": "会兴街道",
+  "parentDistrictAdcode": "411202",
+  "center": [
+   111.22498,
+   34.784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41120257",
+  "name": "涧河街道",
+  "parentDistrictAdcode": "411202",
+  "center": [
+   111.20046,
+   34.77148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41120258",
+  "name": "前进街道",
+  "parentDistrictAdcode": "411202",
+  "center": [
+   111.19457,
+   34.78571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41120259",
+  "name": "崖底街道",
+  "parentDistrictAdcode": "411202",
+  "center": [
+   111.19401,
+   34.76933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41120260",
+  "name": "向阳街道",
+  "parentDistrictAdcode": "411202",
+  "center": [
+   111.1707,
+   34.7892
+  ],
+  "radiusMeters": 3000
+ }
+]

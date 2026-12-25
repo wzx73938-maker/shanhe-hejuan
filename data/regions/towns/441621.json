@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "44162150",
+  "name": "紫城镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   115.18502,
+   23.63276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162151",
+  "name": "南岭镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   115.41293,
+   23.3234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162152",
+  "name": "上义镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   114.82248,
+   23.28202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162153",
+  "name": "苏区镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   115.35089,
+   23.35452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162154",
+  "name": "敬梓镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   115.41176,
+   23.62627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162155",
+  "name": "九和镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   115.06129,
+   23.49275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162156",
+  "name": "瓦溪镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   115.11468,
+   23.53508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162157",
+  "name": "义容镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   114.83249,
+   23.51939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162158",
+  "name": "古竹镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   114.70696,
+   23.52034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162159",
+  "name": "凤安镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   114.84619,
+   23.40557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162160",
+  "name": "好义镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   114.77951,
+   23.35482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162161",
+  "name": "黄塘镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   114.98926,
+   23.69149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162162",
+  "name": "蓝塘镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   114.9336,
+   23.41348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162163",
+  "name": "中坝镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   115.34704,
+   23.70474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162164",
+  "name": "水墩镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   115.42004,
+   23.53475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162165",
+  "name": "龙窝镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   115.29829,
+   23.47417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162166",
+  "name": "临江镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   114.68549,
+   23.65463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44162167",
+  "name": "柏埔镇",
+  "parentDistrictAdcode": "441621",
+  "center": [
+   114.8479,
+   23.70523
+  ],
+  "radiusMeters": 3000
+ }
+]

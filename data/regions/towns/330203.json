@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "33020350",
+  "name": "洞桥镇",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.40748,
+   29.77846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020351",
+  "name": "鄞江镇",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.35967,
+   29.77188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020352",
+  "name": "章水镇",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.29968,
+   29.81651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020353",
+  "name": "龙观乡",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.31747,
+   29.76768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020354",
+  "name": "石碶街道",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.50535,
+   29.82795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020355",
+  "name": "段塘街道",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.522,
+   29.83747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020356",
+  "name": "白云街道",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.51853,
+   29.86984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020357",
+  "name": "望春街道",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.52193,
+   29.89222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020358",
+  "name": "西门街道",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.53299,
+   29.88288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020359",
+  "name": "月湖街道",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.5472,
+   29.86136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020360",
+  "name": "鼓楼街道",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.54332,
+   29.87696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020361",
+  "name": "江厦街道",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.55477,
+   29.86295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020362",
+  "name": "古林镇",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.43528,
+   29.8356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020363",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.46192,
+   29.90485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020364",
+  "name": "集士港镇",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.43725,
+   29.86575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020365",
+  "name": "横街镇",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.39839,
+   29.85386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020366",
+  "name": "南门街道",
+  "parentDistrictAdcode": "330203",
+  "center": [
+   121.53305,
+   29.87094
+  ],
+  "radiusMeters": 3000
+ }
+]

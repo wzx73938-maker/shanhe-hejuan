@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "65020350",
+  "name": "兵团一三六团",
+  "parentDistrictAdcode": "650203",
+  "center": [
+   85.05437,
+   45.17019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65020351",
+  "name": "小拐乡",
+  "parentDistrictAdcode": "650203",
+  "center": [
+   85.04851,
+   45.12954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65020352",
+  "name": "昆仑路街道",
+  "parentDistrictAdcode": "650203",
+  "center": [
+   84.89649,
+   45.58729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65020353",
+  "name": "胜利路街道",
+  "parentDistrictAdcode": "650203",
+  "center": [
+   84.88351,
+   45.6013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65020354",
+  "name": "银河路街道",
+  "parentDistrictAdcode": "650203",
+  "center": [
+   84.86509,
+   45.61052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65020355",
+  "name": "天山路街道",
+  "parentDistrictAdcode": "650203",
+  "center": [
+   84.85729,
+   45.59556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65020356",
+  "name": "迎宾街道",
+  "parentDistrictAdcode": "650203",
+  "center": [
+   84.87364,
+   45.57173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65020357",
+  "name": "古海街道",
+  "parentDistrictAdcode": "650203",
+  "center": [
+   84.97228,
+   45.48987
+  ],
+  "radiusMeters": 3000
+ }
+]

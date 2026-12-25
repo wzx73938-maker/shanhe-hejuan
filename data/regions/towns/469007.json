@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "46900750",
+  "name": "感城镇",
+  "parentDistrictAdcode": "469007",
+  "center": [
+   108.64395,
+   18.84968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900751",
+  "name": "天安乡",
+  "parentDistrictAdcode": "469007",
+  "center": [
+   108.91251,
+   19.01796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900752",
+  "name": "大田镇",
+  "parentDistrictAdcode": "469007",
+  "center": [
+   108.8248,
+   19.10676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900753",
+  "name": "东河镇",
+  "parentDistrictAdcode": "469007",
+  "center": [
+   108.94326,
+   19.0473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900754",
+  "name": "八所镇",
+  "parentDistrictAdcode": "469007",
+  "center": [
+   108.64335,
+   19.09861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900755",
+  "name": "江边乡",
+  "parentDistrictAdcode": "469007",
+  "center": [
+   108.97707,
+   18.89484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900756",
+  "name": "三家镇",
+  "parentDistrictAdcode": "469007",
+  "center": [
+   108.76131,
+   19.24241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900757",
+  "name": "四更镇",
+  "parentDistrictAdcode": "469007",
+  "center": [
+   108.68153,
+   19.22441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900758",
+  "name": "新龙镇",
+  "parentDistrictAdcode": "469007",
+  "center": [
+   108.69396,
+   18.95178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900759",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "469007",
+  "center": [
+   108.68749,
+   18.79695
+  ],
+  "radiusMeters": 3000
+ }
+]

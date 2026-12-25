@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13012350",
+  "name": "西平乐乡",
+  "parentDistrictAdcode": "130123",
+  "center": [
+   114.64586,
+   38.26427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012351",
+  "name": "新安镇",
+  "parentDistrictAdcode": "130123",
+  "center": [
+   114.63,
+   38.2234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012352",
+  "name": "诸福屯街道",
+  "parentDistrictAdcode": "130123",
+  "center": [
+   114.65591,
+   38.15421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012353",
+  "name": "曲阳桥镇",
+  "parentDistrictAdcode": "130123",
+  "center": [
+   114.48551,
+   38.23627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012354",
+  "name": "三里屯街道",
+  "parentDistrictAdcode": "130123",
+  "center": [
+   114.6072,
+   38.16749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012355",
+  "name": "新城铺镇",
+  "parentDistrictAdcode": "130123",
+  "center": [
+   114.68125,
+   38.26394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012356",
+  "name": "正定镇",
+  "parentDistrictAdcode": "130123",
+  "center": [
+   114.58246,
+   38.15377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012357",
+  "name": "南岗镇",
+  "parentDistrictAdcode": "130123",
+  "center": [
+   114.50663,
+   38.19227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012358",
+  "name": "南楼乡",
+  "parentDistrictAdcode": "130123",
+  "center": [
+   114.55028,
+   38.26646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012359",
+  "name": "南牛镇",
+  "parentDistrictAdcode": "130123",
+  "center": [
+   114.65605,
+   38.19854
+  ],
+  "radiusMeters": 3000
+ }
+]

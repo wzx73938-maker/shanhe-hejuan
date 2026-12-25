@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "50010450",
+  "name": "八桥镇",
+  "parentDistrictAdcode": "500104",
+  "center": [
+   106.48136,
+   29.45829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010451",
+  "name": "春晖路街道",
+  "parentDistrictAdcode": "500104",
+  "center": [
+   106.47268,
+   29.45539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010452",
+  "name": "建胜镇",
+  "parentDistrictAdcode": "500104",
+  "center": [
+   106.49692,
+   29.42838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010453",
+  "name": "九宫庙街道",
+  "parentDistrictAdcode": "500104",
+  "center": [
+   106.48386,
+   29.47643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010454",
+  "name": "茄子溪街道",
+  "parentDistrictAdcode": "500104",
+  "center": [
+   106.4966,
+   29.43133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010455",
+  "name": "跳磴镇",
+  "parentDistrictAdcode": "500104",
+  "center": [
+   106.43215,
+   29.40223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010456",
+  "name": "新山村街道",
+  "parentDistrictAdcode": "500104",
+  "center": [
+   106.48715,
+   29.48199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010457",
+  "name": "跃进村街道",
+  "parentDistrictAdcode": "500104",
+  "center": [
+   106.49597,
+   29.48739
+  ],
+  "radiusMeters": 3000
+ }
+]

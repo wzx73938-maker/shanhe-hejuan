@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "31011750",
+  "name": "九亭镇",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.32937,
+   31.13219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011751",
+  "name": "新浜镇",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.06813,
+   30.93332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011752",
+  "name": "叶榭镇",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.32036,
+   30.94374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011753",
+  "name": "方松街道",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.20609,
+   31.03361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011754",
+  "name": "佘山镇",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.17502,
+   31.09529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011755",
+  "name": "小昆山镇",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.13776,
+   31.03718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011756",
+  "name": "中山街道",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.24559,
+   31.03635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011757",
+  "name": "岳阳街道",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.23575,
+   31.01615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011758",
+  "name": "永丰街道",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.21531,
+   31.00418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011759",
+  "name": "泖港镇",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.2136,
+   30.93335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011760",
+  "name": "泗泾镇",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.27126,
+   31.11843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011761",
+  "name": "洞泾镇",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.26913,
+   31.08216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011762",
+  "name": "新桥镇",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.31561,
+   31.0599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011763",
+  "name": "石湖荡镇",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.11935,
+   30.98455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011764",
+  "name": "车墩镇",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.31488,
+   31.01537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011765",
+  "name": "广富林街道",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.22206,
+   31.04902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011766",
+  "name": "九里亭街道",
+  "parentDistrictAdcode": "310117",
+  "center": [
+   121.31107,
+   31.14145
+  ],
+  "radiusMeters": 3000
+ }
+]

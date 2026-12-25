@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "44158150",
+  "name": "甲子镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   116.06138,
+   22.87897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158151",
+  "name": "南塘镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.91347,
+   22.91
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158152",
+  "name": "西南镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.55139,
+   23.06169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158153",
+  "name": "湖东镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.95414,
+   22.81444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158154",
+  "name": "陂洋镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.84593,
+   23.0281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158155",
+  "name": "甲西镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   116.06542,
+   22.86905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158156",
+  "name": "甲东镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   116.10764,
+   22.87477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158157",
+  "name": "碣石镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.8305,
+   22.81708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158158",
+  "name": "内湖镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.8389,
+   22.97168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158159",
+  "name": "桥冲镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.78894,
+   22.92043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158160",
+  "name": "博美镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.78563,
+   22.94614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158161",
+  "name": "金厢镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.7101,
+   22.85861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158162",
+  "name": "城东街道",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.66053,
+   22.94619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158163",
+  "name": "东海街道",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.64014,
+   22.94109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158164",
+  "name": "上英镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.56486,
+   22.88135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158165",
+  "name": "潭西镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.55272,
+   22.93227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158166",
+  "name": "八万镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.75225,
+   23.03635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158167",
+  "name": "河西街道",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.60682,
+   22.95393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158168",
+  "name": "河东镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.65325,
+   22.97669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44158169",
+  "name": "大安镇",
+  "parentDistrictAdcode": "441581",
+  "center": [
+   115.63235,
+   23.07351
+  ],
+  "radiusMeters": 3000
+ }
+]

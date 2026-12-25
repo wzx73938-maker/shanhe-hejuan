@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "43082250",
+  "name": "龙潭坪镇",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.16154,
+   29.67598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082251",
+  "name": "陈家河镇",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   109.98724,
+   29.48483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082252",
+  "name": "官地坪镇",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.43817,
+   29.58983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082253",
+  "name": "洪家关乡",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.17041,
+   29.47459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082254",
+  "name": "空壳树乡",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.34513,
+   29.43508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082255",
+  "name": "凉水口镇",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.10297,
+   29.54086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082256",
+  "name": "利福塔镇",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.0845,
+   29.34128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082257",
+  "name": "麦地坪乡",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.36309,
+   29.4896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082258",
+  "name": "上河溪乡",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   109.81114,
+   29.47069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082259",
+  "name": "沙塔坪乡",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.04287,
+   29.58839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082260",
+  "name": "竹叶坪乡",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.54316,
+   29.47187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082261",
+  "name": "走马坪乡",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.44188,
+   29.47055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082262",
+  "name": "上洞街乡",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   109.99514,
+   29.3236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082263",
+  "name": "五道水镇",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   109.92148,
+   29.70096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082264",
+  "name": "八大公山镇",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   109.82529,
+   29.66194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082265",
+  "name": "河口乡",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   109.86461,
+   29.54813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082266",
+  "name": "瑞塔铺镇",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.26226,
+   29.41497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082267",
+  "name": "马合口乡",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.36492,
+   29.54081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082268",
+  "name": "人潮溪镇",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.6086,
+   29.61485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082269",
+  "name": "桥自弯镇",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.14566,
+   29.50571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082270",
+  "name": "刘家坪乡",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.23447,
+   29.4556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082271",
+  "name": "廖家村镇",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   109.9952,
+   29.38875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43082272",
+  "name": "澧源镇",
+  "parentDistrictAdcode": "430822",
+  "center": [
+   110.18114,
+   29.40361
+  ],
+  "radiusMeters": 3000
+ }
+]

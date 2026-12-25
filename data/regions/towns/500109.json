@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "50010950",
+  "name": "金刀峡镇",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.65568,
+   30.0025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010951",
+  "name": "静观镇",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.56762,
+   29.89263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010952",
+  "name": "柳荫镇",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.61369,
+   29.95923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010953",
+  "name": "三圣镇",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.62423,
+   29.88775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010954",
+  "name": "蔡家岗街道",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.48228,
+   29.73473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010955",
+  "name": "复兴街道",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.5619,
+   29.81315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010956",
+  "name": "施家梁镇",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.47638,
+   29.7853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010957",
+  "name": "水土街道",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.50127,
+   29.77956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010958",
+  "name": "天府镇",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.50203,
+   29.8714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010959",
+  "name": "澄江镇",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.38737,
+   29.87144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010960",
+  "name": "童家溪镇",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.44841,
+   29.68243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010961",
+  "name": "歇马街道",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.36751,
+   29.76306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010962",
+  "name": "北温泉街道",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.42404,
+   29.82942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010963",
+  "name": "朝阳街道",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.44444,
+   29.8281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010964",
+  "name": "东阳街道",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.44801,
+   29.83429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010965",
+  "name": "龙凤桥街道",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.43303,
+   29.81332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010966",
+  "name": "天生街道",
+  "parentDistrictAdcode": "500109",
+  "center": [
+   106.43916,
+   29.82655
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "45032450",
+  "name": "两河镇",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   111.12219,
+   25.74036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032451",
+  "name": "石塘镇",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   111.01477,
+   25.73712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032452",
+  "name": "大西江镇",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   111.02972,
+   26.20406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032453",
+  "name": "龙水镇",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   110.99628,
+   26.0374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032454",
+  "name": "才湾镇",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   110.95541,
+   25.9355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032455",
+  "name": "绍水镇",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   110.86222,
+   25.87286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032456",
+  "name": "庙头镇",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   111.22429,
+   26.17329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032457",
+  "name": "黄沙河镇",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   111.22176,
+   26.09189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032458",
+  "name": "文桥镇",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   111.17858,
+   26.21846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032459",
+  "name": "白宝乡",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   111.17431,
+   25.87309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032460",
+  "name": "枧塘镇",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   111.05923,
+   25.86756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032461",
+  "name": "永岁镇",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   111.13277,
+   26.02432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032462",
+  "name": "安和镇",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   110.89635,
+   25.67511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032463",
+  "name": "蕉江乡",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   110.84074,
+   25.55957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032464",
+  "name": "凤凰镇",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   110.88366,
+   25.76197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032465",
+  "name": "东山乡",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   111.29429,
+   25.81908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032466",
+  "name": "咸水镇",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   110.80083,
+   25.81293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032467",
+  "name": "全州镇",
+  "parentDistrictAdcode": "450324",
+  "center": [
+   111.06953,
+   25.92305
+  ],
+  "radiusMeters": 3000
+ }
+]

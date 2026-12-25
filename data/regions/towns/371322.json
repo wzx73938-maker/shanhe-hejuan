@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "37132250",
+  "name": "马头镇",
+  "parentDistrictAdcode": "371322",
+  "center": [
+   118.25949,
+   34.64795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132251",
+  "name": "郯城街道",
+  "parentDistrictAdcode": "371322",
+  "center": [
+   118.36438,
+   34.63085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132252",
+  "name": "胜利镇",
+  "parentDistrictAdcode": "371322",
+  "center": [
+   118.25757,
+   34.68178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132253",
+  "name": "杨集镇",
+  "parentDistrictAdcode": "371322",
+  "center": [
+   118.2494,
+   34.4382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132254",
+  "name": "归昌乡",
+  "parentDistrictAdcode": "371322",
+  "center": [
+   118.26643,
+   34.50854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132255",
+  "name": "花园镇",
+  "parentDistrictAdcode": "371322",
+  "center": [
+   118.19555,
+   34.52254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132256",
+  "name": "重坊镇",
+  "parentDistrictAdcode": "371322",
+  "center": [
+   118.14548,
+   34.60716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132257",
+  "name": "泉源镇",
+  "parentDistrictAdcode": "371322",
+  "center": [
+   118.44064,
+   34.73505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132258",
+  "name": "高峰头镇",
+  "parentDistrictAdcode": "371322",
+  "center": [
+   118.35439,
+   34.52742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132259",
+  "name": "红花镇",
+  "parentDistrictAdcode": "371322",
+  "center": [
+   118.34678,
+   34.48105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132260",
+  "name": "港上镇",
+  "parentDistrictAdcode": "371322",
+  "center": [
+   118.21765,
+   34.58879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132261",
+  "name": "李庄镇",
+  "parentDistrictAdcode": "371322",
+  "center": [
+   118.40948,
+   34.88202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132262",
+  "name": "庙山镇",
+  "parentDistrictAdcode": "371322",
+  "center": [
+   118.3659,
+   34.7475
+  ],
+  "radiusMeters": 3000
+ }
+]

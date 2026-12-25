@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "62292150",
+  "name": "土桥镇",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.18942,
+   35.65676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292151",
+  "name": "北塬镇",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.19993,
+   35.61728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292152",
+  "name": "麻尼寺沟乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   102.92743,
+   35.51153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292153",
+  "name": "漠泥沟乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   102.94907,
+   35.46856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292154",
+  "name": "马集镇",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   102.99359,
+   35.44754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292155",
+  "name": "刁祁镇",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.00648,
+   35.44085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292156",
+  "name": "尹集镇",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.0628,
+   35.47206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292157",
+  "name": "榆林乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.14276,
+   35.48423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292158",
+  "name": "漫路乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.10377,
+   35.42334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292159",
+  "name": "莲花镇",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.14184,
+   35.75199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292160",
+  "name": "井沟东乡族乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.09525,
+   35.59168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292161",
+  "name": "坡头乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.13789,
+   35.64108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292162",
+  "name": "营滩乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   102.9731,
+   35.57298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292163",
+  "name": "安家坡乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.24408,
+   35.68051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292164",
+  "name": "河西乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.23367,
+   35.71026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292165",
+  "name": "红台乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.04914,
+   35.5553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292166",
+  "name": "黄泥湾镇",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.23402,
+   35.53759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292167",
+  "name": "路盘乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.25848,
+   35.55588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292168",
+  "name": "民主乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.19856,
+   35.53555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292169",
+  "name": "南塬乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.13942,
+   35.70962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292170",
+  "name": "桥寺乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.18729,
+   35.68969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292171",
+  "name": "先锋乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   103.21133,
+   35.67839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292172",
+  "name": "掌子沟乡",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   102.97209,
+   35.52395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292173",
+  "name": "韩集镇",
+  "parentDistrictAdcode": "622921",
+  "center": [
+   102.99645,
+   35.49077
+  ],
+  "radiusMeters": 3000
+ }
+]

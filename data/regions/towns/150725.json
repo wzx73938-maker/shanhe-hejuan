@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "15072550",
+  "name": "巴彦库仁镇",
+  "parentDistrictAdcode": "150725",
+  "center": [
+   119.43831,
+   49.33078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072551",
+  "name": "宝日希勒镇",
+  "parentDistrictAdcode": "150725",
+  "center": [
+   119.79776,
+   49.34804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072552",
+  "name": "东乌珠尔苏木",
+  "parentDistrictAdcode": "150725",
+  "center": [
+   118.97239,
+   49.24486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072553",
+  "name": "鄂温克民族苏木",
+  "parentDistrictAdcode": "150725",
+  "center": [
+   120.09086,
+   49.79182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072554",
+  "name": "呼和诺尔镇",
+  "parentDistrictAdcode": "150725",
+  "center": [
+   118.89837,
+   49.19279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072555",
+  "name": "西乌珠尔苏木",
+  "parentDistrictAdcode": "150725",
+  "center": [
+   118.56365,
+   49.4779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072556",
+  "name": "巴彦哈达苏木",
+  "parentDistrictAdcode": "150725",
+  "center": [
+   119.76497,
+   49.64468
+  ],
+  "radiusMeters": 3000
+ }
+]

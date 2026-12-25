@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "42122350",
+  "name": "天城镇",
+  "parentDistrictAdcode": "421223",
+  "center": [
+   114.05167,
+   29.53818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122351",
+  "name": "桂花泉镇",
+  "parentDistrictAdcode": "421223",
+  "center": [
+   113.87966,
+   29.55581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122352",
+  "name": "沙坪镇",
+  "parentDistrictAdcode": "421223",
+  "center": [
+   113.87671,
+   29.37515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122353",
+  "name": "港口乡",
+  "parentDistrictAdcode": "421223",
+  "center": [
+   114.21206,
+   29.43926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122354",
+  "name": "白霓镇",
+  "parentDistrictAdcode": "421223",
+  "center": [
+   114.13591,
+   29.53266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122355",
+  "name": "石城镇",
+  "parentDistrictAdcode": "421223",
+  "center": [
+   113.93513,
+   29.4617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122356",
+  "name": "肖岭乡",
+  "parentDistrictAdcode": "421223",
+  "center": [
+   113.84142,
+   29.32397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122357",
+  "name": "路口镇",
+  "parentDistrictAdcode": "421223",
+  "center": [
+   114.21534,
+   29.56942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122358",
+  "name": "金塘镇",
+  "parentDistrictAdcode": "421223",
+  "center": [
+   114.17529,
+   29.31093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122359",
+  "name": "铜钟乡",
+  "parentDistrictAdcode": "421223",
+  "center": [
+   114.11119,
+   29.47538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122360",
+  "name": "青山镇",
+  "parentDistrictAdcode": "421223",
+  "center": [
+   114.02675,
+   29.43792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122361",
+  "name": "高枧乡",
+  "parentDistrictAdcode": "421223",
+  "center": [
+   114.07145,
+   29.27841
+  ],
+  "radiusMeters": 3000
+ }
+]

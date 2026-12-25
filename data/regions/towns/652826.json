@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "65282650",
+  "name": "天湖镇",
+  "parentDistrictAdcode": "652826",
+  "center": [
+   86.51568,
+   42.00317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282651",
+  "name": "焉耆镇 قاراشەھەر",
+  "parentDistrictAdcode": "652826",
+  "center": [
+   86.57051,
+   42.06604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282652",
+  "name": "七个星镇 شىگشىن",
+  "parentDistrictAdcode": "652826",
+  "center": [
+   86.30464,
+   42.01676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282653",
+  "name": "永宁镇 يۇڭنىڭ",
+  "parentDistrictAdcode": "652826",
+  "center": [
+   86.55251,
+   42.04219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282654",
+  "name": "四十里城子镇 دەنزىل",
+  "parentDistrictAdcode": "652826",
+  "center": [
+   86.48006,
+   41.9632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282655",
+  "name": "五号渠乡 ۋۇخاۋچۈ",
+  "parentDistrictAdcode": "652826",
+  "center": [
+   86.63048,
+   42.07999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282656",
+  "name": "北大渠乡 بېيداچۈ",
+  "parentDistrictAdcode": "652826",
+  "center": [
+   86.57301,
+   42.11796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282657",
+  "name": "查汗采开乡 چاغانچېكە",
+  "parentDistrictAdcode": "652826",
+  "center": [
+   86.44051,
+   42.09415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282658",
+  "name": "包尔海乡 بورقاي",
+  "parentDistrictAdcode": "652826",
+  "center": [
+   86.43832,
+   42.01035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282659",
+  "name": "王家庄牧场 ۋاڭجياجۇاڭ",
+  "parentDistrictAdcode": "652826",
+  "center": [
+   86.38648,
+   42.01231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282660",
+  "name": "苏海良种场",
+  "parentDistrictAdcode": "652826",
+  "center": [
+   86.3795,
+   42.04756
+  ],
+  "radiusMeters": 3000
+ }
+]

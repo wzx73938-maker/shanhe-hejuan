@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "51322850",
+  "name": "色尔古镇",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   103.42181,
+   31.93618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322851",
+  "name": "瓦钵梁子乡",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   103.38195,
+   31.90534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322852",
+  "name": "芦花镇",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   102.99209,
+   32.05967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322853",
+  "name": "维古乡",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   103.34376,
+   31.97462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322854",
+  "name": "龙坝乡",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   103.34576,
+   31.99674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322855",
+  "name": "石碉楼乡",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   103.41353,
+   31.99256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322856",
+  "name": "木苏镇",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   103.26161,
+   32.01481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322857",
+  "name": "西尔镇",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   103.11756,
+   32.06975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322858",
+  "name": "洛多乡",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   103.3378,
+   32.04834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322859",
+  "name": "麻窝乡",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   103.2504,
+   32.06505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322860",
+  "name": "双溜索乡",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   103.25772,
+   32.05546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322861",
+  "name": "慈坝乡",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   103.2276,
+   32.11398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322862",
+  "name": "知木林镇",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   103.19163,
+   32.17862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322863",
+  "name": "晴朗乡",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   103.15172,
+   32.2268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322864",
+  "name": "扎窝镇",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   103.14765,
+   32.16848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322865",
+  "name": "卡龙镇",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   103.2731,
+   32.29244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322866",
+  "name": "沙石多镇",
+  "parentDistrictAdcode": "513228",
+  "center": [
+   102.81192,
+   32.10205
+  ],
+  "radiusMeters": 3000
+ }
+]

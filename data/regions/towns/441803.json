@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "44180350",
+  "name": "浸潭镇",
+  "parentDistrictAdcode": "441803",
+  "center": [
+   112.8126,
+   24.06374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44180351",
+  "name": "太平镇",
+  "parentDistrictAdcode": "441803",
+  "center": [
+   112.88559,
+   23.66933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44180352",
+  "name": "石潭镇",
+  "parentDistrictAdcode": "441803",
+  "center": [
+   112.77123,
+   24.12246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44180353",
+  "name": "禾云镇",
+  "parentDistrictAdcode": "441803",
+  "center": [
+   112.92342,
+   23.92512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44180354",
+  "name": "龙颈镇",
+  "parentDistrictAdcode": "441803",
+  "center": [
+   112.87539,
+   23.87727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44180355",
+  "name": "太和镇",
+  "parentDistrictAdcode": "441803",
+  "center": [
+   113.01301,
+   23.73886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44180356",
+  "name": "三坑镇",
+  "parentDistrictAdcode": "441803",
+  "center": [
+   112.80612,
+   23.59738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44180357",
+  "name": "山塘镇",
+  "parentDistrictAdcode": "441803",
+  "center": [
+   112.95169,
+   23.62993
+  ],
+  "radiusMeters": 3000
+ }
+]

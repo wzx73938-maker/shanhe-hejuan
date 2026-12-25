@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "44120250",
+  "name": "城东街道",
+  "parentDistrictAdcode": "441202",
+  "center": [
+   112.48482,
+   23.05123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120251",
+  "name": "城西街道",
+  "parentDistrictAdcode": "441202",
+  "center": [
+   112.46228,
+   23.05477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120252",
+  "name": "黄岗街道",
+  "parentDistrictAdcode": "441202",
+  "center": [
+   112.50081,
+   23.05913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120253",
+  "name": "睦岗街道",
+  "parentDistrictAdcode": "441202",
+  "center": [
+   112.42129,
+   23.06484
+  ],
+  "radiusMeters": 3000
+ }
+]

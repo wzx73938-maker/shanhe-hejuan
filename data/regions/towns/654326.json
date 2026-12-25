@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "65432650",
+  "name": "吉木乃镇 جەمەنەي قالاشىعى",
+  "parentDistrictAdcode": "654326",
+  "center": [
+   85.66168,
+   47.49901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432651",
+  "name": "别斯铁热克乡 بەستەرەك",
+  "parentDistrictAdcode": "654326",
+  "center": [
+   85.88307,
+   47.3031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432652",
+  "name": "喀尔交镇 قارجاۋ",
+  "parentDistrictAdcode": "654326",
+  "center": [
+   86.40191,
+   47.19432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432653",
+  "name": "托斯特乡 توستى",
+  "parentDistrictAdcode": "654326",
+  "center": [
+   86.13326,
+   47.2757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432654",
+  "name": "恰勒什海乡 شالشىقاي",
+  "parentDistrictAdcode": "654326",
+  "center": [
+   86.14597,
+   47.52911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432655",
+  "name": "乌拉斯特镇 ۇلاستى",
+  "parentDistrictAdcode": "654326",
+  "center": [
+   85.88738,
+   47.43325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432656",
+  "name": "托普铁热克镇 توپتەرەك",
+  "parentDistrictAdcode": "654326",
+  "center": [
+   85.87587,
+   47.43619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432657",
+  "name": "兵团一八六团 186-تۋان الاڭىنداعى",
+  "parentDistrictAdcode": "654326",
+  "center": [
+   85.62334,
+   47.50102
+  ],
+  "radiusMeters": 3000
+ }
+]

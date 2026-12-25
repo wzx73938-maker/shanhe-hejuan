@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "53030350",
+  "name": "德泽乡",
+  "parentDistrictAdcode": "530303",
+  "center": [
+   103.60176,
+   25.98848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030351",
+  "name": "花山街道",
+  "parentDistrictAdcode": "530303",
+  "center": [
+   103.89113,
+   25.74669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030352",
+  "name": "盘江镇",
+  "parentDistrictAdcode": "530303",
+  "center": [
+   103.83297,
+   25.75641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030353",
+  "name": "炎方乡",
+  "parentDistrictAdcode": "530303",
+  "center": [
+   104.04022,
+   25.91587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030354",
+  "name": "菱角乡",
+  "parentDistrictAdcode": "530303",
+  "center": [
+   103.6716,
+   25.87957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030355",
+  "name": "大坡乡",
+  "parentDistrictAdcode": "530303",
+  "center": [
+   103.6639,
+   25.6791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030356",
+  "name": "西平街道",
+  "parentDistrictAdcode": "530303",
+  "center": [
+   103.82039,
+   25.60077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030357",
+  "name": "白水镇",
+  "parentDistrictAdcode": "530303",
+  "center": [
+   104.01789,
+   25.65529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030358",
+  "name": "播乐乡",
+  "parentDistrictAdcode": "530303",
+  "center": [
+   104.12385,
+   25.83011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030359",
+  "name": "金龙街道",
+  "parentDistrictAdcode": "530303",
+  "center": [
+   103.85694,
+   25.59367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030360",
+  "name": "龙华街道",
+  "parentDistrictAdcode": "530303",
+  "center": [
+   103.81395,
+   25.58825
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "15070250",
+  "name": "哈克镇",
+  "parentDistrictAdcode": "150702",
+  "center": [
+   120.07111,
+   49.19203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15070251",
+  "name": "奋斗镇",
+  "parentDistrictAdcode": "150702",
+  "center": [
+   119.76813,
+   49.19847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15070252",
+  "name": "呼伦街道",
+  "parentDistrictAdcode": "150702",
+  "center": [
+   119.77721,
+   49.22126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15070253",
+  "name": "健康街道",
+  "parentDistrictAdcode": "150702",
+  "center": [
+   119.73998,
+   49.20572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15070254",
+  "name": "建设街道",
+  "parentDistrictAdcode": "150702",
+  "center": [
+   119.77784,
+   49.24853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15070255",
+  "name": "靠山街道",
+  "parentDistrictAdcode": "150702",
+  "center": [
+   119.74114,
+   49.23152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15070256",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "150702",
+  "center": [
+   119.77141,
+   49.21497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15070257",
+  "name": "正阳街道",
+  "parentDistrictAdcode": "150702",
+  "center": [
+   119.74539,
+   49.22196
+  ],
+  "radiusMeters": 3000
+ }
+]

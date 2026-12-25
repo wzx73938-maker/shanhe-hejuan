@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37131250",
+  "name": "八湖镇",
+  "parentDistrictAdcode": "371312",
+  "center": [
+   118.53771,
+   35.18663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131251",
+  "name": "汤头街道",
+  "parentDistrictAdcode": "371312",
+  "center": [
+   118.50175,
+   35.26379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131252",
+  "name": "郑旺镇",
+  "parentDistrictAdcode": "371312",
+  "center": [
+   118.60465,
+   35.16953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131253",
+  "name": "九曲街道",
+  "parentDistrictAdcode": "371312",
+  "center": [
+   118.39842,
+   35.10025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131254",
+  "name": "太平街道",
+  "parentDistrictAdcode": "371312",
+  "center": [
+   118.46917,
+   35.18714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131255",
+  "name": "凤凰岭街道",
+  "parentDistrictAdcode": "371312",
+  "center": [
+   118.4868,
+   35.07361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131256",
+  "name": "汤河镇",
+  "parentDistrictAdcode": "371312",
+  "center": [
+   118.5569,
+   35.09644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131257",
+  "name": "梅家埠",
+  "parentDistrictAdcode": "371312",
+  "center": [
+   118.4677,
+   34.93427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131258",
+  "name": "朝阳街道",
+  "parentDistrictAdcode": "371312",
+  "center": [
+   118.51902,
+   35.01224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131259",
+  "name": "芝麻墩街道",
+  "parentDistrictAdcode": "371312",
+  "center": [
+   118.42036,
+   35.00055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131260",
+  "name": "相公街道",
+  "parentDistrictAdcode": "371312",
+  "center": [
+   118.49886,
+   35.11297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37131261",
+  "name": "临沂经济技术开发区",
+  "parentDistrictAdcode": "371312",
+  "center": [
+   118.46534,
+   34.99445
+  ],
+  "radiusMeters": 3000
+ }
+]

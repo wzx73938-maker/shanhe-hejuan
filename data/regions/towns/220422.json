@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "22042250",
+  "name": "平岗镇",
+  "parentDistrictAdcode": "220422",
+  "center": [
+   124.90203,
+   42.8918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042251",
+  "name": "泉太镇",
+  "parentDistrictAdcode": "220422",
+  "center": [
+   124.87604,
+   42.97443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042252",
+  "name": "安石镇",
+  "parentDistrictAdcode": "220422",
+  "center": [
+   125.32403,
+   43.00613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042253",
+  "name": "安恕镇",
+  "parentDistrictAdcode": "220422",
+  "center": [
+   125.04879,
+   42.81195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042254",
+  "name": "建安镇",
+  "parentDistrictAdcode": "220422",
+  "center": [
+   125.08725,
+   43.08127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042255",
+  "name": "甲山乡",
+  "parentDistrictAdcode": "220422",
+  "center": [
+   124.9828,
+   43.14294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042256",
+  "name": "金洲乡",
+  "parentDistrictAdcode": "220422",
+  "center": [
+   125.29628,
+   43.06444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042257",
+  "name": "辽河源镇",
+  "parentDistrictAdcode": "220422",
+  "center": [
+   125.38621,
+   42.86421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042258",
+  "name": "凌云乡",
+  "parentDistrictAdcode": "220422",
+  "center": [
+   125.17349,
+   42.7743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042259",
+  "name": "渭津镇",
+  "parentDistrictAdcode": "220422",
+  "center": [
+   125.27744,
+   42.79401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042260",
+  "name": "足民乡",
+  "parentDistrictAdcode": "220422",
+  "center": [
+   125.11976,
+   43.1852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042261",
+  "name": "云顶镇",
+  "parentDistrictAdcode": "220422",
+  "center": [
+   124.94619,
+   43.04767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042262",
+  "name": "灯塔镇",
+  "parentDistrictAdcode": "220422",
+  "center": [
+   125.14615,
+   43.01245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042263",
+  "name": "东顺街道",
+  "parentDistrictAdcode": "220422",
+  "center": [
+   124.99255,
+   42.92749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22042264",
+  "name": "白泉镇",
+  "parentDistrictAdcode": "220422",
+  "center": [
+   125.01428,
+   42.92107
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "13080201",
+  "name": "狮子沟镇",
+  "parentDistrictAdcode": "130802",
+  "center": [
+   117.95,
+   41
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "13080202",
+  "name": "双峰寺镇",
+  "parentDistrictAdcode": "130802",
+  "center": [
+   117.9833,
+   41.0167
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "13080203",
+  "name": "大石庙镇",
+  "parentDistrictAdcode": "130802",
+  "center": [
+   117.9667,
+   40.9333
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "13080250",
+  "name": "冯营子镇",
+  "parentDistrictAdcode": "130802",
+  "center": [
+   117.94888,
+   40.89379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080251",
+  "name": "水泉沟镇",
+  "parentDistrictAdcode": "130802",
+  "center": [
+   117.90393,
+   41.01466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080252",
+  "name": "牛圈子沟镇",
+  "parentDistrictAdcode": "130802",
+  "center": [
+   117.94584,
+   40.96072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080253",
+  "name": "上板城镇",
+  "parentDistrictAdcode": "130802",
+  "center": [
+   118.04525,
+   40.82386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080254",
+  "name": "潘家沟街道",
+  "parentDistrictAdcode": "130802",
+  "center": [
+   117.92633,
+   40.98011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080255",
+  "name": "桥东街道",
+  "parentDistrictAdcode": "130802",
+  "center": [
+   117.95808,
+   40.96513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080256",
+  "name": "石洞子沟街道",
+  "parentDistrictAdcode": "130802",
+  "center": [
+   117.92876,
+   40.97108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080257",
+  "name": "头道牌楼街道",
+  "parentDistrictAdcode": "130802",
+  "center": [
+   117.91694,
+   40.99148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080258",
+  "name": "西大街街道",
+  "parentDistrictAdcode": "130802",
+  "center": [
+   117.93315,
+   40.98281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080259",
+  "name": "新华路街道",
+  "parentDistrictAdcode": "130802",
+  "center": [
+   117.94083,
+   40.96897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080260",
+  "name": "中华路街道",
+  "parentDistrictAdcode": "130802",
+  "center": [
+   117.94922,
+   40.99596
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "46010650",
+  "name": "龙桥镇",
+  "parentDistrictAdcode": "460106",
+  "center": [
+   110.36553,
+   19.92003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010651",
+  "name": "新坡镇",
+  "parentDistrictAdcode": "460106",
+  "center": [
+   110.36733,
+   19.77567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010652",
+  "name": "城西镇",
+  "parentDistrictAdcode": "460106",
+  "center": [
+   110.33633,
+   19.99733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010653",
+  "name": "遵谭镇",
+  "parentDistrictAdcode": "460106",
+  "center": [
+   110.30557,
+   19.81208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010654",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "460106",
+  "center": [
+   110.36417,
+   19.85365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010655",
+  "name": "金宇街道",
+  "parentDistrictAdcode": "460106",
+  "center": [
+   110.32067,
+   20
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010656",
+  "name": "海垦街道",
+  "parentDistrictAdcode": "460106",
+  "center": [
+   110.30572,
+   20.00011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010657",
+  "name": "大同街道",
+  "parentDistrictAdcode": "460106",
+  "center": [
+   110.33274,
+   20.02565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010658",
+  "name": "金贸街道",
+  "parentDistrictAdcode": "460106",
+  "center": [
+   110.31724,
+   20.0268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010659",
+  "name": "滨海街道",
+  "parentDistrictAdcode": "460106",
+  "center": [
+   110.32543,
+   20.03642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010660",
+  "name": "中山街道",
+  "parentDistrictAdcode": "460106",
+  "center": [
+   110.34552,
+   20.03822
+  ],
+  "radiusMeters": 3000
+ }
+]

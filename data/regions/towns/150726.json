@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "15072650",
+  "name": "阿木古郎镇",
+  "parentDistrictAdcode": "150726",
+  "center": [
+   118.2628,
+   48.21555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072651",
+  "name": "罕达盖苏木",
+  "parentDistrictAdcode": "150726",
+  "center": [
+   119.45068,
+   47.47236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072652",
+  "name": "嵯岗镇",
+  "parentDistrictAdcode": "150726",
+  "center": [
+   118.10661,
+   49.26069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072653",
+  "name": "甘珠尔苏木",
+  "parentDistrictAdcode": "150726",
+  "center": [
+   117.80863,
+   48.06361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072654",
+  "name": "吉布胡郎图苏木",
+  "parentDistrictAdcode": "150726",
+  "center": [
+   117.76789,
+   48.96806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072655",
+  "name": "乌布尔宝力格苏木",
+  "parentDistrictAdcode": "150726",
+  "center": [
+   119.05071,
+   48.06972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072656",
+  "name": "新宝力格苏木",
+  "parentDistrictAdcode": "150726",
+  "center": [
+   118.78776,
+   48.7262
+  ],
+  "radiusMeters": 3000
+ }
+]

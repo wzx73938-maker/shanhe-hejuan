@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14083050",
+  "name": "永乐镇",
+  "parentDistrictAdcode": "140830",
+  "center": [
+   110.5053,
+   34.62363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14083051",
+  "name": "大王镇",
+  "parentDistrictAdcode": "140830",
+  "center": [
+   110.55649,
+   34.68672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14083052",
+  "name": "西陌镇",
+  "parentDistrictAdcode": "140830",
+  "center": [
+   110.78759,
+   34.74251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14083053",
+  "name": "古魏镇",
+  "parentDistrictAdcode": "140830",
+  "center": [
+   110.68447,
+   34.7019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14083054",
+  "name": "风陵渡镇",
+  "parentDistrictAdcode": "140830",
+  "center": [
+   110.31263,
+   34.6295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14083055",
+  "name": "风陵渡经济开发区",
+  "parentDistrictAdcode": "140830",
+  "center": [
+   110.3319,
+   34.62797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14083056",
+  "name": "陌南镇",
+  "parentDistrictAdcode": "140830",
+  "center": [
+   110.86794,
+   34.75067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14083057",
+  "name": "东垆乡",
+  "parentDistrictAdcode": "140830",
+  "center": [
+   110.79956,
+   34.7165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14083058",
+  "name": "学张乡",
+  "parentDistrictAdcode": "140830",
+  "center": [
+   110.6289,
+   34.69236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14083059",
+  "name": "南硙镇",
+  "parentDistrictAdcode": "140830",
+  "center": [
+   110.72277,
+   34.69933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14083060",
+  "name": "阳城镇",
+  "parentDistrictAdcode": "140830",
+  "center": [
+   110.43127,
+   34.66755
+  ],
+  "radiusMeters": 3000
+ }
+]

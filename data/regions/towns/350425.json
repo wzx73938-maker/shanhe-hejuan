@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "35042550",
+  "name": "均溪镇",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.85133,
+   25.69434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042551",
+  "name": "广平镇",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.82563,
+   26.08788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042552",
+  "name": "石牌镇",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.83862,
+   25.6508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042553",
+  "name": "华兴镇",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.88801,
+   25.68937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042554",
+  "name": "梅山镇",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.92465,
+   25.95208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042555",
+  "name": "建设镇",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.79011,
+   25.98008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042556",
+  "name": "武陵乡",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.71922,
+   25.62852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042557",
+  "name": "东风农场",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.59842,
+   25.82468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042558",
+  "name": "湖美乡",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.93338,
+   25.80003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042559",
+  "name": "奇韬镇",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.87077,
+   26.05312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042560",
+  "name": "前坪乡",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.86801,
+   25.83972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042561",
+  "name": "文江镇",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.87203,
+   25.98671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042562",
+  "name": "桃源镇",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.58055,
+   25.78462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042563",
+  "name": "太华镇",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.72461,
+   25.81528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042564",
+  "name": "上京镇",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.6742,
+   25.72052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042565",
+  "name": "济阳乡",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.96321,
+   25.5378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042566",
+  "name": "谢洋乡",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.76002,
+   25.55006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042567",
+  "name": "吴山镇",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.90407,
+   25.53406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042568",
+  "name": "屏山乡",
+  "parentDistrictAdcode": "350425",
+  "center": [
+   117.8994,
+   25.59203
+  ],
+  "radiusMeters": 3000
+ }
+]

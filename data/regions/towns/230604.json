@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "23060450",
+  "name": "喇嘛甸镇",
+  "parentDistrictAdcode": "230604",
+  "center": [
+   124.78963,
+   46.70272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060451",
+  "name": "奋斗街道",
+  "parentDistrictAdcode": "230604",
+  "center": [
+   124.8688,
+   46.65869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060452",
+  "name": "龙岗街道",
+  "parentDistrictAdcode": "230604",
+  "center": [
+   124.88306,
+   46.63189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060453",
+  "name": "西宾街道",
+  "parentDistrictAdcode": "230604",
+  "center": [
+   124.88522,
+   46.60788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060454",
+  "name": "乘风街道",
+  "parentDistrictAdcode": "230604",
+  "center": [
+   124.87548,
+   46.56652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060455",
+  "name": "红骥牧场",
+  "parentDistrictAdcode": "230604",
+  "center": [
+   124.75556,
+   46.80085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060456",
+  "name": "红卫星社区",
+  "parentDistrictAdcode": "230604",
+  "center": [
+   124.88145,
+   46.70398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060457",
+  "name": "庆新街道",
+  "parentDistrictAdcode": "230604",
+  "center": [
+   124.93373,
+   46.73502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060458",
+  "name": "星火牧场",
+  "parentDistrictAdcode": "230604",
+  "center": [
+   124.75772,
+   46.90016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060459",
+  "name": "银浪牧场",
+  "parentDistrictAdcode": "230604",
+  "center": [
+   124.84112,
+   46.50185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060460",
+  "name": "银浪街道",
+  "parentDistrictAdcode": "230604",
+  "center": [
+   124.86758,
+   46.53193
+  ],
+  "radiusMeters": 3000
+ }
+]

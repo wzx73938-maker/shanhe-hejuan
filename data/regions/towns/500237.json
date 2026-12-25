@@ -1,0 +1,262 @@
+[
+ {
+  "adcode": "50023750",
+  "name": "大昌镇",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.82106,
+   31.25458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023751",
+  "name": "当阳乡",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.9802,
+   31.40183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023752",
+  "name": "官阳镇",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.90907,
+   31.33946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023753",
+  "name": "平河乡",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.9531,
+   31.25887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023754",
+  "name": "竹贤乡",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   110.07534,
+   31.28121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023755",
+  "name": "福田镇",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.71559,
+   31.21978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023756",
+  "name": "金坪乡",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.94014,
+   31.20606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023757",
+  "name": "龙溪镇",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.64028,
+   31.2999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023758",
+  "name": "骡坪镇",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   110.09195,
+   31.20457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023759",
+  "name": "巫峡镇",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.8671,
+   31.10544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023760",
+  "name": "抱龙镇",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   110.01077,
+   30.94005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023761",
+  "name": "邓家乡",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   110.05817,
+   30.84488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023762",
+  "name": "笃坪乡",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   110.11012,
+   30.92908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023763",
+  "name": "官渡镇",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.85257,
+   30.95404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023764",
+  "name": "红椿乡",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.71662,
+   30.84941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023765",
+  "name": "建平乡",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.92774,
+   31.04224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023766",
+  "name": "庙宇镇",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.65039,
+   30.86292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023767",
+  "name": "培石乡",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   110.09905,
+   31.0062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023768",
+  "name": "铜鼓镇",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.73739,
+   30.93277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023769",
+  "name": "两坪乡",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.97326,
+   31.11914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023770",
+  "name": "龙门街道",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.91578,
+   31.09154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023771",
+  "name": "三溪乡",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   110.10216,
+   31.13085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023772",
+  "name": "双龙镇",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.8725,
+   31.18846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023773",
+  "name": "大溪乡",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.64779,
+   30.9996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023774",
+  "name": "曲尺乡",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.75095,
+   31.03267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023775",
+  "name": "高唐街道",
+  "parentDistrictAdcode": "500237",
+  "center": [
+   109.88302,
+   31.07941
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "45020650",
+  "name": "穿山镇",
+  "parentDistrictAdcode": "450206",
+  "center": [
+   109.40875,
+   24.0325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020651",
+  "name": "里高镇",
+  "parentDistrictAdcode": "450206",
+  "center": [
+   109.01854,
+   24.14031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020652",
+  "name": "三都镇",
+  "parentDistrictAdcode": "450206",
+  "center": [
+   109.17294,
+   24.20355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020653",
+  "name": "成团镇",
+  "parentDistrictAdcode": "450206",
+  "center": [
+   109.23935,
+   24.25712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020654",
+  "name": "进德镇",
+  "parentDistrictAdcode": "450206",
+  "center": [
+   109.33313,
+   24.2155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020655",
+  "name": "拉堡镇",
+  "parentDistrictAdcode": "450206",
+  "center": [
+   109.32866,
+   24.25956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020656",
+  "name": "土博镇",
+  "parentDistrictAdcode": "450206",
+  "center": [
+   109.01063,
+   24.30123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45020657",
+  "name": "百朋镇",
+  "parentDistrictAdcode": "450206",
+  "center": [
+   109.27148,
+   24.14753
+  ],
+  "radiusMeters": 3000
+ }
+]

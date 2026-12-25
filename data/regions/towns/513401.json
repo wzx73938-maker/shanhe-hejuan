@@ -1,0 +1,282 @@
+[
+ {
+  "adcode": "51340150",
+  "name": "礼州镇",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.17867,
+   28.05073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340151",
+  "name": "阿七镇",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.14243,
+   27.617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340152",
+  "name": "黄联关镇",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.20201,
+   27.67903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340153",
+  "name": "海南街道",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.31145,
+   27.79607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340154",
+  "name": "川兴镇",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.31743,
+   27.86988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340155",
+  "name": "樟木箐镇",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.13293,
+   27.98619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340156",
+  "name": "开元乡",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.11434,
+   27.87887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340157",
+  "name": "太和镇",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.16039,
+   27.90263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340158",
+  "name": "安宁镇",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.19101,
+   27.96149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340159",
+  "name": "琅环镇",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.11472,
+   28.06108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340160",
+  "name": "巴汝镇",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   101.98548,
+   27.87641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340161",
+  "name": "马鞍山乡",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   101.97871,
+   27.76649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340162",
+  "name": "普诗",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.43237,
+   27.85209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340163",
+  "name": "大兴乡",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.36658,
+   27.84237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340164",
+  "name": "玛增依乌",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.3842,
+   27.82127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340165",
+  "name": "安哈镇",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.32201,
+   27.69745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340166",
+  "name": "东河",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.37903,
+   27.91491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340167",
+  "name": "经久乡",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.21087,
+   27.77443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340168",
+  "name": "新村街道",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.26654,
+   27.84559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340169",
+  "name": "马道街道",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.21671,
+   27.83986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340170",
+  "name": "北城街道",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.26794,
+   27.8955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340171",
+  "name": "长安街道",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.23566,
+   27.88792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340172",
+  "name": "东城街道",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.26567,
+   27.88276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340173",
+  "name": "高草回族乡",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.16991,
+   27.78453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340174",
+  "name": "四合乡",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.2672,
+   27.91822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340175",
+  "name": "西城街道",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.25571,
+   27.88902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340176",
+  "name": "佑君镇",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.16063,
+   27.73603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51340177",
+  "name": "裕隆回族乡",
+  "parentDistrictAdcode": "513401",
+  "center": [
+   102.17021,
+   27.83452
+  ],
+  "radiusMeters": 3000
+ }
+]

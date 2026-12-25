@@ -1,0 +1,412 @@
+[
+ {
+  "adcode": "32128150",
+  "name": "临城街道",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.82187,
+   32.88289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128151",
+  "name": "安丰镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.08354,
+   33.09809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128152",
+  "name": "新垛镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.18633,
+   33.08189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128153",
+  "name": "下圩",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.0179,
+   33.12353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128154",
+  "name": "中堡镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.84302,
+   33.09573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128155",
+  "name": "合陈镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.23838,
+   33.01325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128156",
+  "name": "周奋",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.72799,
+   33.10686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128157",
+  "name": "周庄镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.89991,
+   32.71015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128158",
+  "name": "垛田街道",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.86116,
+   32.92671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128159",
+  "name": "兴东镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.91644,
+   32.98008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128160",
+  "name": "大垛镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.03989,
+   32.89858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128161",
+  "name": "大营镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.22732,
+   33.06199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128162",
+  "name": "大邹镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.96406,
+   33.13913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128163",
+  "name": "张郭",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.17266,
+   32.74938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128164",
+  "name": "戴南镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.13381,
+   32.72464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128165",
+  "name": "戴窑镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.20443,
+   32.93598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128166",
+  "name": "昌荣镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.09267,
+   32.9434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128167",
+  "name": "昭阳街道",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.84512,
+   32.92007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128168",
+  "name": "李中",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.70852,
+   33.02879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128169",
+  "name": "林湖乡",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.01886,
+   32.98956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128170",
+  "name": "永丰镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.17927,
+   33.0171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128171",
+  "name": "沈𫭢镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.96683,
+   32.78779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128172",
+  "name": "沙沟镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.72115,
+   33.14692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128173",
+  "name": "海南镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.98668,
+   33.04209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128174",
+  "name": "竹泓镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.98093,
+   32.88208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128175",
+  "name": "缸顾",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.78115,
+   33.07502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128176",
+  "name": "老圩",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.15092,
+   33.13302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128177",
+  "name": "荻垛镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.09091,
+   32.84859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128178",
+  "name": "西郊",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.74132,
+   32.96108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128179",
+  "name": "西鲍",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.87032,
+   33.01006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128180",
+  "name": "钓鱼镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.97637,
+   33.08487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128181",
+  "name": "陈堡镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.89848,
+   32.75574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128182",
+  "name": "陶庄镇",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.15485,
+   32.86802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128183",
+  "name": "临城",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.8362,
+   32.88762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128184",
+  "name": "东潭",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.81731,
+   32.92412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128185",
+  "name": "严家",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.81729,
+   32.94858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128186",
+  "name": "荡朱",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.74231,
+   32.96495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128187",
+  "name": "东鲍",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   119.92566,
+   32.98166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128188",
+  "name": "舍陈",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.23963,
+   33.00538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128189",
+  "name": "徐扬",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.17632,
+   33.00649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128190",
+  "name": "林潭",
+  "parentDistrictAdcode": "321281",
+  "center": [
+   120.14576,
+   32.96369
+  ],
+  "radiusMeters": 3000
+ }
+]

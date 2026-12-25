@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "23018350",
+  "name": "亚布力镇",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   128.61064,
+   44.93133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018351",
+  "name": "一面坡镇",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   128.07127,
+   45.06134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018352",
+  "name": "帽儿山镇",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   127.51935,
+   45.27643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018353",
+  "name": "苇河镇",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   128.38497,
+   44.95716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018354",
+  "name": "马延乡",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   128.04515,
+   45.14254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018355",
+  "name": "鱼池朝鲜族乡",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   128.76763,
+   44.93372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018356",
+  "name": "乌吉密乡",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   127.84131,
+   45.22235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018357",
+  "name": "珍珠山乡",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   128.33752,
+   44.8954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018358",
+  "name": "老街基乡",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   127.97019,
+   44.97334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018359",
+  "name": "亮河镇",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   128.76667,
+   45.16257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018360",
+  "name": "长寿乡",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   127.93922,
+   45.2716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018361",
+  "name": "河东朝鲜族乡",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   128.03756,
+   45.25896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018362",
+  "name": "黑龙宫镇",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   127.89922,
+   45.4336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018363",
+  "name": "庆阳镇",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   128.7977,
+   45.36827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018364",
+  "name": "石头河子镇",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   128.69347,
+   44.87054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018365",
+  "name": "元宝镇",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   128.28005,
+   45.25931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018366",
+  "name": "亚布力林业局",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   128.62319,
+   44.94664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018367",
+  "name": "苇河林业局",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   128.36941,
+   44.92702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23018368",
+  "name": "亚布力滑雪旅游度假区",
+  "parentDistrictAdcode": "230183",
+  "center": [
+   128.46082,
+   44.77745
+  ],
+  "radiusMeters": 3000
+ }
+]

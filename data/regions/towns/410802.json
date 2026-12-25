@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "41080250",
+  "name": "焦北街道",
+  "parentDistrictAdcode": "410802",
+  "center": [
+   113.2295,
+   35.25204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080251",
+  "name": "焦南街道",
+  "parentDistrictAdcode": "410802",
+  "center": [
+   113.2347,
+   35.22753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080252",
+  "name": "焦西街道",
+  "parentDistrictAdcode": "410802",
+  "center": [
+   113.2095,
+   35.22441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080253",
+  "name": "民生街道",
+  "parentDistrictAdcode": "410802",
+  "center": [
+   113.22983,
+   35.24305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080254",
+  "name": "民主街道",
+  "parentDistrictAdcode": "410802",
+  "center": [
+   113.23056,
+   35.23512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080255",
+  "name": "七百间街道",
+  "parentDistrictAdcode": "410802",
+  "center": [
+   113.21807,
+   35.25017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080256",
+  "name": "上白作街道",
+  "parentDistrictAdcode": "410802",
+  "center": [
+   113.19392,
+   35.23994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080257",
+  "name": "王褚街道",
+  "parentDistrictAdcode": "410802",
+  "center": [
+   113.2205,
+   35.21306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080258",
+  "name": "新华街道",
+  "parentDistrictAdcode": "410802",
+  "center": [
+   113.2167,
+   35.23709
+  ],
+  "radiusMeters": 3000
+ }
+]

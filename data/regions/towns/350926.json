@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "35092650",
+  "name": "双城镇",
+  "parentDistrictAdcode": "350926",
+  "center": [
+   119.89943,
+   27.23238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092651",
+  "name": "东源乡",
+  "parentDistrictAdcode": "350926",
+  "center": [
+   119.90063,
+   27.2099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092652",
+  "name": "富溪镇",
+  "parentDistrictAdcode": "350926",
+  "center": [
+   119.83296,
+   27.18577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092653",
+  "name": "黄柏乡",
+  "parentDistrictAdcode": "350926",
+  "center": [
+   119.78876,
+   27.18065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092654",
+  "name": "英山乡",
+  "parentDistrictAdcode": "350926",
+  "center": [
+   119.82287,
+   27.27625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092655",
+  "name": "宅中乡",
+  "parentDistrictAdcode": "350926",
+  "center": [
+   119.86875,
+   27.11957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092656",
+  "name": "乍洋乡",
+  "parentDistrictAdcode": "350926",
+  "center": [
+   119.98309,
+   27.23643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092657",
+  "name": "楮坪乡",
+  "parentDistrictAdcode": "350926",
+  "center": [
+   119.82007,
+   27.22943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092658",
+  "name": "城郊乡",
+  "parentDistrictAdcode": "350926",
+  "center": [
+   119.89143,
+   27.22667
+  ],
+  "radiusMeters": 3000
+ }
+]

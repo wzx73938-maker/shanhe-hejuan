@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "45010950",
+  "name": "百济镇",
+  "parentDistrictAdcode": "450109",
+  "center": [
+   108.57918,
+   22.46534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010951",
+  "name": "新江镇",
+  "parentDistrictAdcode": "450109",
+  "center": [
+   108.49673,
+   22.6192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010952",
+  "name": "那楼镇",
+  "parentDistrictAdcode": "450109",
+  "center": [
+   108.63026,
+   22.6109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010953",
+  "name": "中和镇",
+  "parentDistrictAdcode": "450109",
+  "center": [
+   108.75158,
+   22.67879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010954",
+  "name": "蒲庙镇",
+  "parentDistrictAdcode": "450109",
+  "center": [
+   108.49466,
+   22.74909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010955",
+  "name": "邕宁新兴产业园区",
+  "parentDistrictAdcode": "450109",
+  "center": [
+   108.50871,
+   22.73072
+  ],
+  "radiusMeters": 3000
+ }
+]

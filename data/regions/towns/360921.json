@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "36092150",
+  "name": "甘坊镇",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   114.87229,
+   28.63947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092151",
+  "name": "会埠镇",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   115.19269,
+   28.68692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092152",
+  "name": "上富镇",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   115.00952,
+   28.67308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092153",
+  "name": "冯川镇",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   115.38825,
+   28.699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092154",
+  "name": "仰山乡",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   115.03705,
+   28.76049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092155",
+  "name": "干洲垦殖场",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   115.4298,
+   28.80627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092156",
+  "name": "柳溪乡",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   114.87725,
+   28.67176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092157",
+  "name": "澡溪乡",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   114.96802,
+   28.74844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092158",
+  "name": "石溪办事处",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   114.91367,
+   28.73627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092159",
+  "name": "罗市镇",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   115.07533,
+   28.67828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092160",
+  "name": "百丈山名胜风景区",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   114.76393,
+   28.68144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092161",
+  "name": "赤岸镇",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   115.37363,
+   28.691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092162",
+  "name": "赤田镇",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   115.44305,
+   28.64425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092163",
+  "name": "宋埠镇",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   115.49955,
+   28.72837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092164",
+  "name": "干洲镇",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   115.43676,
+   28.8139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092165",
+  "name": "澡下镇",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   115.2623,
+   28.79814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092166",
+  "name": "东风垦殖场",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   114.99853,
+   28.67411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092167",
+  "name": "奉新县工业园区",
+  "parentDistrictAdcode": "360921",
+  "center": [
+   115.41331,
+   28.67435
+  ],
+  "radiusMeters": 3000
+ }
+]

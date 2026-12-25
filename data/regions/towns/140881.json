@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "14088150",
+  "name": "蒲州镇",
+  "parentDistrictAdcode": "140881",
+  "center": [
+   110.32875,
+   34.83447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088151",
+  "name": "开张镇",
+  "parentDistrictAdcode": "140881",
+  "center": [
+   110.55588,
+   34.94817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088152",
+  "name": "虞乡镇",
+  "parentDistrictAdcode": "140881",
+  "center": [
+   110.6299,
+   34.86256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088153",
+  "name": "卿头镇",
+  "parentDistrictAdcode": "140881",
+  "center": [
+   110.72766,
+   34.99954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088154",
+  "name": "张营镇",
+  "parentDistrictAdcode": "140881",
+  "center": [
+   110.3869,
+   34.99356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088155",
+  "name": "韩阳镇",
+  "parentDistrictAdcode": "140881",
+  "center": [
+   110.30778,
+   34.76838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088156",
+  "name": "城西街道",
+  "parentDistrictAdcode": "140881",
+  "center": [
+   110.44346,
+   34.85894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088157",
+  "name": "城北街道",
+  "parentDistrictAdcode": "140881",
+  "center": [
+   110.44481,
+   34.86765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088158",
+  "name": "城东街道",
+  "parentDistrictAdcode": "140881",
+  "center": [
+   110.46024,
+   34.85482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088159",
+  "name": "栲栳镇",
+  "parentDistrictAdcode": "140881",
+  "center": [
+   110.42315,
+   34.94638
+  ],
+  "radiusMeters": 3000
+ }
+]

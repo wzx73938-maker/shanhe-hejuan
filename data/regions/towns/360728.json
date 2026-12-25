@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "36072850",
+  "name": "岿美山镇",
+  "parentDistrictAdcode": "360728",
+  "center": [
+   114.89177,
+   24.66841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072851",
+  "name": "老城镇",
+  "parentDistrictAdcode": "360728",
+  "center": [
+   115.0087,
+   24.68549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072852",
+  "name": "岭北镇",
+  "parentDistrictAdcode": "360728",
+  "center": [
+   115.03642,
+   24.89785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072853",
+  "name": "历市镇",
+  "parentDistrictAdcode": "360728",
+  "center": [
+   115.03125,
+   24.77313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072854",
+  "name": "鹅公镇",
+  "parentDistrictAdcode": "360728",
+  "center": [
+   115.26148,
+   24.81693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072855",
+  "name": "天九镇",
+  "parentDistrictAdcode": "360728",
+  "center": [
+   115.11857,
+   24.75402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072856",
+  "name": "龙塘镇",
+  "parentDistrictAdcode": "360728",
+  "center": [
+   115.18673,
+   24.86172
+  ],
+  "radiusMeters": 3000
+ }
+]

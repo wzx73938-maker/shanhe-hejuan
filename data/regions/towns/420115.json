@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "42011550",
+  "name": "豹澥街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.54967,
+   30.45544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011551",
+  "name": "纸坊街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.32451,
+   30.35564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011552",
+  "name": "乌龙泉街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.32515,
+   30.26152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011553",
+  "name": "五里界街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.39585,
+   30.33648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011554",
+  "name": "金口街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.13638,
+   30.33335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011555",
+  "name": "山坡街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.35152,
+   30.08978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011556",
+  "name": "郑店街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.25944,
+   30.33014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011557",
+  "name": "湖泗街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.46588,
+   30.016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011558",
+  "name": "法泗街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.16588,
+   30.15527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011559",
+  "name": "安山街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.29339,
+   30.15131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011560",
+  "name": "大桥新区",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.32128,
+   30.38878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011561",
+  "name": "滨湖街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.46228,
+   30.30196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011562",
+  "name": "金水街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.12249,
+   30.29666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011563",
+  "name": "金港新区",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.14604,
+   30.36097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011564",
+  "name": "舒安街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.50813,
+   30.11323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011565",
+  "name": "东湖高新区",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.53113,
+   30.48741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011566",
+  "name": "藏龙岛高新技术产业园",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.42972,
+   30.43247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011567",
+  "name": "关东街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.42369,
+   30.47827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011568",
+  "name": "龙泉街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.54011,
+   30.38482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011569",
+  "name": "佛祖岭街道",
+  "parentDistrictAdcode": "420115",
+  "center": [
+   114.43874,
+   30.45176
+  ],
+  "radiusMeters": 3000
+ }
+]

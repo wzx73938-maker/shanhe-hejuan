@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "53293150",
+  "name": "象图乡",
+  "parentDistrictAdcode": "532931",
+  "center": [
+   99.53562,
+   26.26663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293151",
+  "name": "沙溪镇",
+  "parentDistrictAdcode": "532931",
+  "center": [
+   99.85294,
+   26.31593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293152",
+  "name": "甸南镇",
+  "parentDistrictAdcode": "532931",
+  "center": [
+   99.91974,
+   26.45711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293153",
+  "name": "羊岑乡",
+  "parentDistrictAdcode": "532931",
+  "center": [
+   99.79879,
+   26.48153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293154",
+  "name": "老君山镇",
+  "parentDistrictAdcode": "532931",
+  "center": [
+   99.58222,
+   26.53626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293155",
+  "name": "马登镇",
+  "parentDistrictAdcode": "532931",
+  "center": [
+   99.6027,
+   26.4358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293156",
+  "name": "弥沙乡",
+  "parentDistrictAdcode": "532931",
+  "center": [
+   99.67436,
+   26.34151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293157",
+  "name": "金华镇",
+  "parentDistrictAdcode": "532931",
+  "center": [
+   99.90643,
+   26.53098
+  ],
+  "radiusMeters": 3000
+ }
+]

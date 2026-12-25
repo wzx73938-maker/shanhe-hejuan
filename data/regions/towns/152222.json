@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "15222250",
+  "name": "巴彦呼舒镇 ᠪᠠᠶᠠᠨᠬᠤᠰᠢᠭᠤ",
+  "parentDistrictAdcode": "152222",
+  "center": [
+   121.47635,
+   45.05933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222251",
+  "name": "布敦化牧场",
+  "parentDistrictAdcode": "152222",
+  "center": [
+   121.42146,
+   44.95516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222252",
+  "name": "杜尔基镇",
+  "parentDistrictAdcode": "152222",
+  "center": [
+   121.21154,
+   45.2293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222253",
+  "name": "哈日诺尔苏木",
+  "parentDistrictAdcode": "152222",
+  "center": [
+   120.06469,
+   45.62423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222254",
+  "name": "吐列毛杜镇",
+  "parentDistrictAdcode": "152222",
+  "center": [
+   120.89647,
+   45.53423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222255",
+  "name": "巴仁哲里木镇",
+  "parentDistrictAdcode": "152222",
+  "center": [
+   120.5954,
+   45.5542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222256",
+  "name": "高力板镇",
+  "parentDistrictAdcode": "152222",
+  "center": [
+   121.82455,
+   44.88942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222257",
+  "name": "代钦塔拉苏木",
+  "parentDistrictAdcode": "152222",
+  "center": [
+   121.5218,
+   45.22078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222258",
+  "name": "好腰苏木镇",
+  "parentDistrictAdcode": "152222",
+  "center": [
+   122.04779,
+   44.44067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222259",
+  "name": "巴彦茫哈苏木",
+  "parentDistrictAdcode": "152222",
+  "center": [
+   121.75923,
+   44.59859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222260",
+  "name": "巴彦淖尔苏木",
+  "parentDistrictAdcode": "152222",
+  "center": [
+   122.0093,
+   44.73037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222261",
+  "name": "额木庭高勒苏木",
+  "parentDistrictAdcode": "152222",
+  "center": [
+   121.3382,
+   45.4168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222262",
+  "name": "新佳木苏木",
+  "parentDistrictAdcode": "152222",
+  "center": [
+   121.77891,
+   45.04354
+  ],
+  "radiusMeters": 3000
+ }
+]

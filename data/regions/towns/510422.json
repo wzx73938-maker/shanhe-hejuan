@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "51042250",
+  "name": "桐子林镇",
+  "parentDistrictAdcode": "510422",
+  "center": [
+   101.85335,
+   26.67885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042251",
+  "name": "渔门镇",
+  "parentDistrictAdcode": "510422",
+  "center": [
+   101.50944,
+   26.8898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042252",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "510422",
+  "center": [
+   101.45265,
+   26.93604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042253",
+  "name": "红格镇",
+  "parentDistrictAdcode": "510422",
+  "center": [
+   101.92942,
+   26.53267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042254",
+  "name": "新九镇",
+  "parentDistrictAdcode": "510422",
+  "center": [
+   101.95331,
+   26.61986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042255",
+  "name": "格萨拉彝族乡",
+  "parentDistrictAdcode": "510422",
+  "center": [
+   101.30128,
+   27.10713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042256",
+  "name": "国胜乡",
+  "parentDistrictAdcode": "510422",
+  "center": [
+   101.49216,
+   27.12806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042257",
+  "name": "红宝苗族彝族乡",
+  "parentDistrictAdcode": "510422",
+  "center": [
+   101.53314,
+   27.10585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042258",
+  "name": "温泉彝族乡",
+  "parentDistrictAdcode": "510422",
+  "center": [
+   101.27004,
+   27.00429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042259",
+  "name": "惠民镇",
+  "parentDistrictAdcode": "510422",
+  "center": [
+   101.44477,
+   26.82617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042260",
+  "name": "共和乡",
+  "parentDistrictAdcode": "510422",
+  "center": [
+   101.7768,
+   27.08576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51042261",
+  "name": "红果彝族乡",
+  "parentDistrictAdcode": "510422",
+  "center": [
+   101.68963,
+   26.78936
+  ],
+  "radiusMeters": 3000
+ }
+]

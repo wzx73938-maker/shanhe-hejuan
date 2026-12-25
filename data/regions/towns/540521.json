@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "54052150",
+  "name": "阿扎乡",
+  "parentDistrictAdcode": "540521",
+  "center": [
+   91.27579,
+   29.3649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052151",
+  "name": "吉汝乡",
+  "parentDistrictAdcode": "540521",
+  "center": [
+   91.30882,
+   29.13083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052152",
+  "name": "桑耶镇",
+  "parentDistrictAdcode": "540521",
+  "center": [
+   91.5091,
+   29.323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052153",
+  "name": "扎其乡",
+  "parentDistrictAdcode": "540521",
+  "center": [
+   91.39419,
+   29.24587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052154",
+  "name": "扎塘镇",
+  "parentDistrictAdcode": "540521",
+  "center": [
+   91.3412,
+   29.25559
+  ],
+  "radiusMeters": 3000
+ }
+]

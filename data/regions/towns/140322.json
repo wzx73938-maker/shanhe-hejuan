@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "14032250",
+  "name": "孙家庄镇",
+  "parentDistrictAdcode": "140322",
+  "center": [
+   113.46543,
+   38.09159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032251",
+  "name": "路家村镇",
+  "parentDistrictAdcode": "140322",
+  "center": [
+   113.45113,
+   38.04316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032252",
+  "name": "西潘乡",
+  "parentDistrictAdcode": "140322",
+  "center": [
+   113.16931,
+   38.32917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032253",
+  "name": "梁家寨乡",
+  "parentDistrictAdcode": "140322",
+  "center": [
+   113.47535,
+   38.43957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032254",
+  "name": "东梁乡",
+  "parentDistrictAdcode": "140322",
+  "center": [
+   113.05644,
+   38.11126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032255",
+  "name": "西烟镇",
+  "parentDistrictAdcode": "140322",
+  "center": [
+   113.0807,
+   38.18519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032256",
+  "name": "南娄镇",
+  "parentDistrictAdcode": "140322",
+  "center": [
+   113.38021,
+   38.03428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032257",
+  "name": "牛村镇",
+  "parentDistrictAdcode": "140322",
+  "center": [
+   113.51608,
+   38.09462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032258",
+  "name": "仙人乡",
+  "parentDistrictAdcode": "140322",
+  "center": [
+   113.60988,
+   38.13189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032259",
+  "name": "北下庄乡",
+  "parentDistrictAdcode": "140322",
+  "center": [
+   113.54583,
+   38.15591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032260",
+  "name": "苌池镇",
+  "parentDistrictAdcode": "140322",
+  "center": [
+   113.35391,
+   38.16703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032261",
+  "name": "上社镇",
+  "parentDistrictAdcode": "140322",
+  "center": [
+   113.34878,
+   38.29037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14032262",
+  "name": "秀水镇",
+  "parentDistrictAdcode": "140322",
+  "center": [
+   113.40447,
+   38.09167
+  ],
+  "radiusMeters": 3000
+ }
+]

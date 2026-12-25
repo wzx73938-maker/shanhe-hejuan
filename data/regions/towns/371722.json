@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "37172250",
+  "name": "莱河镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.03015,
+   34.7669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172251",
+  "name": "郭村镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   115.92697,
+   34.7351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172252",
+  "name": "徐寨镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.17551,
+   34.86851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172253",
+  "name": "东城街道",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.13367,
+   34.75183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172254",
+  "name": "黄岗镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.04865,
+   34.64754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172255",
+  "name": "谢集镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.03797,
+   34.84007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172256",
+  "name": "浮岗镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   115.96646,
+   34.64692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172257",
+  "name": "李田楼镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.22319,
+   34.75649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172258",
+  "name": "终兴镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.28186,
+   34.75262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172259",
+  "name": "时楼镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.28004,
+   34.82035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172260",
+  "name": "张集镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.34001,
+   34.81044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172261",
+  "name": "蔡堂镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.24942,
+   34.64299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172262",
+  "name": "杨楼镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.1911,
+   34.61894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172263",
+  "name": "龙王庙镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.18922,
+   34.70464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172264",
+  "name": "李新庄镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.08333,
+   34.89883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172265",
+  "name": "朱集镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.33847,
+   34.66247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172266",
+  "name": "高韦庄镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   115.85033,
+   34.60698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172267",
+  "name": "曹庄镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   115.97733,
+   34.68556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172268",
+  "name": "园艺街道",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.12237,
+   34.79402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172269",
+  "name": "高老家镇",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   115.88618,
+   34.72221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172270",
+  "name": "北城街道",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.093,
+   34.79428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172271",
+  "name": "南城街道",
+  "parentDistrictAdcode": "371722",
+  "center": [
+   116.07573,
+   34.76381
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "62010350",
+  "name": "阿干镇",
+  "parentDistrictAdcode": "620103",
+  "center": [
+   103.85164,
+   35.91774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010351",
+  "name": "八里镇",
+  "parentDistrictAdcode": "620103",
+  "center": [
+   103.82383,
+   36.00528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010352",
+  "name": "西果园镇",
+  "parentDistrictAdcode": "620103",
+  "center": [
+   103.76654,
+   35.97228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010353",
+  "name": "黄峪镇",
+  "parentDistrictAdcode": "620103",
+  "center": [
+   103.71534,
+   36.01441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010354",
+  "name": "彭家坪镇",
+  "parentDistrictAdcode": "620103",
+  "center": [
+   103.7266,
+   36.05141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010355",
+  "name": "魏岭乡",
+  "parentDistrictAdcode": "620103",
+  "center": [
+   103.83544,
+   35.95156
+  ],
+  "radiusMeters": 3000
+ }
+]

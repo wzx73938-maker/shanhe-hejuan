@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "42090250",
+  "name": "杨店镇",
+  "parentDistrictAdcode": "420902",
+  "center": [
+   114.11339,
+   31.02751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42090251",
+  "name": "肖港镇",
+  "parentDistrictAdcode": "420902",
+  "center": [
+   113.93858,
+   31.07449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42090252",
+  "name": "闵集乡",
+  "parentDistrictAdcode": "420902",
+  "center": [
+   114.13417,
+   30.83927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42090253",
+  "name": "祝站镇",
+  "parentDistrictAdcode": "420902",
+  "center": [
+   114.15261,
+   30.92831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42090254",
+  "name": "车站街道",
+  "parentDistrictAdcode": "420902",
+  "center": [
+   113.92986,
+   30.94824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42090255",
+  "name": "朋兴乡",
+  "parentDistrictAdcode": "420902",
+  "center": [
+   113.91946,
+   30.96286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42090256",
+  "name": "三汊镇",
+  "parentDistrictAdcode": "420902",
+  "center": [
+   114.06254,
+   30.94215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42090257",
+  "name": "西河镇",
+  "parentDistrictAdcode": "420902",
+  "center": [
+   114.02089,
+   31.00133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42090258",
+  "name": "新铺镇",
+  "parentDistrictAdcode": "420902",
+  "center": [
+   113.98594,
+   30.97994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42090259",
+  "name": "书院街道",
+  "parentDistrictAdcode": "420902",
+  "center": [
+   113.90373,
+   30.92377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42090260",
+  "name": "新华街道",
+  "parentDistrictAdcode": "420902",
+  "center": [
+   113.91875,
+   30.90922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42090261",
+  "name": "广场街道",
+  "parentDistrictAdcode": "420902",
+  "center": [
+   113.91899,
+   30.92206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42090262",
+  "name": "毛陈镇",
+  "parentDistrictAdcode": "420902",
+  "center": [
+   113.97329,
+   30.86205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42090263",
+  "name": "卧龙乡",
+  "parentDistrictAdcode": "420902",
+  "center": [
+   113.90699,
+   30.89803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42090264",
+  "name": "陡岗镇",
+  "parentDistrictAdcode": "420902",
+  "center": [
+   113.85654,
+   31.03788
+  ],
+  "radiusMeters": 3000
+ }
+]

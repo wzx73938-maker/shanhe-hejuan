@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "33021150",
+  "name": "庄市街道",
+  "parentDistrictAdcode": "330211",
+  "center": [
+   121.62085,
+   29.92014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021151",
+  "name": "澥浦镇",
+  "parentDistrictAdcode": "330211",
+  "center": [
+   121.60068,
+   30.03144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021152",
+  "name": "九龙湖镇",
+  "parentDistrictAdcode": "330211",
+  "center": [
+   121.55189,
+   30.03342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021153",
+  "name": "招宝山街道",
+  "parentDistrictAdcode": "330211",
+  "center": [
+   121.71723,
+   29.95068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021154",
+  "name": "蛟川街道",
+  "parentDistrictAdcode": "330211",
+  "center": [
+   121.67984,
+   29.94136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021155",
+  "name": "贵驷街道",
+  "parentDistrictAdcode": "330211",
+  "center": [
+   121.6164,
+   29.97997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33021156",
+  "name": "骆驼街道",
+  "parentDistrictAdcode": "330211",
+  "center": [
+   121.582,
+   29.97923
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "32082650",
+  "name": "高沟镇",
+  "parentDistrictAdcode": "320826",
+  "center": [
+   119.19154,
+   34.01604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32082651",
+  "name": "五港镇",
+  "parentDistrictAdcode": "320826",
+  "center": [
+   119.41124,
+   33.95804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32082652",
+  "name": "保滩",
+  "parentDistrictAdcode": "320826",
+  "center": [
+   119.1859,
+   33.70655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32082653",
+  "name": "唐集镇",
+  "parentDistrictAdcode": "320826",
+  "center": [
+   119.53811,
+   33.91381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32082654",
+  "name": "大东镇",
+  "parentDistrictAdcode": "320826",
+  "center": [
+   119.39529,
+   33.83281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32082655",
+  "name": "梁岔镇",
+  "parentDistrictAdcode": "320826",
+  "center": [
+   119.12593,
+   33.8817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32082656",
+  "name": "涟城街道",
+  "parentDistrictAdcode": "320826",
+  "center": [
+   119.26774,
+   33.76514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32082657",
+  "name": "红窑镇",
+  "parentDistrictAdcode": "320826",
+  "center": [
+   119.32311,
+   33.92736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32082658",
+  "name": "石湖镇",
+  "parentDistrictAdcode": "320826",
+  "center": [
+   119.61765,
+   33.94226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32082659",
+  "name": "南集镇",
+  "parentDistrictAdcode": "320826",
+  "center": [
+   119.46864,
+   33.74992
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "43081101",
+  "name": "军地坪街道",
+  "parentDistrictAdcode": "430811",
+  "center": [
+   110.4333,
+   29.35
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "43081102",
+  "name": "索溪峪街道",
+  "parentDistrictAdcode": "430811",
+  "center": [
+   110.4667,
+   29.3667
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "43081103",
+  "name": "协合乡",
+  "parentDistrictAdcode": "430811",
+  "center": [
+   110.45,
+   29.3333
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "43081150",
+  "name": "中湖乡",
+  "parentDistrictAdcode": "430811",
+  "center": [
+   110.3812,
+   29.35913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43081151",
+  "name": "索溪峪",
+  "parentDistrictAdcode": "430811",
+  "center": [
+   110.57381,
+   29.35279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43081152",
+  "name": "锣鼓塔街道",
+  "parentDistrictAdcode": "430811",
+  "center": [
+   110.43253,
+   29.30605
+  ],
+  "radiusMeters": 3000
+ }
+]

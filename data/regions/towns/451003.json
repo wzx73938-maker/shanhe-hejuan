@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "45100350",
+  "name": "那坡镇",
+  "parentDistrictAdcode": "451003",
+  "center": [
+   106.83061,
+   23.72442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100351",
+  "name": "田州镇",
+  "parentDistrictAdcode": "451003",
+  "center": [
+   106.91654,
+   23.73685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100352",
+  "name": "百育镇",
+  "parentDistrictAdcode": "451003",
+  "center": [
+   106.98647,
+   23.67856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100353",
+  "name": "那满镇",
+  "parentDistrictAdcode": "451003",
+  "center": [
+   106.95031,
+   23.67063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100354",
+  "name": "头塘镇",
+  "parentDistrictAdcode": "451003",
+  "center": [
+   106.84733,
+   23.77428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100355",
+  "name": "玉凤镇",
+  "parentDistrictAdcode": "451003",
+  "center": [
+   107.09671,
+   23.96196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100356",
+  "name": "洞靖镇",
+  "parentDistrictAdcode": "451003",
+  "center": [
+   106.57253,
+   23.67192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100357",
+  "name": "坡洪镇",
+  "parentDistrictAdcode": "451003",
+  "center": [
+   106.70412,
+   23.6363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100358",
+  "name": "巴别乡",
+  "parentDistrictAdcode": "451003",
+  "center": [
+   106.54619,
+   23.53377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45100359",
+  "name": "五村镇",
+  "parentDistrictAdcode": "451003",
+  "center": [
+   106.83097,
+   23.55368
+  ],
+  "radiusMeters": 3000
+ }
+]

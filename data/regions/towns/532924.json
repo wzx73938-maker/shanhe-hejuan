@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53292450",
+  "name": "州城镇",
+  "parentDistrictAdcode": "532924",
+  "center": [
+   100.58357,
+   25.73852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292451",
+  "name": "大营镇",
+  "parentDistrictAdcode": "532924",
+  "center": [
+   100.46424,
+   25.78557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292452",
+  "name": "力角镇",
+  "parentDistrictAdcode": "532924",
+  "center": [
+   100.58912,
+   25.92586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292453",
+  "name": "宾居镇",
+  "parentDistrictAdcode": "532924",
+  "center": [
+   100.51748,
+   25.68666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292454",
+  "name": "平川镇",
+  "parentDistrictAdcode": "532924",
+  "center": [
+   100.78332,
+   26.02803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292455",
+  "name": "拉乌彝族乡",
+  "parentDistrictAdcode": "532924",
+  "center": [
+   100.85832,
+   25.92025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292456",
+  "name": "种英傈僳族彝族乡",
+  "parentDistrictAdcode": "532924",
+  "center": [
+   100.78002,
+   26.10596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292457",
+  "name": "鸡足山镇",
+  "parentDistrictAdcode": "532924",
+  "center": [
+   100.40288,
+   25.93837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292458",
+  "name": "金牛镇",
+  "parentDistrictAdcode": "532924",
+  "center": [
+   100.58474,
+   25.82513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292459",
+  "name": "乔甸镇",
+  "parentDistrictAdcode": "532924",
+  "center": [
+   100.61597,
+   25.61648
+  ],
+  "radiusMeters": 3000
+ }
+]

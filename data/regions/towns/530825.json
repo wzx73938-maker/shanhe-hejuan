@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53082550",
+  "name": "者东镇",
+  "parentDistrictAdcode": "530825",
+  "center": [
+   101.29023,
+   23.99641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082551",
+  "name": "九甲镇",
+  "parentDistrictAdcode": "530825",
+  "center": [
+   101.22988,
+   24.19352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082552",
+  "name": "按板镇",
+  "parentDistrictAdcode": "530825",
+  "center": [
+   100.88606,
+   23.86926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082553",
+  "name": "恩乐镇",
+  "parentDistrictAdcode": "530825",
+  "center": [
+   101.10822,
+   24.00695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082554",
+  "name": "古城镇",
+  "parentDistrictAdcode": "530825",
+  "center": [
+   101.14647,
+   23.71773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082555",
+  "name": "和平镇",
+  "parentDistrictAdcode": "530825",
+  "center": [
+   101.42482,
+   23.93241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082556",
+  "name": "勐大镇",
+  "parentDistrictAdcode": "530825",
+  "center": [
+   100.81515,
+   24.0385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082557",
+  "name": "田坝乡",
+  "parentDistrictAdcode": "530825",
+  "center": [
+   100.97183,
+   23.69476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082558",
+  "name": "振太镇",
+  "parentDistrictAdcode": "530825",
+  "center": [
+   100.66302,
+   23.9344
+  ],
+  "radiusMeters": 3000
+ }
+]

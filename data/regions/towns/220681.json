@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "22068150",
+  "name": "大栗子街道",
+  "parentDistrictAdcode": "220681",
+  "center": [
+   126.83718,
+   41.73216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22068151",
+  "name": "花山镇",
+  "parentDistrictAdcode": "220681",
+  "center": [
+   126.87095,
+   41.88324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22068152",
+  "name": "桦树镇",
+  "parentDistrictAdcode": "220681",
+  "center": [
+   127.22246,
+   41.98279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22068153",
+  "name": "闹枝镇",
+  "parentDistrictAdcode": "220681",
+  "center": [
+   127.03018,
+   41.9286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22068154",
+  "name": "苇沙河镇",
+  "parentDistrictAdcode": "220681",
+  "center": [
+   126.75225,
+   41.73892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22068155",
+  "name": "大湖街道",
+  "parentDistrictAdcode": "220681",
+  "center": [
+   127.01271,
+   41.79692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22068156",
+  "name": "四道沟镇",
+  "parentDistrictAdcode": "220681",
+  "center": [
+   127.05622,
+   41.74759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22068157",
+  "name": "六道沟镇",
+  "parentDistrictAdcode": "220681",
+  "center": [
+   127.19383,
+   41.60385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22068158",
+  "name": "蚂蚁河乡",
+  "parentDistrictAdcode": "220681",
+  "center": [
+   127.12014,
+   41.81594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22068159",
+  "name": "建国街道",
+  "parentDistrictAdcode": "220681",
+  "center": [
+   126.9164,
+   41.80497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22068160",
+  "name": "森工街道",
+  "parentDistrictAdcode": "220681",
+  "center": [
+   126.94574,
+   41.8282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22068161",
+  "name": "兴隆街道",
+  "parentDistrictAdcode": "220681",
+  "center": [
+   126.92509,
+   41.8143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22068162",
+  "name": "新市街道",
+  "parentDistrictAdcode": "220681",
+  "center": [
+   126.90234,
+   41.80219
+  ],
+  "radiusMeters": 3000
+ }
+]

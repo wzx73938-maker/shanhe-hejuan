@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "35072150",
+  "name": "大历镇",
+  "parentDistrictAdcode": "350721",
+  "center": [
+   118.01009,
+   26.88409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072151",
+  "name": "建西镇",
+  "parentDistrictAdcode": "350721",
+  "center": [
+   117.95619,
+   26.81122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072152",
+  "name": "洋口镇",
+  "parentDistrictAdcode": "350721",
+  "center": [
+   117.90442,
+   26.79704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072153",
+  "name": "元坑镇",
+  "parentDistrictAdcode": "350721",
+  "center": [
+   117.71679,
+   26.75672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072154",
+  "name": "郑坊镇",
+  "parentDistrictAdcode": "350721",
+  "center": [
+   117.71236,
+   26.71036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072155",
+  "name": "岚下乡",
+  "parentDistrictAdcode": "350721",
+  "center": [
+   117.99153,
+   26.95874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072156",
+  "name": "大干镇",
+  "parentDistrictAdcode": "350721",
+  "center": [
+   117.7379,
+   26.92824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072157",
+  "name": "埔上镇",
+  "parentDistrictAdcode": "350721",
+  "center": [
+   117.77519,
+   26.92962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072158",
+  "name": "仁寿镇",
+  "parentDistrictAdcode": "350721",
+  "center": [
+   117.90093,
+   27.0882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072159",
+  "name": "洋墩乡",
+  "parentDistrictAdcode": "350721",
+  "center": [
+   117.87927,
+   27.02173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072160",
+  "name": "高阳乡",
+  "parentDistrictAdcode": "350721",
+  "center": [
+   118.14632,
+   26.90705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35072161",
+  "name": "双溪街道",
+  "parentDistrictAdcode": "350721",
+  "center": [
+   117.80654,
+   26.79239
+  ],
+  "radiusMeters": 3000
+ }
+]

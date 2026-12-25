@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "33052350",
+  "name": "报福镇",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.48054,
+   30.51104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052351",
+  "name": "山川乡",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.68357,
+   30.45982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052352",
+  "name": "鄣吴镇",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.54619,
+   30.77604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052353",
+  "name": "天子湖镇",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.63941,
+   30.80079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052354",
+  "name": "良朋",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.64046,
+   30.7733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052355",
+  "name": "章村镇",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.38212,
+   30.46319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052356",
+  "name": "杭垓镇",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.38916,
+   30.57389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052357",
+  "name": "昌硕街道",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.6945,
+   30.62786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052358",
+  "name": "天荒坪镇",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.62151,
+   30.52025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052359",
+  "name": "孝丰镇",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.56466,
+   30.5893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052360",
+  "name": "上墅乡",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.57419,
+   30.54697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052361",
+  "name": "梅溪镇",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.78921,
+   30.77954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052362",
+  "name": "溪龙乡",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.76757,
+   30.75546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052363",
+  "name": "递铺街道",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.64822,
+   30.65355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052364",
+  "name": "灵峰街道",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.65395,
+   30.59961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33052365",
+  "name": "孝源街道",
+  "parentDistrictAdcode": "330523",
+  "center": [
+   119.60662,
+   30.67132
+  ],
+  "radiusMeters": 3000
+ }
+]

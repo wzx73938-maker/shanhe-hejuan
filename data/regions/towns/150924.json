@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "15092450",
+  "name": "店子镇",
+  "parentDistrictAdcode": "150924",
+  "center": [
+   113.9461,
+   40.6618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092451",
+  "name": "赛乌素镇",
+  "parentDistrictAdcode": "150924",
+  "center": [
+   113.49162,
+   41.35092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092452",
+  "name": "张皋镇",
+  "parentDistrictAdcode": "150924",
+  "center": [
+   113.72655,
+   40.73835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092453",
+  "name": "大库联乡",
+  "parentDistrictAdcode": "150924",
+  "center": [
+   113.77816,
+   41.22317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092454",
+  "name": "大同夭乡",
+  "parentDistrictAdcode": "150924",
+  "center": [
+   113.83091,
+   40.70135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092455",
+  "name": "城关镇",
+  "parentDistrictAdcode": "150924",
+  "center": [
+   113.84829,
+   40.86379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092456",
+  "name": "五股泉乡",
+  "parentDistrictAdcode": "150924",
+  "center": [
+   113.65345,
+   41.21598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092457",
+  "name": "民族团结乡",
+  "parentDistrictAdcode": "150924",
+  "center": [
+   113.81912,
+   41.03244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092458",
+  "name": "鄂尔栋镇",
+  "parentDistrictAdcode": "150924",
+  "center": [
+   113.64203,
+   40.94121
+  ],
+  "radiusMeters": 3000
+ }
+]

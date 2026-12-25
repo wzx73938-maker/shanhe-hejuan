@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "43050250",
+  "name": "渡头桥镇",
+  "parentDistrictAdcode": "430502",
+  "center": [
+   111.57131,
+   27.20019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050251",
+  "name": "高崇山镇",
+  "parentDistrictAdcode": "430502",
+  "center": [
+   111.5943,
+   27.26119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050252",
+  "name": "龙须塘街道",
+  "parentDistrictAdcode": "430502",
+  "center": [
+   111.49827,
+   27.25151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050253",
+  "name": "滨江街道",
+  "parentDistrictAdcode": "430502",
+  "center": [
+   111.49815,
+   27.27066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050254",
+  "name": "汽车站街道",
+  "parentDistrictAdcode": "430502",
+  "center": [
+   111.48338,
+   27.23949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050255",
+  "name": "桥头街道",
+  "parentDistrictAdcode": "430502",
+  "center": [
+   111.47499,
+   27.23875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050256",
+  "name": "小江湖街道",
+  "parentDistrictAdcode": "430502",
+  "center": [
+   111.48471,
+   27.24506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050257",
+  "name": "兴隆街道",
+  "parentDistrictAdcode": "430502",
+  "center": [
+   111.53426,
+   27.26075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050258",
+  "name": "东风路街道",
+  "parentDistrictAdcode": "430502",
+  "center": [
+   111.47936,
+   27.23916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050259",
+  "name": "爱莲街道",
+  "parentDistrictAdcode": "430502",
+  "center": [
+   111.54636,
+   27.20464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050260",
+  "name": "石桥街道",
+  "parentDistrictAdcode": "430502",
+  "center": [
+   111.4955,
+   27.23179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050261",
+  "name": "火车站乡",
+  "parentDistrictAdcode": "430502",
+  "center": [
+   111.5314,
+   27.25849
+  ],
+  "radiusMeters": 3000
+ }
+]

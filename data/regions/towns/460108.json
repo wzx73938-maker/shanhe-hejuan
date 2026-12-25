@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "46010850",
+  "name": "新埠街道",
+  "parentDistrictAdcode": "460108",
+  "center": [
+   110.36476,
+   20.05323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010851",
+  "name": "人民路街道",
+  "parentDistrictAdcode": "460108",
+  "center": [
+   110.33903,
+   20.05358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010852",
+  "name": "大致坡镇",
+  "parentDistrictAdcode": "460108",
+  "center": [
+   110.68749,
+   19.80026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010853",
+  "name": "三江镇",
+  "parentDistrictAdcode": "460108",
+  "center": [
+   110.60519,
+   19.87841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010854",
+  "name": "演丰镇",
+  "parentDistrictAdcode": "460108",
+  "center": [
+   110.56053,
+   19.95005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010855",
+  "name": "灵山镇",
+  "parentDistrictAdcode": "460108",
+  "center": [
+   110.43414,
+   19.96453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010856",
+  "name": "白龙街道",
+  "parentDistrictAdcode": "460108",
+  "center": [
+   110.36639,
+   20.02897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010857",
+  "name": "白沙街道",
+  "parentDistrictAdcode": "460108",
+  "center": [
+   110.35835,
+   20.04521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010858",
+  "name": "和平南街道",
+  "parentDistrictAdcode": "460108",
+  "center": [
+   110.3573,
+   20.03559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010859",
+  "name": "海甸街道",
+  "parentDistrictAdcode": "460108",
+  "center": [
+   110.35688,
+   20.05958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010860",
+  "name": "博爱街道",
+  "parentDistrictAdcode": "460108",
+  "center": [
+   110.34912,
+   20.04245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010861",
+  "name": "蓝天街道",
+  "parentDistrictAdcode": "460108",
+  "center": [
+   110.35877,
+   20.02481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46010862",
+  "name": "海府街道",
+  "parentDistrictAdcode": "460108",
+  "center": [
+   110.35211,
+   20.0281
+  ],
+  "radiusMeters": 3000
+ }
+]

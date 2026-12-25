@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "21021250",
+  "name": "三涧堡街道",
+  "parentDistrictAdcode": "210212",
+  "center": [
+   121.27224,
+   38.91177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021251",
+  "name": "北海街道",
+  "parentDistrictAdcode": "210212",
+  "center": [
+   121.19263,
+   38.92078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021252",
+  "name": "双岛湾街道",
+  "parentDistrictAdcode": "210212",
+  "center": [
+   121.18096,
+   38.89513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021253",
+  "name": "水师营街道",
+  "parentDistrictAdcode": "210212",
+  "center": [
+   121.24703,
+   38.85342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021254",
+  "name": "江西街道",
+  "parentDistrictAdcode": "210212",
+  "center": [
+   121.15635,
+   38.80646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021255",
+  "name": "铁山街道",
+  "parentDistrictAdcode": "210212",
+  "center": [
+   121.18935,
+   38.7931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021256",
+  "name": "长城街道",
+  "parentDistrictAdcode": "210212",
+  "center": [
+   121.31883,
+   38.93458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021257",
+  "name": "龙头街道",
+  "parentDistrictAdcode": "210212",
+  "center": [
+   121.31174,
+   38.86873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021258",
+  "name": "龙王塘街道",
+  "parentDistrictAdcode": "210212",
+  "center": [
+   121.42233,
+   38.85271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021259",
+  "name": "登峰街道",
+  "parentDistrictAdcode": "210212",
+  "center": [
+   121.27425,
+   38.82812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021260",
+  "name": "得胜街道",
+  "parentDistrictAdcode": "210212",
+  "center": [
+   121.27269,
+   38.80396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021261",
+  "name": "光荣街道",
+  "parentDistrictAdcode": "210212",
+  "center": [
+   121.22349,
+   38.8141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21021262",
+  "name": "市场街道",
+  "parentDistrictAdcode": "210212",
+  "center": [
+   121.28024,
+   38.81214
+  ],
+  "radiusMeters": 3000
+ }
+]

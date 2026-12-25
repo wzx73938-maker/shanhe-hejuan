@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "37082750",
+  "name": "王鲁镇",
+  "parentDistrictAdcode": "370827",
+  "center": [
+   116.59079,
+   35.03631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082751",
+  "name": "唐马镇",
+  "parentDistrictAdcode": "370827",
+  "center": [
+   116.6473,
+   34.96483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082752",
+  "name": "张黄镇",
+  "parentDistrictAdcode": "370827",
+  "center": [
+   116.58427,
+   35.12808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082753",
+  "name": "王庙镇",
+  "parentDistrictAdcode": "370827",
+  "center": [
+   116.56428,
+   34.97013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082754",
+  "name": "清河镇",
+  "parentDistrictAdcode": "370827",
+  "center": [
+   116.49451,
+   35.10196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082755",
+  "name": "罗屯镇",
+  "parentDistrictAdcode": "370827",
+  "center": [
+   116.43866,
+   35.07956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082756",
+  "name": "李阁镇",
+  "parentDistrictAdcode": "370827",
+  "center": [
+   116.47946,
+   35.01051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082757",
+  "name": "老砦镇",
+  "parentDistrictAdcode": "370827",
+  "center": [
+   116.76432,
+   34.93484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082758",
+  "name": "鱼城镇",
+  "parentDistrictAdcode": "370827",
+  "center": [
+   116.46965,
+   34.93253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082759",
+  "name": "滨湖街道",
+  "parentDistrictAdcode": "370827",
+  "center": [
+   116.67155,
+   35.0114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37082760",
+  "name": "谷亭街道",
+  "parentDistrictAdcode": "370827",
+  "center": [
+   116.66146,
+   35.00837
+  ],
+  "radiusMeters": 3000
+ }
+]

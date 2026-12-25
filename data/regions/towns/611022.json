@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "61102250",
+  "name": "棣花镇",
+  "parentDistrictAdcode": "611022",
+  "center": [
+   110.19248,
+   33.72711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102251",
+  "name": "铁峪铺镇",
+  "parentDistrictAdcode": "611022",
+  "center": [
+   110.52565,
+   33.63048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102252",
+  "name": "武关镇",
+  "parentDistrictAdcode": "611022",
+  "center": [
+   110.62855,
+   33.60122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102253",
+  "name": "竹林关镇",
+  "parentDistrictAdcode": "611022",
+  "center": [
+   110.44233,
+   33.46628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102254",
+  "name": "土门镇",
+  "parentDistrictAdcode": "611022",
+  "center": [
+   110.33109,
+   33.46419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102255",
+  "name": "峦庄镇",
+  "parentDistrictAdcode": "611022",
+  "center": [
+   110.57526,
+   33.77551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102256",
+  "name": "花瓶子镇",
+  "parentDistrictAdcode": "611022",
+  "center": [
+   110.51788,
+   33.56801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102257",
+  "name": "龙驹寨街道",
+  "parentDistrictAdcode": "611022",
+  "center": [
+   110.33974,
+   33.6909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102258",
+  "name": "商镇",
+  "parentDistrictAdcode": "611022",
+  "center": [
+   110.26314,
+   33.71072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102259",
+  "name": "寺坪镇",
+  "parentDistrictAdcode": "611022",
+  "center": [
+   110.26564,
+   33.59664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102260",
+  "name": "庾岭镇",
+  "parentDistrictAdcode": "611022",
+  "center": [
+   110.43302,
+   33.87503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102261",
+  "name": "蔡川镇",
+  "parentDistrictAdcode": "611022",
+  "center": [
+   110.30874,
+   33.88336
+  ],
+  "radiusMeters": 3000
+ }
+]

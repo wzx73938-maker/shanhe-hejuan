@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "53082250",
+  "name": "联珠镇",
+  "parentDistrictAdcode": "530822",
+  "center": [
+   101.68376,
+   23.42489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082251",
+  "name": "通关镇",
+  "parentDistrictAdcode": "530822",
+  "center": [
+   101.38019,
+   23.29291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082252",
+  "name": "孟弄",
+  "parentDistrictAdcode": "530822",
+  "center": [
+   101.52492,
+   23.66788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082253",
+  "name": "新安镇",
+  "parentDistrictAdcode": "530822",
+  "center": [
+   101.58063,
+   23.57324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082254",
+  "name": "景星镇",
+  "parentDistrictAdcode": "530822",
+  "center": [
+   101.35783,
+   23.48008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082255",
+  "name": "泗南江镇",
+  "parentDistrictAdcode": "530822",
+  "center": [
+   101.7536,
+   23.12
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082256",
+  "name": "那哈乡",
+  "parentDistrictAdcode": "530822",
+  "center": [
+   101.84698,
+   23.14163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082257",
+  "name": "文武镇",
+  "parentDistrictAdcode": "530822",
+  "center": [
+   101.63325,
+   23.02056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082258",
+  "name": "龙潭乡",
+  "parentDistrictAdcode": "530822",
+  "center": [
+   101.59476,
+   23.08454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082259",
+  "name": "鱼塘镇",
+  "parentDistrictAdcode": "530822",
+  "center": [
+   101.50778,
+   23.15301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082260",
+  "name": "雅邑镇",
+  "parentDistrictAdcode": "530822",
+  "center": [
+   101.69097,
+   23.2325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082261",
+  "name": "龙坝镇",
+  "parentDistrictAdcode": "530822",
+  "center": [
+   101.80201,
+   23.3592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082262",
+  "name": "团田镇",
+  "parentDistrictAdcode": "530822",
+  "center": [
+   101.25019,
+   23.80088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082263",
+  "name": "新抚镇",
+  "parentDistrictAdcode": "530822",
+  "center": [
+   101.2917,
+   23.62732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082264",
+  "name": "坝溜镇",
+  "parentDistrictAdcode": "530822",
+  "center": [
+   101.86115,
+   23.04423
+  ],
+  "radiusMeters": 3000
+ }
+]

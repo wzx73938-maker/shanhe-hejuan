@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "37162150",
+  "name": "李庄镇",
+  "parentDistrictAdcode": "371621",
+  "center": [
+   117.59573,
+   37.26398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162151",
+  "name": "清河镇",
+  "parentDistrictAdcode": "371621",
+  "center": [
+   117.68074,
+   37.30179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162152",
+  "name": "淄角镇",
+  "parentDistrictAdcode": "371621",
+  "center": [
+   117.46309,
+   37.33506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162153",
+  "name": "石庙镇",
+  "parentDistrictAdcode": "371621",
+  "center": [
+   117.37851,
+   37.44291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162154",
+  "name": "大年陈镇",
+  "parentDistrictAdcode": "371621",
+  "center": [
+   117.54231,
+   37.185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162155",
+  "name": "姜楼镇",
+  "parentDistrictAdcode": "371621",
+  "center": [
+   117.49186,
+   37.22565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162156",
+  "name": "胡集镇",
+  "parentDistrictAdcode": "371621",
+  "center": [
+   117.73686,
+   37.33089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162157",
+  "name": "麻店镇",
+  "parentDistrictAdcode": "371621",
+  "center": [
+   117.6421,
+   37.42426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162158",
+  "name": "桑落墅镇",
+  "parentDistrictAdcode": "371621",
+  "center": [
+   117.73409,
+   37.50996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162159",
+  "name": "皂户李镇",
+  "parentDistrictAdcode": "371621",
+  "center": [
+   117.48699,
+   37.41052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162160",
+  "name": "辛店镇",
+  "parentDistrictAdcode": "371621",
+  "center": [
+   117.58579,
+   37.35898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162161",
+  "name": "魏集镇",
+  "parentDistrictAdcode": "371621",
+  "center": [
+   117.76009,
+   37.29616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162162",
+  "name": "何坊街道",
+  "parentDistrictAdcode": "371621",
+  "center": [
+   117.55342,
+   37.52825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162163",
+  "name": "孙武街道",
+  "parentDistrictAdcode": "371621",
+  "center": [
+   117.51859,
+   37.489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37162164",
+  "name": "武定府街道",
+  "parentDistrictAdcode": "371621",
+  "center": [
+   117.58121,
+   37.47646
+  ],
+  "radiusMeters": 3000
+ }
+]

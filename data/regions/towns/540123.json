@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "54012350",
+  "name": "续迈乡",
+  "parentDistrictAdcode": "540123",
+  "center": [
+   90.26688,
+   29.48399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012351",
+  "name": "塔荣镇",
+  "parentDistrictAdcode": "540123",
+  "center": [
+   90.16334,
+   29.43135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012352",
+  "name": "吞巴镇",
+  "parentDistrictAdcode": "540123",
+  "center": [
+   90.28648,
+   29.33613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012353",
+  "name": "卡如乡",
+  "parentDistrictAdcode": "540123",
+  "center": [
+   90.09713,
+   29.34913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012354",
+  "name": "麻江乡",
+  "parentDistrictAdcode": "540123",
+  "center": [
+   89.97847,
+   29.73457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012355",
+  "name": "尼木乡",
+  "parentDistrictAdcode": "540123",
+  "center": [
+   90.15038,
+   29.43412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012356",
+  "name": "帕古乡",
+  "parentDistrictAdcode": "540123",
+  "center": [
+   90.0151,
+   29.54583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012357",
+  "name": "普松乡",
+  "parentDistrictAdcode": "540123",
+  "center": [
+   90.15268,
+   29.49685
+  ],
+  "radiusMeters": 3000
+ }
+]

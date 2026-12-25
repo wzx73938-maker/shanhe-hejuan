@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "52272950",
+  "name": "广顺镇",
+  "parentDistrictAdcode": "522729",
+  "center": [
+   106.38251,
+   26.18648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272951",
+  "name": "白云山镇",
+  "parentDistrictAdcode": "522729",
+  "center": [
+   106.55385,
+   26.19233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272952",
+  "name": "长寨街道",
+  "parentDistrictAdcode": "522729",
+  "center": [
+   106.44676,
+   26.02162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272953",
+  "name": "代化镇",
+  "parentDistrictAdcode": "522729",
+  "center": [
+   106.38831,
+   25.72767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272954",
+  "name": "鼓扬镇",
+  "parentDistrictAdcode": "522729",
+  "center": [
+   106.33668,
+   25.81277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272955",
+  "name": "马路乡",
+  "parentDistrictAdcode": "522729",
+  "center": [
+   106.29291,
+   26.21056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272956",
+  "name": "敦操乡",
+  "parentDistrictAdcode": "522729",
+  "center": [
+   106.46234,
+   25.7026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272957",
+  "name": "摆所镇",
+  "parentDistrictAdcode": "522729",
+  "center": [
+   106.34171,
+   25.9759
+  ],
+  "radiusMeters": 3000
+ }
+]

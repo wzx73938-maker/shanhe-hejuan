@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "23100350",
+  "name": "阳明街道",
+  "parentDistrictAdcode": "231003",
+  "center": [
+   129.63618,
+   44.59589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100351",
+  "name": "爱河社区",
+  "parentDistrictAdcode": "231003",
+  "center": [
+   129.70123,
+   44.58282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100352",
+  "name": "磨刀石镇",
+  "parentDistrictAdcode": "231003",
+  "center": [
+   129.86894,
+   44.56373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100353",
+  "name": "五林镇",
+  "parentDistrictAdcode": "231003",
+  "center": [
+   129.79886,
+   44.82138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100354",
+  "name": "铁岭镇",
+  "parentDistrictAdcode": "231003",
+  "center": [
+   129.68492,
+   44.59468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100355",
+  "name": "桦林镇",
+  "parentDistrictAdcode": "231003",
+  "center": [
+   129.69546,
+   44.6908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100356",
+  "name": "桦林橡胶厂街道",
+  "parentDistrictAdcode": "231003",
+  "center": [
+   129.67504,
+   44.68302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100357",
+  "name": "前进街道",
+  "parentDistrictAdcode": "231003",
+  "center": [
+   129.65675,
+   44.60601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100358",
+  "name": "新兴街道",
+  "parentDistrictAdcode": "231003",
+  "center": [
+   129.65859,
+   44.58812
+  ],
+  "radiusMeters": 3000
+ }
+]

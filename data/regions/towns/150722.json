@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "15072250",
+  "name": "尼尔基镇",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   124.51095,
+   48.47639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072251",
+  "name": "哈达阳镇",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   125.21739,
+   49.29744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072252",
+  "name": "奎勒河镇",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   124.46272,
+   49.54667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072253",
+  "name": "红彦镇",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   124.98114,
+   49.51082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072254",
+  "name": "宝山镇",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   124.11126,
+   48.602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072255",
+  "name": "登特科镇",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   124.55959,
+   48.64134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072256",
+  "name": "腾克镇",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   124.66637,
+   48.8744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072257",
+  "name": "巴彦乡",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   124.77439,
+   49.46627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072258",
+  "name": "阿尔拉镇",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   124.10642,
+   48.68219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072259",
+  "name": "西瓦尔图镇",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   124.2813,
+   48.66851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072260",
+  "name": "杜拉尔乡",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   123.80905,
+   48.85168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072261",
+  "name": "塔温敖宝镇",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   124.12035,
+   49.05945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072262",
+  "name": "汉古尔河镇",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   124.47225,
+   48.26154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072263",
+  "name": "库如奇乡",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   123.82895,
+   48.96587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072264",
+  "name": "甘河农场",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   124.63849,
+   49.37796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15072265",
+  "name": "额尔和乡",
+  "parentDistrictAdcode": "150722",
+  "center": [
+   125.09626,
+   49.20991
+  ],
+  "radiusMeters": 3000
+ }
+]

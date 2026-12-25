@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "44132450",
+  "name": "龙潭镇",
+  "parentDistrictAdcode": "441324",
+  "center": [
+   114.11331,
+   23.70961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132451",
+  "name": "地派镇",
+  "parentDistrictAdcode": "441324",
+  "center": [
+   114.07936,
+   23.83978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132452",
+  "name": "蓝田乡",
+  "parentDistrictAdcode": "441324",
+  "center": [
+   114.23156,
+   23.86401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132453",
+  "name": "永汉镇",
+  "parentDistrictAdcode": "441324",
+  "center": [
+   113.97319,
+   23.56735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132454",
+  "name": "龙城街道",
+  "parentDistrictAdcode": "441324",
+  "center": [
+   114.2514,
+   23.72787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132455",
+  "name": "龙田镇",
+  "parentDistrictAdcode": "441324",
+  "center": [
+   114.25379,
+   23.79053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132456",
+  "name": "平陵街道",
+  "parentDistrictAdcode": "441324",
+  "center": [
+   114.3452,
+   23.64735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132457",
+  "name": "龙江镇",
+  "parentDistrictAdcode": "441324",
+  "center": [
+   114.30329,
+   23.60092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132458",
+  "name": "麻榨镇",
+  "parentDistrictAdcode": "441324",
+  "center": [
+   114.00874,
+   23.45988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44132459",
+  "name": "龙华镇",
+  "parentDistrictAdcode": "441324",
+  "center": [
+   114.19614,
+   23.61125
+  ],
+  "radiusMeters": 3000
+ }
+]

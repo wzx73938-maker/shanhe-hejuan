@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "13063050",
+  "name": "杨家庄镇",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.85865,
+   39.3498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063051",
+  "name": "白石山镇",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.6862,
+   39.30998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063052",
+  "name": "银坊镇",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.78549,
+   39.14034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063053",
+  "name": "乌龙沟乡",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.95846,
+   39.47832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063054",
+  "name": "走马驿镇",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.60352,
+   39.14775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063055",
+  "name": "王安镇",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.94126,
+   39.40269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063056",
+  "name": "北石佛镇",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.63443,
+   39.34161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063057",
+  "name": "塔崖驿乡",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   115.00225,
+   39.42755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063058",
+  "name": "水堡镇",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.45869,
+   39.30004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063059",
+  "name": "金家井乡",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.67943,
+   39.41352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063060",
+  "name": "涞源镇",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.67898,
+   39.36436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063061",
+  "name": "东团堡乡",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.90839,
+   39.57303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063062",
+  "name": "上庄乡",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.77502,
+   39.5279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063063",
+  "name": "南屯镇",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.75114,
+   39.33216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063064",
+  "name": "南马庄乡",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.47006,
+   39.09939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063065",
+  "name": "留家庄乡",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.67452,
+   39.47408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063066",
+  "name": "泉坊镇",
+  "parentDistrictAdcode": "130630",
+  "center": [
+   114.72211,
+   39.34559
+  ],
+  "radiusMeters": 3000
+ }
+]

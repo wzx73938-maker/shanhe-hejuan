@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "53062350",
+  "name": "普洱镇",
+  "parentDistrictAdcode": "530623",
+  "center": [
+   104.16593,
+   28.24527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062351",
+  "name": "柿子镇",
+  "parentDistrictAdcode": "530623",
+  "center": [
+   104.18995,
+   27.97886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062352",
+  "name": "庙坝镇",
+  "parentDistrictAdcode": "530623",
+  "center": [
+   104.33441,
+   27.95524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062353",
+  "name": "牛寨乡",
+  "parentDistrictAdcode": "530623",
+  "center": [
+   104.37148,
+   28.11266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062354",
+  "name": "滩头乡",
+  "parentDistrictAdcode": "530623",
+  "center": [
+   104.27005,
+   28.31407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062355",
+  "name": "盐井镇",
+  "parentDistrictAdcode": "530623",
+  "center": [
+   104.24343,
+   28.07133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062356",
+  "name": "兴隆乡",
+  "parentDistrictAdcode": "530623",
+  "center": [
+   104.38416,
+   28.26731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062357",
+  "name": "艾田社区",
+  "parentDistrictAdcode": "530623",
+  "center": [
+   104.15647,
+   28.17535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062358",
+  "name": "豆沙镇",
+  "parentDistrictAdcode": "530623",
+  "center": [
+   104.12142,
+   28.03513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062359",
+  "name": "落雁乡",
+  "parentDistrictAdcode": "530623",
+  "center": [
+   104.25806,
+   28.20723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062360",
+  "name": "中和镇",
+  "parentDistrictAdcode": "530623",
+  "center": [
+   104.09568,
+   28.15567
+  ],
+  "radiusMeters": 3000
+ }
+]

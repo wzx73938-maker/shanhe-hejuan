@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "13063850",
+  "name": "张岗乡",
+  "parentDistrictAdcode": "130638",
+  "center": [
+   116.22494,
+   39.00556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063851",
+  "name": "北沙口乡",
+  "parentDistrictAdcode": "130638",
+  "center": [
+   116.13555,
+   39.13994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063852",
+  "name": "昝岗镇",
+  "parentDistrictAdcode": "130638",
+  "center": [
+   116.20739,
+   39.05325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063853",
+  "name": "雄州镇",
+  "parentDistrictAdcode": "130638",
+  "center": [
+   116.07897,
+   38.97967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063854",
+  "name": "朱各庄镇",
+  "parentDistrictAdcode": "130638",
+  "center": [
+   116.08153,
+   39.0233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063855",
+  "name": "双堂乡",
+  "parentDistrictAdcode": "130638",
+  "center": [
+   116.28735,
+   39.05749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063856",
+  "name": "龙湾镇",
+  "parentDistrictAdcode": "130638",
+  "center": [
+   116.16551,
+   38.97241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063857",
+  "name": "米家务镇",
+  "parentDistrictAdcode": "130638",
+  "center": [
+   116.21591,
+   39.08375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063858",
+  "name": "大营镇",
+  "parentDistrictAdcode": "130638",
+  "center": [
+   116.11353,
+   39.08009
+  ],
+  "radiusMeters": 3000
+ }
+]

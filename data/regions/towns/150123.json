@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "15012350",
+  "name": "城关镇",
+  "parentDistrictAdcode": "150123",
+  "center": [
+   111.82379,
+   40.4011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012351",
+  "name": "黑老夭乡",
+  "parentDistrictAdcode": "150123",
+  "center": [
+   112.0905,
+   40.4287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012352",
+  "name": "新店子镇",
+  "parentDistrictAdcode": "150123",
+  "center": [
+   112.12368,
+   40.2487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012353",
+  "name": "盛乐镇",
+  "parentDistrictAdcode": "150123",
+  "center": [
+   111.8976,
+   40.61931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012354",
+  "name": "大红城乡",
+  "parentDistrictAdcode": "150123",
+  "center": [
+   111.76672,
+   40.18321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012355",
+  "name": "羊群沟乡",
+  "parentDistrictAdcode": "150123",
+  "center": [
+   111.99695,
+   40.13055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012356",
+  "name": "巧什营镇",
+  "parentDistrictAdcode": "150123",
+  "center": [
+   111.58998,
+   40.51673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012357",
+  "name": "舍必崖乡",
+  "parentDistrictAdcode": "150123",
+  "center": [
+   111.65894,
+   40.40324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012358",
+  "name": "和林格尔乳业开发区",
+  "parentDistrictAdcode": "150123",
+  "center": [
+   111.79227,
+   40.47828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15012359",
+  "name": "和林格尔新区",
+  "parentDistrictAdcode": "150123",
+  "center": [
+   111.81423,
+   40.56502
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "42050550",
+  "name": "虎牙街道",
+  "parentDistrictAdcode": "420505",
+  "center": [
+   111.40892,
+   30.55938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050551",
+  "name": "云池街道",
+  "parentDistrictAdcode": "420505",
+  "center": [
+   111.45312,
+   30.52878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050552",
+  "name": "古老背街道",
+  "parentDistrictAdcode": "420505",
+  "center": [
+   111.42956,
+   30.52191
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "32092550",
+  "name": "上冈镇",
+  "parentDistrictAdcode": "320925",
+  "center": [
+   120.02309,
+   33.53938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092551",
+  "name": "高作镇",
+  "parentDistrictAdcode": "320925",
+  "center": [
+   119.77831,
+   33.55336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092552",
+  "name": "九龙口镇",
+  "parentDistrictAdcode": "320925",
+  "center": [
+   119.64967,
+   33.40734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092553",
+  "name": "宝塔镇",
+  "parentDistrictAdcode": "320925",
+  "center": [
+   119.809,
+   33.61741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092554",
+  "name": "冈西镇",
+  "parentDistrictAdcode": "320925",
+  "center": [
+   119.91269,
+   33.54924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092555",
+  "name": "庆丰镇",
+  "parentDistrictAdcode": "320925",
+  "center": [
+   119.93357,
+   33.44862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092556",
+  "name": "建阳镇",
+  "parentDistrictAdcode": "320925",
+  "center": [
+   119.75167,
+   33.49337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092557",
+  "name": "恒济镇",
+  "parentDistrictAdcode": "320925",
+  "center": [
+   119.65953,
+   33.3492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092558",
+  "name": "沿河镇",
+  "parentDistrictAdcode": "320925",
+  "center": [
+   119.77465,
+   33.36933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092559",
+  "name": "近湖街道",
+  "parentDistrictAdcode": "320925",
+  "center": [
+   119.8157,
+   33.46038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092560",
+  "name": "颜单镇",
+  "parentDistrictAdcode": "320925",
+  "center": [
+   119.71321,
+   33.38716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092561",
+  "name": "芦沟镇",
+  "parentDistrictAdcode": "320925",
+  "center": [
+   119.85637,
+   33.3929
+  ],
+  "radiusMeters": 3000
+ }
+]

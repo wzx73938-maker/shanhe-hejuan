@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "65312250",
+  "name": "阿拉甫乡 ھاراپ",
+  "parentDistrictAdcode": "653122",
+  "center": [
+   76.4529,
+   39.05491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312251",
+  "name": "巴合齐乡 باغچى",
+  "parentDistrictAdcode": "653122",
+  "center": [
+   76.01245,
+   39.31657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312252",
+  "name": "锦安镇",
+  "parentDistrictAdcode": "653122",
+  "center": [
+   76.15937,
+   39.28654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312253",
+  "name": "广济乡",
+  "parentDistrictAdcode": "653122",
+  "center": [
+   76.35832,
+   39.39127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312254",
+  "name": "艾尔木东乡 ئەرمۇدۇن",
+  "parentDistrictAdcode": "653122",
+  "center": [
+   76.16246,
+   39.14387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312255",
+  "name": "阿拉力乡 ئارال",
+  "parentDistrictAdcode": "653122",
+  "center": [
+   76.26193,
+   39.12216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312256",
+  "name": "牙甫泉镇 ياپچان",
+  "parentDistrictAdcode": "653122",
+  "center": [
+   76.17999,
+   39.2029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312257",
+  "name": "英尔力克乡 يېڭىئېرىق",
+  "parentDistrictAdcode": "653122",
+  "center": [
+   76.26191,
+   39.27308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312258",
+  "name": "库木西力克乡 قۇمۇشئېرىق",
+  "parentDistrictAdcode": "653122",
+  "center": [
+   76.37081,
+   39.23677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312259",
+  "name": "罕南力克镇 خانئېرىق",
+  "parentDistrictAdcode": "653122",
+  "center": [
+   76.42154,
+   39.26369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312260",
+  "name": "英阿瓦提乡 يېڭىئاۋات",
+  "parentDistrictAdcode": "653122",
+  "center": [
+   76.37478,
+   39.08653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312261",
+  "name": "太平乡",
+  "parentDistrictAdcode": "653122",
+  "center": [
+   76.23232,
+   39.40338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312262",
+  "name": "塔尕尔其乡 تاغارچى",
+  "parentDistrictAdcode": "653122",
+  "center": [
+   76.44256,
+   39.31794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312263",
+  "name": "草湖镇 ساۋخۇ",
+  "parentDistrictAdcode": "653122",
+  "center": [
+   76.01831,
+   39.29215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312264",
+  "name": "红河乡",
+  "parentDistrictAdcode": "653122",
+  "center": [
+   76.13614,
+   39.41118
+  ],
+  "radiusMeters": 3000
+ }
+]

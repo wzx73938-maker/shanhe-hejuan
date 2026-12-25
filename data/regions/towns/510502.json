@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51050250",
+  "name": "丹林镇",
+  "parentDistrictAdcode": "510502",
+  "center": [
+   105.25442,
+   28.82397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050251",
+  "name": "江北镇",
+  "parentDistrictAdcode": "510502",
+  "center": [
+   105.27295,
+   28.77902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050252",
+  "name": "邻玉街道",
+  "parentDistrictAdcode": "510502",
+  "center": [
+   105.36757,
+   28.82726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050253",
+  "name": "分水岭镇",
+  "parentDistrictAdcode": "510502",
+  "center": [
+   105.58391,
+   28.81561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050254",
+  "name": "茜草街道",
+  "parentDistrictAdcode": "510502",
+  "center": [
+   105.47192,
+   28.87615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050255",
+  "name": "况场街道",
+  "parentDistrictAdcode": "510502",
+  "center": [
+   105.31331,
+   28.86013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050256",
+  "name": "通滩镇",
+  "parentDistrictAdcode": "510502",
+  "center": [
+   105.29474,
+   28.91158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050257",
+  "name": "黄舣镇",
+  "parentDistrictAdcode": "510502",
+  "center": [
+   105.57559,
+   28.8853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050258",
+  "name": "南城街道",
+  "parentDistrictAdcode": "510502",
+  "center": [
+   105.45365,
+   28.88601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050259",
+  "name": "北城街道",
+  "parentDistrictAdcode": "510502",
+  "center": [
+   105.45066,
+   28.8928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050260",
+  "name": "大山坪街道",
+  "parentDistrictAdcode": "510502",
+  "center": [
+   105.43434,
+   28.86831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050261",
+  "name": "蓝田街道",
+  "parentDistrictAdcode": "510502",
+  "center": [
+   105.438,
+   28.85177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050262",
+  "name": "华阳街道",
+  "parentDistrictAdcode": "510502",
+  "center": [
+   105.40151,
+   28.86613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050263",
+  "name": "泰安街道",
+  "parentDistrictAdcode": "510502",
+  "center": [
+   105.52482,
+   28.86173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51050264",
+  "name": "方山镇",
+  "parentDistrictAdcode": "510502",
+  "center": [
+   105.34815,
+   28.81227
+  ],
+  "radiusMeters": 3000
+ }
+]

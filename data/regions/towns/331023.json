@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "33102301",
+  "name": "赤城街道",
+  "parentDistrictAdcode": "331023",
+  "center": [
+   121.026,
+   29.16
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "33102302",
+  "name": "白鹤镇",
+  "parentDistrictAdcode": "331023",
+  "center": [
+   120.9881,
+   29.22
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "33102303",
+  "name": "石梁镇",
+  "parentDistrictAdcode": "331023",
+  "center": [
+   121.0385,
+   29.2289
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "33102350",
+  "name": "街头镇",
+  "parentDistrictAdcode": "331023",
+  "center": [
+   120.80718,
+   29.11564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102351",
+  "name": "平桥镇",
+  "parentDistrictAdcode": "331023",
+  "center": [
+   120.88432,
+   29.15324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102352",
+  "name": "三州乡",
+  "parentDistrictAdcode": "331023",
+  "center": [
+   120.8036,
+   29.21198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102353",
+  "name": "南屏乡",
+  "parentDistrictAdcode": "331023",
+  "center": [
+   120.98718,
+   29.06035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102354",
+  "name": "雷峰乡",
+  "parentDistrictAdcode": "331023",
+  "center": [
+   120.90022,
+   29.08382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102355",
+  "name": "龙溪乡",
+  "parentDistrictAdcode": "331023",
+  "center": [
+   120.79788,
+   29.0517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102356",
+  "name": "泳溪乡",
+  "parentDistrictAdcode": "331023",
+  "center": [
+   121.229,
+   29.17047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102357",
+  "name": "三合镇",
+  "parentDistrictAdcode": "331023",
+  "center": [
+   121.17189,
+   29.08027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102358",
+  "name": "洪畴镇",
+  "parentDistrictAdcode": "331023",
+  "center": [
+   121.20597,
+   29.05645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102359",
+  "name": "坦头镇",
+  "parentDistrictAdcode": "331023",
+  "center": [
+   121.12766,
+   29.10797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102360",
+  "name": "始丰街道",
+  "parentDistrictAdcode": "331023",
+  "center": [
+   121.00789,
+   29.14729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33102361",
+  "name": "福溪街道",
+  "parentDistrictAdcode": "331023",
+  "center": [
+   121.01651,
+   29.12145
+  ],
+  "radiusMeters": 3000
+ }
+]

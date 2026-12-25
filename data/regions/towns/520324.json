@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "52032450",
+  "name": "安场镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.43072,
+   28.64371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032451",
+  "name": "班竹镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.61688,
+   28.56963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032452",
+  "name": "碧峰镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.34409,
+   28.69479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032453",
+  "name": "瑞溪镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.35641,
+   28.56786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032454",
+  "name": "新州镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.3571,
+   28.80717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032455",
+  "name": "杨兴镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.39099,
+   28.70662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032456",
+  "name": "流渡镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.50835,
+   28.30707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032457",
+  "name": "市坪乡",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.60616,
+   28.2749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032458",
+  "name": "中观镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.60417,
+   28.42822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032459",
+  "name": "谢坝乡",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.57317,
+   28.20891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032460",
+  "name": "桴㯊镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.28532,
+   28.58498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032461",
+  "name": "格林镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.52397,
+   28.54651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032462",
+  "name": "和溪镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.44053,
+   28.44567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032463",
+  "name": "芙蓉江镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.47348,
+   28.51776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032464",
+  "name": "乐俭镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.35948,
+   28.40294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032465",
+  "name": "庙塘镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.17035,
+   28.55405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032466",
+  "name": "土坪镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.36498,
+   28.25781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032467",
+  "name": "小雅镇",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.22128,
+   28.48514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032468",
+  "name": "凤仪街道",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.43838,
+   28.53304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032469",
+  "name": "瑞濠街道",
+  "parentDistrictAdcode": "520324",
+  "center": [
+   107.43755,
+   28.59843
+  ],
+  "radiusMeters": 3000
+ }
+]

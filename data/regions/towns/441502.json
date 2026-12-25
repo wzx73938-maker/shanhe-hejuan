@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "44150250",
+  "name": "捷胜镇",
+  "parentDistrictAdcode": "441502",
+  "center": [
+   115.45426,
+   22.71686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44150251",
+  "name": "马宫街道",
+  "parentDistrictAdcode": "441502",
+  "center": [
+   115.24301,
+   22.7867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44150252",
+  "name": "红草镇",
+  "parentDistrictAdcode": "441502",
+  "center": [
+   115.3531,
+   22.83832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44150253",
+  "name": "东涌镇",
+  "parentDistrictAdcode": "441502",
+  "center": [
+   115.42075,
+   22.7931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44150254",
+  "name": "遮浪街道",
+  "parentDistrictAdcode": "441502",
+  "center": [
+   115.56312,
+   22.66916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44150255",
+  "name": "香洲街道",
+  "parentDistrictAdcode": "441502",
+  "center": [
+   115.35414,
+   22.78665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44150256",
+  "name": "田墘街道",
+  "parentDistrictAdcode": "441502",
+  "center": [
+   115.50817,
+   22.7257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44150257",
+  "name": "凤山街道",
+  "parentDistrictAdcode": "441502",
+  "center": [
+   115.36589,
+   22.77216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44150258",
+  "name": "新港街道",
+  "parentDistrictAdcode": "441502",
+  "center": [
+   115.35955,
+   22.76841
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53293250",
+  "name": "黄坪镇",
+  "parentDistrictAdcode": "532932",
+  "center": [
+   100.26113,
+   26.09975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293251",
+  "name": "松桂镇",
+  "parentDistrictAdcode": "532932",
+  "center": [
+   100.20124,
+   26.35327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293252",
+  "name": "辛屯镇",
+  "parentDistrictAdcode": "532932",
+  "center": [
+   100.21511,
+   26.65272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293253",
+  "name": "草海镇",
+  "parentDistrictAdcode": "532932",
+  "center": [
+   100.18998,
+   26.58843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293254",
+  "name": "金墩乡",
+  "parentDistrictAdcode": "532932",
+  "center": [
+   100.19841,
+   26.49936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293255",
+  "name": "六合彝族乡",
+  "parentDistrictAdcode": "532932",
+  "center": [
+   100.33462,
+   26.41323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293256",
+  "name": "西邑镇",
+  "parentDistrictAdcode": "532932",
+  "center": [
+   100.17272,
+   26.24863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293257",
+  "name": "龙开口镇",
+  "parentDistrictAdcode": "532932",
+  "center": [
+   100.42383,
+   26.48619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293258",
+  "name": "云鹤镇",
+  "parentDistrictAdcode": "532932",
+  "center": [
+   100.16776,
+   26.55822
+  ],
+  "radiusMeters": 3000
+ }
+]

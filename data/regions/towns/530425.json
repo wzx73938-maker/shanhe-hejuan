@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "53042550",
+  "name": "小街乡",
+  "parentDistrictAdcode": "530425",
+  "center": [
+   102.13454,
+   24.85833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042551",
+  "name": "六街街道",
+  "parentDistrictAdcode": "530425",
+  "center": [
+   102.23252,
+   24.81681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042552",
+  "name": "十街彝族乡",
+  "parentDistrictAdcode": "530425",
+  "center": [
+   102.15835,
+   24.49946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042553",
+  "name": "铜厂彝族乡",
+  "parentDistrictAdcode": "530425",
+  "center": [
+   102.03477,
+   24.71104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042554",
+  "name": "浦贝彝族乡",
+  "parentDistrictAdcode": "530425",
+  "center": [
+   102.1831,
+   24.61346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042555",
+  "name": "绿汁镇",
+  "parentDistrictAdcode": "530425",
+  "center": [
+   101.96462,
+   24.67545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042556",
+  "name": "龙泉街道",
+  "parentDistrictAdcode": "530425",
+  "center": [
+   102.16939,
+   24.67005
+  ],
+  "radiusMeters": 3000
+ }
+]

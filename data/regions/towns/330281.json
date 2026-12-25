@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "33028150",
+  "name": "四明山镇",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.11947,
+   29.73622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028151",
+  "name": "大岚镇",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.12976,
+   29.82131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028152",
+  "name": "低塘街道",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.15027,
+   30.16781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028153",
+  "name": "黄家埠镇",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   120.965,
+   30.12655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028154",
+  "name": "梁弄镇",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.08574,
+   29.91981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028155",
+  "name": "临山镇",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   120.98876,
+   30.15441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028156",
+  "name": "马渚镇",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.04965,
+   30.07206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028157",
+  "name": "牟山镇",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.00033,
+   30.07465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028158",
+  "name": "泗门镇",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.04204,
+   30.15998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028159",
+  "name": "小曹娥镇",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.07379,
+   30.21752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028160",
+  "name": "大隐镇",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.37433,
+   29.94162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028161",
+  "name": "丈亭镇",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.28174,
+   30.03016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028162",
+  "name": "朗霞街道",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.1379,
+   30.14124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028163",
+  "name": "凤山街道",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.18259,
+   30.06726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028164",
+  "name": "阳明街道",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.14035,
+   30.04428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028165",
+  "name": "三七市镇",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.34322,
+   30.02557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028166",
+  "name": "兰江街道",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.1158,
+   30.02116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028167",
+  "name": "梨洲街道",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.17354,
+   30.01744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028168",
+  "name": "陆埠镇",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.24715,
+   29.99365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028169",
+  "name": "河姆渡镇",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.31439,
+   29.98885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33028170",
+  "name": "鹿亭乡",
+  "parentDistrictAdcode": "330281",
+  "center": [
+   121.20509,
+   29.8769
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "11011550",
+  "name": "亦庄镇",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.48195,
+   39.80014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011551",
+  "name": "旧宫镇",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.44597,
+   39.80431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011552",
+  "name": "瀛海镇",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.45212,
+   39.75664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011553",
+  "name": "采育镇",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.66736,
+   39.65164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011554",
+  "name": "青云店镇",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.50162,
+   39.68552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011555",
+  "name": "长子营镇",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.5964,
+   39.68588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011556",
+  "name": "庞各庄镇",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.32331,
+   39.63532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011557",
+  "name": "榆垡镇",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.31573,
+   39.51119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011558",
+  "name": "西红门镇",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.35066,
+   39.79061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011559",
+  "name": "安定镇",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.49975,
+   39.61797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011560",
+  "name": "魏善庄镇",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.41732,
+   39.6337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011561",
+  "name": "礼贤镇",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.43543,
+   39.55681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011562",
+  "name": "博兴街道",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.4998,
+   39.76303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011563",
+  "name": "荣华街道",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.49614,
+   39.78229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011564",
+  "name": "北臧村镇",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.30271,
+   39.68628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011565",
+  "name": "黄村镇",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.34023,
+   39.74318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011566",
+  "name": "兴丰街道",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.34213,
+   39.732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011567",
+  "name": "林校路街道",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.34574,
+   39.72702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011568",
+  "name": "清源街道",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.33857,
+   39.75185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011569",
+  "name": "观音寺街道",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.34612,
+   39.74218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011570",
+  "name": "天宫院街道",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.33103,
+   39.69544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011571",
+  "name": "高米店街道",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.31665,
+   39.76551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011572",
+  "name": "北京经济技术开发区",
+  "parentDistrictAdcode": "110115",
+  "center": [
+   116.50586,
+   39.79608
+  ],
+  "radiusMeters": 3000
+ }
+]

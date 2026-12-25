@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "41080450",
+  "name": "安阳城街道",
+  "parentDistrictAdcode": "410804",
+  "center": [
+   113.35325,
+   35.30826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080451",
+  "name": "待王街道",
+  "parentDistrictAdcode": "410804",
+  "center": [
+   113.34834,
+   35.24876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080452",
+  "name": "冯营街道",
+  "parentDistrictAdcode": "410804",
+  "center": [
+   113.40212,
+   35.31924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080453",
+  "name": "九里山街道",
+  "parentDistrictAdcode": "410804",
+  "center": [
+   113.36258,
+   35.27038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080454",
+  "name": "马村街道",
+  "parentDistrictAdcode": "410804",
+  "center": [
+   113.32322,
+   35.26533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41080455",
+  "name": "演马街道",
+  "parentDistrictAdcode": "410804",
+  "center": [
+   113.40787,
+   35.30733
+  ],
+  "radiusMeters": 3000
+ }
+]

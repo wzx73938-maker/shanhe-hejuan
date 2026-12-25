@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "36113001",
+  "name": "江湾镇",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   118.05,
+   29.3833
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "36113002",
+  "name": "紫阳镇",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   117.8667,
+   29.25
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "36113003",
+  "name": "秋口镇",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   117.95,
+   29.3
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "36113050",
+  "name": "赋春镇",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   117.54459,
+   29.32158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36113051",
+  "name": "许村镇",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   117.56042,
+   29.18068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36113052",
+  "name": "中云镇",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   117.68584,
+   29.21525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36113053",
+  "name": "段莘乡",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   117.97682,
+   29.50385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36113054",
+  "name": "清华镇",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   117.77962,
+   29.41637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36113055",
+  "name": "思口镇",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   117.81564,
+   29.35149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36113056",
+  "name": "沱川乡",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   117.82064,
+   29.51677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36113057",
+  "name": "溪头乡",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   118.08454,
+   29.45285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36113058",
+  "name": "大鄣山乡",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   117.73714,
+   29.45031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36113059",
+  "name": "浙源乡",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   117.87387,
+   29.46778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36113060",
+  "name": "太白镇",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   117.69356,
+   29.08382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36113061",
+  "name": "镇头镇",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   117.47636,
+   29.25881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36113062",
+  "name": "珍珠山乡",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   117.46805,
+   29.18576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36113063",
+  "name": "蚺城街道",
+  "parentDistrictAdcode": "361130",
+  "center": [
+   117.86177,
+   29.26159
+  ],
+  "radiusMeters": 3000
+ }
+]

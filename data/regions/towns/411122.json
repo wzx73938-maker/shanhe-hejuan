@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "41112250",
+  "name": "王孟镇",
+  "parentDistrictAdcode": "411122",
+  "center": [
+   113.96142,
+   33.92446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112251",
+  "name": "石桥乡",
+  "parentDistrictAdcode": "411122",
+  "center": [
+   113.90375,
+   33.9245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112252",
+  "name": "杜曲镇",
+  "parentDistrictAdcode": "411122",
+  "center": [
+   113.86724,
+   33.81124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112253",
+  "name": "陈庄乡",
+  "parentDistrictAdcode": "411122",
+  "center": [
+   114.06558,
+   33.75304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112254",
+  "name": "皇帝庙乡",
+  "parentDistrictAdcode": "411122",
+  "center": [
+   113.99321,
+   33.76545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112255",
+  "name": "固厢乡",
+  "parentDistrictAdcode": "411122",
+  "center": [
+   113.92246,
+   33.87081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112256",
+  "name": "巨陵镇",
+  "parentDistrictAdcode": "411122",
+  "center": [
+   113.96583,
+   33.85782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112257",
+  "name": "王岗镇",
+  "parentDistrictAdcode": "411122",
+  "center": [
+   114.07777,
+   33.86863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112258",
+  "name": "瓦店镇",
+  "parentDistrictAdcode": "411122",
+  "center": [
+   114.05776,
+   33.80081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112259",
+  "name": "三家店镇",
+  "parentDistrictAdcode": "411122",
+  "center": [
+   114.12559,
+   33.7985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112260",
+  "name": "繁城镇",
+  "parentDistrictAdcode": "411122",
+  "center": [
+   113.80872,
+   33.87408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112261",
+  "name": "窝城镇",
+  "parentDistrictAdcode": "411122",
+  "center": [
+   114.03869,
+   33.95428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112262",
+  "name": "城关街道",
+  "parentDistrictAdcode": "411122",
+  "center": [
+   113.9572,
+   33.81083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112263",
+  "name": "大郭镇",
+  "parentDistrictAdcode": "411122",
+  "center": [
+   113.80592,
+   33.78837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41112264",
+  "name": "台陈镇",
+  "parentDistrictAdcode": "411122",
+  "center": [
+   113.92775,
+   33.76785
+  ],
+  "radiusMeters": 3000
+ }
+]

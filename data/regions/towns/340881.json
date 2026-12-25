@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "34088150",
+  "name": "青草镇",
+  "parentDistrictAdcode": "340881",
+  "center": [
+   116.77139,
+   30.83803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088151",
+  "name": "唐湾镇",
+  "parentDistrictAdcode": "340881",
+  "center": [
+   116.78274,
+   31.03913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088152",
+  "name": "新渡镇",
+  "parentDistrictAdcode": "340881",
+  "center": [
+   116.88209,
+   30.84926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088153",
+  "name": "大关镇",
+  "parentDistrictAdcode": "340881",
+  "center": [
+   117.0375,
+   31.18135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088154",
+  "name": "吕亭镇",
+  "parentDistrictAdcode": "340881",
+  "center": [
+   117.01154,
+   31.11013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088155",
+  "name": "黄甲镇",
+  "parentDistrictAdcode": "340881",
+  "center": [
+   116.88496,
+   31.04187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088156",
+  "name": "孔城镇",
+  "parentDistrictAdcode": "340881",
+  "center": [
+   117.08027,
+   31.03765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088157",
+  "name": "范岗镇",
+  "parentDistrictAdcode": "340881",
+  "center": [
+   116.91544,
+   30.96446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088158",
+  "name": "金神镇",
+  "parentDistrictAdcode": "340881",
+  "center": [
+   116.98838,
+   30.90721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088159",
+  "name": "双港镇",
+  "parentDistrictAdcode": "340881",
+  "center": [
+   116.95005,
+   30.81255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088160",
+  "name": "嬉子湖镇",
+  "parentDistrictAdcode": "340881",
+  "center": [
+   117.03941,
+   30.91208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088161",
+  "name": "鲟鱼镇",
+  "parentDistrictAdcode": "340881",
+  "center": [
+   117.2125,
+   30.68952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088162",
+  "name": "文昌街道",
+  "parentDistrictAdcode": "340881",
+  "center": [
+   116.94986,
+   31.05062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088163",
+  "name": "龙腾街道",
+  "parentDistrictAdcode": "340881",
+  "center": [
+   116.98493,
+   31.03529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088164",
+  "name": "龙眠街道",
+  "parentDistrictAdcode": "340881",
+  "center": [
+   116.97248,
+   31.06017
+  ],
+  "radiusMeters": 3000
+ }
+]

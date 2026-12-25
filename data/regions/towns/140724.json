@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14072450",
+  "name": "冶头镇",
+  "parentDistrictAdcode": "140724",
+  "center": [
+   113.94913,
+   37.63871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072451",
+  "name": "李家庄乡",
+  "parentDistrictAdcode": "140724",
+  "center": [
+   113.70974,
+   37.65948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072452",
+  "name": "皋落镇",
+  "parentDistrictAdcode": "140724",
+  "center": [
+   113.92614,
+   37.4594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072453",
+  "name": "赵壁乡",
+  "parentDistrictAdcode": "140724",
+  "center": [
+   113.80514,
+   37.4873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072454",
+  "name": "大寨镇",
+  "parentDistrictAdcode": "140724",
+  "center": [
+   113.71939,
+   37.57128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072455",
+  "name": "三都乡",
+  "parentDistrictAdcode": "140724",
+  "center": [
+   113.71606,
+   37.48843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072456",
+  "name": "界都乡",
+  "parentDistrictAdcode": "140724",
+  "center": [
+   113.84355,
+   37.63478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072457",
+  "name": "孔氏乡",
+  "parentDistrictAdcode": "140724",
+  "center": [
+   114.03043,
+   37.6524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072458",
+  "name": "沾尚镇",
+  "parentDistrictAdcode": "140724",
+  "center": [
+   113.4817,
+   37.6417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072459",
+  "name": "乐平镇",
+  "parentDistrictAdcode": "140724",
+  "center": [
+   113.66894,
+   37.59717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14072460",
+  "name": "城区",
+  "parentDistrictAdcode": "140724",
+  "center": [
+   113.70575,
+   37.6133
+  ],
+  "radiusMeters": 3000
+ }
+]

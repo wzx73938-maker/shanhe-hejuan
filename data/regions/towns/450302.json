@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "45030250",
+  "name": "秀峰街道",
+  "parentDistrictAdcode": "450302",
+  "center": [
+   110.2928,
+   25.27856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45030251",
+  "name": "丽君街道",
+  "parentDistrictAdcode": "450302",
+  "center": [
+   110.27995,
+   25.27925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45030252",
+  "name": "甲山街道",
+  "parentDistrictAdcode": "450302",
+  "center": [
+   110.27498,
+   25.29072
+  ],
+  "radiusMeters": 3000
+ }
+]

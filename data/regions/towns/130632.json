@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "13063250",
+  "name": "同口镇",
+  "parentDistrictAdcode": "130632",
+  "center": [
+   115.865,
+   38.79321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063251",
+  "name": "老河头镇",
+  "parentDistrictAdcode": "130632",
+  "center": [
+   115.69853,
+   38.82351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063252",
+  "name": "安新镇",
+  "parentDistrictAdcode": "130632",
+  "center": [
+   115.92833,
+   38.93648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063253",
+  "name": "刘李庄镇",
+  "parentDistrictAdcode": "130632",
+  "center": [
+   115.95213,
+   38.80364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063254",
+  "name": "大王镇",
+  "parentDistrictAdcode": "130632",
+  "center": [
+   115.9383,
+   38.9838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063255",
+  "name": "圈头乡",
+  "parentDistrictAdcode": "130632",
+  "center": [
+   116.02885,
+   38.86375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063256",
+  "name": "安州镇",
+  "parentDistrictAdcode": "130632",
+  "center": [
+   115.81837,
+   38.86732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063257",
+  "name": "寨里乡",
+  "parentDistrictAdcode": "130632",
+  "center": [
+   115.77652,
+   38.93513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063258",
+  "name": "三台镇",
+  "parentDistrictAdcode": "130632",
+  "center": [
+   115.84468,
+   38.9741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063259",
+  "name": "芦庄乡",
+  "parentDistrictAdcode": "130632",
+  "center": [
+   115.69192,
+   38.73255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063260",
+  "name": "端村镇",
+  "parentDistrictAdcode": "130632",
+  "center": [
+   115.94258,
+   38.85307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13063261",
+  "name": "赵北口镇",
+  "parentDistrictAdcode": "130632",
+  "center": [
+   116.09416,
+   38.92468
+  ],
+  "radiusMeters": 3000
+ }
+]

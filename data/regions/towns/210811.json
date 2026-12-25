@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "21081150",
+  "name": "柳树镇",
+  "parentDistrictAdcode": "210811",
+  "center": [
+   122.42438,
+   40.61615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21081151",
+  "name": "边城镇",
+  "parentDistrictAdcode": "210811",
+  "center": [
+   122.379,
+   40.69823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21081152",
+  "name": "城东街道",
+  "parentDistrictAdcode": "210811",
+  "center": [
+   122.41993,
+   40.6515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21081153",
+  "name": "老边街道",
+  "parentDistrictAdcode": "210811",
+  "center": [
+   122.37828,
+   40.67514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21081154",
+  "name": "路南镇",
+  "parentDistrictAdcode": "210811",
+  "center": [
+   122.34665,
+   40.6491
+  ],
+  "radiusMeters": 3000
+ }
+]

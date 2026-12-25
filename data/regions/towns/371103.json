@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "37110350",
+  "name": "黄墩镇",
+  "parentDistrictAdcode": "371103",
+  "center": [
+   119.13192,
+   35.40029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110351",
+  "name": "巨峰镇",
+  "parentDistrictAdcode": "371103",
+  "center": [
+   119.2622,
+   35.28608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110352",
+  "name": "安东卫街道",
+  "parentDistrictAdcode": "371103",
+  "center": [
+   119.29826,
+   35.1244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110353",
+  "name": "高兴镇",
+  "parentDistrictAdcode": "371103",
+  "center": [
+   119.34301,
+   35.33307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110354",
+  "name": "虎山镇",
+  "parentDistrictAdcode": "371103",
+  "center": [
+   119.3323,
+   35.17112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110355",
+  "name": "碑廓镇",
+  "parentDistrictAdcode": "371103",
+  "center": [
+   119.18084,
+   35.16759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110356",
+  "name": "岚山头街道",
+  "parentDistrictAdcode": "371103",
+  "center": [
+   119.35317,
+   35.09841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37110357",
+  "name": "中楼镇",
+  "parentDistrictAdcode": "371103",
+  "center": [
+   118.98274,
+   35.40077
+  ],
+  "radiusMeters": 3000
+ }
+]

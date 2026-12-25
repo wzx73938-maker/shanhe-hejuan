@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "53233150",
+  "name": "金山镇",
+  "parentDistrictAdcode": "532331",
+  "center": [
+   102.07821,
+   25.14799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53233151",
+  "name": "一平浪镇",
+  "parentDistrictAdcode": "532331",
+  "center": [
+   101.91102,
+   25.18742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53233152",
+  "name": "高峰乡",
+  "parentDistrictAdcode": "532331",
+  "center": [
+   101.8608,
+   25.33436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53233153",
+  "name": "黑井镇",
+  "parentDistrictAdcode": "532331",
+  "center": [
+   101.74609,
+   25.37298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53233154",
+  "name": "碧城镇",
+  "parentDistrictAdcode": "532331",
+  "center": [
+   102.30064,
+   25.30598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53233155",
+  "name": "仁兴镇",
+  "parentDistrictAdcode": "532331",
+  "center": [
+   102.29959,
+   25.37437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53233156",
+  "name": "土官镇",
+  "parentDistrictAdcode": "532331",
+  "center": [
+   102.20178,
+   24.94744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53233157",
+  "name": "中村乡",
+  "parentDistrictAdcode": "532331",
+  "center": [
+   102.06242,
+   25.24607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53233158",
+  "name": "和平镇",
+  "parentDistrictAdcode": "532331",
+  "center": [
+   102.19854,
+   25.20469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53233159",
+  "name": "恐龙山镇",
+  "parentDistrictAdcode": "532331",
+  "center": [
+   102.05228,
+   24.9
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53233160",
+  "name": "勤丰镇",
+  "parentDistrictAdcode": "532331",
+  "center": [
+   102.29849,
+   25.17843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53233161",
+  "name": "彩云镇",
+  "parentDistrictAdcode": "532331",
+  "center": [
+   101.89419,
+   24.98486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53233162",
+  "name": "广通镇",
+  "parentDistrictAdcode": "532331",
+  "center": [
+   101.75074,
+   25.16268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53233163",
+  "name": "妥安乡",
+  "parentDistrictAdcode": "532331",
+  "center": [
+   101.71853,
+   25.31483
+  ],
+  "radiusMeters": 3000
+ }
+]

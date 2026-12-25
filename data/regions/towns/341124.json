@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "34112450",
+  "name": "安徽全椒经济开发区",
+  "parentDistrictAdcode": "341124",
+  "center": [
+   118.2994,
+   32.14384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112451",
+  "name": "武岗镇",
+  "parentDistrictAdcode": "341124",
+  "center": [
+   118.25341,
+   32.01524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112452",
+  "name": "二郎口镇",
+  "parentDistrictAdcode": "341124",
+  "center": [
+   118.13389,
+   31.97079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112453",
+  "name": "古河镇",
+  "parentDistrictAdcode": "341124",
+  "center": [
+   117.97378,
+   31.90589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112454",
+  "name": "襄河镇",
+  "parentDistrictAdcode": "341124",
+  "center": [
+   118.27902,
+   32.07072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112455",
+  "name": "十字镇",
+  "parentDistrictAdcode": "341124",
+  "center": [
+   118.29715,
+   32.14981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112456",
+  "name": "石沛镇",
+  "parentDistrictAdcode": "341124",
+  "center": [
+   118.18159,
+   32.16947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112457",
+  "name": "西王镇",
+  "parentDistrictAdcode": "341124",
+  "center": [
+   117.91213,
+   32.16951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112458",
+  "name": "大墅镇",
+  "parentDistrictAdcode": "341124",
+  "center": [
+   117.94706,
+   32.018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112459",
+  "name": "马厂镇",
+  "parentDistrictAdcode": "341124",
+  "center": [
+   118.00726,
+   32.06192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34112460",
+  "name": "小集",
+  "parentDistrictAdcode": "341124",
+  "center": [
+   118.10991,
+   32.0257
+  ],
+  "radiusMeters": 3000
+ }
+]

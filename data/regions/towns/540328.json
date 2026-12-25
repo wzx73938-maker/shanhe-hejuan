@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "54032850",
+  "name": "嘎托镇",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   98.59466,
+   29.67893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032851",
+  "name": "帮达乡",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   98.70294,
+   29.44454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032852",
+  "name": "昂多乡",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   98.5347,
+   30.04331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032853",
+  "name": "如美镇",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   98.35133,
+   29.61702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032854",
+  "name": "宗西乡",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   98.71099,
+   29.96237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032855",
+  "name": "曲登乡",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   98.28383,
+   29.44142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032856",
+  "name": "莽岭乡",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   98.91098,
+   29.46308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032857",
+  "name": "徐中乡",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   98.83835,
+   29.2087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032858",
+  "name": "木许乡",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   98.64609,
+   28.8621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032859",
+  "name": "曲孜卡乡",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   98.6082,
+   29.09186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032860",
+  "name": "戈波乡",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   98.85613,
+   30.17937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032861",
+  "name": "措瓦乡",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   98.3012,
+   29.97643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032862",
+  "name": "纳西民族乡",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   98.60657,
+   29.03084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032863",
+  "name": "洛尼乡",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   98.60965,
+   29.85506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032864",
+  "name": "索多西乡",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   99.05809,
+   29.44903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032865",
+  "name": "朱巴龙乡",
+  "parentDistrictAdcode": "540328",
+  "center": [
+   99.00947,
+   29.77542
+  ],
+  "radiusMeters": 3000
+ }
+]

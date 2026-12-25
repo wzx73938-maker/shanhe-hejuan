@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "32032150",
+  "name": "顺河镇",
+  "parentDistrictAdcode": "320321",
+  "center": [
+   116.55873,
+   34.84128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032151",
+  "name": "常店镇",
+  "parentDistrictAdcode": "320321",
+  "center": [
+   116.5842,
+   34.77482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032152",
+  "name": "华山镇",
+  "parentDistrictAdcode": "320321",
+  "center": [
+   116.74066,
+   34.63347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032153",
+  "name": "首羡镇",
+  "parentDistrictAdcode": "320321",
+  "center": [
+   116.46365,
+   34.84644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032154",
+  "name": "赵庄镇",
+  "parentDistrictAdcode": "320321",
+  "center": [
+   116.46594,
+   34.74198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032155",
+  "name": "王沟镇",
+  "parentDistrictAdcode": "320321",
+  "center": [
+   116.49209,
+   34.67057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032156",
+  "name": "欢口镇",
+  "parentDistrictAdcode": "320321",
+  "center": [
+   116.67444,
+   34.86798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032157",
+  "name": "师寨镇",
+  "parentDistrictAdcode": "320321",
+  "center": [
+   116.65099,
+   34.80448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032158",
+  "name": "梁寨镇",
+  "parentDistrictAdcode": "320321",
+  "center": [
+   116.75777,
+   34.50694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032159",
+  "name": "范楼镇",
+  "parentDistrictAdcode": "320321",
+  "center": [
+   116.85016,
+   34.48021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032160",
+  "name": "宋楼镇",
+  "parentDistrictAdcode": "320321",
+  "center": [
+   116.60849,
+   34.57563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032161",
+  "name": "大沙河镇",
+  "parentDistrictAdcode": "320321",
+  "center": [
+   116.62996,
+   34.54014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032162",
+  "name": "中阳里街道",
+  "parentDistrictAdcode": "320321",
+  "center": [
+   116.58727,
+   34.69821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032163",
+  "name": "凤城街道",
+  "parentDistrictAdcode": "320321",
+  "center": [
+   116.65113,
+   34.70358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32032164",
+  "name": "孙楼街道",
+  "parentDistrictAdcode": "320321",
+  "center": [
+   116.5963,
+   34.66126
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "13050350",
+  "name": "宋家庄镇",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.10181,
+   37.26674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050351",
+  "name": "皇寺镇",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.35411,
+   37.18109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050352",
+  "name": "西黄村镇",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.2344,
+   37.14214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050353",
+  "name": "李村镇",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.44962,
+   37.01577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050354",
+  "name": "南石门镇",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.39589,
+   37.0629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050355",
+  "name": "会宁镇",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.45103,
+   37.12963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050356",
+  "name": "羊范镇",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.36837,
+   36.99695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050357",
+  "name": "北小庄乡",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.19094,
+   37.24812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050358",
+  "name": "太子井乡",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.27266,
+   37.05371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050359",
+  "name": "浆水镇",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   113.95355,
+   37.1709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050360",
+  "name": "白岸乡",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   113.82511,
+   37.07466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050361",
+  "name": "冀家村乡",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   113.96365,
+   37.26227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050362",
+  "name": "城计头乡",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.03982,
+   37.07889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050363",
+  "name": "龙泉寺乡",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.17136,
+   37.07942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050364",
+  "name": "达活泉街道",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.47975,
+   37.09795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050365",
+  "name": "泉西街道",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.47439,
+   37.09622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050366",
+  "name": "张宽街道",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.47828,
+   37.01208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050367",
+  "name": "中华大街街道",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.47212,
+   37.07293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050368",
+  "name": "南大郭镇",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.44479,
+   37.07066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050369",
+  "name": "将军墓镇",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   114.0342,
+   37.22563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13050370",
+  "name": "路罗镇",
+  "parentDistrictAdcode": "130503",
+  "center": [
+   113.93458,
+   37.09511
+  ],
+  "radiusMeters": 3000
+ }
+]

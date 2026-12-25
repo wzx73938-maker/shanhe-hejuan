@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "52262250",
+  "name": "旧州镇",
+  "parentDistrictAdcode": "522622",
+  "center": [
+   107.7757,
+   26.99058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262251",
+  "name": "平溪镇",
+  "parentDistrictAdcode": "522622",
+  "center": [
+   107.78232,
+   27.12136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262252",
+  "name": "重安镇",
+  "parentDistrictAdcode": "522622",
+  "center": [
+   107.89209,
+   26.76922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262253",
+  "name": "新州镇",
+  "parentDistrictAdcode": "522622",
+  "center": [
+   107.90214,
+   26.89915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262254",
+  "name": "野洞河镇",
+  "parentDistrictAdcode": "522622",
+  "center": [
+   107.86146,
+   26.86831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262255",
+  "name": "上塘镇",
+  "parentDistrictAdcode": "522622",
+  "center": [
+   107.66315,
+   26.91762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262256",
+  "name": "浪洞镇",
+  "parentDistrictAdcode": "522622",
+  "center": [
+   107.74128,
+   27.08238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262257",
+  "name": "一碗水乡",
+  "parentDistrictAdcode": "522622",
+  "center": [
+   107.87208,
+   27.10232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262258",
+  "name": "纸房乡",
+  "parentDistrictAdcode": "522622",
+  "center": [
+   107.72628,
+   27.19349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262259",
+  "name": "翁坪乡",
+  "parentDistrictAdcode": "522622",
+  "center": [
+   107.99324,
+   26.77773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262260",
+  "name": "谷陇镇",
+  "parentDistrictAdcode": "522622",
+  "center": [
+   108.08838,
+   26.83681
+  ],
+  "radiusMeters": 3000
+ }
+]

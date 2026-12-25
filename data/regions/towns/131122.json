@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "13112250",
+  "name": "韩庄镇",
+  "parentDistrictAdcode": "131122",
+  "center": [
+   116.0289,
+   37.92001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112251",
+  "name": "肖桥头镇",
+  "parentDistrictAdcode": "131122",
+  "center": [
+   116.04721,
+   37.84844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112252",
+  "name": "大紫塔乡",
+  "parentDistrictAdcode": "131122",
+  "center": [
+   115.93203,
+   37.70093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112253",
+  "name": "审坡镇",
+  "parentDistrictAdcode": "131122",
+  "center": [
+   116.01221,
+   37.80739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112254",
+  "name": "清凉店镇",
+  "parentDistrictAdcode": "131122",
+  "center": [
+   115.86159,
+   37.68258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112255",
+  "name": "龙店镇",
+  "parentDistrictAdcode": "131122",
+  "center": [
+   115.87951,
+   37.89152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112256",
+  "name": "圈头乡",
+  "parentDistrictAdcode": "131122",
+  "center": [
+   115.81396,
+   37.86534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112257",
+  "name": "赵桥镇",
+  "parentDistrictAdcode": "131122",
+  "center": [
+   115.96221,
+   37.93164
+  ],
+  "radiusMeters": 3000
+ }
+]

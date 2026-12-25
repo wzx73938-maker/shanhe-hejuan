@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "35058250",
+  "name": "磁灶镇",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.49279,
+   24.81754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058251",
+  "name": "内坑镇",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.46516,
+   24.78272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058252",
+  "name": "安海镇",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.47554,
+   24.71683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058253",
+  "name": "新塘街道",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.6047,
+   24.7682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058254",
+  "name": "罗山街道",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.56586,
+   24.78226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058255",
+  "name": "西园街道",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.54518,
+   24.81839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058256",
+  "name": "梅岭街道",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.57101,
+   24.81882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058257",
+  "name": "青阳街道",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.58146,
+   24.81518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058258",
+  "name": "陈埭镇",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.60087,
+   24.82357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058259",
+  "name": "东石镇",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.45862,
+   24.66462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058260",
+  "name": "金井镇",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.60473,
+   24.5732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058261",
+  "name": "龙湖镇",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.62859,
+   24.67409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058262",
+  "name": "西滨镇",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.62997,
+   24.7954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058263",
+  "name": "深沪镇",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.67863,
+   24.61914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058264",
+  "name": "永和镇",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.56689,
+   24.69404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058265",
+  "name": "池店镇",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.5789,
+   24.86588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058266",
+  "name": "英林镇",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.57821,
+   24.62798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058267",
+  "name": "紫帽镇",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.5258,
+   24.86441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35058268",
+  "name": "灵源街道",
+  "parentDistrictAdcode": "350582",
+  "center": [
+   118.52885,
+   24.74819
+  ],
+  "radiusMeters": 3000
+ }
+]

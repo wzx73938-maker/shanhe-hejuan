@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "37132150",
+  "name": "界湖街道",
+  "parentDistrictAdcode": "371321",
+  "center": [
+   118.45175,
+   35.55621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132151",
+  "name": "铜井镇",
+  "parentDistrictAdcode": "371321",
+  "center": [
+   118.46769,
+   35.60052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132152",
+  "name": "蒲汪镇",
+  "parentDistrictAdcode": "371321",
+  "center": [
+   118.67357,
+   35.49767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132153",
+  "name": "马牧池乡",
+  "parentDistrictAdcode": "371321",
+  "center": [
+   118.27256,
+   35.66134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132154",
+  "name": "青驼镇",
+  "parentDistrictAdcode": "371321",
+  "center": [
+   118.28507,
+   35.40386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132155",
+  "name": "依汶镇",
+  "parentDistrictAdcode": "371321",
+  "center": [
+   118.34811,
+   35.61323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132156",
+  "name": "湖头镇",
+  "parentDistrictAdcode": "371321",
+  "center": [
+   118.65483,
+   35.58613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132157",
+  "name": "双堠镇",
+  "parentDistrictAdcode": "371321",
+  "center": [
+   118.2394,
+   35.46812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132158",
+  "name": "岸堤镇",
+  "parentDistrictAdcode": "371321",
+  "center": [
+   118.21589,
+   35.66491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132159",
+  "name": "砖埠镇",
+  "parentDistrictAdcode": "371321",
+  "center": [
+   118.46211,
+   35.37471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132160",
+  "name": "孙祖",
+  "parentDistrictAdcode": "371321",
+  "center": [
+   118.33486,
+   35.52016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132161",
+  "name": "张庄镇",
+  "parentDistrictAdcode": "371321",
+  "center": [
+   118.3902,
+   35.45997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132162",
+  "name": "苏村镇",
+  "parentDistrictAdcode": "371321",
+  "center": [
+   118.5766,
+   35.59375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132163",
+  "name": "辛集镇",
+  "parentDistrictAdcode": "371321",
+  "center": [
+   118.55201,
+   35.50106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132164",
+  "name": "大庄镇",
+  "parentDistrictAdcode": "371321",
+  "center": [
+   118.53456,
+   35.46931
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "42032250",
+  "name": "土门镇",
+  "parentDistrictAdcode": "420322",
+  "center": [
+   110.34477,
+   33.0543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032251",
+  "name": "安家乡",
+  "parentDistrictAdcode": "420322",
+  "center": [
+   110.51228,
+   33.01131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032252",
+  "name": "湖北口乡",
+  "parentDistrictAdcode": "420322",
+  "center": [
+   109.5677,
+   33.20422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032253",
+  "name": "上津镇",
+  "parentDistrictAdcode": "420322",
+  "center": [
+   110.04395,
+   33.15344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032254",
+  "name": "羊尾镇",
+  "parentDistrictAdcode": "420322",
+  "center": [
+   110.20152,
+   32.81103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032255",
+  "name": "观音镇",
+  "parentDistrictAdcode": "420322",
+  "center": [
+   110.37536,
+   32.89788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032256",
+  "name": "涧池乡",
+  "parentDistrictAdcode": "420322",
+  "center": [
+   110.33673,
+   32.86765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032257",
+  "name": "店子镇",
+  "parentDistrictAdcode": "420322",
+  "center": [
+   109.86862,
+   33.12597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032258",
+  "name": "关防乡",
+  "parentDistrictAdcode": "420322",
+  "center": [
+   109.7676,
+   33.10452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032259",
+  "name": "夹河镇",
+  "parentDistrictAdcode": "420322",
+  "center": [
+   110.03091,
+   32.87541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032260",
+  "name": "马安镇",
+  "parentDistrictAdcode": "420322",
+  "center": [
+   110.21257,
+   32.97487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032261",
+  "name": "河夹镇",
+  "parentDistrictAdcode": "420322",
+  "center": [
+   110.54344,
+   32.9215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032262",
+  "name": "香口乡",
+  "parentDistrictAdcode": "420322",
+  "center": [
+   110.27514,
+   33.0964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032263",
+  "name": "景阳乡",
+  "parentDistrictAdcode": "420322",
+  "center": [
+   109.80278,
+   32.94297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032264",
+  "name": "六郎乡",
+  "parentDistrictAdcode": "420322",
+  "center": [
+   110.07618,
+   32.99222
+  ],
+  "radiusMeters": 3000
+ }
+]

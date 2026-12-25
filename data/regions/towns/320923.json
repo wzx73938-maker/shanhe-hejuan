@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "32092350",
+  "name": "益林镇",
+  "parentDistrictAdcode": "320923",
+  "center": [
+   119.61906,
+   33.58956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092351",
+  "name": "沟墩镇",
+  "parentDistrictAdcode": "320923",
+  "center": [
+   119.89445,
+   33.67555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092352",
+  "name": "东沟镇",
+  "parentDistrictAdcode": "320923",
+  "center": [
+   119.63229,
+   33.60583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092353",
+  "name": "板湖镇",
+  "parentDistrictAdcode": "320923",
+  "center": [
+   119.58723,
+   33.68799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092354",
+  "name": "硕集",
+  "parentDistrictAdcode": "320923",
+  "center": [
+   119.71178,
+   33.67275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092355",
+  "name": "陈良镇",
+  "parentDistrictAdcode": "320923",
+  "center": [
+   119.79996,
+   33.69655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092356",
+  "name": "芦蒲镇",
+  "parentDistrictAdcode": "320923",
+  "center": [
+   119.54598,
+   33.74705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092357",
+  "name": "羊寨镇",
+  "parentDistrictAdcode": "320923",
+  "center": [
+   119.61394,
+   33.84388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092358",
+  "name": "古河镇",
+  "parentDistrictAdcode": "320923",
+  "center": [
+   119.51765,
+   33.60583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092359",
+  "name": "郭墅镇",
+  "parentDistrictAdcode": "320923",
+  "center": [
+   119.70972,
+   33.81735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092360",
+  "name": "陈集镇",
+  "parentDistrictAdcode": "320923",
+  "center": [
+   119.65686,
+   33.76081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092361",
+  "name": "三灶镇",
+  "parentDistrictAdcode": "320923",
+  "center": [
+   119.78747,
+   33.85738
+  ],
+  "radiusMeters": 3000
+ }
+]

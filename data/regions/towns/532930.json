@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53293050",
+  "name": "邓川镇",
+  "parentDistrictAdcode": "532930",
+  "center": [
+   100.08868,
+   25.98872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293051",
+  "name": "三营镇",
+  "parentDistrictAdcode": "532930",
+  "center": [
+   99.99788,
+   26.22253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293052",
+  "name": "牛街乡",
+  "parentDistrictAdcode": "532930",
+  "center": [
+   99.98935,
+   26.25303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293053",
+  "name": "茈碧湖镇",
+  "parentDistrictAdcode": "532930",
+  "center": [
+   99.95084,
+   26.11111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293054",
+  "name": "右所镇",
+  "parentDistrictAdcode": "532930",
+  "center": [
+   100.06796,
+   26.02301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293055",
+  "name": "乔后镇",
+  "parentDistrictAdcode": "532930",
+  "center": [
+   99.76943,
+   26.09571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293056",
+  "name": "炼铁乡",
+  "parentDistrictAdcode": "532930",
+  "center": [
+   99.80693,
+   25.98324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293057",
+  "name": "西山乡",
+  "parentDistrictAdcode": "532930",
+  "center": [
+   99.67312,
+   25.95888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53293058",
+  "name": "凤羽镇",
+  "parentDistrictAdcode": "532930",
+  "center": [
+   99.92887,
+   25.9892
+  ],
+  "radiusMeters": 3000
+ }
+]

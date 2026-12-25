@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "44120450",
+  "name": "河台镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.28467,
+   23.35042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120451",
+  "name": "乐城镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.3393,
+   23.35319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120452",
+  "name": "禄步镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.29463,
+   23.17801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120453",
+  "name": "水南镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.3805,
+   23.29705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120454",
+  "name": "新桥镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.41741,
+   22.94523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120455",
+  "name": "白诸镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.35582,
+   22.9462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120456",
+  "name": "活道镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.41167,
+   22.86296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120457",
+  "name": "蚬岗镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.68054,
+   23.04137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120458",
+  "name": "白土镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.59947,
+   22.98571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120459",
+  "name": "回龙镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.63459,
+   22.93291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120460",
+  "name": "蛟塘镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.60701,
+   22.89262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120461",
+  "name": "莲塘镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.46512,
+   22.94858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120462",
+  "name": "金利镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.78341,
+   23.08446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120463",
+  "name": "金渡镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.51494,
+   23.03649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120464",
+  "name": "南岸街道",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.45767,
+   23.03115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120465",
+  "name": "大湾镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.40497,
+   23.04555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120466",
+  "name": "小湘镇",
+  "parentDistrictAdcode": "441204",
+  "center": [
+   112.39596,
+   23.13599
+  ],
+  "radiusMeters": 3000
+ }
+]

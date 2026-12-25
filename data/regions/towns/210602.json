@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "21060250",
+  "name": "金山镇",
+  "parentDistrictAdcode": "210602",
+  "center": [
+   124.36533,
+   40.17844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060251",
+  "name": "八道街道",
+  "parentDistrictAdcode": "210602",
+  "center": [
+   124.38619,
+   40.15114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060252",
+  "name": "广济街道",
+  "parentDistrictAdcode": "210602",
+  "center": [
+   124.39436,
+   40.13706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060253",
+  "name": "九道街道",
+  "parentDistrictAdcode": "210602",
+  "center": [
+   124.40417,
+   40.16002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060254",
+  "name": "六道口街道",
+  "parentDistrictAdcode": "210602",
+  "center": [
+   124.40165,
+   40.1349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060255",
+  "name": "七道街道",
+  "parentDistrictAdcode": "210602",
+  "center": [
+   124.37529,
+   40.14352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21060256",
+  "name": "兴东街道",
+  "parentDistrictAdcode": "210602",
+  "center": [
+   124.40756,
+   40.14189
+  ],
+  "radiusMeters": 3000
+ }
+]

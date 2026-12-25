@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "32072350",
+  "name": "燕尾港镇",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.75098,
+   34.50907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072351",
+  "name": "同兴镇",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.41557,
+   34.41741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072352",
+  "name": "四队镇",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.51277,
+   34.42466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072353",
+  "name": "龙苴镇",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.11386,
+   34.36187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072354",
+  "name": "东王集镇",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.35149,
+   34.27504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072355",
+  "name": "圩丰镇",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.55102,
+   34.45382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072356",
+  "name": "图河镇",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.54732,
+   34.33649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072357",
+  "name": "杨集镇",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.48207,
+   34.31841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072358",
+  "name": "南岗镇",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.15171,
+   34.24722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072359",
+  "name": "小伊镇",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.21387,
+   34.38646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072360",
+  "name": "下车镇",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.33718,
+   34.37792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072361",
+  "name": "五图河农场",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.60664,
+   34.37198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072362",
+  "name": "侍庄街道",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.24837,
+   34.25569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072363",
+  "name": "伊山镇",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.2121,
+   34.29636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072364",
+  "name": "灌西盐场",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.73534,
+   34.47113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072365",
+  "name": "穆圩",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.11051,
+   34.40208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072366",
+  "name": "陡沟",
+  "parentDistrictAdcode": "320723",
+  "center": [
+   119.11884,
+   34.29596
+  ],
+  "radiusMeters": 3000
+ }
+]

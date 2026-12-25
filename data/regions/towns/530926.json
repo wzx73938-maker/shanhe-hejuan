@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53092650",
+  "name": "孟定镇",
+  "parentDistrictAdcode": "530926",
+  "center": [
+   99.08161,
+   23.5547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092651",
+  "name": "勐简乡",
+  "parentDistrictAdcode": "530926",
+  "center": [
+   99.33408,
+   23.71975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092652",
+  "name": "贺派乡",
+  "parentDistrictAdcode": "530926",
+  "center": [
+   99.37061,
+   23.47917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092653",
+  "name": "ချင်းရွှေဟော် 清水河",
+  "parentDistrictAdcode": "530926",
+  "center": [
+   98.82562,
+   23.47434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092654",
+  "name": "四排山乡",
+  "parentDistrictAdcode": "530926",
+  "center": [
+   99.56932,
+   23.45644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092655",
+  "name": "大兴乡",
+  "parentDistrictAdcode": "530926",
+  "center": [
+   99.80638,
+   23.79427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092656",
+  "name": "耿马镇",
+  "parentDistrictAdcode": "530926",
+  "center": [
+   99.40458,
+   23.53645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092657",
+  "name": "芒洪拉祜族布朗族乡",
+  "parentDistrictAdcode": "530926",
+  "center": [
+   99.61559,
+   23.60564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092658",
+  "name": "勐撒镇",
+  "parentDistrictAdcode": "530926",
+  "center": [
+   99.60322,
+   23.75738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092659",
+  "name": "勐永镇",
+  "parentDistrictAdcode": "530926",
+  "center": [
+   99.76553,
+   23.9475
+  ],
+  "radiusMeters": 3000
+ }
+]

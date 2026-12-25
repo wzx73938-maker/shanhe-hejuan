@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "33030450",
+  "name": "瞿溪街道",
+  "parentDistrictAdcode": "330304",
+  "center": [
+   120.53419,
+   27.98607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030451",
+  "name": "仙岩街道",
+  "parentDistrictAdcode": "330304",
+  "center": [
+   120.67638,
+   27.8742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030452",
+  "name": "景山街道",
+  "parentDistrictAdcode": "330304",
+  "center": [
+   120.63274,
+   28.00077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030453",
+  "name": "梧田街道",
+  "parentDistrictAdcode": "330304",
+  "center": [
+   120.68342,
+   27.97335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030454",
+  "name": "南白象街道",
+  "parentDistrictAdcode": "330304",
+  "center": [
+   120.68394,
+   27.92817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030455",
+  "name": "茶山街道",
+  "parentDistrictAdcode": "330304",
+  "center": [
+   120.70354,
+   27.91661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030456",
+  "name": "潘桥街道",
+  "parentDistrictAdcode": "330304",
+  "center": [
+   120.57477,
+   27.94992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030457",
+  "name": "娄桥街道",
+  "parentDistrictAdcode": "330304",
+  "center": [
+   120.60762,
+   27.96741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030458",
+  "name": "新桥街道",
+  "parentDistrictAdcode": "330304",
+  "center": [
+   120.6281,
+   27.98439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030459",
+  "name": "丽岙街道",
+  "parentDistrictAdcode": "330304",
+  "center": [
+   120.63804,
+   27.89771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030460",
+  "name": "泽雅镇",
+  "parentDistrictAdcode": "330304",
+  "center": [
+   120.48636,
+   28.0299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030461",
+  "name": "郭溪街道",
+  "parentDistrictAdcode": "330304",
+  "center": [
+   120.57353,
+   27.99164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030462",
+  "name": "三垟街道",
+  "parentDistrictAdcode": "330304",
+  "center": [
+   120.71949,
+   27.97988
+  ],
+  "radiusMeters": 3000
+ }
+]

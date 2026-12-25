@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "44142650",
+  "name": "石正镇",
+  "parentDistrictAdcode": "441426",
+  "center": [
+   115.828,
+   24.51198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142651",
+  "name": "八尺镇",
+  "parentDistrictAdcode": "441426",
+  "center": [
+   115.80919,
+   24.73828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142652",
+  "name": "仁居镇",
+  "parentDistrictAdcode": "441426",
+  "center": [
+   115.89308,
+   24.80888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142653",
+  "name": "东石镇",
+  "parentDistrictAdcode": "441426",
+  "center": [
+   115.95389,
+   24.6737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142654",
+  "name": "河头镇",
+  "parentDistrictAdcode": "441426",
+  "center": [
+   115.87797,
+   24.67728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142655",
+  "name": "差干镇",
+  "parentDistrictAdcode": "441426",
+  "center": [
+   115.96487,
+   24.88675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142656",
+  "name": "大柘镇",
+  "parentDistrictAdcode": "441426",
+  "center": [
+   115.89157,
+   24.56779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142657",
+  "name": "热柘镇",
+  "parentDistrictAdcode": "441426",
+  "center": [
+   115.98539,
+   24.53294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142658",
+  "name": "泗水镇",
+  "parentDistrictAdcode": "441426",
+  "center": [
+   116.03114,
+   24.75081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142659",
+  "name": "上举镇",
+  "parentDistrictAdcode": "441426",
+  "center": [
+   115.98969,
+   24.78508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142660",
+  "name": "中行镇",
+  "parentDistrictAdcode": "441426",
+  "center": [
+   115.82699,
+   24.66008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44142661",
+  "name": "长田镇",
+  "parentDistrictAdcode": "441426",
+  "center": [
+   115.97077,
+   24.4659
+  ],
+  "radiusMeters": 3000
+ }
+]

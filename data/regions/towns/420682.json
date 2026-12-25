@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "42068250",
+  "name": "袁冲乡",
+  "parentDistrictAdcode": "420682",
+  "center": [
+   111.73992,
+   32.52445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068251",
+  "name": "张集镇",
+  "parentDistrictAdcode": "420682",
+  "center": [
+   111.87339,
+   32.35366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068252",
+  "name": "仙人渡镇",
+  "parentDistrictAdcode": "420682",
+  "center": [
+   111.7198,
+   32.25441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068253",
+  "name": "光化街道",
+  "parentDistrictAdcode": "420682",
+  "center": [
+   111.68352,
+   32.3938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068254",
+  "name": "李楼镇",
+  "parentDistrictAdcode": "420682",
+  "center": [
+   111.6999,
+   32.36086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068255",
+  "name": "酂阳街道",
+  "parentDistrictAdcode": "420682",
+  "center": [
+   111.67733,
+   32.37323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068256",
+  "name": "孟楼镇",
+  "parentDistrictAdcode": "420682",
+  "center": [
+   111.8363,
+   32.52475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068257",
+  "name": "洪山嘴镇",
+  "parentDistrictAdcode": "420682",
+  "center": [
+   111.66727,
+   32.45102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068258",
+  "name": "薛集镇",
+  "parentDistrictAdcode": "420682",
+  "center": [
+   111.93515,
+   32.43647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42068259",
+  "name": "竹林桥镇",
+  "parentDistrictAdcode": "420682",
+  "center": [
+   111.86096,
+   32.44142
+  ],
+  "radiusMeters": 3000
+ }
+]

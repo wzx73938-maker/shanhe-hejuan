@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "33078450",
+  "name": "花街镇",
+  "parentDistrictAdcode": "330784",
+  "center": [
+   119.9721,
+   28.92029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078451",
+  "name": "舟山镇",
+  "parentDistrictAdcode": "330784",
+  "center": [
+   120.17994,
+   28.79946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078452",
+  "name": "象珠镇",
+  "parentDistrictAdcode": "330784",
+  "center": [
+   120.08165,
+   28.97618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078453",
+  "name": "石柱镇",
+  "parentDistrictAdcode": "330784",
+  "center": [
+   120.09615,
+   28.84342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078454",
+  "name": "龙山镇",
+  "parentDistrictAdcode": "330784",
+  "center": [
+   120.19011,
+   29.02124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078455",
+  "name": "古山镇",
+  "parentDistrictAdcode": "330784",
+  "center": [
+   120.16826,
+   28.98019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078456",
+  "name": "前仓镇",
+  "parentDistrictAdcode": "330784",
+  "center": [
+   120.09321,
+   28.79845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078457",
+  "name": "芝英镇",
+  "parentDistrictAdcode": "330784",
+  "center": [
+   120.14293,
+   28.93661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078458",
+  "name": "西溪镇",
+  "parentDistrictAdcode": "330784",
+  "center": [
+   120.23353,
+   29.00327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078459",
+  "name": "方岩镇",
+  "parentDistrictAdcode": "330784",
+  "center": [
+   120.16679,
+   28.95325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078460",
+  "name": "唐先镇",
+  "parentDistrictAdcode": "330784",
+  "center": [
+   120.1217,
+   29.02922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078461",
+  "name": "江南街道",
+  "parentDistrictAdcode": "330784",
+  "center": [
+   120.03914,
+   28.88597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078462",
+  "name": "东城街道",
+  "parentDistrictAdcode": "330784",
+  "center": [
+   120.06298,
+   28.88167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078463",
+  "name": "西城街道",
+  "parentDistrictAdcode": "330784",
+  "center": [
+   120.01921,
+   28.89617
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "23028150",
+  "name": "老莱镇",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   125.01269,
+   48.65902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028151",
+  "name": "拉哈镇",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   124.61654,
+   48.20481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028152",
+  "name": "兴旺鄂温克族乡",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   124.60584,
+   48.10753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028153",
+  "name": "讷南镇",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   125.16342,
+   48.42854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028154",
+  "name": "九井镇",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   125.36108,
+   48.45419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028155",
+  "name": "克山农场",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   125.38943,
+   48.30409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028156",
+  "name": "长发镇",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   124.94387,
+   48.33741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028157",
+  "name": "同心乡",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   124.97187,
+   48.2099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028158",
+  "name": "通南镇",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   125.02007,
+   48.14127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028159",
+  "name": "学田镇",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   124.80597,
+   48.686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028160",
+  "name": "二克浅镇",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   124.58165,
+   48.48107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028161",
+  "name": "和盛乡",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   124.85474,
+   48.06274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028162",
+  "name": "孔国乡",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   125.18031,
+   48.52525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028163",
+  "name": "六合镇",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   124.69482,
+   48.34661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028164",
+  "name": "龙河镇",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   125.43061,
+   48.54955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028165",
+  "name": "通江街道",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   124.87511,
+   48.48825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028166",
+  "name": "同义镇",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   124.79984,
+   48.18787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028167",
+  "name": "雨亭街道",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   124.88477,
+   48.47525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23028168",
+  "name": "红五月农场",
+  "parentDistrictAdcode": "230281",
+  "center": [
+   125.51686,
+   48.71851
+  ],
+  "radiusMeters": 3000
+ }
+]

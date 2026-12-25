@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "43312650",
+  "name": "断龙山镇",
+  "parentDistrictAdcode": "433126",
+  "center": [
+   109.81523,
+   28.67997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312651",
+  "name": "高峰镇",
+  "parentDistrictAdcode": "433126",
+  "center": [
+   110.1833,
+   28.66307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312652",
+  "name": "默戎镇",
+  "parentDistrictAdcode": "433126",
+  "center": [
+   109.85245,
+   28.48542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312653",
+  "name": "坪坝镇",
+  "parentDistrictAdcode": "433126",
+  "center": [
+   109.94843,
+   28.41325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312654",
+  "name": "红石林镇",
+  "parentDistrictAdcode": "433126",
+  "center": [
+   109.88149,
+   28.70705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312655",
+  "name": "山枣",
+  "parentDistrictAdcode": "433126",
+  "center": [
+   110.10271,
+   28.47495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312656",
+  "name": "双溪",
+  "parentDistrictAdcode": "433126",
+  "center": [
+   109.88521,
+   28.61141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312657",
+  "name": "高望界",
+  "parentDistrictAdcode": "433126",
+  "center": [
+   110.08788,
+   28.65563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312658",
+  "name": "古阳镇",
+  "parentDistrictAdcode": "433126",
+  "center": [
+   109.94983,
+   28.61585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312659",
+  "name": "岩头寨村",
+  "parentDistrictAdcode": "433126",
+  "center": [
+   110.10409,
+   28.59711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312660",
+  "name": "河蓬",
+  "parentDistrictAdcode": "433126",
+  "center": [
+   110.0264,
+   28.49055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312661",
+  "name": "岩头寨镇",
+  "parentDistrictAdcode": "433126",
+  "center": [
+   110.06003,
+   28.56203
+  ],
+  "radiusMeters": 3000
+ }
+]

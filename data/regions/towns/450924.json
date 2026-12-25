@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "45092450",
+  "name": "石南镇",
+  "parentDistrictAdcode": "450924",
+  "center": [
+   109.87556,
+   22.74215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092451",
+  "name": "山心镇",
+  "parentDistrictAdcode": "450924",
+  "center": [
+   109.87579,
+   22.82299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092452",
+  "name": "洛阳镇",
+  "parentDistrictAdcode": "450924",
+  "center": [
+   109.99175,
+   22.86632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092453",
+  "name": "城隍镇",
+  "parentDistrictAdcode": "450924",
+  "center": [
+   109.73908,
+   22.60107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092454",
+  "name": "葵阳镇",
+  "parentDistrictAdcode": "450924",
+  "center": [
+   109.83179,
+   22.71998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092455",
+  "name": "北市镇",
+  "parentDistrictAdcode": "450924",
+  "center": [
+   110.08852,
+   22.9363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092456",
+  "name": "卖酒镇",
+  "parentDistrictAdcode": "450924",
+  "center": [
+   110.08275,
+   22.76894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092457",
+  "name": "龙安镇",
+  "parentDistrictAdcode": "450924",
+  "center": [
+   110.01883,
+   22.73136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092458",
+  "name": "小平山镇",
+  "parentDistrictAdcode": "450924",
+  "center": [
+   110.07652,
+   22.81843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092459",
+  "name": "大平山镇",
+  "parentDistrictAdcode": "450924",
+  "center": [
+   109.95473,
+   22.67669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092460",
+  "name": "蒲塘镇",
+  "parentDistrictAdcode": "450924",
+  "center": [
+   109.96774,
+   22.90402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092461",
+  "name": "沙塘镇",
+  "parentDistrictAdcode": "450924",
+  "center": [
+   109.86613,
+   22.92198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45092462",
+  "name": "高峰镇",
+  "parentDistrictAdcode": "450924",
+  "center": [
+   109.88128,
+   22.982
+  ],
+  "radiusMeters": 3000
+ }
+]

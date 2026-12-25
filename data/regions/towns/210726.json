@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "21072650",
+  "name": "大虎山街道",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.15325,
+   41.61908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072651",
+  "name": "励家镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.35794,
+   41.73636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072652",
+  "name": "绕阳河镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.46721,
+   41.79318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072653",
+  "name": "辽宁省锦州市小东种畜场",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.34115,
+   42.03129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072654",
+  "name": "新立屯镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.16796,
+   42.0067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072655",
+  "name": "新兴镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.43855,
+   41.63781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072656",
+  "name": "常兴镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.28207,
+   41.65647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072657",
+  "name": "芳山镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.07369,
+   41.90304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072658",
+  "name": "白厂门镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   121.8781,
+   41.83033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072659",
+  "name": "姜屯镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.42249,
+   41.70635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072660",
+  "name": "胡家镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.2042,
+   41.76677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072661",
+  "name": "无梁殿镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.27199,
+   41.88311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072662",
+  "name": "英城子乡",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.29018,
+   42.01078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072663",
+  "name": "薛屯乡",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.18178,
+   41.88466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072664",
+  "name": "半拉门镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.44634,
+   41.86287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072665",
+  "name": "八道壕镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   121.99177,
+   41.81999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072666",
+  "name": "段家乡",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.07311,
+   41.59751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072667",
+  "name": "太和镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.09189,
+   41.81053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072668",
+  "name": "四家子镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.23016,
+   41.55457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072669",
+  "name": "大兴乡",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.34892,
+   41.65086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072670",
+  "name": "镇安镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.13624,
+   41.71157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072671",
+  "name": "小东镇",
+  "parentDistrictAdcode": "210726",
+  "center": [
+   122.34287,
+   42.03231
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "14080250",
+  "name": "大渠街道",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   110.95155,
+   35.0257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080251",
+  "name": "解州镇",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   110.85646,
+   34.91107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080252",
+  "name": "龙居镇",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   110.88045,
+   34.99143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080253",
+  "name": "姚孟街道",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   110.96963,
+   35.0788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080254",
+  "name": "席张乡",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   110.75653,
+   34.88979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080255",
+  "name": "王范乡",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   111.04572,
+   35.20191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080256",
+  "name": "陶村镇",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   111.06503,
+   35.12931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080257",
+  "name": "冯村乡",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   110.99776,
+   35.18059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080258",
+  "name": "金井乡",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   110.79554,
+   34.99297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080259",
+  "name": "泓芝驿镇",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   110.87806,
+   35.18195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080260",
+  "name": "上郭乡",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   110.96013,
+   35.23729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080261",
+  "name": "三路里镇",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   110.983,
+   35.26785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080262",
+  "name": "上王乡",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   111.04398,
+   35.27741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080263",
+  "name": "北相镇",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   110.93455,
+   35.14319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080264",
+  "name": "东郭镇",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   111.1401,
+   35.02528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080265",
+  "name": "安邑街道",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   111.04495,
+   35.06009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080266",
+  "name": "北城街道",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   110.98447,
+   35.04275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080267",
+  "name": "东城街道",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   111.01768,
+   35.02873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080268",
+  "name": "南城街道",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   110.99842,
+   35.00685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080269",
+  "name": "西城街道",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   110.97121,
+   35.00664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14080270",
+  "name": "中城街道",
+  "parentDistrictAdcode": "140802",
+  "center": [
+   110.99215,
+   35.02345
+  ],
+  "radiusMeters": 3000
+ }
+]

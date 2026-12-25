@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "62010550",
+  "name": "十里店街道",
+  "parentDistrictAdcode": "620105",
+  "center": [
+   103.76085,
+   36.09085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010551",
+  "name": "沙井驿街道",
+  "parentDistrictAdcode": "620105",
+  "center": [
+   103.62623,
+   36.14843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010552",
+  "name": "刘家堡街道",
+  "parentDistrictAdcode": "620105",
+  "center": [
+   103.69547,
+   36.10732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010553",
+  "name": "银滩路街道",
+  "parentDistrictAdcode": "620105",
+  "center": [
+   103.70811,
+   36.10301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010554",
+  "name": "孔家崖街道",
+  "parentDistrictAdcode": "620105",
+  "center": [
+   103.72291,
+   36.09877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010555",
+  "name": "安宁西路街道",
+  "parentDistrictAdcode": "620105",
+  "center": [
+   103.71017,
+   36.10608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010556",
+  "name": "培黎街道",
+  "parentDistrictAdcode": "620105",
+  "center": [
+   103.74485,
+   36.09835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010557",
+  "name": "安宁堡街道",
+  "parentDistrictAdcode": "620105",
+  "center": [
+   103.68453,
+   36.12672
+  ],
+  "radiusMeters": 3000
+ }
+]

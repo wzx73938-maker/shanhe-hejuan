@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "35050550",
+  "name": "界山鎮",
+  "parentDistrictAdcode": "350505",
+  "center": [
+   118.86583,
+   25.22162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050551",
+  "name": "南埔镇",
+  "parentDistrictAdcode": "350505",
+  "center": [
+   118.91218,
+   25.17839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050552",
+  "name": "前黄镇",
+  "parentDistrictAdcode": "350505",
+  "center": [
+   118.86597,
+   25.12837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050553",
+  "name": "山腰街道",
+  "parentDistrictAdcode": "350505",
+  "center": [
+   118.90662,
+   25.12654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050554",
+  "name": "峰尾镇",
+  "parentDistrictAdcode": "350505",
+  "center": [
+   118.95012,
+   25.11801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050555",
+  "name": "后龙镇",
+  "parentDistrictAdcode": "350505",
+  "center": [
+   118.93884,
+   25.14132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35050556",
+  "name": "涂岭镇",
+  "parentDistrictAdcode": "350505",
+  "center": [
+   118.84343,
+   25.1766
+  ],
+  "radiusMeters": 3000
+ }
+]

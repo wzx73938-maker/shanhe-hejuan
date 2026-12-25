@@ -1,0 +1,282 @@
+[
+ {
+  "adcode": "34180250",
+  "name": "沈村镇",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.85926,
+   31.0507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180251",
+  "name": "古泉镇",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.65215,
+   31.03017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180252",
+  "name": "寒亭镇",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.55346,
+   30.91632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180253",
+  "name": "文昌镇",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.50016,
+   30.90051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180254",
+  "name": "杨柳镇",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.61896,
+   30.83444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180255",
+  "name": "洪林镇",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.98711,
+   30.97748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180256",
+  "name": "狸桥镇",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.92376,
+   31.21395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180257",
+  "name": "朱桥乡",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.79328,
+   31.11306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180258",
+  "name": "溪口镇",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.71534,
+   30.6763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180259",
+  "name": "孙埠镇",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.88797,
+   30.89768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180260",
+  "name": "水东镇",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.96068,
+   30.78705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180261",
+  "name": "向阳",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.86932,
+   30.89112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180262",
+  "name": "新田镇",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.76957,
+   30.75155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180263",
+  "name": "周王镇",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.68595,
+   30.75971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180264",
+  "name": "水阳镇",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.78635,
+   31.22436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180265",
+  "name": "天湖街道",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.59167,
+   30.91966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180266",
+  "name": "双桥",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.81743,
+   30.95714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180267",
+  "name": "鳌峰街道",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.75535,
+   30.93734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180268",
+  "name": "西林街道",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.74156,
+   30.94051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180269",
+  "name": "澄江街道",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.75494,
+   30.95193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180270",
+  "name": "济川街道",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.76754,
+   30.94546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180271",
+  "name": "飞彩街道",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.7309,
+   30.95224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180272",
+  "name": "金坝",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.68011,
+   30.87963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180273",
+  "name": "五星乡",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.78749,
+   31.0071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180274",
+  "name": "养贤乡",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.71982,
+   31.0843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180275",
+  "name": "黄渡乡",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.85282,
+   30.79195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180276",
+  "name": "敬亭山街道",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.74459,
+   30.97165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34180277",
+  "name": "南湖戒毒所",
+  "parentDistrictAdcode": "341802",
+  "center": [
+   118.8689,
+   31.01158
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "14012150",
+  "name": "东于镇",
+  "parentDistrictAdcode": "140121",
+  "center": [
+   112.26744,
+   37.59927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012151",
+  "name": "马峪乡",
+  "parentDistrictAdcode": "140121",
+  "center": [
+   112.31284,
+   37.62185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012152",
+  "name": "西谷乡",
+  "parentDistrictAdcode": "140121",
+  "center": [
+   112.40665,
+   37.57265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012153",
+  "name": "柳杜乡",
+  "parentDistrictAdcode": "140121",
+  "center": [
+   112.33042,
+   37.52421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012154",
+  "name": "孟封镇",
+  "parentDistrictAdcode": "140121",
+  "center": [
+   112.40064,
+   37.49294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012155",
+  "name": "集义乡",
+  "parentDistrictAdcode": "140121",
+  "center": [
+   112.56823,
+   37.54921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012156",
+  "name": "王答乡",
+  "parentDistrictAdcode": "140121",
+  "center": [
+   112.48251,
+   37.59404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14012157",
+  "name": "徐沟镇",
+  "parentDistrictAdcode": "140121",
+  "center": [
+   112.5124,
+   37.55855
+  ],
+  "radiusMeters": 3000
+ }
+]

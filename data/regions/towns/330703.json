@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "33070350",
+  "name": "岭下镇",
+  "parentDistrictAdcode": "330703",
+  "center": [
+   119.76627,
+   29.05272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33070351",
+  "name": "江东镇",
+  "parentDistrictAdcode": "330703",
+  "center": [
+   119.74428,
+   29.0444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33070352",
+  "name": "澧浦镇",
+  "parentDistrictAdcode": "330703",
+  "center": [
+   119.80952,
+   29.10265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33070353",
+  "name": "源东乡",
+  "parentDistrictAdcode": "330703",
+  "center": [
+   119.82253,
+   29.26845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33070354",
+  "name": "孝顺镇",
+  "parentDistrictAdcode": "330703",
+  "center": [
+   119.87342,
+   29.17645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33070355",
+  "name": "曹宅镇",
+  "parentDistrictAdcode": "330703",
+  "center": [
+   119.75403,
+   29.19597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33070356",
+  "name": "傅村镇",
+  "parentDistrictAdcode": "330703",
+  "center": [
+   119.89694,
+   29.23143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33070357",
+  "name": "赤松镇",
+  "parentDistrictAdcode": "330703",
+  "center": [
+   119.69878,
+   29.14597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33070358",
+  "name": "塘雅镇",
+  "parentDistrictAdcode": "330703",
+  "center": [
+   119.79492,
+   29.16034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33070359",
+  "name": "多湖街道",
+  "parentDistrictAdcode": "330703",
+  "center": [
+   119.68662,
+   29.09246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33070360",
+  "name": "东孝街道",
+  "parentDistrictAdcode": "330703",
+  "center": [
+   119.68657,
+   29.11287
+  ],
+  "radiusMeters": 3000
+ }
+]

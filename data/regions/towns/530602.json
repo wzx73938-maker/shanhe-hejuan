@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "53060250",
+  "name": "永丰镇",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.66859,
+   27.2485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060251",
+  "name": "苏甲乡",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.4813,
+   27.49188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060252",
+  "name": "小龙洞乡",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.81625,
+   27.34312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060253",
+  "name": "守望回族乡",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.74901,
+   27.26292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060254",
+  "name": "布嘎回族乡",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.70763,
+   27.1962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060255",
+  "name": "旧圃镇",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.65787,
+   27.38465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060256",
+  "name": "乐居镇",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.5928,
+   27.37332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060257",
+  "name": "苏家院镇",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.57823,
+   27.32121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060258",
+  "name": "靖安镇",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.75478,
+   27.55024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060259",
+  "name": "盘河镇",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.86751,
+   27.53197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060260",
+  "name": "凤凰街道",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.69805,
+   27.30764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060261",
+  "name": "龙泉街道",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.72083,
+   27.34286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060262",
+  "name": "太平街道",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.73771,
+   27.34177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060263",
+  "name": "北闸街道",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.76613,
+   27.4189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060264",
+  "name": "青岗岭乡",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.74085,
+   27.5227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060265",
+  "name": "大山包镇",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.31171,
+   27.40742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060266",
+  "name": "炎山镇",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.21422,
+   27.47362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060267",
+  "name": "大寨子乡",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.26498,
+   27.51773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060268",
+  "name": "洒渔镇",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.61989,
+   27.44673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53060269",
+  "name": "田坝乡",
+  "parentDistrictAdcode": "530602",
+  "center": [
+   103.17843,
+   27.41767
+  ],
+  "radiusMeters": 3000
+ }
+]

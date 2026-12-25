@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "52060350",
+  "name": "茶店街道",
+  "parentDistrictAdcode": "520603",
+  "center": [
+   109.1417,
+   27.58546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060351",
+  "name": "谢桥街道",
+  "parentDistrictAdcode": "520603",
+  "center": [
+   109.18149,
+   27.67789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060352",
+  "name": "大坪乡",
+  "parentDistrictAdcode": "520603",
+  "center": [
+   108.96033,
+   27.55376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060353",
+  "name": "鱼塘乡",
+  "parentDistrictAdcode": "520603",
+  "center": [
+   109.0629,
+   27.54272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060354",
+  "name": "万山镇",
+  "parentDistrictAdcode": "520603",
+  "center": [
+   109.21054,
+   27.51991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060355",
+  "name": "高楼坪乡",
+  "parentDistrictAdcode": "520603",
+  "center": [
+   109.18238,
+   27.48981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060356",
+  "name": "黄道乡",
+  "parentDistrictAdcode": "520603",
+  "center": [
+   109.27454,
+   27.47524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060357",
+  "name": "下溪乡",
+  "parentDistrictAdcode": "520603",
+  "center": [
+   109.33663,
+   27.55429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060358",
+  "name": "敖寨乡",
+  "parentDistrictAdcode": "520603",
+  "center": [
+   109.27266,
+   27.584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52060359",
+  "name": "丹都街道",
+  "parentDistrictAdcode": "520603",
+  "center": [
+   109.16525,
+   27.66536
+  ],
+  "radiusMeters": 3000
+ }
+]

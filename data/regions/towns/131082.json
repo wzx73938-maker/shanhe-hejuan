@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "13108250",
+  "name": "李旗庄镇",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   117.00724,
+   39.97239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108251",
+  "name": "高楼镇",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   116.87245,
+   40.00233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108252",
+  "name": "鼎盛东街道",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   117.08994,
+   39.98265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108253",
+  "name": "燕郊镇",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   116.80956,
+   39.9451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108254",
+  "name": "泃阳西街道",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   117.05849,
+   39.98574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108255",
+  "name": "皇庄镇",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   117.07988,
+   39.88587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108256",
+  "name": "黄土庄镇",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   117.09992,
+   40.00163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108257",
+  "name": "新集镇",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   117.18552,
+   39.8606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108258",
+  "name": "齐心庄镇",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   116.94377,
+   39.98605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108259",
+  "name": "杨庄镇",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   117.08627,
+   39.93525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108260",
+  "name": "泃阳镇",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   117.06762,
+   39.98669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108261",
+  "name": "段甲岭镇",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   117.16444,
+   40.00127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108262",
+  "name": "迎宾北路街道",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   116.8136,
+   39.94734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108263",
+  "name": "燕顺路街道",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   116.79374,
+   39.9901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108264",
+  "name": "行宫东街道",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   116.8398,
+   39.95233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108265",
+  "name": "康城街道",
+  "parentDistrictAdcode": "131082",
+  "center": [
+   116.82618,
+   39.9193
+  ],
+  "radiusMeters": 3000
+ }
+]

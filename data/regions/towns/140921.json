@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "14092150",
+  "name": "河边镇",
+  "parentDistrictAdcode": "140921",
+  "center": [
+   113.10478,
+   38.59193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092151",
+  "name": "蒋村镇",
+  "parentDistrictAdcode": "140921",
+  "center": [
+   113.04139,
+   38.53095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092152",
+  "name": "宏道镇",
+  "parentDistrictAdcode": "140921",
+  "center": [
+   113.02631,
+   38.61471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092153",
+  "name": "季庄镇",
+  "parentDistrictAdcode": "140921",
+  "center": [
+   112.96751,
+   38.58447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092154",
+  "name": "神山乡",
+  "parentDistrictAdcode": "140921",
+  "center": [
+   113.02117,
+   38.53304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092155",
+  "name": "南王乡",
+  "parentDistrictAdcode": "140921",
+  "center": [
+   112.9825,
+   38.43398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092156",
+  "name": "受禄乡",
+  "parentDistrictAdcode": "140921",
+  "center": [
+   112.87745,
+   38.55941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14092157",
+  "name": "晋昌镇",
+  "parentDistrictAdcode": "140921",
+  "center": [
+   112.97117,
+   38.48551
+  ],
+  "radiusMeters": 3000
+ }
+]

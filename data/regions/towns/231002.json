@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "23100250",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "231002",
+  "center": [
+   129.66189,
+   44.51649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100251",
+  "name": "长安街道",
+  "parentDistrictAdcode": "231002",
+  "center": [
+   129.63608,
+   44.58195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100252",
+  "name": "七星街道",
+  "parentDistrictAdcode": "231002",
+  "center": [
+   129.62049,
+   44.58808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100253",
+  "name": "五星街道",
+  "parentDistrictAdcode": "231002",
+  "center": [
+   129.6442,
+   44.58241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100254",
+  "name": "新安街道",
+  "parentDistrictAdcode": "231002",
+  "center": [
+   129.62604,
+   44.57867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100255",
+  "name": "振兴街道",
+  "parentDistrictAdcode": "231002",
+  "center": [
+   129.61719,
+   44.5413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100256",
+  "name": "东兴街道",
+  "parentDistrictAdcode": "231002",
+  "center": [
+   129.64803,
+   44.55522
+  ],
+  "radiusMeters": 3000
+ }
+]

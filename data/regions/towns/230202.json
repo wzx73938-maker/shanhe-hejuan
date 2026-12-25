@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "23020250",
+  "name": "彩虹街道",
+  "parentDistrictAdcode": "230202",
+  "center": [
+   123.95439,
+   47.32741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020251",
+  "name": "大民街道",
+  "parentDistrictAdcode": "230202",
+  "center": [
+   123.91809,
+   47.27405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020252",
+  "name": "湖滨街道",
+  "parentDistrictAdcode": "230202",
+  "center": [
+   123.91784,
+   47.34175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020253",
+  "name": "江安街道",
+  "parentDistrictAdcode": "230202",
+  "center": [
+   123.91703,
+   47.32432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020254",
+  "name": "南航街道",
+  "parentDistrictAdcode": "230202",
+  "center": [
+   123.94235,
+   47.31089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020255",
+  "name": "五龙街道",
+  "parentDistrictAdcode": "230202",
+  "center": [
+   123.94493,
+   47.3412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020256",
+  "name": "正阳街道",
+  "parentDistrictAdcode": "230202",
+  "center": [
+   123.9603,
+   47.33987
+  ],
+  "radiusMeters": 3000
+ }
+]

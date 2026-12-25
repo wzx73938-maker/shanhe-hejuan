@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "36028150",
+  "name": "镇桥镇",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.04072,
+   28.89517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028151",
+  "name": "乐港镇",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.10684,
+   28.94744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028152",
+  "name": "临港镇",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.31351,
+   29.02607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028153",
+  "name": "高家镇",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.34154,
+   28.99228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028154",
+  "name": "洪岩镇",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.4684,
+   29.03717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028155",
+  "name": "鸬鹚乡",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.30955,
+   28.89556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028156",
+  "name": "洺口镇",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.43605,
+   28.91569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028157",
+  "name": "双田镇",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.1611,
+   29.05378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028158",
+  "name": "塔前镇",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.08814,
+   29.0598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028159",
+  "name": "浯口镇",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.24439,
+   28.97768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028160",
+  "name": "涌山镇",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.32019,
+   29.14696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028161",
+  "name": "十里岗镇",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.50067,
+   28.86915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028162",
+  "name": "众埠镇",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.29944,
+   28.84506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028163",
+  "name": "礼林镇",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.16884,
+   28.8614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028164",
+  "name": "后港街道",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.12186,
+   28.98344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028165",
+  "name": "接渡街道",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.16703,
+   28.95347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028166",
+  "name": "塔山街道",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.12736,
+   28.94349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028167",
+  "name": "洎阳街道",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.12949,
+   28.96534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028168",
+  "name": "乐平工业园区",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.1433,
+   28.91515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028169",
+  "name": "农业高新园",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.207,
+   28.97546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028170",
+  "name": "观峰",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   116.97694,
+   28.8946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36028171",
+  "name": "墈上",
+  "parentDistrictAdcode": "360281",
+  "center": [
+   117.12784,
+   28.9416
+  ],
+  "radiusMeters": 3000
+ }
+]

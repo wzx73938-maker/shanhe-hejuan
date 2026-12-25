@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "41042550",
+  "name": "安良镇",
+  "parentDistrictAdcode": "410425",
+  "center": [
+   113.26636,
+   34.04273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042551",
+  "name": "王集乡",
+  "parentDistrictAdcode": "410425",
+  "center": [
+   113.27648,
+   33.96251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042552",
+  "name": "白庙乡",
+  "parentDistrictAdcode": "410425",
+  "center": [
+   113.24763,
+   34.00019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042553",
+  "name": "长桥镇",
+  "parentDistrictAdcode": "410425",
+  "center": [
+   113.36018,
+   33.93995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042554",
+  "name": "冢头镇",
+  "parentDistrictAdcode": "410425",
+  "center": [
+   113.35543,
+   33.98665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042555",
+  "name": "堂街镇",
+  "parentDistrictAdcode": "410425",
+  "center": [
+   113.31817,
+   33.89718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042556",
+  "name": "李口镇",
+  "parentDistrictAdcode": "410425",
+  "center": [
+   113.32423,
+   33.82945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042557",
+  "name": "黄道镇",
+  "parentDistrictAdcode": "410425",
+  "center": [
+   113.16476,
+   34.06463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042558",
+  "name": "茨芭镇",
+  "parentDistrictAdcode": "410425",
+  "center": [
+   113.06218,
+   34.07964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042559",
+  "name": "薛店镇",
+  "parentDistrictAdcode": "410425",
+  "center": [
+   113.08987,
+   34.0126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042560",
+  "name": "广阔天地乡",
+  "parentDistrictAdcode": "410425",
+  "center": [
+   113.17321,
+   33.9662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042561",
+  "name": "渣园乡",
+  "parentDistrictAdcode": "410425",
+  "center": [
+   113.15607,
+   33.98374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042562",
+  "name": "姚庄乡",
+  "parentDistrictAdcode": "410425",
+  "center": [
+   113.27908,
+   33.87354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042563",
+  "name": "东城街道",
+  "parentDistrictAdcode": "410425",
+  "center": [
+   113.24484,
+   33.96891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042564",
+  "name": "龙山街道",
+  "parentDistrictAdcode": "410425",
+  "center": [
+   113.2126,
+   33.97209
+  ],
+  "radiusMeters": 3000
+ }
+]

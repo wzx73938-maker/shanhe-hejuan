@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "32120450",
+  "name": "张甸镇",
+  "parentDistrictAdcode": "321204",
+  "center": [
+   120.05645,
+   32.40226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120451",
+  "name": "梁徐街道",
+  "parentDistrictAdcode": "321204",
+  "center": [
+   120.12165,
+   32.46758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120452",
+  "name": "白米镇",
+  "parentDistrictAdcode": "321204",
+  "center": [
+   120.2565,
+   32.50458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120453",
+  "name": "蒋垛镇",
+  "parentDistrictAdcode": "321204",
+  "center": [
+   120.24573,
+   32.36404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120454",
+  "name": "顾高镇",
+  "parentDistrictAdcode": "321204",
+  "center": [
+   120.16821,
+   32.36266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120455",
+  "name": "溱潼镇",
+  "parentDistrictAdcode": "321204",
+  "center": [
+   120.0828,
+   32.64222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120456",
+  "name": "兴泰",
+  "parentDistrictAdcode": "321204",
+  "center": [
+   120.08217,
+   32.68201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120457",
+  "name": "俞垛镇",
+  "parentDistrictAdcode": "321204",
+  "center": [
+   120.02279,
+   32.63656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120458",
+  "name": "淤溪镇",
+  "parentDistrictAdcode": "321204",
+  "center": [
+   120.0046,
+   32.57556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120459",
+  "name": "娄庄镇",
+  "parentDistrictAdcode": "321204",
+  "center": [
+   120.22365,
+   32.55693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120460",
+  "name": "天目山街道",
+  "parentDistrictAdcode": "321204",
+  "center": [
+   120.15421,
+   32.51463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120461",
+  "name": "罗塘街道",
+  "parentDistrictAdcode": "321204",
+  "center": [
+   120.14525,
+   32.49191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120462",
+  "name": "三水街道",
+  "parentDistrictAdcode": "321204",
+  "center": [
+   120.10717,
+   32.50624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120463",
+  "name": "大𫭢镇",
+  "parentDistrictAdcode": "321204",
+  "center": [
+   120.23863,
+   32.4335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32120464",
+  "name": "太宇",
+  "parentDistrictAdcode": "321204",
+  "center": [
+   120.15807,
+   32.47766
+  ],
+  "radiusMeters": 3000
+ }
+]

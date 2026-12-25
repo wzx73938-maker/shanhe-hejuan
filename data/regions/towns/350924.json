@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "35092450",
+  "name": "武曲镇",
+  "parentDistrictAdcode": "350924",
+  "center": [
+   119.57014,
+   27.2302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092451",
+  "name": "凤阳镇",
+  "parentDistrictAdcode": "350924",
+  "center": [
+   119.47213,
+   27.22268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092452",
+  "name": "南阳镇",
+  "parentDistrictAdcode": "350924",
+  "center": [
+   119.59492,
+   27.39239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092453",
+  "name": "清源镇",
+  "parentDistrictAdcode": "350924",
+  "center": [
+   119.49571,
+   27.39997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092454",
+  "name": "竹管垅乡",
+  "parentDistrictAdcode": "350924",
+  "center": [
+   119.56728,
+   27.33806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092455",
+  "name": "芹洋乡",
+  "parentDistrictAdcode": "350924",
+  "center": [
+   119.39668,
+   27.38221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092456",
+  "name": "平溪镇",
+  "parentDistrictAdcode": "350924",
+  "center": [
+   119.33033,
+   27.33845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092457",
+  "name": "鳌阳镇",
+  "parentDistrictAdcode": "350924",
+  "center": [
+   119.50633,
+   27.45743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092458",
+  "name": "大安乡",
+  "parentDistrictAdcode": "350924",
+  "center": [
+   119.52278,
+   27.50629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092459",
+  "name": "坑底乡",
+  "parentDistrictAdcode": "350924",
+  "center": [
+   119.52182,
+   27.58399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092460",
+  "name": "犀溪镇",
+  "parentDistrictAdcode": "350924",
+  "center": [
+   119.64216,
+   27.45808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092461",
+  "name": "下党乡",
+  "parentDistrictAdcode": "350924",
+  "center": [
+   119.31114,
+   27.41086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092462",
+  "name": "托溪乡",
+  "parentDistrictAdcode": "350924",
+  "center": [
+   119.36873,
+   27.44209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35092463",
+  "name": "斜滩镇",
+  "parentDistrictAdcode": "350924",
+  "center": [
+   119.53635,
+   27.31617
+  ],
+  "radiusMeters": 3000
+ }
+]

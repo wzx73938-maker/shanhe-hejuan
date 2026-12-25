@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "44078450",
+  "name": "竹树坡",
+  "parentDistrictAdcode": "440784",
+  "center": [
+   112.98718,
+   22.78098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078451",
+  "name": "双合镇",
+  "parentDistrictAdcode": "440784",
+  "center": [
+   112.52896,
+   22.65677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078452",
+  "name": "宅梧镇",
+  "parentDistrictAdcode": "440784",
+  "center": [
+   112.63471,
+   22.61595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078453",
+  "name": "龙口镇",
+  "parentDistrictAdcode": "440784",
+  "center": [
+   112.91193,
+   22.76736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078454",
+  "name": "沙坪街道",
+  "parentDistrictAdcode": "440784",
+  "center": [
+   112.98093,
+   22.78106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078455",
+  "name": "桃源镇",
+  "parentDistrictAdcode": "440784",
+  "center": [
+   112.93152,
+   22.73075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078456",
+  "name": "鹤城镇",
+  "parentDistrictAdcode": "440784",
+  "center": [
+   112.82358,
+   22.63348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078457",
+  "name": "址山镇",
+  "parentDistrictAdcode": "440784",
+  "center": [
+   112.786,
+   22.51679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078458",
+  "name": "古劳镇",
+  "parentDistrictAdcode": "440784",
+  "center": [
+   112.95224,
+   22.82578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078459",
+  "name": "雅瑶镇",
+  "parentDistrictAdcode": "440784",
+  "center": [
+   113.00844,
+   22.71298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078460",
+  "name": "共和镇",
+  "parentDistrictAdcode": "440784",
+  "center": [
+   112.8835,
+   22.5802
+  ],
+  "radiusMeters": 3000
+ }
+]

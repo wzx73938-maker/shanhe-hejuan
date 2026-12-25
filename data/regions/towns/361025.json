@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "36102550",
+  "name": "谷岗乡",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   116.00607,
+   27.38088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102551",
+  "name": "山砀镇",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   115.80628,
+   27.62834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102552",
+  "name": "增田镇",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   115.84676,
+   27.35377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102553",
+  "name": "牛田镇",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   115.72725,
+   27.29963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102554",
+  "name": "公溪镇",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   115.90794,
+   27.65865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102555",
+  "name": "龚坊镇",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   115.75731,
+   27.59
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102556",
+  "name": "戴坊镇",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   115.71364,
+   27.54892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102557",
+  "name": "鳌溪镇",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   115.84154,
+   27.4199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102558",
+  "name": "金竹乡",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   115.93912,
+   27.11011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102559",
+  "name": "罗陂乡",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   115.7086,
+   27.14581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102560",
+  "name": "湖坪乡",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   115.75418,
+   27.18877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102561",
+  "name": "南村乡",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   115.92557,
+   27.30889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102562",
+  "name": "湖溪乡",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   115.82625,
+   27.53159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102563",
+  "name": "万崇镇",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   115.71014,
+   27.21122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102564",
+  "name": "招携镇",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   115.88189,
+   27.16442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102565",
+  "name": "流坑镇",
+  "parentDistrictAdcode": "361025",
+  "center": [
+   115.77552,
+   27.26406
+  ],
+  "radiusMeters": 3000
+ }
+]

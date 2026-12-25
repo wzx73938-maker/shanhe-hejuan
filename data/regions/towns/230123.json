@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "23012350",
+  "name": "达连河镇",
+  "parentDistrictAdcode": "230123",
+  "center": [
+   129.41569,
+   46.17346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012351",
+  "name": "迎兰乡 영란향",
+  "parentDistrictAdcode": "230123",
+  "center": [
+   129.55378,
+   46.34404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012352",
+  "name": "江湾镇",
+  "parentDistrictAdcode": "230123",
+  "center": [
+   129.61804,
+   46.16042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012353",
+  "name": "三道岗镇",
+  "parentDistrictAdcode": "230123",
+  "center": [
+   130.10843,
+   46.11732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012354",
+  "name": "道台桥镇",
+  "parentDistrictAdcode": "230123",
+  "center": [
+   129.85051,
+   46.19894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012355",
+  "name": "团山子乡",
+  "parentDistrictAdcode": "230123",
+  "center": [
+   129.91233,
+   46.31623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012356",
+  "name": "宏克力镇",
+  "parentDistrictAdcode": "230123",
+  "center": [
+   129.85013,
+   46.57781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012357",
+  "name": "愚公乡",
+  "parentDistrictAdcode": "230123",
+  "center": [
+   130.05383,
+   46.43126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012358",
+  "name": "依兰农场",
+  "parentDistrictAdcode": "230123",
+  "center": [
+   129.56134,
+   46.41765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012359",
+  "name": "依兰县林业局",
+  "parentDistrictAdcode": "230123",
+  "center": [
+   129.52714,
+   45.99382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012360",
+  "name": "松花江农场",
+  "parentDistrictAdcode": "230123",
+  "center": [
+   129.4402,
+   46.29648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012361",
+  "name": "依兰镇",
+  "parentDistrictAdcode": "230123",
+  "center": [
+   129.56534,
+   46.31098
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "21050250",
+  "name": "桥头",
+  "parentDistrictAdcode": "210502",
+  "center": [
+   123.72815,
+   41.21432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050251",
+  "name": "北台",
+  "parentDistrictAdcode": "210502",
+  "center": [
+   123.64548,
+   41.22561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050252",
+  "name": "崔东街道",
+  "parentDistrictAdcode": "210502",
+  "center": [
+   123.77578,
+   41.28384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050253",
+  "name": "东明街道",
+  "parentDistrictAdcode": "210502",
+  "center": [
+   123.77755,
+   41.29578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050254",
+  "name": "工人街道",
+  "parentDistrictAdcode": "210502",
+  "center": [
+   123.76884,
+   41.27755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050255",
+  "name": "南地街道",
+  "parentDistrictAdcode": "210502",
+  "center": [
+   123.74866,
+   41.28338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050256",
+  "name": "平山街道",
+  "parentDistrictAdcode": "210502",
+  "center": [
+   123.78234,
+   41.28699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050257",
+  "name": "千金街道",
+  "parentDistrictAdcode": "210502",
+  "center": [
+   123.72658,
+   41.26274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050258",
+  "name": "站前街道",
+  "parentDistrictAdcode": "210502",
+  "center": [
+   123.75798,
+   41.29341
+  ],
+  "radiusMeters": 3000
+ }
+]

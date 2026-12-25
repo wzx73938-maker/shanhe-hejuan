@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "65312950",
+  "name": "古勒鲁克乡 گۈللۈك",
+  "parentDistrictAdcode": "653129",
+  "center": [
+   76.98482,
+   39.76582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312951",
+  "name": "卧里托格拉克镇 غولتوغراق",
+  "parentDistrictAdcode": "653129",
+  "center": [
+   77.28193,
+   39.6918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312952",
+  "name": "西克尔库勒镇 شېكەركۆل",
+  "parentDistrictAdcode": "653129",
+  "center": [
+   77.01355,
+   39.66424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312953",
+  "name": "玉代克力克乡 ئۆردەكلىك",
+  "parentDistrictAdcode": "653129",
+  "center": [
+   77.74868,
+   39.71219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312954",
+  "name": "米夏乡 مىشا",
+  "parentDistrictAdcode": "653129",
+  "center": [
+   76.43852,
+   39.36971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312955",
+  "name": "克孜勒博依镇 قىزىلبوي",
+  "parentDistrictAdcode": "653129",
+  "center": [
+   76.543,
+   39.38623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312956",
+  "name": "克孜勒苏乡 قىزىلسۇ",
+  "parentDistrictAdcode": "653129",
+  "center": [
+   76.74021,
+   39.66007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312957",
+  "name": "和夏阿瓦提镇 قوشئاۋات",
+  "parentDistrictAdcode": "653129",
+  "center": [
+   76.79256,
+   39.61007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312958",
+  "name": "英买里乡 يېڭىمەھەلله",
+  "parentDistrictAdcode": "653129",
+  "center": [
+   76.80408,
+   39.51061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312959",
+  "name": "夏普吐勒镇 شاپتۇل",
+  "parentDistrictAdcode": "653129",
+  "center": [
+   76.61425,
+   39.46611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312960",
+  "name": "铁日木乡 تېرىم",
+  "parentDistrictAdcode": "653129",
+  "center": [
+   76.7405,
+   39.50946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312961",
+  "name": "居仁镇",
+  "parentDistrictAdcode": "653129",
+  "center": [
+   76.70088,
+   39.44941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312962",
+  "name": "巴仁镇 بارىن",
+  "parentDistrictAdcode": "653129",
+  "center": [
+   76.73995,
+   39.49415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312963",
+  "name": "嘉和镇",
+  "parentDistrictAdcode": "653129",
+  "center": [
+   77.588,
+   39.67674
+  ],
+  "radiusMeters": 3000
+ }
+]

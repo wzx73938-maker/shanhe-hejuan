@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "36102250",
+  "name": "龙安镇",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   116.80822,
+   27.22408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102251",
+  "name": "潭溪乡",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   116.94226,
+   27.28571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102252",
+  "name": "德胜镇",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   116.97677,
+   27.19364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102253",
+  "name": "日峰镇",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   116.91734,
+   27.28748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102254",
+  "name": "栗塘",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   116.90091,
+   27.28483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102255",
+  "name": "裘坊",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   116.90019,
+   27.3139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102256",
+  "name": "东堡",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   116.73417,
+   27.18104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102257",
+  "name": "坊坪",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   117.10695,
+   27.25358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102258",
+  "name": "熊村镇",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   117.05564,
+   27.24403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102259",
+  "name": "宏村镇",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   116.84687,
+   27.12624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102260",
+  "name": "洵口镇",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   117.0399,
+   27.4124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102261",
+  "name": "湖坊乡",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   117.04541,
+   27.33182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102262",
+  "name": "荷源乡",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   116.98694,
+   27.35655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102263",
+  "name": "厚村乡",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   117.08329,
+   27.44992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102264",
+  "name": "社苹乡",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   116.91323,
+   27.18644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102265",
+  "name": "樟溪乡",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   116.863,
+   27.07852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102266",
+  "name": "中田乡",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   116.80243,
+   27.29551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102267",
+  "name": "西城乡",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   116.76666,
+   27.07311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102268",
+  "name": "华山镇",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   117.03934,
+   27.40423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102269",
+  "name": "黎川县工业园区",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   116.89247,
+   27.26095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102270",
+  "name": "德胜关",
+  "parentDistrictAdcode": "361022",
+  "center": [
+   117.01689,
+   27.16776
+  ],
+  "radiusMeters": 3000
+ }
+]

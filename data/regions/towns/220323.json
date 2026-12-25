@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "22032350",
+  "name": "伊通镇",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   125.32101,
+   43.34279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032351",
+  "name": "二道镇",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   125.49312,
+   43.36818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032352",
+  "name": "伊丹镇",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   125.41398,
+   43.43266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032353",
+  "name": "西苇镇",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   125.30865,
+   43.21163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032354",
+  "name": "马鞍山镇",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   125.20786,
+   43.43929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032355",
+  "name": "河源镇",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   125.60829,
+   43.12902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032356",
+  "name": "营城子镇",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   125.50123,
+   43.18606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032357",
+  "name": "大孤山镇",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   125.13523,
+   43.30605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032358",
+  "name": "黄岭子镇",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   124.94503,
+   43.449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032359",
+  "name": "景台镇",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   125.10266,
+   43.59655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032360",
+  "name": "靠山镇",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   125.03105,
+   43.38534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032361",
+  "name": "莫里青乡",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   125.11838,
+   43.43483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032362",
+  "name": "三道乡",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   125.02405,
+   43.25977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032363",
+  "name": "小孤山镇",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   124.95829,
+   43.23798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032364",
+  "name": "新兴乡",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   125.42132,
+   43.55323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032365",
+  "name": "永宁街道",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   125.30669,
+   43.34485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22032366",
+  "name": "永盛街道",
+  "parentDistrictAdcode": "220323",
+  "center": [
+   125.29482,
+   43.33635
+  ],
+  "radiusMeters": 3000
+ }
+]

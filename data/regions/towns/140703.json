@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "14070350",
+  "name": "范村镇",
+  "parentDistrictAdcode": "140703",
+  "center": [
+   112.79345,
+   37.47923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070351",
+  "name": "小白乡",
+  "parentDistrictAdcode": "140703",
+  "center": [
+   112.73444,
+   37.44084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070352",
+  "name": "阳邑乡",
+  "parentDistrictAdcode": "140703",
+  "center": [
+   112.66569,
+   37.43424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070353",
+  "name": "北洸乡",
+  "parentDistrictAdcode": "140703",
+  "center": [
+   112.50922,
+   37.39029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070354",
+  "name": "侯城乡",
+  "parentDistrictAdcode": "140703",
+  "center": [
+   112.59419,
+   37.38944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070355",
+  "name": "胡村镇",
+  "parentDistrictAdcode": "140703",
+  "center": [
+   112.60929,
+   37.4844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070356",
+  "name": "水秀镇",
+  "parentDistrictAdcode": "140703",
+  "center": [
+   112.55924,
+   37.46361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070357",
+  "name": "任村乡",
+  "parentDistrictAdcode": "140703",
+  "center": [
+   112.71843,
+   37.52784
+  ],
+  "radiusMeters": 3000
+ }
+]

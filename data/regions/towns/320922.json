@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "32092250",
+  "name": "通榆镇",
+  "parentDistrictAdcode": "320922",
+  "center": [
+   119.83304,
+   33.93871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092251",
+  "name": "滨淮镇",
+  "parentDistrictAdcode": "320922",
+  "center": [
+   120.10657,
+   34.19539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092252",
+  "name": "界牌镇",
+  "parentDistrictAdcode": "320922",
+  "center": [
+   119.93409,
+   34.14202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092253",
+  "name": "滨海港镇",
+  "parentDistrictAdcode": "320922",
+  "center": [
+   120.22851,
+   34.13697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092254",
+  "name": "八滩镇",
+  "parentDistrictAdcode": "320922",
+  "center": [
+   120.07553,
+   34.14693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092255",
+  "name": "蔡桥镇",
+  "parentDistrictAdcode": "320922",
+  "center": [
+   119.99591,
+   33.96376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092256",
+  "name": "正红镇",
+  "parentDistrictAdcode": "320922",
+  "center": [
+   119.90063,
+   33.88711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092257",
+  "name": "天场镇",
+  "parentDistrictAdcode": "320922",
+  "center": [
+   119.76731,
+   33.95054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092258",
+  "name": "八巨镇",
+  "parentDistrictAdcode": "320922",
+  "center": [
+   119.99852,
+   34.1164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092259",
+  "name": "陈涛镇",
+  "parentDistrictAdcode": "320922",
+  "center": [
+   119.96775,
+   34.0409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092260",
+  "name": "五汛镇",
+  "parentDistrictAdcode": "320922",
+  "center": [
+   120.08701,
+   33.95165
+  ],
+  "radiusMeters": 3000
+ }
+]

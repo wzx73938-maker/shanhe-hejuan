@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "45120350",
+  "name": "北山镇",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.47544,
+   24.2994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120351",
+  "name": "石别镇",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.62048,
+   24.31361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120352",
+  "name": "同德乡",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.4227,
+   24.46195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120353",
+  "name": "北牙乡",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.40452,
+   24.40741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120354",
+  "name": "龙头乡",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.12522,
+   24.45336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120355",
+  "name": "德胜镇",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.33779,
+   24.69438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120356",
+  "name": "怀远镇",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.47313,
+   24.56716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120357",
+  "name": "三岔镇",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.95451,
+   24.46827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120358",
+  "name": "洛东镇",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.86127,
+   24.47727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120359",
+  "name": "安马乡",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.44922,
+   24.66481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120360",
+  "name": "祥贝乡",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.65935,
+   24.67428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120361",
+  "name": "刘三姐镇",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.67456,
+   24.53867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120362",
+  "name": "屏南乡",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.90905,
+   24.37169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120363",
+  "name": "洛西镇",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.78747,
+   24.46669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120364",
+  "name": "庆远镇",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.6615,
+   24.49392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45120365",
+  "name": "福龙乡",
+  "parentDistrictAdcode": "451203",
+  "center": [
+   108.6067,
+   24.1944
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "42070450",
+  "name": "凤凰街道",
+  "parentDistrictAdcode": "420704",
+  "center": [
+   114.90158,
+   30.40208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070451",
+  "name": "古楼街道",
+  "parentDistrictAdcode": "420704",
+  "center": [
+   114.88184,
+   30.38941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070452",
+  "name": "新庙镇",
+  "parentDistrictAdcode": "420704",
+  "center": [
+   114.92588,
+   30.38062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070453",
+  "name": "杜山镇",
+  "parentDistrictAdcode": "420704",
+  "center": [
+   114.7998,
+   30.38511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070454",
+  "name": "杨叶镇",
+  "parentDistrictAdcode": "420704",
+  "center": [
+   115.07008,
+   30.30281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070455",
+  "name": "汀祖镇",
+  "parentDistrictAdcode": "420704",
+  "center": [
+   114.94412,
+   30.26897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070456",
+  "name": "沙窝乡",
+  "parentDistrictAdcode": "420704",
+  "center": [
+   114.97781,
+   30.3499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070457",
+  "name": "泽林镇",
+  "parentDistrictAdcode": "420704",
+  "center": [
+   114.87087,
+   30.33383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070458",
+  "name": "燕矶镇",
+  "parentDistrictAdcode": "420704",
+  "center": [
+   115.0149,
+   30.39372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070459",
+  "name": "碧石渡镇",
+  "parentDistrictAdcode": "420704",
+  "center": [
+   114.86842,
+   30.29329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070460",
+  "name": "花湖镇",
+  "parentDistrictAdcode": "420704",
+  "center": [
+   115.05464,
+   30.26883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070461",
+  "name": "西山街道",
+  "parentDistrictAdcode": "420704",
+  "center": [
+   114.86285,
+   30.40001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070462",
+  "name": "长港镇",
+  "parentDistrictAdcode": "420704",
+  "center": [
+   114.69248,
+   30.33407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42070463",
+  "name": "樊口街道",
+  "parentDistrictAdcode": "420704",
+  "center": [
+   114.8178,
+   30.40832
+  ],
+  "radiusMeters": 3000
+ }
+]

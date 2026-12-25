@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "15078250",
+  "name": "图里河镇",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   121.67623,
+   50.48419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078251",
+  "name": "伊图里河镇",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   121.54963,
+   50.63672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078252",
+  "name": "牧原镇",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   121.13597,
+   49.40795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078253",
+  "name": "免渡河镇",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   121.05254,
+   49.09441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078254",
+  "name": "乌奴耳镇",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   121.25188,
+   48.85876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078255",
+  "name": "库都尔镇",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   121.61451,
+   50.02782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078256",
+  "name": "绰河源镇",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   121.35827,
+   48.32935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078257",
+  "name": "塔尔气镇",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   121.20044,
+   47.98292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078258",
+  "name": "博克图镇",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   121.91611,
+   48.75901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078259",
+  "name": "免渡河农场",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   121.04577,
+   49.0641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078260",
+  "name": "乌尔其汉镇",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   121.38614,
+   49.56766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078261",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   120.74213,
+   49.2938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078262",
+  "name": "建设街道",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   120.70908,
+   49.29311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078263",
+  "name": "暖泉街道",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   120.69749,
+   49.28386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078264",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   120.74259,
+   49.28663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078265",
+  "name": "新工街道",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   120.73103,
+   49.28883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078266",
+  "name": "永兴街道",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   120.72426,
+   49.28152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078267",
+  "name": "牙克石农场",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   120.81231,
+   49.30449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078268",
+  "name": "莫拐农场",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   120.67179,
+   49.36514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078269",
+  "name": "伊西",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   121.55075,
+   50.63578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078270",
+  "name": "伊东",
+  "parentDistrictAdcode": "150782",
+  "center": [
+   121.58984,
+   50.64939
+  ],
+  "radiusMeters": 3000
+ }
+]

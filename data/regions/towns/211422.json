@@ -1,0 +1,272 @@
+[
+ {
+  "adcode": "21142250",
+  "name": "黑山科乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.94255,
+   40.72499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142251",
+  "name": "杨树湾子乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   120.06467,
+   40.68148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142252",
+  "name": "玲珑塔镇",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.9996,
+   40.9056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142253",
+  "name": "八家子镇",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   120.05182,
+   40.58365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142254",
+  "name": "大屯镇",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.97342,
+   40.62333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142255",
+  "name": "石佛乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.87903,
+   40.85807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142256",
+  "name": "雷家店乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.90232,
+   40.72955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142257",
+  "name": "小德营子乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   120.18488,
+   40.88498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142258",
+  "name": "药王庙镇",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   120.15482,
+   40.79461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142259",
+  "name": "二道湾子乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   120.10038,
+   40.86679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142260",
+  "name": "老达杖子乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.33376,
+   40.60813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142261",
+  "name": "魏家岭乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.52463,
+   40.63064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142262",
+  "name": "头道营子乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.58273,
+   40.59763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142263",
+  "name": "西碱厂乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.63518,
+   40.6423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142264",
+  "name": "喇嘛洞镇",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.69293,
+   40.65142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142265",
+  "name": "新开岭乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.59859,
+   40.51991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142266",
+  "name": "汤神庙镇",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.60688,
+   40.77844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142267",
+  "name": "王宝营子乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.50688,
+   40.75383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142268",
+  "name": "和尚房子乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.8175,
+   40.49659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142269",
+  "name": "养马甸子乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.78112,
+   40.53948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142270",
+  "name": "贺杖子乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.68094,
+   40.54027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142271",
+  "name": "巴什罕乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   120.04117,
+   40.8224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142272",
+  "name": "素珠营子乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.81184,
+   40.75507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142273",
+  "name": "娘娘庙乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   120.11831,
+   40.9664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142274",
+  "name": "谷杖子乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   120.08777,
+   40.98747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142275",
+  "name": "要路沟乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.44219,
+   40.58565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21142276",
+  "name": "牤牛营子乡",
+  "parentDistrictAdcode": "211422",
+  "center": [
+   119.80194,
+   40.79918
+  ],
+  "radiusMeters": 3000
+ }
+]

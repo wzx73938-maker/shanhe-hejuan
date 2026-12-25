@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "21072750",
+  "name": "九道岭镇",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.30824,
+   41.59364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072751",
+  "name": "大榆树堡镇",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.46078,
+   41.52317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072752",
+  "name": "稍户营子镇",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.58201,
+   41.7629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072753",
+  "name": "地藏寺乡",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   120.95362,
+   41.4259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072754",
+  "name": "大定堡乡",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.12398,
+   41.40173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072755",
+  "name": "留龙沟镇",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.05464,
+   41.40347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072756",
+  "name": "张家堡镇",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.43683,
+   41.39144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072757",
+  "name": "白庙子乡",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.38179,
+   41.39126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072758",
+  "name": "聚粮屯镇",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.31972,
+   41.51054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072759",
+  "name": "前杨镇",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.22043,
+   41.50899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072760",
+  "name": "头道河镇",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.14775,
+   41.52391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072761",
+  "name": "头台乡",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.20125,
+   41.64378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072762",
+  "name": "高台子镇",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.36624,
+   41.70113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072763",
+  "name": "七里河镇",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.25974,
+   41.34146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072764",
+  "name": "刘龙台镇",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   120.92325,
+   41.51256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072765",
+  "name": "瓦子峪镇",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.52979,
+   41.68049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072766",
+  "name": "城关街道",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.25194,
+   41.53718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21072767",
+  "name": "义州街道",
+  "parentDistrictAdcode": "210727",
+  "center": [
+   121.23648,
+   41.53454
+  ],
+  "radiusMeters": 3000
+ }
+]

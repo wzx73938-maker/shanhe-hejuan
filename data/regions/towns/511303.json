@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "51130350",
+  "name": "青居镇",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.09833,
+   30.67486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130351",
+  "name": "阙家镇",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.15457,
+   30.66675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130352",
+  "name": "擦耳镇",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.27987,
+   30.90445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130353",
+  "name": "石圭镇",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.15153,
+   30.58563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130354",
+  "name": "白塔街道",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.13119,
+   30.79967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130355",
+  "name": "长乐镇",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.36383,
+   30.79471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130356",
+  "name": "东观镇",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.27905,
+   30.77759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130357",
+  "name": "都京街道",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.09623,
+   30.74222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130358",
+  "name": "佛门乡",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.19271,
+   30.71015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130359",
+  "name": "会龙镇",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.35553,
+   30.87141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130360",
+  "name": "江陵镇",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.24376,
+   30.93693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130361",
+  "name": "老君街道",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.22255,
+   30.77898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130362",
+  "name": "龙门街道",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.18754,
+   30.86493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130363",
+  "name": "螺溪街道",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.19993,
+   30.82799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130364",
+  "name": "青莲街道",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.17749,
+   30.7678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130365",
+  "name": "双黄村",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.15671,
+   30.79606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130366",
+  "name": "清溪街道",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.12949,
+   30.75906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130367",
+  "name": "胜观镇",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.40835,
+   30.74681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130368",
+  "name": "小龙街道",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.16023,
+   30.84691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51130369",
+  "name": "走马镇",
+  "parentDistrictAdcode": "511303",
+  "center": [
+   106.24015,
+   30.80365
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "43051150",
+  "name": "状元洲街道",
+  "parentDistrictAdcode": "430511",
+  "center": [
+   111.44774,
+   27.24354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43051151",
+  "name": "新滩镇街道",
+  "parentDistrictAdcode": "430511",
+  "center": [
+   111.41552,
+   27.23245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43051152",
+  "name": "田江街道",
+  "parentDistrictAdcode": "430511",
+  "center": [
+   111.4566,
+   27.2602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43051153",
+  "name": "陈家桥镇",
+  "parentDistrictAdcode": "430511",
+  "center": [
+   111.41964,
+   27.26755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43051154",
+  "name": "茶元头街道",
+  "parentDistrictAdcode": "430511",
+  "center": [
+   111.39863,
+   27.23474
+  ],
+  "radiusMeters": 3000
+ }
+]

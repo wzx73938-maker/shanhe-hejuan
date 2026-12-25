@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "51011250",
+  "name": "大面街道",
+  "parentDistrictAdcode": "510112",
+  "center": [
+   104.19154,
+   30.58672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011251",
+  "name": "西河街道",
+  "parentDistrictAdcode": "510112",
+  "center": [
+   104.22966,
+   30.65104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011252",
+  "name": "洪安镇",
+  "parentDistrictAdcode": "510112",
+  "center": [
+   104.2924,
+   30.6854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011253",
+  "name": "洛带镇",
+  "parentDistrictAdcode": "510112",
+  "center": [
+   104.32958,
+   30.6369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011254",
+  "name": "柏合街道",
+  "parentDistrictAdcode": "510112",
+  "center": [
+   104.20368,
+   30.5024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011255",
+  "name": "成都经济技术开发区",
+  "parentDistrictAdcode": "510112",
+  "center": [
+   104.23669,
+   30.55941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011256",
+  "name": "山泉镇",
+  "parentDistrictAdcode": "510112",
+  "center": [
+   104.3177,
+   30.53903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011257",
+  "name": "十陵街道",
+  "parentDistrictAdcode": "510112",
+  "center": [
+   104.18048,
+   30.65024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011258",
+  "name": "龙泉街道",
+  "parentDistrictAdcode": "510112",
+  "center": [
+   104.264,
+   30.56275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011259",
+  "name": "同安街道",
+  "parentDistrictAdcode": "510112",
+  "center": [
+   104.3094,
+   30.60135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011260",
+  "name": "万兴",
+  "parentDistrictAdcode": "510112",
+  "center": [
+   104.3936,
+   30.64736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011261",
+  "name": "黄土",
+  "parentDistrictAdcode": "510112",
+  "center": [
+   104.29253,
+   30.68388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51011262",
+  "name": "东安街道",
+  "parentDistrictAdcode": "510112",
+  "center": [
+   104.25804,
+   30.58206
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,272 @@
+[
+ {
+  "adcode": "65010450",
+  "name": "安宁渠镇",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.50394,
+   43.98065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010451",
+  "name": "青格达湖乡",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.52132,
+   44.03268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010452",
+  "name": "北站东路街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.4837,
+   43.87577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010453",
+  "name": "地窝堡乡 دىۋوپۇ",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.51428,
+   43.88417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010454",
+  "name": "二工街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.56706,
+   43.87236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010455",
+  "name": "二工乡",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.5732,
+   43.8742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010456",
+  "name": "杭州路街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.57439,
+   43.89438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010457",
+  "name": "喀什东路街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.58781,
+   43.90292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010458",
+  "name": "六十户乡",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.45839,
+   44.01597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010459",
+  "name": "南纬路街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.5522,
+   43.86641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010460",
+  "name": "三工街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.54655,
+   43.89058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010461",
+  "name": "石油新村街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.52625,
+   43.87501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010462",
+  "name": "八家户",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.59533,
+   43.86658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010463",
+  "name": "银川路街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.59096,
+   43.8474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010464",
+  "name": "迎宾路街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.49363,
+   43.89302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010465",
+  "name": "友谊路街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.51379,
+   43.89957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010466",
+  "name": "机场街道 ئايرودروم تارماق رايونى",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.48062,
+   43.89886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010467",
+  "name": "正扬路街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.601,
+   43.9403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010468",
+  "name": "百园路街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.56291,
+   43.90136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010469",
+  "name": "鲤鱼山街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.57419,
+   43.84405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010470",
+  "name": "长春中路街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.58569,
+   43.88724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010471",
+  "name": "高新街街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.57239,
+   43.85735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010472",
+  "name": "中亚北路街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.52312,
+   43.88134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010473",
+  "name": "中亚南路街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.53467,
+   43.87768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010474",
+  "name": "嵩山街街道",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.50338,
+   43.85837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010475",
+  "name": "三工",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.56908,
+   43.91608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010476",
+  "name": "四十户",
+  "parentDistrictAdcode": "650104",
+  "center": [
+   87.55279,
+   43.98739
+  ],
+  "radiusMeters": 3000
+ }
+]

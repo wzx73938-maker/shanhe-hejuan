@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "53080250",
+  "name": "思茅港镇",
+  "parentDistrictAdcode": "530802",
+  "center": [
+   100.58572,
+   22.49854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53080251",
+  "name": "倚象镇",
+  "parentDistrictAdcode": "530802",
+  "center": [
+   101.05089,
+   22.74157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53080252",
+  "name": "六顺镇",
+  "parentDistrictAdcode": "530802",
+  "center": [
+   100.72145,
+   22.62353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53080253",
+  "name": "龙潭彝族傣族乡",
+  "parentDistrictAdcode": "530802",
+  "center": [
+   100.66601,
+   22.67996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53080254",
+  "name": "南屏镇",
+  "parentDistrictAdcode": "530802",
+  "center": [
+   100.96216,
+   22.76247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53080255",
+  "name": "思茅街道",
+  "parentDistrictAdcode": "530802",
+  "center": [
+   100.97601,
+   22.78565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53080256",
+  "name": "云仙彝族乡",
+  "parentDistrictAdcode": "530802",
+  "center": [
+   100.69708,
+   22.9429
+  ],
+  "radiusMeters": 3000
+ }
+]

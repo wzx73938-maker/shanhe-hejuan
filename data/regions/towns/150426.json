@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "15042650",
+  "name": "广德公镇 ᠭᠤᠸᠠᠩ ᠳ᠋ᠧ ᠭᠦᠩ",
+  "parentDistrictAdcode": "150426",
+  "center": [
+   118.55087,
+   42.84286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042651",
+  "name": "解放营子乡 ᠵᠢᠶᠧ ᠹᠠᠩ ᠶᠢᠩᠽᠢ",
+  "parentDistrictAdcode": "150426",
+  "center": [
+   119.21078,
+   42.63666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042652",
+  "name": "桥头镇 ᠴᠢᠶᠣᠤ ᠲᠧᠦ",
+  "parentDistrictAdcode": "150426",
+  "center": [
+   118.90485,
+   42.60162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042653",
+  "name": "乌敦套海镇 ᠤᠳᠠᠨ ᠲᠣᠬᠠᠢ",
+  "parentDistrictAdcode": "150426",
+  "center": [
+   119.65925,
+   42.73168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042654",
+  "name": "白音套海苏木 ᠪᠠᠶᠠᠨᠲᠣᠬᠣᠢ",
+  "parentDistrictAdcode": "150426",
+  "center": [
+   120.40363,
+   43.13279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042655",
+  "name": "五分地镇 ᠡᠦ ᠹᠧᠨ ᠳ᠋ᠢ",
+  "parentDistrictAdcode": "150426",
+  "center": [
+   118.59287,
+   43.19108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042656",
+  "name": "大兴农场 ᠳ᠋ᠠ ᠰᠢᠩ",
+  "parentDistrictAdcode": "150426",
+  "center": [
+   120.64479,
+   43.37975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042657",
+  "name": "亿合公镇 ᠢ ᠾᠧ ᠭᠦᠩ",
+  "parentDistrictAdcode": "150426",
+  "center": [
+   118.34434,
+   42.78571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042658",
+  "name": "海拉苏镇 ᠬᠠᠢᠯᠠᠰᠤ",
+  "parentDistrictAdcode": "150426",
+  "center": [
+   119.551,
+   43.25275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042659",
+  "name": "梧桐花镇 ᠦᠳᠡ ᠶᠢᠨ ᠬᠤᠸᠠ",
+  "parentDistrictAdcode": "150426",
+  "center": [
+   119.00999,
+   42.75017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042660",
+  "name": "乌丹镇 ᠪᠣᠷᠣᠬᠣᠲᠠ",
+  "parentDistrictAdcode": "150426",
+  "center": [
+   119.0234,
+   42.93578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042661",
+  "name": "格日僧苏木 ᠬᠡᠷᠰᠡᠩ",
+  "parentDistrictAdcode": "150426",
+  "center": [
+   120.08777,
+   43.25847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042662",
+  "name": "毛山东乡 ᠮᠠᠭᠤ ᠱᠠᠩᠳᠠ",
+  "parentDistrictAdcode": "150426",
+  "center": [
+   118.44475,
+   42.99323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042663",
+  "name": "阿什罕苏木 ᠠᠰᠢᠬᠠᠨ",
+  "parentDistrictAdcode": "150426",
+  "center": [
+   119.67955,
+   42.94641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042664",
+  "name": "新苏莫苏木 ᠰᠢᠨᠡᠰᠦ᠋ᠮ᠎ᠡ",
+  "parentDistrictAdcode": "150426",
+  "center": [
+   120.27813,
+   43.27774
+  ],
+  "radiusMeters": 3000
+ }
+]

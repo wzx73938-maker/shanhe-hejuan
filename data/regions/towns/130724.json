@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "13072450",
+  "name": "平定堡镇",
+  "parentDistrictAdcode": "130724",
+  "center": [
+   115.68007,
+   41.67153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072451",
+  "name": "闪电河乡",
+  "parentDistrictAdcode": "130724",
+  "center": [
+   115.81148,
+   41.70871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072452",
+  "name": "九连城镇",
+  "parentDistrictAdcode": "130724",
+  "center": [
+   114.99433,
+   41.5624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072453",
+  "name": "白土窑乡",
+  "parentDistrictAdcode": "130724",
+  "center": [
+   115.41234,
+   41.57701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072454",
+  "name": "黄盖淖镇",
+  "parentDistrictAdcode": "130724",
+  "center": [
+   115.32511,
+   41.54619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072455",
+  "name": "高山堡乡",
+  "parentDistrictAdcode": "130724",
+  "center": [
+   115.5464,
+   41.73475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072456",
+  "name": "小河子乡",
+  "parentDistrictAdcode": "130724",
+  "center": [
+   115.64834,
+   41.57057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072457",
+  "name": "长梁乡",
+  "parentDistrictAdcode": "130724",
+  "center": [
+   115.88399,
+   41.5221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072458",
+  "name": "西辛营乡",
+  "parentDistrictAdcode": "130724",
+  "center": [
+   115.48951,
+   41.4447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072459",
+  "name": "莲花滩乡",
+  "parentDistrictAdcode": "130724",
+  "center": [
+   115.52977,
+   41.39861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072460",
+  "name": "丰源店乡",
+  "parentDistrictAdcode": "130724",
+  "center": [
+   115.89529,
+   41.38252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072461",
+  "name": "小厂镇",
+  "parentDistrictAdcode": "130724",
+  "center": [
+   115.79427,
+   41.42823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072462",
+  "name": "大二号乡",
+  "parentDistrictAdcode": "130724",
+  "center": [
+   116.03282,
+   41.74633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072463",
+  "name": "二道渠乡",
+  "parentDistrictAdcode": "130724",
+  "center": [
+   115.89484,
+   41.76147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13072464",
+  "name": "塞北管理区",
+  "parentDistrictAdcode": "130724",
+  "center": [
+   115.81821,
+   41.87123
+  ],
+  "radiusMeters": 3000
+ }
+]

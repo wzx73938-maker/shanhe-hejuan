@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "54062350",
+  "name": "色庆乡",
+  "parentDistrictAdcode": "540623",
+  "center": [
+   92.19054,
+   32.05925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062351",
+  "name": "尼玛乡",
+  "parentDistrictAdcode": "540623",
+  "center": [
+   92.07001,
+   31.74404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062352",
+  "name": "聂荣镇",
+  "parentDistrictAdcode": "540623",
+  "center": [
+   92.29607,
+   32.111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062353",
+  "name": "下曲乡",
+  "parentDistrictAdcode": "540623",
+  "center": [
+   92.50088,
+   32.04175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062354",
+  "name": "白雄乡",
+  "parentDistrictAdcode": "540623",
+  "center": [
+   92.69239,
+   32.20004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062355",
+  "name": "桑荣乡",
+  "parentDistrictAdcode": "540623",
+  "center": [
+   92.40702,
+   32.29478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062356",
+  "name": "当木江乡",
+  "parentDistrictAdcode": "540623",
+  "center": [
+   93.33121,
+   32.39143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062357",
+  "name": "索雄乡",
+  "parentDistrictAdcode": "540623",
+  "center": [
+   92.73374,
+   32.30743
+  ],
+  "radiusMeters": 3000
+ }
+]

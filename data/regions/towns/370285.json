@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "37028550",
+  "name": "河头店镇",
+  "parentDistrictAdcode": "370285",
+  "center": [
+   120.57826,
+   37.01958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028551",
+  "name": "姜山镇",
+  "parentDistrictAdcode": "370285",
+  "center": [
+   120.5262,
+   36.6721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028552",
+  "name": "马连庄镇",
+  "parentDistrictAdcode": "370285",
+  "center": [
+   120.46865,
+   37.07588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028553",
+  "name": "南墅镇",
+  "parentDistrictAdcode": "370285",
+  "center": [
+   120.33394,
+   37.02334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028554",
+  "name": "日庄镇",
+  "parentDistrictAdcode": "370285",
+  "center": [
+   120.37953,
+   36.95733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028555",
+  "name": "沽河街道",
+  "parentDistrictAdcode": "370285",
+  "center": [
+   120.40456,
+   36.84455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028556",
+  "name": "院上镇",
+  "parentDistrictAdcode": "370285",
+  "center": [
+   120.34131,
+   36.77161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028557",
+  "name": "店埠镇",
+  "parentDistrictAdcode": "370285",
+  "center": [
+   120.35333,
+   36.69925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028558",
+  "name": "夏格庄镇",
+  "parentDistrictAdcode": "370285",
+  "center": [
+   120.43009,
+   36.69469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028559",
+  "name": "望城街道",
+  "parentDistrictAdcode": "370285",
+  "center": [
+   120.51112,
+   36.81912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028560",
+  "name": "水集街道",
+  "parentDistrictAdcode": "370285",
+  "center": [
+   120.5004,
+   36.85033
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "64042450",
+  "name": "六盘山镇",
+  "parentDistrictAdcode": "640424",
+  "center": [
+   106.29138,
+   35.66321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042451",
+  "name": "黄花乡",
+  "parentDistrictAdcode": "640424",
+  "center": [
+   106.41153,
+   35.50474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042452",
+  "name": "新民乡",
+  "parentDistrictAdcode": "640424",
+  "center": [
+   106.44911,
+   35.3258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042453",
+  "name": "大湾乡",
+  "parentDistrictAdcode": "640424",
+  "center": [
+   106.27347,
+   35.73134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042454",
+  "name": "兴盛乡",
+  "parentDistrictAdcode": "640424",
+  "center": [
+   106.35603,
+   35.45329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042455",
+  "name": "泾河源镇",
+  "parentDistrictAdcode": "640424",
+  "center": [
+   106.40272,
+   35.41122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042456",
+  "name": "香水镇",
+  "parentDistrictAdcode": "640424",
+  "center": [
+   106.33806,
+   35.49525
+  ],
+  "radiusMeters": 3000
+ }
+]

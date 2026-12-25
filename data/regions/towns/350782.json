@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "35078201",
+  "name": "武夷街道",
+  "parentDistrictAdcode": "350782",
+  "center": [
+   118.0167,
+   27.7167
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "35078202",
+  "name": "星村镇",
+  "parentDistrictAdcode": "350782",
+  "center": [
+   117.9667,
+   27.6667
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "35078203",
+  "name": "五夫镇",
+  "parentDistrictAdcode": "350782",
+  "center": [
+   118.1333,
+   27.6333
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "35078250",
+  "name": "武夷山三姑度假区",
+  "parentDistrictAdcode": "350782",
+  "center": [
+   117.98381,
+   27.64771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078251",
+  "name": "兴田镇",
+  "parentDistrictAdcode": "350782",
+  "center": [
+   118.07182,
+   27.5014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078252",
+  "name": "洋庄乡",
+  "parentDistrictAdcode": "350782",
+  "center": [
+   117.95385,
+   27.80572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078253",
+  "name": "上梅乡",
+  "parentDistrictAdcode": "350782",
+  "center": [
+   118.14905,
+   27.6857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078254",
+  "name": "岚谷乡",
+  "parentDistrictAdcode": "350782",
+  "center": [
+   118.18293,
+   27.93003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078255",
+  "name": "新丰街道",
+  "parentDistrictAdcode": "350782",
+  "center": [
+   118.02704,
+   27.7427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078256",
+  "name": "崇安街道",
+  "parentDistrictAdcode": "350782",
+  "center": [
+   118.03449,
+   27.75399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35078257",
+  "name": "吴屯乡",
+  "parentDistrictAdcode": "350782",
+  "center": [
+   118.13098,
+   27.84496
+  ],
+  "radiusMeters": 3000
+ }
+]

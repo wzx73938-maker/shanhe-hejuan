@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "42280101",
+  "name": "沐抚街道",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.1833,
+   30.45
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "42280102",
+  "name": "屯堡乡",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.2167,
+   30.4167
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "42280103",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.1333,
+   30.5167
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "42280150",
+  "name": "盛家坝镇",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.22396,
+   29.98222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280151",
+  "name": "崔家坝镇",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.85481,
+   30.50434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280152",
+  "name": "白杨坪镇",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.64141,
+   30.50495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280153",
+  "name": "三岔镇",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.62686,
+   30.27304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280154",
+  "name": "芭蕉乡",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.39944,
+   30.11767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280155",
+  "name": "白果乡",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.33793,
+   30.22522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280156",
+  "name": "龙凤镇",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.5095,
+   30.38328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280157",
+  "name": "舞阳坝街道",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.48489,
+   30.27099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280158",
+  "name": "六角亭街道",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.48037,
+   30.26282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280159",
+  "name": "小渡船街道",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.47993,
+   30.28658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280160",
+  "name": "新塘乡",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.75889,
+   30.26929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280161",
+  "name": "沙地乡",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.75646,
+   30.33551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280162",
+  "name": "红土乡",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.91404,
+   30.26174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280163",
+  "name": "金子坝街道",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.48388,
+   30.34683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280164",
+  "name": "太阳河乡",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.51989,
+   30.59697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42280165",
+  "name": "七里坪街道",
+  "parentDistrictAdcode": "422801",
+  "center": [
+   109.53057,
+   30.2902
+  ],
+  "radiusMeters": 3000
+ }
+]

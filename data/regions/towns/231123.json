@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "23112350",
+  "name": "奇克镇",
+  "parentDistrictAdcode": "231123",
+  "center": [
+   128.47658,
+   49.57084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112351",
+  "name": "逊河镇",
+  "parentDistrictAdcode": "231123",
+  "center": [
+   128.0736,
+   49.36227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112352",
+  "name": "克林镇",
+  "parentDistrictAdcode": "231123",
+  "center": [
+   128.93617,
+   48.72673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112353",
+  "name": "宝山乡",
+  "parentDistrictAdcode": "231123",
+  "center": [
+   128.9266,
+   49.09887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112354",
+  "name": "干岔子乡",
+  "parentDistrictAdcode": "231123",
+  "center": [
+   128.26344,
+   49.49119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112355",
+  "name": "新兴乡",
+  "parentDistrictAdcode": "231123",
+  "center": [
+   129.00801,
+   49.35677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112356",
+  "name": "新鄂乡",
+  "parentDistrictAdcode": "231123",
+  "center": [
+   127.97929,
+   49.1613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112357",
+  "name": "松树沟乡",
+  "parentDistrictAdcode": "231123",
+  "center": [
+   128.63031,
+   49.35754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112358",
+  "name": "车陆乡",
+  "parentDistrictAdcode": "231123",
+  "center": [
+   128.7815,
+   49.46539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112359",
+  "name": "奇克街道",
+  "parentDistrictAdcode": "231123",
+  "center": [
+   128.48837,
+   49.57834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23112360",
+  "name": "翠北林场",
+  "parentDistrictAdcode": "231123",
+  "center": [
+   128.727,
+   48.49999
+  ],
+  "radiusMeters": 3000
+ }
+]

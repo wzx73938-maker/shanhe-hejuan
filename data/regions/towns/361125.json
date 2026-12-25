@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "36112550",
+  "name": "莲荷",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.63138,
+   28.37982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112551",
+  "name": "葛源镇",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.67473,
+   28.59743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112552",
+  "name": "龙门畈乡",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.65405,
+   28.49005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112553",
+  "name": "司铺乡",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.7269,
+   28.41271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112554",
+  "name": "青板乡",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.57274,
+   28.50493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112555",
+  "name": "港边乡",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.69093,
+   28.45955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112556",
+  "name": "岑阳镇",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.60606,
+   28.46303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112557",
+  "name": "姚家乡",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.56612,
+   28.42753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112558",
+  "name": "新篁办事处",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.60757,
+   28.70559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112559",
+  "name": "兴安街道",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.59252,
+   28.41397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112560",
+  "name": "莲荷乡",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.61837,
+   28.39227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112561",
+  "name": "铺前",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.60614,
+   28.46921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112562",
+  "name": "红桥垦殖场",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.59429,
+   28.42516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112563",
+  "name": "铺前煤矿",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.58341,
+   28.45778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112564",
+  "name": "中茅坪",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.60005,
+   28.42091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112565",
+  "name": "岑阳",
+  "parentDistrictAdcode": "361125",
+  "center": [
+   117.60518,
+   28.41513
+  ],
+  "radiusMeters": 3000
+ }
+]

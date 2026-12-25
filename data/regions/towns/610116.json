@@ -1,0 +1,272 @@
+[
+ {
+  "adcode": "61011650",
+  "name": "杜曲街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   109.00652,
+   34.10854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011651",
+  "name": "滦镇街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.82373,
+   34.06469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011652",
+  "name": "鸣犊街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   109.10779,
+   34.12923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011653",
+  "name": "王曲街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.96877,
+   34.07518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011654",
+  "name": "引镇街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   109.1028,
+   34.08137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011655",
+  "name": "子午街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.89819,
+   34.05636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011656",
+  "name": "斗门街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.75731,
+   34.21596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011657",
+  "name": "马王街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.71717,
+   34.20268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011658",
+  "name": "细柳街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.79274,
+   34.15648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011659",
+  "name": "大兆街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   109.05628,
+   34.13493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011660",
+  "name": "郭杜街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.86901,
+   34.16026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011661",
+  "name": "魏寨街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   109.17767,
+   34.10656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011662",
+  "name": "五台街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.97469,
+   34.03221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011663",
+  "name": "东大街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.77104,
+   34.04283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011664",
+  "name": "黄良街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.90271,
+   34.09834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011665",
+  "name": "杨庄街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   109.14729,
+   34.03931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011666",
+  "name": "砲里街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   109.14066,
+   34.16691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011667",
+  "name": "太乙宫街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   109.00605,
+   34.0263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011668",
+  "name": "韦曲街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.94605,
+   34.16113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011669",
+  "name": "王莽街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   109.05658,
+   34.05544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011670",
+  "name": "五星街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.78745,
+   34.0648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011671",
+  "name": "高桥街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.71811,
+   34.24767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011672",
+  "name": "灵沼街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.7278,
+   34.15948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011673",
+  "name": "兴隆街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.81861,
+   34.11508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011674",
+  "name": "王寺街道",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.78933,
+   34.25889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011675",
+  "name": "沣东新城",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.77441,
+   34.26284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61011676",
+  "name": "航天新城",
+  "parentDistrictAdcode": "610116",
+  "center": [
+   108.96717,
+   34.15956
+  ],
+  "radiusMeters": 3000
+ }
+]

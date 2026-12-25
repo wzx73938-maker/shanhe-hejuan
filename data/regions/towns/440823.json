@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "44082350",
+  "name": "杨柑镇",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   109.92173,
+   21.32692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082351",
+  "name": "建新镇",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   110.20652,
+   21.12241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082352",
+  "name": "江洪镇",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   109.70868,
+   21.02259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082353",
+  "name": "黄略镇",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   110.32804,
+   21.32426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082354",
+  "name": "遂城街道",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   110.25613,
+   21.37862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082355",
+  "name": "洋青镇",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   110.1203,
+   21.3595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082356",
+  "name": "岭北镇",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   110.17621,
+   21.26922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082357",
+  "name": "乌塘镇",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   110.00914,
+   21.26853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082358",
+  "name": "城月镇",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   110.08071,
+   21.17375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082359",
+  "name": "界炮镇",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   109.96235,
+   21.40142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082360",
+  "name": "草潭镇",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   109.77768,
+   21.27091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082361",
+  "name": "北坡镇",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   109.89072,
+   21.22121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082362",
+  "name": "港门镇",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   109.79803,
+   21.21942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082363",
+  "name": "乐民镇",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   109.75752,
+   21.13715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082364",
+  "name": "河头镇",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   109.84926,
+   21.06446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082365",
+  "name": "石角埠",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   109.76487,
+   21.19609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082366",
+  "name": "附城镇",
+  "parentDistrictAdcode": "440823",
+  "center": [
+   110.25235,
+   21.41199
+  ],
+  "radiusMeters": 3000
+ }
+]

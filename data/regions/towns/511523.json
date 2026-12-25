@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "51152350",
+  "name": "怡乐镇",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.13563,
+   28.69531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152351",
+  "name": "五矿镇",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.08308,
+   28.40043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152352",
+  "name": "桐梓",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.09092,
+   28.77982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152353",
+  "name": "井口",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.18725,
+   28.78274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152354",
+  "name": "水清",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.11636,
+   28.82258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152355",
+  "name": "铁清镇",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.12109,
+   28.85002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152356",
+  "name": "四面山镇",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.16289,
+   28.81003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152357",
+  "name": "下长镇",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.00085,
+   28.72222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152358",
+  "name": "迎安镇",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.14748,
+   28.91047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152359",
+  "name": "阳春镇",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.10425,
+   28.72068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152360",
+  "name": "江安镇",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.07272,
+   28.72974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152361",
+  "name": "留耕镇",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.14006,
+   28.6252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152362",
+  "name": "大妙镇",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.1769,
+   28.55819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152363",
+  "name": "夕佳山镇",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.11055,
+   28.54877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152364",
+  "name": "蟠龙",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.07185,
+   28.59737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152365",
+  "name": "仁和镇",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.14847,
+   28.4978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152366",
+  "name": "红桥镇",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.03986,
+   28.42418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152367",
+  "name": "大井镇",
+  "parentDistrictAdcode": "511523",
+  "center": [
+   105.07946,
+   28.48715
+  ],
+  "radiusMeters": 3000
+ }
+]

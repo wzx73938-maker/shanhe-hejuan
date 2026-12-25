@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "14021250",
+  "name": "花园屯镇",
+  "parentDistrictAdcode": "140212",
+  "center": [
+   113.34629,
+   40.16191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021251",
+  "name": "西村乡",
+  "parentDistrictAdcode": "140212",
+  "center": [
+   113.22401,
+   40.23192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021252",
+  "name": "堡子湾乡",
+  "parentDistrictAdcode": "140212",
+  "center": [
+   113.27561,
+   40.34973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021253",
+  "name": "郭家窑乡",
+  "parentDistrictAdcode": "140212",
+  "center": [
+   113.04063,
+   40.28306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021254",
+  "name": "破鲁堡乡",
+  "parentDistrictAdcode": "140212",
+  "center": [
+   113.00971,
+   40.22537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021255",
+  "name": "古店镇",
+  "parentDistrictAdcode": "140212",
+  "center": [
+   113.30884,
+   40.17225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021256",
+  "name": "新荣镇",
+  "parentDistrictAdcode": "140212",
+  "center": [
+   113.15837,
+   40.26418
+  ],
+  "radiusMeters": 3000
+ }
+]

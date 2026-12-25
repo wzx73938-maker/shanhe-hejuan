@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "63272350",
+  "name": "歇武镇",
+  "parentDistrictAdcode": "632723",
+  "center": [
+   97.35133,
+   33.13531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272351",
+  "name": "清水河镇",
+  "parentDistrictAdcode": "632723",
+  "center": [
+   97.13508,
+   33.80659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272352",
+  "name": "拉布乡",
+  "parentDistrictAdcode": "632723",
+  "center": [
+   97.14517,
+   33.26715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272353",
+  "name": "珍秦镇",
+  "parentDistrictAdcode": "632723",
+  "center": [
+   97.2969,
+   33.41262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272354",
+  "name": "仲达乡",
+  "parentDistrictAdcode": "632723",
+  "center": [
+   97.03333,
+   33.19874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272355",
+  "name": "尕朵乡",
+  "parentDistrictAdcode": "632723",
+  "center": [
+   96.69759,
+   33.67272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272356",
+  "name": "扎朵镇",
+  "parentDistrictAdcode": "632723",
+  "center": [
+   96.74726,
+   33.76627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272357",
+  "name": "称文镇",
+  "parentDistrictAdcode": "632723",
+  "center": [
+   97.10528,
+   33.36975
+  ],
+  "radiusMeters": 3000
+ }
+]

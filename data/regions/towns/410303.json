@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "41030350",
+  "name": "汉屯路街道",
+  "parentDistrictAdcode": "410303",
+  "center": [
+   112.43002,
+   34.67265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030351",
+  "name": "红山街道",
+  "parentDistrictAdcode": "410303",
+  "center": [
+   112.36804,
+   34.69809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030352",
+  "name": "金谷园街道",
+  "parentDistrictAdcode": "410303",
+  "center": [
+   112.43097,
+   34.67984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030353",
+  "name": "洛北街道",
+  "parentDistrictAdcode": "410303",
+  "center": [
+   112.45359,
+   34.66636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030354",
+  "name": "邙岭路街道",
+  "parentDistrictAdcode": "410303",
+  "center": [
+   112.41934,
+   34.70089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030355",
+  "name": "唐宫路街道",
+  "parentDistrictAdcode": "410303",
+  "center": [
+   112.44884,
+   34.68067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030356",
+  "name": "王城路街道",
+  "parentDistrictAdcode": "410303",
+  "center": [
+   112.42792,
+   34.65759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030357",
+  "name": "西工街道",
+  "parentDistrictAdcode": "410303",
+  "center": [
+   112.44866,
+   34.66775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030358",
+  "name": "金水湖街道",
+  "parentDistrictAdcode": "410303",
+  "center": [
+   112.33109,
+   34.70752
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "34100250",
+  "name": "新潭镇",
+  "parentDistrictAdcode": "341002",
+  "center": [
+   118.28554,
+   29.73445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100251",
+  "name": "阳湖镇",
+  "parentDistrictAdcode": "341002",
+  "center": [
+   118.30438,
+   29.69788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100252",
+  "name": "黎阳镇",
+  "parentDistrictAdcode": "341002",
+  "center": [
+   118.27945,
+   29.70159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100253",
+  "name": "奕棋镇",
+  "parentDistrictAdcode": "341002",
+  "center": [
+   118.26237,
+   29.72468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100254",
+  "name": "屯光镇",
+  "parentDistrictAdcode": "341002",
+  "center": [
+   118.33922,
+   29.72247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100255",
+  "name": "昱东街道",
+  "parentDistrictAdcode": "341002",
+  "center": [
+   118.32316,
+   29.71648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100256",
+  "name": "昱中街道",
+  "parentDistrictAdcode": "341002",
+  "center": [
+   118.32004,
+   29.70672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100257",
+  "name": "老街街道",
+  "parentDistrictAdcode": "341002",
+  "center": [
+   118.30746,
+   29.70836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34100258",
+  "name": "昱西街道",
+  "parentDistrictAdcode": "341002",
+  "center": [
+   118.29671,
+   29.71158
+  ],
+  "radiusMeters": 3000
+ }
+]

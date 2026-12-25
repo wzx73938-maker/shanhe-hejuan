@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61022250",
+  "name": "哭泉镇",
+  "parentDistrictAdcode": "610222",
+  "center": [
+   109.08482,
+   35.29492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61022251",
+  "name": "五里镇",
+  "parentDistrictAdcode": "610222",
+  "center": [
+   109.31073,
+   35.45887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61022252",
+  "name": "尧生镇",
+  "parentDistrictAdcode": "610222",
+  "center": [
+   109.34931,
+   35.42784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61022253",
+  "name": "棋盘镇",
+  "parentDistrictAdcode": "610222",
+  "center": [
+   109.19273,
+   35.30095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61022254",
+  "name": "宜阳街道",
+  "parentDistrictAdcode": "610222",
+  "center": [
+   109.12192,
+   35.40299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61022255",
+  "name": "云梦乡",
+  "parentDistrictAdcode": "610222",
+  "center": [
+   109.18306,
+   35.21225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61022256",
+  "name": "太安镇",
+  "parentDistrictAdcode": "610222",
+  "center": [
+   108.97015,
+   35.35101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61022257",
+  "name": "彭镇",
+  "parentDistrictAdcode": "610222",
+  "center": [
+   109.14763,
+   35.49669
+  ],
+  "radiusMeters": 3000
+ }
+]

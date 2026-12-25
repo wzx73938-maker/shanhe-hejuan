@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "32041150",
+  "name": "西夏墅镇",
+  "parentDistrictAdcode": "320411",
+  "center": [
+   119.82097,
+   31.95215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041151",
+  "name": "罗溪镇",
+  "parentDistrictAdcode": "320411",
+  "center": [
+   119.82025,
+   31.90176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041152",
+  "name": "孟河镇",
+  "parentDistrictAdcode": "320411",
+  "center": [
+   119.8469,
+   32.00696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041153",
+  "name": "龙虎塘街道",
+  "parentDistrictAdcode": "320411",
+  "center": [
+   119.98805,
+   31.84546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041154",
+  "name": "新桥街道",
+  "parentDistrictAdcode": "320411",
+  "center": [
+   119.97034,
+   31.86068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041155",
+  "name": "薛家镇",
+  "parentDistrictAdcode": "320411",
+  "center": [
+   119.92181,
+   31.85273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041156",
+  "name": "三井街道",
+  "parentDistrictAdcode": "320411",
+  "center": [
+   119.96524,
+   31.8116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041157",
+  "name": "奔牛镇",
+  "parentDistrictAdcode": "320411",
+  "center": [
+   119.81827,
+   31.84831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041158",
+  "name": "魏村街道",
+  "parentDistrictAdcode": "320411",
+  "center": [
+   119.93178,
+   31.96143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041159",
+  "name": "常州国家高新技术产业开发区",
+  "parentDistrictAdcode": "320411",
+  "center": [
+   119.9471,
+   31.82949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041160",
+  "name": "常州滨江经济开发区",
+  "parentDistrictAdcode": "320411",
+  "center": [
+   119.95463,
+   31.93594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041161",
+  "name": "春江街道",
+  "parentDistrictAdcode": "320411",
+  "center": [
+   119.96768,
+   31.93044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041162",
+  "name": "常州综合保税区",
+  "parentDistrictAdcode": "320411",
+  "center": [
+   119.99437,
+   31.88496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041163",
+  "name": "江苏常州新北经济开发区",
+  "parentDistrictAdcode": "320411",
+  "center": [
+   119.90607,
+   31.85923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041164",
+  "name": "奔牛稻麦原种场",
+  "parentDistrictAdcode": "320411",
+  "center": [
+   119.78269,
+   31.87847
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "13060950",
+  "name": "东釜山乡",
+  "parentDistrictAdcode": "130609",
+  "center": [
+   115.4165,
+   39.10493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060951",
+  "name": "遂城镇",
+  "parentDistrictAdcode": "130609",
+  "center": [
+   115.54683,
+   39.04428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060952",
+  "name": "正村镇",
+  "parentDistrictAdcode": "130609",
+  "center": [
+   115.53833,
+   39.01553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060953",
+  "name": "东史端镇",
+  "parentDistrictAdcode": "130609",
+  "center": [
+   115.7247,
+   39.05041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060954",
+  "name": "义联庄乡",
+  "parentDistrictAdcode": "130609",
+  "center": [
+   115.3664,
+   39.07732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060955",
+  "name": "留村镇",
+  "parentDistrictAdcode": "130609",
+  "center": [
+   115.57134,
+   38.94315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060956",
+  "name": "崔庄镇",
+  "parentDistrictAdcode": "130609",
+  "center": [
+   115.73076,
+   39.00196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060957",
+  "name": "大因镇",
+  "parentDistrictAdcode": "130609",
+  "center": [
+   115.71079,
+   38.93645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060958",
+  "name": "瀑河乡",
+  "parentDistrictAdcode": "130609",
+  "center": [
+   115.4768,
+   39.11149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060959",
+  "name": "漕河镇",
+  "parentDistrictAdcode": "130609",
+  "center": [
+   115.56713,
+   38.95129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060960",
+  "name": "安肃镇",
+  "parentDistrictAdcode": "130609",
+  "center": [
+   115.64487,
+   39.0148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060961",
+  "name": "大王店镇",
+  "parentDistrictAdcode": "130609",
+  "center": [
+   115.45031,
+   39.06155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060962",
+  "name": "高林村镇",
+  "parentDistrictAdcode": "130609",
+  "center": [
+   115.66769,
+   39.08984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060963",
+  "name": "户木乡",
+  "parentDistrictAdcode": "130609",
+  "center": [
+   115.52271,
+   39.1166
+  ],
+  "radiusMeters": 3000
+ }
+]

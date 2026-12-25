@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "13010750",
+  "name": "贾庄镇",
+  "parentDistrictAdcode": "130107",
+  "center": [
+   114.04243,
+   38.10598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010751",
+  "name": "横涧乡",
+  "parentDistrictAdcode": "130107",
+  "center": [
+   114.06598,
+   38.06101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010752",
+  "name": "凤山镇",
+  "parentDistrictAdcode": "130107",
+  "center": [
+   114.05181,
+   38.04638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010753",
+  "name": "矿市街道",
+  "parentDistrictAdcode": "130107",
+  "center": [
+   114.06238,
+   38.06875
+  ],
+  "radiusMeters": 3000
+ }
+]

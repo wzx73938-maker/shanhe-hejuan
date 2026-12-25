@@ -1,0 +1,302 @@
+[
+ {
+  "adcode": "51082350",
+  "name": "香沉镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.71229,
+   31.69849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082351",
+  "name": "白龙镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.57425,
+   31.80622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082352",
+  "name": "盐店镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.33603,
+   32.0921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082353",
+  "name": "公兴镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.61191,
+   31.69803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082354",
+  "name": "武连镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.28035,
+   31.88428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082355",
+  "name": "剑门关镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.56553,
+   32.19786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082356",
+  "name": "开封镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.3889,
+   31.76706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082357",
+  "name": "汉阳镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.51622,
+   32.13482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082358",
+  "name": "演圣镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.51618,
+   31.62374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082359",
+  "name": "柳沟镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.35632,
+   31.95158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082360",
+  "name": "元山镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.4309,
+   31.58519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082361",
+  "name": "王河镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.41546,
+   31.65065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082362",
+  "name": "姚家镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.39199,
+   32.13037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082363",
+  "name": "普安镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.46982,
+   32.03546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082364",
+  "name": "木马镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.64338,
+   31.97932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082365",
+  "name": "江口镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.67704,
+   32.04705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082366",
+  "name": "张王镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.67888,
+   32.15297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082367",
+  "name": "青牛镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.70786,
+   31.90928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082368",
+  "name": "龙源镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.4775,
+   31.92181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082369",
+  "name": "涂山镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.6505,
+   31.63673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082370",
+  "name": "金仙镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.59317,
+   31.6353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082371",
+  "name": "杨村镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.67108,
+   31.83055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082372",
+  "name": "店子镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.60094,
+   31.91645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082373",
+  "name": "东宝镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.22257,
+   31.9423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082374",
+  "name": "樵店乡",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.70239,
+   31.84483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082375",
+  "name": "义兴镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.40614,
+   31.89514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082376",
+  "name": "秀钟乡",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.29027,
+   31.99905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082377",
+  "name": "鹤龄镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.75539,
+   31.85783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082378",
+  "name": "羊岭镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.71954,
+   31.75522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082379",
+  "name": "下寺镇",
+  "parentDistrictAdcode": "510823",
+  "center": [
+   105.5124,
+   32.28227
+  ],
+  "radiusMeters": 3000
+ }
+]

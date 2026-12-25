@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "36102450",
+  "name": "孙坊镇",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   116.18682,
+   27.86564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102451",
+  "name": "郭圩乡",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   116.11766,
+   27.70144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102452",
+  "name": "礼陂镇",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   116.13799,
+   27.64293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102453",
+  "name": "桃源乡",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   116.0451,
+   27.6336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102454",
+  "name": "相山镇",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   116.03511,
+   27.55392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102455",
+  "name": "许坊乡",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   116.22359,
+   27.64994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102456",
+  "name": "马鞍镇",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   115.91186,
+   27.73761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102457",
+  "name": "三山乡",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   115.99005,
+   27.83943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102458",
+  "name": "六家桥乡",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   116.18026,
+   27.8074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102459",
+  "name": "河上镇",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   116.02141,
+   27.863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102460",
+  "name": "白陂乡",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   115.91487,
+   27.80032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102461",
+  "name": "航埠镇",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   116.25256,
+   27.80931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102462",
+  "name": "郊西",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   116.04569,
+   27.76625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102463",
+  "name": "石庄乡",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   116.05499,
+   27.7391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102464",
+  "name": "巴山镇",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   116.05652,
+   27.76342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102465",
+  "name": "白路乡",
+  "parentDistrictAdcode": "361024",
+  "center": [
+   116.20452,
+   27.9069
+  ],
+  "radiusMeters": 3000
+ }
+]

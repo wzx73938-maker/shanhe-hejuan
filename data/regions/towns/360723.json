@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "36072350",
+  "name": "青龙镇",
+  "parentDistrictAdcode": "360723",
+  "center": [
+   114.48846,
+   25.45144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072351",
+  "name": "左拔镇",
+  "parentDistrictAdcode": "360723",
+  "center": [
+   114.43795,
+   25.54862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072352",
+  "name": "新城镇",
+  "parentDistrictAdcode": "360723",
+  "center": [
+   114.6301,
+   25.53269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072353",
+  "name": "河洞乡",
+  "parentDistrictAdcode": "360723",
+  "center": [
+   114.10655,
+   25.3292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072354",
+  "name": "内良乡",
+  "parentDistrictAdcode": "360723",
+  "center": [
+   114.0856,
+   25.38921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072355",
+  "name": "浮江乡",
+  "parentDistrictAdcode": "360723",
+  "center": [
+   114.29685,
+   25.39889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072356",
+  "name": "吉村镇",
+  "parentDistrictAdcode": "360723",
+  "center": [
+   114.23017,
+   25.36878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072357",
+  "name": "樟斗镇",
+  "parentDistrictAdcode": "360723",
+  "center": [
+   114.50742,
+   25.55043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072358",
+  "name": "池江镇",
+  "parentDistrictAdcode": "360723",
+  "center": [
+   114.55992,
+   25.48523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072359",
+  "name": "黄龙镇",
+  "parentDistrictAdcode": "360723",
+  "center": [
+   114.43986,
+   25.43617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072360",
+  "name": "南安镇",
+  "parentDistrictAdcode": "360723",
+  "center": [
+   114.36977,
+   25.39537
+  ],
+  "radiusMeters": 3000
+ }
+]

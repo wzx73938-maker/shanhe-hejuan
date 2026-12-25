@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "42282550",
+  "name": "沙道沟镇",
+  "parentDistrictAdcode": "422825",
+  "center": [
+   109.56497,
+   29.69356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282551",
+  "name": "珠山镇",
+  "parentDistrictAdcode": "422825",
+  "center": [
+   109.48245,
+   29.98832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282552",
+  "name": "椒园镇",
+  "parentDistrictAdcode": "422825",
+  "center": [
+   109.44338,
+   30.01211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282553",
+  "name": "高罗镇",
+  "parentDistrictAdcode": "422825",
+  "center": [
+   109.49672,
+   29.7337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282554",
+  "name": "李家河镇",
+  "parentDistrictAdcode": "422825",
+  "center": [
+   109.46279,
+   29.58708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282555",
+  "name": "椿木营乡",
+  "parentDistrictAdcode": "422825",
+  "center": [
+   109.82895,
+   30.05337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282556",
+  "name": "万寨乡",
+  "parentDistrictAdcode": "422825",
+  "center": [
+   109.58081,
+   30.13397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282557",
+  "name": "晓关乡",
+  "parentDistrictAdcode": "422825",
+  "center": [
+   109.31424,
+   29.87105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282558",
+  "name": "长潭河乡",
+  "parentDistrictAdcode": "422825",
+  "center": [
+   109.6562,
+   30.0321
+  ],
+  "radiusMeters": 3000
+ }
+]

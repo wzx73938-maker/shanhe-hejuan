@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14010750",
+  "name": "中涧河镇",
+  "parentDistrictAdcode": "140107",
+  "center": [
+   112.57764,
+   37.91524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010751",
+  "name": "坝陵桥街道",
+  "parentDistrictAdcode": "140107",
+  "center": [
+   112.57604,
+   37.88381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010752",
+  "name": "大东关街道",
+  "parentDistrictAdcode": "140107",
+  "center": [
+   112.59248,
+   37.87303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010753",
+  "name": "敦化坊街道",
+  "parentDistrictAdcode": "140107",
+  "center": [
+   112.59004,
+   37.89772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010754",
+  "name": "鼓楼街道",
+  "parentDistrictAdcode": "140107",
+  "center": [
+   112.56178,
+   37.87523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010755",
+  "name": "涧河街道",
+  "parentDistrictAdcode": "140107",
+  "center": [
+   112.57145,
+   37.92088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010756",
+  "name": "巨轮街道",
+  "parentDistrictAdcode": "140107",
+  "center": [
+   112.56149,
+   37.89315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010757",
+  "name": "三桥街道",
+  "parentDistrictAdcode": "140107",
+  "center": [
+   112.54669,
+   37.87897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010758",
+  "name": "杏花岭街道",
+  "parentDistrictAdcode": "140107",
+  "center": [
+   112.57583,
+   37.87471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010759",
+  "name": "杨家峪街道",
+  "parentDistrictAdcode": "140107",
+  "center": [
+   112.63142,
+   37.89346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14010760",
+  "name": "职工新街街道",
+  "parentDistrictAdcode": "140107",
+  "center": [
+   112.60893,
+   37.87928
+  ],
+  "radiusMeters": 3000
+ }
+]

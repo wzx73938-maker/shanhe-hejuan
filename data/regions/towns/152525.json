@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "15252550",
+  "name": "巴音胡硕镇 ᠪᠠᠶᠠᠨᠬᠣᠰᠢᠭᠤ",
+  "parentDistrictAdcode": "152525",
+  "center": [
+   118.8377,
+   45.71589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252551",
+  "name": "满都胡宝拉格镇 ᠮᠠᠨᠳᠤᠭᠤᠪᠤᠯᠠᠭ",
+  "parentDistrictAdcode": "152525",
+  "center": [
+   118.65958,
+   46.32455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252552",
+  "name": "嘎达布其镇 ᠬᠠᠲᠠᠪᠴᠢ",
+  "parentDistrictAdcode": "152525",
+  "center": [
+   116.2814,
+   45.75075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252553",
+  "name": "宝格达乌拉总场 ᠪᠣᠭᠯ ᠠᠭᠤᠯᠠ",
+  "parentDistrictAdcode": "152525",
+  "center": [
+   119.87127,
+   46.62605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252554",
+  "name": "道特淖尔镇 ᠳᠠᠭᠤᠲᠤᠨᠠᠭᠤᠷ",
+  "parentDistrictAdcode": "152525",
+  "center": [
+   118.04306,
+   45.72625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252555",
+  "name": "阿拉坦合力苏木 ᠠᠯᠲᠠᠨᠬᠢᠯᠢ",
+  "parentDistrictAdcode": "152525",
+  "center": [
+   115.63322,
+   45.21527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252556",
+  "name": "嘎海乐苏木 ᠭᠠᠬᠢᠯ",
+  "parentDistrictAdcode": "152525",
+  "center": [
+   118.2994,
+   46.17189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252557",
+  "name": "呼热图淖尔苏木 ᠬᠦᠷᠢᠶᠡᠲᠦᠨᠠᠭᠤᠷ",
+  "parentDistrictAdcode": "152525",
+  "center": [
+   118.84124,
+   45.47064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252558",
+  "name": "额吉淖尔镇 ᠡᠵᠢᠨᠠᠭᠤᠷ",
+  "parentDistrictAdcode": "152525",
+  "center": [
+   116.54731,
+   45.25409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252559",
+  "name": "萨麦苏木 ᠰᠠᠮᠠᠢ",
+  "parentDistrictAdcode": "152525",
+  "center": [
+   117.6441,
+   45.99173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252560",
+  "name": "乌里雅斯太工业区",
+  "parentDistrictAdcode": "152525",
+  "center": [
+   117.0059,
+   45.51125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252561",
+  "name": "乌里雅斯太镇 ᠤᠯᠢᠶᠠᠰᠤᠲᠠᠢ",
+  "parentDistrictAdcode": "152525",
+  "center": [
+   116.97872,
+   45.51105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252562",
+  "name": "哈拉盖图农牧场",
+  "parentDistrictAdcode": "152525",
+  "center": [
+   119.4216,
+   45.86319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252563",
+  "name": "哈拉盖图农牧场 ᠬᠠᠯᠠᠭᠠᠢᠲᠤ",
+  "parentDistrictAdcode": "152525",
+  "center": [
+   119.60483,
+   45.96178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252564",
+  "name": "贺斯格乌拉牧场 ᠬᠡᠰᠡᠭᠠ᠋ᠭᠤᠯᠠ",
+  "parentDistrictAdcode": "152525",
+  "center": [
+   119.13542,
+   45.97604
+  ],
+  "radiusMeters": 3000
+ }
+]

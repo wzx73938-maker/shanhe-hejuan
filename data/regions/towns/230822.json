@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "23082250",
+  "name": "孟家岗镇",
+  "parentDistrictAdcode": "230822",
+  "center": [
+   130.66847,
+   46.42298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082251",
+  "name": "土龙山镇",
+  "parentDistrictAdcode": "230822",
+  "center": [
+   130.22325,
+   46.35172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082252",
+  "name": "大八浪乡",
+  "parentDistrictAdcode": "230822",
+  "center": [
+   130.63849,
+   46.0142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082253",
+  "name": "明义乡",
+  "parentDistrictAdcode": "230822",
+  "center": [
+   130.43905,
+   46.44725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082254",
+  "name": "梨树乡",
+  "parentDistrictAdcode": "230822",
+  "center": [
+   130.4071,
+   46.22335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082255",
+  "name": "石头河子镇",
+  "parentDistrictAdcode": "230822",
+  "center": [
+   130.89646,
+   46.11856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082256",
+  "name": "金沙乡",
+  "parentDistrictAdcode": "230822",
+  "center": [
+   130.32083,
+   46.4296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082257",
+  "name": "闫家镇",
+  "parentDistrictAdcode": "230822",
+  "center": [
+   130.52676,
+   46.10176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082258",
+  "name": "驼腰子镇",
+  "parentDistrictAdcode": "230822",
+  "center": [
+   130.78483,
+   46.24063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082259",
+  "name": "曙光农场",
+  "parentDistrictAdcode": "230822",
+  "center": [
+   130.52321,
+   46.30572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082260",
+  "name": "桦南林业局",
+  "parentDistrictAdcode": "230822",
+  "center": [
+   130.61152,
+   46.25955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082261",
+  "name": "桦南种畜场",
+  "parentDistrictAdcode": "230822",
+  "center": [
+   130.60783,
+   46.13554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082262",
+  "name": "桦南镇",
+  "parentDistrictAdcode": "230822",
+  "center": [
+   130.55512,
+   46.24245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082263",
+  "name": "柳毛河镇",
+  "parentDistrictAdcode": "230822",
+  "center": [
+   130.59242,
+   46.24977
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "53232750",
+  "name": "中和镇",
+  "parentDistrictAdcode": "532327",
+  "center": [
+   101.40645,
+   26.15363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232751",
+  "name": "维的乡",
+  "parentDistrictAdcode": "532327",
+  "center": [
+   101.63781,
+   26.14265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232752",
+  "name": "猛虎乡",
+  "parentDistrictAdcode": "532327",
+  "center": [
+   101.56941,
+   26.0856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232753",
+  "name": "莲池乡",
+  "parentDistrictAdcode": "532327",
+  "center": [
+   101.65664,
+   26.02089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232754",
+  "name": "宜就镇",
+  "parentDistrictAdcode": "532327",
+  "center": [
+   101.54481,
+   25.98077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232755",
+  "name": "永定镇",
+  "parentDistrictAdcode": "532327",
+  "center": [
+   101.67256,
+   26.0572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232756",
+  "name": "永兴傣族乡",
+  "parentDistrictAdcode": "532327",
+  "center": [
+   101.52951,
+   26.34294
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "65012150",
+  "name": "甘沟乡",
+  "parentDistrictAdcode": "650121",
+  "center": [
+   87.17591,
+   43.51521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65012151",
+  "name": "水西沟镇",
+  "parentDistrictAdcode": "650121",
+  "center": [
+   87.47693,
+   43.4736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65012152",
+  "name": "托里乡",
+  "parentDistrictAdcode": "650121",
+  "center": [
+   87.66032,
+   43.46257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65012153",
+  "name": "永丰镇",
+  "parentDistrictAdcode": "650121",
+  "center": [
+   87.34381,
+   43.60813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65012154",
+  "name": "萨尔达坂乡",
+  "parentDistrictAdcode": "650121",
+  "center": [
+   87.26939,
+   43.46745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65012155",
+  "name": "板房沟镇",
+  "parentDistrictAdcode": "650121",
+  "center": [
+   87.41402,
+   43.47845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65012156",
+  "name": "两河片区",
+  "parentDistrictAdcode": "650121",
+  "center": [
+   87.35763,
+   43.69146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65012157",
+  "name": "萨尔达坂",
+  "parentDistrictAdcode": "650121",
+  "center": [
+   87.35698,
+   43.69156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65012158",
+  "name": "谢家沟片区",
+  "parentDistrictAdcode": "650121",
+  "center": [
+   87.00026,
+   43.52888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65012159",
+  "name": "清水泉片区",
+  "parentDistrictAdcode": "650121",
+  "center": [
+   87.64083,
+   43.61552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65012160",
+  "name": "小渠子",
+  "parentDistrictAdcode": "650121",
+  "center": [
+   87.1218,
+   43.51765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65012161",
+  "name": "托里",
+  "parentDistrictAdcode": "650121",
+  "center": [
+   87.63012,
+   43.45027
+  ],
+  "radiusMeters": 3000
+ }
+]

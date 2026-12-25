@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "43112550",
+  "name": "回龙圩管理区",
+  "parentDistrictAdcode": "431125",
+  "center": [
+   111.34773,
+   25.16747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112551",
+  "name": "松柏乡",
+  "parentDistrictAdcode": "431125",
+  "center": [
+   111.46474,
+   25.11418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112552",
+  "name": "上江圩镇",
+  "parentDistrictAdcode": "431125",
+  "center": [
+   111.44685,
+   25.34487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112553",
+  "name": "源口乡",
+  "parentDistrictAdcode": "431125",
+  "center": [
+   111.08363,
+   24.99723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112554",
+  "name": "粗石江镇",
+  "parentDistrictAdcode": "431125",
+  "center": [
+   110.99841,
+   25.08191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112555",
+  "name": "兰溪乡",
+  "parentDistrictAdcode": "431125",
+  "center": [
+   111.17325,
+   25.09567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112556",
+  "name": "桃川镇",
+  "parentDistrictAdcode": "431125",
+  "center": [
+   111.10737,
+   25.10932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112557",
+  "name": "千家峒乡",
+  "parentDistrictAdcode": "431125",
+  "center": [
+   111.32121,
+   25.36539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112558",
+  "name": "夏层铺镇",
+  "parentDistrictAdcode": "431125",
+  "center": [
+   111.20624,
+   25.18256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112559",
+  "name": "潇浦镇",
+  "parentDistrictAdcode": "431125",
+  "center": [
+   111.35602,
+   25.26233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43112560",
+  "name": "回龙圩镇",
+  "parentDistrictAdcode": "431125",
+  "center": [
+   111.34947,
+   25.18792
+  ],
+  "radiusMeters": 3000
+ }
+]

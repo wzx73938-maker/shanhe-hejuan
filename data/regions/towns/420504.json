@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "42050450",
+  "name": "艾家镇",
+  "parentDistrictAdcode": "420504",
+  "center": [
+   111.35195,
+   30.62123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050451",
+  "name": "点军街道",
+  "parentDistrictAdcode": "420504",
+  "center": [
+   111.26335,
+   30.69922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050452",
+  "name": "联棚乡",
+  "parentDistrictAdcode": "420504",
+  "center": [
+   111.27081,
+   30.64908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050453",
+  "name": "桥边镇",
+  "parentDistrictAdcode": "420504",
+  "center": [
+   111.19227,
+   30.6799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050454",
+  "name": "土城乡",
+  "parentDistrictAdcode": "420504",
+  "center": [
+   111.11219,
+   30.65377
+  ],
+  "radiusMeters": 3000
+ }
+]

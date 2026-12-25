@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "14022550",
+  "name": "东坊城乡",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.67178,
+   39.67755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022551",
+  "name": "西坊城镇",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.49724,
+   39.61252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022552",
+  "name": "蔡村镇",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.65346,
+   39.7412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022553",
+  "name": "青磁窑镇",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.76918,
+   39.61828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022554",
+  "name": "南榆林乡",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.5728,
+   39.72851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022555",
+  "name": "永安镇",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.69091,
+   39.70215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022556",
+  "name": "吴城乡",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.63712,
+   39.8328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022557",
+  "name": "千佛岭乡",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.83228,
+   39.53557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022558",
+  "name": "官儿乡",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.64324,
+   39.51425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022559",
+  "name": "沙圪坨镇",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.83064,
+   39.78549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022560",
+  "name": "王庄堡镇",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.92083,
+   39.43153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022561",
+  "name": "大仁庄乡",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.8987,
+   39.68308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022562",
+  "name": "裴村乡",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.53381,
+   39.63209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022563",
+  "name": "下韩村乡",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.6179,
+   39.72396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022564",
+  "name": "驼峰乡",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.45921,
+   39.61866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022565",
+  "name": "西留村乡",
+  "parentDistrictAdcode": "140225",
+  "center": [
+   113.56126,
+   39.68396
+  ],
+  "radiusMeters": 3000
+ }
+]

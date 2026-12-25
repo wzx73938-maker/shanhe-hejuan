@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "61030250",
+  "name": "八鱼镇",
+  "parentDistrictAdcode": "610302",
+  "center": [
+   107.27841,
+   34.33788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030251",
+  "name": "马营镇",
+  "parentDistrictAdcode": "610302",
+  "center": [
+   107.23159,
+   34.34077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030252",
+  "name": "石鼓镇",
+  "parentDistrictAdcode": "610302",
+  "center": [
+   107.15596,
+   34.34542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030253",
+  "name": "高家镇",
+  "parentDistrictAdcode": "610302",
+  "center": [
+   107.08626,
+   34.36253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030254",
+  "name": "神农镇",
+  "parentDistrictAdcode": "610302",
+  "center": [
+   107.1084,
+   34.32618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030255",
+  "name": "姜谭街道",
+  "parentDistrictAdcode": "610302",
+  "center": [
+   107.11963,
+   34.35962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030256",
+  "name": "桥南街道",
+  "parentDistrictAdcode": "610302",
+  "center": [
+   107.14229,
+   34.35987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030257",
+  "name": "清姜街道",
+  "parentDistrictAdcode": "610302",
+  "center": [
+   107.12842,
+   34.35303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030258",
+  "name": "经二路街道",
+  "parentDistrictAdcode": "610302",
+  "center": [
+   107.13516,
+   34.36936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030259",
+  "name": "金陵街道",
+  "parentDistrictAdcode": "610302",
+  "center": [
+   107.15623,
+   34.37125
+  ],
+  "radiusMeters": 3000
+ }
+]

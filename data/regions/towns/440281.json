@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "44028150",
+  "name": "坪石镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.05918,
+   25.28251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028151",
+  "name": "三溪镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   112.87676,
+   25.28187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028152",
+  "name": "长来镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.393,
+   25.08252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028153",
+  "name": "梅花镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.07288,
+   25.17007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028154",
+  "name": "沙坪镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.04454,
+   25.08652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028155",
+  "name": "九峰镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.37841,
+   25.34086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028156",
+  "name": "两江镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.28889,
+   25.35694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028157",
+  "name": "庆云镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.18445,
+   25.39385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028158",
+  "name": "黄圃镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.17916,
+   25.43878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028159",
+  "name": "白石镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.25647,
+   25.45396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028160",
+  "name": "五山镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.49217,
+   25.25989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028161",
+  "name": "廊田镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.46698,
+   25.15475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028162",
+  "name": "北乡镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.35366,
+   25.18168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028163",
+  "name": "乐城街道",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.34919,
+   25.12598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028164",
+  "name": "秀水镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.00528,
+   25.16958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028165",
+  "name": "云岩镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.10307,
+   25.12435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44028166",
+  "name": "大源镇",
+  "parentDistrictAdcode": "440281",
+  "center": [
+   113.28221,
+   25.26139
+  ],
+  "radiusMeters": 3000
+ }
+]

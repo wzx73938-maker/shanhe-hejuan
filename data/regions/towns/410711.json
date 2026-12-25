@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "41071150",
+  "name": "牧野镇",
+  "parentDistrictAdcode": "410711",
+  "center": [
+   113.90904,
+   35.33874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41071151",
+  "name": "王村镇",
+  "parentDistrictAdcode": "410711",
+  "center": [
+   113.84841,
+   35.325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41071152",
+  "name": "北干道街道",
+  "parentDistrictAdcode": "410711",
+  "center": [
+   113.88112,
+   35.3246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41071153",
+  "name": "东干道街道",
+  "parentDistrictAdcode": "410711",
+  "center": [
+   113.90359,
+   35.32458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41071154",
+  "name": "和平路街道",
+  "parentDistrictAdcode": "410711",
+  "center": [
+   113.95718,
+   35.32039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41071155",
+  "name": "花园街道",
+  "parentDistrictAdcode": "410711",
+  "center": [
+   113.88084,
+   35.3135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41071156",
+  "name": "荣校路街道",
+  "parentDistrictAdcode": "410711",
+  "center": [
+   113.89803,
+   35.31207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41071157",
+  "name": "卫北街道",
+  "parentDistrictAdcode": "410711",
+  "center": [
+   113.86837,
+   35.32158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41071158",
+  "name": "新辉路街道",
+  "parentDistrictAdcode": "410711",
+  "center": [
+   113.85818,
+   35.32179
+  ],
+  "radiusMeters": 3000
+ }
+]

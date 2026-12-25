@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "44078150",
+  "name": "斗山镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.83774,
+   22.06097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078151",
+  "name": "北陡镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.40415,
+   21.87347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078152",
+  "name": "冲蒌镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.8145,
+   22.12267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078153",
+  "name": "台城街道",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.80169,
+   22.24754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078154",
+  "name": "四九镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.85836,
+   22.21666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078155",
+  "name": "深井镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.5054,
+   21.9778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078156",
+  "name": "仁华里",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.79463,
+   22.33859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078157",
+  "name": "汶村镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.49129,
+   21.85796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078158",
+  "name": "大江镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.80034,
+   22.38213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078159",
+  "name": "广海镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.79735,
+   21.96849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078160",
+  "name": "都斛镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.94312,
+   22.06071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078161",
+  "name": "海宴镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.5591,
+   21.8263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078162",
+  "name": "川岛镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.69062,
+   21.84829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078163",
+  "name": "赤溪镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.90022,
+   21.97517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078164",
+  "name": "三合镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.75039,
+   22.18273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078165",
+  "name": "端芬镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.75596,
+   22.05203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078166",
+  "name": "水步镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.7993,
+   22.3275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078167",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.6008,
+   22.24601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078168",
+  "name": "环江",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.80244,
+   22.23206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078169",
+  "name": "河南",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.78728,
+   22.23913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078170",
+  "name": "东和",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.78539,
+   22.23866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44078171",
+  "name": "海侨经济区",
+  "parentDistrictAdcode": "440781",
+  "center": [
+   112.55532,
+   21.77193
+  ],
+  "radiusMeters": 3000
+ }
+]

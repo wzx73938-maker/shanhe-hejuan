@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "33030550",
+  "name": "霓屿街道",
+  "parentDistrictAdcode": "330305",
+  "center": [
+   121.06349,
+   27.85604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030551",
+  "name": "大门镇",
+  "parentDistrictAdcode": "330305",
+  "center": [
+   121.08996,
+   27.96181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030552",
+  "name": "灵昆街道",
+  "parentDistrictAdcode": "330305",
+  "center": [
+   120.88855,
+   27.96368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030553",
+  "name": "东屏街道",
+  "parentDistrictAdcode": "330305",
+  "center": [
+   121.15799,
+   27.82591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030554",
+  "name": "北岙街道",
+  "parentDistrictAdcode": "330305",
+  "center": [
+   121.15882,
+   27.84556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030555",
+  "name": "元觉街道",
+  "parentDistrictAdcode": "330305",
+  "center": [
+   121.14317,
+   27.88177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030556",
+  "name": "鹿西乡",
+  "parentDistrictAdcode": "330305",
+  "center": [
+   121.17699,
+   27.98137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030557",
+  "name": "昆鹏街道",
+  "parentDistrictAdcode": "330305",
+  "center": [
+   120.91947,
+   27.93348
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "37021350",
+  "name": "李村街道",
+  "parentDistrictAdcode": "370213",
+  "center": [
+   120.42347,
+   36.16576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021351",
+  "name": "虎山路街道",
+  "parentDistrictAdcode": "370213",
+  "center": [
+   120.4174,
+   36.17722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021352",
+  "name": "浮山路街道",
+  "parentDistrictAdcode": "370213",
+  "center": [
+   120.42975,
+   36.15144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021353",
+  "name": "振华路街道",
+  "parentDistrictAdcode": "370213",
+  "center": [
+   120.38723,
+   36.17077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021354",
+  "name": "沧口街道",
+  "parentDistrictAdcode": "370213",
+  "center": [
+   120.40161,
+   36.17384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021355",
+  "name": "兴华路街道",
+  "parentDistrictAdcode": "370213",
+  "center": [
+   120.39204,
+   36.18402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021356",
+  "name": "兴城路街道",
+  "parentDistrictAdcode": "370213",
+  "center": [
+   120.38622,
+   36.19272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021357",
+  "name": "楼山街道",
+  "parentDistrictAdcode": "370213",
+  "center": [
+   120.39274,
+   36.21272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021358",
+  "name": "湘潭路街道",
+  "parentDistrictAdcode": "370213",
+  "center": [
+   120.41447,
+   36.2148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021359",
+  "name": "九水街道",
+  "parentDistrictAdcode": "370213",
+  "center": [
+   120.47382,
+   36.16751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37021360",
+  "name": "世园街道",
+  "parentDistrictAdcode": "370213",
+  "center": [
+   120.48065,
+   36.17968
+  ],
+  "radiusMeters": 3000
+ }
+]

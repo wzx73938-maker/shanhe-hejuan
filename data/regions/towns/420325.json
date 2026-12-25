@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "42032550",
+  "name": "城关镇",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.74217,
+   32.05853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032551",
+  "name": "青峰镇",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.97342,
+   32.04487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032552",
+  "name": "土城镇",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.69392,
+   32.26214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032553",
+  "name": "军店镇",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.62355,
+   32.05564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032554",
+  "name": "化龙堰镇",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.55062,
+   32.06079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032555",
+  "name": "窑淮镇",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.4389,
+   32.13413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032556",
+  "name": "大木厂镇",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.54248,
+   32.36685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032557",
+  "name": "九道乡",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.15616,
+   31.65756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032558",
+  "name": "中坝乡",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.24528,
+   32.00838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032559",
+  "name": "门古寺镇",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.4551,
+   32.00638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032560",
+  "name": "上龛乡",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.34937,
+   31.81502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032561",
+  "name": "回龙乡",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.65326,
+   31.98101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032562",
+  "name": "五台乡",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.89154,
+   31.98917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032563",
+  "name": "姚坪乡",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.42221,
+   32.34776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032564",
+  "name": "尹吉甫镇",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   111.03903,
+   32.03375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032565",
+  "name": "野人谷镇",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.73716,
+   31.934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032566",
+  "name": "沙河乡",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   111.09748,
+   32.1359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032567",
+  "name": "万峪河乡",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   111.01594,
+   32.17843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032568",
+  "name": "白鹤镇",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.78343,
+   32.10483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42032569",
+  "name": "红塔镇",
+  "parentDistrictAdcode": "420325",
+  "center": [
+   110.71189,
+   32.05791
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "34060450",
+  "name": "杨庄",
+  "parentDistrictAdcode": "340604",
+  "center": [
+   116.80954,
+   33.89405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34060451",
+  "name": "古饶镇",
+  "parentDistrictAdcode": "340604",
+  "center": [
+   116.91263,
+   33.77445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34060452",
+  "name": "宋疃镇",
+  "parentDistrictAdcode": "340604",
+  "center": [
+   116.87295,
+   33.83665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34060453",
+  "name": "烈山镇",
+  "parentDistrictAdcode": "340604",
+  "center": [
+   116.85708,
+   33.90677
+  ],
+  "radiusMeters": 3000
+ }
+]

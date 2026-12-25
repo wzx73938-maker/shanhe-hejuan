@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "65302350",
+  "name": "色帕巴依乡 ساپارباي",
+  "parentDistrictAdcode": "653023",
+  "center": [
+   78.70212,
+   40.97545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302351",
+  "name": "哈拉布拉克乡 قارابۇلاق",
+  "parentDistrictAdcode": "653023",
+  "center": [
+   77.57987,
+   40.78785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302352",
+  "name": "阿合奇镇 ئاقچى بازىرى / اقچئي شاارچاسى",
+  "parentDistrictAdcode": "653023",
+  "center": [
+   78.45351,
+   40.9382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302353",
+  "name": "苏木塔什乡 سومتاش",
+  "parentDistrictAdcode": "653023",
+  "center": [
+   78.24288,
+   40.89675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302354",
+  "name": "哈拉奇乡 قاراچى / قاراچئي",
+  "parentDistrictAdcode": "653023",
+  "center": [
+   77.9427,
+   40.84032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65302355",
+  "name": "库兰萨日克乡 قۇلانساراق",
+  "parentDistrictAdcode": "653023",
+  "center": [
+   78.70195,
+   41.02551
+  ],
+  "radiusMeters": 3000
+ }
+]

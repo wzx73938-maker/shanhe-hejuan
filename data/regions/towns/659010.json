@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "65901050",
+  "name": "五五新镇街道",
+  "parentDistrictAdcode": "659010",
+  "center": [
+   84.79295,
+   44.8643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65901051",
+  "name": "兵团一二八团 128-تۋان الاڭىنداعى",
+  "parentDistrictAdcode": "659010",
+  "center": [
+   84.60707,
+   45.02574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65901052",
+  "name": "兵团一二九团",
+  "parentDistrictAdcode": "659010",
+  "center": [
+   84.80425,
+   44.86379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65901053",
+  "name": "泉沟农场",
+  "parentDistrictAdcode": "659010",
+  "center": [
+   84.96983,
+   44.57657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65901054",
+  "name": "胡杨街道",
+  "parentDistrictAdcode": "659010",
+  "center": [
+   84.82761,
+   44.6929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65901055",
+  "name": "共青镇",
+  "parentDistrictAdcode": "659010",
+  "center": [
+   84.82673,
+   44.71605
+  ],
+  "radiusMeters": 3000
+ }
+]

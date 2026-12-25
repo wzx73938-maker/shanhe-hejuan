@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "53082750",
+  "name": "芒信镇",
+  "parentDistrictAdcode": "530827",
+  "center": [
+   99.58138,
+   22.16045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082751",
+  "name": "勐马镇",
+  "parentDistrictAdcode": "530827",
+  "center": [
+   99.38042,
+   22.23114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082752",
+  "name": "富岩镇",
+  "parentDistrictAdcode": "530827",
+  "center": [
+   99.41571,
+   22.39178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082753",
+  "name": "公信乡",
+  "parentDistrictAdcode": "530827",
+  "center": [
+   99.31853,
+   22.30533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082754",
+  "name": "景信乡",
+  "parentDistrictAdcode": "530827",
+  "center": [
+   99.66929,
+   22.45148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082755",
+  "name": "娜允镇",
+  "parentDistrictAdcode": "530827",
+  "center": [
+   99.58083,
+   22.3268
+  ],
+  "radiusMeters": 3000
+ }
+]

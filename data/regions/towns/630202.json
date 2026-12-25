@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "63020250",
+  "name": "瞿昙镇",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.29898,
+   36.35303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020251",
+  "name": "雨润镇",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.28765,
+   36.48808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020252",
+  "name": "洪水镇",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.55536,
+   36.43249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020253",
+  "name": "寿乐镇",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.40687,
+   36.5435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020254",
+  "name": "高庙镇",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.54073,
+   36.44345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020255",
+  "name": "芦花乡",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.71992,
+   36.54816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020256",
+  "name": "马营乡",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.65521,
+   36.55274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020257",
+  "name": "达拉土族乡",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.26502,
+   36.60861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020258",
+  "name": "峰堆乡",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.26867,
+   36.36785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020259",
+  "name": "高店镇",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.20571,
+   36.48071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020260",
+  "name": "共和乡",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.331,
+   36.54634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020261",
+  "name": "李家乡",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.55218,
+   36.55093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020262",
+  "name": "马厂乡",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.75559,
+   36.44401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020263",
+  "name": "蒲台乡",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.47721,
+   36.36817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020264",
+  "name": "下营藏族乡",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.14264,
+   36.38656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020265",
+  "name": "中坝藏族乡",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.49335,
+   36.28076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020266",
+  "name": "中岭乡",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.50774,
+   36.54167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020267",
+  "name": "碾伯街道",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.39781,
+   36.48214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020268",
+  "name": "岗沟街道",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.37695,
+   36.47333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63020269",
+  "name": "城台乡",
+  "parentDistrictAdcode": "630202",
+  "center": [
+   102.2186,
+   36.37398
+  ],
+  "radiusMeters": 3000
+ }
+]

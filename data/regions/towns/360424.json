@@ -1,0 +1,362 @@
+[
+ {
+  "adcode": "36042450",
+  "name": "大桥镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.11431,
+   28.95711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042451",
+  "name": "东港乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.23258,
+   28.9327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042452",
+  "name": "黄港镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.76945,
+   28.85758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042453",
+  "name": "黄沙镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.6765,
+   28.91977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042454",
+  "name": "上衫乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.16832,
+   28.94655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042455",
+  "name": "石坳乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.19157,
+   28.99728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042456",
+  "name": "渣津镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.24127,
+   29.00665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042457",
+  "name": "义宁镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.57318,
+   29.03349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042458",
+  "name": "杭口镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.44663,
+   29.04341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042459",
+  "name": "溪口镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.38344,
+   29.1613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042460",
+  "name": "西港镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.40928,
+   29.08842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042461",
+  "name": "港口镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.3394,
+   29.25249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042462",
+  "name": "太阳升镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.69241,
+   29.17042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042463",
+  "name": "四都镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.59862,
+   29.14535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042464",
+  "name": "山口镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.46646,
+   28.80918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042465",
+  "name": "何市镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.61963,
+   28.83151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042466",
+  "name": "白岭镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.03386,
+   29.08103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042467",
+  "name": "全丰镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.07693,
+   29.12751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042468",
+  "name": "黄坳乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.81346,
+   28.97629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042469",
+  "name": "复原乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.33197,
+   28.73477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042470",
+  "name": "漫江乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.41146,
+   28.81985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042471",
+  "name": "庙岭乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.70897,
+   29.09466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042472",
+  "name": "征村乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.53288,
+   28.95587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042473",
+  "name": "竹坪乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.47948,
+   29.00853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042474",
+  "name": "上杭乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.44482,
+   29.10509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042475",
+  "name": "新湾乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.45931,
+   29.18979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042476",
+  "name": "布甲乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.41486,
+   29.28203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042477",
+  "name": "余塅乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.07557,
+   28.85035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042478",
+  "name": "大椿乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.25743,
+   29.11636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042479",
+  "name": "路口乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.09584,
+   29.07647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042480",
+  "name": "水源乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.03808,
+   28.99824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042481",
+  "name": "黄龙乡",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.03888,
+   29.02672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042482",
+  "name": "上奉镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.68576,
+   28.73374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042483",
+  "name": "古市镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.15727,
+   29.05652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042484",
+  "name": "马坳镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.33291,
+   29.04882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042485",
+  "name": "宁州镇",
+  "parentDistrictAdcode": "360424",
+  "center": [
+   114.57891,
+   29.02787
+  ],
+  "radiusMeters": 3000
+ }
+]

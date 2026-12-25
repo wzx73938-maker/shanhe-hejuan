@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "21090250",
+  "name": "韩家店镇",
+  "parentDistrictAdcode": "210902",
+  "center": [
+   121.60451,
+   41.93884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090251",
+  "name": "工人村街道",
+  "parentDistrictAdcode": "210902",
+  "center": [
+   121.64412,
+   41.96904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090252",
+  "name": "河北街道",
+  "parentDistrictAdcode": "210902",
+  "center": [
+   121.63553,
+   42.005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090253",
+  "name": "和平街道",
+  "parentDistrictAdcode": "210902",
+  "center": [
+   121.6612,
+   42.01254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090254",
+  "name": "平安西部街道",
+  "parentDistrictAdcode": "210902",
+  "center": [
+   121.62202,
+   41.9705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090255",
+  "name": "五龙街道",
+  "parentDistrictAdcode": "210902",
+  "center": [
+   121.64788,
+   41.98459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090256",
+  "name": "新兴街道",
+  "parentDistrictAdcode": "210902",
+  "center": [
+   121.67393,
+   42.01888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090257",
+  "name": "西山街道",
+  "parentDistrictAdcode": "210902",
+  "center": [
+   121.64908,
+   42.00875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090258",
+  "name": "站前街道",
+  "parentDistrictAdcode": "210902",
+  "center": [
+   121.64465,
+   41.99513
+  ],
+  "radiusMeters": 3000
+ }
+]

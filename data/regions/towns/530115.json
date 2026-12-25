@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "53011550",
+  "name": "晋城街道",
+  "parentDistrictAdcode": "530115",
+  "center": [
+   102.74953,
+   24.70327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011551",
+  "name": "六街镇",
+  "parentDistrictAdcode": "530115",
+  "center": [
+   102.6859,
+   24.53212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011552",
+  "name": "双河彝族乡",
+  "parentDistrictAdcode": "530115",
+  "center": [
+   102.43301,
+   24.56267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011553",
+  "name": "二街镇",
+  "parentDistrictAdcode": "530115",
+  "center": [
+   102.48946,
+   24.69575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011554",
+  "name": "上蒜镇",
+  "parentDistrictAdcode": "530115",
+  "center": [
+   102.68972,
+   24.68136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011555",
+  "name": "夕阳彝族乡",
+  "parentDistrictAdcode": "530115",
+  "center": [
+   102.28934,
+   24.46078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011556",
+  "name": "宝峰街道",
+  "parentDistrictAdcode": "530115",
+  "center": [
+   102.55299,
+   24.55482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011557",
+  "name": "昆阳街道",
+  "parentDistrictAdcode": "530115",
+  "center": [
+   102.60242,
+   24.66384
+  ],
+  "radiusMeters": 3000
+ }
+]

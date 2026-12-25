@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "63222350",
+  "name": "甘子河乡",
+  "parentDistrictAdcode": "632223",
+  "center": [
+   100.54106,
+   37.1486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222351",
+  "name": "青海湖乡",
+  "parentDistrictAdcode": "632223",
+  "center": [
+   100.85551,
+   36.85348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222352",
+  "name": "哈勒景蒙古族乡",
+  "parentDistrictAdcode": "632223",
+  "center": [
+   101.02183,
+   36.93393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222353",
+  "name": "金滩乡",
+  "parentDistrictAdcode": "632223",
+  "center": [
+   101.08001,
+   36.83036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222354",
+  "name": "西海镇",
+  "parentDistrictAdcode": "632223",
+  "center": [
+   100.90283,
+   36.95841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63222355",
+  "name": "三角城镇",
+  "parentDistrictAdcode": "632223",
+  "center": [
+   100.99151,
+   36.90267
+  ],
+  "radiusMeters": 3000
+ }
+]

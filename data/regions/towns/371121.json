@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37112150",
+  "name": "许孟镇",
+  "parentDistrictAdcode": "371121",
+  "center": [
+   119.32483,
+   35.86131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112151",
+  "name": "潮河镇",
+  "parentDistrictAdcode": "371121",
+  "center": [
+   119.5016,
+   35.64474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112152",
+  "name": "石场乡",
+  "parentDistrictAdcode": "371121",
+  "center": [
+   119.13935,
+   35.64999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112153",
+  "name": "于里镇",
+  "parentDistrictAdcode": "371121",
+  "center": [
+   118.99258,
+   35.79866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112154",
+  "name": "中至镇",
+  "parentDistrictAdcode": "371121",
+  "center": [
+   119.11604,
+   35.77963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112155",
+  "name": "洪凝街道",
+  "parentDistrictAdcode": "371121",
+  "center": [
+   119.20975,
+   35.75207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112156",
+  "name": "汪湖镇",
+  "parentDistrictAdcode": "371121",
+  "center": [
+   119.10175,
+   35.9131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112157",
+  "name": "街头镇",
+  "parentDistrictAdcode": "371121",
+  "center": [
+   119.27015,
+   35.60123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112158",
+  "name": "松柏镇",
+  "parentDistrictAdcode": "371121",
+  "center": [
+   119.31625,
+   35.74027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112159",
+  "name": "叩官镇",
+  "parentDistrictAdcode": "371121",
+  "center": [
+   119.45614,
+   35.67859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112160",
+  "name": "户部乡",
+  "parentDistrictAdcode": "371121",
+  "center": [
+   119.41817,
+   35.73102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37112161",
+  "name": "高泽街道",
+  "parentDistrictAdcode": "371121",
+  "center": [
+   119.20368,
+   35.82403
+  ],
+  "radiusMeters": 3000
+ }
+]

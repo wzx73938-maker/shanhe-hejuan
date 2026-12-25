@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "45148150",
+  "name": "夏石镇",
+  "parentDistrictAdcode": "451481",
+  "center": [
+   106.89785,
+   22.1189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45148151",
+  "name": "友谊镇",
+  "parentDistrictAdcode": "451481",
+  "center": [
+   106.7382,
+   22.06564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45148152",
+  "name": "上石镇",
+  "parentDistrictAdcode": "451481",
+  "center": [
+   106.84114,
+   22.0713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45148153",
+  "name": "凭祥镇",
+  "parentDistrictAdcode": "451481",
+  "center": [
+   106.75313,
+   22.11233
+  ],
+  "radiusMeters": 3000
+ }
+]

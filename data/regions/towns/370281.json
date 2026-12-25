@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "37028150",
+  "name": "九龙街道",
+  "parentDistrictAdcode": "370281",
+  "center": [
+   120.00458,
+   36.1689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028151",
+  "name": "铺集镇",
+  "parentDistrictAdcode": "370281",
+  "center": [
+   119.72656,
+   36.12696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028152",
+  "name": "阜安街道",
+  "parentDistrictAdcode": "370281",
+  "center": [
+   120.0159,
+   36.28456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028153",
+  "name": "中云街道",
+  "parentDistrictAdcode": "370281",
+  "center": [
+   120.00234,
+   36.28399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028154",
+  "name": "三里河街道",
+  "parentDistrictAdcode": "370281",
+  "center": [
+   120.00336,
+   36.26783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028155",
+  "name": "胶东街道",
+  "parentDistrictAdcode": "370281",
+  "center": [
+   120.09812,
+   36.31049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028156",
+  "name": "胶莱街道",
+  "parentDistrictAdcode": "370281",
+  "center": [
+   120.0708,
+   36.44336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028157",
+  "name": "李哥庄镇",
+  "parentDistrictAdcode": "370281",
+  "center": [
+   120.15889,
+   36.35296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028158",
+  "name": "里岔镇",
+  "parentDistrictAdcode": "370281",
+  "center": [
+   119.78861,
+   36.07067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028159",
+  "name": "胶西街道",
+  "parentDistrictAdcode": "370281",
+  "center": [
+   119.92086,
+   36.26042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028160",
+  "name": "洋河镇",
+  "parentDistrictAdcode": "370281",
+  "center": [
+   119.91214,
+   36.13849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028161",
+  "name": "胶北街道",
+  "parentDistrictAdcode": "370281",
+  "center": [
+   119.96469,
+   36.36234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37028162",
+  "name": "胶州经济技术开发区",
+  "parentDistrictAdcode": "370281",
+  "center": [
+   120.09862,
+   36.16907
+  ],
+  "radiusMeters": 3000
+ }
+]

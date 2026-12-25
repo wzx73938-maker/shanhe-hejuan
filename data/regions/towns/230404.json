@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "23040450",
+  "name": "大陆街道",
+  "parentDistrictAdcode": "230404",
+  "center": [
+   130.29902,
+   47.28793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040451",
+  "name": "富力街道",
+  "parentDistrictAdcode": "230404",
+  "center": [
+   130.28875,
+   47.26529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040452",
+  "name": "六号街道",
+  "parentDistrictAdcode": "230404",
+  "center": [
+   130.28605,
+   47.30025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040453",
+  "name": "麓林山街道",
+  "parentDistrictAdcode": "230404",
+  "center": [
+   130.26067,
+   47.28295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040454",
+  "name": "铁东街道",
+  "parentDistrictAdcode": "230404",
+  "center": [
+   130.30083,
+   47.31512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040455",
+  "name": "铁西街道",
+  "parentDistrictAdcode": "230404",
+  "center": [
+   130.28177,
+   47.31239
+  ],
+  "radiusMeters": 3000
+ }
+]

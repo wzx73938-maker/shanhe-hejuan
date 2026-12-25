@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "43012150",
+  "name": "安沙镇",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.11461,
+   28.37257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012151",
+  "name": "黄兴镇",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.12145,
+   28.13166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012152",
+  "name": "青山铺镇",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.16912,
+   28.46307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012153",
+  "name": "北山镇",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.02067,
+   28.39898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012154",
+  "name": "湘龙街道",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.05313,
+   28.26344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012155",
+  "name": "泉塘街道",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.10389,
+   28.22177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012156",
+  "name": "星沙街道",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.10271,
+   28.24751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012157",
+  "name": "春华镇",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.25615,
+   28.27644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012158",
+  "name": "江背镇",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.35602,
+   28.11824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012159",
+  "name": "干杉",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.1993,
+   28.1452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012160",
+  "name": "果园镇",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.22191,
+   28.33848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012161",
+  "name": "路口镇",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.28974,
+   28.39569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012162",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.33656,
+   28.46066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012163",
+  "name": "福临镇",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.23486,
+   28.52602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012164",
+  "name": "开慧镇",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.21276,
+   28.58807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012165",
+  "name": "黄花镇",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.18854,
+   28.23506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012166",
+  "name": "㮾梨街道",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.11832,
+   28.17697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012167",
+  "name": "长龙街道",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.16515,
+   28.2501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43012168",
+  "name": "金井镇",
+  "parentDistrictAdcode": "430121",
+  "center": [
+   113.37384,
+   28.52346
+  ],
+  "radiusMeters": 3000
+ }
+]

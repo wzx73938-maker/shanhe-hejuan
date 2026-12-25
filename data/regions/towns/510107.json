@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "51010750",
+  "name": "簇桥街道",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   103.99125,
+   30.60263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010751",
+  "name": "高新区（南区）",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   104.06569,
+   30.59222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010752",
+  "name": "石羊街道",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   104.05007,
+   30.56637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010753",
+  "name": "肖家河街道",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   104.0396,
+   30.60659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010754",
+  "name": "芳草街街道",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   104.05446,
+   30.62463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010755",
+  "name": "机投桥街道",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   103.98165,
+   30.64904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010756",
+  "name": "簇锦街道",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   103.99626,
+   30.6212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010757",
+  "name": "桂溪街道",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   104.06923,
+   30.57281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010758",
+  "name": "浆洗街街道",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   104.05272,
+   30.64469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010759",
+  "name": "红牌楼街道",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   104.02376,
+   30.63513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010760",
+  "name": "晋阳街道",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   104.00061,
+   30.64657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010761",
+  "name": "玉林街道",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   104.06127,
+   30.6272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010762",
+  "name": "望江路街道",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   104.08607,
+   30.63728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010763",
+  "name": "火车南站街道",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   104.07154,
+   30.61035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010764",
+  "name": "金花桥街道",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   103.95728,
+   30.63724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51010765",
+  "name": "华兴街道",
+  "parentDistrictAdcode": "510107",
+  "center": [
+   104.00563,
+   30.59399
+  ],
+  "radiusMeters": 3000
+ }
+]

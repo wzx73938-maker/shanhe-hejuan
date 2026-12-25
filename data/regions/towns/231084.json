@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "23108401",
+  "name": "镜泊镇",
+  "parentDistrictAdcode": "231084",
+  "center": [
+   128.6333,
+   43.7667
+  ],
+  "radiusMeters": 6000
+ },
+ {
+  "adcode": "23108402",
+  "name": "渤海镇",
+  "parentDistrictAdcode": "231084",
+  "center": [
+   129.05,
+   43.9667
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "23108403",
+  "name": "宁安镇",
+  "parentDistrictAdcode": "231084",
+  "center": [
+   129.4667,
+   44.3333
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "23108450",
+  "name": "东京城镇",
+  "parentDistrictAdcode": "231084",
+  "center": [
+   129.21841,
+   44.11576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108451",
+  "name": "兰岗镇",
+  "parentDistrictAdcode": "231084",
+  "center": [
+   129.41545,
+   44.26633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108452",
+  "name": "海浪镇",
+  "parentDistrictAdcode": "231084",
+  "center": [
+   129.24073,
+   44.32732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108453",
+  "name": "马河乡",
+  "parentDistrictAdcode": "231084",
+  "center": [
+   129.20508,
+   44.02414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108454",
+  "name": "三陵乡",
+  "parentDistrictAdcode": "231084",
+  "center": [
+   129.11627,
+   44.16758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108455",
+  "name": "沙兰镇",
+  "parentDistrictAdcode": "231084",
+  "center": [
+   128.97319,
+   44.16862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108456",
+  "name": "石岩镇",
+  "parentDistrictAdcode": "231084",
+  "center": [
+   129.34549,
+   44.17628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108457",
+  "name": "卧龙朝鲜族乡 와룡조선족향",
+  "parentDistrictAdcode": "231084",
+  "center": [
+   129.41256,
+   44.16723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108458",
+  "name": "城区街道",
+  "parentDistrictAdcode": "231084",
+  "center": [
+   129.46959,
+   44.35078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108459",
+  "name": "江南乡 강남향",
+  "parentDistrictAdcode": "231084",
+  "center": [
+   129.4746,
+   44.32851
+  ],
+  "radiusMeters": 3000
+ }
+]

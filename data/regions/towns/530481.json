@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "53048150",
+  "name": "右所镇",
+  "parentDistrictAdcode": "530481",
+  "center": [
+   102.91612,
+   24.64368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53048151",
+  "name": "凤麓街道",
+  "parentDistrictAdcode": "530481",
+  "center": [
+   102.91266,
+   24.67336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53048152",
+  "name": "海口镇",
+  "parentDistrictAdcode": "530481",
+  "center": [
+   102.94142,
+   24.51628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53048153",
+  "name": "九村镇",
+  "parentDistrictAdcode": "530481",
+  "center": [
+   102.98137,
+   24.69051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53048154",
+  "name": "龙街街道",
+  "parentDistrictAdcode": "530481",
+  "center": [
+   102.89319,
+   24.64959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53048155",
+  "name": "阳宗镇",
+  "parentDistrictAdcode": "530481",
+  "center": [
+   102.97754,
+   24.81776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53048156",
+  "name": "禄充风景区",
+  "parentDistrictAdcode": "530481",
+  "center": [
+   102.84039,
+   24.55738
+  ],
+  "radiusMeters": 3000
+ }
+]

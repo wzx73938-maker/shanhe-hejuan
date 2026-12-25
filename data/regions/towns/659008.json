@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "65900850",
+  "name": "榆树庄镇",
+  "parentDistrictAdcode": "659008",
+  "center": [
+   80.54838,
+   43.96551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900851",
+  "name": "苇湖镇",
+  "parentDistrictAdcode": "659008",
+  "center": [
+   80.62421,
+   44.12695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900852",
+  "name": "金屯镇",
+  "parentDistrictAdcode": "659008",
+  "center": [
+   80.75727,
+   43.79847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900853",
+  "name": "长丰镇",
+  "parentDistrictAdcode": "659008",
+  "center": [
+   81.05327,
+   43.87344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900854",
+  "name": "都拉塔口岸 دولات پورتى",
+  "parentDistrictAdcode": "659008",
+  "center": [
+   80.63464,
+   43.68371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900855",
+  "name": "金梁镇",
+  "parentDistrictAdcode": "659008",
+  "center": [
+   81.04474,
+   43.9481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900856",
+  "name": "花城街道",
+  "parentDistrictAdcode": "659008",
+  "center": [
+   80.99634,
+   43.93197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900857",
+  "name": "金山街道",
+  "parentDistrictAdcode": "659008",
+  "center": [
+   80.99622,
+   43.94705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900858",
+  "name": "可克达拉经济技术开发区",
+  "parentDistrictAdcode": "659008",
+  "center": [
+   80.70482,
+   43.92182
+  ],
+  "radiusMeters": 3000
+ }
+]

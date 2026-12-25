@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "34052350",
+  "name": "香泉镇",
+  "parentDistrictAdcode": "340523",
+  "center": [
+   118.32431,
+   31.86927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052351",
+  "name": "石杨镇",
+  "parentDistrictAdcode": "340523",
+  "center": [
+   118.28513,
+   31.94075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052352",
+  "name": "绰庙",
+  "parentDistrictAdcode": "340523",
+  "center": [
+   118.35627,
+   32.00476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052353",
+  "name": "乌江镇",
+  "parentDistrictAdcode": "340523",
+  "center": [
+   118.45848,
+   31.85156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052354",
+  "name": "善厚镇",
+  "parentDistrictAdcode": "340523",
+  "center": [
+   118.16066,
+   31.87425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052355",
+  "name": "白桥镇",
+  "parentDistrictAdcode": "340523",
+  "center": [
+   118.31392,
+   31.53762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052356",
+  "name": "功桥镇",
+  "parentDistrictAdcode": "340523",
+  "center": [
+   118.19332,
+   31.56954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052357",
+  "name": "西埠镇",
+  "parentDistrictAdcode": "340523",
+  "center": [
+   118.29153,
+   31.76977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052358",
+  "name": "姥桥镇",
+  "parentDistrictAdcode": "340523",
+  "center": [
+   118.30921,
+   31.60394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34052359",
+  "name": "历阳镇",
+  "parentDistrictAdcode": "340523",
+  "center": [
+   118.36155,
+   31.71973
+  ],
+  "radiusMeters": 3000
+ }
+]

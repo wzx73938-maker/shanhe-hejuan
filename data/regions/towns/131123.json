@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "13112350",
+  "name": "武强镇",
+  "parentDistrictAdcode": "131123",
+  "center": [
+   115.97352,
+   38.04076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112351",
+  "name": "豆村镇",
+  "parentDistrictAdcode": "131123",
+  "center": [
+   115.95611,
+   37.99515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112352",
+  "name": "周窝镇",
+  "parentDistrictAdcode": "131123",
+  "center": [
+   115.89758,
+   37.99943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112353",
+  "name": "街关镇",
+  "parentDistrictAdcode": "131123",
+  "center": [
+   115.86438,
+   37.99724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112354",
+  "name": "北代镇",
+  "parentDistrictAdcode": "131123",
+  "center": [
+   115.92721,
+   38.05631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112355",
+  "name": "东孙庄镇",
+  "parentDistrictAdcode": "131123",
+  "center": [
+   115.88759,
+   38.06901
+  ],
+  "radiusMeters": 3000
+ }
+]

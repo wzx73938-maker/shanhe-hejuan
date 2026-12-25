@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "33062450",
+  "name": "澄潭街道",
+  "parentDistrictAdcode": "330624",
+  "center": [
+   120.79431,
+   29.44617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33062451",
+  "name": "回山镇",
+  "parentDistrictAdcode": "330624",
+  "center": [
+   120.81379,
+   29.27478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33062452",
+  "name": "镜岭镇",
+  "parentDistrictAdcode": "330624",
+  "center": [
+   120.78272,
+   29.36749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33062453",
+  "name": "儒岙镇",
+  "parentDistrictAdcode": "330624",
+  "center": [
+   120.93165,
+   29.36242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33062454",
+  "name": "沃洲镇",
+  "parentDistrictAdcode": "330624",
+  "center": [
+   121.04031,
+   29.44519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33062455",
+  "name": "小将镇",
+  "parentDistrictAdcode": "330624",
+  "center": [
+   121.11989,
+   29.38084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33062456",
+  "name": "沙溪镇",
+  "parentDistrictAdcode": "330624",
+  "center": [
+   121.13433,
+   29.51377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33062457",
+  "name": "七星街道",
+  "parentDistrictAdcode": "330624",
+  "center": [
+   120.87583,
+   29.51012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33062458",
+  "name": "羽林街道",
+  "parentDistrictAdcode": "330624",
+  "center": [
+   120.92146,
+   29.50288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33062459",
+  "name": "南明街道",
+  "parentDistrictAdcode": "330624",
+  "center": [
+   120.90694,
+   29.49683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33062460",
+  "name": "东茗乡",
+  "parentDistrictAdcode": "330624",
+  "center": [
+   120.83435,
+   29.42324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33062461",
+  "name": "城南乡",
+  "parentDistrictAdcode": "330624",
+  "center": [
+   120.90943,
+   29.46507
+  ],
+  "radiusMeters": 3000
+ }
+]

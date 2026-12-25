@@ -1,0 +1,312 @@
+[
+ {
+  "adcode": "50023050",
+  "name": "湛普镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.6444,
+   29.8401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023051",
+  "name": "江池镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   108.0323,
+   29.91103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023052",
+  "name": "高家镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.85513,
+   30.00897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023053",
+  "name": "仙女湖镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.76224,
+   29.66845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023054",
+  "name": "虎威镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.64366,
+   29.90238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023055",
+  "name": "三元镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.65597,
+   30.10209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023056",
+  "name": "许明寺镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.58727,
+   30.15878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023057",
+  "name": "董家镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.70867,
+   30.22172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023058",
+  "name": "树人镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.74428,
+   29.98421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023059",
+  "name": "十直镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.79792,
+   30.04489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023060",
+  "name": "保合镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.70605,
+   30.05767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023061",
+  "name": "包鸾镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.68409,
+   29.7616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023062",
+  "name": "都督乡",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   108.1177,
+   29.63025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023063",
+  "name": "暨龙镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   108.0101,
+   29.74321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023064",
+  "name": "栗子乡",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.93148,
+   29.80836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023065",
+  "name": "龙河镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.98958,
+   29.83651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023066",
+  "name": "龙孔镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.91853,
+   30.04149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023067",
+  "name": "名山街道",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.706,
+   29.87818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023068",
+  "name": "南天湖镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.92466,
+   29.69776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023069",
+  "name": "青龙乡",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.79226,
+   30.16694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023070",
+  "name": "仁沙镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.59895,
+   30.05082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023071",
+  "name": "三合街道",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.73737,
+   29.87007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023072",
+  "name": "三建镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.86698,
+   29.80125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023073",
+  "name": "双龙镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.72468,
+   30.12904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023074",
+  "name": "双路镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.77679,
+   29.85996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023075",
+  "name": "太平坝乡",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   108.15661,
+   29.72561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023076",
+  "name": "武平镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   108.09904,
+   29.77885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023077",
+  "name": "兴龙镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.51474,
+   29.99353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023078",
+  "name": "兴义镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.81898,
+   29.94563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023079",
+  "name": "社坛镇",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.62138,
+   29.99076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50023080",
+  "name": "丰都工业园区",
+  "parentDistrictAdcode": "500230",
+  "center": [
+   107.7944,
+   29.91804
+  ],
+  "radiusMeters": 3000
+ }
+]

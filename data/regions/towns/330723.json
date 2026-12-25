@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "33072350",
+  "name": "履坦镇",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.80008,
+   28.94657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072351",
+  "name": "大溪口乡",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.65782,
+   28.58073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072352",
+  "name": "柳城镇",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.60147,
+   28.61989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072353",
+  "name": "西联乡",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.57052,
+   28.64602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072354",
+  "name": "坦洪乡",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.65296,
+   28.70895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072355",
+  "name": "桃溪镇",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.60065,
+   28.7111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072356",
+  "name": "俞源乡",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.6667,
+   28.76691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072357",
+  "name": "三港乡",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.64306,
+   28.55886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072358",
+  "name": "大田乡",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.77905,
+   28.79264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072359",
+  "name": "新宅镇",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.78738,
+   28.72942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072360",
+  "name": "茭道镇",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.87151,
+   29.00625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072361",
+  "name": "白洋街道",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.82875,
+   28.9075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072362",
+  "name": "壶山街道",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.8123,
+   28.89974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072363",
+  "name": "熟溪街道",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.82273,
+   28.88934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072364",
+  "name": "王宅镇",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.69475,
+   28.82761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072365",
+  "name": "白姆乡",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.65272,
+   28.83191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072366",
+  "name": "泉溪镇",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.88525,
+   28.86864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072367",
+  "name": "桐琴镇",
+  "parentDistrictAdcode": "330723",
+  "center": [
+   119.9398,
+   28.87388
+  ],
+  "radiusMeters": 3000
+ }
+]

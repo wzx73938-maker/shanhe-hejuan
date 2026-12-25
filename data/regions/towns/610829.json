@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "61082950",
+  "name": "寇家塬镇",
+  "parentDistrictAdcode": "610829",
+  "center": [
+   110.72038,
+   37.52692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082951",
+  "name": "辛家沟镇",
+  "parentDistrictAdcode": "610829",
+  "center": [
+   110.64164,
+   37.57031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082952",
+  "name": "岔上镇",
+  "parentDistrictAdcode": "610829",
+  "center": [
+   110.71268,
+   37.69527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082953",
+  "name": "张家山镇",
+  "parentDistrictAdcode": "610829",
+  "center": [
+   110.60715,
+   37.68956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082954",
+  "name": "郭家沟镇",
+  "parentDistrictAdcode": "610829",
+  "center": [
+   110.72157,
+   37.62288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082955",
+  "name": "宋家川街道",
+  "parentDistrictAdcode": "610829",
+  "center": [
+   110.7443,
+   37.45334
+  ],
+  "radiusMeters": 3000
+ }
+]

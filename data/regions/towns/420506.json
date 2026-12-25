@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "42050650",
+  "name": "三斗坪镇",
+  "parentDistrictAdcode": "420506",
+  "center": [
+   111.07227,
+   30.83235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050651",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "420506",
+  "center": [
+   111.49602,
+   30.72854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050652",
+  "name": "鸦鹊岭镇",
+  "parentDistrictAdcode": "420506",
+  "center": [
+   111.59155,
+   30.64278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050653",
+  "name": "雾渡河镇",
+  "parentDistrictAdcode": "420506",
+  "center": [
+   111.21139,
+   31.10644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050654",
+  "name": "下堡坪乡",
+  "parentDistrictAdcode": "420506",
+  "center": [
+   111.16564,
+   31.03067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050655",
+  "name": "乐天溪镇",
+  "parentDistrictAdcode": "420506",
+  "center": [
+   111.06222,
+   30.84242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050656",
+  "name": "太平溪镇",
+  "parentDistrictAdcode": "420506",
+  "center": [
+   111.01145,
+   30.84414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050657",
+  "name": "邓村乡",
+  "parentDistrictAdcode": "420506",
+  "center": [
+   110.9763,
+   30.98242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050658",
+  "name": "樟村坪镇",
+  "parentDistrictAdcode": "420506",
+  "center": [
+   111.20847,
+   31.29477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050659",
+  "name": "黄花镇",
+  "parentDistrictAdcode": "420506",
+  "center": [
+   111.38221,
+   30.85671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050660",
+  "name": "小溪塔街道",
+  "parentDistrictAdcode": "420506",
+  "center": [
+   111.32004,
+   30.76846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050661",
+  "name": "分乡镇",
+  "parentDistrictAdcode": "420506",
+  "center": [
+   111.42743,
+   30.90874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050662",
+  "name": "东城城乡统筹发展试验区",
+  "parentDistrictAdcode": "420506",
+  "center": [
+   111.34889,
+   30.78866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050663",
+  "name": "三峡坝区",
+  "parentDistrictAdcode": "420506",
+  "center": [
+   111.05469,
+   30.83763
+  ],
+  "radiusMeters": 3000
+ }
+]

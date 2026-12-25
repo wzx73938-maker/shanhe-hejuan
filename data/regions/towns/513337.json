@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "51333750",
+  "name": "金珠镇",
+  "parentDistrictAdcode": "513337",
+  "center": [
+   100.30035,
+   29.03731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333751",
+  "name": "香格里拉镇",
+  "parentDistrictAdcode": "513337",
+  "center": [
+   100.34944,
+   28.55853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333752",
+  "name": "噶通镇",
+  "parentDistrictAdcode": "513337",
+  "center": [
+   100.24147,
+   29.02841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333753",
+  "name": "赤土乡",
+  "parentDistrictAdcode": "513337",
+  "center": [
+   100.24413,
+   28.67343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333754",
+  "name": "巨龙乡",
+  "parentDistrictAdcode": "513337",
+  "center": [
+   100.47579,
+   28.82476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333755",
+  "name": "蒙自乡",
+  "parentDistrictAdcode": "513337",
+  "center": [
+   100.4595,
+   28.574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333756",
+  "name": "木拉乡",
+  "parentDistrictAdcode": "513337",
+  "center": [
+   100.2145,
+   28.73682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333757",
+  "name": "桑堆镇",
+  "parentDistrictAdcode": "513337",
+  "center": [
+   100.10879,
+   29.19111
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333758",
+  "name": "省母乡",
+  "parentDistrictAdcode": "513337",
+  "center": [
+   100.41489,
+   29.04095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333759",
+  "name": "俄牙同乡",
+  "parentDistrictAdcode": "513337",
+  "center": [
+   100.32203,
+   28.06711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333760",
+  "name": "各卡乡",
+  "parentDistrictAdcode": "513337",
+  "center": [
+   100.19707,
+   28.25933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333761",
+  "name": "吉呷镇",
+  "parentDistrictAdcode": "513337",
+  "center": [
+   100.26273,
+   28.10697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333762",
+  "name": "邓坡乡",
+  "parentDistrictAdcode": "513337",
+  "center": [
+   99.95607,
+   29.47893
+  ],
+  "radiusMeters": 3000
+ }
+]

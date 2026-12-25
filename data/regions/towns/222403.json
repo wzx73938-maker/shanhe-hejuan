@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "22240350",
+  "name": "黄泥河镇",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.02458,
+   43.5589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240351",
+  "name": "大石头镇",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.5072,
+   43.30511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240352",
+  "name": "大蒲柴河镇",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.0263,
+   42.88068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240353",
+  "name": "江源镇",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.02407,
+   43.1796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240354",
+  "name": "贤儒镇",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.13969,
+   43.24917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240355",
+  "name": "红石乡",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.17316,
+   43.30499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240356",
+  "name": "雁鸣湖镇",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.59532,
+   43.68717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240357",
+  "name": "官地镇",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.42438,
+   43.56228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240358",
+  "name": "翰章乡",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.12907,
+   43.36164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240359",
+  "name": "大桥乡",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.38359,
+   43.34753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240360",
+  "name": "沙河沿镇",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.45238,
+   43.43527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240361",
+  "name": "秋梨沟镇",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.15704,
+   43.49731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240362",
+  "name": "额穆镇",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.15702,
+   43.74919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240363",
+  "name": "黑石乡",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.20192,
+   43.61984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240364",
+  "name": "青沟子乡",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.34892,
+   43.79819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240365",
+  "name": "渤海街道",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.24304,
+   43.37214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240366",
+  "name": "丹江街道",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.2582,
+   43.35396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240367",
+  "name": "江南镇",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.26105,
+   43.3551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240368",
+  "name": "民主街道",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.22408,
+   43.37262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240369",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.22264,
+   43.35294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240370",
+  "name": "敦化经济开发区",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.26252,
+   43.38346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240371",
+  "name": "敦化市化工产业园区",
+  "parentDistrictAdcode": "222403",
+  "center": [
+   128.29294,
+   43.39678
+  ],
+  "radiusMeters": 3000
+ }
+]

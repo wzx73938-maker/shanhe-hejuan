@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "61052850",
+  "name": "张桥镇",
+  "parentDistrictAdcode": "610528",
+  "center": [
+   109.38898,
+   34.75545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052851",
+  "name": "庄里镇",
+  "parentDistrictAdcode": "610528",
+  "center": [
+   109.06499,
+   34.81872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052852",
+  "name": "到贤镇",
+  "parentDistrictAdcode": "610528",
+  "center": [
+   109.32327,
+   34.86378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052853",
+  "name": "梅家坪镇",
+  "parentDistrictAdcode": "610528",
+  "center": [
+   108.99862,
+   34.86612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052854",
+  "name": "曹村镇",
+  "parentDistrictAdcode": "610528",
+  "center": [
+   109.206,
+   34.89924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052855",
+  "name": "老庙镇",
+  "parentDistrictAdcode": "610528",
+  "center": [
+   109.41856,
+   34.99842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052856",
+  "name": "美原镇",
+  "parentDistrictAdcode": "610528",
+  "center": [
+   109.3576,
+   34.94547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052857",
+  "name": "薛镇",
+  "parentDistrictAdcode": "610528",
+  "center": [
+   109.30172,
+   34.9551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052858",
+  "name": "流曲镇",
+  "parentDistrictAdcode": "610528",
+  "center": [
+   109.27184,
+   34.86738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052859",
+  "name": "淡村镇",
+  "parentDistrictAdcode": "610528",
+  "center": [
+   109.05804,
+   34.71931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052860",
+  "name": "宫里镇",
+  "parentDistrictAdcode": "610528",
+  "center": [
+   109.15021,
+   34.8304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052861",
+  "name": "城关街道",
+  "parentDistrictAdcode": "610528",
+  "center": [
+   109.1868,
+   34.75012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052862",
+  "name": "留古镇",
+  "parentDistrictAdcode": "610528",
+  "center": [
+   109.28282,
+   34.74308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052863",
+  "name": "齐村镇",
+  "parentDistrictAdcode": "610528",
+  "center": [
+   109.11648,
+   34.825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052864",
+  "name": "刘集镇",
+  "parentDistrictAdcode": "610528",
+  "center": [
+   109.31078,
+   34.77369
+  ],
+  "radiusMeters": 3000
+ }
+]

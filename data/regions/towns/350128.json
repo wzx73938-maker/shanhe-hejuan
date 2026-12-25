@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "35012850",
+  "name": "南海乡",
+  "parentDistrictAdcode": "350128",
+  "center": [
+   119.72138,
+   25.37094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012851",
+  "name": "海坛街道",
+  "parentDistrictAdcode": "350128",
+  "center": [
+   119.79818,
+   25.50373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012852",
+  "name": "苏平镇",
+  "parentDistrictAdcode": "350128",
+  "center": [
+   119.73487,
+   25.60218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012853",
+  "name": "金井镇",
+  "parentDistrictAdcode": "350128",
+  "center": [
+   119.73296,
+   25.44953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012854",
+  "name": "君山镇",
+  "parentDistrictAdcode": "350128",
+  "center": [
+   119.83521,
+   25.56977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012855",
+  "name": "屿头乡",
+  "parentDistrictAdcode": "350128",
+  "center": [
+   119.59331,
+   25.64658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35012856",
+  "name": "东庠乡",
+  "parentDistrictAdcode": "350128",
+  "center": [
+   119.8874,
+   25.59028
+  ],
+  "radiusMeters": 3000
+ }
+]

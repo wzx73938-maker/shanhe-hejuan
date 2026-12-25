@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51068250",
+  "name": "禾丰镇",
+  "parentDistrictAdcode": "510682",
+  "center": [
+   104.21296,
+   31.14942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068251",
+  "name": "马井镇",
+  "parentDistrictAdcode": "510682",
+  "center": [
+   104.12245,
+   31.05684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068252",
+  "name": "双盛",
+  "parentDistrictAdcode": "510682",
+  "center": [
+   104.16774,
+   31.17398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068253",
+  "name": "冰川",
+  "parentDistrictAdcode": "510682",
+  "center": [
+   103.99675,
+   31.28158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068254",
+  "name": "南泉镇",
+  "parentDistrictAdcode": "510682",
+  "center": [
+   104.09028,
+   31.13709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068255",
+  "name": "师古镇",
+  "parentDistrictAdcode": "510682",
+  "center": [
+   104.0631,
+   31.15699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068256",
+  "name": "洛水镇",
+  "parentDistrictAdcode": "510682",
+  "center": [
+   104.05584,
+   31.24712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068257",
+  "name": "蓥华镇",
+  "parentDistrictAdcode": "510682",
+  "center": [
+   104.01733,
+   31.31365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068258",
+  "name": "红白",
+  "parentDistrictAdcode": "510682",
+  "center": [
+   104.02553,
+   31.37612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068259",
+  "name": "湔氐镇",
+  "parentDistrictAdcode": "510682",
+  "center": [
+   104.04743,
+   31.2138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068260",
+  "name": "马祖镇",
+  "parentDistrictAdcode": "510682",
+  "center": [
+   104.12413,
+   31.17158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068261",
+  "name": "元石",
+  "parentDistrictAdcode": "510682",
+  "center": [
+   104.157,
+   31.11934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068262",
+  "name": "雍城街道",
+  "parentDistrictAdcode": "510682",
+  "center": [
+   104.15821,
+   31.12962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068263",
+  "name": "方亭街道",
+  "parentDistrictAdcode": "510682",
+  "center": [
+   104.18398,
+   31.13002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51068264",
+  "name": "回澜",
+  "parentDistrictAdcode": "510682",
+  "center": [
+   104.18201,
+   31.10413
+  ],
+  "radiusMeters": 3000
+ }
+]

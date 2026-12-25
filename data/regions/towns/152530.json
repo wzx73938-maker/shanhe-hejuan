@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "15253050",
+  "name": "那日图苏木 ᠨᠠᠷᠠᠲᠤ",
+  "parentDistrictAdcode": "152530",
+  "center": [
+   115.83607,
+   42.86973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15253051",
+  "name": "桑根达来镇 ᠰᠠᠩ ᠤᠨ ᠳᠠᠯᠠᠢ",
+  "parentDistrictAdcode": "152530",
+  "center": [
+   115.9525,
+   42.6755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15253052",
+  "name": "宝绍代苏木 ᠪᠣᠱᠣᠣᠳᠠᠢ",
+  "parentDistrictAdcode": "152530",
+  "center": [
+   115.54574,
+   42.49151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15253053",
+  "name": "上都镇 ᠱᠠᠩᠳᠤ",
+  "parentDistrictAdcode": "152530",
+  "center": [
+   115.98743,
+   42.24039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15253054",
+  "name": "赛音呼都嘎苏木 ᠰᠠᠢᠨᠬᠤᠳᠳᠤᠭ",
+  "parentDistrictAdcode": "152530",
+  "center": [
+   116.37234,
+   42.85473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15253055",
+  "name": "黑城子示范区",
+  "parentDistrictAdcode": "152530",
+  "center": [
+   115.88716,
+   41.99586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15253056",
+  "name": "扎格斯台苏木 ᠵᠢᠭᠠᠰᠤᠲᠠᠢ",
+  "parentDistrictAdcode": "152530",
+  "center": [
+   115.42488,
+   42.95552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15253057",
+  "name": "五一种畜场 ᠡᠦ ᠢ ᠮᠠᠯᠵᠢᠯ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ",
+  "parentDistrictAdcode": "152530",
+  "center": [
+   116.21744,
+   42.39417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15253058",
+  "name": "哈毕日嘎镇 ᠬᠠᠪᠢᠷᠭ᠎ᠠ",
+  "parentDistrictAdcode": "152530",
+  "center": [
+   115.69725,
+   42.28305
+  ],
+  "radiusMeters": 3000
+ }
+]

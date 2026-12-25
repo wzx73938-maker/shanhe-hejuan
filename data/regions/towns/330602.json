@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "33060201",
+  "name": "塔山街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.5794,
+   29.9955
+  ],
+  "radiusMeters": 2500
+ },
+ {
+  "adcode": "33060202",
+  "name": "府山街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.5886,
+   29.9927
+  ],
+  "radiusMeters": 2500
+ },
+ {
+  "adcode": "33060203",
+  "name": "灵芝街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.571,
+   30.0089
+  ],
+  "radiusMeters": 2500
+ },
+ {
+  "adcode": "33060250",
+  "name": "富盛镇",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.72433,
+   29.96078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060251",
+  "name": "皋埠街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.67489,
+   30.00686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060252",
+  "name": "马山街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.66217,
+   30.0768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060253",
+  "name": "孙端街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.70077,
+   30.06731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060254",
+  "name": "陶堰街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.73238,
+   30.01892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060255",
+  "name": "鉴湖街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.57447,
+   29.93127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060256",
+  "name": "东浦街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.52864,
+   30.05719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060257",
+  "name": "斗门街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.603,
+   30.08885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060258",
+  "name": "东湖街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.60904,
+   30.02133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060259",
+  "name": "北海街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.56206,
+   30.01042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060260",
+  "name": "迪荡街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.6056,
+   29.9958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060261",
+  "name": "稽山街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.61865,
+   29.98071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060262",
+  "name": "城南街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.58212,
+   29.97702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060263",
+  "name": "袍江新区",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.60572,
+   30.08699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060264",
+  "name": "沥海街道",
+  "parentDistrictAdcode": "330602",
+  "center": [
+   120.76507,
+   30.12977
+  ],
+  "radiusMeters": 3000
+ }
+]

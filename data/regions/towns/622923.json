@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "62292350",
+  "name": "王台镇",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.03645,
+   35.88137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292351",
+  "name": "小岭乡",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   102.99759,
+   35.8946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292352",
+  "name": "古城新区",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.28593,
+   35.95565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292353",
+  "name": "三条岘乡",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.38389,
+   35.98239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292354",
+  "name": "关山乡",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.58786,
+   36.00327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292355",
+  "name": "刘家峡镇",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.30572,
+   35.93873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292356",
+  "name": "岘塬镇",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.27214,
+   35.91171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292357",
+  "name": "三塬镇",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.20263,
+   35.89054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292358",
+  "name": "徐顶乡",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.51731,
+   36.00793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292359",
+  "name": "红泉镇",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.0616,
+   35.91355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292360",
+  "name": "陈井镇",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.46519,
+   36.04825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292361",
+  "name": "盐锅峡镇",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.28593,
+   36.07327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292362",
+  "name": "坪沟乡",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.04079,
+   36.16039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292363",
+  "name": "新寺乡",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.02643,
+   36.04361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292364",
+  "name": "西河镇",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.21113,
+   36.16342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292365",
+  "name": "太极镇",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.27226,
+   35.96015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292366",
+  "name": "川城镇",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   102.95293,
+   35.95387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62292367",
+  "name": "杨塔乡",
+  "parentDistrictAdcode": "622923",
+  "center": [
+   103.07948,
+   35.84382
+  ],
+  "radiusMeters": 3000
+ }
+]

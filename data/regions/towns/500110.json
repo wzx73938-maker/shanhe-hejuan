@@ -1,0 +1,322 @@
+[
+ {
+  "adcode": "50011050",
+  "name": "古南街道",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.6601,
+   29.01496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011051",
+  "name": "安稳镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.75524,
+   28.65476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011052",
+  "name": "打通镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.67683,
+   28.60494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011053",
+  "name": "赶水镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.71848,
+   28.74259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011054",
+  "name": "关坝镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.81594,
+   28.81585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011055",
+  "name": "丛林镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.96608,
+   29.02927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011056",
+  "name": "南桐镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.88781,
+   28.94276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011057",
+  "name": "石林镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.90942,
+   28.86879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011058",
+  "name": "丁山镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.58864,
+   28.71044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011059",
+  "name": "东溪镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.65774,
+   28.76313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011060",
+  "name": "扶欢镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.76263,
+   28.83066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011061",
+  "name": "郭扶镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.60673,
+   28.85206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011062",
+  "name": "黑山镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.99937,
+   28.91865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011063",
+  "name": "金桥镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.88042,
+   29.07037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011064",
+  "name": "隆盛镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.81965,
+   29.07765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011065",
+  "name": "青年镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.84318,
+   28.86175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011066",
+  "name": "石壕镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.6828,
+   28.53895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011067",
+  "name": "永城镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.8238,
+   29.01979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011068",
+  "name": "永新镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.50504,
+   28.99614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011069",
+  "name": "中峰镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.44795,
+   28.89679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011070",
+  "name": "篆塘镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.66978,
+   28.89294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011071",
+  "name": "石角镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.76496,
+   28.92477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011072",
+  "name": "三江街道",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.7062,
+   28.94303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011073",
+  "name": "万东镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.93044,
+   28.95405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011074",
+  "name": "文龙街道",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.65615,
+   29.03112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011075",
+  "name": "东林街道",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.93704,
+   28.94373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011076",
+  "name": "横山镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.69179,
+   29.10611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011077",
+  "name": "三角镇",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.74173,
+   29.04713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011078",
+  "name": "万盛街道",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.9254,
+   28.96206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011079",
+  "name": "新盛街道",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.63687,
+   29.10195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011080",
+  "name": "万盛区",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.92869,
+   28.96453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011081",
+  "name": "通惠街道",
+  "parentDistrictAdcode": "500110",
+  "center": [
+   106.70087,
+   29.03323
+  ],
+  "radiusMeters": 3000
+ }
+]

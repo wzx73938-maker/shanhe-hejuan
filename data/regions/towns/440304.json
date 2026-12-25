@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "44030450",
+  "name": "车公庙",
+  "parentDistrictAdcode": "440304",
+  "center": [
+   114.02821,
+   22.53499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030451",
+  "name": "福保街道",
+  "parentDistrictAdcode": "440304",
+  "center": [
+   114.04553,
+   22.50942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030452",
+  "name": "沙头街道",
+  "parentDistrictAdcode": "440304",
+  "center": [
+   114.0424,
+   22.52886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030453",
+  "name": "福田保税区",
+  "parentDistrictAdcode": "440304",
+  "center": [
+   114.05658,
+   22.50515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030454",
+  "name": "园岭街道",
+  "parentDistrictAdcode": "440304",
+  "center": [
+   114.09681,
+   22.55677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030455",
+  "name": "香蜜湖街道",
+  "parentDistrictAdcode": "440304",
+  "center": [
+   114.01788,
+   22.54548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030456",
+  "name": "南园街道",
+  "parentDistrictAdcode": "440304",
+  "center": [
+   114.09334,
+   22.53667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030457",
+  "name": "梅林街道",
+  "parentDistrictAdcode": "440304",
+  "center": [
+   114.05202,
+   22.57045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030458",
+  "name": "莲花街道",
+  "parentDistrictAdcode": "440304",
+  "center": [
+   114.054,
+   22.55057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030459",
+  "name": "华强北街道",
+  "parentDistrictAdcode": "440304",
+  "center": [
+   114.09291,
+   22.54523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030460",
+  "name": "华富街道",
+  "parentDistrictAdcode": "440304",
+  "center": [
+   114.0764,
+   22.55473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030461",
+  "name": "福田街道",
+  "parentDistrictAdcode": "440304",
+  "center": [
+   114.06779,
+   22.52819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030462",
+  "name": "深圳中心区",
+  "parentDistrictAdcode": "440304",
+  "center": [
+   114.0597,
+   22.53988
+  ],
+  "radiusMeters": 3000
+ }
+]

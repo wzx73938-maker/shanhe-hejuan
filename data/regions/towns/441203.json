@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "44120350",
+  "name": "坑口街道",
+  "parentDistrictAdcode": "441203",
+  "center": [
+   112.5595,
+   23.15354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120351",
+  "name": "沙浦镇",
+  "parentDistrictAdcode": "441203",
+  "center": [
+   112.68148,
+   23.16067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120352",
+  "name": "莲花镇",
+  "parentDistrictAdcode": "441203",
+  "center": [
+   112.68646,
+   23.2639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120353",
+  "name": "永安镇",
+  "parentDistrictAdcode": "441203",
+  "center": [
+   112.69828,
+   23.17832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120354",
+  "name": "凤凰镇",
+  "parentDistrictAdcode": "441203",
+  "center": [
+   112.56542,
+   23.20095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120355",
+  "name": "广利街道",
+  "parentDistrictAdcode": "441203",
+  "center": [
+   112.61763,
+   23.18292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44120356",
+  "name": "桂城街道",
+  "parentDistrictAdcode": "441203",
+  "center": [
+   112.58719,
+   23.18635
+  ],
+  "radiusMeters": 3000
+ }
+]

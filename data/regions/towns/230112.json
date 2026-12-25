@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "23011250",
+  "name": "平山镇",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   127.40319,
+   45.32355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011251",
+  "name": "小岭街道",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   127.30652,
+   45.33826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011252",
+  "name": "玉泉街道",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   127.16388,
+   45.41676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011253",
+  "name": "舍利街道",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   126.93401,
+   45.56617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011254",
+  "name": "蜚克图街道",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   127.1516,
+   45.74916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011255",
+  "name": "阿什河街道",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   126.9709,
+   45.5759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011256",
+  "name": "河东街道",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   127.02648,
+   45.54903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011257",
+  "name": "红星镇",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   127.12129,
+   45.56854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011258",
+  "name": "交界街道",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   127.09556,
+   45.34953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011259",
+  "name": "金城街道",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   126.96481,
+   45.54669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011260",
+  "name": "金都街道",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   126.97212,
+   45.5334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011261",
+  "name": "金龙山镇",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   127.11953,
+   45.50898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011262",
+  "name": "料甸街道",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   127.05953,
+   45.63958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011263",
+  "name": "双丰街道",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   126.97311,
+   45.44346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011264",
+  "name": "松峰山镇",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   127.4377,
+   45.40443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011265",
+  "name": "通城街道",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   126.99291,
+   45.55523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011266",
+  "name": "新利街道",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   126.8251,
+   45.62206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011267",
+  "name": "亚沟街道",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   127.07907,
+   45.48114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011268",
+  "name": "杨树街道",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   126.86427,
+   45.48764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23011269",
+  "name": "阿城原种场",
+  "parentDistrictAdcode": "230112",
+  "center": [
+   127.03548,
+   45.51562
+  ],
+  "radiusMeters": 3000
+ }
+]

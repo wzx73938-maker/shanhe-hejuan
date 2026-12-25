@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "44030750",
+  "name": "大鹏街道",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.4747,
+   22.59724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030751",
+  "name": "葵涌街道",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.42555,
+   22.6353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030752",
+  "name": "横岗街道",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.19826,
+   22.64251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030753",
+  "name": "布吉街道",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.12913,
+   22.6085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030754",
+  "name": "南澳街道",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.4909,
+   22.53441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030755",
+  "name": "坪地街道",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.30948,
+   22.77448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030756",
+  "name": "龙岗街道",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.27292,
+   22.71965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030757",
+  "name": "龙城街道",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.22267,
+   22.70228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030758",
+  "name": "坂田街道",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.07771,
+   22.61956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030759",
+  "name": "南湾街道",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.14415,
+   22.60341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030760",
+  "name": "吉华街道",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.11221,
+   22.65121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030761",
+  "name": "园山街道",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.22371,
+   22.66046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030762",
+  "name": "宝龙街道",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.31507,
+   22.68939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030763",
+  "name": "大鹏新区",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.41641,
+   22.63893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030764",
+  "name": "坝光",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.50076,
+   22.64832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44030765",
+  "name": "平湖街道",
+  "parentDistrictAdcode": "440307",
+  "center": [
+   114.14018,
+   22.6691
+  ],
+  "radiusMeters": 3000
+ }
+]

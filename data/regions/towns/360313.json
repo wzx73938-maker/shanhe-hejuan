@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "36031350",
+  "name": "东桥镇",
+  "parentDistrictAdcode": "360313",
+  "center": [
+   113.65703,
+   27.4324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36031351",
+  "name": "排上镇",
+  "parentDistrictAdcode": "360313",
+  "center": [
+   113.64873,
+   27.52346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36031352",
+  "name": "老关镇",
+  "parentDistrictAdcode": "360313",
+  "center": [
+   113.62452,
+   27.62812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36031353",
+  "name": "湘东镇",
+  "parentDistrictAdcode": "360313",
+  "center": [
+   113.75955,
+   27.64563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36031354",
+  "name": "峡山口街道",
+  "parentDistrictAdcode": "360313",
+  "center": [
+   113.7463,
+   27.6338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36031355",
+  "name": "泉田",
+  "parentDistrictAdcode": "360313",
+  "center": [
+   113.76272,
+   27.64172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36031356",
+  "name": "荷尧镇",
+  "parentDistrictAdcode": "360313",
+  "center": [
+   113.71748,
+   27.67286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36031357",
+  "name": "腊市镇",
+  "parentDistrictAdcode": "360313",
+  "center": [
+   113.71164,
+   27.54614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36031358",
+  "name": "下埠镇",
+  "parentDistrictAdcode": "360313",
+  "center": [
+   113.68867,
+   27.58005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36031359",
+  "name": "白竺乡",
+  "parentDistrictAdcode": "360313",
+  "center": [
+   113.81626,
+   27.41314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36031360",
+  "name": "广寒寨乡",
+  "parentDistrictAdcode": "360313",
+  "center": [
+   113.70379,
+   27.41136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36031361",
+  "name": "麻山镇",
+  "parentDistrictAdcode": "360313",
+  "center": [
+   113.78154,
+   27.55944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36031362",
+  "name": "湘东",
+  "parentDistrictAdcode": "360313",
+  "center": [
+   113.74353,
+   27.64249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36031363",
+  "name": "荷尧",
+  "parentDistrictAdcode": "360313",
+  "center": [
+   113.71065,
+   27.67108
+  ],
+  "radiusMeters": 3000
+ }
+]

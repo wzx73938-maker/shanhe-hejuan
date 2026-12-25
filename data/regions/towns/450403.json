@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "45040350",
+  "name": "夏郢镇",
+  "parentDistrictAdcode": "450403",
+  "center": [
+   111.29006,
+   23.59451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45040351",
+  "name": "城北街道",
+  "parentDistrictAdcode": "450403",
+  "center": [
+   111.31405,
+   23.4799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45040352",
+  "name": "城南街道",
+  "parentDistrictAdcode": "450403",
+  "center": [
+   111.31477,
+   23.47083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45040353",
+  "name": "富民街道",
+  "parentDistrictAdcode": "450403",
+  "center": [
+   111.31046,
+   23.48279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45040354",
+  "name": "东兴街道",
+  "parentDistrictAdcode": "450403",
+  "center": [
+   111.30177,
+   23.48361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45040355",
+  "name": "城东镇",
+  "parentDistrictAdcode": "450403",
+  "center": [
+   111.37583,
+   23.47809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45040356",
+  "name": "龙湖镇",
+  "parentDistrictAdcode": "450403",
+  "center": [
+   111.30524,
+   23.47308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45040357",
+  "name": "角嘴街道",
+  "parentDistrictAdcode": "450403",
+  "center": [
+   111.30369,
+   23.4718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45040358",
+  "name": "梧州高新技术产业开发区",
+  "parentDistrictAdcode": "450403",
+  "center": [
+   111.32165,
+   23.5265
+  ],
+  "radiusMeters": 3000
+ }
+]

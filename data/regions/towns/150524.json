@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "15052450",
+  "name": "扣河子镇 ᠬᠥᠬᠥᠨ",
+  "parentDistrictAdcode": "150524",
+  "center": [
+   121.24742,
+   42.46425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052451",
+  "name": "水泉乡 ᠱᠦᠢ ᠴᠢᠦᠸᠠᠨ",
+  "parentDistrictAdcode": "150524",
+  "center": [
+   121.39624,
+   42.58843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052452",
+  "name": "库伦街道 ᠬᠦᠷᠢᠶ᠎ᠡ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+  "parentDistrictAdcode": "150524",
+  "center": [
+   121.77021,
+   42.73613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052453",
+  "name": "额勒顺镇 ᠡᠯᠡᠰᠦᠨ",
+  "parentDistrictAdcode": "150524",
+  "center": [
+   121.61956,
+   42.99138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052454",
+  "name": "茫汗苏木 ᠮᠠᠩᠬᠠᠨ",
+  "parentDistrictAdcode": "150524",
+  "center": [
+   121.39696,
+   43.00475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052455",
+  "name": "先进苏木 ᠰᠢᠶᠠᠨᠵᠢᠨ",
+  "parentDistrictAdcode": "150524",
+  "center": [
+   121.7654,
+   42.56834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052456",
+  "name": "六家子镇 ᠯᠢᠦ ᠵᠢᠶᠠᠽᠢ",
+  "parentDistrictAdcode": "150524",
+  "center": [
+   121.37559,
+   42.75792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052457",
+  "name": "白音花镇 ᠪᠠᠶᠠᠨᠬᠤᠸᠠ",
+  "parentDistrictAdcode": "150524",
+  "center": [
+   121.60574,
+   42.56572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052458",
+  "name": "库伦镇 ᠬᠦᠷᠢᠶ᠎ᠡ ᠪᠠᠯᠭᠠᠰᠤ",
+  "parentDistrictAdcode": "150524",
+  "center": [
+   121.78718,
+   42.73139
+  ],
+  "radiusMeters": 3000
+ }
+]

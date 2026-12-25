@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "34128250",
+  "name": "大黄镇",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.42988,
+   33.31925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128251",
+  "name": "靳寨乡",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.39988,
+   33.29446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128252",
+  "name": "新马集镇",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.41948,
+   33.42401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128253",
+  "name": "光武镇",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.37298,
+   33.37712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128254",
+  "name": "芦村镇",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.36641,
+   33.46226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128255",
+  "name": "邴集镇",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.36728,
+   33.42772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128256",
+  "name": "泉阳镇",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.44133,
+   33.09358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128257",
+  "name": "戴桥镇",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.47722,
+   33.05635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128258",
+  "name": "王集镇",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.34767,
+   33.1318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128259",
+  "name": "砖集镇",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.30788,
+   33.10709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128260",
+  "name": "颖南",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.35517,
+   33.24901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128261",
+  "name": "东城",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.37461,
+   33.26248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128262",
+  "name": "西城",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.34272,
+   33.27705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128263",
+  "name": "陶庙镇",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.36667,
+   33.18699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128264",
+  "name": "田营镇",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.40654,
+   33.21074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128265",
+  "name": "顾集镇",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.36509,
+   33.07362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128266",
+  "name": "舒庄镇",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.4142,
+   33.04013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34128267",
+  "name": "任寨镇",
+  "parentDistrictAdcode": "341282",
+  "center": [
+   115.42925,
+   33.13548
+  ],
+  "radiusMeters": 3000
+ }
+]

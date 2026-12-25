@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "15070350",
+  "name": "大名？",
+  "parentDistrictAdcode": "150703",
+  "center": [
+   117.68419,
+   49.40588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15070351",
+  "name": "第二街道",
+  "parentDistrictAdcode": "150703",
+  "center": [
+   117.74576,
+   49.45503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15070352",
+  "name": "第三街道",
+  "parentDistrictAdcode": "150703",
+  "center": [
+   117.71498,
+   49.47081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15070353",
+  "name": "第四街道",
+  "parentDistrictAdcode": "150703",
+  "center": [
+   117.69193,
+   49.46571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15070354",
+  "name": "第五街道",
+  "parentDistrictAdcode": "150703",
+  "center": [
+   117.71004,
+   49.44738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15070355",
+  "name": "第一街道",
+  "parentDistrictAdcode": "150703",
+  "center": [
+   117.71636,
+   49.45872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15070356",
+  "name": "灵泉镇",
+  "parentDistrictAdcode": "150703",
+  "center": [
+   117.68668,
+   49.40656
+  ],
+  "radiusMeters": 3000
+ }
+]

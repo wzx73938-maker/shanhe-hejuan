@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "65432350",
+  "name": "喀拉玛盖镇 قارامعاي",
+  "parentDistrictAdcode": "654323",
+  "center": [
+   87.76933,
+   46.67681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432351",
+  "name": "齐干吉迭乡 شىعانجيدە",
+  "parentDistrictAdcode": "654323",
+  "center": [
+   87.70424,
+   46.88515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432352",
+  "name": "兵团一八二团 182-تۋان الاڭىنداعى",
+  "parentDistrictAdcode": "654323",
+  "center": [
+   87.88569,
+   46.69351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432353",
+  "name": "阿尔达乡 اردا",
+  "parentDistrictAdcode": "654323",
+  "center": [
+   87.51034,
+   47.13335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432354",
+  "name": "解特阿热勒镇 جەتارال",
+  "parentDistrictAdcode": "654323",
+  "center": [
+   87.44884,
+   47.0989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432355",
+  "name": "阔克阿尕什乡 كوكاعاش",
+  "parentDistrictAdcode": "654323",
+  "center": [
+   87.69565,
+   47.0181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432356",
+  "name": "福海镇 بۋرىلتوعاي قالاشىعى",
+  "parentDistrictAdcode": "654323",
+  "center": [
+   87.49481,
+   47.11179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432357",
+  "name": "地区一农场 التاي ايماقتىق ءبىرىنشى اۋىل شارۋاشىلىعى الاڭىنداعى",
+  "parentDistrictAdcode": "654323",
+  "center": [
+   87.82428,
+   47.01227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432358",
+  "name": "福海监狱 بۋرىلتوعاي تۇرمەسى",
+  "parentDistrictAdcode": "654323",
+  "center": [
+   87.84441,
+   46.89184
+  ],
+  "radiusMeters": 3000
+ }
+]

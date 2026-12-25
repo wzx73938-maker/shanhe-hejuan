@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "36082750",
+  "name": "泉江镇",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.51388,
+   26.32283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082751",
+  "name": "高坪镇",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.11765,
+   26.04256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082752",
+  "name": "汤湖镇",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.20283,
+   26.08148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082753",
+  "name": "左安镇",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.26776,
+   26.11548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082754",
+  "name": "营盘圩乡",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.01328,
+   26.22042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082755",
+  "name": "黄坑乡",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.28379,
+   26.21014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082756",
+  "name": "堆子前镇",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.29655,
+   26.33865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082757",
+  "name": "大坑乡",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.4004,
+   26.40302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082758",
+  "name": "南江乡",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.33544,
+   26.19299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082759",
+  "name": "珠田镇",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.49682,
+   26.28623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082760",
+  "name": "西溪乡",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.27858,
+   26.29193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082761",
+  "name": "大汾镇",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.20946,
+   26.24853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082762",
+  "name": "巾石镇",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.63017,
+   26.24278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082763",
+  "name": "五斗江乡",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.33211,
+   26.51817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082764",
+  "name": "戴家埔乡",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.11886,
+   26.27925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082765",
+  "name": "双桥乡",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.52895,
+   26.60512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082766",
+  "name": "新江乡",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.42959,
+   26.64307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082767",
+  "name": "衙前镇",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.48159,
+   26.54248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082768",
+  "name": "禾源镇",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.43225,
+   26.18447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082769",
+  "name": "草林镇",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.39872,
+   26.24837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082770",
+  "name": "碧洲镇",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.70838,
+   26.35927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082771",
+  "name": "雩田镇",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.59998,
+   26.39962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082772",
+  "name": "枚江镇",
+  "parentDistrictAdcode": "360827",
+  "center": [
+   114.58408,
+   26.34704
+  ],
+  "radiusMeters": 3000
+ }
+]

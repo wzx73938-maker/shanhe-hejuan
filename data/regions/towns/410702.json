@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "41070250",
+  "name": "小店镇",
+  "parentDistrictAdcode": "410702",
+  "center": [
+   113.99458,
+   35.28619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070251",
+  "name": "洪门镇",
+  "parentDistrictAdcode": "410702",
+  "center": [
+   113.92968,
+   35.27758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070252",
+  "name": "东街街道",
+  "parentDistrictAdcode": "410702",
+  "center": [
+   113.88645,
+   35.3021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070253",
+  "name": "渠东街道",
+  "parentDistrictAdcode": "410702",
+  "center": [
+   113.89937,
+   35.29761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070254",
+  "name": "文化街街道",
+  "parentDistrictAdcode": "410702",
+  "center": [
+   113.8781,
+   35.29161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070255",
+  "name": "向阳街道",
+  "parentDistrictAdcode": "410702",
+  "center": [
+   113.88103,
+   35.28089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070256",
+  "name": "西街街道",
+  "parentDistrictAdcode": "410702",
+  "center": [
+   113.87613,
+   35.30403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41070257",
+  "name": "振中街道",
+  "parentDistrictAdcode": "410702",
+  "center": [
+   113.90532,
+   35.2728
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "35062650",
+  "name": "西埔镇",
+  "parentDistrictAdcode": "350626",
+  "center": [
+   117.4304,
+   23.69578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062651",
+  "name": "铜陵镇",
+  "parentDistrictAdcode": "350626",
+  "center": [
+   117.51504,
+   23.73658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062652",
+  "name": "陈城镇",
+  "parentDistrictAdcode": "350626",
+  "center": [
+   117.38751,
+   23.59387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062653",
+  "name": "杏陈镇",
+  "parentDistrictAdcode": "350626",
+  "center": [
+   117.39472,
+   23.75175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062654",
+  "name": "康美镇",
+  "parentDistrictAdcode": "350626",
+  "center": [
+   117.47763,
+   23.73309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062655",
+  "name": "樟塘镇",
+  "parentDistrictAdcode": "350626",
+  "center": [
+   117.45172,
+   23.71897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35062656",
+  "name": "前楼镇",
+  "parentDistrictAdcode": "350626",
+  "center": [
+   117.39337,
+   23.68578
+  ],
+  "radiusMeters": 3000
+ }
+]

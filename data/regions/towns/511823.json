@@ -1,0 +1,362 @@
+[
+ {
+  "adcode": "51182350",
+  "name": "九襄镇",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.62344,
+   29.49661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182351",
+  "name": "顺河彝族乡",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.72705,
+   29.31732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182352",
+  "name": "乌斯河镇",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.90197,
+   29.22201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182353",
+  "name": "小堡藏族彝族乡",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.56229,
+   29.31699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182354",
+  "name": "大田",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.60941,
+   29.50009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182355",
+  "name": "富乡乡",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.46181,
+   29.52675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182356",
+  "name": "富庄镇",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.54469,
+   29.54512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182357",
+  "name": "建黎乡",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.60414,
+   29.6024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182358",
+  "name": "两河",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.51671,
+   29.54227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182359",
+  "name": "梨园",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.45375,
+   29.59944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182360",
+  "name": "清溪镇",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.62171,
+   29.57725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182361",
+  "name": "三交",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.38655,
+   29.67656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182362",
+  "name": "双溪",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.63752,
+   29.5361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182363",
+  "name": "西溪",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.54399,
+   29.5965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182364",
+  "name": "宜东镇",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.44645,
+   29.65101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182365",
+  "name": "永利彝族乡",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.92498,
+   29.36713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182366",
+  "name": "皇木镇",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.90283,
+   29.35347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182367",
+  "name": "马烈乡",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.80625,
+   29.36805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182368",
+  "name": "安乐镇",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.72632,
+   29.34569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182369",
+  "name": "万里",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.73896,
+   29.40291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182370",
+  "name": "富林镇",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.64384,
+   29.34655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182371",
+  "name": "晒经乡",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.62178,
+   29.26936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182372",
+  "name": "前域镇",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.59298,
+   29.50006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182373",
+  "name": "后域",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.54963,
+   29.46672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182374",
+  "name": "坭美彝族乡",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.70069,
+   29.193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182375",
+  "name": "大树镇",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.66382,
+   29.29675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182376",
+  "name": "料林",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.66957,
+   29.26973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182377",
+  "name": "河南乡",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.59028,
+   29.23195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182378",
+  "name": "片马彝族乡",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.75452,
+   29.23907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182379",
+  "name": "河西",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.61505,
+   29.41281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182380",
+  "name": "唐家镇",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.62958,
+   29.44428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182381",
+  "name": "富泉镇",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.6446,
+   29.37732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182382",
+  "name": "大堰",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.49372,
+   29.59153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182383",
+  "name": "大岭",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.60382,
+   29.42783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182384",
+  "name": "富春",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.63344,
+   29.46157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182385",
+  "name": "桂贤乡",
+  "parentDistrictAdcode": "511823",
+  "center": [
+   102.7292,
+   29.29333
+  ],
+  "radiusMeters": 3000
+ }
+]

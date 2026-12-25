@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "36048150",
+  "name": "桂林街道",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.66146,
+   29.68236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048151",
+  "name": "湓城街道",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.66329,
+   29.67118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048152",
+  "name": "武蛟乡",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.62865,
+   29.7656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048153",
+  "name": "白杨镇",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.65469,
+   29.7305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048154",
+  "name": "码头镇",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.58343,
+   29.82806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048155",
+  "name": "黄金乡",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.48588,
+   29.77182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048156",
+  "name": "南阳乡",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.52215,
+   29.73261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048157",
+  "name": "夏畈镇",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.54603,
+   29.76474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048158",
+  "name": "横立山乡",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.43925,
+   29.69651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048159",
+  "name": "洪下乡",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.45963,
+   29.63028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048160",
+  "name": "花园乡",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.32557,
+   29.59295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048161",
+  "name": "洪一乡",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.20442,
+   29.62056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048162",
+  "name": "肇陈镇",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.19592,
+   29.57755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048163",
+  "name": "乐园乡",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.22413,
+   29.51013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048164",
+  "name": "南义镇",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.3328,
+   29.4437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048165",
+  "name": "横港镇",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.49499,
+   29.55449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048166",
+  "name": "范镇",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.56963,
+   29.58081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36048167",
+  "name": "高丰镇",
+  "parentDistrictAdcode": "360481",
+  "center": [
+   115.56301,
+   29.64202
+  ],
+  "radiusMeters": 3000
+ }
+]

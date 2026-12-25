@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "41030450",
+  "name": "问礼街道",
+  "parentDistrictAdcode": "410304",
+  "center": [
+   112.50423,
+   34.69662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030451",
+  "name": "杨文街道",
+  "parentDistrictAdcode": "410304",
+  "center": [
+   112.52222,
+   34.72456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030452",
+  "name": "北窑街道",
+  "parentDistrictAdcode": "410304",
+  "center": [
+   112.49727,
+   34.69567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030453",
+  "name": "瀍西街道",
+  "parentDistrictAdcode": "410304",
+  "center": [
+   112.48432,
+   34.6943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030454",
+  "name": "东关街道",
+  "parentDistrictAdcode": "410304",
+  "center": [
+   112.49465,
+   34.68707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030455",
+  "name": "华林街道",
+  "parentDistrictAdcode": "410304",
+  "center": [
+   112.49227,
+   34.68032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41030456",
+  "name": "塔湾街道",
+  "parentDistrictAdcode": "410304",
+  "center": [
+   112.52501,
+   34.69909
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "53042650",
+  "name": "双江街道",
+  "parentDistrictAdcode": "530426",
+  "center": [
+   102.407,
+   24.17661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042651",
+  "name": "岔河乡",
+  "parentDistrictAdcode": "530426",
+  "center": [
+   102.24576,
+   24.27933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042652",
+  "name": "富良棚乡",
+  "parentDistrictAdcode": "530426",
+  "center": [
+   102.09195,
+   24.30936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042653",
+  "name": "塔甸镇",
+  "parentDistrictAdcode": "530426",
+  "center": [
+   102.1588,
+   24.24841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042654",
+  "name": "甸中镇",
+  "parentDistrictAdcode": "530426",
+  "center": [
+   102.22521,
+   24.4055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042655",
+  "name": "大龙潭乡",
+  "parentDistrictAdcode": "530426",
+  "center": [
+   102.11168,
+   24.43141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042656",
+  "name": "化念镇",
+  "parentDistrictAdcode": "530426",
+  "center": [
+   102.20299,
+   24.07871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042657",
+  "name": "小街街道",
+  "parentDistrictAdcode": "530426",
+  "center": [
+   102.46269,
+   24.15534
+  ],
+  "radiusMeters": 3000
+ }
+]

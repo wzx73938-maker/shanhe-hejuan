@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "53282250",
+  "name": "西定乡 ᦶᦌᧂᧈᦉᦲᦎᦲᧂ",
+  "parentDistrictAdcode": "532822",
+  "center": [
+   100.16,
+   21.93702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282251",
+  "name": "勐混镇 ᦵᦈᦲᧃᧈᦵᦙᦲᧂᦠᦳᧃ",
+  "parentDistrictAdcode": "532822",
+  "center": [
+   100.38803,
+   21.8396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282252",
+  "name": "勐满镇 ᦵᦈᦲᧃᧈᦵᦙᦲᧂᦙᦱᧂ",
+  "parentDistrictAdcode": "532822",
+  "center": [
+   100.12911,
+   22.17513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282253",
+  "name": "打洛镇 ᦵᦈᦲᧃᧈᦑᦱᧈᦟᦸ",
+  "parentDistrictAdcode": "532822",
+  "center": [
+   100.05175,
+   21.69652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282254",
+  "name": "勐遮镇 ᦵᦈᦲᧃᧈᦵᦙᦲᧂᦶᦋᧈ",
+  "parentDistrictAdcode": "532822",
+  "center": [
+   100.2675,
+   21.9856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282255",
+  "name": "布朗山布朗族乡",
+  "parentDistrictAdcode": "532822",
+  "center": [
+   100.41847,
+   21.58315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282256",
+  "name": "格朗和哈尼族乡",
+  "parentDistrictAdcode": "532822",
+  "center": [
+   100.5698,
+   21.86117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282257",
+  "name": "勐阿镇 ᦵᦈᦲᧃᧈᦵᦙᦲᧂᦇᦱᧆ",
+  "parentDistrictAdcode": "532822",
+  "center": [
+   100.3306,
+   22.18451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282258",
+  "name": "勐宋乡 ᦶᦌᧂᧈᦵᦙᦲᧂᦉᦳᧂ",
+  "parentDistrictAdcode": "532822",
+  "center": [
+   100.56423,
+   22.0516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282259",
+  "name": "勐往乡 ᦶᦌᧂᧈᦵᦙᦲᧂᦞᧂ",
+  "parentDistrictAdcode": "532822",
+  "center": [
+   100.47113,
+   22.38376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53282260",
+  "name": "勐海镇 ᦵᦈᦲᧃᧈᦵᦙᦲᧂᦣᦻ",
+  "parentDistrictAdcode": "532822",
+  "center": [
+   100.44201,
+   21.95215
+  ],
+  "radiusMeters": 3000
+ }
+]

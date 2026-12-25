@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "23050650",
+  "name": "东保卫街道",
+  "parentDistrictAdcode": "230506",
+  "center": [
+   131.52625,
+   46.49975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050651",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "230506",
+  "center": [
+   131.40414,
+   46.57975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050652",
+  "name": "七星街道",
+  "parentDistrictAdcode": "230506",
+  "center": [
+   131.62871,
+   46.51821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050653",
+  "name": "七星镇",
+  "parentDistrictAdcode": "230506",
+  "center": [
+   131.69819,
+   46.57231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050654",
+  "name": "新安街道",
+  "parentDistrictAdcode": "230506",
+  "center": [
+   131.70086,
+   46.62008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050655",
+  "name": "跃进街道",
+  "parentDistrictAdcode": "230506",
+  "center": [
+   131.41073,
+   46.56199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050656",
+  "name": "双鸭山林业局宝山经营所",
+  "parentDistrictAdcode": "230506",
+  "center": [
+   131.31351,
+   46.51714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23050657",
+  "name": "农场街道",
+  "parentDistrictAdcode": "230506",
+  "center": [
+   131.48116,
+   46.53933
+  ],
+  "radiusMeters": 3000
+ }
+]

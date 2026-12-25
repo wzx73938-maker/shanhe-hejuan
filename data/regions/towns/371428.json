@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "37142850",
+  "name": "李家户镇",
+  "parentDistrictAdcode": "371428",
+  "center": [
+   116.02192,
+   37.14668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142851",
+  "name": "郝王庄镇",
+  "parentDistrictAdcode": "371428",
+  "center": [
+   116.24581,
+   37.25448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142852",
+  "name": "鲁权屯镇",
+  "parentDistrictAdcode": "371428",
+  "center": [
+   116.04379,
+   37.32366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142853",
+  "name": "四女寺镇",
+  "parentDistrictAdcode": "371428",
+  "center": [
+   116.21748,
+   37.33019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142854",
+  "name": "武城镇",
+  "parentDistrictAdcode": "371428",
+  "center": [
+   116.08987,
+   37.21238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142855",
+  "name": "广运街道",
+  "parentDistrictAdcode": "371428",
+  "center": [
+   116.09767,
+   37.20053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142856",
+  "name": "老城镇",
+  "parentDistrictAdcode": "371428",
+  "center": [
+   115.89355,
+   37.14615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142857",
+  "name": "甲马营镇",
+  "parentDistrictAdcode": "371428",
+  "center": [
+   115.96375,
+   37.2246
+  ],
+  "radiusMeters": 3000
+ }
+]

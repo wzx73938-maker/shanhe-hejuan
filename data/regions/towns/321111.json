@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "32111150",
+  "name": "韦岗街道",
+  "parentDistrictAdcode": "321111",
+  "center": [
+   119.31838,
+   32.10594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111151",
+  "name": "和平路街道",
+  "parentDistrictAdcode": "321111",
+  "center": [
+   119.42177,
+   32.20415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111152",
+  "name": "宝塔路街道",
+  "parentDistrictAdcode": "321111",
+  "center": [
+   119.44551,
+   32.20128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111153",
+  "name": "蒋乔街道",
+  "parentDistrictAdcode": "321111",
+  "center": [
+   119.40101,
+   32.16789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111154",
+  "name": "七里甸街道",
+  "parentDistrictAdcode": "321111",
+  "center": [
+   119.40954,
+   32.18634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111155",
+  "name": "南山街道",
+  "parentDistrictAdcode": "321111",
+  "center": [
+   119.44702,
+   32.16689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111156",
+  "name": "官塘桥街道",
+  "parentDistrictAdcode": "321111",
+  "center": [
+   119.46296,
+   32.15715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32111157",
+  "name": "镇江高新区",
+  "parentDistrictAdcode": "321111",
+  "center": [
+   119.37898,
+   32.17702
+  ],
+  "radiusMeters": 3000
+ }
+]

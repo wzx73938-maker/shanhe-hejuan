@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "37078350",
+  "name": "羊口镇",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   118.86419,
+   37.2626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078351",
+  "name": "稻田镇",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   118.8985,
+   36.83816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078352",
+  "name": "古城街道",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   118.76099,
+   36.95314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078353",
+  "name": "田柳镇",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   118.79706,
+   36.99764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078354",
+  "name": "营里镇",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   118.81182,
+   37.06798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078355",
+  "name": "上口镇",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   118.87928,
+   36.96206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078356",
+  "name": "侯镇",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   118.97072,
+   36.98767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078357",
+  "name": "台头镇",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   118.6379,
+   37.02791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078358",
+  "name": "化龙镇",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   118.5805,
+   36.9544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078359",
+  "name": "圣城街道",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   118.7432,
+   36.87964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078360",
+  "name": "洛城街道",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   118.86125,
+   36.87112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078361",
+  "name": "文家街道",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   118.71072,
+   36.88435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078362",
+  "name": "孙家集街道",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   118.67959,
+   36.82496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078363",
+  "name": "纪台镇",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   118.73887,
+   36.75675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078364",
+  "name": "寿光羊口化工产业园",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   118.82127,
+   37.19004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078365",
+  "name": "寿光侯镇化工产业园",
+  "parentDistrictAdcode": "370783",
+  "center": [
+   119.03864,
+   37.04136
+  ],
+  "radiusMeters": 3000
+ }
+]

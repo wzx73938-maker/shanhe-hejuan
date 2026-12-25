@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "32031150",
+  "name": "王陵街道",
+  "parentDistrictAdcode": "320311",
+  "center": [
+   117.18055,
+   34.25962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031151",
+  "name": "和平街道",
+  "parentDistrictAdcode": "320311",
+  "center": [
+   117.17123,
+   34.27232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031152",
+  "name": "永安街道",
+  "parentDistrictAdcode": "320311",
+  "center": [
+   117.17386,
+   34.25883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031153",
+  "name": "金山街道",
+  "parentDistrictAdcode": "320311",
+  "center": [
+   117.16798,
+   34.22055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031154",
+  "name": "段庄街道",
+  "parentDistrictAdcode": "320311",
+  "center": [
+   117.15479,
+   34.26938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031155",
+  "name": "湖滨街道",
+  "parentDistrictAdcode": "320311",
+  "center": [
+   117.14614,
+   34.2503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031156",
+  "name": "翟山街道",
+  "parentDistrictAdcode": "320311",
+  "center": [
+   117.19067,
+   34.20576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031157",
+  "name": "七里沟街道",
+  "parentDistrictAdcode": "320311",
+  "center": [
+   117.2136,
+   34.22937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031158",
+  "name": "奎山街道",
+  "parentDistrictAdcode": "320311",
+  "center": [
+   117.19442,
+   34.23906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031159",
+  "name": "泰山街道",
+  "parentDistrictAdcode": "320311",
+  "center": [
+   117.19103,
+   34.22363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031160",
+  "name": "火花街道",
+  "parentDistrictAdcode": "320311",
+  "center": [
+   117.12423,
+   34.26612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031161",
+  "name": "桃园街道",
+  "parentDistrictAdcode": "320311",
+  "center": [
+   117.09376,
+   34.30944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32031162",
+  "name": "庞庄街道",
+  "parentDistrictAdcode": "320311",
+  "center": [
+   117.12211,
+   34.3206
+  ],
+  "radiusMeters": 3000
+ }
+]

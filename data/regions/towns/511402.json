@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "51140250",
+  "name": "思蒙镇",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.74275,
+   29.92687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140251",
+  "name": "白马",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.74108,
+   30.05352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140252",
+  "name": "尚义镇",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.76094,
+   30.09442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140253",
+  "name": "茶店",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.81048,
+   29.96006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140254",
+  "name": "松江镇",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.78426,
+   30.0032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140255",
+  "name": "永寿镇",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.83568,
+   29.98315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140256",
+  "name": "富牛镇",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.91579,
+   30.08095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140257",
+  "name": "盘鳌",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.62508,
+   30.14118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140258",
+  "name": "秦家镇",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.66613,
+   30.12666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140259",
+  "name": "万胜镇",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.62259,
+   30.08609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140260",
+  "name": "通惠街道",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.82347,
+   30.05195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140261",
+  "name": "崇礼镇",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.86603,
+   30.0294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140262",
+  "name": "崇仁",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.69835,
+   29.93195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140263",
+  "name": "苏祠街道",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.83981,
+   30.0483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140264",
+  "name": "大石桥街道",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.84925,
+   30.06082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140265",
+  "name": "复兴镇",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.86248,
+   29.94623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140266",
+  "name": "土地",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.94274,
+   30.12319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140267",
+  "name": "太和镇",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.85704,
+   30.10025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140268",
+  "name": "悦兴",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.81669,
+   30.11807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140269",
+  "name": "多悦镇",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.73142,
+   30.1566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140270",
+  "name": "修文镇",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.71615,
+   30.00402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51140271",
+  "name": "三苏镇",
+  "parentDistrictAdcode": "511402",
+  "center": [
+   103.62074,
+   30.04887
+  ],
+  "radiusMeters": 3000
+ }
+]

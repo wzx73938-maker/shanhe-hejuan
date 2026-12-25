@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "41040350",
+  "name": "东工人镇街道",
+  "parentDistrictAdcode": "410403",
+  "center": [
+   113.38836,
+   33.75112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040351",
+  "name": "蒲城街道",
+  "parentDistrictAdcode": "410403",
+  "center": [
+   113.4504,
+   33.72873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040352",
+  "name": "皇台街道",
+  "parentDistrictAdcode": "410403",
+  "center": [
+   113.37791,
+   33.73098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040353",
+  "name": "北环路街道",
+  "parentDistrictAdcode": "410403",
+  "center": [
+   113.31104,
+   33.76451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040354",
+  "name": "高阳路街道",
+  "parentDistrictAdcode": "410403",
+  "center": [
+   113.35656,
+   33.71965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040355",
+  "name": "东安路街道",
+  "parentDistrictAdcode": "410403",
+  "center": [
+   113.33973,
+   33.73495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040356",
+  "name": "东高皇街道",
+  "parentDistrictAdcode": "410403",
+  "center": [
+   113.35552,
+   33.77573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040357",
+  "name": "东环路街道",
+  "parentDistrictAdcode": "410403",
+  "center": [
+   113.34442,
+   33.75117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040358",
+  "name": "光华路街道",
+  "parentDistrictAdcode": "410403",
+  "center": [
+   113.43119,
+   33.75138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040359",
+  "name": "鸿鹰街道",
+  "parentDistrictAdcode": "410403",
+  "center": [
+   113.36087,
+   33.73444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040360",
+  "name": "建设路街道",
+  "parentDistrictAdcode": "410403",
+  "center": [
+   113.32234,
+   33.73487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040361",
+  "name": "五一路街道",
+  "parentDistrictAdcode": "410403",
+  "center": [
+   113.322,
+   33.74464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41040362",
+  "name": "优越路街道",
+  "parentDistrictAdcode": "410403",
+  "center": [
+   113.31097,
+   33.73712
+  ],
+  "radiusMeters": 3000
+ }
+]

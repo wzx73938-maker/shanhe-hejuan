@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "46902350",
+  "name": "瑞溪镇",
+  "parentDistrictAdcode": "469023",
+  "center": [
+   110.12915,
+   19.73375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902351",
+  "name": "中兴镇",
+  "parentDistrictAdcode": "469023",
+  "center": [
+   109.85826,
+   19.56752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902352",
+  "name": "永发镇",
+  "parentDistrictAdcode": "469023",
+  "center": [
+   110.19912,
+   19.74646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902353",
+  "name": "金安农场",
+  "parentDistrictAdcode": "469023",
+  "center": [
+   110.1215,
+   19.75369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902354",
+  "name": "福山镇",
+  "parentDistrictAdcode": "469023",
+  "center": [
+   109.93013,
+   19.83538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902355",
+  "name": "金江镇",
+  "parentDistrictAdcode": "469023",
+  "center": [
+   110.01713,
+   19.73888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902356",
+  "name": "文儒镇",
+  "parentDistrictAdcode": "469023",
+  "center": [
+   110.05974,
+   19.53654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902357",
+  "name": "加乐镇",
+  "parentDistrictAdcode": "469023",
+  "center": [
+   110.00081,
+   19.58499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902358",
+  "name": "桥头镇",
+  "parentDistrictAdcode": "469023",
+  "center": [
+   109.9311,
+   19.9608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902359",
+  "name": "仁兴镇",
+  "parentDistrictAdcode": "469023",
+  "center": [
+   109.88156,
+   19.49248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902360",
+  "name": "大丰镇",
+  "parentDistrictAdcode": "469023",
+  "center": [
+   110.03812,
+   19.85544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46902361",
+  "name": "老城镇",
+  "parentDistrictAdcode": "469023",
+  "center": [
+   110.12665,
+   19.95289
+  ],
+  "radiusMeters": 3000
+ }
+]

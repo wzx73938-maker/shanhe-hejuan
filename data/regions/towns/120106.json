@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "12010650",
+  "name": "铃铛阁街道",
+  "parentDistrictAdcode": "120106",
+  "center": [
+   117.1588,
+   39.14418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010651",
+  "name": "芥园街道",
+  "parentDistrictAdcode": "120106",
+  "center": [
+   117.15537,
+   39.14852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010652",
+  "name": "三条石街道",
+  "parentDistrictAdcode": "120106",
+  "center": [
+   117.17001,
+   39.15507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010653",
+  "name": "邵公庄街道",
+  "parentDistrictAdcode": "120106",
+  "center": [
+   117.13563,
+   39.15338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010654",
+  "name": "西沽街道",
+  "parentDistrictAdcode": "120106",
+  "center": [
+   117.13604,
+   39.16525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010655",
+  "name": "丁字沽街道",
+  "parentDistrictAdcode": "120106",
+  "center": [
+   117.16333,
+   39.17411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010656",
+  "name": "咸阳北路街道",
+  "parentDistrictAdcode": "120106",
+  "center": [
+   117.14765,
+   39.18622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010657",
+  "name": "西于庄街道",
+  "parentDistrictAdcode": "120106",
+  "center": [
+   117.16485,
+   39.16697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010658",
+  "name": "双环邨街道",
+  "parentDistrictAdcode": "120106",
+  "center": [
+   117.13327,
+   39.20058
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "54252250",
+  "name": "托林镇 མཐོ་ལྡིང།",
+  "parentDistrictAdcode": "542522",
+  "center": [
+   79.80241,
+   31.48107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252251",
+  "name": "达巴镇 མདའ་འབབ",
+  "parentDistrictAdcode": "542522",
+  "center": [
+   79.92601,
+   31.22722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252252",
+  "name": "香孜镇",
+  "parentDistrictAdcode": "542522",
+  "center": [
+   79.62909,
+   31.8303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252253",
+  "name": "底雅镇 ཏི་ཡག་",
+  "parentDistrictAdcode": "542522",
+  "center": [
+   78.86853,
+   31.78252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252254",
+  "name": "楚鲁松杰乡 ཚོ་སྲིབ་གསུམ་དཀྱིལ།",
+  "parentDistrictAdcode": "542522",
+  "center": [
+   78.80654,
+   32.15311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252255",
+  "name": "曲松乡",
+  "parentDistrictAdcode": "542522",
+  "center": [
+   79.18364,
+   32.19966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252256",
+  "name": "萨让乡 རྫ་རོང།",
+  "parentDistrictAdcode": "542522",
+  "center": [
+   79.05365,
+   31.56462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252257",
+  "name": "阿青灌乡",
+  "parentDistrictAdcode": "542522",
+  "center": [
+   79.7454,
+   31.48845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252258",
+  "name": "支普齐乡",
+  "parentDistrictAdcode": "542522",
+  "center": [
+   78.71008,
+   32.27271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252259",
+  "name": "加德乡",
+  "parentDistrictAdcode": "542522",
+  "center": [
+   79.49403,
+   31.76844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252260",
+  "name": "玛朗乡",
+  "parentDistrictAdcode": "542522",
+  "center": [
+   79.79931,
+   31.35352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252261",
+  "name": "札布让乡",
+  "parentDistrictAdcode": "542522",
+  "center": [
+   79.67432,
+   31.47508
+  ],
+  "radiusMeters": 3000
+ }
+]

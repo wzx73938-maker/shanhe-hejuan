@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "23082850",
+  "name": "鹤立镇",
+  "parentDistrictAdcode": "230828",
+  "center": [
+   130.29488,
+   47.05672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082851",
+  "name": "竹帘镇",
+  "parentDistrictAdcode": "230828",
+  "center": [
+   129.8729,
+   46.60224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082852",
+  "name": "香兰镇",
+  "parentDistrictAdcode": "230828",
+  "center": [
+   129.75927,
+   46.6509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082853",
+  "name": "吉祥乡",
+  "parentDistrictAdcode": "230828",
+  "center": [
+   130.39425,
+   47.03717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082854",
+  "name": "太平川乡",
+  "parentDistrictAdcode": "230828",
+  "center": [
+   129.99882,
+   46.87486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082855",
+  "name": "振兴乡",
+  "parentDistrictAdcode": "230828",
+  "center": [
+   130.67377,
+   47.10664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082856",
+  "name": "永发乡",
+  "parentDistrictAdcode": "230828",
+  "center": [
+   130.24682,
+   47.02319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082857",
+  "name": "汤旺乡 탕왕향",
+  "parentDistrictAdcode": "230828",
+  "center": [
+   129.7493,
+   46.60999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082858",
+  "name": "胜利乡",
+  "parentDistrictAdcode": "230828",
+  "center": [
+   130.00553,
+   46.82507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082859",
+  "name": "梧桐河农场",
+  "parentDistrictAdcode": "230828",
+  "center": [
+   130.81655,
+   47.21429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082860",
+  "name": "香兰农场",
+  "parentDistrictAdcode": "230828",
+  "center": [
+   129.68868,
+   46.56489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23082861",
+  "name": "大亮子河国家森林公园",
+  "parentDistrictAdcode": "230828",
+  "center": [
+   129.66017,
+   47.01542
+  ],
+  "radiusMeters": 3000
+ }
+]

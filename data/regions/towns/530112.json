@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "53011250",
+  "name": "海口街道",
+  "parentDistrictAdcode": "530112",
+  "center": [
+   102.60745,
+   24.78541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011251",
+  "name": "碧鸡街道",
+  "parentDistrictAdcode": "530112",
+  "center": [
+   102.62374,
+   24.98271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011252",
+  "name": "福海街道",
+  "parentDistrictAdcode": "530112",
+  "center": [
+   102.69039,
+   25.01419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011253",
+  "name": "金碧街道",
+  "parentDistrictAdcode": "530112",
+  "center": [
+   102.69989,
+   25.02777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011254",
+  "name": "马街街道",
+  "parentDistrictAdcode": "530112",
+  "center": [
+   102.63636,
+   25.02381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011255",
+  "name": "前卫街道",
+  "parentDistrictAdcode": "530112",
+  "center": [
+   102.70565,
+   24.99369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011256",
+  "name": "团结街道",
+  "parentDistrictAdcode": "530112",
+  "center": [
+   102.5353,
+   25.07396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011257",
+  "name": "西苑街道",
+  "parentDistrictAdcode": "530112",
+  "center": [
+   102.6675,
+   25.04035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011258",
+  "name": "永昌街道",
+  "parentDistrictAdcode": "530112",
+  "center": [
+   102.7058,
+   25.01616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011259",
+  "name": "棕树营街道",
+  "parentDistrictAdcode": "530112",
+  "center": [
+   102.67914,
+   25.03684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011260",
+  "name": "小海口",
+  "parentDistrictAdcode": "530112",
+  "center": [
+   102.52074,
+   24.83556
+  ],
+  "radiusMeters": 3000
+ }
+]

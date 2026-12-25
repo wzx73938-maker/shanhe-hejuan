@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "31015150",
+  "name": "堡镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.61805,
+   31.53677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015151",
+  "name": "陈家镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.83265,
+   31.52636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015152",
+  "name": "新河镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.52054,
+   31.58325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015153",
+  "name": "城桥镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.39806,
+   31.62808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015154",
+  "name": "庙镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.34861,
+   31.71334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015155",
+  "name": "中兴镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.75797,
+   31.52408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015156",
+  "name": "三星镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.28793,
+   31.74338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015157",
+  "name": "向化镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.72373,
+   31.5208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015158",
+  "name": "绿华镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.21969,
+   31.76125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015159",
+  "name": "建设镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.45559,
+   31.65469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015160",
+  "name": "竖新镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.60368,
+   31.61475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015161",
+  "name": "港西镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.41593,
+   31.68748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015162",
+  "name": "港沿镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.6562,
+   31.58781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015163",
+  "name": "东平镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.54115,
+   31.6755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015164",
+  "name": "新海镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.29304,
+   31.81801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015165",
+  "name": "长兴镇",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.69393,
+   31.38984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015166",
+  "name": "新村乡",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.33223,
+   31.82929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31015167",
+  "name": "横沙乡",
+  "parentDistrictAdcode": "310151",
+  "center": [
+   121.84175,
+   31.34069
+  ],
+  "radiusMeters": 3000
+ }
+]

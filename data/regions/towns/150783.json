@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "15078350",
+  "name": "蘑菇气镇",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   122.38023,
+   47.49695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078351",
+  "name": "成吉思汗镇",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   122.82592,
+   47.75155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078352",
+  "name": "高台子街道",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   122.80198,
+   47.94391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078353",
+  "name": "南木乡",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   122.37125,
+   48.1735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078354",
+  "name": "柴河镇",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   121.30918,
+   47.55873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078355",
+  "name": "浩饶山镇",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   121.64418,
+   47.2138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078356",
+  "name": "卧牛河镇",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   122.66888,
+   48.10196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078357",
+  "name": "哈多河镇",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   122.00902,
+   47.23257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078358",
+  "name": "萨马街乡",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   122.23429,
+   47.53115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078359",
+  "name": "洼堤乡",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   122.19661,
+   47.27266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078360",
+  "name": "中和镇",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   122.61723,
+   47.66922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078361",
+  "name": "大河湾镇",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   123.13491,
+   47.85175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078362",
+  "name": "达斡尔民族乡",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   123.00626,
+   48.01337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078363",
+  "name": "繁荣街道",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   122.75046,
+   48.00148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078364",
+  "name": "河西街道",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   122.71307,
+   48.00308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078365",
+  "name": "铁东街道",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   122.75665,
+   48.00862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078366",
+  "name": "向阳街道",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   122.7536,
+   47.98533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078367",
+  "name": "兴华街道",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   122.73754,
+   48.01714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15078368",
+  "name": "正阳街道",
+  "parentDistrictAdcode": "150783",
+  "center": [
+   122.7429,
+   48.0125
+  ],
+  "radiusMeters": 3000
+ }
+]

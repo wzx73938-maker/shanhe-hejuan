@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "33060450",
+  "name": "汤浦镇",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.78795,
+   29.85839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060451",
+  "name": "长塘镇",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.7961,
+   29.95255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060452",
+  "name": "道墟街道",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.77188,
+   30.04363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060453",
+  "name": "东关街道",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.81826,
+   30.00914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060454",
+  "name": "丰惠镇",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.98075,
+   29.94672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060455",
+  "name": "盖北镇",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.89187,
+   30.13769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060456",
+  "name": "梁湖街道",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.89424,
+   29.98139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060457",
+  "name": "崧厦街道",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.84538,
+   30.09506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060458",
+  "name": "下管镇",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   121.03199,
+   29.84013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060459",
+  "name": "小越街道",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.93204,
+   30.0686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060460",
+  "name": "谢塘镇",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.90516,
+   30.11927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060461",
+  "name": "驿亭镇",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.93096,
+   30.04036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060462",
+  "name": "永和镇",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   121.04984,
+   29.97037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060463",
+  "name": "上浦镇",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.83767,
+   29.90431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060464",
+  "name": "章镇镇",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.87244,
+   29.80668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060465",
+  "name": "百官街道",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.87303,
+   30.03157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060466",
+  "name": "丁宅乡",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.96645,
+   29.86988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060467",
+  "name": "曹娥街道",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.84439,
+   30.02018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060468",
+  "name": "陈溪乡",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   121.04705,
+   29.81502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33060469",
+  "name": "岭南乡",
+  "parentDistrictAdcode": "330604",
+  "center": [
+   120.99032,
+   29.77331
+  ],
+  "radiusMeters": 3000
+ }
+]

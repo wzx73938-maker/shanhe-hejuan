@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "13012850",
+  "name": "赵八镇",
+  "parentDistrictAdcode": "130128",
+  "center": [
+   115.14006,
+   38.1903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012851",
+  "name": "大桥头镇",
+  "parentDistrictAdcode": "130128",
+  "center": [
+   115.20169,
+   38.1529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012852",
+  "name": "铁杆镇",
+  "parentDistrictAdcode": "130128",
+  "center": [
+   115.32745,
+   38.15414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012853",
+  "name": "留村乡",
+  "parentDistrictAdcode": "130128",
+  "center": [
+   115.18098,
+   38.20725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012854",
+  "name": "白庄乡",
+  "parentDistrictAdcode": "130128",
+  "center": [
+   115.24115,
+   38.26394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012855",
+  "name": "深泽镇",
+  "parentDistrictAdcode": "130128",
+  "center": [
+   115.21,
+   38.18423
+  ],
+  "radiusMeters": 3000
+ }
+]

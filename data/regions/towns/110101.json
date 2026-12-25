@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "11010150",
+  "name": "东华门街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.40734,
+   39.91607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010151",
+  "name": "景山街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.4105,
+   39.92679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010152",
+  "name": "交道口街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.40098,
+   39.93568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010153",
+  "name": "安定门街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.4127,
+   39.9443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010154",
+  "name": "北新桥街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.42457,
+   39.94243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010155",
+  "name": "东四街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.42397,
+   39.93065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010156",
+  "name": "朝阳门街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.43044,
+   39.92073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010157",
+  "name": "建国门街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.4277,
+   39.91405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010158",
+  "name": "东直门街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.44202,
+   39.93068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010159",
+  "name": "和平里街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.42351,
+   39.95631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010160",
+  "name": "前门街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.40736,
+   39.89383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010161",
+  "name": "崇文门外街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.42698,
+   39.89478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010162",
+  "name": "东花市街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.43144,
+   39.89917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010163",
+  "name": "龙潭街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.43782,
+   39.88694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010164",
+  "name": "体育馆路街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.42233,
+   39.88695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010165",
+  "name": "天坛街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.39914,
+   39.88926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010166",
+  "name": "永定门外街道",
+  "parentDistrictAdcode": "110101",
+  "center": [
+   116.40248,
+   39.86564
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "63252550",
+  "name": "过马营镇",
+  "parentDistrictAdcode": "632525",
+  "center": [
+   101.11279,
+   35.81097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63252551",
+  "name": "沙沟乡",
+  "parentDistrictAdcode": "632525",
+  "center": [
+   100.93797,
+   35.9167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63252552",
+  "name": "茫曲镇",
+  "parentDistrictAdcode": "632525",
+  "center": [
+   100.77435,
+   35.5695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63252553",
+  "name": "茫拉乡",
+  "parentDistrictAdcode": "632525",
+  "center": [
+   100.60317,
+   35.65066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63252554",
+  "name": "塔秀乡",
+  "parentDistrictAdcode": "632525",
+  "center": [
+   100.44304,
+   35.59762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63252555",
+  "name": "森多镇",
+  "parentDistrictAdcode": "632525",
+  "center": [
+   101.1054,
+   35.50012
+  ],
+  "radiusMeters": 3000
+ }
+]

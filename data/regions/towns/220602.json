@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "22060250",
+  "name": "红土崖镇",
+  "parentDistrictAdcode": "220602",
+  "center": [
+   126.44217,
+   41.77483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060251",
+  "name": "三道沟镇",
+  "parentDistrictAdcode": "220602",
+  "center": [
+   126.51771,
+   41.64727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060252",
+  "name": "六道江镇",
+  "parentDistrictAdcode": "220602",
+  "center": [
+   126.30855,
+   41.87251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060253",
+  "name": "板石街道",
+  "parentDistrictAdcode": "220602",
+  "center": [
+   126.3991,
+   42.01606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060254",
+  "name": "城南街道",
+  "parentDistrictAdcode": "220602",
+  "center": [
+   126.43522,
+   41.93545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060255",
+  "name": "东兴街道",
+  "parentDistrictAdcode": "220602",
+  "center": [
+   126.44587,
+   41.94701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060256",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "220602",
+  "center": [
+   126.42714,
+   41.94543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060257",
+  "name": "江北街道",
+  "parentDistrictAdcode": "220602",
+  "center": [
+   126.4397,
+   41.95985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060258",
+  "name": "七道江镇",
+  "parentDistrictAdcode": "220602",
+  "center": [
+   126.40535,
+   41.94158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060259",
+  "name": "通沟街道",
+  "parentDistrictAdcode": "220602",
+  "center": [
+   126.40663,
+   41.90538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060260",
+  "name": "新建街道",
+  "parentDistrictAdcode": "220602",
+  "center": [
+   126.42017,
+   41.93445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22060261",
+  "name": "河口街道",
+  "parentDistrictAdcode": "220602",
+  "center": [
+   126.46178,
+   41.95934
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "51332650",
+  "name": "八美镇",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.48348,
+   30.48313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332651",
+  "name": "鲜水镇",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.12317,
+   30.97949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332652",
+  "name": "玉科镇",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.17885,
+   31.28629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332653",
+  "name": "孔色乡",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   100.93537,
+   31.13875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332654",
+  "name": "麻孜乡",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.05146,
+   31.03879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332655",
+  "name": "七美乡",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.18098,
+   31.2324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332656",
+  "name": "泰宁镇",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.50318,
+   30.56297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332657",
+  "name": "银恩乡",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.15707,
+   31.36044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332658",
+  "name": "葛卡乡",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.25917,
+   30.85919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332659",
+  "name": "木茹乡",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.15855,
+   30.75726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332660",
+  "name": "扎拖乡",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.03133,
+   30.58009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332661",
+  "name": "下拖乡",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.03603,
+   30.5041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332662",
+  "name": "甲斯孔乡",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   100.89177,
+   30.86767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332663",
+  "name": "沙冲乡",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.52343,
+   30.83316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332664",
+  "name": "亚卓镇",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.05938,
+   30.53341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332665",
+  "name": "仲尼镇",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.05169,
+   30.64312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332666",
+  "name": "瓦日镇",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.12431,
+   30.87762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332667",
+  "name": "色卡乡",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.44222,
+   30.4787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332668",
+  "name": "龙灯乡",
+  "parentDistrictAdcode": "513326",
+  "center": [
+   101.39472,
+   30.6726
+  ],
+  "radiusMeters": 3000
+ }
+]

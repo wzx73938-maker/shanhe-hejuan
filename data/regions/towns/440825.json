@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "44082550",
+  "name": "海安镇",
+  "parentDistrictAdcode": "440825",
+  "center": [
+   110.21942,
+   20.27306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082551",
+  "name": "曲界镇",
+  "parentDistrictAdcode": "440825",
+  "center": [
+   110.33209,
+   20.48419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082552",
+  "name": "和安镇",
+  "parentDistrictAdcode": "440825",
+  "center": [
+   110.38002,
+   20.63167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082553",
+  "name": "锦和镇",
+  "parentDistrictAdcode": "440825",
+  "center": [
+   110.42398,
+   20.57576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082554",
+  "name": "新寮镇",
+  "parentDistrictAdcode": "440825",
+  "center": [
+   110.44947,
+   20.61764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082555",
+  "name": "前山镇",
+  "parentDistrictAdcode": "440825",
+  "center": [
+   110.4651,
+   20.42417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082556",
+  "name": "下洋镇",
+  "parentDistrictAdcode": "440825",
+  "center": [
+   110.50066,
+   20.50364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082557",
+  "name": "下桥镇",
+  "parentDistrictAdcode": "440825",
+  "center": [
+   110.12742,
+   20.44849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082558",
+  "name": "龙塘镇",
+  "parentDistrictAdcode": "440825",
+  "center": [
+   110.3253,
+   20.31605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082559",
+  "name": "徐城街道",
+  "parentDistrictAdcode": "440825",
+  "center": [
+   110.16731,
+   20.33463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082560",
+  "name": "城北乡",
+  "parentDistrictAdcode": "440825",
+  "center": [
+   110.17372,
+   20.33252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082561",
+  "name": "南山镇",
+  "parentDistrictAdcode": "440825",
+  "center": [
+   110.16832,
+   20.323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082562",
+  "name": "角尾乡",
+  "parentDistrictAdcode": "440825",
+  "center": [
+   109.95777,
+   20.26042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082563",
+  "name": "迈陈镇",
+  "parentDistrictAdcode": "440825",
+  "center": [
+   109.99279,
+   20.33417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44082564",
+  "name": "西连镇",
+  "parentDistrictAdcode": "440825",
+  "center": [
+   109.93686,
+   20.37271
+  ],
+  "radiusMeters": 3000
+ }
+]

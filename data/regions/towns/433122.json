@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "43312250",
+  "name": "武溪镇",
+  "parentDistrictAdcode": "433122",
+  "center": [
+   110.16024,
+   28.27065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312251",
+  "name": "白沙",
+  "parentDistrictAdcode": "433122",
+  "center": [
+   110.21386,
+   28.21879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312252",
+  "name": "浦市镇",
+  "parentDistrictAdcode": "433122",
+  "center": [
+   110.10776,
+   28.08116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312253",
+  "name": "合水镇",
+  "parentDistrictAdcode": "433122",
+  "center": [
+   109.92223,
+   27.98035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312254",
+  "name": "潭溪镇",
+  "parentDistrictAdcode": "433122",
+  "center": [
+   109.95492,
+   28.25646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312255",
+  "name": "小章乡",
+  "parentDistrictAdcode": "433122",
+  "center": [
+   109.88964,
+   28.12361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312256",
+  "name": "兴隆场镇",
+  "parentDistrictAdcode": "433122",
+  "center": [
+   109.86397,
+   28.05804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312257",
+  "name": "解放岩乡",
+  "parentDistrictAdcode": "433122",
+  "center": [
+   109.74072,
+   28.12501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312258",
+  "name": "达岚镇",
+  "parentDistrictAdcode": "433122",
+  "center": [
+   110.00641,
+   28.01693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312259",
+  "name": "石榴坪乡",
+  "parentDistrictAdcode": "433122",
+  "center": [
+   109.99167,
+   27.9558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312260",
+  "name": "永兴场",
+  "parentDistrictAdcode": "433122",
+  "center": [
+   109.9164,
+   28.08358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312261",
+  "name": "白羊溪乡",
+  "parentDistrictAdcode": "433122",
+  "center": [
+   109.94861,
+   28.16817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312262",
+  "name": "洗溪镇",
+  "parentDistrictAdcode": "433122",
+  "center": [
+   110.0558,
+   28.23579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312263",
+  "name": "八什坪",
+  "parentDistrictAdcode": "433122",
+  "center": [
+   110.07392,
+   28.36457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43312264",
+  "name": "梁家潭",
+  "parentDistrictAdcode": "433122",
+  "center": [
+   110.03383,
+   28.3352
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "13042650",
+  "name": "合漳乡",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.87236,
+   36.35756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042651",
+  "name": "关防乡",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.86951,
+   36.453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042652",
+  "name": "西达镇",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.84153,
+   36.42705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042653",
+  "name": "固新镇",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.74738,
+   36.47471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042654",
+  "name": "更乐镇",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.73807,
+   36.58722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042655",
+  "name": "井店镇",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.73184,
+   36.61125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042656",
+  "name": "偏店乡",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.75638,
+   36.65678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042657",
+  "name": "龙虎乡",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.88885,
+   36.65029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042658",
+  "name": "木井乡",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.84038,
+   36.75905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042659",
+  "name": "西戌镇",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.80281,
+   36.69484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042660",
+  "name": "鹿头乡",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.71462,
+   36.70171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042661",
+  "name": "偏城镇",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.67188,
+   36.74509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042662",
+  "name": "辽城乡",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.53381,
+   36.69318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042663",
+  "name": "索堡镇",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.6016,
+   36.64034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042664",
+  "name": "神头乡",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.62058,
+   36.52521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042665",
+  "name": "河南店镇",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.6553,
+   36.55062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042666",
+  "name": "涉城镇",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.67167,
+   36.57258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042667",
+  "name": "平安街道",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.67925,
+   36.57534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042668",
+  "name": "天津铁厂街道",
+  "parentDistrictAdcode": "130426",
+  "center": [
+   113.75206,
+   36.58089
+  ],
+  "radiusMeters": 3000
+ }
+]

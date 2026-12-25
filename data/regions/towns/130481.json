@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "13048150",
+  "name": "二六七二街道",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.12618,
+   36.61353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048151",
+  "name": "矿山镇",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.18801,
+   36.81691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048152",
+  "name": "大同镇",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.25967,
+   36.75697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048153",
+  "name": "西寺庄乡",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.08354,
+   36.78036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048154",
+  "name": "北安乐乡",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.33622,
+   36.77516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048155",
+  "name": "石洞乡",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   113.95461,
+   36.6742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048156",
+  "name": "伯延镇",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.17526,
+   36.61716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048157",
+  "name": "活水乡",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   113.9719,
+   36.84592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048158",
+  "name": "阳邑镇",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   113.89816,
+   36.73171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048159",
+  "name": "淑村镇",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.26613,
+   36.55449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048160",
+  "name": "冶陶镇",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   113.94233,
+   36.64019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048161",
+  "name": "上团城镇",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.12698,
+   36.73523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048162",
+  "name": "北安庄乡",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.20847,
+   36.64627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048163",
+  "name": "西土山镇",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.17863,
+   36.74599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048164",
+  "name": "康二城镇",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.29219,
+   36.65823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048165",
+  "name": "贺进镇",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.01631,
+   36.79637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048166",
+  "name": "磁山镇",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.10538,
+   36.57501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048167",
+  "name": "管陶乡",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   113.85947,
+   36.80699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048168",
+  "name": "马家庄乡",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.02342,
+   36.54855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048169",
+  "name": "武安镇",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.18595,
+   36.69133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048170",
+  "name": "邑城镇",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.26233,
+   36.84777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048171",
+  "name": "徘徊镇",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.02872,
+   36.61885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13048172",
+  "name": "午汲镇",
+  "parentDistrictAdcode": "130481",
+  "center": [
+   114.14696,
+   36.66213
+  ],
+  "radiusMeters": 3000
+ }
+]

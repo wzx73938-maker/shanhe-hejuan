@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "43110250",
+  "name": "黄田铺镇",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.48745,
+   26.20935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110251",
+  "name": "梳子铺乡",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.44132,
+   26.10761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110252",
+  "name": "水口山镇",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.37154,
+   26.00686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110253",
+  "name": "珠山镇",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.34101,
+   26.11138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110254",
+  "name": "石岩头镇",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.30041,
+   26.01321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110255",
+  "name": "大庆坪乡",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.29286,
+   25.92093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110256",
+  "name": "富家桥镇",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.62377,
+   26.13089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110257",
+  "name": "凼底乡",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.6643,
+   26.09435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110258",
+  "name": "石山脚街道",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.55872,
+   26.19952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110259",
+  "name": "菱角塘镇",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.67654,
+   26.20341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110260",
+  "name": "朝阳街道",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.60397,
+   26.22337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110261",
+  "name": "南津渡街道",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.63146,
+   26.21404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110262",
+  "name": "七里店街道",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.63457,
+   26.24935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110263",
+  "name": "徐家井街道",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.61727,
+   26.22168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110264",
+  "name": "接履桥街道",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.67434,
+   26.29365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110265",
+  "name": "邮亭圩镇",
+  "parentDistrictAdcode": "431102",
+  "center": [
+   111.77745,
+   26.32622
+  ],
+  "radiusMeters": 3000
+ }
+]

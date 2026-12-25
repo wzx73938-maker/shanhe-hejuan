@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53030450",
+  "name": "马过河镇",
+  "parentDistrictAdcode": "530304",
+  "center": [
+   103.39537,
+   25.45113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030451",
+  "name": "纳章镇",
+  "parentDistrictAdcode": "530304",
+  "center": [
+   103.58126,
+   25.2712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030452",
+  "name": "月望乡",
+  "parentDistrictAdcode": "530304",
+  "center": [
+   103.63785,
+   25.32911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030453",
+  "name": "马鸣乡",
+  "parentDistrictAdcode": "530304",
+  "center": [
+   103.37881,
+   25.27004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030454",
+  "name": "旧县街道",
+  "parentDistrictAdcode": "530304",
+  "center": [
+   103.41077,
+   25.37946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030455",
+  "name": "大庄乡",
+  "parentDistrictAdcode": "530304",
+  "center": [
+   103.46403,
+   25.2137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030456",
+  "name": "张安屯街道",
+  "parentDistrictAdcode": "530304",
+  "center": [
+   103.64988,
+   25.56267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030457",
+  "name": "通泉街道",
+  "parentDistrictAdcode": "530304",
+  "center": [
+   103.57882,
+   25.42524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030458",
+  "name": "鸡头村街道",
+  "parentDistrictAdcode": "530304",
+  "center": [
+   103.58933,
+   25.4736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53030459",
+  "name": "王家庄街道",
+  "parentDistrictAdcode": "530304",
+  "center": [
+   103.50037,
+   25.47584
+  ],
+  "radiusMeters": 3000
+ }
+]

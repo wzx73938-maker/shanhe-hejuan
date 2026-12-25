@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "54040250",
+  "name": "百巴镇",
+  "parentDistrictAdcode": "540402",
+  "center": [
+   93.84599,
+   29.79445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54040251",
+  "name": "林芝镇",
+  "parentDistrictAdcode": "540402",
+  "center": [
+   94.48389,
+   29.57554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54040252",
+  "name": "米瑞乡",
+  "parentDistrictAdcode": "540402",
+  "center": [
+   94.6115,
+   29.49337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54040253",
+  "name": "更章乡",
+  "parentDistrictAdcode": "540402",
+  "center": [
+   94.08795,
+   29.72952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54040254",
+  "name": "布久乡",
+  "parentDistrictAdcode": "540402",
+  "center": [
+   94.4127,
+   29.46785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54040255",
+  "name": "鲁朗镇",
+  "parentDistrictAdcode": "540402",
+  "center": [
+   94.72733,
+   29.73083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54040256",
+  "name": "白玛岗街道",
+  "parentDistrictAdcode": "540402",
+  "center": [
+   94.36489,
+   29.65323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54040257",
+  "name": "八一镇",
+  "parentDistrictAdcode": "540402",
+  "center": [
+   94.35993,
+   29.63947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54040258",
+  "name": "觉木街道",
+  "parentDistrictAdcode": "540402",
+  "center": [
+   94.36252,
+   29.66382
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "46900550",
+  "name": "铺前镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.58144,
+   20.02506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900551",
+  "name": "蓬莱镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.54032,
+   19.53512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900552",
+  "name": "东郊镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.86057,
+   19.575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900553",
+  "name": "抱罗镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.75056,
+   19.84146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900554",
+  "name": "冯坡镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.78104,
+   19.96586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900555",
+  "name": "锦山镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.69574,
+   19.99936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900556",
+  "name": "翁田镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.87801,
+   19.9303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900557",
+  "name": "东路镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.68297,
+   19.73884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900558",
+  "name": "重兴镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.5997,
+   19.41124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900559",
+  "name": "会文镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.72905,
+   19.46159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900560",
+  "name": "潭牛镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.73649,
+   19.71034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900561",
+  "name": "文城镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.75423,
+   19.61212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900562",
+  "name": "公坡镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.80852,
+   19.78938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900563",
+  "name": "龙楼镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.96912,
+   19.65181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900564",
+  "name": "东阁镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.85505,
+   19.65917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900565",
+  "name": "文教镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.9096,
+   19.66933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46900566",
+  "name": "昌洒镇",
+  "parentDistrictAdcode": "469005",
+  "center": [
+   110.89561,
+   19.76319
+  ],
+  "radiusMeters": 3000
+ }
+]

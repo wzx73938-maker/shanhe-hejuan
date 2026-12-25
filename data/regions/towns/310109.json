@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "31010950",
+  "name": "江湾",
+  "parentDistrictAdcode": "310109",
+  "center": [
+   121.47956,
+   31.29967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010951",
+  "name": "凉城新村街道",
+  "parentDistrictAdcode": "310109",
+  "center": [
+   121.4709,
+   31.29469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010952",
+  "name": "江湾镇街道",
+  "parentDistrictAdcode": "310109",
+  "center": [
+   121.47325,
+   31.30449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010953",
+  "name": "嘉兴路街道",
+  "parentDistrictAdcode": "310109",
+  "center": [
+   121.50015,
+   31.27133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010954",
+  "name": "欧阳路街道",
+  "parentDistrictAdcode": "310109",
+  "center": [
+   121.49249,
+   31.26832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010955",
+  "name": "曲阳路街道",
+  "parentDistrictAdcode": "310109",
+  "center": [
+   121.49589,
+   31.28836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010956",
+  "name": "四川北路街道",
+  "parentDistrictAdcode": "310109",
+  "center": [
+   121.48589,
+   31.26327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010957",
+  "name": "北外滩街道",
+  "parentDistrictAdcode": "310109",
+  "center": [
+   121.49924,
+   31.25199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010958",
+  "name": "广中路街道",
+  "parentDistrictAdcode": "310109",
+  "center": [
+   121.47246,
+   31.27348
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "51182750",
+  "name": "穆坪镇",
+  "parentDistrictAdcode": "511827",
+  "center": [
+   102.81472,
+   30.37048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182751",
+  "name": "大溪乡",
+  "parentDistrictAdcode": "511827",
+  "center": [
+   102.83303,
+   30.23636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182752",
+  "name": "蜂桶寨乡",
+  "parentDistrictAdcode": "511827",
+  "center": [
+   102.91385,
+   30.53428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182753",
+  "name": "陇东镇",
+  "parentDistrictAdcode": "511827",
+  "center": [
+   102.70524,
+   30.47416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182754",
+  "name": "明礼",
+  "parentDistrictAdcode": "511827",
+  "center": [
+   102.71448,
+   30.38497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182755",
+  "name": "硗碛藏族乡",
+  "parentDistrictAdcode": "511827",
+  "center": [
+   102.71665,
+   30.68744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182756",
+  "name": "五龙乡",
+  "parentDistrictAdcode": "511827",
+  "center": [
+   102.76866,
+   30.40555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182757",
+  "name": "永富",
+  "parentDistrictAdcode": "511827",
+  "center": [
+   102.65189,
+   30.54953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182758",
+  "name": "灵关镇",
+  "parentDistrictAdcode": "511827",
+  "center": [
+   102.82614,
+   30.25357
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "43068250",
+  "name": "江南镇",
+  "parentDistrictAdcode": "430682",
+  "center": [
+   113.44329,
+   29.74051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068251",
+  "name": "羊楼司镇",
+  "parentDistrictAdcode": "430682",
+  "center": [
+   113.61956,
+   29.50676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068252",
+  "name": "詹桥镇",
+  "parentDistrictAdcode": "430682",
+  "center": [
+   113.60716,
+   29.30115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068253",
+  "name": "桃林镇",
+  "parentDistrictAdcode": "430682",
+  "center": [
+   113.41424,
+   29.33894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068254",
+  "name": "忠防镇",
+  "parentDistrictAdcode": "430682",
+  "center": [
+   113.50427,
+   29.34765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068255",
+  "name": "长塘镇",
+  "parentDistrictAdcode": "430682",
+  "center": [
+   113.34876,
+   29.26856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068256",
+  "name": "白羊田镇",
+  "parentDistrictAdcode": "430682",
+  "center": [
+   113.40809,
+   29.22132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068257",
+  "name": "桃矿街道",
+  "parentDistrictAdcode": "430682",
+  "center": [
+   113.47409,
+   29.36651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068258",
+  "name": "聂市镇",
+  "parentDistrictAdcode": "430682",
+  "center": [
+   113.49738,
+   29.56799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068259",
+  "name": "长安街道",
+  "parentDistrictAdcode": "430682",
+  "center": [
+   113.47034,
+   29.46966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068260",
+  "name": "坦渡镇",
+  "parentDistrictAdcode": "430682",
+  "center": [
+   113.69549,
+   29.58925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068261",
+  "name": "黄盖镇",
+  "parentDistrictAdcode": "430682",
+  "center": [
+   113.53696,
+   29.78658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068262",
+  "name": "云湖街道",
+  "parentDistrictAdcode": "430682",
+  "center": [
+   113.4443,
+   29.43795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43068263",
+  "name": "五里牌街道",
+  "parentDistrictAdcode": "430682",
+  "center": [
+   113.47996,
+   29.47338
+  ],
+  "radiusMeters": 3000
+ }
+]

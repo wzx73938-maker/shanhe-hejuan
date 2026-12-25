@@ -1,0 +1,262 @@
+[
+ {
+  "adcode": "43070350",
+  "name": "黄土店镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.67081,
+   28.73905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070351",
+  "name": "花岩溪镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.59541,
+   28.72191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070352",
+  "name": "尧天坪镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.52753,
+   28.78567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070353",
+  "name": "郭家铺街道",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.67949,
+   28.96993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070354",
+  "name": "石门桥镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.73853,
+   28.90453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070355",
+  "name": "草坪镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.65676,
+   28.84994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070356",
+  "name": "灌溪街道",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.62293,
+   29.10977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070357",
+  "name": "石板滩镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.63848,
+   29.15256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070358",
+  "name": "许家桥乡",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.5917,
+   28.90821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070359",
+  "name": "斗姆湖街道",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.63354,
+   28.94647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070360",
+  "name": "牛鼻滩镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.86649,
+   29.00545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070361",
+  "name": "蔡家岗镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.62697,
+   29.18778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070362",
+  "name": "石公桥镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.87122,
+   29.17772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070363",
+  "name": "镇德桥镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.83348,
+   29.13611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070364",
+  "name": "双桥坪镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.77834,
+   29.25989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070365",
+  "name": "周家店镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.90676,
+   29.24603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070366",
+  "name": "蒿子港镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   112.06322,
+   29.25499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070367",
+  "name": "十美堂镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   112.08651,
+   29.19182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070368",
+  "name": "韩公渡镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.92489,
+   29.08588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070369",
+  "name": "白鹤镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.75181,
+   29.09147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070370",
+  "name": "中河口镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.99243,
+   29.31963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070371",
+  "name": "玉霞街道",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.69241,
+   29.0036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070372",
+  "name": "红云街道",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.67673,
+   29.00689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070373",
+  "name": "金凤街道",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.99267,
+   29.24003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070374",
+  "name": "龙泉街道",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.98715,
+   29.2046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43070375",
+  "name": "祝丰镇",
+  "parentDistrictAdcode": "430703",
+  "center": [
+   111.98241,
+   29.1484
+  ],
+  "radiusMeters": 3000
+ }
+]

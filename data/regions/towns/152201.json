@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "15220150",
+  "name": "葛根庙镇",
+  "parentDistrictAdcode": "152201",
+  "center": [
+   122.32652,
+   45.92959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220151",
+  "name": "爱国街道",
+  "parentDistrictAdcode": "152201",
+  "center": [
+   122.08234,
+   46.08081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220152",
+  "name": "都林街道",
+  "parentDistrictAdcode": "152201",
+  "center": [
+   122.04871,
+   46.07129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220153",
+  "name": "兴安街道",
+  "parentDistrictAdcode": "152201",
+  "center": [
+   122.066,
+   46.07769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220154",
+  "name": "太本站镇",
+  "parentDistrictAdcode": "152201",
+  "center": [
+   122.70048,
+   45.72422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220155",
+  "name": "铁西街道",
+  "parentDistrictAdcode": "152201",
+  "center": [
+   122.0604,
+   46.06042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220156",
+  "name": "五一街道",
+  "parentDistrictAdcode": "152201",
+  "center": [
+   122.06962,
+   46.08918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220157",
+  "name": "和平街道",
+  "parentDistrictAdcode": "152201",
+  "center": [
+   122.08972,
+   46.0707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220158",
+  "name": "城郊街道",
+  "parentDistrictAdcode": "152201",
+  "center": [
+   122.03383,
+   46.10533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220159",
+  "name": "乌兰哈达镇",
+  "parentDistrictAdcode": "152201",
+  "center": [
+   122.15258,
+   46.06971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220160",
+  "name": "义勒力特镇",
+  "parentDistrictAdcode": "152201",
+  "center": [
+   122.03418,
+   46.17389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220161",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "152201",
+  "center": [
+   122.07606,
+   46.06431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15220162",
+  "name": "后四品镇",
+  "parentDistrictAdcode": "152201",
+  "center": [
+   122.21167,
+   45.90059
+  ],
+  "radiusMeters": 3000
+ }
+]

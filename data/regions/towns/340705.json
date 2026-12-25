@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "34070550",
+  "name": "东郊街道",
+  "parentDistrictAdcode": "340705",
+  "center": [
+   117.83601,
+   30.93255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34070551",
+  "name": "铜陵经济技术开发区",
+  "parentDistrictAdcode": "340705",
+  "center": [
+   117.81105,
+   30.98437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34070552",
+  "name": "西湖镇",
+  "parentDistrictAdcode": "340705",
+  "center": [
+   117.87495,
+   30.95373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34070553",
+  "name": "新城街道",
+  "parentDistrictAdcode": "340705",
+  "center": [
+   117.83316,
+   30.97542
+  ],
+  "radiusMeters": 3000
+ }
+]

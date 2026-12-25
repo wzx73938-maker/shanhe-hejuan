@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "35070250",
+  "name": "来舟镇",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   117.98432,
+   26.61955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070251",
+  "name": "茫荡镇",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.16228,
+   26.68576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070252",
+  "name": "南山镇",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.33243,
+   26.61541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070253",
+  "name": "王台镇",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   117.97403,
+   26.63639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070254",
+  "name": "夏道镇",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.27232,
+   26.57319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070255",
+  "name": "峡阳镇",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   117.99828,
+   26.77023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070256",
+  "name": "西芹镇",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.11505,
+   26.56888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070257",
+  "name": "大横镇",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.26331,
+   26.76233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070258",
+  "name": "洋后镇",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.51796,
+   26.62935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070259",
+  "name": "太平镇",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.4145,
+   26.44003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070260",
+  "name": "黄墩街道",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.17043,
+   26.65586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070261",
+  "name": "梅山街道",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.18031,
+   26.64535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070262",
+  "name": "水东街道",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.18208,
+   26.65213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070263",
+  "name": "水南街道",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.17672,
+   26.61935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070264",
+  "name": "四鹤街道",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.17245,
+   26.6288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070265",
+  "name": "紫云街道",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.17519,
+   26.64084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070266",
+  "name": "炉下镇",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.30099,
+   26.48672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070267",
+  "name": "塔前镇",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.15728,
+   26.43772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070268",
+  "name": "樟湖镇",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.4886,
+   26.38257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070269",
+  "name": "巨口乡",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.53663,
+   26.49501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35070270",
+  "name": "赤门乡",
+  "parentDistrictAdcode": "350702",
+  "center": [
+   118.45271,
+   26.54226
+  ],
+  "radiusMeters": 3000
+ }
+]

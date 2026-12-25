@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "34110250",
+  "name": "三官街道",
+  "parentDistrictAdcode": "341102",
+  "center": [
+   118.3063,
+   32.40723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110251",
+  "name": "滁州经济技术开发区",
+  "parentDistrictAdcode": "341102",
+  "center": [
+   118.32139,
+   32.27329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110252",
+  "name": "紫薇街道",
+  "parentDistrictAdcode": "341102",
+  "center": [
+   118.37002,
+   32.29345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110253",
+  "name": "滁阳街道",
+  "parentDistrictAdcode": "341102",
+  "center": [
+   118.32261,
+   32.34291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110254",
+  "name": "扬子街道",
+  "parentDistrictAdcode": "341102",
+  "center": [
+   118.34482,
+   32.31749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110255",
+  "name": "清流街道",
+  "parentDistrictAdcode": "341102",
+  "center": [
+   118.31579,
+   32.28854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110256",
+  "name": "琅琊街道",
+  "parentDistrictAdcode": "341102",
+  "center": [
+   118.32285,
+   32.30832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110257",
+  "name": "丰山街道",
+  "parentDistrictAdcode": "341102",
+  "center": [
+   118.31148,
+   32.30703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110258",
+  "name": "遵阳街道",
+  "parentDistrictAdcode": "341102",
+  "center": [
+   118.31878,
+   32.31359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34110259",
+  "name": "西涧街道",
+  "parentDistrictAdcode": "341102",
+  "center": [
+   118.2988,
+   32.32971
+  ],
+  "radiusMeters": 3000
+ }
+]

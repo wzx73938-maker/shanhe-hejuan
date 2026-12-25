@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "42112650",
+  "name": "漕河镇",
+  "parentDistrictAdcode": "421126",
+  "center": [
+   115.43185,
+   30.24057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112651",
+  "name": "蕲州镇",
+  "parentDistrictAdcode": "421126",
+  "center": [
+   115.34356,
+   30.07288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112652",
+  "name": "刘河镇",
+  "parentDistrictAdcode": "421126",
+  "center": [
+   115.59046,
+   30.29953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112653",
+  "name": "青石镇",
+  "parentDistrictAdcode": "421126",
+  "center": [
+   115.7,
+   30.30694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112654",
+  "name": "张塝镇",
+  "parentDistrictAdcode": "421126",
+  "center": [
+   115.7856,
+   30.42029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112655",
+  "name": "大同镇",
+  "parentDistrictAdcode": "421126",
+  "center": [
+   115.8072,
+   30.49304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112656",
+  "name": "檀林镇",
+  "parentDistrictAdcode": "421126",
+  "center": [
+   115.85621,
+   30.51755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112657",
+  "name": "赤东镇",
+  "parentDistrictAdcode": "421126",
+  "center": [
+   115.42911,
+   30.20198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112658",
+  "name": "株林镇",
+  "parentDistrictAdcode": "421126",
+  "center": [
+   115.497,
+   30.36689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112659",
+  "name": "横车镇",
+  "parentDistrictAdcode": "421126",
+  "center": [
+   115.37445,
+   30.30746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112660",
+  "name": "彭思镇",
+  "parentDistrictAdcode": "421126",
+  "center": [
+   115.27751,
+   30.27412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112661",
+  "name": "狮子镇",
+  "parentDistrictAdcode": "421126",
+  "center": [
+   115.61018,
+   30.38523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112662",
+  "name": "向桥乡",
+  "parentDistrictAdcode": "421126",
+  "center": [
+   115.82489,
+   30.32181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112663",
+  "name": "管窑镇",
+  "parentDistrictAdcode": "421126",
+  "center": [
+   115.28644,
+   30.14539
+  ],
+  "radiusMeters": 3000
+ }
+]

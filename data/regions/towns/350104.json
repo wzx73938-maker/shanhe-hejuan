@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "35010450",
+  "name": "金山街道",
+  "parentDistrictAdcode": "350104",
+  "center": [
+   119.25443,
+   26.03911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010451",
+  "name": "城门镇",
+  "parentDistrictAdcode": "350104",
+  "center": [
+   119.3689,
+   25.99221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010452",
+  "name": "螺洲镇",
+  "parentDistrictAdcode": "350104",
+  "center": [
+   119.34848,
+   25.9824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010453",
+  "name": "仓山镇",
+  "parentDistrictAdcode": "350104",
+  "center": [
+   119.31499,
+   26.03405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010454",
+  "name": "盖山镇",
+  "parentDistrictAdcode": "350104",
+  "center": [
+   119.33479,
+   26.02094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010455",
+  "name": "建新镇",
+  "parentDistrictAdcode": "350104",
+  "center": [
+   119.2381,
+   26.0663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010456",
+  "name": "仓前街道",
+  "parentDistrictAdcode": "350104",
+  "center": [
+   119.31539,
+   26.04365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010457",
+  "name": "东升街道",
+  "parentDistrictAdcode": "350104",
+  "center": [
+   119.32699,
+   26.02603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010458",
+  "name": "对湖街道",
+  "parentDistrictAdcode": "350104",
+  "center": [
+   119.31115,
+   26.04016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010459",
+  "name": "临江街道",
+  "parentDistrictAdcode": "350104",
+  "center": [
+   119.32138,
+   26.04749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010460",
+  "name": "三叉街街道",
+  "parentDistrictAdcode": "350104",
+  "center": [
+   119.3332,
+   26.03075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010461",
+  "name": "上渡街道",
+  "parentDistrictAdcode": "350104",
+  "center": [
+   119.29674,
+   26.03467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010462",
+  "name": "下渡街道",
+  "parentDistrictAdcode": "350104",
+  "center": [
+   119.33406,
+   26.04437
+  ],
+  "radiusMeters": 3000
+ }
+]

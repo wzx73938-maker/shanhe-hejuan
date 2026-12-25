@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "45042350",
+  "name": "陈塘镇",
+  "parentDistrictAdcode": "450423",
+  "center": [
+   110.67592,
+   23.89453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042351",
+  "name": "黄村镇",
+  "parentDistrictAdcode": "450423",
+  "center": [
+   110.61515,
+   24.07071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042352",
+  "name": "文圩镇",
+  "parentDistrictAdcode": "450423",
+  "center": [
+   110.51128,
+   24.11485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042353",
+  "name": "新圩镇",
+  "parentDistrictAdcode": "450423",
+  "center": [
+   110.43385,
+   24.26487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042354",
+  "name": "长坪乡",
+  "parentDistrictAdcode": "450423",
+  "center": [
+   110.53845,
+   24.28518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042355",
+  "name": "西河镇",
+  "parentDistrictAdcode": "450423",
+  "center": [
+   110.52277,
+   24.19031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042356",
+  "name": "夏宜乡",
+  "parentDistrictAdcode": "450423",
+  "center": [
+   110.41199,
+   24.07882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042357",
+  "name": "汉豪乡",
+  "parentDistrictAdcode": "450423",
+  "center": [
+   110.62329,
+   23.96853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042358",
+  "name": "蒙山镇",
+  "parentDistrictAdcode": "450423",
+  "center": [
+   110.52487,
+   24.19906
+  ],
+  "radiusMeters": 3000
+ }
+]

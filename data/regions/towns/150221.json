@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "15022150",
+  "name": "萨拉齐镇",
+  "parentDistrictAdcode": "150221",
+  "center": [
+   110.50537,
+   40.54763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022151",
+  "name": "美岱召镇",
+  "parentDistrictAdcode": "150221",
+  "center": [
+   110.7545,
+   40.58967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022152",
+  "name": "苏波盖乡",
+  "parentDistrictAdcode": "150221",
+  "center": [
+   110.6834,
+   40.59623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022153",
+  "name": "明沙淖乡",
+  "parentDistrictAdcode": "150221",
+  "center": [
+   110.38462,
+   40.50729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022154",
+  "name": "将军尧镇",
+  "parentDistrictAdcode": "150221",
+  "center": [
+   110.83148,
+   40.37918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022155",
+  "name": "沟门镇",
+  "parentDistrictAdcode": "150221",
+  "center": [
+   110.51676,
+   40.58541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022156",
+  "name": "海子乡",
+  "parentDistrictAdcode": "150221",
+  "center": [
+   110.66286,
+   40.41377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022157",
+  "name": "双龙镇",
+  "parentDistrictAdcode": "150221",
+  "center": [
+   110.96329,
+   40.41042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15022158",
+  "name": "九峰山生态管理委员会",
+  "parentDistrictAdcode": "150221",
+  "center": [
+   110.68195,
+   40.71404
+  ],
+  "radiusMeters": 3000
+ }
+]

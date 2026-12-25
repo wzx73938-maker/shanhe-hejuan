@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "42088150",
+  "name": "柴湖镇",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.59588,
+   30.9893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088151",
+  "name": "长寿镇",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.61895,
+   31.41473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088152",
+  "name": "丰乐镇",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.47888,
+   31.46422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088153",
+  "name": "胡集镇",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.32116,
+   31.43132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088154",
+  "name": "九里乡",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.65679,
+   31.16669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088155",
+  "name": "冷水镇",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.4407,
+   31.11009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088156",
+  "name": "石牌镇",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.50662,
+   30.9841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088157",
+  "name": "文集镇",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.53435,
+   31.15648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088158",
+  "name": "洋梓镇",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.63804,
+   31.28981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088159",
+  "name": "东桥镇",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.82941,
+   31.18911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088160",
+  "name": "张集镇",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.78615,
+   31.50932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088161",
+  "name": "客店镇",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.87386,
+   31.35898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088162",
+  "name": "长滩镇",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.74099,
+   30.99867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088163",
+  "name": "郢中街道",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.59055,
+   31.16311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088164",
+  "name": "罗汉寺办事处",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.69127,
+   30.99081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088165",
+  "name": "双河镇",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.27637,
+   31.27866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088166",
+  "name": "磷矿镇",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.42473,
+   31.29348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088167",
+  "name": "旧口镇",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.67093,
+   30.86522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42088168",
+  "name": "皇庄街道",
+  "parentDistrictAdcode": "420881",
+  "center": [
+   112.58317,
+   31.19605
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13110350",
+  "name": "码头李镇",
+  "parentDistrictAdcode": "131103",
+  "center": [
+   115.34163,
+   37.59355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110351",
+  "name": "官道李镇",
+  "parentDistrictAdcode": "131103",
+  "center": [
+   115.42622,
+   37.68573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110352",
+  "name": "门家庄乡",
+  "parentDistrictAdcode": "131103",
+  "center": [
+   115.34706,
+   37.66672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110353",
+  "name": "小寨乡",
+  "parentDistrictAdcode": "131103",
+  "center": [
+   115.49512,
+   37.5921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110354",
+  "name": "徐家庄乡",
+  "parentDistrictAdcode": "131103",
+  "center": [
+   115.45384,
+   37.53507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110355",
+  "name": "魏家屯镇",
+  "parentDistrictAdcode": "131103",
+  "center": [
+   115.63481,
+   37.60276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110356",
+  "name": "北漳淮乡",
+  "parentDistrictAdcode": "131103",
+  "center": [
+   115.42271,
+   37.43211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110357",
+  "name": "周村镇",
+  "parentDistrictAdcode": "131103",
+  "center": [
+   115.49152,
+   37.45653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110358",
+  "name": "南午村镇",
+  "parentDistrictAdcode": "131103",
+  "center": [
+   115.5546,
+   37.38474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13110359",
+  "name": "西王镇",
+  "parentDistrictAdcode": "131103",
+  "center": [
+   115.24844,
+   37.62327
+  ],
+  "radiusMeters": 3000
+ }
+]

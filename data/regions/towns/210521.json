@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "21052150",
+  "name": "草河口镇",
+  "parentDistrictAdcode": "210521",
+  "center": [
+   123.90839,
+   40.87929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052151",
+  "name": "连山关镇",
+  "parentDistrictAdcode": "210521",
+  "center": [
+   123.75911,
+   40.96788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052152",
+  "name": "小市镇",
+  "parentDistrictAdcode": "210521",
+  "center": [
+   124.10582,
+   41.26927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052153",
+  "name": "草河城镇",
+  "parentDistrictAdcode": "210521",
+  "center": [
+   124.04844,
+   40.88569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052154",
+  "name": "碱厂镇",
+  "parentDistrictAdcode": "210521",
+  "center": [
+   124.48051,
+   41.25038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052155",
+  "name": "草河掌镇",
+  "parentDistrictAdcode": "210521",
+  "center": [
+   124.0469,
+   41.07022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052156",
+  "name": "田师傅镇",
+  "parentDistrictAdcode": "210521",
+  "center": [
+   124.35225,
+   41.25506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052157",
+  "name": "高官镇",
+  "parentDistrictAdcode": "210521",
+  "center": [
+   123.97003,
+   41.40647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052158",
+  "name": "南甸子镇",
+  "parentDistrictAdcode": "210521",
+  "center": [
+   124.37638,
+   41.28665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052159",
+  "name": "东营房乡",
+  "parentDistrictAdcode": "210521",
+  "center": [
+   124.52892,
+   41.22119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052160",
+  "name": "清河城镇",
+  "parentDistrictAdcode": "210521",
+  "center": [
+   124.23169,
+   41.45714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052161",
+  "name": "观音阁街道",
+  "parentDistrictAdcode": "210521",
+  "center": [
+   124.12221,
+   41.30335
+  ],
+  "radiusMeters": 3000
+ }
+]

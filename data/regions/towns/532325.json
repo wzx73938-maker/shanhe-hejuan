@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53232550",
+  "name": "栋川镇",
+  "parentDistrictAdcode": "532325",
+  "center": [
+   101.24157,
+   25.506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232551",
+  "name": "光禄镇",
+  "parentDistrictAdcode": "532325",
+  "center": [
+   101.20322,
+   25.58608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232552",
+  "name": "弥兴镇",
+  "parentDistrictAdcode": "532325",
+  "center": [
+   101.15575,
+   25.40444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232553",
+  "name": "大河口乡",
+  "parentDistrictAdcode": "532325",
+  "center": [
+   101.02624,
+   25.45653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232554",
+  "name": "前场镇",
+  "parentDistrictAdcode": "532325",
+  "center": [
+   101.37675,
+   25.52201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232555",
+  "name": "适中乡",
+  "parentDistrictAdcode": "532325",
+  "center": [
+   101.50528,
+   25.56547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232556",
+  "name": "官屯镇",
+  "parentDistrictAdcode": "532325",
+  "center": [
+   101.18024,
+   25.49702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232557",
+  "name": "左门乡",
+  "parentDistrictAdcode": "532325",
+  "center": [
+   101.06771,
+   25.64256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53232558",
+  "name": "太平镇",
+  "parentDistrictAdcode": "532325",
+  "center": [
+   101.2355,
+   25.39184
+  ],
+  "radiusMeters": 3000
+ }
+]

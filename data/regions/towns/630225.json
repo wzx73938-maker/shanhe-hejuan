@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "63022550",
+  "name": "清水乡",
+  "parentDistrictAdcode": "630225",
+  "center": [
+   102.54849,
+   35.83556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022551",
+  "name": "尕楞乡",
+  "parentDistrictAdcode": "630225",
+  "center": [
+   102.2754,
+   35.76231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022552",
+  "name": "文都乡",
+  "parentDistrictAdcode": "630225",
+  "center": [
+   102.39263,
+   35.77919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022553",
+  "name": "岗察乡",
+  "parentDistrictAdcode": "630225",
+  "center": [
+   102.2305,
+   35.69935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022554",
+  "name": "街子镇",
+  "parentDistrictAdcode": "630225",
+  "center": [
+   102.43222,
+   35.85573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022555",
+  "name": "白庄镇",
+  "parentDistrictAdcode": "630225",
+  "center": [
+   102.57465,
+   35.71734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022556",
+  "name": "道帏乡",
+  "parentDistrictAdcode": "630225",
+  "center": [
+   102.64763,
+   35.65244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022557",
+  "name": "查汗都斯乡",
+  "parentDistrictAdcode": "630225",
+  "center": [
+   102.2997,
+   35.8527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63022558",
+  "name": "积石镇",
+  "parentDistrictAdcode": "630225",
+  "center": [
+   102.47394,
+   35.8525
+  ],
+  "radiusMeters": 3000
+ }
+]

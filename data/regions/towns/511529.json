@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "51152950",
+  "name": "锦屏镇",
+  "parentDistrictAdcode": "511529",
+  "center": [
+   104.15053,
+   28.65307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152951",
+  "name": "清平彝族乡",
+  "parentDistrictAdcode": "511529",
+  "center": [
+   103.79964,
+   28.55196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152952",
+  "name": "新市镇",
+  "parentDistrictAdcode": "511529",
+  "center": [
+   103.84154,
+   28.6623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152953",
+  "name": "夏溪乡",
+  "parentDistrictAdcode": "511529",
+  "center": [
+   103.70994,
+   28.65937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152954",
+  "name": "太平",
+  "parentDistrictAdcode": "511529",
+  "center": [
+   103.90925,
+   28.7298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152955",
+  "name": "中都镇",
+  "parentDistrictAdcode": "511529",
+  "center": [
+   103.85384,
+   28.77095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152956",
+  "name": "龙溪",
+  "parentDistrictAdcode": "511529",
+  "center": [
+   104.06576,
+   28.73749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152957",
+  "name": "龙华镇",
+  "parentDistrictAdcode": "511529",
+  "center": [
+   104.03302,
+   28.78085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152958",
+  "name": "大乘镇",
+  "parentDistrictAdcode": "511529",
+  "center": [
+   104.29348,
+   28.76716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152959",
+  "name": "屏山镇",
+  "parentDistrictAdcode": "511529",
+  "center": [
+   104.36924,
+   28.81622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152960",
+  "name": "屏边彝族乡",
+  "parentDistrictAdcode": "511529",
+  "center": [
+   103.70427,
+   28.62023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152961",
+  "name": "书楼镇",
+  "parentDistrictAdcode": "511529",
+  "center": [
+   104.30052,
+   28.64735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51152962",
+  "name": "新安镇",
+  "parentDistrictAdcode": "511529",
+  "center": [
+   103.95006,
+   28.61145
+  ],
+  "radiusMeters": 3000
+ }
+]

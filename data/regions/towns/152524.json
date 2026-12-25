@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "15252450",
+  "name": "赛汉塔拉镇 ᠰᠠᠢᠬᠠᠨᠲᠠᠯ᠎ᠠ",
+  "parentDistrictAdcode": "152524",
+  "center": [
+   112.66048,
+   42.74629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252451",
+  "name": "朱日和镇 ᠵᠢᠷᠦᠬᠡ",
+  "parentDistrictAdcode": "152524",
+  "center": [
+   112.90165,
+   42.39874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252452",
+  "name": "阿其图乌拉苏木 ᠠᠴᠢᠲᠤᠠ᠋ᠭᠤᠯᠠ ᠰᠤᠮᠤ",
+  "parentDistrictAdcode": "152524",
+  "center": [
+   113.4993,
+   43.26455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252453",
+  "name": "赛罕乌力吉苏木",
+  "parentDistrictAdcode": "152524",
+  "center": [
+   113.80205,
+   42.79188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252454",
+  "name": "额仁淖尔苏木 ᠡᠷᠢᠶᠡᠨᠨᠠᠭᠤᠷ",
+  "parentDistrictAdcode": "152524",
+  "center": [
+   111.55427,
+   43.35389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252455",
+  "name": "桑宝拉格苏木",
+  "parentDistrictAdcode": "152524",
+  "center": [
+   112.99233,
+   42.8981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15252456",
+  "name": "乌日根塔拉镇 ᠥᠷᠭᠡᠨᠲᠠᠯ᠎ᠠ",
+  "parentDistrictAdcode": "152524",
+  "center": [
+   112.91628,
+   43.28497
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,392 @@
+[
+ {
+  "adcode": "36090250",
+  "name": "柏木乡",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.43591,
+   27.99725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090251",
+  "name": "楠木乡",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.17205,
+   27.98558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090252",
+  "name": "寨下镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.50565,
+   28.00756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090253",
+  "name": "洪江镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.39822,
+   27.61719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090254",
+  "name": "南庙镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.42002,
+   27.68557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090255",
+  "name": "温汤镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.29052,
+   27.68721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090256",
+  "name": "新坊镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.47509,
+   27.69729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090257",
+  "name": "官园街道",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.40188,
+   27.79697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090258",
+  "name": "飞剑潭乡",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.1186,
+   27.89519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090259",
+  "name": "洪塘镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.29399,
+   27.90147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090260",
+  "name": "湖田镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.35303,
+   27.81747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090261",
+  "name": "金瑞镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.2071,
+   27.9235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090262",
+  "name": "芦村镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.46277,
+   27.92302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090263",
+  "name": "辽市镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.15168,
+   27.85386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090264",
+  "name": "三阳镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.39396,
+   27.92
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090265",
+  "name": "渥江镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.44436,
+   27.83839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090266",
+  "name": "西村镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.22506,
+   27.74424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090267",
+  "name": "新田镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.27838,
+   27.82366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090268",
+  "name": "竹亭镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.0855,
+   27.77535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090269",
+  "name": "彬江镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.55036,
+   27.78426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090270",
+  "name": "秀江街道",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.39119,
+   27.80155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090271",
+  "name": "灵泉街道",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.3821,
+   27.79123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090272",
+  "name": "湛郎街道",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.40437,
+   27.78938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090273",
+  "name": "珠泉街道",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.38579,
+   27.78522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090274",
+  "name": "化成街道",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.38102,
+   27.802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090275",
+  "name": "下浦街道",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.45572,
+   27.79435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090276",
+  "name": "金园街道",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.39375,
+   27.86216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090277",
+  "name": "凤凰街道",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.37494,
+   27.79945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090278",
+  "name": "新康府街道",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.36742,
+   27.77545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090279",
+  "name": "天台镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.02546,
+   27.82636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090280",
+  "name": "慈化镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.03301,
+   28.00831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090281",
+  "name": "水江镇",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   113.95494,
+   27.85406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090282",
+  "name": "宜春经开区",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.40963,
+   27.88449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090283",
+  "name": "袁州区工业园区",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.38978,
+   27.86195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090284",
+  "name": "宜春市明月山温泉风景名胜区",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.27345,
+   27.58994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090285",
+  "name": "宜阳新区",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.4171,
+   27.81893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090286",
+  "name": "明月山采育林场",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.31778,
+   27.58216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090287",
+  "name": "西岭布果园场",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.44756,
+   28.00884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36090288",
+  "name": "农牧实验场",
+  "parentDistrictAdcode": "360902",
+  "center": [
+   114.33804,
+   27.7787
+  ],
+  "radiusMeters": 3000
+ }
+]

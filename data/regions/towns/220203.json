@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "22020350",
+  "name": "大口钦镇",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.5845,
+   44.14957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020351",
+  "name": "金珠镇",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.55219,
+   44.02741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020352",
+  "name": "江密峰镇",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.75261,
+   43.95666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020353",
+  "name": "缸窑镇",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.68212,
+   44.22565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020354",
+  "name": "张家沟",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.58625,
+   44.00549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020355",
+  "name": "乌拉街镇",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.47218,
+   44.09041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020356",
+  "name": "江北乡",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.55381,
+   43.95804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020357",
+  "name": "雾淞岛渡口",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.43979,
+   44.11914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020358",
+  "name": "承德街道",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.61121,
+   43.89118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020359",
+  "name": "东城街道",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.63959,
+   43.89255
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020360",
+  "name": "靠山街道",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.54007,
+   43.97994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020361",
+  "name": "龙华街道",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.56583,
+   43.91203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020362",
+  "name": "龙潭街道",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.59047,
+   43.89578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020363",
+  "name": "泡子沿街道",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.54571,
+   43.9142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020364",
+  "name": "山前街道",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.56982,
+   43.9296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020365",
+  "name": "铁东街道",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.63083,
+   43.88967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020366",
+  "name": "湘潭街道",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.55168,
+   43.90629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020367",
+  "name": "新安街道",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.57079,
+   43.8981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020368",
+  "name": "新吉林街道",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.57369,
+   43.91752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020369",
+  "name": "榆树街道",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.61027,
+   43.86495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020370",
+  "name": "遵义街道",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.63109,
+   43.88939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22020371",
+  "name": "铁东",
+  "parentDistrictAdcode": "220203",
+  "center": [
+   126.61605,
+   43.89239
+  ],
+  "radiusMeters": 3000
+ }
+]

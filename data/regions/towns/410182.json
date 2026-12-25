@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "41018250",
+  "name": "广武镇",
+  "parentDistrictAdcode": "410182",
+  "center": [
+   113.44823,
+   34.89239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018251",
+  "name": "高村乡",
+  "parentDistrictAdcode": "410182",
+  "center": [
+   113.37414,
+   34.89209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018252",
+  "name": "城关乡",
+  "parentDistrictAdcode": "410182",
+  "center": [
+   113.36641,
+   34.78535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018253",
+  "name": "崔庙镇",
+  "parentDistrictAdcode": "410182",
+  "center": [
+   113.35447,
+   34.67184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018254",
+  "name": "高山镇",
+  "parentDistrictAdcode": "410182",
+  "center": [
+   113.21536,
+   34.79155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018255",
+  "name": "贾峪镇",
+  "parentDistrictAdcode": "410182",
+  "center": [
+   113.44948,
+   34.67366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018256",
+  "name": "京城路街道",
+  "parentDistrictAdcode": "410182",
+  "center": [
+   113.41644,
+   34.78685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018257",
+  "name": "金寨乡",
+  "parentDistrictAdcode": "410182",
+  "center": [
+   113.36151,
+   34.82316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018258",
+  "name": "汜水镇",
+  "parentDistrictAdcode": "410182",
+  "center": [
+   113.21822,
+   34.84452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018259",
+  "name": "索河街道",
+  "parentDistrictAdcode": "410182",
+  "center": [
+   113.3768,
+   34.78753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018260",
+  "name": "王村镇",
+  "parentDistrictAdcode": "410182",
+  "center": [
+   113.27736,
+   34.87858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018261",
+  "name": "乔楼镇",
+  "parentDistrictAdcode": "410182",
+  "center": [
+   113.38508,
+   34.76187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018262",
+  "name": "豫龙街道",
+  "parentDistrictAdcode": "410182",
+  "center": [
+   113.43089,
+   34.77115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018263",
+  "name": "刘河镇",
+  "parentDistrictAdcode": "410182",
+  "center": [
+   113.28727,
+   34.68351
+  ],
+  "radiusMeters": 3000
+ }
+]

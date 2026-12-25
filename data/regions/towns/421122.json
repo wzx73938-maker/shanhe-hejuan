@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "42112250",
+  "name": "永佳河镇",
+  "parentDistrictAdcode": "421122",
+  "center": [
+   114.7111,
+   31.14825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112251",
+  "name": "天台山管理处",
+  "parentDistrictAdcode": "421122",
+  "center": [
+   114.61772,
+   31.57135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112252",
+  "name": "火连畈茶场",
+  "parentDistrictAdcode": "421122",
+  "center": [
+   114.66778,
+   31.38786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112253",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "421122",
+  "center": [
+   114.55391,
+   31.15484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112254",
+  "name": "二程镇",
+  "parentDistrictAdcode": "421122",
+  "center": [
+   114.49823,
+   31.28848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112255",
+  "name": "杏花乡",
+  "parentDistrictAdcode": "421122",
+  "center": [
+   114.64307,
+   31.28689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112256",
+  "name": "太平桥镇",
+  "parentDistrictAdcode": "421122",
+  "center": [
+   114.64494,
+   30.96178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112257",
+  "name": "城关镇",
+  "parentDistrictAdcode": "421122",
+  "center": [
+   114.60269,
+   31.27276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112258",
+  "name": "上新集镇",
+  "parentDistrictAdcode": "421122",
+  "center": [
+   114.44897,
+   31.30654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112259",
+  "name": "八里湾镇",
+  "parentDistrictAdcode": "421122",
+  "center": [
+   114.64095,
+   31.01863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112260",
+  "name": "七里坪镇",
+  "parentDistrictAdcode": "421122",
+  "center": [
+   114.65453,
+   31.4629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112261",
+  "name": "觅儿寺镇",
+  "parentDistrictAdcode": "421122",
+  "center": [
+   114.57334,
+   31.05874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112262",
+  "name": "华家河镇",
+  "parentDistrictAdcode": "421122",
+  "center": [
+   114.53368,
+   31.4584
+  ],
+  "radiusMeters": 3000
+ }
+]

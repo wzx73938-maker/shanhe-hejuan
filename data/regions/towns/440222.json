@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "44022250",
+  "name": "太平镇",
+  "parentDistrictAdcode": "440222",
+  "center": [
+   114.0724,
+   24.95423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022251",
+  "name": "马市镇",
+  "parentDistrictAdcode": "440222",
+  "center": [
+   114.15,
+   25.02687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022252",
+  "name": "隘子镇",
+  "parentDistrictAdcode": "440222",
+  "center": [
+   113.99232,
+   24.62532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022253",
+  "name": "司前镇",
+  "parentDistrictAdcode": "440222",
+  "center": [
+   114.08832,
+   24.68793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022254",
+  "name": "深渡水乡",
+  "parentDistrictAdcode": "440222",
+  "center": [
+   114.07815,
+   24.83226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022255",
+  "name": "顿岗镇",
+  "parentDistrictAdcode": "440222",
+  "center": [
+   114.14141,
+   24.91643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022256",
+  "name": "澄江镇",
+  "parentDistrictAdcode": "440222",
+  "center": [
+   114.32831,
+   24.92186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022257",
+  "name": "罗坝镇",
+  "parentDistrictAdcode": "440222",
+  "center": [
+   114.21478,
+   24.86047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022258",
+  "name": "沈所镇",
+  "parentDistrictAdcode": "440222",
+  "center": [
+   114.03046,
+   24.94544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022259",
+  "name": "城南镇",
+  "parentDistrictAdcode": "440222",
+  "center": [
+   114.0611,
+   24.94243
+  ],
+  "radiusMeters": 3000
+ }
+]

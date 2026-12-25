@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "21108150",
+  "name": "西大窑镇",
+  "parentDistrictAdcode": "211081",
+  "center": [
+   123.45394,
+   41.35639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21108151",
+  "name": "铧子镇",
+  "parentDistrictAdcode": "211081",
+  "center": [
+   123.45388,
+   41.40101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21108152",
+  "name": "张台子镇",
+  "parentDistrictAdcode": "211081",
+  "center": [
+   123.28322,
+   41.3542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21108153",
+  "name": "柳条寨镇",
+  "parentDistrictAdcode": "211081",
+  "center": [
+   123.19849,
+   41.47848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21108154",
+  "name": "沈旦堡镇",
+  "parentDistrictAdcode": "211081",
+  "center": [
+   123.10887,
+   41.53627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21108155",
+  "name": "佟二堡镇",
+  "parentDistrictAdcode": "211081",
+  "center": [
+   123.04553,
+   41.44486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21108156",
+  "name": "西马峰镇",
+  "parentDistrictAdcode": "211081",
+  "center": [
+   123.19685,
+   41.37426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21108157",
+  "name": "大河南镇",
+  "parentDistrictAdcode": "211081",
+  "center": [
+   123.36144,
+   41.49984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21108158",
+  "name": "古城子街道",
+  "parentDistrictAdcode": "211081",
+  "center": [
+   123.24861,
+   41.44193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21108159",
+  "name": "鸡冠山乡",
+  "parentDistrictAdcode": "211081",
+  "center": [
+   123.59716,
+   41.33313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21108160",
+  "name": "万宝桥街道",
+  "parentDistrictAdcode": "211081",
+  "center": [
+   123.35913,
+   41.43486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21108161",
+  "name": "五星镇",
+  "parentDistrictAdcode": "211081",
+  "center": [
+   123.00547,
+   41.47513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21108162",
+  "name": "烟台街道",
+  "parentDistrictAdcode": "211081",
+  "center": [
+   123.32399,
+   41.43295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21108163",
+  "name": "柳河子镇",
+  "parentDistrictAdcode": "211081",
+  "center": [
+   123.53784,
+   41.45934
+  ],
+  "radiusMeters": 3000
+ }
+]

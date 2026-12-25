@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "21050450",
+  "name": "高台子街道",
+  "parentDistrictAdcode": "210504",
+  "center": [
+   123.80791,
+   41.38359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050451",
+  "name": "牛心台街道",
+  "parentDistrictAdcode": "210504",
+  "center": [
+   123.89454,
+   41.34594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050452",
+  "name": "北地街道",
+  "parentDistrictAdcode": "210504",
+  "center": [
+   123.76204,
+   41.30385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050453",
+  "name": "东兴街道",
+  "parentDistrictAdcode": "210504",
+  "center": [
+   123.79926,
+   41.28316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050454",
+  "name": "高峪街道",
+  "parentDistrictAdcode": "210504",
+  "center": [
+   123.79563,
+   41.30341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050455",
+  "name": "金山街道",
+  "parentDistrictAdcode": "210504",
+  "center": [
+   123.78111,
+   41.30117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050456",
+  "name": "明山街道",
+  "parentDistrictAdcode": "210504",
+  "center": [
+   123.77753,
+   41.31229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050457",
+  "name": "卧龙街道",
+  "parentDistrictAdcode": "210504",
+  "center": [
+   123.85991,
+   41.33061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050458",
+  "name": "新明街道",
+  "parentDistrictAdcode": "210504",
+  "center": [
+   123.82062,
+   41.31248
+  ],
+  "radiusMeters": 3000
+ }
+]

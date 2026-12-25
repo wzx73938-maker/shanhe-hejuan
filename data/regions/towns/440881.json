@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "44088150",
+  "name": "长山镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   109.99976,
+   21.80298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088151",
+  "name": "河唇镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.30552,
+   21.6975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088152",
+  "name": "安铺镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.03413,
+   21.45662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088153",
+  "name": "吉水镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.24423,
+   21.67671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088154",
+  "name": "和寮镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.1916,
+   21.85524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088155",
+  "name": "塘蓬镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.12026,
+   21.78669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088156",
+  "name": "石城镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.27287,
+   21.56383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088157",
+  "name": "石颈镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.01941,
+   21.70365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088158",
+  "name": "石岭镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.13398,
+   21.64455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088159",
+  "name": "车板镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   109.82939,
+   21.52385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088160",
+  "name": "石角镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.32571,
+   21.8895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088161",
+  "name": "横山镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.06897,
+   21.47802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088162",
+  "name": "营仔镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   109.9263,
+   21.48327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088163",
+  "name": "青平镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   109.92729,
+   21.62534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088164",
+  "name": "城南街道",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.27558,
+   21.59473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088165",
+  "name": "城北街道",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.27792,
+   21.62672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088166",
+  "name": "雅塘镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.04222,
+   21.61461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088167",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   109.75027,
+   21.60572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088168",
+  "name": "新民镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.19832,
+   21.52701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088169",
+  "name": "良垌镇",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.39811,
+   21.4991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44088170",
+  "name": "罗州街道",
+  "parentDistrictAdcode": "440881",
+  "center": [
+   110.29062,
+   21.60787
+  ],
+  "radiusMeters": 3000
+ }
+]

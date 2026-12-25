@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "54032250",
+  "name": "莫洛镇",
+  "parentDistrictAdcode": "540322",
+  "center": [
+   98.27021,
+   30.85774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032251",
+  "name": "相皮乡",
+  "parentDistrictAdcode": "540322",
+  "center": [
+   98.24206,
+   31.01476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032252",
+  "name": "哈加乡",
+  "parentDistrictAdcode": "540322",
+  "center": [
+   98.3783,
+   30.69229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032253",
+  "name": "阿旺乡",
+  "parentDistrictAdcode": "540322",
+  "center": [
+   98.51445,
+   30.54206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032254",
+  "name": "拉妥乡",
+  "parentDistrictAdcode": "540322",
+  "center": [
+   98.46963,
+   30.4087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032255",
+  "name": "雄松乡",
+  "parentDistrictAdcode": "540322",
+  "center": [
+   98.90928,
+   30.50031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032256",
+  "name": "木协乡",
+  "parentDistrictAdcode": "540322",
+  "center": [
+   98.88963,
+   30.40713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032257",
+  "name": "敏都乡",
+  "parentDistrictAdcode": "540322",
+  "center": [
+   98.90651,
+   30.56933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032258",
+  "name": "沙东乡",
+  "parentDistrictAdcode": "540322",
+  "center": [
+   98.8999,
+   30.60938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032259",
+  "name": "克日乡",
+  "parentDistrictAdcode": "540322",
+  "center": [
+   98.83513,
+   30.85406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032260",
+  "name": "罗麦乡",
+  "parentDistrictAdcode": "540322",
+  "center": [
+   98.87363,
+   30.70341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032261",
+  "name": "则巴乡",
+  "parentDistrictAdcode": "540322",
+  "center": [
+   98.53057,
+   30.88459
+  ],
+  "radiusMeters": 3000
+ }
+]

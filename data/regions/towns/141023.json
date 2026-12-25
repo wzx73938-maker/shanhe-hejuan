@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "14102350",
+  "name": "大邓乡",
+  "parentDistrictAdcode": "141023",
+  "center": [
+   111.54004,
+   35.92128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102351",
+  "name": "邓庄镇",
+  "parentDistrictAdcode": "141023",
+  "center": [
+   111.52494,
+   35.96758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102352",
+  "name": "汾城镇",
+  "parentDistrictAdcode": "141023",
+  "center": [
+   111.28068,
+   35.81794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102353",
+  "name": "古城镇",
+  "parentDistrictAdcode": "141023",
+  "center": [
+   111.32681,
+   35.90969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102354",
+  "name": "景毛乡",
+  "parentDistrictAdcode": "141023",
+  "center": [
+   111.35761,
+   35.88254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102355",
+  "name": "南贾镇",
+  "parentDistrictAdcode": "141023",
+  "center": [
+   111.37895,
+   35.81011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102356",
+  "name": "南辛店乡",
+  "parentDistrictAdcode": "141023",
+  "center": [
+   111.35946,
+   35.95242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102357",
+  "name": "陶寺乡",
+  "parentDistrictAdcode": "141023",
+  "center": [
+   111.50798,
+   35.89712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102358",
+  "name": "襄陵镇",
+  "parentDistrictAdcode": "141023",
+  "center": [
+   111.40523,
+   36.01932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102359",
+  "name": "西贾乡",
+  "parentDistrictAdcode": "141023",
+  "center": [
+   111.3314,
+   35.80804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102360",
+  "name": "永固乡",
+  "parentDistrictAdcode": "141023",
+  "center": [
+   111.35111,
+   35.72181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102361",
+  "name": "赵康镇",
+  "parentDistrictAdcode": "141023",
+  "center": [
+   111.25027,
+   35.72091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102362",
+  "name": "新城镇",
+  "parentDistrictAdcode": "141023",
+  "center": [
+   111.44095,
+   35.87422
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "46903050",
+  "name": "营根镇",
+  "parentDistrictAdcode": "469030",
+  "center": [
+   109.8317,
+   19.03749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46903051",
+  "name": "什运乡",
+  "parentDistrictAdcode": "469030",
+  "center": [
+   109.60478,
+   18.99291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46903052",
+  "name": "长征镇",
+  "parentDistrictAdcode": "469030",
+  "center": [
+   109.87956,
+   18.9592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46903053",
+  "name": "湾岭镇",
+  "parentDistrictAdcode": "469030",
+  "center": [
+   109.94101,
+   19.17252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46903054",
+  "name": "红毛镇",
+  "parentDistrictAdcode": "469030",
+  "center": [
+   109.69,
+   19.03586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46903055",
+  "name": "中平镇",
+  "parentDistrictAdcode": "469030",
+  "center": [
+   110.05602,
+   19.05799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46903056",
+  "name": "吊罗山乡",
+  "parentDistrictAdcode": "469030",
+  "center": [
+   109.87868,
+   18.79274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46903057",
+  "name": "黎母山镇",
+  "parentDistrictAdcode": "469030",
+  "center": [
+   109.78701,
+   19.26746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46903058",
+  "name": "上安乡",
+  "parentDistrictAdcode": "469030",
+  "center": [
+   109.83764,
+   18.8775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "46903059",
+  "name": "和平镇",
+  "parentDistrictAdcode": "469030",
+  "center": [
+   110.02337,
+   18.90011
+  ],
+  "radiusMeters": 3000
+ }
+]

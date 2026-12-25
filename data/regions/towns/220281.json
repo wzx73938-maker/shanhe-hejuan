@@ -1,0 +1,272 @@
+[
+ {
+  "adcode": "22028150",
+  "name": "白石山镇",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.55871,
+   43.581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028151",
+  "name": "黄松甸镇",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.72913,
+   43.64256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028152",
+  "name": "拉法街道",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.33961,
+   43.82892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028153",
+  "name": "天北镇",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   126.88913,
+   44.04279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028154",
+  "name": "漂河镇",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.32781,
+   43.30514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028155",
+  "name": "前进乡林场",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.62328,
+   43.91562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028156",
+  "name": "参场",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.16806,
+   43.52123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028157",
+  "name": "市参场",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.42882,
+   44.05332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028158",
+  "name": "市太阳林场",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.61207,
+   43.89052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028159",
+  "name": "平川林场",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.39177,
+   44.05521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028160",
+  "name": "松江镇",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.19937,
+   43.55592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028161",
+  "name": "蛟矿大兴农场",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.54519,
+   43.86473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028162",
+  "name": "长岭子林场",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.5209,
+   43.85433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028163",
+  "name": "庆岭镇",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   126.94992,
+   43.80015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028164",
+  "name": "新站镇",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.34217,
+   43.88194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028165",
+  "name": "天岗镇",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   126.95592,
+   43.90898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028166",
+  "name": "乌林乡",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.42059,
+   43.74274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028167",
+  "name": "新农街道",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.30187,
+   43.65849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028168",
+  "name": "长安街道",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.34507,
+   43.71924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028169",
+  "name": "河北街道",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.34003,
+   43.73649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028170",
+  "name": "河南街道",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.33925,
+   43.71251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028171",
+  "name": "民主街道",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.32415,
+   43.71478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028172",
+  "name": "奶子山街道",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.43599,
+   43.711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028173",
+  "name": "前进乡",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.67287,
+   43.91496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028174",
+  "name": "吉林蛟河经济开发区",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   127.33057,
+   43.7387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028175",
+  "name": "梨山沟",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   126.87546,
+   43.66686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22028176",
+  "name": "后砍",
+  "parentDistrictAdcode": "220281",
+  "center": [
+   126.81979,
+   43.71829
+  ],
+  "radiusMeters": 3000
+ }
+]

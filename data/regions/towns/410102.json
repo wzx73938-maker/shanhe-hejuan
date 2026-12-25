@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "41010250",
+  "name": "沟赵乡",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.4931,
+   34.81702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010251",
+  "name": "建设路街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.61252,
+   34.75414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010252",
+  "name": "林山寨街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.61881,
+   34.73596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010253",
+  "name": "绿东村街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.60018,
+   34.74071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010254",
+  "name": "棉纺路街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.62074,
+   34.75975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010255",
+  "name": "秦岭路街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.60606,
+   34.76256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010256",
+  "name": "三官庙街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.59534,
+   34.75427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010257",
+  "name": "桐柏路街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.61549,
+   34.76868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010258",
+  "name": "中原西路街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.60089,
+   34.74629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010259",
+  "name": "航海西路街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.60638,
+   34.73324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010260",
+  "name": "汝河路街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.59678,
+   34.72842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010261",
+  "name": "西流湖街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.56332,
+   34.76258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010262",
+  "name": "石佛街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.58485,
+   34.7818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010263",
+  "name": "须水街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.50384,
+   34.74901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010264",
+  "name": "双桥街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.55107,
+   34.8514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010265",
+  "name": "枫杨街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.56684,
+   34.81917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010266",
+  "name": "梧桐街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.55379,
+   34.80181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010267",
+  "name": "柳湖街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.52343,
+   34.72664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010268",
+  "name": "郑州高新技术产业开发区",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.56716,
+   34.81193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010269",
+  "name": "莲湖街道",
+  "parentDistrictAdcode": "410102",
+  "center": [
+   113.56867,
+   34.7546
+  ],
+  "radiusMeters": 3000
+ }
+]

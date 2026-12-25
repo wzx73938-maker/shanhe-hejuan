@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "51142550",
+  "name": "白果乡",
+  "parentDistrictAdcode": "511425",
+  "center": [
+   103.86604,
+   29.83763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142551",
+  "name": "瑞峰镇",
+  "parentDistrictAdcode": "511425",
+  "center": [
+   103.82749,
+   29.75371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142552",
+  "name": "西龙镇",
+  "parentDistrictAdcode": "511425",
+  "center": [
+   103.79966,
+   29.84049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142553",
+  "name": "汉阳镇",
+  "parentDistrictAdcode": "511425",
+  "center": [
+   103.74388,
+   29.74555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142554",
+  "name": "罗波乡",
+  "parentDistrictAdcode": "511425",
+  "center": [
+   103.72945,
+   29.75136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142555",
+  "name": "青竹街道",
+  "parentDistrictAdcode": "511425",
+  "center": [
+   103.8532,
+   29.83165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51142556",
+  "name": "高台镇",
+  "parentDistrictAdcode": "511425",
+  "center": [
+   103.87919,
+   29.89785
+  ],
+  "radiusMeters": 3000
+ }
+]

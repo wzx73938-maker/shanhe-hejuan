@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "62052250",
+  "name": "兴国镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.67162,
+   34.8581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052251",
+  "name": "安伏镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.63668,
+   34.97282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052252",
+  "name": "郭嘉镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.56078,
+   34.97062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052253",
+  "name": "刘坪镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.72685,
+   34.89602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052254",
+  "name": "千户镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.57765,
+   34.80481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052255",
+  "name": "王尹镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.75084,
+   34.81188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052256",
+  "name": "西川镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.65083,
+   34.86348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052257",
+  "name": "叶堡镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.64602,
+   34.93898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052258",
+  "name": "莲花镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.79841,
+   35.06016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052259",
+  "name": "陇城镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.97589,
+   35.0011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052260",
+  "name": "五营镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.90377,
+   35.01339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052261",
+  "name": "魏店镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.57274,
+   35.1007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052262",
+  "name": "王窑镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.56763,
+   34.88774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052263",
+  "name": "兴丰镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.84087,
+   34.86402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052264",
+  "name": "王铺镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.44083,
+   35.05781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052265",
+  "name": "云山镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.7985,
+   34.75961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62052266",
+  "name": "中山镇",
+  "parentDistrictAdcode": "620522",
+  "center": [
+   105.88236,
+   34.94281
+  ],
+  "radiusMeters": 3000
+ }
+]

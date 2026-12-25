@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "36042950",
+  "name": "城山镇",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.26245,
+   29.59833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042951",
+  "name": "武山镇",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.33749,
+   29.58165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042952",
+  "name": "三里",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.23997,
+   29.72936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042953",
+  "name": "傅垅乡",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.34094,
+   29.65981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042954",
+  "name": "大垅乡",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.39058,
+   29.74201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042955",
+  "name": "屏峰",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.19605,
+   29.53814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042956",
+  "name": "张青乡",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.33989,
+   29.71357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042957",
+  "name": "流芳镇",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.27204,
+   29.54066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042958",
+  "name": "舜德乡",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.23435,
+   29.57813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042959",
+  "name": "马影镇",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.29884,
+   29.72311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042960",
+  "name": "凰村镇",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.32686,
+   29.76808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042961",
+  "name": "流泗镇",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.36645,
+   29.78138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042962",
+  "name": "双钟",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.21968,
+   29.7385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042963",
+  "name": "南北港水产场",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.21102,
+   29.6864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042964",
+  "name": "武山垦殖场",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.33211,
+   29.59273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042965",
+  "name": "均桥镇",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.30262,
+   29.65755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36042966",
+  "name": "双钟镇",
+  "parentDistrictAdcode": "360429",
+  "center": [
+   116.24528,
+   29.7246
+  ],
+  "radiusMeters": 3000
+ }
+]

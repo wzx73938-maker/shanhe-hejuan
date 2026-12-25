@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61052750",
+  "name": "史官镇",
+  "parentDistrictAdcode": "610527",
+  "center": [
+   109.69429,
+   35.35957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052751",
+  "name": "北塬镇",
+  "parentDistrictAdcode": "610527",
+  "center": [
+   109.54276,
+   35.40886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052752",
+  "name": "林皋镇",
+  "parentDistrictAdcode": "610527",
+  "center": [
+   109.41755,
+   35.17765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052753",
+  "name": "尧禾镇",
+  "parentDistrictAdcode": "610527",
+  "center": [
+   109.48544,
+   35.26107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052754",
+  "name": "杜康镇",
+  "parentDistrictAdcode": "610527",
+  "center": [
+   109.48092,
+   35.1951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052755",
+  "name": "西固镇",
+  "parentDistrictAdcode": "610527",
+  "center": [
+   109.70229,
+   35.17589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052756",
+  "name": "城关街道",
+  "parentDistrictAdcode": "610527",
+  "center": [
+   109.60472,
+   35.17539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61052757",
+  "name": "雷牙镇",
+  "parentDistrictAdcode": "610527",
+  "center": [
+   109.63193,
+   35.24525
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "65232750",
+  "name": "泉子街镇",
+  "parentDistrictAdcode": "652327",
+  "center": [
+   89.16608,
+   43.78998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232751",
+  "name": "大有镇",
+  "parentDistrictAdcode": "652327",
+  "center": [
+   89.05965,
+   43.84441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232752",
+  "name": "三台镇",
+  "parentDistrictAdcode": "652327",
+  "center": [
+   88.88917,
+   44.09027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232753",
+  "name": "北庭镇",
+  "parentDistrictAdcode": "652327",
+  "center": [
+   89.2122,
+   44.06533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232754",
+  "name": "二工镇",
+  "parentDistrictAdcode": "652327",
+  "center": [
+   89.24764,
+   43.98557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232755",
+  "name": "老台乡",
+  "parentDistrictAdcode": "652327",
+  "center": [
+   88.86256,
+   44.09453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232756",
+  "name": "庆阳湖乡",
+  "parentDistrictAdcode": "652327",
+  "center": [
+   89.03037,
+   44.04342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232757",
+  "name": "新地乡",
+  "parentDistrictAdcode": "652327",
+  "center": [
+   88.96531,
+   43.85221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232758",
+  "name": "兵团红旗农场",
+  "parentDistrictAdcode": "652327",
+  "center": [
+   89.10748,
+   44.24197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65232759",
+  "name": "准东经济技术开发区",
+  "parentDistrictAdcode": "652327",
+  "center": [
+   88.87302,
+   44.78524
+  ],
+  "radiusMeters": 3000
+ }
+]

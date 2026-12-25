@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "41172650",
+  "name": "泌水街道",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.31527,
+   32.7279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172651",
+  "name": "铜山乡",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.56463,
+   32.77424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172652",
+  "name": "盘古乡",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.30533,
+   32.65605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172653",
+  "name": "付庄乡",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.48621,
+   32.95756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172654",
+  "name": "春水镇",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.46427,
+   33.03094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172655",
+  "name": "高店镇",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.2411,
+   32.6373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172656",
+  "name": "高邑乡",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.46324,
+   32.74176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172657",
+  "name": "官庄镇",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.30117,
+   32.88466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172658",
+  "name": "古城街道",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.32311,
+   32.71894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172659",
+  "name": "郭集镇",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.12831,
+   32.97676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172660",
+  "name": "黄山口乡",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.32323,
+   33.039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172661",
+  "name": "花园街道",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.3276,
+   32.72826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172662",
+  "name": "贾楼乡",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.45826,
+   32.89736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172663",
+  "name": "马谷田镇",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.48018,
+   32.67189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172664",
+  "name": "赊湾镇",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.24711,
+   32.73214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172665",
+  "name": "双庙街乡",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.26512,
+   32.80188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172666",
+  "name": "泰山庙镇",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.21415,
+   32.86725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172667",
+  "name": "王店镇",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.4792,
+   32.80156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172668",
+  "name": "下碑寺乡",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.57291,
+   33.02576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172669",
+  "name": "象河镇",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.43135,
+   33.10735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172670",
+  "name": "羊册镇",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.25313,
+   32.991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172671",
+  "name": "杨家集镇",
+  "parentDistrictAdcode": "411726",
+  "center": [
+   113.34426,
+   32.8278
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "13042750",
+  "name": "北贾璧乡",
+  "parentDistrictAdcode": "130427",
+  "center": [
+   114.05886,
+   36.46006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042751",
+  "name": "陶泉乡",
+  "parentDistrictAdcode": "130427",
+  "center": [
+   114.01343,
+   36.4161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042752",
+  "name": "都党乡",
+  "parentDistrictAdcode": "130427",
+  "center": [
+   114.09954,
+   36.36883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042753",
+  "name": "时村营镇",
+  "parentDistrictAdcode": "130427",
+  "center": [
+   114.28067,
+   36.2842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042754",
+  "name": "西固义乡",
+  "parentDistrictAdcode": "130427",
+  "center": [
+   114.24913,
+   36.39615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042755",
+  "name": "路村营镇",
+  "parentDistrictAdcode": "130427",
+  "center": [
+   114.28386,
+   36.39166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042756",
+  "name": "白土镇",
+  "parentDistrictAdcode": "130427",
+  "center": [
+   114.07,
+   36.41064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042757",
+  "name": "黄沙镇",
+  "parentDistrictAdcode": "130427",
+  "center": [
+   114.14527,
+   36.35236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042758",
+  "name": "观台镇",
+  "parentDistrictAdcode": "130427",
+  "center": [
+   114.11423,
+   36.31067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042759",
+  "name": "岳城镇",
+  "parentDistrictAdcode": "130427",
+  "center": [
+   114.2204,
+   36.2894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042760",
+  "name": "讲武城镇",
+  "parentDistrictAdcode": "130427",
+  "center": [
+   114.34429,
+   36.28205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13042761",
+  "name": "磁州镇",
+  "parentDistrictAdcode": "130427",
+  "center": [
+   114.38976,
+   36.37175
+  ],
+  "radiusMeters": 3000
+ }
+]

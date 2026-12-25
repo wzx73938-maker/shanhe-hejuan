@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "33012750",
+  "name": "威坪镇",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   118.79051,
+   29.72259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012751",
+  "name": "姜家镇",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   118.6649,
+   29.47156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012752",
+  "name": "枫树岭镇",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   118.70979,
+   29.36751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012753",
+  "name": "汾口镇",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   118.54908,
+   29.43231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012754",
+  "name": "浪川乡",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   118.60484,
+   29.49242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012755",
+  "name": "中洲镇",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   118.48739,
+   29.43816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012756",
+  "name": "文昌镇",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   119.20554,
+   29.77506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012757",
+  "name": "临岐镇",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   119.11932,
+   29.85016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012758",
+  "name": "千岛湖镇",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   119.07816,
+   29.6069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012759",
+  "name": "石林镇",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   119.08989,
+   29.46977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012760",
+  "name": "梓桐镇",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   118.76333,
+   29.60553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012761",
+  "name": "大墅镇",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   118.7392,
+   29.40127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012762",
+  "name": "里商乡",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   119.00165,
+   29.4901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012763",
+  "name": "安阳乡",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   118.83179,
+   29.42206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012764",
+  "name": "金峰乡",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   118.91725,
+   29.67847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012765",
+  "name": "富文乡",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   119.21545,
+   29.64694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012766",
+  "name": "左口乡",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   119.07559,
+   29.69758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012767",
+  "name": "屏门乡",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   119.03904,
+   29.86467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012768",
+  "name": "瑶山乡",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   119.07563,
+   29.96095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012769",
+  "name": "王阜乡",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   118.9193,
+   29.83534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012770",
+  "name": "宋村乡",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   118.86215,
+   29.684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012771",
+  "name": "鸠坑乡",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   118.77425,
+   29.67023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012772",
+  "name": "界首乡",
+  "parentDistrictAdcode": "330127",
+  "center": [
+   118.79455,
+   29.54427
+  ],
+  "radiusMeters": 3000
+ }
+]

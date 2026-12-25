@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "21022450",
+  "name": "大长山岛镇",
+  "parentDistrictAdcode": "210224",
+  "center": [
+   122.60138,
+   39.27395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21022451",
+  "name": "广鹿岛镇",
+  "parentDistrictAdcode": "210224",
+  "center": [
+   122.36269,
+   39.17848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21022452",
+  "name": "小长山岛镇",
+  "parentDistrictAdcode": "210224",
+  "center": [
+   122.71471,
+   39.2347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21022453",
+  "name": "海洋岛镇",
+  "parentDistrictAdcode": "210224",
+  "center": [
+   123.17769,
+   39.0589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21022454",
+  "name": "獐子岛镇",
+  "parentDistrictAdcode": "210224",
+  "center": [
+   122.73521,
+   39.02944
+  ],
+  "radiusMeters": 3000
+ }
+]

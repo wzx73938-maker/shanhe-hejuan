@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "51032150",
+  "name": "新桥镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.24055,
+   29.32237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032151",
+  "name": "东佳镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.18128,
+   29.30411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032152",
+  "name": "长山镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.22674,
+   29.47403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032153",
+  "name": "留佳镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.11906,
+   29.44919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032154",
+  "name": "来牟镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.18498,
+   29.51348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032155",
+  "name": "双石镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.50694,
+   29.38013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032156",
+  "name": "鼎新镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.51755,
+   29.30301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032157",
+  "name": "高山镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.49,
+   29.46245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032158",
+  "name": "双古镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.27753,
+   29.55027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032159",
+  "name": "观山镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.21718,
+   29.54502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032160",
+  "name": "河口镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.3467,
+   29.30116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032161",
+  "name": "古文镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.43537,
+   29.26241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032162",
+  "name": "保华镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.21715,
+   29.40586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032163",
+  "name": "梧桐街道",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.40167,
+   29.45348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032164",
+  "name": "青阳街道",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.40871,
+   29.43123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032165",
+  "name": "旭阳镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.42511,
+   29.45529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032166",
+  "name": "铁厂镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.33639,
+   29.45945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032167",
+  "name": "东兴镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.41361,
+   29.57911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032168",
+  "name": "正紫镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.28007,
+   29.35501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032169",
+  "name": "度佳镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.32261,
+   29.40718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51032170",
+  "name": "乐德镇",
+  "parentDistrictAdcode": "510321",
+  "center": [
+   104.40368,
+   29.34653
+  ],
+  "radiusMeters": 3000
+ }
+]

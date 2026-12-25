@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "44022950",
+  "name": "龙仙镇",
+  "parentDistrictAdcode": "440229",
+  "center": [
+   114.13393,
+   24.3482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022951",
+  "name": "坝仔镇",
+  "parentDistrictAdcode": "440229",
+  "center": [
+   114.12338,
+   24.51739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022952",
+  "name": "江尾镇",
+  "parentDistrictAdcode": "440229",
+  "center": [
+   114.12632,
+   24.43691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022953",
+  "name": "铁龙镇",
+  "parentDistrictAdcode": "440229",
+  "center": [
+   113.68516,
+   24.4975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022954",
+  "name": "新江镇",
+  "parentDistrictAdcode": "440229",
+  "center": [
+   113.83394,
+   24.4586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022955",
+  "name": "翁城镇",
+  "parentDistrictAdcode": "440229",
+  "center": [
+   113.82736,
+   24.37176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022956",
+  "name": "官渡镇",
+  "parentDistrictAdcode": "440229",
+  "center": [
+   113.88727,
+   24.26719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44022957",
+  "name": "周陂镇",
+  "parentDistrictAdcode": "440229",
+  "center": [
+   114.02886,
+   24.24691
+  ],
+  "radiusMeters": 3000
+ }
+]

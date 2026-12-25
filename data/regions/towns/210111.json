@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "21011150",
+  "name": "十里河",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.36985,
+   41.51169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011151",
+  "name": "沙河街道",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.41011,
+   41.59531
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011152",
+  "name": "佟沟街道",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.55165,
+   41.60998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011153",
+  "name": "林盛街道",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.36504,
+   41.57971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011154",
+  "name": "红菱堡",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.31263,
+   41.55852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011155",
+  "name": "八一红菱街道",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.30012,
+   41.61231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011156",
+  "name": "大沟街道",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.44196,
+   41.48894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011157",
+  "name": "姚千",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.61872,
+   41.53708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011158",
+  "name": "陈相街道",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.50889,
+   41.57195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011159",
+  "name": "永乐街道",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.14224,
+   41.58856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011160",
+  "name": "王纲堡",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.16068,
+   41.6285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011161",
+  "name": "白清",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.68858,
+   41.57894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011162",
+  "name": "解放街道",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.35432,
+   41.68161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011163",
+  "name": "沈水街道",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.28752,
+   41.67035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011164",
+  "name": "民主街道",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.34652,
+   41.65066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011165",
+  "name": "中兴街道",
+  "parentDistrictAdcode": "210111",
+  "center": [
+   123.37938,
+   41.67772
+  ],
+  "radiusMeters": 3000
+ }
+]

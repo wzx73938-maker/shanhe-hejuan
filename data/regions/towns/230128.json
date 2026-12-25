@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "23012850",
+  "name": "清河镇",
+  "parentDistrictAdcode": "230128",
+  "center": [
+   129.31578,
+   46.1743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012851",
+  "name": "富林镇",
+  "parentDistrictAdcode": "230128",
+  "center": [
+   128.56713,
+   46.02193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012852",
+  "name": "凤山镇",
+  "parentDistrictAdcode": "230128",
+  "center": [
+   128.55961,
+   46.26269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012853",
+  "name": "浓河镇",
+  "parentDistrictAdcode": "230128",
+  "center": [
+   128.36829,
+   45.99726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012854",
+  "name": "三站镇",
+  "parentDistrictAdcode": "230128",
+  "center": [
+   128.86493,
+   46.0193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012855",
+  "name": "乌鸦泡镇",
+  "parentDistrictAdcode": "230128",
+  "center": [
+   128.8657,
+   45.97574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012856",
+  "name": "祥顺镇",
+  "parentDistrictAdcode": "230128",
+  "center": [
+   129.13332,
+   46.06723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012857",
+  "name": "富林乡",
+  "parentDistrictAdcode": "230128",
+  "center": [
+   128.56641,
+   46.02114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012858",
+  "name": "清河林业局",
+  "parentDistrictAdcode": "230128",
+  "center": [
+   129.31766,
+   46.18288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012859",
+  "name": "三站乡",
+  "parentDistrictAdcode": "230128",
+  "center": [
+   128.86577,
+   46.01868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012860",
+  "name": "岔林河农场",
+  "parentDistrictAdcode": "230128",
+  "center": [
+   128.90978,
+   46.00144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23012861",
+  "name": "通河镇",
+  "parentDistrictAdcode": "230128",
+  "center": [
+   128.76614,
+   45.97466
+  ],
+  "radiusMeters": 3000
+ }
+]

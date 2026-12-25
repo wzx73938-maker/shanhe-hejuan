@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "33011101",
+  "name": "龙门镇",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.96,
+   29.9213
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "33011102",
+  "name": "富春街道",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.952,
+   30.048
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "33011150",
+  "name": "场口镇",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.86912,
+   29.90123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011151",
+  "name": "环山乡",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.92715,
+   29.92674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011152",
+  "name": "湖源乡",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.94882,
+   29.81091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011153",
+  "name": "渌渚镇",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.74194,
+   29.8926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011154",
+  "name": "新登镇",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.73366,
+   29.97027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011155",
+  "name": "鹿山街道",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.90333,
+   29.99824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011156",
+  "name": "上官乡",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   120.00317,
+   29.89316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011157",
+  "name": "常绿镇",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   120.08144,
+   29.86044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011158",
+  "name": "里山镇",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   120.06618,
+   30.04996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011159",
+  "name": "东洲街道",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   120.02184,
+   30.07292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011160",
+  "name": "春江街道",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.98301,
+   30.01482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011161",
+  "name": "银湖街道",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.94103,
+   30.09687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011162",
+  "name": "万市镇",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.57427,
+   30.09527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011163",
+  "name": "洞桥镇",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.5896,
+   30.0744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011164",
+  "name": "胥口镇",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.6701,
+   29.98408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011165",
+  "name": "永昌镇",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.73479,
+   30.03467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011166",
+  "name": "渔山乡",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   120.0929,
+   30.06323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011167",
+  "name": "灵桥镇",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   120.02921,
+   30.02756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011168",
+  "name": "大源镇",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   120.01079,
+   30.00104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011169",
+  "name": "春建乡",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.82996,
+   30.07546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011170",
+  "name": "新桐乡",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.82264,
+   29.91241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011171",
+  "name": "常安镇",
+  "parentDistrictAdcode": "330111",
+  "center": [
+   119.90002,
+   29.8834
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "62088150",
+  "name": "安口镇",
+  "parentDistrictAdcode": "620881",
+  "center": [
+   106.79716,
+   35.22128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62088151",
+  "name": "上关镇",
+  "parentDistrictAdcode": "620881",
+  "center": [
+   106.64071,
+   35.09246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62088152",
+  "name": "策底镇",
+  "parentDistrictAdcode": "620881",
+  "center": [
+   106.60723,
+   35.30932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62088153",
+  "name": "河西镇",
+  "parentDistrictAdcode": "620881",
+  "center": [
+   106.55259,
+   35.33274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62088154",
+  "name": "神峪回族乡",
+  "parentDistrictAdcode": "620881",
+  "center": [
+   106.80996,
+   35.13203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62088155",
+  "name": "山寨回族乡",
+  "parentDistrictAdcode": "620881",
+  "center": [
+   106.47784,
+   35.28835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62088156",
+  "name": "马峡镇",
+  "parentDistrictAdcode": "620881",
+  "center": [
+   106.53095,
+   35.23878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62088157",
+  "name": "西华镇",
+  "parentDistrictAdcode": "620881",
+  "center": [
+   106.57843,
+   35.1952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62088158",
+  "name": "砚峡乡",
+  "parentDistrictAdcode": "620881",
+  "center": [
+   106.67183,
+   35.25001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62088159",
+  "name": "东华街道",
+  "parentDistrictAdcode": "620881",
+  "center": [
+   106.6547,
+   35.2178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62088160",
+  "name": "东华镇",
+  "parentDistrictAdcode": "620881",
+  "center": [
+   106.63859,
+   35.20806
+  ],
+  "radiusMeters": 3000
+ }
+]

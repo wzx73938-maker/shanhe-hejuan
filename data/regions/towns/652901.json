@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "65290150",
+  "name": "喀勒塔勒镇 قارتال",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.49099,
+   40.79188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290151",
+  "name": "阿依库勒镇 ئايكۆل",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.12744,
+   40.94339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290152",
+  "name": "托普鲁克乡 توپلۇق",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.26724,
+   41.02463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290153",
+  "name": "库木巴希乡 قۇمباش",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.28139,
+   40.91014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290154",
+  "name": "拜什吐格曼乡 بەشتۈگمەن",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.32805,
+   40.95677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290155",
+  "name": "依干其镇 ئىگەرچى",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.26042,
+   41.14231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290156",
+  "name": "金银川镇",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   79.8899,
+   40.68543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290157",
+  "name": "新井子镇",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   79.83153,
+   40.59599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290158",
+  "name": "西工业园区",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.19655,
+   41.06088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290159",
+  "name": "南城街道 جەنۇبىي شەھەر",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.29652,
+   41.16028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290160",
+  "name": "柯柯牙街道 كۆكيار",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.30761,
+   41.20811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290161",
+  "name": "兰干街道 لەڭگەر",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.2713,
+   41.18125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290162",
+  "name": "红桥街道 قىزىل كۆۋرۈك",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.24163,
+   41.17667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290163",
+  "name": "英巴扎街道 يېڭىبازار",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.26033,
+   41.16116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290164",
+  "name": "新城街道 يېڭىشەھەر",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.28844,
+   41.17613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290165",
+  "name": "红旗坡农场",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.30972,
+   41.25308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290166",
+  "name": "柳源镇",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.71571,
+   40.79364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290167",
+  "name": "多浪街道",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.20304,
+   41.16155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290168",
+  "name": "阿克苏经济技术开发区",
+  "parentDistrictAdcode": "652901",
+  "center": [
+   80.16206,
+   41.0772
+  ],
+  "radiusMeters": 3000
+ }
+]

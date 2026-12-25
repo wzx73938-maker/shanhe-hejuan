@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "43132150",
+  "name": "青树坪镇",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   112.0277,
+   27.37851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43132151",
+  "name": "三塘铺镇",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   111.99832,
+   27.39539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43132152",
+  "name": "杏子铺镇",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   112.24011,
+   27.61683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43132153",
+  "name": "石牛乡",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   112.23854,
+   27.37787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43132154",
+  "name": "沙塘乡",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   112.32645,
+   27.47359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43132155",
+  "name": "花门镇",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   112.09756,
+   27.28495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43132156",
+  "name": "锁石镇",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   112.10969,
+   27.31697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43132157",
+  "name": "荷叶镇",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   112.44057,
+   27.40849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43132158",
+  "name": "井字镇",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   112.42366,
+   27.46479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43132159",
+  "name": "洪山殿镇",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   112.02209,
+   27.57073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43132160",
+  "name": "走马街镇",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   112.10916,
+   27.5088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43132161",
+  "name": "永丰街道",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   112.20151,
+   27.45237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43132162",
+  "name": "印塘乡",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   112.13587,
+   27.42895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43132163",
+  "name": "梓门桥镇",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   112.23958,
+   27.5128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43132164",
+  "name": "甘棠铺镇",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   111.97267,
+   27.43696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43132165",
+  "name": "金开街道",
+  "parentDistrictAdcode": "431321",
+  "center": [
+   112.15836,
+   27.448
+  ],
+  "radiusMeters": 3000
+ }
+]

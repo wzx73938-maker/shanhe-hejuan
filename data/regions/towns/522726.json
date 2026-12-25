@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "52272650",
+  "name": "麻尾镇",
+  "parentDistrictAdcode": "522726",
+  "center": [
+   107.46039,
+   25.33818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272651",
+  "name": "董岭乡",
+  "parentDistrictAdcode": "522726",
+  "center": [
+   107.62832,
+   25.41484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272652",
+  "name": "黄后乡",
+  "parentDistrictAdcode": "522726",
+  "center": [
+   107.52312,
+   25.30095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272653",
+  "name": "尧棒乡",
+  "parentDistrictAdcode": "522726",
+  "center": [
+   107.51316,
+   25.39447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272654",
+  "name": "玉水镇",
+  "parentDistrictAdcode": "522726",
+  "center": [
+   107.76519,
+   25.68279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272655",
+  "name": "基长镇",
+  "parentDistrictAdcode": "522726",
+  "center": [
+   107.65106,
+   25.69574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272656",
+  "name": "麻万镇",
+  "parentDistrictAdcode": "522726",
+  "center": [
+   107.55392,
+   25.88245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272657",
+  "name": "下司镇",
+  "parentDistrictAdcode": "522726",
+  "center": [
+   107.43031,
+   25.47194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272658",
+  "name": "上司镇",
+  "parentDistrictAdcode": "522726",
+  "center": [
+   107.49486,
+   25.60921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272659",
+  "name": "影山镇",
+  "parentDistrictAdcode": "522726",
+  "center": [
+   107.56485,
+   25.97785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272660",
+  "name": "甲里镇",
+  "parentDistrictAdcode": "522726",
+  "center": [
+   107.53982,
+   25.53586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52272661",
+  "name": "井城街道",
+  "parentDistrictAdcode": "522726",
+  "center": [
+   107.54554,
+   25.82344
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "44031050",
+  "name": "坪山街道",
+  "parentDistrictAdcode": "440310",
+  "center": [
+   114.34623,
+   22.6911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44031051",
+  "name": "马峦街道",
+  "parentDistrictAdcode": "440310",
+  "center": [
+   114.34203,
+   22.67335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44031052",
+  "name": "碧岭街道",
+  "parentDistrictAdcode": "440310",
+  "center": [
+   114.3099,
+   22.66949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44031053",
+  "name": "石井街道",
+  "parentDistrictAdcode": "440310",
+  "center": [
+   114.38221,
+   22.68522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44031054",
+  "name": "坑梓街道",
+  "parentDistrictAdcode": "440310",
+  "center": [
+   114.37081,
+   22.74301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44031055",
+  "name": "龙田街道",
+  "parentDistrictAdcode": "440310",
+  "center": [
+   114.35972,
+   22.72555
+  ],
+  "radiusMeters": 3000
+ }
+]

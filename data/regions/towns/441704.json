@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "44170450",
+  "name": "新洲镇",
+  "parentDistrictAdcode": "441704",
+  "center": [
+   112.28829,
+   21.85884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170451",
+  "name": "那龙镇",
+  "parentDistrictAdcode": "441704",
+  "center": [
+   112.2152,
+   22.04503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170452",
+  "name": "东平镇",
+  "parentDistrictAdcode": "441704",
+  "center": [
+   112.22838,
+   21.73981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170453",
+  "name": "大八镇",
+  "parentDistrictAdcode": "441704",
+  "center": [
+   111.96392,
+   22.06488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170454",
+  "name": "大沟镇",
+  "parentDistrictAdcode": "441704",
+  "center": [
+   112.15998,
+   21.8298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170455",
+  "name": "雅韶镇",
+  "parentDistrictAdcode": "441704",
+  "center": [
+   112.0484,
+   21.81993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170456",
+  "name": "东城镇",
+  "parentDistrictAdcode": "441704",
+  "center": [
+   112.01804,
+   21.87128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170457",
+  "name": "北惯镇",
+  "parentDistrictAdcode": "441704",
+  "center": [
+   112.07194,
+   21.92589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170458",
+  "name": "合山镇",
+  "parentDistrictAdcode": "441704",
+  "center": [
+   112.12942,
+   21.96345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170459",
+  "name": "塘坪镇",
+  "parentDistrictAdcode": "441704",
+  "center": [
+   111.9396,
+   22.02532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44170460",
+  "name": "红丰镇",
+  "parentDistrictAdcode": "441704",
+  "center": [
+   111.93788,
+   21.92027
+  ],
+  "radiusMeters": 3000
+ }
+]

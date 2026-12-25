@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "36092650",
+  "name": "排埠镇",
+  "parentDistrictAdcode": "360926",
+  "center": [
+   114.25587,
+   28.43209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092651",
+  "name": "大塅镇",
+  "parentDistrictAdcode": "360926",
+  "center": [
+   114.56055,
+   28.65503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092652",
+  "name": "永宁镇",
+  "parentDistrictAdcode": "360926",
+  "center": [
+   114.37323,
+   28.52349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092653",
+  "name": "棋坪镇",
+  "parentDistrictAdcode": "360926",
+  "center": [
+   114.21307,
+   28.66157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092654",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "360926",
+  "center": [
+   114.35627,
+   28.53188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092655",
+  "name": "三都镇",
+  "parentDistrictAdcode": "360926",
+  "center": [
+   114.45431,
+   28.56598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092656",
+  "name": "带溪乡",
+  "parentDistrictAdcode": "360926",
+  "center": [
+   114.63239,
+   28.67138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092657",
+  "name": "港口乡",
+  "parentDistrictAdcode": "360926",
+  "center": [
+   114.298,
+   28.73107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092658",
+  "name": "高桥乡",
+  "parentDistrictAdcode": "360926",
+  "center": [
+   114.21328,
+   28.60543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092659",
+  "name": "龙门林场",
+  "parentDistrictAdcode": "360926",
+  "center": [
+   114.67771,
+   28.62234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36092660",
+  "name": "二源",
+  "parentDistrictAdcode": "360926",
+  "center": [
+   114.37984,
+   28.52319
+  ],
+  "radiusMeters": 3000
+ }
+]

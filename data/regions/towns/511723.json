@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "51172350",
+  "name": "任市镇",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.7863,
+   30.89859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172351",
+  "name": "新街乡",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.76026,
+   30.8451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172352",
+  "name": "讲治镇",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.95174,
+   31.03264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172353",
+  "name": "广福镇",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.84367,
+   30.85945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172354",
+  "name": "长岭镇",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.88061,
+   30.89795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172355",
+  "name": "甘棠镇",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.87008,
+   30.96757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172356",
+  "name": "回龙镇",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.77416,
+   31.17336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172357",
+  "name": "宝石镇",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.97893,
+   31.04594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172358",
+  "name": "梅家乡",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   108.02586,
+   31.14054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172359",
+  "name": "灵岩镇",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.97914,
+   31.19789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172360",
+  "name": "沙坝场乡",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.94512,
+   31.09872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172361",
+  "name": "新太乡",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.92576,
+   31.16877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172362",
+  "name": "新宁镇",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.86695,
+   31.08276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172363",
+  "name": "天师镇",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.81375,
+   31.19658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172364",
+  "name": "长田乡",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.75242,
+   31.14438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172365",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.88679,
+   31.14392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172366",
+  "name": "骑龙乡",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.8291,
+   31.16854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172367",
+  "name": "八庙镇",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.9136,
+   30.91835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172368",
+  "name": "靖安乡",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.80931,
+   30.94188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172369",
+  "name": "普安镇",
+  "parentDistrictAdcode": "511723",
+  "center": [
+   107.83415,
+   31.09526
+  ],
+  "radiusMeters": 3000
+ }
+]

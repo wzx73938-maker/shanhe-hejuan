@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "64018150",
+  "name": "白土岗乡",
+  "parentDistrictAdcode": "640181",
+  "center": [
+   106.34193,
+   37.8312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64018151",
+  "name": "崇兴镇",
+  "parentDistrictAdcode": "640181",
+  "center": [
+   106.30297,
+   38.0319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64018152",
+  "name": "郝家桥镇",
+  "parentDistrictAdcode": "640181",
+  "center": [
+   106.29361,
+   38.00767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64018153",
+  "name": "马家滩镇",
+  "parentDistrictAdcode": "640181",
+  "center": [
+   106.80169,
+   37.79427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64018154",
+  "name": "宁东镇",
+  "parentDistrictAdcode": "640181",
+  "center": [
+   106.58331,
+   38.15955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64018155",
+  "name": "临河镇",
+  "parentDistrictAdcode": "640181",
+  "center": [
+   106.37307,
+   38.32148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64018156",
+  "name": "城区街道",
+  "parentDistrictAdcode": "640181",
+  "center": [
+   106.34143,
+   38.08375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64018157",
+  "name": "东塔镇",
+  "parentDistrictAdcode": "640181",
+  "center": [
+   106.3437,
+   38.08358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64018158",
+  "name": "梧桐树乡",
+  "parentDistrictAdcode": "640181",
+  "center": [
+   106.28598,
+   38.16613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64018159",
+  "name": "狼皮子梁",
+  "parentDistrictAdcode": "640181",
+  "center": [
+   106.3639,
+   37.88579
+  ],
+  "radiusMeters": 3000
+ }
+]

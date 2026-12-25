@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "33030250",
+  "name": "山福镇",
+  "parentDistrictAdcode": "330302",
+  "center": [
+   120.49149,
+   28.13012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030251",
+  "name": "七都街道",
+  "parentDistrictAdcode": "330302",
+  "center": [
+   120.76848,
+   28.00425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030252",
+  "name": "南汇街道",
+  "parentDistrictAdcode": "330302",
+  "center": [
+   120.68064,
+   27.98979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030253",
+  "name": "松台街道",
+  "parentDistrictAdcode": "330302",
+  "center": [
+   120.64693,
+   28.00751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030254",
+  "name": "五马街道",
+  "parentDistrictAdcode": "330302",
+  "center": [
+   120.65878,
+   28.01941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030255",
+  "name": "藤桥镇",
+  "parentDistrictAdcode": "330302",
+  "center": [
+   120.50525,
+   28.06449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030256",
+  "name": "仰义街道",
+  "parentDistrictAdcode": "330302",
+  "center": [
+   120.59085,
+   28.05556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030257",
+  "name": "双屿街道",
+  "parentDistrictAdcode": "330302",
+  "center": [
+   120.60422,
+   28.01856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030258",
+  "name": "滨江街道",
+  "parentDistrictAdcode": "330302",
+  "center": [
+   120.71064,
+   28.01066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030259",
+  "name": "广化街道",
+  "parentDistrictAdcode": "330302",
+  "center": [
+   120.63115,
+   28.01386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030260",
+  "name": "大南街道",
+  "parentDistrictAdcode": "330302",
+  "center": [
+   120.66708,
+   28.00786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030261",
+  "name": "南郊街道",
+  "parentDistrictAdcode": "330302",
+  "center": [
+   120.66302,
+   27.98189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030262",
+  "name": "蒲鞋市街道",
+  "parentDistrictAdcode": "330302",
+  "center": [
+   120.68759,
+   28.00304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33030263",
+  "name": "丰门街道",
+  "parentDistrictAdcode": "330302",
+  "center": [
+   120.57952,
+   28.03911
+  ],
+  "radiusMeters": 3000
+ }
+]

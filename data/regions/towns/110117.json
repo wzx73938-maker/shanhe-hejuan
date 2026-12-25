@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "11011750",
+  "name": "马昌营镇",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.02119,
+   40.13446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011751",
+  "name": "东高村镇",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.11393,
+   40.1036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011752",
+  "name": "刘家店镇",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.0217,
+   40.24063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011753",
+  "name": "平谷镇",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.10036,
+   40.13948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011754",
+  "name": "夏各庄镇",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.14231,
+   40.13699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011755",
+  "name": "峪口镇",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.00841,
+   40.18526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011756",
+  "name": "黄松峪乡",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.2645,
+   40.2257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011757",
+  "name": "山东庄镇",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.1583,
+   40.18785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011758",
+  "name": "南独乐河镇",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.22709,
+   40.17295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011759",
+  "name": "马坊镇",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.01166,
+   40.06049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011760",
+  "name": "滨河街道",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.09771,
+   40.14497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011761",
+  "name": "兴谷街道",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.11733,
+   40.15424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011762",
+  "name": "镇罗营镇",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.14933,
+   40.34537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011763",
+  "name": "王辛庄镇",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.10371,
+   40.16119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011764",
+  "name": "金海湖镇",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.26654,
+   40.1803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011765",
+  "name": "大兴庄镇",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.04182,
+   40.14591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011766",
+  "name": "大华山镇",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.06626,
+   40.27813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11011767",
+  "name": "熊儿寨乡",
+  "parentDistrictAdcode": "110117",
+  "center": [
+   117.13341,
+   40.28528
+  ],
+  "radiusMeters": 3000
+ }
+]

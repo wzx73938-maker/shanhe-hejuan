@@ -1,0 +1,252 @@
+[
+ {
+  "adcode": "34150250",
+  "name": "东河口镇",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.59304,
+   31.41462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150251",
+  "name": "毛坦厂镇",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.57021,
+   31.35224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150252",
+  "name": "施桥镇",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.70545,
+   31.5326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150253",
+  "name": "双河镇",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.78519,
+   31.55049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150254",
+  "name": "椿树镇",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.72842,
+   31.68996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150255",
+  "name": "三十铺镇",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.63043,
+   31.76908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150256",
+  "name": "孙岗镇",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.68035,
+   31.62069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150257",
+  "name": "马头镇",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.60704,
+   31.99005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150258",
+  "name": "城北镇",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.53208,
+   31.81769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150259",
+  "name": "先生店镇",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.60422,
+   31.72021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150260",
+  "name": "东桥镇",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.68613,
+   31.90059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150261",
+  "name": "翁墩乡",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.63355,
+   31.93212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150262",
+  "name": "木厂镇",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.55867,
+   31.93276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150263",
+  "name": "淠东乡",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.53399,
+   31.96578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150264",
+  "name": "中店镇",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.51889,
+   31.60315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150265",
+  "name": "张店镇",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.58872,
+   31.5291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150266",
+  "name": "中市街道",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.51278,
+   31.75355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150267",
+  "name": "东市街道",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.52873,
+   31.75512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150268",
+  "name": "望城街道",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.53747,
+   31.7474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150269",
+  "name": "三里桥街道",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.50496,
+   31.77201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150270",
+  "name": "清水河街道",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.51667,
+   31.78138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150271",
+  "name": "六安集中示范园区",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.61388,
+   31.76861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150272",
+  "name": "六安经济技术开发区",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.55403,
+   31.76347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150273",
+  "name": "南山新区",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.52862,
+   31.72451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34150274",
+  "name": "横塘岗乡",
+  "parentDistrictAdcode": "341502",
+  "center": [
+   116.50906,
+   31.53665
+  ],
+  "radiusMeters": 3000
+ }
+]

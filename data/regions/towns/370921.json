@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "37092150",
+  "name": "磁窑镇",
+  "parentDistrictAdcode": "370921",
+  "center": [
+   117.09824,
+   35.90515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092151",
+  "name": "鹤山镇",
+  "parentDistrictAdcode": "370921",
+  "center": [
+   116.70113,
+   35.8595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092152",
+  "name": "华丰镇",
+  "parentDistrictAdcode": "370921",
+  "center": [
+   117.15518,
+   35.86746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092153",
+  "name": "堽城镇",
+  "parentDistrictAdcode": "370921",
+  "center": [
+   116.86502,
+   35.86941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092154",
+  "name": "伏山镇",
+  "parentDistrictAdcode": "370921",
+  "center": [
+   116.7932,
+   35.83974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092155",
+  "name": "葛石镇",
+  "parentDistrictAdcode": "370921",
+  "center": [
+   116.9467,
+   35.78299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092156",
+  "name": "东庄镇",
+  "parentDistrictAdcode": "370921",
+  "center": [
+   117.20498,
+   35.85611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092157",
+  "name": "蒋集镇",
+  "parentDistrictAdcode": "370921",
+  "center": [
+   116.98737,
+   35.90776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092158",
+  "name": "乡饮乡",
+  "parentDistrictAdcode": "370921",
+  "center": [
+   116.87304,
+   35.71625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092159",
+  "name": "文庙街道",
+  "parentDistrictAdcode": "370921",
+  "center": [
+   116.82568,
+   35.76123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092160",
+  "name": "八仙桥街道",
+  "parentDistrictAdcode": "370921",
+  "center": [
+   116.77035,
+   35.76527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092161",
+  "name": "泗店镇",
+  "parentDistrictAdcode": "370921",
+  "center": [
+   116.77014,
+   35.71491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092162",
+  "name": "东疏镇",
+  "parentDistrictAdcode": "370921",
+  "center": [
+   116.71968,
+   35.74829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37092163",
+  "name": "宁阳经济技术开发区",
+  "parentDistrictAdcode": "370921",
+  "center": [
+   117.04889,
+   35.9142
+  ],
+  "radiusMeters": 3000
+ }
+]

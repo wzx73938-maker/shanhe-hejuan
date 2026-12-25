@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "54052450",
+  "name": "琼结镇",
+  "parentDistrictAdcode": "540524",
+  "center": [
+   91.68118,
+   29.02452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052451",
+  "name": "拉玉乡",
+  "parentDistrictAdcode": "540524",
+  "center": [
+   91.67097,
+   29.14383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052452",
+  "name": "下水乡",
+  "parentDistrictAdcode": "540524",
+  "center": [
+   91.70729,
+   29.0779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052453",
+  "name": "加麻乡",
+  "parentDistrictAdcode": "540524",
+  "center": [
+   91.55001,
+   28.97112
+  ],
+  "radiusMeters": 3000
+ }
+]

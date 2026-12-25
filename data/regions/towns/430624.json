@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "43062450",
+  "name": "樟树镇",
+  "parentDistrictAdcode": "430624",
+  "center": [
+   112.82277,
+   28.55835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062451",
+  "name": "南湖洲镇",
+  "parentDistrictAdcode": "430624",
+  "center": [
+   112.60223,
+   28.65432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062452",
+  "name": "杨林寨乡",
+  "parentDistrictAdcode": "430624",
+  "center": [
+   112.76731,
+   28.72229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062453",
+  "name": "石塘镇",
+  "parentDistrictAdcode": "430624",
+  "center": [
+   112.91945,
+   28.71112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062454",
+  "name": "文星街道",
+  "parentDistrictAdcode": "430624",
+  "center": [
+   112.89942,
+   28.67519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062455",
+  "name": "六塘乡",
+  "parentDistrictAdcode": "430624",
+  "center": [
+   112.99264,
+   28.72337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062456",
+  "name": "东塘镇",
+  "parentDistrictAdcode": "430624",
+  "center": [
+   112.97168,
+   28.7764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062457",
+  "name": "三塘镇",
+  "parentDistrictAdcode": "430624",
+  "center": [
+   112.9328,
+   28.79497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062458",
+  "name": "金龙镇",
+  "parentDistrictAdcode": "430624",
+  "center": [
+   112.93846,
+   28.53514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062459",
+  "name": "洋沙湖镇",
+  "parentDistrictAdcode": "430624",
+  "center": [
+   112.94248,
+   28.61099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062460",
+  "name": "静河镇",
+  "parentDistrictAdcode": "430624",
+  "center": [
+   112.83668,
+   28.59487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062461",
+  "name": "岭北镇",
+  "parentDistrictAdcode": "430624",
+  "center": [
+   112.76961,
+   28.5731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062462",
+  "name": "鹤龙湖镇",
+  "parentDistrictAdcode": "430624",
+  "center": [
+   112.85342,
+   28.66728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062463",
+  "name": "新泉镇",
+  "parentDistrictAdcode": "430624",
+  "center": [
+   112.70397,
+   28.63337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43062464",
+  "name": "湘滨镇",
+  "parentDistrictAdcode": "430624",
+  "center": [
+   112.68437,
+   28.73504
+  ],
+  "radiusMeters": 3000
+ }
+]

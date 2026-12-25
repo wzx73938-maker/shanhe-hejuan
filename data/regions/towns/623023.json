@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "62302350",
+  "name": "巴藏镇 སྦྲ་རྫོང་།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.0354,
+   33.90019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302351",
+  "name": "曲瓦乡 ཆུ་བར།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.00941,
+   33.93119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302352",
+  "name": "八楞乡 པ་ལེང་།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.52093,
+   33.5996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302353",
+  "name": "博峪镇 བོད་ཡུལ།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.40592,
+   33.41522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302354",
+  "name": "插岗乡 ཁྲ་ཀང་།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.35755,
+   33.58063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302355",
+  "name": "大川镇 ཏ་ཁྲོན།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.43765,
+   33.7145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302356",
+  "name": "曲告纳镇 ཆུ་གར་ན།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.60968,
+   33.42749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302357",
+  "name": "大峪镇 སྟག་ཡུལ།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.0381,
+   33.82967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302358",
+  "name": "峰迭镇 སྦུན་ཏིའེ།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.24973,
+   33.80796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302359",
+  "name": "拱坝镇 ཀོང་པ",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.53472,
+   33.48298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302360",
+  "name": "东山镇 ཏུང་ཧྲན།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.43625,
+   33.75939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302361",
+  "name": "憨班镇 ཧན་པན།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.1842,
+   33.87507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302362",
+  "name": "江盘镇 ཅང་ཕན།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.36026,
+   33.78047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302363",
+  "name": "立节镇 གླུ་རྩེད།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.07067,
+   33.89588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302364",
+  "name": "南峪乡 ནན་ཡུས།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.41676,
+   33.72223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302365",
+  "name": "坪定镇 ཕིན་ཏིང་།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.31335,
+   33.82388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302366",
+  "name": "果耶镇 སྒོ་གཡས།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.4375,
+   33.64675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302367",
+  "name": "武坪镇 ཝུའུ་ཕིན།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.34148,
+   33.61997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302368",
+  "name": "城关镇 ཁྲེན་ཀོན།",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.37522,
+   33.7804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302369",
+  "name": "峰迭新区",
+  "parentDistrictAdcode": "623023",
+  "center": [
+   104.25517,
+   33.79351
+  ],
+  "radiusMeters": 3000
+ }
+]

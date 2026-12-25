@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "45040550",
+  "name": "倒水镇",
+  "parentDistrictAdcode": "450405",
+  "center": [
+   111.13664,
+   23.57226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45040551",
+  "name": "红岭街道",
+  "parentDistrictAdcode": "450405",
+  "center": [
+   111.25931,
+   23.49325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45040552",
+  "name": "兴龙街道",
+  "parentDistrictAdcode": "450405",
+  "center": [
+   111.26798,
+   23.48185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45040553",
+  "name": "大塘街道",
+  "parentDistrictAdcode": "450405",
+  "center": [
+   111.2796,
+   23.485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45040554",
+  "name": "长洲镇",
+  "parentDistrictAdcode": "450405",
+  "center": [
+   111.26307,
+   23.46551
+  ],
+  "radiusMeters": 3000
+ }
+]

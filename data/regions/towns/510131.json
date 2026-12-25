@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "51013150",
+  "name": "长秋",
+  "parentDistrictAdcode": "510131",
+  "center": [
+   103.62948,
+   30.22892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51013151",
+  "name": "朝阳湖镇",
+  "parentDistrictAdcode": "510131",
+  "center": [
+   103.45257,
+   30.16345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51013152",
+  "name": "成佳镇",
+  "parentDistrictAdcode": "510131",
+  "center": [
+   103.37881,
+   30.17632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51013153",
+  "name": "大塘镇",
+  "parentDistrictAdcode": "510131",
+  "center": [
+   103.37474,
+   30.28908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51013154",
+  "name": "大兴镇",
+  "parentDistrictAdcode": "510131",
+  "center": [
+   103.4187,
+   30.24193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51013155",
+  "name": "复兴",
+  "parentDistrictAdcode": "510131",
+  "center": [
+   103.43995,
+   30.30813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51013156",
+  "name": "甘溪镇",
+  "parentDistrictAdcode": "510131",
+  "center": [
+   103.34729,
+   30.25056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51013157",
+  "name": "鹤山街道",
+  "parentDistrictAdcode": "510131",
+  "center": [
+   103.51541,
+   30.19597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51013158",
+  "name": "寿安街道",
+  "parentDistrictAdcode": "510131",
+  "center": [
+   103.62602,
+   30.27054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51013159",
+  "name": "西来镇",
+  "parentDistrictAdcode": "510131",
+  "center": [
+   103.50377,
+   30.29895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51013160",
+  "name": "高铁新城",
+  "parentDistrictAdcode": "510131",
+  "center": [
+   103.49713,
+   30.18551
+  ],
+  "radiusMeters": 3000
+ }
+]

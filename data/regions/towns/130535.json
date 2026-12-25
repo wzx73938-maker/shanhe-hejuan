@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "13053550",
+  "name": "吕寨镇",
+  "parentDistrictAdcode": "130535",
+  "center": [
+   115.52731,
+   36.9159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053551",
+  "name": "摇鞍镇乡",
+  "parentDistrictAdcode": "130535",
+  "center": [
+   115.34847,
+   36.80916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053552",
+  "name": "下堡寺镇",
+  "parentDistrictAdcode": "130535",
+  "center": [
+   115.38101,
+   36.85651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053553",
+  "name": "尖冢镇",
+  "parentDistrictAdcode": "130535",
+  "center": [
+   115.47888,
+   36.7729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053554",
+  "name": "大刘庄镇",
+  "parentDistrictAdcode": "130535",
+  "center": [
+   115.56287,
+   36.8505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053555",
+  "name": "东枣园乡",
+  "parentDistrictAdcode": "130535",
+  "center": [
+   115.71116,
+   36.9141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053556",
+  "name": "河西镇",
+  "parentDistrictAdcode": "130535",
+  "center": [
+   115.68827,
+   36.86424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13053557",
+  "name": "老官寨镇",
+  "parentDistrictAdcode": "130535",
+  "center": [
+   115.6233,
+   36.87451
+  ],
+  "radiusMeters": 3000
+ }
+]

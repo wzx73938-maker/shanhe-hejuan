@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "15292250",
+  "name": "阿拉腾朝格苏木 ᠠᠯᠲᠠᠨᠴᠣᠭ",
+  "parentDistrictAdcode": "152922",
+  "center": [
+   100.86685,
+   39.18336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292251",
+  "name": "阿拉腾敖包镇 ᠠᠯᠲᠠᠨᠣ᠋ᠪᠣᠭ᠎ᠠ",
+  "parentDistrictAdcode": "152922",
+  "center": [
+   104.51405,
+   40.26879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292252",
+  "name": "巴丹吉林镇 ᠪᠠᠳᠠᠢ ᠶᠢᠨ ᠵᠢᠷᠠᠨ",
+  "parentDistrictAdcode": "152922",
+  "center": [
+   101.66531,
+   39.20866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292253",
+  "name": "曼德拉苏木 ᠮᠠᠨᠳᠤᠯ",
+  "parentDistrictAdcode": "152922",
+  "center": [
+   103.86657,
+   40.01241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292254",
+  "name": "塔木素布拉格苏木 ᠲᠠᠩᠰᠤᠭᠪᠤᠯᠠᠭ",
+  "parentDistrictAdcode": "152922",
+  "center": [
+   103.53639,
+   40.74086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292255",
+  "name": "雅布赖镇 ᠶᠠᠪᠠᠷᠠᠢ",
+  "parentDistrictAdcode": "152922",
+  "center": [
+   102.77878,
+   39.42992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15292256",
+  "name": "巴音高勒苏木 ᠪᠠᠶᠠᠨᠭᠣᠣᠯ",
+  "parentDistrictAdcode": "152922",
+  "center": [
+   101.90062,
+   38.98959
+  ],
+  "radiusMeters": 3000
+ }
+]

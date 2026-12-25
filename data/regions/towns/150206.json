@@ -1,0 +1,22 @@
+[
+ {
+  "adcode": "15020650",
+  "name": "通阳道街道",
+  "parentDistrictAdcode": "150206",
+  "center": [
+   109.97048,
+   41.76788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020651",
+  "name": "矿山路街道",
+  "parentDistrictAdcode": "150206",
+  "center": [
+   109.97783,
+   41.77049
+  ],
+  "radiusMeters": 3000
+ }
+]

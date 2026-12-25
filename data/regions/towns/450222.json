@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "45022250",
+  "name": "凤山镇",
+  "parentDistrictAdcode": "450222",
+  "center": [
+   109.25974,
+   24.52919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022251",
+  "name": "六塘镇",
+  "parentDistrictAdcode": "450222",
+  "center": [
+   108.96639,
+   24.53615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022252",
+  "name": "太平镇",
+  "parentDistrictAdcode": "450222",
+  "center": [
+   109.37825,
+   24.71223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022253",
+  "name": "大埔镇",
+  "parentDistrictAdcode": "450222",
+  "center": [
+   109.21702,
+   24.65607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022254",
+  "name": "洛崖",
+  "parentDistrictAdcode": "450222",
+  "center": [
+   109.17689,
+   24.66374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022255",
+  "name": "龙头镇",
+  "parentDistrictAdcode": "450222",
+  "center": [
+   109.17837,
+   24.75533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022256",
+  "name": "古砦乡",
+  "parentDistrictAdcode": "450222",
+  "center": [
+   109.05089,
+   24.73664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022257",
+  "name": "寨隆镇",
+  "parentDistrictAdcode": "450222",
+  "center": [
+   109.09669,
+   24.64528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022258",
+  "name": "马山镇",
+  "parentDistrictAdcode": "450222",
+  "center": [
+   109.09561,
+   24.53716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022259",
+  "name": "东泉镇",
+  "parentDistrictAdcode": "450222",
+  "center": [
+   109.49078,
+   24.55475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022260",
+  "name": "沙浦镇",
+  "parentDistrictAdcode": "450222",
+  "center": [
+   109.33479,
+   24.60536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022261",
+  "name": "社冲乡",
+  "parentDistrictAdcode": "450222",
+  "center": [
+   109.30772,
+   24.45447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022262",
+  "name": "冲脉镇",
+  "parentDistrictAdcode": "450222",
+  "center": [
+   108.97109,
+   24.62623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45022263",
+  "name": "华侨农场",
+  "parentDistrictAdcode": "450222",
+  "center": [
+   109.53536,
+   24.60195
+  ],
+  "radiusMeters": 3000
+ }
+]

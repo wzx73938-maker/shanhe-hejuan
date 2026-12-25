@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "62102750",
+  "name": "殷家城乡",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   106.94844,
+   36.1874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102751",
+  "name": "三岔镇",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   107.05024,
+   36.05106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102752",
+  "name": "孟坝镇",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   107.26374,
+   35.83529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102753",
+  "name": "开边镇",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   107.06969,
+   35.77559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102754",
+  "name": "临泾镇",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   107.28258,
+   35.69079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102755",
+  "name": "郭原乡",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   106.94885,
+   35.74209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102756",
+  "name": "新城镇",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   106.9327,
+   35.63322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102757",
+  "name": "中原乡",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   107.10428,
+   35.52399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102758",
+  "name": "平泉镇",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   107.03179,
+   35.62261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102759",
+  "name": "南川乡",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   107.19887,
+   35.62302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102760",
+  "name": "上肖镇",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   107.49637,
+   35.49705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102761",
+  "name": "屯字镇",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   107.37242,
+   35.57845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102762",
+  "name": "新集镇",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   107.3761,
+   35.8977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102763",
+  "name": "太平镇",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   107.41002,
+   35.71155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102764",
+  "name": "方山乡",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   107.21602,
+   35.97406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102765",
+  "name": "马渠镇",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   106.99714,
+   35.94858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102766",
+  "name": "庙渠镇",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   107.07538,
+   35.92762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102767",
+  "name": "武沟乡",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   106.96813,
+   35.85535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102768",
+  "name": "城关镇",
+  "parentDistrictAdcode": "621027",
+  "center": [
+   107.2005,
+   35.67227
+  ],
+  "radiusMeters": 3000
+ }
+]

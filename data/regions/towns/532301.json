@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "53230150",
+  "name": "吕合镇",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   101.37416,
+   25.14284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53230151",
+  "name": "东瓜街道",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   101.51016,
+   25.07417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53230152",
+  "name": "紫溪镇",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   101.45689,
+   25.08617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53230153",
+  "name": "三街镇",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   101.05357,
+   25.0045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53230154",
+  "name": "树苴乡",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   100.93562,
+   24.99614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53230155",
+  "name": "西舍路镇",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   101.07293,
+   24.66586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53230156",
+  "name": "八角镇",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   100.95501,
+   24.86377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53230157",
+  "name": "中山镇",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   101.09307,
+   24.90447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53230158",
+  "name": "大过口乡",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   101.15646,
+   24.87684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53230159",
+  "name": "新村镇",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   101.22802,
+   24.66856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53230160",
+  "name": "大地基乡",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   101.3611,
+   24.69034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53230161",
+  "name": "东华镇",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   101.49166,
+   24.94399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53230162",
+  "name": "苍岭镇",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   101.67746,
+   25.04676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53230163",
+  "name": "子午镇",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   101.53645,
+   24.88652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53230164",
+  "name": "鹿城街道",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   101.54972,
+   25.04043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53230165",
+  "name": "彝海街道",
+  "parentDistrictAdcode": "532301",
+  "center": [
+   101.57333,
+   24.99092
+  ],
+  "radiusMeters": 3000
+ }
+]

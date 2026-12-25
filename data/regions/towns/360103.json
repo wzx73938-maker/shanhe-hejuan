@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "36010350",
+  "name": "南浦街道",
+  "parentDistrictAdcode": "360103",
+  "center": [
+   115.89111,
+   28.66766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010351",
+  "name": "朝阳洲街道",
+  "parentDistrictAdcode": "360103",
+  "center": [
+   115.87685,
+   28.66127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010352",
+  "name": "广润门街道",
+  "parentDistrictAdcode": "360103",
+  "center": [
+   115.89601,
+   28.67467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010353",
+  "name": "绳金塔街道",
+  "parentDistrictAdcode": "360103",
+  "center": [
+   115.89875,
+   28.6627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010354",
+  "name": "丁公路街道",
+  "parentDistrictAdcode": "360103",
+  "center": [
+   115.91063,
+   28.67201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010355",
+  "name": "南站街道",
+  "parentDistrictAdcode": "360103",
+  "center": [
+   115.9164,
+   28.66412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010356",
+  "name": "桃源街道",
+  "parentDistrictAdcode": "360103",
+  "center": [
+   115.88745,
+   28.66314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010357",
+  "name": "桃花街道",
+  "parentDistrictAdcode": "360103",
+  "center": [
+   115.88257,
+   28.65328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010358",
+  "name": "朝农街道",
+  "parentDistrictAdcode": "360103",
+  "center": [
+   115.86784,
+   28.63657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010359",
+  "name": "瓦子角",
+  "parentDistrictAdcode": "360103",
+  "center": [
+   115.89183,
+   28.67319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36010360",
+  "name": "九洲街道",
+  "parentDistrictAdcode": "360103",
+  "center": [
+   115.8773,
+   28.62049
+  ],
+  "radiusMeters": 3000
+ }
+]

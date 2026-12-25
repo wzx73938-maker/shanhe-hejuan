@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "21011250",
+  "name": "深井子",
+  "parentDistrictAdcode": "210112",
+  "center": [
+   123.65906,
+   41.781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011251",
+  "name": "高坎街道",
+  "parentDistrictAdcode": "210112",
+  "center": [
+   123.68252,
+   41.85863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011252",
+  "name": "汪家街道",
+  "parentDistrictAdcode": "210112",
+  "center": [
+   123.62402,
+   41.80699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011253",
+  "name": "桃仙街道",
+  "parentDistrictAdcode": "210112",
+  "center": [
+   123.49781,
+   41.65741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011254",
+  "name": "王滨街道",
+  "parentDistrictAdcode": "210112",
+  "center": [
+   123.76053,
+   41.71843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011255",
+  "name": "祝家街道",
+  "parentDistrictAdcode": "210112",
+  "center": [
+   123.68846,
+   41.6814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011256",
+  "name": "东湖街道",
+  "parentDistrictAdcode": "210112",
+  "center": [
+   123.58386,
+   41.74217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011257",
+  "name": "满堂街道",
+  "parentDistrictAdcode": "210112",
+  "center": [
+   123.64915,
+   41.88552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011258",
+  "name": "白塔街道",
+  "parentDistrictAdcode": "210112",
+  "center": [
+   123.42746,
+   41.67207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011259",
+  "name": "浑河站东街道",
+  "parentDistrictAdcode": "210112",
+  "center": [
+   123.41279,
+   41.71734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011260",
+  "name": "李相街道",
+  "parentDistrictAdcode": "210112",
+  "center": [
+   123.60167,
+   41.64516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011261",
+  "name": "五三街道",
+  "parentDistrictAdcode": "210112",
+  "center": [
+   123.47564,
+   41.73697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011262",
+  "name": "营城子街道",
+  "parentDistrictAdcode": "210112",
+  "center": [
+   123.51893,
+   41.70276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011263",
+  "name": "英达街道",
+  "parentDistrictAdcode": "210112",
+  "center": [
+   123.59062,
+   41.8669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21011264",
+  "name": "沈抚改革创新示范区",
+  "parentDistrictAdcode": "210112",
+  "center": [
+   123.63701,
+   41.80416
+  ],
+  "radiusMeters": 3000
+ }
+]

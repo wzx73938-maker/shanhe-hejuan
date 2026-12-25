@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "42028150",
+  "name": "东岳路街道",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   114.97371,
+   30.08949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028151",
+  "name": "东风农场",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   114.75344,
+   30.28045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028152",
+  "name": "东风路街道",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   114.97111,
+   30.10014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028153",
+  "name": "保安镇",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   114.74157,
+   30.17318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028154",
+  "name": "刘仁八镇",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   114.8438,
+   29.93489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028155",
+  "name": "大箕铺镇",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   115.01891,
+   30.0393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028156",
+  "name": "殷祖镇",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   114.89208,
+   29.95699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028157",
+  "name": "汪仁镇",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   115.13079,
+   30.15449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028158",
+  "name": "灵乡镇",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   114.74751,
+   30.00868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028159",
+  "name": "罗家桥街道",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   114.96281,
+   30.13977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028160",
+  "name": "茗山乡",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   114.76041,
+   30.06855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028161",
+  "name": "还地桥镇",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   114.83244,
+   30.20896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028162",
+  "name": "金山店镇",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   114.82708,
+   30.13645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028163",
+  "name": "金山街道",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   115.04844,
+   30.13758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028164",
+  "name": "金湖街道",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   114.9324,
+   30.0605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028165",
+  "name": "金牛镇",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   114.62752,
+   30.01438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42028166",
+  "name": "陈贵镇",
+  "parentDistrictAdcode": "420281",
+  "center": [
+   114.81477,
+   30.05472
+  ],
+  "radiusMeters": 3000
+ }
+]

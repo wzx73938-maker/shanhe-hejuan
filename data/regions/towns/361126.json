@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "36112650",
+  "name": "叠山镇",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.51228,
+   28.21254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112651",
+  "name": "漆工镇",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.50074,
+   28.62187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112652",
+  "name": "三县岭镇",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.35471,
+   28.67292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112653",
+  "name": "中畈乡",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.37788,
+   28.53829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112654",
+  "name": "姚畈",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.38127,
+   28.64836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112655",
+  "name": "曹溪镇",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.34326,
+   28.69767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112656",
+  "name": "樟树墩镇",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.45836,
+   28.53816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112657",
+  "name": "葛溪乡",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.45988,
+   28.46458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112658",
+  "name": "圭峰镇",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.34354,
+   28.31455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112659",
+  "name": "旭光镇",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.42554,
+   28.26626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112660",
+  "name": "港口镇",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.34209,
+   28.18825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112661",
+  "name": "朱坑镇",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.51315,
+   28.39382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112662",
+  "name": "南岩街道",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.44036,
+   28.39517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112663",
+  "name": "弋江街道",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.43362,
+   28.39956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112664",
+  "name": "桃源街道",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.45555,
+   28.40762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112665",
+  "name": "花亭街道",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.44127,
+   28.42604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112666",
+  "name": "湾里乡",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.37732,
+   28.44788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112667",
+  "name": "清湖乡",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.34805,
+   28.41388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36112668",
+  "name": "湖山",
+  "parentDistrictAdcode": "361126",
+  "center": [
+   117.34688,
+   28.41549
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "31011801",
+  "name": "朱家角镇",
+  "parentDistrictAdcode": "310118",
+  "center": [
+   121.0531,
+   31.1097
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "31011802",
+  "name": "金泽镇",
+  "parentDistrictAdcode": "310118",
+  "center": [
+   120.9333,
+   31.0667
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "31011803",
+  "name": "练塘镇",
+  "parentDistrictAdcode": "310118",
+  "center": [
+   121.0167,
+   31.0167
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "31011850",
+  "name": "白鹤镇",
+  "parentDistrictAdcode": "310118",
+  "center": [
+   121.14317,
+   31.25927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011851",
+  "name": "夏阳街道",
+  "parentDistrictAdcode": "310118",
+  "center": [
+   121.12519,
+   31.1483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011852",
+  "name": "盈浦街道",
+  "parentDistrictAdcode": "310118",
+  "center": [
+   121.11447,
+   31.14564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011853",
+  "name": "香花桥街道",
+  "parentDistrictAdcode": "310118",
+  "center": [
+   121.12263,
+   31.17123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011854",
+  "name": "赵巷镇",
+  "parentDistrictAdcode": "310118",
+  "center": [
+   121.19622,
+   31.14908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011855",
+  "name": "徐泾镇",
+  "parentDistrictAdcode": "310118",
+  "center": [
+   121.2726,
+   31.17273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011856",
+  "name": "华新镇",
+  "parentDistrictAdcode": "310118",
+  "center": [
+   121.22731,
+   31.24571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011857",
+  "name": "重固镇",
+  "parentDistrictAdcode": "310118",
+  "center": [
+   121.17797,
+   31.20051
+  ],
+  "radiusMeters": 3000
+ }
+]

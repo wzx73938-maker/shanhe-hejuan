@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "36040250",
+  "name": "姑塘镇",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   116.12338,
+   29.62153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040251",
+  "name": "威家镇",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   116.08628,
+   29.66818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040252",
+  "name": "新港镇",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   116.11063,
+   29.74223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040253",
+  "name": "虞家河乡",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   116.05189,
+   29.67939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040254",
+  "name": "赛阳镇",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   115.93073,
+   29.57689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040255",
+  "name": "莲花镇",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   115.98504,
+   29.63823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040256",
+  "name": "高垅乡",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   116.07452,
+   29.59578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040257",
+  "name": "五里街道",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   116.01472,
+   29.71147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040258",
+  "name": "十里街道",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   115.98936,
+   29.66842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040259",
+  "name": "七里湖街道",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   115.93756,
+   29.70191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040260",
+  "name": "庐山新城",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   116.04749,
+   29.69417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040261",
+  "name": "庐山林科所",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   116.02398,
+   29.64953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040262",
+  "name": "九江经济技术开发区",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   115.95204,
+   29.70322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040263",
+  "name": "十里",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   115.98968,
+   29.67773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040264",
+  "name": "鄱阳湖生态科技城",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   116.06402,
+   29.69675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36040265",
+  "name": "八里湖街道",
+  "parentDistrictAdcode": "360402",
+  "center": [
+   115.96562,
+   29.66812
+  ],
+  "radiusMeters": 3000
+ }
+]

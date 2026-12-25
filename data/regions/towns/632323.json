@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "63232350",
+  "name": "麦秀镇",
+  "parentDistrictAdcode": "632323",
+  "center": [
+   101.78711,
+   35.19972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232351",
+  "name": "多禾茂乡",
+  "parentDistrictAdcode": "632323",
+  "center": [
+   101.8148,
+   35.06564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232352",
+  "name": "和日镇",
+  "parentDistrictAdcode": "632323",
+  "center": [
+   100.98825,
+   35.23159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232353",
+  "name": "宁秀镇",
+  "parentDistrictAdcode": "632323",
+  "center": [
+   100.85428,
+   35.20765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232354",
+  "name": "西卜沙乡",
+  "parentDistrictAdcode": "632323",
+  "center": [
+   101.70075,
+   35.02944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232355",
+  "name": "王家乡",
+  "parentDistrictAdcode": "632323",
+  "center": [
+   100.95446,
+   35.38947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63232356",
+  "name": "泽曲镇",
+  "parentDistrictAdcode": "632323",
+  "center": [
+   101.47292,
+   35.03941
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "34010250",
+  "name": "大兴镇",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.37474,
+   31.83603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010251",
+  "name": "龙岗街道",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.38661,
+   31.87104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010252",
+  "name": "合肥新站高新技术开发区",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.37755,
+   31.94022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010253",
+  "name": "城东街道",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.34737,
+   31.83867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010254",
+  "name": "三里街街道",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.31929,
+   31.87314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010255",
+  "name": "铜陵路街道",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.32381,
+   31.87065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010256",
+  "name": "七里站街道",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.33919,
+   31.86738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010257",
+  "name": "和平路街道",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.32332,
+   31.85467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010258",
+  "name": "红光街道",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.34715,
+   31.84799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010259",
+  "name": "长淮街道",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.30886,
+   31.87199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010260",
+  "name": "方庙街道",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.34453,
+   31.87903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010261",
+  "name": "站北社区",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.33347,
+   31.95973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010262",
+  "name": "七里塘街道",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.30386,
+   31.91379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010263",
+  "name": "三十头",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.3332,
+   31.98851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010264",
+  "name": "磨店街道",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.36963,
+   31.91767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34010265",
+  "name": "淮浦街道",
+  "parentDistrictAdcode": "340102",
+  "center": [
+   117.3042,
+   31.87153
+  ],
+  "radiusMeters": 3000
+ }
+]

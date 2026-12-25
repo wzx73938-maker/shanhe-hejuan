@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "63282350",
+  "name": "新源镇",
+  "parentDistrictAdcode": "632823",
+  "center": [
+   99.01481,
+   37.29774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282351",
+  "name": "快尔玛乡",
+  "parentDistrictAdcode": "632823",
+  "center": [
+   98.83903,
+   37.36432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282352",
+  "name": "阳康乡",
+  "parentDistrictAdcode": "632823",
+  "center": [
+   98.63206,
+   37.67785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282353",
+  "name": "龙门乡",
+  "parentDistrictAdcode": "632823",
+  "center": [
+   98.82414,
+   37.8792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282354",
+  "name": "木里镇",
+  "parentDistrictAdcode": "632823",
+  "center": [
+   99.12276,
+   38.13681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282355",
+  "name": "江河镇",
+  "parentDistrictAdcode": "632823",
+  "center": [
+   99.32518,
+   37.33928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282356",
+  "name": "织合玛乡",
+  "parentDistrictAdcode": "632823",
+  "center": [
+   99.13577,
+   37.51929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282357",
+  "name": "舟群乡",
+  "parentDistrictAdcode": "632823",
+  "center": [
+   99.39523,
+   37.60644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282358",
+  "name": "生格乡",
+  "parentDistrictAdcode": "632823",
+  "center": [
+   98.45864,
+   37.27503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63282359",
+  "name": "苏里乡",
+  "parentDistrictAdcode": "632823",
+  "center": [
+   98.02864,
+   38.70276
+  ],
+  "radiusMeters": 3000
+ }
+]

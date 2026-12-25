@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "35042950",
+  "name": "朱口镇",
+  "parentDistrictAdcode": "350429",
+  "center": [
+   117.26596,
+   26.97652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042951",
+  "name": "杉城镇",
+  "parentDistrictAdcode": "350429",
+  "center": [
+   117.17733,
+   26.89927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042952",
+  "name": "大龙乡",
+  "parentDistrictAdcode": "350429",
+  "center": [
+   117.01431,
+   26.71071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042953",
+  "name": "大田乡",
+  "parentDistrictAdcode": "350429",
+  "center": [
+   117.00484,
+   26.92528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042954",
+  "name": "开善乡",
+  "parentDistrictAdcode": "350429",
+  "center": [
+   117.18525,
+   26.74997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042955",
+  "name": "下渠镇",
+  "parentDistrictAdcode": "350429",
+  "center": [
+   117.16369,
+   26.82073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042956",
+  "name": "梅口乡",
+  "parentDistrictAdcode": "350429",
+  "center": [
+   117.09949,
+   26.80034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042957",
+  "name": "新桥乡",
+  "parentDistrictAdcode": "350429",
+  "center": [
+   117.10475,
+   27.04433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35042958",
+  "name": "上青乡",
+  "parentDistrictAdcode": "350429",
+  "center": [
+   117.17315,
+   27.03873
+  ],
+  "radiusMeters": 3000
+ }
+]

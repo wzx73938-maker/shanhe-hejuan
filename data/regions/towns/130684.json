@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "13068450",
+  "name": "白沟镇",
+  "parentDistrictAdcode": "130684",
+  "center": [
+   116.02365,
+   39.12057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068451",
+  "name": "和平街道",
+  "parentDistrictAdcode": "130684",
+  "center": [
+   115.85559,
+   39.33453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068452",
+  "name": "东盛街道",
+  "parentDistrictAdcode": "130684",
+  "center": [
+   115.91948,
+   39.32342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068453",
+  "name": "军城街道",
+  "parentDistrictAdcode": "130684",
+  "center": [
+   115.84588,
+   39.35789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068454",
+  "name": "兴华路街道",
+  "parentDistrictAdcode": "130684",
+  "center": [
+   115.86905,
+   39.33087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068455",
+  "name": "泗庄镇",
+  "parentDistrictAdcode": "130684",
+  "center": [
+   116.05112,
+   39.18144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068456",
+  "name": "辛桥镇",
+  "parentDistrictAdcode": "130684",
+  "center": [
+   116.08571,
+   39.2707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068457",
+  "name": "辛立庄镇",
+  "parentDistrictAdcode": "130684",
+  "center": [
+   116.17107,
+   39.28796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068458",
+  "name": "东马营镇",
+  "parentDistrictAdcode": "130684",
+  "center": [
+   115.98744,
+   39.12297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068459",
+  "name": "张六庄镇",
+  "parentDistrictAdcode": "130684",
+  "center": [
+   116.13125,
+   39.17357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068460",
+  "name": "北城街道",
+  "parentDistrictAdcode": "130684",
+  "center": [
+   115.90953,
+   39.35221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068461",
+  "name": "方官镇",
+  "parentDistrictAdcode": "130684",
+  "center": [
+   115.99138,
+   39.32469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068462",
+  "name": "梁家营镇",
+  "parentDistrictAdcode": "130684",
+  "center": [
+   115.95175,
+   39.2643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068463",
+  "name": "肖官营镇",
+  "parentDistrictAdcode": "130684",
+  "center": [
+   116.04349,
+   39.32365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13068464",
+  "name": "新城镇",
+  "parentDistrictAdcode": "130684",
+  "center": [
+   115.98851,
+   39.24451
+  ],
+  "radiusMeters": 3000
+ }
+]

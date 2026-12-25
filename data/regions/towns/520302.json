@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "52030250",
+  "name": "巷口镇",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.83428,
+   27.67243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030251",
+  "name": "忠庄街道",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.87989,
+   27.6331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030252",
+  "name": "喇叭镇",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   107.11242,
+   27.61136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030253",
+  "name": "新蒲街道",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   107.03019,
+   27.70967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030254",
+  "name": "深溪镇",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.97922,
+   27.59623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030255",
+  "name": "礼仪街道",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.9753,
+   27.68376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030256",
+  "name": "金鼎山镇",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.80081,
+   27.72629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030257",
+  "name": "长征街道",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.94965,
+   27.68632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030258",
+  "name": "三渡镇",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   107.30824,
+   27.68358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030259",
+  "name": "新舟镇",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   107.25298,
+   27.83947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030260",
+  "name": "永乐镇",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   107.35014,
+   27.8609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030261",
+  "name": "海龙镇",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.87354,
+   27.74012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030262",
+  "name": "虾子镇",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   107.19069,
+   27.67765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030263",
+  "name": "万里路街道",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.9218,
+   27.67672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030264",
+  "name": "南关街道",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.91033,
+   27.65714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030265",
+  "name": "新中街道",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   107.00857,
+   27.66794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030266",
+  "name": "北京路街道",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.94396,
+   27.70181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030267",
+  "name": "中山路街道",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.92687,
+   27.68507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030268",
+  "name": "舟水桥街道",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.92798,
+   27.65701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030269",
+  "name": "延安路街道",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.9369,
+   27.69571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030270",
+  "name": "迎红街道",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.913,
+   27.6655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030271",
+  "name": "中华路街道",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.93144,
+   27.6865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030272",
+  "name": "老城街道",
+  "parentDistrictAdcode": "520302",
+  "center": [
+   106.91898,
+   27.68687
+  ],
+  "radiusMeters": 3000
+ }
+]

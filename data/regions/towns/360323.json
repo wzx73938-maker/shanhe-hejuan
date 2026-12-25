@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "36032350",
+  "name": "万龙山乡",
+  "parentDistrictAdcode": "360323",
+  "center": [
+   114.17405,
+   27.59914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032351",
+  "name": "新泉乡",
+  "parentDistrictAdcode": "360323",
+  "center": [
+   114.07366,
+   27.51913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032352",
+  "name": "宣风镇",
+  "parentDistrictAdcode": "360323",
+  "center": [
+   114.13294,
+   27.69144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032353",
+  "name": "银河镇",
+  "parentDistrictAdcode": "360323",
+  "center": [
+   114.12387,
+   27.69422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032354",
+  "name": "源南乡",
+  "parentDistrictAdcode": "360323",
+  "center": [
+   114.0365,
+   27.66613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032355",
+  "name": "张佳坊乡",
+  "parentDistrictAdcode": "360323",
+  "center": [
+   114.01619,
+   27.51222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032356",
+  "name": "长丰乡",
+  "parentDistrictAdcode": "360323",
+  "center": [
+   113.89943,
+   27.4494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032357",
+  "name": "南坑镇",
+  "parentDistrictAdcode": "360323",
+  "center": [
+   113.90611,
+   27.53623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032358",
+  "name": "上埠镇",
+  "parentDistrictAdcode": "360323",
+  "center": [
+   113.97823,
+   27.57566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36032359",
+  "name": "芦溪镇",
+  "parentDistrictAdcode": "360323",
+  "center": [
+   114.03793,
+   27.63366
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "14021550",
+  "name": "吉家庄乡",
+  "parentDistrictAdcode": "140215",
+  "center": [
+   113.46344,
+   39.85182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021551",
+  "name": "西坪镇",
+  "parentDistrictAdcode": "140215",
+  "center": [
+   113.60984,
+   40.04454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021552",
+  "name": "党留庄乡",
+  "parentDistrictAdcode": "140215",
+  "center": [
+   113.43015,
+   39.99024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021553",
+  "name": "峰峪乡",
+  "parentDistrictAdcode": "140215",
+  "center": [
+   113.60897,
+   39.92342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021554",
+  "name": "倍加造镇",
+  "parentDistrictAdcode": "140215",
+  "center": [
+   113.46145,
+   40.05472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021555",
+  "name": "许堡乡",
+  "parentDistrictAdcode": "140215",
+  "center": [
+   113.7546,
+   40.02671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021556",
+  "name": "山西大同经济开发区",
+  "parentDistrictAdcode": "140215",
+  "center": [
+   113.39536,
+   40.07039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021557",
+  "name": "杜庄乡",
+  "parentDistrictAdcode": "140215",
+  "center": [
+   113.47207,
+   39.93507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021558",
+  "name": "周士庄镇",
+  "parentDistrictAdcode": "140215",
+  "center": [
+   113.4575,
+   40.11672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021559",
+  "name": "聚乐乡",
+  "parentDistrictAdcode": "140215",
+  "center": [
+   113.58279,
+   40.16899
+  ],
+  "radiusMeters": 3000
+ }
+]

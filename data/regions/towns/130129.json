@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13012950",
+  "name": "土门乡",
+  "parentDistrictAdcode": "130129",
+  "center": [
+   114.27079,
+   37.63232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012951",
+  "name": "张楞乡",
+  "parentDistrictAdcode": "130129",
+  "center": [
+   114.33472,
+   37.74608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012952",
+  "name": "许亭镇",
+  "parentDistrictAdcode": "130129",
+  "center": [
+   114.24624,
+   37.70205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012953",
+  "name": "嶂石岩镇",
+  "parentDistrictAdcode": "130129",
+  "center": [
+   114.09993,
+   37.49907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012954",
+  "name": "黄北坪乡",
+  "parentDistrictAdcode": "130129",
+  "center": [
+   114.18719,
+   37.60104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012955",
+  "name": "西阳泽镇",
+  "parentDistrictAdcode": "130129",
+  "center": [
+   114.3655,
+   37.5782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012956",
+  "name": "南清河乡",
+  "parentDistrictAdcode": "130129",
+  "center": [
+   114.40075,
+   37.61832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012957",
+  "name": "南邢郭镇",
+  "parentDistrictAdcode": "130129",
+  "center": [
+   114.49304,
+   37.6339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012958",
+  "name": "西龙门镇",
+  "parentDistrictAdcode": "130129",
+  "center": [
+   114.39931,
+   37.67898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012959",
+  "name": "院头镇",
+  "parentDistrictAdcode": "130129",
+  "center": [
+   114.32167,
+   37.53181
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "11010250",
+  "name": "椿树街道",
+  "parentDistrictAdcode": "110102",
+  "center": [
+   116.37942,
+   39.89391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010251",
+  "name": "陶然亭街道",
+  "parentDistrictAdcode": "110102",
+  "center": [
+   116.38282,
+   39.88022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010252",
+  "name": "广安门内街道",
+  "parentDistrictAdcode": "110102",
+  "center": [
+   116.36537,
+   39.89635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010253",
+  "name": "牛街街道",
+  "parentDistrictAdcode": "110102",
+  "center": [
+   116.36393,
+   39.88733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010254",
+  "name": "白纸坊街道",
+  "parentDistrictAdcode": "110102",
+  "center": [
+   116.36115,
+   39.88097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010255",
+  "name": "广安门外街道",
+  "parentDistrictAdcode": "110102",
+  "center": [
+   116.33993,
+   39.8792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010256",
+  "name": "西长安街街道",
+  "parentDistrictAdcode": "110102",
+  "center": [
+   116.38305,
+   39.90442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010257",
+  "name": "新街口街道",
+  "parentDistrictAdcode": "110102",
+  "center": [
+   116.36667,
+   39.94017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010258",
+  "name": "月坛街道",
+  "parentDistrictAdcode": "110102",
+  "center": [
+   116.34465,
+   39.91492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010259",
+  "name": "展览路街道",
+  "parentDistrictAdcode": "110102",
+  "center": [
+   116.3427,
+   39.93279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010260",
+  "name": "德胜街道",
+  "parentDistrictAdcode": "110102",
+  "center": [
+   116.38142,
+   39.95413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010261",
+  "name": "金融街街道",
+  "parentDistrictAdcode": "110102",
+  "center": [
+   116.36284,
+   39.91329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010262",
+  "name": "什刹海街道",
+  "parentDistrictAdcode": "110102",
+  "center": [
+   116.38195,
+   39.93352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010263",
+  "name": "大栅栏街道",
+  "parentDistrictAdcode": "110102",
+  "center": [
+   116.39314,
+   39.8929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "11010264",
+  "name": "天桥街道",
+  "parentDistrictAdcode": "110102",
+  "center": [
+   116.39638,
+   39.88383
+  ],
+  "radiusMeters": 3000
+ }
+]

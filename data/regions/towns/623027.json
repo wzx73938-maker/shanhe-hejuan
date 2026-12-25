@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "62302701",
+  "name": "拉卜楞镇",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.5167,
+   35.1833
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "62302702",
+  "name": "王格尔塘镇",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.6,
+   35.25
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "62302703",
+  "name": "桑科镇",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.45,
+   35.1167
+  ],
+  "radiusMeters": 6000
+ },
+ {
+  "adcode": "62302750",
+  "name": "麻当镇 མར་ཐང་།",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.78379,
+   35.31798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302751",
+  "name": "王格尔塘镇 བང་གུར་ཐང་།",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.82756,
+   35.23863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302752",
+  "name": "科才镇 ཁོ་ཚེ།",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.2252,
+   34.64023
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302753",
+  "name": "桑科镇 བསང་ཁོག",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.42555,
+   35.12462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302754",
+  "name": "阿木去乎镇 ཨ་མཆོག",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.68964,
+   34.8105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302755",
+  "name": "曲奥乡 ཆུ་སྔོན།",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.88191,
+   35.36423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302756",
+  "name": "甘加镇 རྒན་གྱ།",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.5181,
+   35.40065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302757",
+  "name": "博拉镇 འབོ་ར།",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.84453,
+   34.8242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302758",
+  "name": "唐尕昂乡 ཐང་དཀར་ནང་།",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.85225,
+   35.1415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302759",
+  "name": "扎油乡 ཅ་ཡུས།",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.77801,
+   34.98883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302760",
+  "name": "吉仓乡 སྐྱིས་ཚང་།",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.82612,
+   34.71724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302761",
+  "name": "达麦乡 མདའ་མེད།",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.66581,
+   35.19923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302762",
+  "name": "拉卜楞镇 བླ་བྲང་།",
+  "parentDistrictAdcode": "623027",
+  "center": [
+   102.51754,
+   35.19576
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "37172450",
+  "name": "太平镇",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   115.85316,
+   35.35958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172451",
+  "name": "龙堌镇",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   115.89732,
+   35.28949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172452",
+  "name": "田桥镇",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   115.97351,
+   35.33816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172453",
+  "name": "独山镇",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   116.18897,
+   35.27946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172454",
+  "name": "陶庙镇",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   116.19648,
+   35.17762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172455",
+  "name": "大谢集镇",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   116.12943,
+   35.17871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172456",
+  "name": "营里镇",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   116.04716,
+   35.15146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172457",
+  "name": "万丰镇",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   115.96726,
+   35.16233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172458",
+  "name": "柳林镇",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   115.85269,
+   35.17119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172459",
+  "name": "核桃园镇",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   116.23589,
+   35.24809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172460",
+  "name": "大义镇",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   116.05586,
+   35.28115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172461",
+  "name": "章缝镇",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   115.99986,
+   35.20167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172462",
+  "name": "董官屯镇",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   115.96206,
+   35.27436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172463",
+  "name": "麒麟镇",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   116.17868,
+   35.39335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172464",
+  "name": "田庄镇",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   116.13069,
+   35.45975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172465",
+  "name": "凤凰街道",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   116.09501,
+   35.39578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37172466",
+  "name": "永丰街道",
+  "parentDistrictAdcode": "371724",
+  "center": [
+   116.09944,
+   35.38571
+  ],
+  "radiusMeters": 3000
+ }
+]

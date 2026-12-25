@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "51018250",
+  "name": "丽春镇",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.87548,
+   30.97302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018251",
+  "name": "致和街道",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.94643,
+   30.96514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018252",
+  "name": "南部新城",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.95113,
+   30.93682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018253",
+  "name": "九尺镇",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   104.03825,
+   30.99457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018254",
+  "name": "濛阳街道",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   104.11549,
+   30.95862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018255",
+  "name": "小渔洞",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.76202,
+   31.18856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018256",
+  "name": "磁峰",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.77919,
+   31.1027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018257",
+  "name": "龙门山镇",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.7592,
+   31.19226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018258",
+  "name": "通济镇",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.83045,
+   31.15794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018259",
+  "name": "新兴",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.852,
+   31.12282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018260",
+  "name": "敖平镇",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.98906,
+   31.0908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018261",
+  "name": "葛仙山镇",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.95738,
+   31.13439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018262",
+  "name": "隆丰街道",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.87062,
+   31.04523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018263",
+  "name": "白鹿镇",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.91696,
+   31.20749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018264",
+  "name": "丹景山镇",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.856,
+   31.07195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018265",
+  "name": "桂花镇",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.79204,
+   31.03285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018266",
+  "name": "北君平",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.83805,
+   30.9524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51018267",
+  "name": "天彭街道",
+  "parentDistrictAdcode": "510182",
+  "center": [
+   103.94145,
+   30.9891
+  ],
+  "radiusMeters": 3000
+ }
+]

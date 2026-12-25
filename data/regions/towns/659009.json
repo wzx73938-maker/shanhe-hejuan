@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "65900950",
+  "name": "玉园镇",
+  "parentDistrictAdcode": "659009",
+  "center": [
+   79.30298,
+   37.20624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900951",
+  "name": "昆泉镇",
+  "parentDistrictAdcode": "659009",
+  "center": [
+   78.46999,
+   37.68821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900952",
+  "name": "玉都街道",
+  "parentDistrictAdcode": "659009",
+  "center": [
+   79.29106,
+   37.20991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900953",
+  "name": "昆牧镇",
+  "parentDistrictAdcode": "659009",
+  "center": [
+   81.03786,
+   36.26243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900954",
+  "name": "老兵镇",
+  "parentDistrictAdcode": "659009",
+  "center": [
+   79.64525,
+   37.51562
+  ],
+  "radiusMeters": 3000
+ }
+]

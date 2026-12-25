@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "65282450",
+  "name": "依吞布拉克镇 يېتىمبۇلاق",
+  "parentDistrictAdcode": "652824",
+  "center": [
+   90.16019,
+   38.39332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282451",
+  "name": "罗布泊镇 لوپنۇر كۆلى",
+  "parentDistrictAdcode": "652824",
+  "center": [
+   90.87727,
+   40.47522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282452",
+  "name": "瓦石峡镇 ۋاششەرى",
+  "parentDistrictAdcode": "652824",
+  "center": [
+   87.37663,
+   38.68961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282453",
+  "name": "铁干里克镇 تىكەنلىك",
+  "parentDistrictAdcode": "652824",
+  "center": [
+   88.17073,
+   39.02991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282454",
+  "name": "吾塔木乡 ئۇتام",
+  "parentDistrictAdcode": "652824",
+  "center": [
+   88.13429,
+   39.02185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282455",
+  "name": "铁木里克乡 تۆمۈرۈاك",
+  "parentDistrictAdcode": "652824",
+  "center": [
+   90.38599,
+   38.17447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282456",
+  "name": "祁曼塔格乡 چىمەنتاغ",
+  "parentDistrictAdcode": "652824",
+  "center": [
+   90.34385,
+   37.30663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282457",
+  "name": "米兰镇",
+  "parentDistrictAdcode": "652824",
+  "center": [
+   88.90072,
+   39.24277
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282458",
+  "name": "若羌镇 چاقىلىق بازىرى",
+  "parentDistrictAdcode": "652824",
+  "center": [
+   88.16631,
+   39.02424
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "23108350",
+  "name": "山市镇",
+  "parentDistrictAdcode": "231083",
+  "center": [
+   129.10485,
+   44.58058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108351",
+  "name": "柴河镇",
+  "parentDistrictAdcode": "231083",
+  "center": [
+   129.68926,
+   44.76715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108352",
+  "name": "新安朝鲜族镇",
+  "parentDistrictAdcode": "231083",
+  "center": [
+   129.11214,
+   44.45258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108353",
+  "name": "长汀镇",
+  "parentDistrictAdcode": "231083",
+  "center": [
+   128.91368,
+   44.47965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108354",
+  "name": "三道镇",
+  "parentDistrictAdcode": "231083",
+  "center": [
+   129.7774,
+   45.30161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108355",
+  "name": "二道镇",
+  "parentDistrictAdcode": "231083",
+  "center": [
+   129.74575,
+   45.11012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108356",
+  "name": "大海林林业局",
+  "parentDistrictAdcode": "231083",
+  "center": [
+   128.92086,
+   44.47536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108357",
+  "name": "横道河子镇",
+  "parentDistrictAdcode": "231083",
+  "center": [
+   129.06934,
+   44.81358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108358",
+  "name": "海林农场",
+  "parentDistrictAdcode": "231083",
+  "center": [
+   128.91699,
+   44.3668
+  ],
+  "radiusMeters": 3000
+ }
+]

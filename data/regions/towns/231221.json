@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "23122150",
+  "name": "灯塔镇",
+  "parentDistrictAdcode": "231221",
+  "center": [
+   126.78638,
+   46.90147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122151",
+  "name": "东郊镇",
+  "parentDistrictAdcode": "231221",
+  "center": [
+   126.55768,
+   46.84926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122152",
+  "name": "东升乡",
+  "parentDistrictAdcode": "231221",
+  "center": [
+   126.89221,
+   47.00677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122153",
+  "name": "恭六乡",
+  "parentDistrictAdcode": "231221",
+  "center": [
+   126.86725,
+   47.10095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122154",
+  "name": "海丰镇",
+  "parentDistrictAdcode": "231221",
+  "center": [
+   126.83328,
+   46.83037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122155",
+  "name": "后三乡",
+  "parentDistrictAdcode": "231221",
+  "center": [
+   126.35661,
+   46.92753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122156",
+  "name": "惠七满族镇 ᡥᡠᡳ ᠴᡳ",
+  "parentDistrictAdcode": "231221",
+  "center": [
+   126.67325,
+   47.06187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122157",
+  "name": "火箭镇",
+  "parentDistrictAdcode": "231221",
+  "center": [
+   126.51132,
+   46.7554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122158",
+  "name": "莲花镇",
+  "parentDistrictAdcode": "231221",
+  "center": [
+   126.81535,
+   46.99428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122159",
+  "name": "灵山满族乡 ᠯᡳᠩ ᡧᠠᠨ",
+  "parentDistrictAdcode": "231221",
+  "center": [
+   126.44761,
+   46.93555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122160",
+  "name": "通江镇",
+  "parentDistrictAdcode": "231221",
+  "center": [
+   126.45454,
+   46.65321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122161",
+  "name": "卫星镇",
+  "parentDistrictAdcode": "231221",
+  "center": [
+   126.66116,
+   46.72138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122162",
+  "name": "先锋镇",
+  "parentDistrictAdcode": "231221",
+  "center": [
+   126.37713,
+   46.80181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122163",
+  "name": "厢白满族乡 ᡥᡝᡨᡠ ᡧᠠᠨᠶᠠᠨ",
+  "parentDistrictAdcode": "231221",
+  "center": [
+   126.62512,
+   46.93853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122164",
+  "name": "望奎镇",
+  "parentDistrictAdcode": "231221",
+  "center": [
+   126.48294,
+   46.83423
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "65422650",
+  "name": "查和特乡 شاعىتى ᠴᠠᠬᠠᠲᠤ",
+  "parentDistrictAdcode": "654226",
+  "center": [
+   86.50809,
+   46.10186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422651",
+  "name": "巴音傲瓦乡 بايىنوبا ᠪᠠᠶᠠᠨ᠋ᠣ᠋ᠪᠣᠭ᠎ᠠ",
+  "parentDistrictAdcode": "654226",
+  "center": [
+   86.13825,
+   46.84506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422652",
+  "name": "铁布肯乌散乡 تەكپىسۋ ᠲᠡᠪᠬᠡᠨ᠋ᠤᠰᠤᠨ",
+  "parentDistrictAdcode": "654226",
+  "center": [
+   85.38988,
+   46.80093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422653",
+  "name": "莫特格乡 موتكە ᠮᠥᠲᠥᠭᠡᠢ",
+  "parentDistrictAdcode": "654226",
+  "center": [
+   85.75356,
+   46.80385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422654",
+  "name": "查干库勒乡 شاعانكول ᠴᠠᠭᠠᠨ ᠭᠣᠤᠯ",
+  "parentDistrictAdcode": "654226",
+  "center": [
+   85.95461,
+   46.81519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422655",
+  "name": "夏孜盖乡 شازعەت ᠱᠠᠭᠠᠵᠠᠭᠠᠢᠲᠤ",
+  "parentDistrictAdcode": "654226",
+  "center": [
+   86.23846,
+   46.34411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422656",
+  "name": "和布克赛尔镇 قوبىقسارى قالاشىعى ᠬᠣᠪᠣᠭᠰᠠᠶᠢᠷ ᠬᠣᠲᠠ",
+  "parentDistrictAdcode": "654226",
+  "center": [
+   85.73837,
+   46.79842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422657",
+  "name": "和什托洛盖镇 قوستولعاي ᠬᠣᠣᠰᠲᠣᠯᠣᠭᠠᠢ",
+  "parentDistrictAdcode": "654226",
+  "center": [
+   86.0171,
+   46.51821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422658",
+  "name": "兵团一八四团 184-تۋان الاڭىنداعى",
+  "parentDistrictAdcode": "654226",
+  "center": [
+   86.35284,
+   46.28061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422659",
+  "name": "137团牧场 137-تۋان مال شارۋاشىلىعى الاڭىنداعى",
+  "parentDistrictAdcode": "654226",
+  "center": [
+   85.1773,
+   46.88104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422660",
+  "name": "那仁和布克牧场 نارىن قوبۇق ᠨᠠᠷᠢᠨ ᠬᠣᠪᠣᠭ",
+  "parentDistrictAdcode": "654226",
+  "center": [
+   85.51129,
+   46.79072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422661",
+  "name": "巴尕乌图布拉格牧场 باق ۇتىنبۇلاق ᠪᠠᠭ᠎ᠠ ᠤᠷᠲᠤᠪᠤᠯᠠᠭ",
+  "parentDistrictAdcode": "654226",
+  "center": [
+   86.36497,
+   46.87642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422662",
+  "name": "布斯屯格牧场 بۇستۇڭگى ᠪᠦᠰᠡᠲᠦᠩᠭᠡ",
+  "parentDistrictAdcode": "654226",
+  "center": [
+   86.26638,
+   46.86448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65422663",
+  "name": "伊克乌图布拉格牧场 ەكى ۇتىنبۇلاق ᠶᠡᠬᠡ ᠤᠷᠲᠤᠪᠤᠯᠠᠭ",
+  "parentDistrictAdcode": "654226",
+  "center": [
+   86.39297,
+   46.90436
+  ],
+  "radiusMeters": 3000
+ }
+]

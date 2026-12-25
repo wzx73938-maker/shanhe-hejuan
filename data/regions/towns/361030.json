@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "36103050",
+  "name": "长桥乡",
+  "parentDistrictAdcode": "361030",
+  "center": [
+   116.41398,
+   26.82641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36103051",
+  "name": "赤水镇",
+  "parentDistrictAdcode": "361030",
+  "center": [
+   116.36858,
+   26.69802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36103052",
+  "name": "尖峰乡",
+  "parentDistrictAdcode": "361030",
+  "center": [
+   116.48158,
+   26.74746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36103053",
+  "name": "千善乡",
+  "parentDistrictAdcode": "361030",
+  "center": [
+   116.47819,
+   26.93304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36103054",
+  "name": "水南圩乡",
+  "parentDistrictAdcode": "361030",
+  "center": [
+   116.49041,
+   26.83224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36103055",
+  "name": "塘坊镇",
+  "parentDistrictAdcode": "361030",
+  "center": [
+   116.48768,
+   26.61831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36103056",
+  "name": "头陂镇",
+  "parentDistrictAdcode": "361030",
+  "center": [
+   116.19753,
+   26.75271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36103057",
+  "name": "杨溪乡",
+  "parentDistrictAdcode": "361030",
+  "center": [
+   116.39869,
+   26.61881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36103058",
+  "name": "驿前镇",
+  "parentDistrictAdcode": "361030",
+  "center": [
+   116.32501,
+   26.55346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36103059",
+  "name": "苦竹",
+  "parentDistrictAdcode": "361030",
+  "center": [
+   116.21816,
+   26.90045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36103060",
+  "name": "旴江镇",
+  "parentDistrictAdcode": "361030",
+  "center": [
+   116.31903,
+   26.84083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36103061",
+  "name": "甘竹镇",
+  "parentDistrictAdcode": "361030",
+  "center": [
+   116.37259,
+   26.94827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36103062",
+  "name": "高虎脑",
+  "parentDistrictAdcode": "361030",
+  "center": [
+   116.34361,
+   26.62537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36103063",
+  "name": "翠雷山垦殖场",
+  "parentDistrictAdcode": "361030",
+  "center": [
+   116.21775,
+   26.90075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36103064",
+  "name": "新安",
+  "parentDistrictAdcode": "361030",
+  "center": [
+   116.29482,
+   26.75694
+  ],
+  "radiusMeters": 3000
+ }
+]

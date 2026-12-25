@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "37152450",
+  "name": "高集镇",
+  "parentDistrictAdcode": "371524",
+  "center": [
+   116.3806,
+   36.45756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152451",
+  "name": "牛角店镇",
+  "parentDistrictAdcode": "371524",
+  "center": [
+   116.43492,
+   36.40063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152452",
+  "name": "姚寨镇",
+  "parentDistrictAdcode": "371524",
+  "center": [
+   116.36676,
+   36.37229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152453",
+  "name": "姜楼镇",
+  "parentDistrictAdcode": "371524",
+  "center": [
+   116.16956,
+   36.26013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152454",
+  "name": "大桥镇",
+  "parentDistrictAdcode": "371524",
+  "center": [
+   116.35812,
+   36.31179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152455",
+  "name": "刘集镇",
+  "parentDistrictAdcode": "371524",
+  "center": [
+   116.09962,
+   36.19617
+  ],
+  "radiusMeters": 3000
+ }
+]

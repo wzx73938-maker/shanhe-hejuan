@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "51112350",
+  "name": "清溪镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   103.91753,
+   29.14877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112351",
+  "name": "新民镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   104.1032,
+   29.07423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112352",
+  "name": "寿保镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   103.96099,
+   29.35636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112353",
+  "name": "定文镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   103.95621,
+   29.3124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112354",
+  "name": "玉屏镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   104.02877,
+   29.26427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112355",
+  "name": "石溪镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   103.843,
+   29.27496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112356",
+  "name": "铁炉镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   104.02747,
+   29.06194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112357",
+  "name": "九井镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   103.90438,
+   29.07882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112358",
+  "name": "芭沟镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   103.82114,
+   29.26604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112359",
+  "name": "玉津镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   103.94939,
+   29.20543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112360",
+  "name": "罗城镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   104.03265,
+   29.38489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112361",
+  "name": "孝姑镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   104.01357,
+   29.11431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112362",
+  "name": "双溪镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   103.88014,
+   29.13229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112363",
+  "name": "大兴镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   104.12227,
+   29.16674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112364",
+  "name": "舞雩镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   103.93531,
+   29.28118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112365",
+  "name": "龙孔镇",
+  "parentDistrictAdcode": "511123",
+  "center": [
+   104.05287,
+   29.18851
+  ],
+  "radiusMeters": 3000
+ }
+]

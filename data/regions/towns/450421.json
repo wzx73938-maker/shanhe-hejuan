@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "45042150",
+  "name": "梨埠镇",
+  "parentDistrictAdcode": "450421",
+  "center": [
+   111.51128,
+   23.76865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042151",
+  "name": "六堡镇",
+  "parentDistrictAdcode": "450421",
+  "center": [
+   111.37822,
+   23.81187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042152",
+  "name": "沙头镇",
+  "parentDistrictAdcode": "450421",
+  "center": [
+   111.53249,
+   23.93648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042153",
+  "name": "石桥镇",
+  "parentDistrictAdcode": "450421",
+  "center": [
+   111.54491,
+   23.84264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042154",
+  "name": "木双镇",
+  "parentDistrictAdcode": "450421",
+  "center": [
+   111.55929,
+   23.64917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042155",
+  "name": "京南镇",
+  "parentDistrictAdcode": "450421",
+  "center": [
+   111.04808,
+   23.71585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042156",
+  "name": "岭脚镇",
+  "parentDistrictAdcode": "450421",
+  "center": [
+   111.00053,
+   23.56852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042157",
+  "name": "狮寨镇",
+  "parentDistrictAdcode": "450421",
+  "center": [
+   111.13708,
+   23.81319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042158",
+  "name": "旺甫镇",
+  "parentDistrictAdcode": "450421",
+  "center": [
+   111.35735,
+   23.55342
+  ],
+  "radiusMeters": 3000
+ }
+]

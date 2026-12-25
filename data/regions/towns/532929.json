@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "53292950",
+  "name": "宝丰乡",
+  "parentDistrictAdcode": "532929",
+  "center": [
+   99.36915,
+   25.80918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292951",
+  "name": "白石镇",
+  "parentDistrictAdcode": "532929",
+  "center": [
+   99.43436,
+   26.19195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292952",
+  "name": "长新乡",
+  "parentDistrictAdcode": "532929",
+  "center": [
+   99.44167,
+   26.0637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292953",
+  "name": "功果桥镇",
+  "parentDistrictAdcode": "532929",
+  "center": [
+   99.23336,
+   25.74597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292954",
+  "name": "关坪乡",
+  "parentDistrictAdcode": "532929",
+  "center": [
+   99.50833,
+   25.85391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292955",
+  "name": "团结彝族乡",
+  "parentDistrictAdcode": "532929",
+  "center": [
+   99.5781,
+   25.74311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292956",
+  "name": "漕涧镇",
+  "parentDistrictAdcode": "532929",
+  "center": [
+   99.12641,
+   25.65706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292957",
+  "name": "检槽乡",
+  "parentDistrictAdcode": "532929",
+  "center": [
+   99.30976,
+   26.06238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292958",
+  "name": "苗尾傈僳族乡",
+  "parentDistrictAdcode": "532929",
+  "center": [
+   99.1697,
+   25.84369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292959",
+  "name": "民建乡",
+  "parentDistrictAdcode": "532929",
+  "center": [
+   98.96754,
+   25.69708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292960",
+  "name": "诺邓镇",
+  "parentDistrictAdcode": "532929",
+  "center": [
+   99.36917,
+   25.88664
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "22240550",
+  "name": "三合镇 삼합진",
+  "parentDistrictAdcode": "222405",
+  "center": [
+   129.74459,
+   42.47968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240551",
+  "name": "开山屯镇 개산툰진",
+  "parentDistrictAdcode": "222405",
+  "center": [
+   129.76311,
+   42.70362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240552",
+  "name": "白金乡 백금향",
+  "parentDistrictAdcode": "222405",
+  "center": [
+   129.41146,
+   42.45347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240553",
+  "name": "德新乡 덕신향",
+  "parentDistrictAdcode": "222405",
+  "center": [
+   129.60773,
+   42.7296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240554",
+  "name": "老头沟镇 로두구진",
+  "parentDistrictAdcode": "222405",
+  "center": [
+   129.15378,
+   42.90615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240555",
+  "name": "东盛涌镇 동성용진",
+  "parentDistrictAdcode": "222405",
+  "center": [
+   129.50619,
+   42.81141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240556",
+  "name": "安民街道 안민가두",
+  "parentDistrictAdcode": "222405",
+  "center": [
+   129.43272,
+   42.77762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240557",
+  "name": "龙门街道 룡문가두",
+  "parentDistrictAdcode": "222405",
+  "center": [
+   129.41752,
+   42.76778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240558",
+  "name": "梨园街道 리원가두",
+  "parentDistrictAdcode": "222405",
+  "center": [
+   129.41335,
+   42.76923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240559",
+  "name": "铜佛寺 동불사",
+  "parentDistrictAdcode": "222405",
+  "center": [
+   129.25232,
+   42.89032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240560",
+  "name": "龙井边境经济合作区 룡정변경경제합작구",
+  "parentDistrictAdcode": "222405",
+  "center": [
+   129.43564,
+   42.81568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240561",
+  "name": "龙井医疗康养产业园 룡정의료양생산업단지",
+  "parentDistrictAdcode": "222405",
+  "center": [
+   129.47739,
+   42.8275
+  ],
+  "radiusMeters": 3000
+ }
+]

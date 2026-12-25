@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "34188150",
+  "name": "梅林镇",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   119.08747,
+   30.56632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188151",
+  "name": "胡乐镇",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   118.77919,
+   30.3494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188152",
+  "name": "甲路镇",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   118.85238,
+   30.42359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188153",
+  "name": "港口镇",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   118.91715,
+   30.7299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188154",
+  "name": "霞西镇",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   118.93836,
+   30.49511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188155",
+  "name": "中溪镇",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   119.16405,
+   30.48463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188156",
+  "name": "仙霞镇",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   119.29177,
+   30.4057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188157",
+  "name": "南山街道",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   118.97095,
+   30.60454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188158",
+  "name": "方塘乡",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   118.73161,
+   30.47687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188159",
+  "name": "青龙乡",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   118.90852,
+   30.61909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188160",
+  "name": "宁墩镇",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   119.11874,
+   30.45887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188161",
+  "name": "云梯乡",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   119.28816,
+   30.37292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188162",
+  "name": "南极乡",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   119.07752,
+   30.40294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188163",
+  "name": "万家乡",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   119.14327,
+   30.40207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188164",
+  "name": "汪溪街道",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   118.98301,
+   30.68409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188165",
+  "name": "河沥溪",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   119.00949,
+   30.63594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188166",
+  "name": "西津街道",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   118.97019,
+   30.63362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34188167",
+  "name": "竹峰",
+  "parentDistrictAdcode": "341881",
+  "center": [
+   118.93911,
+   30.55843
+  ],
+  "radiusMeters": 3000
+ }
+]

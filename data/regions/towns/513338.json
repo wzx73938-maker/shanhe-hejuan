@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "51333850",
+  "name": "太阳谷镇",
+  "parentDistrictAdcode": "513338",
+  "center": [
+   99.28705,
+   28.71099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333851",
+  "name": "古学乡",
+  "parentDistrictAdcode": "513338",
+  "center": [
+   99.259,
+   28.42334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333852",
+  "name": "白松镇",
+  "parentDistrictAdcode": "513338",
+  "center": [
+   99.39189,
+   28.91497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333853",
+  "name": "八日乡",
+  "parentDistrictAdcode": "513338",
+  "center": [
+   99.3655,
+   28.68431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333854",
+  "name": "奔都乡",
+  "parentDistrictAdcode": "513338",
+  "center": [
+   99.3013,
+   28.61308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333855",
+  "name": "茨巫乡",
+  "parentDistrictAdcode": "513338",
+  "center": [
+   99.37714,
+   29.04351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333856",
+  "name": "贡波乡",
+  "parentDistrictAdcode": "513338",
+  "center": [
+   99.16074,
+   28.96209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333857",
+  "name": "日雨镇",
+  "parentDistrictAdcode": "513338",
+  "center": [
+   99.18862,
+   28.68609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333858",
+  "name": "徐龙乡",
+  "parentDistrictAdcode": "513338",
+  "center": [
+   99.15649,
+   28.7471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333859",
+  "name": "瓦卡镇",
+  "parentDistrictAdcode": "513338",
+  "center": [
+   99.30877,
+   28.23361
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "53082950",
+  "name": "勐梭镇",
+  "parentDistrictAdcode": "530829",
+  "center": [
+   99.61149,
+   22.63437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082951",
+  "name": "勐卡镇",
+  "parentDistrictAdcode": "530829",
+  "center": [
+   99.46001,
+   22.7341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082952",
+  "name": "力所拉祜族乡",
+  "parentDistrictAdcode": "530829",
+  "center": [
+   99.45694,
+   22.65021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082953",
+  "name": "岳宋乡",
+  "parentDistrictAdcode": "530829",
+  "center": [
+   99.38272,
+   22.72358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082954",
+  "name": "新厂镇",
+  "parentDistrictAdcode": "530829",
+  "center": [
+   99.47576,
+   22.85209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082955",
+  "name": "中课镇",
+  "parentDistrictAdcode": "530829",
+  "center": [
+   99.61308,
+   22.80076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082956",
+  "name": "翁嘎科镇",
+  "parentDistrictAdcode": "530829",
+  "center": [
+   99.47034,
+   22.51445
+  ],
+  "radiusMeters": 3000
+ }
+]

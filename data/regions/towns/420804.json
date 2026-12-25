@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "42080450",
+  "name": "麻城镇",
+  "parentDistrictAdcode": "420804",
+  "center": [
+   112.29498,
+   30.90659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42080451",
+  "name": "团林铺镇",
+  "parentDistrictAdcode": "420804",
+  "center": [
+   112.18487,
+   30.87554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42080452",
+  "name": "白庙街道",
+  "parentDistrictAdcode": "420804",
+  "center": [
+   112.22796,
+   31.04018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42080453",
+  "name": "掇刀石街道",
+  "parentDistrictAdcode": "420804",
+  "center": [
+   112.19986,
+   30.98374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42080454",
+  "name": "双喜街道",
+  "parentDistrictAdcode": "420804",
+  "center": [
+   112.17442,
+   30.98205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42080455",
+  "name": "兴隆街道",
+  "parentDistrictAdcode": "420804",
+  "center": [
+   112.19336,
+   30.94204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42080456",
+  "name": "荆门经济开发区",
+  "parentDistrictAdcode": "420804",
+  "center": [
+   112.1909,
+   30.9322
+  ],
+  "radiusMeters": 3000
+ }
+]

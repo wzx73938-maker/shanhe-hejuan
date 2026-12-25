@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "61102350",
+  "name": "富水镇",
+  "parentDistrictAdcode": "611023",
+  "center": [
+   110.97749,
+   33.50947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102351",
+  "name": "过风楼镇",
+  "parentDistrictAdcode": "611023",
+  "center": [
+   110.79985,
+   33.4347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102352",
+  "name": "清油河镇",
+  "parentDistrictAdcode": "611023",
+  "center": [
+   110.74272,
+   33.5622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102353",
+  "name": "试马镇",
+  "parentDistrictAdcode": "611023",
+  "center": [
+   110.78309,
+   33.54584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102354",
+  "name": "十里坪镇",
+  "parentDistrictAdcode": "611023",
+  "center": [
+   110.60367,
+   33.24914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102355",
+  "name": "赵川镇",
+  "parentDistrictAdcode": "611023",
+  "center": [
+   110.70904,
+   33.18276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102356",
+  "name": "湘河镇",
+  "parentDistrictAdcode": "611023",
+  "center": [
+   110.91656,
+   33.30174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102357",
+  "name": "青山镇",
+  "parentDistrictAdcode": "611023",
+  "center": [
+   110.91647,
+   33.41734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102358",
+  "name": "金丝峡镇",
+  "parentDistrictAdcode": "611023",
+  "center": [
+   110.57923,
+   33.45041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61102359",
+  "name": "城关街道",
+  "parentDistrictAdcode": "611023",
+  "center": [
+   110.8883,
+   33.52574
+  ],
+  "radiusMeters": 3000
+ }
+]

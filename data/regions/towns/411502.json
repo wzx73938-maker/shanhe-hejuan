@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "41150250",
+  "name": "东双河镇",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   114.09105,
+   32.01787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150251",
+  "name": "车站街道",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   114.09765,
+   32.1116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150252",
+  "name": "董家河镇",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   113.86268,
+   32.15642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150253",
+  "name": "湖东街道",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   114.0597,
+   32.10646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150254",
+  "name": "金牛山街道",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   114.05116,
+   32.17081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150255",
+  "name": "老城街道",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   114.07323,
+   32.11751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150256",
+  "name": "李家寨镇",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   114.09786,
+   31.89621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150257",
+  "name": "柳林乡",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   114.09087,
+   31.9492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150258",
+  "name": "民权街道",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   114.08303,
+   32.11995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150259",
+  "name": "南湾街道",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   113.99862,
+   32.14132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150260",
+  "name": "浉河港镇",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   113.9006,
+   32.04221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150261",
+  "name": "十三里桥乡",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   114.04784,
+   32.0736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150262",
+  "name": "双井街道",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   114.04485,
+   32.22377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150263",
+  "name": "谭家河乡",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   113.96963,
+   31.89992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150264",
+  "name": "吴家店镇",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   113.83676,
+   32.28415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150265",
+  "name": "五里墩街道",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   114.06379,
+   32.13378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150266",
+  "name": "五星街道",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   114.08623,
+   32.0886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41150267",
+  "name": "游河镇",
+  "parentDistrictAdcode": "411502",
+  "center": [
+   113.96473,
+   32.23333
+  ],
+  "radiusMeters": 3000
+ }
+]

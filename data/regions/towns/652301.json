@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "65230150",
+  "name": "硫磺沟镇",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.22189,
+   43.74549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230151",
+  "name": "庙尔沟乡",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   86.98986,
+   43.50996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230152",
+  "name": "滨湖镇",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.35984,
+   44.09978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230153",
+  "name": "佃坝镇",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.33283,
+   44.12577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230154",
+  "name": "二六工镇",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.17345,
+   44.05419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230155",
+  "name": "六工镇",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.40555,
+   44.07753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230156",
+  "name": "榆树沟镇",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.13223,
+   44.0481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230157",
+  "name": "三工镇",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.20742,
+   43.93225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230158",
+  "name": "大西渠镇",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.21121,
+   44.02612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230159",
+  "name": "阿什里哈萨克族乡",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.01473,
+   43.91851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230160",
+  "name": "北京南路街道",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.30725,
+   44.00362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230161",
+  "name": "建国路街道",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.27507,
+   44.00752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230162",
+  "name": "绿洲路街道",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.3194,
+   44.00479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230163",
+  "name": "宁边路街道",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.31048,
+   44.02541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230164",
+  "name": "延安北路街道",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.30353,
+   44.02148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230165",
+  "name": "中山路街道",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.28739,
+   44.0164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230166",
+  "name": "昌吉高新区",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.06161,
+   44.10312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65230167",
+  "name": "军户农场",
+  "parentDistrictAdcode": "652301",
+  "center": [
+   87.06819,
+   43.99956
+  ],
+  "radiusMeters": 3000
+ }
+]

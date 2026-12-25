@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14052450",
+  "name": "古郊乡",
+  "parentDistrictAdcode": "140524",
+  "center": [
+   113.5074,
+   35.70766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052451",
+  "name": "礼义镇",
+  "parentDistrictAdcode": "140524",
+  "center": [
+   113.12634,
+   35.79863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052452",
+  "name": "潞城镇",
+  "parentDistrictAdcode": "140524",
+  "center": [
+   113.29646,
+   35.68667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052453",
+  "name": "平城镇",
+  "parentDistrictAdcode": "140524",
+  "center": [
+   113.30449,
+   35.84185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052454",
+  "name": "杨村镇",
+  "parentDistrictAdcode": "140524",
+  "center": [
+   113.17455,
+   35.85701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052455",
+  "name": "六泉乡",
+  "parentDistrictAdcode": "140524",
+  "center": [
+   113.46682,
+   35.79557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052456",
+  "name": "夺火乡",
+  "parentDistrictAdcode": "140524",
+  "center": [
+   113.26864,
+   35.54947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052457",
+  "name": "马圪当乡",
+  "parentDistrictAdcode": "140524",
+  "center": [
+   113.4416,
+   35.54653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052458",
+  "name": "西河底镇",
+  "parentDistrictAdcode": "140524",
+  "center": [
+   113.09306,
+   35.61982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052459",
+  "name": "附城镇",
+  "parentDistrictAdcode": "140524",
+  "center": [
+   113.15556,
+   35.66547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052460",
+  "name": "崇文镇",
+  "parentDistrictAdcode": "140524",
+  "center": [
+   113.27881,
+   35.77329
+  ],
+  "radiusMeters": 3000
+ }
+]

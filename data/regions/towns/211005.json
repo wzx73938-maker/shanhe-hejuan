@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "21100550",
+  "name": "安平乡",
+  "parentDistrictAdcode": "211005",
+  "center": [
+   123.43069,
+   41.18579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100551",
+  "name": "汤河镇",
+  "parentDistrictAdcode": "211005",
+  "center": [
+   123.38123,
+   41.12718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100552",
+  "name": "安平街道",
+  "parentDistrictAdcode": "211005",
+  "center": [
+   123.42892,
+   41.16176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100553",
+  "name": "团山街道",
+  "parentDistrictAdcode": "211005",
+  "center": [
+   123.44126,
+   41.15266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21100554",
+  "name": "苏家街道",
+  "parentDistrictAdcode": "211005",
+  "center": [
+   123.4649,
+   41.11701
+  ],
+  "radiusMeters": 3000
+ }
+]

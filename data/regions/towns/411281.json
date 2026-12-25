@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "41128150",
+  "name": "常村路街道",
+  "parentDistrictAdcode": "411281",
+  "center": [
+   111.92252,
+   34.7137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128151",
+  "name": "朝阳路街道",
+  "parentDistrictAdcode": "411281",
+  "center": [
+   111.92751,
+   34.72606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128152",
+  "name": "东区街道",
+  "parentDistrictAdcode": "411281",
+  "center": [
+   111.91862,
+   34.73527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128153",
+  "name": "千秋路街道",
+  "parentDistrictAdcode": "411281",
+  "center": [
+   111.87465,
+   34.75
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128154",
+  "name": "泰山路街道",
+  "parentDistrictAdcode": "411281",
+  "center": [
+   111.8532,
+   34.75552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128155",
+  "name": "新区街道",
+  "parentDistrictAdcode": "411281",
+  "center": [
+   111.84076,
+   34.74911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41128156",
+  "name": "新义街街道",
+  "parentDistrictAdcode": "411281",
+  "center": [
+   111.88723,
+   34.72244
+  ],
+  "radiusMeters": 3000
+ }
+]

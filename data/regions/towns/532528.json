@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "53252850",
+  "name": "新街镇",
+  "parentDistrictAdcode": "532528",
+  "center": [
+   102.74604,
+   23.15605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252851",
+  "name": "牛角寨镇",
+  "parentDistrictAdcode": "532528",
+  "center": [
+   102.66665,
+   23.11653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252852",
+  "name": "沙拉托乡",
+  "parentDistrictAdcode": "532528",
+  "center": [
+   102.57337,
+   23.10134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252853",
+  "name": "攀枝花乡",
+  "parentDistrictAdcode": "532528",
+  "center": [
+   102.73134,
+   23.0512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252854",
+  "name": "马街乡",
+  "parentDistrictAdcode": "532528",
+  "center": [
+   102.66672,
+   23.25545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252855",
+  "name": "老集寨乡",
+  "parentDistrictAdcode": "532528",
+  "center": [
+   102.79045,
+   22.85015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252856",
+  "name": "嘎娘乡",
+  "parentDistrictAdcode": "532528",
+  "center": [
+   102.92034,
+   23.07574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252857",
+  "name": "上新城乡",
+  "parentDistrictAdcode": "532528",
+  "center": [
+   102.98671,
+   23.06639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252858",
+  "name": "黄茅岭乡",
+  "parentDistrictAdcode": "532528",
+  "center": [
+   102.7397,
+   23.00588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252859",
+  "name": "黄草岭乡",
+  "parentDistrictAdcode": "532528",
+  "center": [
+   102.66728,
+   22.92505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252860",
+  "name": "南沙镇",
+  "parentDistrictAdcode": "532528",
+  "center": [
+   102.82565,
+   23.22524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252861",
+  "name": "逢春岭乡",
+  "parentDistrictAdcode": "532528",
+  "center": [
+   103.12186,
+   23.01527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252862",
+  "name": "小新街乡",
+  "parentDistrictAdcode": "532528",
+  "center": [
+   103.02451,
+   23.00838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252863",
+  "name": "大坪乡",
+  "parentDistrictAdcode": "532528",
+  "center": [
+   103.10085,
+   22.92574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53252864",
+  "name": "俄扎乡",
+  "parentDistrictAdcode": "532528",
+  "center": [
+   102.62194,
+   22.99743
+  ],
+  "radiusMeters": 3000
+ }
+]

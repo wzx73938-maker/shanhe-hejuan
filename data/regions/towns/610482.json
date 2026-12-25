@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "61048250",
+  "name": "太峪镇",
+  "parentDistrictAdcode": "610482",
+  "center": [
+   108.06426,
+   34.93436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61048251",
+  "name": "龙高镇",
+  "parentDistrictAdcode": "610482",
+  "center": [
+   108.31981,
+   34.95446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61048252",
+  "name": "水口镇",
+  "parentDistrictAdcode": "610482",
+  "center": [
+   108.00324,
+   34.97091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61048253",
+  "name": "新民镇",
+  "parentDistrictAdcode": "610482",
+  "center": [
+   108.15171,
+   35.12548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61048254",
+  "name": "永乐镇",
+  "parentDistrictAdcode": "610482",
+  "center": [
+   108.11316,
+   35.23835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61048255",
+  "name": "北极镇",
+  "parentDistrictAdcode": "610482",
+  "center": [
+   108.02056,
+   35.18695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61048256",
+  "name": "城关街道",
+  "parentDistrictAdcode": "610482",
+  "center": [
+   108.08069,
+   35.03908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61048257",
+  "name": "豳风街道",
+  "parentDistrictAdcode": "610482",
+  "center": [
+   108.02207,
+   35.06828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61048258",
+  "name": "义门镇",
+  "parentDistrictAdcode": "610482",
+  "center": [
+   108.00351,
+   35.13721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61048259",
+  "name": "韩家镇",
+  "parentDistrictAdcode": "610482",
+  "center": [
+   107.90422,
+   34.98768
+  ],
+  "radiusMeters": 3000
+ }
+]

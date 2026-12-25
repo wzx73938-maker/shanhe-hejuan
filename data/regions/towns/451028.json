@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "45102850",
+  "name": "花坪镇",
+  "parentDistrictAdcode": "451028",
+  "center": [
+   106.38369,
+   24.85156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102851",
+  "name": "逻沙乡",
+  "parentDistrictAdcode": "451028",
+  "center": [
+   106.43174,
+   24.68012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102852",
+  "name": "雅长乡",
+  "parentDistrictAdcode": "451028",
+  "center": [
+   106.23072,
+   24.82916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102853",
+  "name": "幼平乡",
+  "parentDistrictAdcode": "451028",
+  "center": [
+   106.5405,
+   24.92867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102854",
+  "name": "甘田镇",
+  "parentDistrictAdcode": "451028",
+  "center": [
+   106.48356,
+   24.61022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102855",
+  "name": "新化镇",
+  "parentDistrictAdcode": "451028",
+  "center": [
+   106.59795,
+   24.65814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102856",
+  "name": "同乐镇",
+  "parentDistrictAdcode": "451028",
+  "center": [
+   106.5621,
+   24.78275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45102857",
+  "name": "逻西乡",
+  "parentDistrictAdcode": "451028",
+  "center": [
+   106.66315,
+   25.01412
+  ],
+  "radiusMeters": 3000
+ }
+]

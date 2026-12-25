@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "37158150",
+  "name": "烟店镇",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.48602,
+   36.70613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37158151",
+  "name": "金郝庄镇",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.9932,
+   36.85623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37158152",
+  "name": "康庄镇",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.92132,
+   36.79305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37158153",
+  "name": "戴湾镇",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.85807,
+   36.75357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37158154",
+  "name": "老赵庄镇",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.86502,
+   36.83975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37158155",
+  "name": "松林镇",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.85334,
+   36.89768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37158156",
+  "name": "先锋路街道",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.70608,
+   36.85139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37158157",
+  "name": "新华路街道",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.73072,
+   36.84331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37158158",
+  "name": "大辛庄街道",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.72841,
+   36.81765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37158159",
+  "name": "青年路街道",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.70524,
+   36.83121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37158160",
+  "name": "魏湾镇",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.91485,
+   36.69725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37158161",
+  "name": "刘垓子镇",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.79278,
+   36.7372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37158162",
+  "name": "尚店镇",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.70095,
+   36.72462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37158163",
+  "name": "唐园镇",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.58276,
+   36.75333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37158164",
+  "name": "八岔路镇",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.61561,
+   36.69884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37158165",
+  "name": "潘庄镇",
+  "parentDistrictAdcode": "371581",
+  "center": [
+   115.52967,
+   36.6901
+  ],
+  "radiusMeters": 3000
+ }
+]

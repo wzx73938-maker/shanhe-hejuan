@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "51200250",
+  "name": "丹山镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.91089,
+   30.11505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200251",
+  "name": "小院镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.88578,
+   29.99483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200252",
+  "name": "迎接镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.58576,
+   30.06817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200253",
+  "name": "丰裕镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.58899,
+   30.02596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200254",
+  "name": "祥符镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.48317,
+   30.12804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200255",
+  "name": "南津镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.68902,
+   30.02463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200256",
+  "name": "保和镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.75432,
+   30.19835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200257",
+  "name": "中和镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.81098,
+   30.15156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200258",
+  "name": "堪嘉镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.86335,
+   29.9474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200259",
+  "name": "东峰镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.83718,
+   30.02085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200260",
+  "name": "伍隍镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.7847,
+   29.96585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200261",
+  "name": "临江镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.60999,
+   30.22633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200262",
+  "name": "老君镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.69026,
+   30.26357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200263",
+  "name": "石岭镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.79962,
+   29.92075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200264",
+  "name": "松涛镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.63986,
+   30.0839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200265",
+  "name": "宝莲街道",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.66569,
+   30.1057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200266",
+  "name": "宝台镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.72336,
+   30.14535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200267",
+  "name": "雁江镇",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.61695,
+   30.15563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200268",
+  "name": "狮子山街道",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.62133,
+   30.14019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200269",
+  "name": "三贤祠街道",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.62881,
+   30.12521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200270",
+  "name": "资溪街道",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.64461,
+   30.11392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200271",
+  "name": "莲花街道",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   104.65884,
+   30.12273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51200272",
+  "name": "鲁家街",
+  "parentDistrictAdcode": "512002",
+  "center": [
+   105.01228,
+   30.05163
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "15092350",
+  "name": "十八顷镇",
+  "parentDistrictAdcode": "150923",
+  "center": [
+   113.87132,
+   41.58128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092351",
+  "name": "大黑沙土镇",
+  "parentDistrictAdcode": "150923",
+  "center": [
+   114.14715,
+   41.65902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092352",
+  "name": "屯垦队镇",
+  "parentDistrictAdcode": "150923",
+  "center": [
+   113.46078,
+   41.7587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092353",
+  "name": "西井子镇",
+  "parentDistrictAdcode": "150923",
+  "center": [
+   113.233,
+   41.79724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092354",
+  "name": "卯都乡",
+  "parentDistrictAdcode": "150923",
+  "center": [
+   113.66295,
+   41.96547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092355",
+  "name": "七台镇",
+  "parentDistrictAdcode": "150923",
+  "center": [
+   113.58622,
+   41.54341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092356",
+  "name": "玻璃忽镜乡",
+  "parentDistrictAdcode": "150923",
+  "center": [
+   113.71293,
+   41.7688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092357",
+  "name": "小海子镇",
+  "parentDistrictAdcode": "150923",
+  "center": [
+   113.71006,
+   41.47511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092358",
+  "name": "三大顷乡",
+  "parentDistrictAdcode": "150923",
+  "center": [
+   113.532,
+   41.42489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092359",
+  "name": "大库伦乡",
+  "parentDistrictAdcode": "150923",
+  "center": [
+   113.46995,
+   41.9107
+  ],
+  "radiusMeters": 3000
+ }
+]

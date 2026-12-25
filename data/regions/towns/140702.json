@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "14070250",
+  "name": "长凝镇",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.8843,
+   37.63507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070251",
+  "name": "乌金山镇",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.72742,
+   37.76502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070252",
+  "name": "东赵乡",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.90238,
+   37.70401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070253",
+  "name": "北田镇",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.77448,
+   37.57747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070254",
+  "name": "东阳镇",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.68034,
+   37.53948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070255",
+  "name": "郭家堡乡",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.71744,
+   37.68275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070256",
+  "name": "修文镇",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.71933,
+   37.61089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070257",
+  "name": "张庆乡",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.6603,
+   37.64545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070258",
+  "name": "庄子乡",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.82142,
+   37.61751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070259",
+  "name": "安宁街道",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.73818,
+   37.71142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070260",
+  "name": "北关街道",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.75302,
+   37.69211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070261",
+  "name": "经纬街道",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.70119,
+   37.68204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070262",
+  "name": "晋华街道",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.73824,
+   37.69148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070263",
+  "name": "锦纶街道",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.76224,
+   37.70683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070264",
+  "name": "路西街道",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.73023,
+   37.67245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070265",
+  "name": "西南街道",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.74865,
+   37.67842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070266",
+  "name": "新华街道",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.76823,
+   37.68795
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14070267",
+  "name": "新建街道",
+  "parentDistrictAdcode": "140702",
+  "center": [
+   112.71635,
+   37.69303
+  ],
+  "radiusMeters": 3000
+ }
+]

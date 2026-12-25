@@ -1,0 +1,272 @@
+[
+ {
+  "adcode": "62010250",
+  "name": "九州",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.80501,
+   36.09208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010251",
+  "name": "兰州碧桂园",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.90206,
+   36.09807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010252",
+  "name": "东岗西路街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.85072,
+   36.04741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010253",
+  "name": "东岗街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.91291,
+   36.04705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010254",
+  "name": "雁南街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.8791,
+   36.06099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010255",
+  "name": "青白石街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.90514,
+   36.07128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010256",
+  "name": "盐场路街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.83913,
+   36.07025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010257",
+  "name": "临夏路街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.81408,
+   36.05915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010258",
+  "name": "张掖路街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.82206,
+   36.06142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010259",
+  "name": "白银路街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.82262,
+   36.05189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010260",
+  "name": "伏龙坪街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.81057,
+   36.05063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010261",
+  "name": "草场街街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.83423,
+   36.07045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010262",
+  "name": "靖远路街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.82823,
+   36.07098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010263",
+  "name": "皋兰路街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.8406,
+   36.04704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010264",
+  "name": "酒泉路街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.83348,
+   36.04963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010265",
+  "name": "五泉街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.83407,
+   36.04293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010266",
+  "name": "铁路西村街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.84039,
+   36.03364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010267",
+  "name": "铁路东村街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.84198,
+   36.03645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010268",
+  "name": "雁园街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.88482,
+   36.06583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010269",
+  "name": "高新区街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.88739,
+   36.05589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010270",
+  "name": "广武门街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.84522,
+   36.05519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010271",
+  "name": "火车站街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.86783,
+   36.02578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010272",
+  "name": "团结新村街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.86742,
+   36.03819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010273",
+  "name": "渭源路街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.86647,
+   36.05555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010274",
+  "name": "嘉峪关路街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.88039,
+   36.03917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010275",
+  "name": "拱星墩街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.90602,
+   36.03904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010276",
+  "name": "焦家湾街道",
+  "parentDistrictAdcode": "620102",
+  "center": [
+   103.89832,
+   36.03858
+  ],
+  "radiusMeters": 3000
+ }
+]

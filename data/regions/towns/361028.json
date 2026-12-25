@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "36102850",
+  "name": "马头山镇",
+  "parentDistrictAdcode": "361028",
+  "center": [
+   117.13647,
+   27.83656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102851",
+  "name": "鹤城镇",
+  "parentDistrictAdcode": "361028",
+  "center": [
+   117.06851,
+   27.70625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102852",
+  "name": "饶桥",
+  "parentDistrictAdcode": "361028",
+  "center": [
+   117.13728,
+   27.83586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102853",
+  "name": "高阜镇",
+  "parentDistrictAdcode": "361028",
+  "center": [
+   117.06396,
+   27.77949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102854",
+  "name": "乌石镇",
+  "parentDistrictAdcode": "361028",
+  "center": [
+   116.97265,
+   27.58414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102855",
+  "name": "嵩市镇",
+  "parentDistrictAdcode": "361028",
+  "center": [
+   116.91843,
+   27.77
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102856",
+  "name": "石峡村",
+  "parentDistrictAdcode": "361028",
+  "center": [
+   116.90793,
+   27.67112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102857",
+  "name": "高田镇",
+  "parentDistrictAdcode": "361028",
+  "center": [
+   116.85415,
+   27.76018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102858",
+  "name": "泸阳街道",
+  "parentDistrictAdcode": "361028",
+  "center": [
+   117.06414,
+   27.70555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102859",
+  "name": "欧溪",
+  "parentDistrictAdcode": "361028",
+  "center": [
+   116.85499,
+   27.76088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102860",
+  "name": "马头山",
+  "parentDistrictAdcode": "361028",
+  "center": [
+   117.20011,
+   27.84716
+  ],
+  "radiusMeters": 3000
+ }
+]

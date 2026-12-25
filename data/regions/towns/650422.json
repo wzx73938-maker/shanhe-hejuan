@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "65042250",
+  "name": "库米什镇 كۈمۈش",
+  "parentDistrictAdcode": "650422",
+  "center": [
+   88.20325,
+   42.24102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042251",
+  "name": "克尔碱镇",
+  "parentDistrictAdcode": "650422",
+  "center": [
+   88.24904,
+   43.07436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042252",
+  "name": "伊拉湖镇 يىلانلىق",
+  "parentDistrictAdcode": "650422",
+  "center": [
+   88.44214,
+   42.78276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042253",
+  "name": "博斯坦镇 بوستان",
+  "parentDistrictAdcode": "650422",
+  "center": [
+   88.44637,
+   42.75419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042254",
+  "name": "郭勒布依乡 غولبۇيى",
+  "parentDistrictAdcode": "650422",
+  "center": [
+   88.60473,
+   42.84148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042255",
+  "name": "夏镇 شاھ",
+  "parentDistrictAdcode": "650422",
+  "center": [
+   88.68086,
+   42.78818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042256",
+  "name": "托克逊镇 توقسۇن بازىرى",
+  "parentDistrictAdcode": "650422",
+  "center": [
+   88.64798,
+   42.79258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65042257",
+  "name": "石泉镇",
+  "parentDistrictAdcode": "650422",
+  "center": [
+   87.62885,
+   43.22837
+  ],
+  "radiusMeters": 3000
+ }
+]

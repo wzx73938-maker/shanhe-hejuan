@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "13013050",
+  "name": "无极镇",
+  "parentDistrictAdcode": "130130",
+  "center": [
+   114.98225,
+   38.17961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013051",
+  "name": "里城道镇",
+  "parentDistrictAdcode": "130130",
+  "center": [
+   114.9267,
+   38.24079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013052",
+  "name": "北苏镇",
+  "parentDistrictAdcode": "130130",
+  "center": [
+   114.82214,
+   38.15722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013053",
+  "name": "高头乡",
+  "parentDistrictAdcode": "130130",
+  "center": [
+   114.88033,
+   38.12537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013054",
+  "name": "郭庄镇",
+  "parentDistrictAdcode": "130130",
+  "center": [
+   114.87081,
+   38.21107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013055",
+  "name": "南流乡",
+  "parentDistrictAdcode": "130130",
+  "center": [
+   115.09409,
+   38.23461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013056",
+  "name": "大陈镇",
+  "parentDistrictAdcode": "130130",
+  "center": [
+   115.02019,
+   38.24679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013057",
+  "name": "郝庄乡",
+  "parentDistrictAdcode": "130130",
+  "center": [
+   114.89128,
+   38.09756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013058",
+  "name": "东侯坊镇",
+  "parentDistrictAdcode": "130130",
+  "center": [
+   114.90863,
+   38.17522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013059",
+  "name": "张段固镇",
+  "parentDistrictAdcode": "130130",
+  "center": [
+   114.95816,
+   38.12717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13013060",
+  "name": "七汲镇",
+  "parentDistrictAdcode": "130130",
+  "center": [
+   115.03947,
+   38.18055
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "51092350",
+  "name": "天保镇",
+  "parentDistrictAdcode": "510923",
+  "center": [
+   105.29449,
+   30.49545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51092351",
+  "name": "回马镇",
+  "parentDistrictAdcode": "510923",
+  "center": [
+   105.42793,
+   30.65591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51092352",
+  "name": "民主社区",
+  "parentDistrictAdcode": "510923",
+  "center": [
+   105.41391,
+   30.61805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51092353",
+  "name": "石门社区",
+  "parentDistrictAdcode": "510923",
+  "center": [
+   105.32568,
+   30.59057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51092354",
+  "name": "玉峰镇",
+  "parentDistrictAdcode": "510923",
+  "center": [
+   105.15087,
+   30.61571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51092355",
+  "name": "隆盛镇",
+  "parentDistrictAdcode": "510923",
+  "center": [
+   105.36332,
+   30.60876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51092356",
+  "name": "河边镇",
+  "parentDistrictAdcode": "510923",
+  "center": [
+   105.12744,
+   30.48992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51092357",
+  "name": "智水乡",
+  "parentDistrictAdcode": "510923",
+  "center": [
+   105.10356,
+   30.57824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51092358",
+  "name": "卓筒井镇",
+  "parentDistrictAdcode": "510923",
+  "center": [
+   105.19641,
+   30.49408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51092359",
+  "name": "金元镇",
+  "parentDistrictAdcode": "510923",
+  "center": [
+   105.34327,
+   30.54317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51092360",
+  "name": "象山镇",
+  "parentDistrictAdcode": "510923",
+  "center": [
+   105.19976,
+   30.67911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51092361",
+  "name": "蓬莱镇",
+  "parentDistrictAdcode": "510923",
+  "center": [
+   105.25474,
+   30.57958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51092362",
+  "name": "盐井街道",
+  "parentDistrictAdcode": "510923",
+  "center": [
+   105.24868,
+   30.58945
+  ],
+  "radiusMeters": 3000
+ }
+]

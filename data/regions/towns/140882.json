@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "14088250",
+  "name": "柴家镇",
+  "parentDistrictAdcode": "140882",
+  "center": [
+   110.7846,
+   35.5369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088251",
+  "name": "小梁乡",
+  "parentDistrictAdcode": "140882",
+  "center": [
+   110.70048,
+   35.51205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088252",
+  "name": "赵家庄",
+  "parentDistrictAdcode": "140882",
+  "center": [
+   110.77261,
+   35.61726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088253",
+  "name": "樊村镇",
+  "parentDistrictAdcode": "140882",
+  "center": [
+   110.71053,
+   35.66975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088254",
+  "name": "僧楼镇",
+  "parentDistrictAdcode": "140882",
+  "center": [
+   110.7506,
+   35.67029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088255",
+  "name": "下化乡",
+  "parentDistrictAdcode": "140882",
+  "center": [
+   110.63544,
+   35.74078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088256",
+  "name": "清涧街道",
+  "parentDistrictAdcode": "140882",
+  "center": [
+   110.67595,
+   35.63823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088257",
+  "name": "阳村",
+  "parentDistrictAdcode": "140882",
+  "center": [
+   110.6704,
+   35.58053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14088258",
+  "name": "城区街道",
+  "parentDistrictAdcode": "140882",
+  "center": [
+   110.75905,
+   35.57872
+  ],
+  "radiusMeters": 3000
+ }
+]

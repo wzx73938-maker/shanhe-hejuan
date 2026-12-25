@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "62102450",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "621024",
+  "center": [
+   107.97017,
+   35.89088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102451",
+  "name": "太白镇",
+  "parentDistrictAdcode": "621024",
+  "center": [
+   108.68174,
+   36.11827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102452",
+  "name": "老城镇",
+  "parentDistrictAdcode": "621024",
+  "center": [
+   108.12322,
+   36.01329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102453",
+  "name": "何家畔镇",
+  "parentDistrictAdcode": "621024",
+  "center": [
+   107.864,
+   35.77332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102454",
+  "name": "段家集乡",
+  "parentDistrictAdcode": "621024",
+  "center": [
+   108.13552,
+   35.72903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102455",
+  "name": "固城镇",
+  "parentDistrictAdcode": "621024",
+  "center": [
+   108.22888,
+   35.85539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102456",
+  "name": "吉岘镇",
+  "parentDistrictAdcode": "621024",
+  "center": [
+   107.97813,
+   35.73195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102457",
+  "name": "肖咀镇",
+  "parentDistrictAdcode": "621024",
+  "center": [
+   108.08235,
+   35.69138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102458",
+  "name": "店子乡",
+  "parentDistrictAdcode": "621024",
+  "center": [
+   108.12545,
+   35.866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102459",
+  "name": "蒿咀铺乡",
+  "parentDistrictAdcode": "621024",
+  "center": [
+   108.21523,
+   36.0506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102460",
+  "name": "太莪乡",
+  "parentDistrictAdcode": "621024",
+  "center": [
+   108.19992,
+   35.91107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102461",
+  "name": "西华池镇",
+  "parentDistrictAdcode": "621024",
+  "center": [
+   108.01712,
+   35.80952
+  ],
+  "radiusMeters": 3000
+ }
+]

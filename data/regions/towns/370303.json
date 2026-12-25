@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "37030350",
+  "name": "中埠镇",
+  "parentDistrictAdcode": "370303",
+  "center": [
+   118.18702,
+   36.8429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030351",
+  "name": "湖田街道",
+  "parentDistrictAdcode": "370303",
+  "center": [
+   118.11633,
+   36.79072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030352",
+  "name": "淄博保税区",
+  "parentDistrictAdcode": "370303",
+  "center": [
+   118.12573,
+   36.87916
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030353",
+  "name": "四宝山街道",
+  "parentDistrictAdcode": "370303",
+  "center": [
+   118.0991,
+   36.8269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030354",
+  "name": "沣水镇",
+  "parentDistrictAdcode": "370303",
+  "center": [
+   118.08968,
+   36.75238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030355",
+  "name": "房镇镇",
+  "parentDistrictAdcode": "370303",
+  "center": [
+   117.99808,
+   36.84436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030356",
+  "name": "傅家镇",
+  "parentDistrictAdcode": "370303",
+  "center": [
+   118.00196,
+   36.76251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030357",
+  "name": "南定镇",
+  "parentDistrictAdcode": "370303",
+  "center": [
+   118.04615,
+   36.74498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030358",
+  "name": "体育场街道",
+  "parentDistrictAdcode": "370303",
+  "center": [
+   118.06355,
+   36.80128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030359",
+  "name": "车站街道",
+  "parentDistrictAdcode": "370303",
+  "center": [
+   118.04458,
+   36.78941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030360",
+  "name": "公园街道",
+  "parentDistrictAdcode": "370303",
+  "center": [
+   118.04631,
+   36.80444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030361",
+  "name": "和平街道",
+  "parentDistrictAdcode": "370303",
+  "center": [
+   118.04212,
+   36.79727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030362",
+  "name": "科苑街道",
+  "parentDistrictAdcode": "370303",
+  "center": [
+   118.04186,
+   36.82058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37030363",
+  "name": "马尚街道",
+  "parentDistrictAdcode": "370303",
+  "center": [
+   118.01423,
+   36.82997
+  ],
+  "radiusMeters": 3000
+ }
+]

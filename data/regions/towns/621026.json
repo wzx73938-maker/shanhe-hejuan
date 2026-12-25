@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "62102650",
+  "name": "良平镇",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   108.08827,
+   35.44415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102651",
+  "name": "早胜镇",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   108.01186,
+   35.40522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102652",
+  "name": "米桥镇",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   108.30094,
+   35.49825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102653",
+  "name": "平子镇",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   108.18686,
+   35.44899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102654",
+  "name": "春荣镇",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   108.04273,
+   35.53168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102655",
+  "name": "长庆桥镇",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   107.74862,
+   35.32445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102656",
+  "name": "湘乐镇",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   108.14717,
+   35.59492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102657",
+  "name": "中村镇",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   107.98854,
+   35.35965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102658",
+  "name": "和盛镇",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   107.76408,
+   35.44641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102659",
+  "name": "新庄镇",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   107.81914,
+   35.34118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102660",
+  "name": "盘克镇",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   108.2487,
+   35.74835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102661",
+  "name": "焦村镇",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   107.79432,
+   35.51876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102662",
+  "name": "太昌镇",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   107.77917,
+   35.39985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102663",
+  "name": "南义乡",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   107.96671,
+   35.63299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102664",
+  "name": "瓦斜乡",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   107.8846,
+   35.62465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102665",
+  "name": "金村乡",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   108.29836,
+   35.65019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102666",
+  "name": "九岘乡",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   108.37469,
+   35.60857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102667",
+  "name": "新宁镇",
+  "parentDistrictAdcode": "621026",
+  "center": [
+   107.92979,
+   35.50238
+  ],
+  "radiusMeters": 3000
+ }
+]

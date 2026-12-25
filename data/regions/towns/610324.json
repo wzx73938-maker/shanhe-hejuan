@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61032450",
+  "name": "绛帐镇",
+  "parentDistrictAdcode": "610324",
+  "center": [
+   107.94874,
+   34.26024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032451",
+  "name": "法门镇",
+  "parentDistrictAdcode": "610324",
+  "center": [
+   107.90129,
+   34.43206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032452",
+  "name": "召公镇",
+  "parentDistrictAdcode": "610324",
+  "center": [
+   107.99379,
+   34.43587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032453",
+  "name": "段家镇",
+  "parentDistrictAdcode": "610324",
+  "center": [
+   107.9108,
+   34.30841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032454",
+  "name": "午井镇",
+  "parentDistrictAdcode": "610324",
+  "center": [
+   107.83458,
+   34.31333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032455",
+  "name": "杏林镇",
+  "parentDistrictAdcode": "610324",
+  "center": [
+   107.99816,
+   34.34223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032456",
+  "name": "城关街道",
+  "parentDistrictAdcode": "610324",
+  "center": [
+   107.8809,
+   34.35963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032457",
+  "name": "天度镇",
+  "parentDistrictAdcode": "610324",
+  "center": [
+   107.9671,
+   34.4901
+  ],
+  "radiusMeters": 3000
+ }
+]

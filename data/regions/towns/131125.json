@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "13112550",
+  "name": "东黄城镇",
+  "parentDistrictAdcode": "131125",
+  "center": [
+   115.47113,
+   38.2201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112551",
+  "name": "大何庄乡",
+  "parentDistrictAdcode": "131125",
+  "center": [
+   115.41713,
+   38.27908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112552",
+  "name": "南王庄镇",
+  "parentDistrictAdcode": "131125",
+  "center": [
+   115.40792,
+   38.14239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112553",
+  "name": "大子文镇",
+  "parentDistrictAdcode": "131125",
+  "center": [
+   115.4019,
+   38.19854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112554",
+  "name": "安平镇",
+  "parentDistrictAdcode": "131125",
+  "center": [
+   115.52983,
+   38.2331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112555",
+  "name": "马店镇",
+  "parentDistrictAdcode": "131125",
+  "center": [
+   115.43024,
+   38.30557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112556",
+  "name": "程油子乡",
+  "parentDistrictAdcode": "131125",
+  "center": [
+   115.59604,
+   38.2979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112557",
+  "name": "西两洼乡",
+  "parentDistrictAdcode": "131125",
+  "center": [
+   115.59126,
+   38.23085
+  ],
+  "radiusMeters": 3000
+ }
+]

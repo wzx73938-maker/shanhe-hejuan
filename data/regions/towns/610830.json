@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "61083050",
+  "name": "折家坪镇",
+  "parentDistrictAdcode": "610830",
+  "center": [
+   110.01587,
+   37.16309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083051",
+  "name": "下廿里铺镇",
+  "parentDistrictAdcode": "610830",
+  "center": [
+   110.13913,
+   37.01231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083052",
+  "name": "店则沟镇",
+  "parentDistrictAdcode": "610830",
+  "center": [
+   110.35419,
+   37.25819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083053",
+  "name": "高杰村镇",
+  "parentDistrictAdcode": "610830",
+  "center": [
+   110.45535,
+   37.10964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083054",
+  "name": "李家塔镇",
+  "parentDistrictAdcode": "610830",
+  "center": [
+   110.28795,
+   37.19865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083055",
+  "name": "玉家河镇",
+  "parentDistrictAdcode": "610830",
+  "center": [
+   110.35018,
+   37.06889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083056",
+  "name": "解家沟镇",
+  "parentDistrictAdcode": "610830",
+  "center": [
+   110.49702,
+   37.21716
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083057",
+  "name": "石咀驿镇",
+  "parentDistrictAdcode": "610830",
+  "center": [
+   110.16515,
+   37.31583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61083058",
+  "name": "宽州镇",
+  "parentDistrictAdcode": "610830",
+  "center": [
+   110.11418,
+   37.10405
+  ],
+  "radiusMeters": 3000
+ }
+]

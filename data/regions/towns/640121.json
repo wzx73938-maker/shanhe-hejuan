@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "64012150",
+  "name": "杨和镇",
+  "parentDistrictAdcode": "640121",
+  "center": [
+   106.25319,
+   38.27829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64012151",
+  "name": "李俊镇",
+  "parentDistrictAdcode": "640121",
+  "center": [
+   106.12417,
+   38.1849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64012152",
+  "name": "望洪镇",
+  "parentDistrictAdcode": "640121",
+  "center": [
+   106.23155,
+   38.19972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64012153",
+  "name": "闽宁镇",
+  "parentDistrictAdcode": "640121",
+  "center": [
+   105.9732,
+   38.25425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64012154",
+  "name": "胜利乡",
+  "parentDistrictAdcode": "640121",
+  "center": [
+   106.2171,
+   38.31204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64012155",
+  "name": "望远镇",
+  "parentDistrictAdcode": "640121",
+  "center": [
+   106.27013,
+   38.38352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64012156",
+  "name": "团结西路街道",
+  "parentDistrictAdcode": "640121",
+  "center": [
+   106.26191,
+   38.27368
+  ],
+  "radiusMeters": 3000
+ }
+]

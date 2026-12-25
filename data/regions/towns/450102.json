@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "45010250",
+  "name": "三塘镇",
+  "parentDistrictAdcode": "450102",
+  "center": [
+   108.41918,
+   22.87804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010251",
+  "name": "五塘镇",
+  "parentDistrictAdcode": "450102",
+  "center": [
+   108.54869,
+   22.93955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010252",
+  "name": "昆仑镇",
+  "parentDistrictAdcode": "450102",
+  "center": [
+   108.68687,
+   23.06099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010253",
+  "name": "兴东街道",
+  "parentDistrictAdcode": "450102",
+  "center": [
+   108.34753,
+   22.86386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010254",
+  "name": "朝阳街道",
+  "parentDistrictAdcode": "450102",
+  "center": [
+   108.31999,
+   22.82262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45010255",
+  "name": "民生街道",
+  "parentDistrictAdcode": "450102",
+  "center": [
+   108.33876,
+   22.83706
+  ],
+  "radiusMeters": 3000
+ }
+]

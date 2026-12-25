@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "32118350",
+  "name": "下蜀镇",
+  "parentDistrictAdcode": "321183",
+  "center": [
+   119.19074,
+   32.16924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118351",
+  "name": "华阳街道",
+  "parentDistrictAdcode": "321183",
+  "center": [
+   119.18936,
+   31.94393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118352",
+  "name": "后白镇",
+  "parentDistrictAdcode": "321183",
+  "center": [
+   119.1894,
+   31.80513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118353",
+  "name": "天王镇",
+  "parentDistrictAdcode": "321183",
+  "center": [
+   119.2126,
+   31.74648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118354",
+  "name": "茅山镇",
+  "parentDistrictAdcode": "321183",
+  "center": [
+   119.28335,
+   31.90917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118355",
+  "name": "边城镇",
+  "parentDistrictAdcode": "321183",
+  "center": [
+   119.30573,
+   32.05337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118356",
+  "name": "郭庄镇",
+  "parentDistrictAdcode": "321183",
+  "center": [
+   119.0359,
+   31.80611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118357",
+  "name": "宝华镇",
+  "parentDistrictAdcode": "321183",
+  "center": [
+   119.04326,
+   32.14404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118358",
+  "name": "黄梅街道",
+  "parentDistrictAdcode": "321183",
+  "center": [
+   119.15827,
+   31.94845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118359",
+  "name": "黄梅",
+  "parentDistrictAdcode": "321183",
+  "center": [
+   119.12048,
+   31.99655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118360",
+  "name": "赤岗",
+  "parentDistrictAdcode": "321183",
+  "center": [
+   119.14581,
+   31.97663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118361",
+  "name": "崇明街道",
+  "parentDistrictAdcode": "321183",
+  "center": [
+   119.16616,
+   31.94596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32118362",
+  "name": "白兔镇",
+  "parentDistrictAdcode": "321183",
+  "center": [
+   119.36354,
+   31.9761
+  ],
+  "radiusMeters": 3000
+ }
+]

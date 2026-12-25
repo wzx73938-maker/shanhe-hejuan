@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "65290250",
+  "name": "齐满镇 چىمەن",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   82.89776,
+   41.52632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290251",
+  "name": "阿拉哈格镇 ئالاقاغا",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   82.75577,
+   41.54367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290252",
+  "name": "墩阔坦镇 دۆڭقوتان",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   83.16234,
+   41.52634
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290253",
+  "name": "乌尊镇 ئۇزۇن",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   83.0737,
+   41.67739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290254",
+  "name": "牙哈镇 ياقا",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   83.23675,
+   41.74805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290255",
+  "name": "依西哈拉镇 ئىشخىلا",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   82.9393,
+   41.73627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290256",
+  "name": "乌恰镇 ئۇچار",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   82.96029,
+   41.69334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290257",
+  "name": "热斯坦街道 رەستە",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   82.92375,
+   41.7189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290258",
+  "name": "萨克萨克街道 ساقساق",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   82.93835,
+   41.71591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290259",
+  "name": "东城街道 شەرقىي شەھەر",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   83.01945,
+   41.72024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290260",
+  "name": "新城街道 يېڭىشەھەر",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   82.97442,
+   41.71389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290261",
+  "name": "哈尼喀塔木乡 خانقىتام",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   83.17672,
+   41.3213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290262",
+  "name": "塔里木镇 تارىم",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   83.59192,
+   41.17284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290263",
+  "name": "阿克吾斯塘乡 ئاقئۆستەڭ",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   83.01965,
+   41.48972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290264",
+  "name": "玉奇吾斯塘乡 ئۈچئۆستەڭ",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   82.75884,
+   41.65515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290265",
+  "name": "阿格乡 ئاغى",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   83.04322,
+   41.9621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290266",
+  "name": "比西巴格乡 بېھىشباغ",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   82.89581,
+   41.6317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290267",
+  "name": "二八台镇 ئەرباتەي",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   83.83724,
+   41.81945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290268",
+  "name": "城南街道",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   82.9815,
+   41.70171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65290269",
+  "name": "兴化街道",
+  "parentDistrictAdcode": "652902",
+  "center": [
+   83.06595,
+   41.72079
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "52262950",
+  "name": "南加镇",
+  "parentDistrictAdcode": "522629",
+  "center": [
+   108.88498,
+   26.54854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262951",
+  "name": "柳川镇",
+  "parentDistrictAdcode": "522629",
+  "center": [
+   108.59142,
+   26.65256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262952",
+  "name": "南哨镇",
+  "parentDistrictAdcode": "522629",
+  "center": [
+   108.60206,
+   26.49598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262953",
+  "name": "久仰镇",
+  "parentDistrictAdcode": "522629",
+  "center": [
+   108.50543,
+   26.58617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262954",
+  "name": "仰阿莎街道",
+  "parentDistrictAdcode": "522629",
+  "center": [
+   108.46596,
+   26.73117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262955",
+  "name": "敏洞乡",
+  "parentDistrictAdcode": "522629",
+  "center": [
+   108.83748,
+   26.74077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262956",
+  "name": "观么镇",
+  "parentDistrictAdcode": "522629",
+  "center": [
+   108.6567,
+   26.71764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262957",
+  "name": "南寨镇",
+  "parentDistrictAdcode": "522629",
+  "center": [
+   108.77653,
+   26.61507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262958",
+  "name": "太拥镇",
+  "parentDistrictAdcode": "522629",
+  "center": [
+   108.51457,
+   26.46896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262959",
+  "name": "磻溪镇",
+  "parentDistrictAdcode": "522629",
+  "center": [
+   108.88475,
+   26.71258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262960",
+  "name": "南明镇",
+  "parentDistrictAdcode": "522629",
+  "center": [
+   108.94878,
+   26.8597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262961",
+  "name": "岑松镇",
+  "parentDistrictAdcode": "522629",
+  "center": [
+   108.57353,
+   26.8069
+  ],
+  "radiusMeters": 3000
+ }
+]

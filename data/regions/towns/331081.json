@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "33108150",
+  "name": "滨海镇",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.52017,
+   28.47695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108151",
+  "name": "太平街道",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.37069,
+   28.37162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108152",
+  "name": "新河镇",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.45766,
+   28.4598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108153",
+  "name": "箬横镇",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.52111,
+   28.38658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108154",
+  "name": "松门镇",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.6008,
+   28.34028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108155",
+  "name": "石桥头镇",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.45291,
+   28.3509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108156",
+  "name": "石塘镇",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.606,
+   28.27872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108157",
+  "name": "大溪镇",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.26119,
+   28.46238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108158",
+  "name": "泽国镇",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.36248,
+   28.49919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108159",
+  "name": "温峤镇",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.31396,
+   28.40208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108160",
+  "name": "坞根镇",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.26705,
+   28.31971
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108161",
+  "name": "城南镇",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.40678,
+   28.32648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108162",
+  "name": "城东街道",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.38092,
+   28.39907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108163",
+  "name": "城西街道",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.35902,
+   28.39325
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108164",
+  "name": "城北街道",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.38755,
+   28.43481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33108165",
+  "name": "横峰街道",
+  "parentDistrictAdcode": "331081",
+  "center": [
+   121.34309,
+   28.43458
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "34020950",
+  "name": "峨桥镇",
+  "parentDistrictAdcode": "340209",
+  "center": [
+   118.27095,
+   31.16685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020951",
+  "name": "中南街道",
+  "parentDistrictAdcode": "340209",
+  "center": [
+   118.37164,
+   31.30975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020952",
+  "name": "南瑞街道",
+  "parentDistrictAdcode": "340209",
+  "center": [
+   118.39478,
+   31.30969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020953",
+  "name": "马塘街道",
+  "parentDistrictAdcode": "340209",
+  "center": [
+   118.40346,
+   31.29188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020954",
+  "name": "澛港街道",
+  "parentDistrictAdcode": "340209",
+  "center": [
+   118.35709,
+   31.27705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020955",
+  "name": "三山街道",
+  "parentDistrictAdcode": "340209",
+  "center": [
+   118.23412,
+   31.22449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020956",
+  "name": "保定街道",
+  "parentDistrictAdcode": "340209",
+  "center": [
+   118.2276,
+   31.23395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020957",
+  "name": "龙湖街道",
+  "parentDistrictAdcode": "340209",
+  "center": [
+   118.28741,
+   31.22581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020958",
+  "name": "白马街道",
+  "parentDistrictAdcode": "340209",
+  "center": [
+   118.3858,
+   31.19888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020959",
+  "name": "火龙岗",
+  "parentDistrictAdcode": "340209",
+  "center": [
+   118.40038,
+   31.24221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34020960",
+  "name": "高安街道",
+  "parentDistrictAdcode": "340209",
+  "center": [
+   118.17134,
+   31.17747
+  ],
+  "radiusMeters": 3000
+ }
+]

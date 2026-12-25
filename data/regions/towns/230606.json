@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "23060650",
+  "name": "双榆树乡",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   124.49352,
+   46.0053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060651",
+  "name": "太阳升镇",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   124.58919,
+   45.93797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060652",
+  "name": "八井子乡",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   124.7325,
+   46.02525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060653",
+  "name": "同福街道",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   124.80945,
+   46.0355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060654",
+  "name": "大同镇",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   124.83151,
+   46.04455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060655",
+  "name": "高平街道",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   124.80118,
+   46.13158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060656",
+  "name": "高台子镇",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   124.80251,
+   46.14189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060657",
+  "name": "老山头乡",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   124.73849,
+   45.8936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060658",
+  "name": "林源镇",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   124.70944,
+   46.29384
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060659",
+  "name": "林源街道",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   124.72057,
+   46.30178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060660",
+  "name": "和苑街道",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   124.58091,
+   45.99801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060661",
+  "name": "庆葡街道",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   124.67645,
+   45.92556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060662",
+  "name": "新华街道",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   124.61324,
+   46.13944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060663",
+  "name": "祝三乡",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   125.01265,
+   45.92712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060664",
+  "name": "和平牧场",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   124.44289,
+   46.18549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23060665",
+  "name": "和平街道",
+  "parentDistrictAdcode": "230606",
+  "center": [
+   124.43897,
+   46.14853
+  ],
+  "radiusMeters": 3000
+ }
+]

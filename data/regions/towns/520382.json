@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "52038250",
+  "name": "坛厂街道",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.40685,
+   27.73031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038251",
+  "name": "茅台镇",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.37555,
+   27.85148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038252",
+  "name": "合马镇",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.32694,
+   28.03402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038253",
+  "name": "鲁班街道",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.30678,
+   27.71749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038254",
+  "name": "三合镇",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.35507,
+   28.07577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038255",
+  "name": "喜头镇",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.53382,
+   27.90825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038256",
+  "name": "五马镇",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.25673,
+   27.64318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038257",
+  "name": "九仓镇",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.06279,
+   27.69458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038258",
+  "name": "龙井镇",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.08707,
+   27.73001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038259",
+  "name": "茅坝镇",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.18823,
+   27.68925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038260",
+  "name": "长岗镇",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.43219,
+   27.66451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038261",
+  "name": "美酒河镇",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.25309,
+   28.09096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038262",
+  "name": "大坝镇",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.41754,
+   28.02398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038263",
+  "name": "高大坪镇",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.46024,
+   28.00889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038264",
+  "name": "火石镇",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.4041,
+   28.09663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038265",
+  "name": "学孔镇",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.55163,
+   27.95227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038266",
+  "name": "后山乡",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.21194,
+   27.59709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038267",
+  "name": "盐津街道",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.39614,
+   27.79814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038268",
+  "name": "中枢街道",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.41695,
+   27.80931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52038269",
+  "name": "苍龙街道",
+  "parentDistrictAdcode": "520382",
+  "center": [
+   106.42626,
+   27.83249
+  ],
+  "radiusMeters": 3000
+ }
+]

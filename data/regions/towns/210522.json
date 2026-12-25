@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "21052250",
+  "name": "黑沟乡",
+  "parentDistrictAdcode": "210522",
+  "center": [
+   125.39081,
+   41.38308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052251",
+  "name": "五里甸子镇",
+  "parentDistrictAdcode": "210522",
+  "center": [
+   125.56233,
+   41.00657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052252",
+  "name": "古城镇",
+  "parentDistrictAdcode": "210522",
+  "center": [
+   125.46275,
+   41.47793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052253",
+  "name": "雅河乡",
+  "parentDistrictAdcode": "210522",
+  "center": [
+   125.31758,
+   41.21135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052254",
+  "name": "北甸子乡",
+  "parentDistrictAdcode": "210522",
+  "center": [
+   125.56521,
+   41.36458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052255",
+  "name": "普乐堡镇",
+  "parentDistrictAdcode": "210522",
+  "center": [
+   125.16665,
+   41.18272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052256",
+  "name": "八里甸子镇",
+  "parentDistrictAdcode": "210522",
+  "center": [
+   124.89245,
+   41.24096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052257",
+  "name": "沙尖子镇",
+  "parentDistrictAdcode": "210522",
+  "center": [
+   125.4864,
+   41.0152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052258",
+  "name": "华来镇",
+  "parentDistrictAdcode": "210522",
+  "center": [
+   125.11749,
+   41.37754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052259",
+  "name": "向阳乡",
+  "parentDistrictAdcode": "210522",
+  "center": [
+   125.37759,
+   41.10453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052260",
+  "name": "八卦城街道",
+  "parentDistrictAdcode": "210522",
+  "center": [
+   125.3592,
+   41.27651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052261",
+  "name": "二棚甸子镇",
+  "parentDistrictAdcode": "210522",
+  "center": [
+   125.51318,
+   41.18271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052262",
+  "name": "桓仁镇",
+  "parentDistrictAdcode": "210522",
+  "center": [
+   125.37343,
+   41.2901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21052263",
+  "name": "四道河子乡",
+  "parentDistrictAdcode": "210522",
+  "center": [
+   125.22542,
+   41.34737
+  ],
+  "radiusMeters": 3000
+ }
+]

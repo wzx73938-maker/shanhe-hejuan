@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "61058201",
+  "name": "华山镇",
+  "parentDistrictAdcode": "610582",
+  "center": [
+   110.0833,
+   34.5667
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "61058202",
+  "name": "太华路街道",
+  "parentDistrictAdcode": "610582",
+  "center": [
+   110.0833,
+   34.5833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61058203",
+  "name": "罗敷镇",
+  "parentDistrictAdcode": "610582",
+  "center": [
+   109.9667,
+   34.6167
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "61058250",
+  "name": "孟塬镇",
+  "parentDistrictAdcode": "610582",
+  "center": [
+   110.14703,
+   34.56119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61058251",
+  "name": "华西镇",
+  "parentDistrictAdcode": "610582",
+  "center": [
+   109.95285,
+   34.61319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61058252",
+  "name": "岳庙街道",
+  "parentDistrictAdcode": "610582",
+  "center": [
+   110.10119,
+   34.5745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61058253",
+  "name": "国营陕西华山企业公司",
+  "parentDistrictAdcode": "610582",
+  "center": [
+   109.95965,
+   34.61113
+  ],
+  "radiusMeters": 3000
+ }
+]

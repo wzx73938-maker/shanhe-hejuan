@@ -1,0 +1,22 @@
+[
+ {
+  "adcode": "23071850",
+  "name": "乌马河镇",
+  "parentDistrictAdcode": "230718",
+  "center": [
+   128.80347,
+   47.72563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23071851",
+  "name": "翠峦镇",
+  "parentDistrictAdcode": "230718",
+  "center": [
+   128.66294,
+   47.72201
+  ],
+  "radiusMeters": 3000
+ }
+]

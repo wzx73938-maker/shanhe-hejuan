@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "23090450",
+  "name": "宏伟镇",
+  "parentDistrictAdcode": "230904",
+  "center": [
+   131.64358,
+   46.04049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090451",
+  "name": "富强街道",
+  "parentDistrictAdcode": "230904",
+  "center": [
+   131.12897,
+   45.76077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090452",
+  "name": "铁山乡",
+  "parentDistrictAdcode": "230904",
+  "center": [
+   131.18715,
+   45.751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090453",
+  "name": "东风街道",
+  "parentDistrictAdcode": "230904",
+  "center": [
+   131.07213,
+   45.78343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090454",
+  "name": "向阳街道",
+  "parentDistrictAdcode": "230904",
+  "center": [
+   131.13324,
+   45.79369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090455",
+  "name": "新富街道",
+  "parentDistrictAdcode": "230904",
+  "center": [
+   131.05659,
+   45.77467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090456",
+  "name": "中心河乡",
+  "parentDistrictAdcode": "230904",
+  "center": [
+   131.21683,
+   45.80534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090457",
+  "name": "东胜街道",
+  "parentDistrictAdcode": "230904",
+  "center": [
+   131.04283,
+   45.7813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090458",
+  "name": "湖东街道",
+  "parentDistrictAdcode": "230904",
+  "center": [
+   131.06503,
+   45.7832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23090459",
+  "name": "通达街道",
+  "parentDistrictAdcode": "230904",
+  "center": [
+   131.08228,
+   45.7821
+  ],
+  "radiusMeters": 3000
+ }
+]

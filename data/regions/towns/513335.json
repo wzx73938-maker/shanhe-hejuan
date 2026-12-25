@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "51333550",
+  "name": "夏邛镇",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.10955,
+   30.00405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333551",
+  "name": "竹巴龙乡",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.01337,
+   29.77378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333552",
+  "name": "波戈溪乡",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.32146,
+   30.216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333553",
+  "name": "波密乡",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.44335,
+   29.69788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333554",
+  "name": "茶洛乡",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.35443,
+   30.37584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333555",
+  "name": "昌波乡",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.15212,
+   29.2982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333556",
+  "name": "措拉镇",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.35924,
+   30.33157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333557",
+  "name": "德达乡",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.39982,
+   30.2924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333558",
+  "name": "地巫镇",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.15517,
+   29.20021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333559",
+  "name": "甲英镇",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.17118,
+   30.10519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333560",
+  "name": "拉哇乡",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.05549,
+   30.09449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333561",
+  "name": "莫多乡",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.2117,
+   30.1865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333562",
+  "name": "松多乡",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.25783,
+   30.27646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333563",
+  "name": "苏哇龙乡",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.07055,
+   29.4282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333564",
+  "name": "亚日贡乡",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.36494,
+   29.46003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333565",
+  "name": "中咱镇",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.31288,
+   29.32342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333566",
+  "name": "列衣乡",
+  "parentDistrictAdcode": "513335",
+  "center": [
+   99.36628,
+   30.30095
+  ],
+  "radiusMeters": 3000
+ }
+]

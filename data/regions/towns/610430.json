@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "61043050",
+  "name": "方里镇",
+  "parentDistrictAdcode": "610430",
+  "center": [
+   108.73936,
+   34.82342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61043051",
+  "name": "润镇",
+  "parentDistrictAdcode": "610430",
+  "center": [
+   108.51284,
+   34.86974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61043052",
+  "name": "十里塬镇",
+  "parentDistrictAdcode": "610430",
+  "center": [
+   108.47976,
+   34.89525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61043053",
+  "name": "石桥镇",
+  "parentDistrictAdcode": "610430",
+  "center": [
+   108.66287,
+   34.75567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61043054",
+  "name": "车坞镇",
+  "parentDistrictAdcode": "610430",
+  "center": [
+   108.53268,
+   34.79553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61043055",
+  "name": "官庄镇",
+  "parentDistrictAdcode": "610430",
+  "center": [
+   108.41538,
+   34.89604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61043056",
+  "name": "铁王镇",
+  "parentDistrictAdcode": "610430",
+  "center": [
+   108.57484,
+   34.91448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61043057",
+  "name": "城关街道",
+  "parentDistrictAdcode": "610430",
+  "center": [
+   108.57917,
+   34.80526
+  ],
+  "radiusMeters": 3000
+ }
+]

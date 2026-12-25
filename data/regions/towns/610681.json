@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "61068150",
+  "name": "瓦窑堡街道",
+  "parentDistrictAdcode": "610681",
+  "center": [
+   109.6727,
+   37.13856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61068151",
+  "name": "安定镇",
+  "parentDistrictAdcode": "610681",
+  "center": [
+   109.52041,
+   37.1747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61068152",
+  "name": "李家岔镇",
+  "parentDistrictAdcode": "610681",
+  "center": [
+   109.41201,
+   37.24656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61068153",
+  "name": "马家砭镇",
+  "parentDistrictAdcode": "610681",
+  "center": [
+   109.97301,
+   37.16898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61068154",
+  "name": "余家坪镇",
+  "parentDistrictAdcode": "610681",
+  "center": [
+   109.68157,
+   37.04681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61068155",
+  "name": "杨家园则镇",
+  "parentDistrictAdcode": "610681",
+  "center": [
+   109.84154,
+   37.15934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61068156",
+  "name": "南沟岔镇",
+  "parentDistrictAdcode": "610681",
+  "center": [
+   109.77414,
+   37.34851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61068157",
+  "name": "涧峪岔镇",
+  "parentDistrictAdcode": "610681",
+  "center": [
+   109.60061,
+   37.34927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61068158",
+  "name": "玉家湾镇",
+  "parentDistrictAdcode": "610681",
+  "center": [
+   109.69313,
+   37.24822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61068159",
+  "name": "秀延街道",
+  "parentDistrictAdcode": "610681",
+  "center": [
+   109.67628,
+   37.14256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61068160",
+  "name": "栾家坪街道",
+  "parentDistrictAdcode": "610681",
+  "center": [
+   109.602,
+   37.16234
+  ],
+  "radiusMeters": 3000
+ }
+]

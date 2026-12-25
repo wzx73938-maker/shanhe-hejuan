@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "23072450",
+  "name": "五营镇",
+  "parentDistrictAdcode": "230724",
+  "center": [
+   129.23836,
+   48.1106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072451",
+  "name": "红星镇",
+  "parentDistrictAdcode": "230724",
+  "center": [
+   129.38817,
+   48.24146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072452",
+  "name": "新青镇",
+  "parentDistrictAdcode": "230724",
+  "center": [
+   129.53054,
+   48.28792
+  ],
+  "radiusMeters": 3000
+ }
+]

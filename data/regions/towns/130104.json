@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "13010450",
+  "name": "长兴街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.39968,
+   38.05126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010451",
+  "name": "东风街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.5079,
+   38.0262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010452",
+  "name": "东华街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.4967,
+   38.04002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010453",
+  "name": "东里街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.46844,
+   38.02922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010454",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.46077,
+   37.99903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010455",
+  "name": "汇通街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.48734,
+   38.00284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010456",
+  "name": "留营街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.41167,
+   38.06258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010457",
+  "name": "南长街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.48177,
+   38.02274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010458",
+  "name": "彭后街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.49642,
+   38.02831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010459",
+  "name": "维明街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.46799,
+   38.04115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010460",
+  "name": "西里街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.43553,
+   38.02848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010461",
+  "name": "新石街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.47341,
+   38.00572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010462",
+  "name": "休门街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.50686,
+   38.03856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010463",
+  "name": "友谊街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.44904,
+   38.04164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010464",
+  "name": "苑东街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.41645,
+   38.03883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010465",
+  "name": "振头街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.44582,
+   38.01168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010466",
+  "name": "中山街道",
+  "parentDistrictAdcode": "130104",
+  "center": [
+   114.48376,
+   38.03976
+  ],
+  "radiusMeters": 3000
+ }
+]

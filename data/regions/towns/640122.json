@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "64012250",
+  "name": "常信乡",
+  "parentDistrictAdcode": "640122",
+  "center": [
+   106.33438,
+   38.67447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64012251",
+  "name": "金贵镇",
+  "parentDistrictAdcode": "640122",
+  "center": [
+   106.40767,
+   38.49383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64012252",
+  "name": "立岗镇",
+  "parentDistrictAdcode": "640122",
+  "center": [
+   106.43599,
+   38.64892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64012253",
+  "name": "洪广镇",
+  "parentDistrictAdcode": "640122",
+  "center": [
+   106.28634,
+   38.73351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64012254",
+  "name": "习岗镇",
+  "parentDistrictAdcode": "640122",
+  "center": [
+   106.34215,
+   38.56347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64012255",
+  "name": "富兴街街道",
+  "parentDistrictAdcode": "640122",
+  "center": [
+   106.34874,
+   38.55336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64012256",
+  "name": "暖泉农场",
+  "parentDistrictAdcode": "640122",
+  "center": [
+   106.20078,
+   38.74431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64012257",
+  "name": "南梁台子",
+  "parentDistrictAdcode": "640122",
+  "center": [
+   106.23903,
+   38.65643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64012258",
+  "name": "宁夏原种场",
+  "parentDistrictAdcode": "640122",
+  "center": [
+   106.37409,
+   38.57536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64012259",
+  "name": "京星农牧场",
+  "parentDistrictAdcode": "640122",
+  "center": [
+   106.52632,
+   38.6302
+  ],
+  "radiusMeters": 3000
+ }
+]

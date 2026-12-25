@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "23100450",
+  "name": "三道关镇",
+  "parentDistrictAdcode": "231004",
+  "center": [
+   129.61051,
+   44.61714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100451",
+  "name": "北山街道",
+  "parentDistrictAdcode": "231004",
+  "center": [
+   129.60512,
+   44.60602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100452",
+  "name": "大庆街道",
+  "parentDistrictAdcode": "231004",
+  "center": [
+   129.62775,
+   44.60736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100453",
+  "name": "黄花街道",
+  "parentDistrictAdcode": "231004",
+  "center": [
+   129.57381,
+   44.58909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100454",
+  "name": "铁北街道",
+  "parentDistrictAdcode": "231004",
+  "center": [
+   129.59169,
+   44.58633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100455",
+  "name": "向阳街道",
+  "parentDistrictAdcode": "231004",
+  "center": [
+   129.59032,
+   44.59508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100456",
+  "name": "兴平街道",
+  "parentDistrictAdcode": "231004",
+  "center": [
+   129.57422,
+   44.60638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23100457",
+  "name": "新华街道",
+  "parentDistrictAdcode": "231004",
+  "center": [
+   129.61184,
+   44.59545
+  ],
+  "radiusMeters": 3000
+ }
+]

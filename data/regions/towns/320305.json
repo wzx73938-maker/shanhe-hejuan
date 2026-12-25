@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "32030550",
+  "name": "大吴街道",
+  "parentDistrictAdcode": "320305",
+  "center": [
+   117.3983,
+   34.32431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030551",
+  "name": "塔山镇",
+  "parentDistrictAdcode": "320305",
+  "center": [
+   117.57418,
+   34.33776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030552",
+  "name": "大庙街道",
+  "parentDistrictAdcode": "320305",
+  "center": [
+   117.36015,
+   34.28503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030553",
+  "name": "青山泉镇",
+  "parentDistrictAdcode": "320305",
+  "center": [
+   117.37016,
+   34.4131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030554",
+  "name": "金龙湖街道",
+  "parentDistrictAdcode": "320305",
+  "center": [
+   117.26785,
+   34.26639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030555",
+  "name": "大黄山街道",
+  "parentDistrictAdcode": "320305",
+  "center": [
+   117.34332,
+   34.29307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030556",
+  "name": "徐州经济技术开发区",
+  "parentDistrictAdcode": "320305",
+  "center": [
+   117.27825,
+   34.26739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030557",
+  "name": "江庄镇",
+  "parentDistrictAdcode": "320305",
+  "center": [
+   117.43973,
+   34.48926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030558",
+  "name": "汴塘镇",
+  "parentDistrictAdcode": "320305",
+  "center": [
+   117.63674,
+   34.42087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030559",
+  "name": "紫庄镇",
+  "parentDistrictAdcode": "320305",
+  "center": [
+   117.48896,
+   34.36173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030560",
+  "name": "现代农业产业园区",
+  "parentDistrictAdcode": "320305",
+  "center": [
+   117.65633,
+   34.36231
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030561",
+  "name": "老矿街道",
+  "parentDistrictAdcode": "320305",
+  "center": [
+   117.44301,
+   34.42124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030562",
+  "name": "茱萸山街道",
+  "parentDistrictAdcode": "320305",
+  "center": [
+   117.51166,
+   34.44875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030563",
+  "name": "潘安湖街道",
+  "parentDistrictAdcode": "320305",
+  "center": [
+   117.35588,
+   34.35948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030564",
+  "name": "大泉街道",
+  "parentDistrictAdcode": "320305",
+  "center": [
+   117.47545,
+   34.43128
+  ],
+  "radiusMeters": 3000
+ }
+]

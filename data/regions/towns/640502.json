@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "64050201",
+  "name": "迎水桥镇",
+  "parentDistrictAdcode": "640502",
+  "center": [
+   105.0833,
+   37.4667
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "64050202",
+  "name": "文昌镇",
+  "parentDistrictAdcode": "640502",
+  "center": [
+   105.1833,
+   37.5
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "64050203",
+  "name": "柔远镇",
+  "parentDistrictAdcode": "640502",
+  "center": [
+   105.2333,
+   37.5
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "64050250",
+  "name": "宣和镇",
+  "parentDistrictAdcode": "640502",
+  "center": [
+   105.43655,
+   37.4713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64050251",
+  "name": "常乐镇",
+  "parentDistrictAdcode": "640502",
+  "center": [
+   105.11295,
+   37.4593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64050252",
+  "name": "兴仁镇",
+  "parentDistrictAdcode": "640502",
+  "center": [
+   105.26079,
+   36.93889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64050253",
+  "name": "永康镇",
+  "parentDistrictAdcode": "640502",
+  "center": [
+   105.34811,
+   37.47236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64050254",
+  "name": "镇罗镇",
+  "parentDistrictAdcode": "640502",
+  "center": [
+   105.34756,
+   37.51892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64050255",
+  "name": "东园镇",
+  "parentDistrictAdcode": "640502",
+  "center": [
+   105.21398,
+   37.55793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64050256",
+  "name": "香山乡",
+  "parentDistrictAdcode": "640502",
+  "center": [
+   105.09011,
+   37.07106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64050257",
+  "name": "滨河镇",
+  "parentDistrictAdcode": "640502",
+  "center": [
+   105.18487,
+   37.50572
+  ],
+  "radiusMeters": 3000
+ }
+]

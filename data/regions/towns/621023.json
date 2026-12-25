@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "62102350",
+  "name": "五蛟镇",
+  "parentDistrictAdcode": "621023",
+  "center": [
+   107.81076,
+   36.44947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102351",
+  "name": "上里塬乡",
+  "parentDistrictAdcode": "621023",
+  "center": [
+   107.72257,
+   36.28862
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102352",
+  "name": "王咀子乡",
+  "parentDistrictAdcode": "621023",
+  "center": [
+   107.78331,
+   36.22035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102353",
+  "name": "悦乐镇",
+  "parentDistrictAdcode": "621023",
+  "center": [
+   107.91602,
+   36.26442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102354",
+  "name": "怀安乡",
+  "parentDistrictAdcode": "621023",
+  "center": [
+   107.82474,
+   36.58263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102355",
+  "name": "元城镇",
+  "parentDistrictAdcode": "621023",
+  "center": [
+   107.79452,
+   36.65207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102356",
+  "name": "南梁镇",
+  "parentDistrictAdcode": "621023",
+  "center": [
+   108.34318,
+   36.39953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102357",
+  "name": "城壕镇",
+  "parentDistrictAdcode": "621023",
+  "center": [
+   108.02264,
+   36.23977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102358",
+  "name": "白马乡",
+  "parentDistrictAdcode": "621023",
+  "center": [
+   107.73214,
+   36.59263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102359",
+  "name": "乔川乡",
+  "parentDistrictAdcode": "621023",
+  "center": [
+   107.67458,
+   36.76377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102360",
+  "name": "乔河乡",
+  "parentDistrictAdcode": "621023",
+  "center": [
+   108.03428,
+   36.5139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102361",
+  "name": "山庄乡",
+  "parentDistrictAdcode": "621023",
+  "center": [
+   108.23277,
+   36.37247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102362",
+  "name": "林镇乡",
+  "parentDistrictAdcode": "621023",
+  "center": [
+   108.38048,
+   36.31748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102363",
+  "name": "紫坊畔乡",
+  "parentDistrictAdcode": "621023",
+  "center": [
+   108.19237,
+   36.5333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62102364",
+  "name": "柔远镇",
+  "parentDistrictAdcode": "621023",
+  "center": [
+   107.99871,
+   36.45859
+  ],
+  "radiusMeters": 3000
+ }
+]

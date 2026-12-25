@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "33012201",
+  "name": "分水镇",
+  "parentDistrictAdcode": "330122",
+  "center": [
+   119.4822,
+   29.9211
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "33012202",
+  "name": "瑶琳镇",
+  "parentDistrictAdcode": "330122",
+  "center": [
+   119.654,
+   29.8101
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "33012203",
+  "name": "凤川街道",
+  "parentDistrictAdcode": "330122",
+  "center": [
+   119.702,
+   29.814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012250",
+  "name": "钟山乡",
+  "parentDistrictAdcode": "330122",
+  "center": [
+   119.53651,
+   29.76612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012251",
+  "name": "莪山乡",
+  "parentDistrictAdcode": "330122",
+  "center": [
+   119.57634,
+   29.79835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012252",
+  "name": "富春江镇",
+  "parentDistrictAdcode": "330122",
+  "center": [
+   119.64778,
+   29.70804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012253",
+  "name": "石阜",
+  "parentDistrictAdcode": "330122",
+  "center": [
+   119.78799,
+   29.84049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012254",
+  "name": "新合乡",
+  "parentDistrictAdcode": "330122",
+  "center": [
+   119.91118,
+   29.69403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012255",
+  "name": "江南镇",
+  "parentDistrictAdcode": "330122",
+  "center": [
+   119.77725,
+   29.85569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012256",
+  "name": "合村乡",
+  "parentDistrictAdcode": "330122",
+  "center": [
+   119.31019,
+   29.93679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012257",
+  "name": "百江镇",
+  "parentDistrictAdcode": "330122",
+  "center": [
+   119.35828,
+   29.84707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012258",
+  "name": "横村镇",
+  "parentDistrictAdcode": "330122",
+  "center": [
+   119.61448,
+   29.842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012259",
+  "name": "旧县街道",
+  "parentDistrictAdcode": "330122",
+  "center": [
+   119.62927,
+   29.79994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012260",
+  "name": "桐君街道",
+  "parentDistrictAdcode": "330122",
+  "center": [
+   119.67473,
+   29.80695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33012261",
+  "name": "城南街道",
+  "parentDistrictAdcode": "330122",
+  "center": [
+   119.68634,
+   29.77959
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,392 @@
+[
+ {
+  "adcode": "50024350",
+  "name": "高谷镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.07033,
+   29.39251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024351",
+  "name": "郁山镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.42592,
+   29.52908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024352",
+  "name": "鞍子镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.47479,
+   29.12503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024353",
+  "name": "梅子垭镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.52281,
+   29.15778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024354",
+  "name": "长生镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.32396,
+   29.35283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024355",
+  "name": "乔梓乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.39572,
+   29.40964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024356",
+  "name": "桑柘镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.4027,
+   29.27572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024357",
+  "name": "善感乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.3592,
+   29.07982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024358",
+  "name": "双龙乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.26201,
+   29.08655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024359",
+  "name": "桐楼乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.55612,
+   29.28655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024360",
+  "name": "大同镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.51655,
+   29.33989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024361",
+  "name": "诸佛乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.44989,
+   29.23476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024362",
+  "name": "大垭乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   107.88877,
+   29.02333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024363",
+  "name": "黄家镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.06144,
+   29.12115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024364",
+  "name": "朗溪乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.14156,
+   29.07358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024365",
+  "name": "龙塘乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   107.99111,
+   29.06512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024366",
+  "name": "鹿角镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.28953,
+   29.13144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024367",
+  "name": "润溪乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   107.92154,
+   29.07515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024368",
+  "name": "石盘乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.20846,
+   29.13631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024369",
+  "name": "万足镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.21803,
+   29.2107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024370",
+  "name": "新田镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.27479,
+   29.19345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024371",
+  "name": "龙溪镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.52124,
+   29.46733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024372",
+  "name": "走马镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.46421,
+   29.42435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024373",
+  "name": "汉葭街道",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.16444,
+   29.29459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024374",
+  "name": "普子镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.33134,
+   29.63054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024375",
+  "name": "三义乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.3835,
+   29.72473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024376",
+  "name": "太原镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.27933,
+   29.69696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024377",
+  "name": "保家镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.31342,
+   29.43105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024378",
+  "name": "平安镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.14849,
+   29.46552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024379",
+  "name": "鹿鸣镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.08633,
+   29.44498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024380",
+  "name": "靛水街道",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.09446,
+   29.28181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024381",
+  "name": "棣棠乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.22184,
+   29.60402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024382",
+  "name": "联合乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.43142,
+   29.5917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024383",
+  "name": "连湖镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.44069,
+   29.69681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024384",
+  "name": "龙射镇",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.21617,
+   29.52838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024385",
+  "name": "芦塘乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.33437,
+   29.51505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024386",
+  "name": "石柳乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.46027,
+   29.60669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024387",
+  "name": "岩东乡",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.24067,
+   29.28372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50024388",
+  "name": "绍庆街道",
+  "parentDistrictAdcode": "500243",
+  "center": [
+   108.15919,
+   29.29521
+  ],
+  "radiusMeters": 3000
+ }
+]

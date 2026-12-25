@@ -1,0 +1,352 @@
+[
+ {
+  "adcode": "65280150",
+  "name": "塔什店镇 تاشدەن",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.28014,
+   41.83924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280151",
+  "name": "西尼尔镇 شىنىغا",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.18235,
+   41.61473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280152",
+  "name": "团结街道 ئىتتىپاق",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.14447,
+   41.74429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280153",
+  "name": "萨依巴格街道 سايباغ",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.15819,
+   41.76867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280154",
+  "name": "天山街道 تەڭرىتاغ",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.1532,
+   41.77639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280155",
+  "name": "新城街道 يېڭىشەھەر",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.1947,
+   41.71349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280156",
+  "name": "建设街道 بەشيۈتلۈك",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.16151,
+   41.74925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280157",
+  "name": "上户镇 شاڭخۇ",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.02384,
+   41.81211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280158",
+  "name": "铁克其乡 تېكىچى",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.15316,
+   41.71754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280159",
+  "name": "恰尔巴格乡 چارباغ",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.11697,
+   41.76076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280160",
+  "name": "英下乡 يېڭىشەھەر يېزىسى",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.10846,
+   41.73999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280161",
+  "name": "兰干乡 لەڭگەر",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.04944,
+   41.75559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280162",
+  "name": "和什力克乡 قوشئېرىق",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   85.89482,
+   41.73719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280163",
+  "name": "普惠乡 پۇخۇي",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   85.89287,
+   41.43133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280164",
+  "name": "托布力其乡 توۋۇرچى",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   85.93158,
+   41.69149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280165",
+  "name": "阿瓦提乡 ئاۋات",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.09904,
+   41.6867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280166",
+  "name": "哈拉玉宫乡 قارايۇلغۇن",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.06003,
+   41.60296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280167",
+  "name": "渠犁镇",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   85.46152,
+   41.92493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280168",
+  "name": "包头湖农场 باۋتۇخۇ",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   85.82943,
+   41.68501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280169",
+  "name": "普惠农场 پۇخۇي دېھقانچىلىق مەيدانى",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   85.88889,
+   41.43286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280170",
+  "name": "巴州阿瓦提农场 ئاۋات دېھقانچىلىق مەيدانى",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.11453,
+   41.6628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280171",
+  "name": "巴州沙依东园艺场 سايدۆڭ",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.03528,
+   41.73326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280172",
+  "name": "普惠牧场 پۇخۇي چارۋىچىلىق مەيدانى",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   85.89692,
+   41.38292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280173",
+  "name": "巴州奶牛场 سۈتچىلىك فېرمىسى",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.11288,
+   41.72718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280174",
+  "name": "经济牧场 ئىقتىساد",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.00625,
+   41.35668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280175",
+  "name": "良种场 ئۇرۇق مەيدانى",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.03194,
+   41.77127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280176",
+  "name": "朝阳街道 چاۋياڭ",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.15162,
+   41.75492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280177",
+  "name": "梨香街道 نەشپۇتزار",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.19282,
+   41.73615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280178",
+  "name": "鸿雁街道",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.13424,
+   41.74029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280179",
+  "name": "丝路街道",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.14928,
+   41.73669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280180",
+  "name": "腾飞街道",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.16192,
+   41.71967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280181",
+  "name": "康都街道",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.17544,
+   41.75695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280182",
+  "name": "文华街道",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.13685,
+   41.76691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280183",
+  "name": "永乐街道",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.13516,
+   41.77665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65280184",
+  "name": "思源街道",
+  "parentDistrictAdcode": "652801",
+  "center": [
+   86.15112,
+   41.77214
+  ],
+  "radiusMeters": 3000
+ }
+]

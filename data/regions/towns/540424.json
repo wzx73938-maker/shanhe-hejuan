@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "54042450",
+  "name": "古乡",
+  "parentDistrictAdcode": "540424",
+  "center": [
+   95.50375,
+   29.90436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042451",
+  "name": "松宗镇",
+  "parentDistrictAdcode": "540424",
+  "center": [
+   96.10587,
+   29.74528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042452",
+  "name": "扎木镇",
+  "parentDistrictAdcode": "540424",
+  "center": [
+   95.77541,
+   29.85032
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042453",
+  "name": "多吉乡",
+  "parentDistrictAdcode": "540424",
+  "center": [
+   96.08868,
+   29.98287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042454",
+  "name": "易贡乡",
+  "parentDistrictAdcode": "540424",
+  "center": [
+   94.81713,
+   30.26705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042455",
+  "name": "玉许乡",
+  "parentDistrictAdcode": "540424",
+  "center": [
+   95.38768,
+   30.20225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042456",
+  "name": "玉普乡",
+  "parentDistrictAdcode": "540424",
+  "center": [
+   96.24829,
+   29.6307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042457",
+  "name": "倾多镇",
+  "parentDistrictAdcode": "540424",
+  "center": [
+   95.60286,
+   30.05476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042458",
+  "name": "康玉乡",
+  "parentDistrictAdcode": "540424",
+  "center": [
+   96.43204,
+   30.1673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042459",
+  "name": "八盖乡",
+  "parentDistrictAdcode": "540424",
+  "center": [
+   94.34525,
+   30.39479
+  ],
+  "radiusMeters": 3000
+ }
+]

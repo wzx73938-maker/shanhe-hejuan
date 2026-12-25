@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "41082150",
+  "name": "云台山镇",
+  "parentDistrictAdcode": "410821",
+  "center": [
+   113.38018,
+   35.41759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082151",
+  "name": "王屯乡",
+  "parentDistrictAdcode": "410821",
+  "center": [
+   113.43159,
+   35.17884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082152",
+  "name": "郇封镇",
+  "parentDistrictAdcode": "410821",
+  "center": [
+   113.47395,
+   35.18527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082153",
+  "name": "五里源乡",
+  "parentDistrictAdcode": "410821",
+  "center": [
+   113.4566,
+   35.30327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082154",
+  "name": "城关镇",
+  "parentDistrictAdcode": "410821",
+  "center": [
+   113.44461,
+   35.23077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082155",
+  "name": "七贤镇",
+  "parentDistrictAdcode": "410821",
+  "center": [
+   113.40561,
+   35.36552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082156",
+  "name": "周庄镇",
+  "parentDistrictAdcode": "410821",
+  "center": [
+   113.36054,
+   35.22003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082157",
+  "name": "西村乡",
+  "parentDistrictAdcode": "410821",
+  "center": [
+   113.28253,
+   35.32341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41082158",
+  "name": "文昌街道",
+  "parentDistrictAdcode": "410821",
+  "center": [
+   113.35534,
+   35.17339
+  ],
+  "radiusMeters": 3000
+ }
+]

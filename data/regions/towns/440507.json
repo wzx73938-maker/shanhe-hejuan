@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "44050750",
+  "name": "外砂街道",
+  "parentDistrictAdcode": "440507",
+  "center": [
+   116.75478,
+   23.44105
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44050751",
+  "name": "新溪街道",
+  "parentDistrictAdcode": "440507",
+  "center": [
+   116.774,
+   23.3958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44050752",
+  "name": "金霞街道",
+  "parentDistrictAdcode": "440507",
+  "center": [
+   116.72119,
+   23.3757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44050753",
+  "name": "珠池街道",
+  "parentDistrictAdcode": "440507",
+  "center": [
+   116.73834,
+   23.36846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44050754",
+  "name": "新津街道",
+  "parentDistrictAdcode": "440507",
+  "center": [
+   116.73542,
+   23.37881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44050755",
+  "name": "鸥汀街道",
+  "parentDistrictAdcode": "440507",
+  "center": [
+   116.7174,
+   23.41498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44050756",
+  "name": "龙祥街道",
+  "parentDistrictAdcode": "440507",
+  "center": [
+   116.72449,
+   23.40509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44050757",
+  "name": "龙华街道",
+  "parentDistrictAdcode": "440507",
+  "center": [
+   116.74444,
+   23.42918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44050758",
+  "name": "新海街道",
+  "parentDistrictAdcode": "440507",
+  "center": [
+   116.78392,
+   23.37465
+  ],
+  "radiusMeters": 3000
+ }
+]

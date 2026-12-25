@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "37032250",
+  "name": "高城镇",
+  "parentDistrictAdcode": "370322",
+  "center": [
+   117.90997,
+   37.09955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032251",
+  "name": "木李镇",
+  "parentDistrictAdcode": "370322",
+  "center": [
+   117.68373,
+   37.22276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032252",
+  "name": "花沟镇",
+  "parentDistrictAdcode": "370322",
+  "center": [
+   117.75623,
+   37.13607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032253",
+  "name": "常家镇",
+  "parentDistrictAdcode": "370322",
+  "center": [
+   117.8305,
+   37.21573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032254",
+  "name": "唐坊镇",
+  "parentDistrictAdcode": "370322",
+  "center": [
+   117.99859,
+   37.18685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032255",
+  "name": "黑里寨镇",
+  "parentDistrictAdcode": "370322",
+  "center": [
+   117.6452,
+   37.1079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032256",
+  "name": "青城镇",
+  "parentDistrictAdcode": "370322",
+  "center": [
+   117.69602,
+   37.17898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032257",
+  "name": "芦湖街道",
+  "parentDistrictAdcode": "370322",
+  "center": [
+   117.8494,
+   37.16242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37032258",
+  "name": "田镇街道",
+  "parentDistrictAdcode": "370322",
+  "center": [
+   117.81616,
+   37.17074
+  ],
+  "radiusMeters": 3000
+ }
+]

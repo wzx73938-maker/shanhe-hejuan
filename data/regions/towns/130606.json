@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "13060650",
+  "name": "五尧镇",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.46465,
+   38.80585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060651",
+  "name": "焦庄镇",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.54182,
+   38.83698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060652",
+  "name": "南大园乡",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.5065,
+   38.83793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060653",
+  "name": "杨庄乡",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.52283,
+   38.8538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060654",
+  "name": "韩庄乡",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.51131,
+   38.88879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060655",
+  "name": "东金庄乡",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.54181,
+   38.87436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060656",
+  "name": "百楼镇",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.55568,
+   38.90014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060657",
+  "name": "东关街道",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.52322,
+   38.86702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060658",
+  "name": "和平里街道",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.4999,
+   38.87145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060659",
+  "name": "红星街道",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.50936,
+   38.8562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060660",
+  "name": "联盟街道",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.51908,
+   38.84903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060661",
+  "name": "南关街道",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.4828,
+   38.84457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060662",
+  "name": "五四路街道",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.5015,
+   38.88774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060663",
+  "name": "西关街道",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.48999,
+   38.87031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060664",
+  "name": "永华街道",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.48495,
+   38.85431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060665",
+  "name": "裕华街道",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.50086,
+   38.85482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060666",
+  "name": "中华路街道",
+  "parentDistrictAdcode": "130606",
+  "center": [
+   115.50745,
+   38.87028
+  ],
+  "radiusMeters": 3000
+ }
+]

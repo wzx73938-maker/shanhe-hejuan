@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "37152150",
+  "name": "石佛镇",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   115.86046,
+   36.23581
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152151",
+  "name": "七级镇",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   116.03236,
+   36.24725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152152",
+  "name": "寿张镇",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   115.8572,
+   36.00934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152153",
+  "name": "阿城镇",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   116.05641,
+   36.16321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152154",
+  "name": "张秋镇",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   116.01089,
+   36.06584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152155",
+  "name": "大布镇",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   115.77782,
+   36.16753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152156",
+  "name": "金斗营镇",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   115.68633,
+   35.96865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152157",
+  "name": "高庙王镇",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   115.73145,
+   36.04262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152158",
+  "name": "西湖镇",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   115.70446,
+   36.10333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152159",
+  "name": "郭屯镇",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   115.91001,
+   36.28096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152160",
+  "name": "十五里园镇",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   115.92555,
+   36.04869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152161",
+  "name": "李台镇",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   115.74585,
+   36.0033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152162",
+  "name": "定水镇",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   115.82467,
+   36.25338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152163",
+  "name": "安乐镇",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   115.92664,
+   36.21407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152164",
+  "name": "阎楼镇",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   115.89367,
+   36.12845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152165",
+  "name": "狮子楼街道",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   115.77669,
+   36.12995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152166",
+  "name": "侨润街道",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   115.79156,
+   36.11519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37152167",
+  "name": "博济桥街道",
+  "parentDistrictAdcode": "371521",
+  "center": [
+   115.79244,
+   36.10896
+  ],
+  "radiusMeters": 3000
+ }
+]

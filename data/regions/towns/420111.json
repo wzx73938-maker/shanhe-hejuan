@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "42011150",
+  "name": "九峰街道",
+  "parentDistrictAdcode": "420111",
+  "center": [
+   114.48309,
+   30.50267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011151",
+  "name": "左岭街道",
+  "parentDistrictAdcode": "420111",
+  "center": [
+   114.60658,
+   30.52677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011152",
+  "name": "花山街道",
+  "parentDistrictAdcode": "420111",
+  "center": [
+   114.52255,
+   30.54556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011153",
+  "name": "八吉府街道",
+  "parentDistrictAdcode": "420111",
+  "center": [
+   114.46244,
+   30.65852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011154",
+  "name": "天兴乡",
+  "parentDistrictAdcode": "420111",
+  "center": [
+   114.41637,
+   30.67445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011155",
+  "name": "清谭湖街道",
+  "parentDistrictAdcode": "420111",
+  "center": [
+   114.54213,
+   30.57137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011156",
+  "name": "张家湾街道",
+  "parentDistrictAdcode": "420111",
+  "center": [
+   114.29294,
+   30.49343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011157",
+  "name": "黄家湖大学城",
+  "parentDistrictAdcode": "420111",
+  "center": [
+   114.27638,
+   30.44247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011158",
+  "name": "珞珈山街道",
+  "parentDistrictAdcode": "420111",
+  "center": [
+   114.36581,
+   30.53037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011159",
+  "name": "和平街道",
+  "parentDistrictAdcode": "420111",
+  "center": [
+   114.38904,
+   30.60513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011160",
+  "name": "青菱街道",
+  "parentDistrictAdcode": "420111",
+  "center": [
+   114.2534,
+   30.45907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011161",
+  "name": "狮子山街道",
+  "parentDistrictAdcode": "420111",
+  "center": [
+   114.3485,
+   30.4764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011162",
+  "name": "卓刀泉街道",
+  "parentDistrictAdcode": "420111",
+  "center": [
+   114.37047,
+   30.51792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42011163",
+  "name": "珞南街道",
+  "parentDistrictAdcode": "420111",
+  "center": [
+   114.35009,
+   30.51527
+  ],
+  "radiusMeters": 3000
+ }
+]

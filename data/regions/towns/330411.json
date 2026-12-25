@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "33041150",
+  "name": "洪合镇",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.66409,
+   30.68152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041151",
+  "name": "王店镇",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.72013,
+   30.62213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041152",
+  "name": "新塍镇",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.61096,
+   30.79673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041153",
+  "name": "双桥社区",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.71725,
+   30.82499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041154",
+  "name": "南汇社区",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.75997,
+   30.9237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041155",
+  "name": "虹阳社区",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.67466,
+   30.84296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041156",
+  "name": "王江泾镇",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.71743,
+   30.88246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041157",
+  "name": "荷花社区",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.73326,
+   30.89687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041158",
+  "name": "王江泾社区",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.71408,
+   30.87114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041159",
+  "name": "新桥社区",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.71348,
+   30.86436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041160",
+  "name": "闻川社区",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.71041,
+   30.8807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041161",
+  "name": "田乐社区",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.71595,
+   30.93518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041162",
+  "name": "天星社区",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.75489,
+   30.81183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041163",
+  "name": "油车港镇",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.75473,
+   30.82377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041164",
+  "name": "中山社区",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.70216,
+   30.76621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041165",
+  "name": "亚都社区",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.71366,
+   30.75666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041166",
+  "name": "春晓社区",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.70842,
+   30.76742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041167",
+  "name": "新城街道",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.69395,
+   30.7786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041168",
+  "name": "塘汇街道",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.77655,
+   30.79213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041169",
+  "name": "嘉北街道",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.72457,
+   30.77593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33041170",
+  "name": "高照街道",
+  "parentDistrictAdcode": "330411",
+  "center": [
+   120.67153,
+   30.75549
+  ],
+  "radiusMeters": 3000
+ }
+]

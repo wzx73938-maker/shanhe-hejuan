@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53011450",
+  "name": "马金铺街道",
+  "parentDistrictAdcode": "530114",
+  "center": [
+   102.80581,
+   24.78546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011451",
+  "name": "洛龙街道",
+  "parentDistrictAdcode": "530114",
+  "center": [
+   102.82873,
+   24.88291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011452",
+  "name": "七甸街道",
+  "parentDistrictAdcode": "530114",
+  "center": [
+   102.94825,
+   24.95362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011453",
+  "name": "龙城街道",
+  "parentDistrictAdcode": "530114",
+  "center": [
+   102.79775,
+   24.88844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011454",
+  "name": "大渔街道",
+  "parentDistrictAdcode": "530114",
+  "center": [
+   102.79347,
+   24.8268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011455",
+  "name": "斗南街道",
+  "parentDistrictAdcode": "530114",
+  "center": [
+   102.79147,
+   24.91041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011456",
+  "name": "洛羊街道",
+  "parentDistrictAdcode": "530114",
+  "center": [
+   102.80846,
+   24.92678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011457",
+  "name": "乌龙街道",
+  "parentDistrictAdcode": "530114",
+  "center": [
+   102.80411,
+   24.85777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53011458",
+  "name": "雨花街道",
+  "parentDistrictAdcode": "530114",
+  "center": [
+   102.82968,
+   24.8359
+  ],
+  "radiusMeters": 3000
+ }
+]

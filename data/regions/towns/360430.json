@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "36043050",
+  "name": "龙城镇",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.5487,
+   29.8961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043051",
+  "name": "杨梓镇",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.60966,
+   29.6408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043052",
+  "name": "马垱镇",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.65977,
+   29.98999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043053",
+  "name": "东升镇",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.69741,
+   29.83412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043054",
+  "name": "乐观",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.55406,
+   29.66271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043055",
+  "name": "天红镇",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.44541,
+   29.68307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043056",
+  "name": "太平关乡",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.43545,
+   29.75029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043057",
+  "name": "太泊湖农业综合开发区",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.65598,
+   29.92092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043058",
+  "name": "棉船镇",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.61299,
+   30.02374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043059",
+  "name": "浩山乡",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.7973,
+   29.88279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043060",
+  "name": "湖西",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.49228,
+   29.79039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043061",
+  "name": "瀼溪镇",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.72802,
+   29.91285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043062",
+  "name": "黄岭乡",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.57273,
+   29.79781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043063",
+  "name": "黄花镇",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.60141,
+   29.85917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043064",
+  "name": "芙蓉墩镇",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.49957,
+   29.8578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043065",
+  "name": "定山镇",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.41782,
+   29.82215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043066",
+  "name": "建筑材料厂",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.40473,
+   29.84076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043067",
+  "name": "上十岭综合垦殖场",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.69945,
+   29.78215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043068",
+  "name": "芙蓉农场",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.51592,
+   29.81579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043069",
+  "name": "黄乐林场",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.56792,
+   29.71796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043070",
+  "name": "太泊湖水产养殖场",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.68693,
+   29.97742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043071",
+  "name": "棉花原种场国营分场",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.68237,
+   29.97232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043072",
+  "name": "水产养殖场",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.53185,
+   29.87484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36043073",
+  "name": "东升",
+  "parentDistrictAdcode": "360430",
+  "center": [
+   116.70184,
+   29.8269
+  ],
+  "radiusMeters": 3000
+ }
+]

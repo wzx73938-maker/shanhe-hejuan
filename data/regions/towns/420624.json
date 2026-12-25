@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "42062450",
+  "name": "九集镇",
+  "parentDistrictAdcode": "420624",
+  "center": [
+   112.00267,
+   31.81376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062451",
+  "name": "城关镇",
+  "parentDistrictAdcode": "420624",
+  "center": [
+   111.84544,
+   31.77415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062452",
+  "name": "肖堰镇",
+  "parentDistrictAdcode": "420624",
+  "center": [
+   111.77116,
+   31.48619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062453",
+  "name": "武安镇",
+  "parentDistrictAdcode": "420624",
+  "center": [
+   112.0146,
+   31.68263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062454",
+  "name": "巡检镇",
+  "parentDistrictAdcode": "420624",
+  "center": [
+   111.61139,
+   31.37961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062455",
+  "name": "薛坪镇",
+  "parentDistrictAdcode": "420624",
+  "center": [
+   111.67292,
+   31.63431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062456",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "420624",
+  "center": [
+   111.58274,
+   31.5296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062457",
+  "name": "李庙镇",
+  "parentDistrictAdcode": "420624",
+  "center": [
+   111.68581,
+   31.83525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062458",
+  "name": "长坪镇",
+  "parentDistrictAdcode": "420624",
+  "center": [
+   111.55996,
+   31.7897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062459",
+  "name": "东巩镇",
+  "parentDistrictAdcode": "420624",
+  "center": [
+   111.83789,
+   31.32269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062460",
+  "name": "中国绿谷",
+  "parentDistrictAdcode": "420624",
+  "center": [
+   111.90588,
+   31.81232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062461",
+  "name": "涌泉",
+  "parentDistrictAdcode": "420624",
+  "center": [
+   111.91141,
+   31.78949
+  ],
+  "radiusMeters": 3000
+ }
+]

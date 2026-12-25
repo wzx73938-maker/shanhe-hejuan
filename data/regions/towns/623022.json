@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "62302250",
+  "name": "阿子滩镇 ཨ་གཟིགས་ཐང་།",
+  "parentDistrictAdcode": "623022",
+  "center": [
+   103.31673,
+   34.70746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302251",
+  "name": "刀告乡 མདོ་ཁོག",
+  "parentDistrictAdcode": "623022",
+  "center": [
+   103.12583,
+   34.50064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302252",
+  "name": "喀尔钦镇 མཁར་ཆེན་།",
+  "parentDistrictAdcode": "623022",
+  "center": [
+   103.35536,
+   34.60381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302253",
+  "name": "木耳镇 མ་རུ།",
+  "parentDistrictAdcode": "623022",
+  "center": [
+   103.59008,
+   34.56666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302254",
+  "name": "纳浪镇 གནའ་ལུང་།",
+  "parentDistrictAdcode": "623022",
+  "center": [
+   103.70563,
+   34.51416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302255",
+  "name": "尼巴镇 ཉིན་པ།",
+  "parentDistrictAdcode": "623022",
+  "center": [
+   103.08723,
+   34.45517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302256",
+  "name": "恰盖乡 ཁྱ་དགེ",
+  "parentDistrictAdcode": "623022",
+  "center": [
+   103.46378,
+   34.84071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302257",
+  "name": "申藏镇 གཤིན་ཚང་།",
+  "parentDistrictAdcode": "623022",
+  "center": [
+   103.38285,
+   34.73361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302258",
+  "name": "洮砚镇 གླ་བོ་གཤིས།",
+  "parentDistrictAdcode": "623022",
+  "center": [
+   103.79866,
+   34.76995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302259",
+  "name": "扎古录镇 བྲག་ཁོག་ལུང་།",
+  "parentDistrictAdcode": "623022",
+  "center": [
+   103.18796,
+   34.65284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302260",
+  "name": "柳林镇 ལྕང་ཚལ།",
+  "parentDistrictAdcode": "623022",
+  "center": [
+   103.50188,
+   34.58936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302261",
+  "name": "杓哇土族乡 ཤོ་བ།",
+  "parentDistrictAdcode": "623022",
+  "center": [
+   103.5748,
+   34.97871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302262",
+  "name": "康多乡 ཁང་ཐོག",
+  "parentDistrictAdcode": "623022",
+  "center": [
+   103.53905,
+   35.03303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302263",
+  "name": "藏巴哇镇 གཙང་པ་བ།",
+  "parentDistrictAdcode": "623022",
+  "center": [
+   103.86541,
+   34.87533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62302264",
+  "name": "完冒镇 ཝ་དམར།",
+  "parentDistrictAdcode": "623022",
+  "center": [
+   103.20243,
+   34.80044
+  ],
+  "radiusMeters": 3000
+ }
+]

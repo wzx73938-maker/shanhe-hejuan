@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "23022450",
+  "name": "克利镇",
+  "parentDistrictAdcode": "230224",
+  "center": [
+   123.44222,
+   46.50642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022451",
+  "name": "江桥镇 ᠵᠢᠶᠠᠩ ᠴᠢᠶᠣᠤ",
+  "parentDistrictAdcode": "230224",
+  "center": [
+   123.68755,
+   46.77177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022452",
+  "name": "大兴镇",
+  "parentDistrictAdcode": "230224",
+  "center": [
+   123.74591,
+   46.87802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022453",
+  "name": "塔子城镇",
+  "parentDistrictAdcode": "230224",
+  "center": [
+   123.05124,
+   46.60883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022454",
+  "name": "和平镇",
+  "parentDistrictAdcode": "230224",
+  "center": [
+   123.15628,
+   46.52257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022455",
+  "name": "汤池镇",
+  "parentDistrictAdcode": "230224",
+  "center": [
+   123.7663,
+   46.97852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022456",
+  "name": "宁姜乡 ᠨᠢᠩ ᠵᠢᠶᠠᠩ",
+  "parentDistrictAdcode": "230224",
+  "center": [
+   123.7282,
+   46.28975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022457",
+  "name": "平洋镇",
+  "parentDistrictAdcode": "230224",
+  "center": [
+   123.53808,
+   46.598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022458",
+  "name": "胜利乡 ᠱᠧᠩ ᠯᠢ",
+  "parentDistrictAdcode": "230224",
+  "center": [
+   123.61679,
+   46.45818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022459",
+  "name": "六三农场",
+  "parentDistrictAdcode": "230224",
+  "center": [
+   123.32916,
+   46.57648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23022460",
+  "name": "泰来镇",
+  "parentDistrictAdcode": "230224",
+  "center": [
+   123.41957,
+   46.39901
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "41172150",
+  "name": "五沟营镇",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   114.16005,
+   33.43205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172151",
+  "name": "盆尧镇",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   114.11899,
+   33.39306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172152",
+  "name": "人和乡",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   114.03709,
+   33.50604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172153",
+  "name": "专探乡",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   113.91128,
+   33.33475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172154",
+  "name": "师灵镇",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   113.82884,
+   33.39448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172155",
+  "name": "权寨镇",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   113.8638,
+   33.44065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172156",
+  "name": "宋集镇",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   113.97826,
+   33.46215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172157",
+  "name": "谭店乡",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   113.93215,
+   33.37814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172158",
+  "name": "杨庄乡",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   113.84069,
+   33.33313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172159",
+  "name": "柏城街道",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   114.02969,
+   33.38259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172160",
+  "name": "柏亭街道",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   114.00507,
+   33.38917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172161",
+  "name": "柏苑街道",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   114.01845,
+   33.40129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172162",
+  "name": "蔡寨乡",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   113.97073,
+   33.26638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172163",
+  "name": "重渠镇",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   114.10078,
+   33.31723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172164",
+  "name": "出山镇",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   113.65893,
+   33.29368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172165",
+  "name": "二郎镇",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   114.00786,
+   33.30323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172166",
+  "name": "焦庄乡",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   114.04094,
+   33.24649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172167",
+  "name": "嫘祖镇",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   113.73505,
+   33.38966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41172168",
+  "name": "芦庙乡",
+  "parentDistrictAdcode": "411721",
+  "center": [
+   113.72103,
+   33.3187
+  ],
+  "radiusMeters": 3000
+ }
+]

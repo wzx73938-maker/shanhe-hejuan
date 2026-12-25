@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "37010350",
+  "name": "王官庄街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   116.96029,
+   36.6285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010351",
+  "name": "大观园街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   116.99524,
+   36.65899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010352",
+  "name": "杆石桥街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   116.98953,
+   36.65151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010353",
+  "name": "四里村街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   116.99801,
+   36.64342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010354",
+  "name": "魏家庄街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   117.00232,
+   36.6675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010355",
+  "name": "二七新村街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   116.99356,
+   36.63407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010356",
+  "name": "七里山街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   116.99645,
+   36.62927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010357",
+  "name": "六里山街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   117.00153,
+   36.61977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010358",
+  "name": "舜玉路街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   117.01691,
+   36.62637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010359",
+  "name": "泺源街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   117.01345,
+   36.66355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010360",
+  "name": "白马山街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   116.93259,
+   36.62947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010361",
+  "name": "七贤街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   116.95872,
+   36.61173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010362",
+  "name": "十六里河街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   117.00388,
+   36.60267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010363",
+  "name": "兴隆街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   117.03587,
+   36.6004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010364",
+  "name": "党家街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   116.90121,
+   36.5838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010365",
+  "name": "陡沟街道",
+  "parentDistrictAdcode": "370103",
+  "center": [
+   116.89457,
+   36.60388
+  ],
+  "radiusMeters": 3000
+ }
+]

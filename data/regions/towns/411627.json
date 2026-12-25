@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "41162750",
+  "name": "张集镇",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   115.02829,
+   33.96149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162751",
+  "name": "常营镇",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.61727,
+   34.11629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162752",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.6303,
+   34.03187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162753",
+  "name": "杨庙乡",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.91138,
+   34.17045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162754",
+  "name": "转楼镇",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.93541,
+   34.2478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162755",
+  "name": "芝麻洼乡",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.66606,
+   34.21333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162756",
+  "name": "龙曲镇",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.84446,
+   34.26555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162757",
+  "name": "高贤镇",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.74786,
+   34.2227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162758",
+  "name": "王集乡",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.84531,
+   34.18707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162759",
+  "name": "清集镇",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.71354,
+   34.13349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162760",
+  "name": "五里口乡",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.7572,
+   33.91747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162761",
+  "name": "符草楼镇",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.94228,
+   33.96037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162762",
+  "name": "大许寨镇",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.79859,
+   34.00066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162763",
+  "name": "阳夏街道",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.86797,
+   34.06425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162764",
+  "name": "城郊乡",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.8704,
+   34.07925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162765",
+  "name": "独塘乡",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.78456,
+   34.1089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162766",
+  "name": "高朗乡",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.95444,
+   34.11058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162767",
+  "name": "老冢镇",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.87038,
+   33.92642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162768",
+  "name": "马厂镇",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   115.01363,
+   34.02952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162769",
+  "name": "毛庄街道",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.86793,
+   34.04246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162770",
+  "name": "马头镇",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   115.04777,
+   34.17366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162771",
+  "name": "逊母口镇",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   114.70145,
+   34.02488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162772",
+  "name": "朱口镇",
+  "parentDistrictAdcode": "411627",
+  "center": [
+   115.08083,
+   34.09919
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "21030250",
+  "name": "大孤山街道",
+  "parentDistrictAdcode": "210302",
+  "center": [
+   123.05161,
+   41.06464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030251",
+  "name": "常青街道",
+  "parentDistrictAdcode": "210302",
+  "center": [
+   123.00056,
+   41.09345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030252",
+  "name": "长甸街道",
+  "parentDistrictAdcode": "210302",
+  "center": [
+   122.99868,
+   41.08048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030253",
+  "name": "对炉街道",
+  "parentDistrictAdcode": "210302",
+  "center": [
+   123.00722,
+   41.12608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030254",
+  "name": "钢城街道",
+  "parentDistrictAdcode": "210302",
+  "center": [
+   122.99664,
+   41.12332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030255",
+  "name": "和平街道",
+  "parentDistrictAdcode": "210302",
+  "center": [
+   123.01226,
+   41.11776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030256",
+  "name": "湖南街道",
+  "parentDistrictAdcode": "210302",
+  "center": [
+   123.0104,
+   41.08987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030257",
+  "name": "解放街道",
+  "parentDistrictAdcode": "210302",
+  "center": [
+   122.98414,
+   41.09005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030258",
+  "name": "山南街道",
+  "parentDistrictAdcode": "210302",
+  "center": [
+   122.98524,
+   41.09935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030259",
+  "name": "胜利街道",
+  "parentDistrictAdcode": "210302",
+  "center": [
+   122.99279,
+   41.10776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030260",
+  "name": "东四方台街道",
+  "parentDistrictAdcode": "210302",
+  "center": [
+   123.15458,
+   41.03036
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030261",
+  "name": "新兴街道",
+  "parentDistrictAdcode": "210302",
+  "center": [
+   123.0262,
+   41.08006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030262",
+  "name": "园林街道",
+  "parentDistrictAdcode": "210302",
+  "center": [
+   123.00278,
+   41.10729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21030263",
+  "name": "站前街道",
+  "parentDistrictAdcode": "210302",
+  "center": [
+   122.99287,
+   41.11487
+  ],
+  "radiusMeters": 3000
+ }
+]

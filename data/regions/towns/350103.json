@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "35010350",
+  "name": "鳌峰街道",
+  "parentDistrictAdcode": "350103",
+  "center": [
+   119.35203,
+   26.05278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010351",
+  "name": "瀛洲街道",
+  "parentDistrictAdcode": "350103",
+  "center": [
+   119.32624,
+   26.05582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010352",
+  "name": "新港街道",
+  "parentDistrictAdcode": "350103",
+  "center": [
+   119.31798,
+   26.06351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010353",
+  "name": "洋中街道",
+  "parentDistrictAdcode": "350103",
+  "center": [
+   119.30405,
+   26.0554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010354",
+  "name": "后洲街道",
+  "parentDistrictAdcode": "350103",
+  "center": [
+   119.31042,
+   26.05556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010355",
+  "name": "苍霞街道",
+  "parentDistrictAdcode": "350103",
+  "center": [
+   119.29627,
+   26.04853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010356",
+  "name": "义洲街道",
+  "parentDistrictAdcode": "350103",
+  "center": [
+   119.29632,
+   26.05808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010357",
+  "name": "宁化街道",
+  "parentDistrictAdcode": "350103",
+  "center": [
+   119.28479,
+   26.05919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010358",
+  "name": "上海街道",
+  "parentDistrictAdcode": "350103",
+  "center": [
+   119.29554,
+   26.06709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35010359",
+  "name": "茶亭街道",
+  "parentDistrictAdcode": "350103",
+  "center": [
+   119.3084,
+   26.06807
+  ],
+  "radiusMeters": 3000
+ }
+]

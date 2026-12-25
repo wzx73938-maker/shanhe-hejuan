@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53342350",
+  "name": "康普乡",
+  "parentDistrictAdcode": "533423",
+  "center": [
+   99.01826,
+   27.59749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342351",
+  "name": "巴迪乡",
+  "parentDistrictAdcode": "533423",
+  "center": [
+   99.00583,
+   27.8689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342352",
+  "name": "叶枝镇",
+  "parentDistrictAdcode": "533423",
+  "center": [
+   99.04723,
+   27.69867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342353",
+  "name": "维登乡",
+  "parentDistrictAdcode": "533423",
+  "center": [
+   99.17242,
+   27.09262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342354",
+  "name": "中路乡",
+  "parentDistrictAdcode": "533423",
+  "center": [
+   99.15709,
+   27.16368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342355",
+  "name": "攀天阁乡",
+  "parentDistrictAdcode": "533423",
+  "center": [
+   99.22135,
+   27.33073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342356",
+  "name": "保和镇",
+  "parentDistrictAdcode": "533423",
+  "center": [
+   99.30533,
+   27.22594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342357",
+  "name": "塔城镇",
+  "parentDistrictAdcode": "533423",
+  "center": [
+   99.40303,
+   27.60375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342358",
+  "name": "永春乡",
+  "parentDistrictAdcode": "533423",
+  "center": [
+   99.35484,
+   27.12037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53342359",
+  "name": "白济汛乡",
+  "parentDistrictAdcode": "533423",
+  "center": [
+   99.09586,
+   27.32135
+  ],
+  "radiusMeters": 3000
+ }
+]

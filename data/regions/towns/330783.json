@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "33078350",
+  "name": "东阳江镇",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.43746,
+   29.24885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078351",
+  "name": "佐村镇",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.50116,
+   29.31813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078352",
+  "name": "歌山镇",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.39634,
+   29.27568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078353",
+  "name": "虎鹿镇",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.45798,
+   29.37033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078354",
+  "name": "巍山镇",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.43478,
+   29.31869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078355",
+  "name": "横店镇",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.31565,
+   29.15205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078356",
+  "name": "南马镇",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.22382,
+   29.10287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078357",
+  "name": "画水镇",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.14311,
+   29.16153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078358",
+  "name": "湖溪镇",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.39165,
+   29.17648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078359",
+  "name": "马宅镇",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.37445,
+   29.0884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078360",
+  "name": "千祥镇",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.31606,
+   29.04138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078361",
+  "name": "六石街道",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.33212,
+   29.30049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078362",
+  "name": "吴宁街道",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.23103,
+   29.26385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078363",
+  "name": "白云街道",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.22093,
+   29.27037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078364",
+  "name": "江北街道",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.25148,
+   29.28435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078365",
+  "name": "城东街道",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.24392,
+   29.25908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078366",
+  "name": "南市街道",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.22294,
+   29.25192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33078367",
+  "name": "三单乡",
+  "parentDistrictAdcode": "330783",
+  "center": [
+   120.63644,
+   29.29705
+  ],
+  "radiusMeters": 3000
+ }
+]

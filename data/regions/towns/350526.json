@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "35052650",
+  "name": "雷峰镇",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.29974,
+   25.57224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052651",
+  "name": "南埕镇",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.38982,
+   25.62993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052652",
+  "name": "水口镇",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.4449,
+   25.70019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052653",
+  "name": "国宝乡",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.18446,
+   25.60232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052654",
+  "name": "赤水镇",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.1375,
+   25.64142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052655",
+  "name": "大铭乡",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.08507,
+   25.68624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052656",
+  "name": "春美乡",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   117.9983,
+   25.68177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052657",
+  "name": "上涌镇",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.16314,
+   25.72681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052658",
+  "name": "龙门滩镇",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.3556,
+   25.49637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052659",
+  "name": "桂阳乡",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.23628,
+   25.77177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052660",
+  "name": "葛坑镇",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.20824,
+   25.84216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052661",
+  "name": "杨梅乡",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.28096,
+   25.86912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052662",
+  "name": "浔中镇",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.24682,
+   25.50098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052663",
+  "name": "美湖镇",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.07954,
+   25.61395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052664",
+  "name": "盖德镇",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.18727,
+   25.50702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052665",
+  "name": "龙浔镇",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.22915,
+   25.48446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052666",
+  "name": "汤头乡",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.13498,
+   25.80293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35052667",
+  "name": "三班镇",
+  "parentDistrictAdcode": "350526",
+  "center": [
+   118.29599,
+   25.4486
+  ],
+  "radiusMeters": 3000
+ }
+]

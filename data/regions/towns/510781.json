@@ -1,0 +1,352 @@
+[
+ {
+  "adcode": "51078150",
+  "name": "马角镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   105.07963,
+   32.08566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078151",
+  "name": "枫顺乡",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   105.05351,
+   32.24065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078152",
+  "name": "小溪坝镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   105.00561,
+   31.893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078153",
+  "name": "大康镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.73311,
+   31.85834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078154",
+  "name": "大堰镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.80298,
+   31.70689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078155",
+  "name": "东兴镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.76516,
+   31.65721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078156",
+  "name": "东安乡",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   105.0294,
+   31.85928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078157",
+  "name": "二郎庙镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   105.09351,
+   32.04142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078158",
+  "name": "方水镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.64837,
+   31.58897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078159",
+  "name": "贯山镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.84119,
+   31.72851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078160",
+  "name": "含增镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.60936,
+   31.77434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078161",
+  "name": "河口镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   105.13085,
+   31.90283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078162",
+  "name": "厚坝镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   105.06554,
+   31.9662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078163",
+  "name": "九岭镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.67324,
+   31.63661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078164",
+  "name": "龙凤镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.71949,
+   31.63349
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078165",
+  "name": "青莲镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.68028,
+   31.67494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078166",
+  "name": "三合镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.76106,
+   31.76684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078167",
+  "name": "双河镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.88464,
+   31.86414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078168",
+  "name": "太平镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.73025,
+   31.77232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078169",
+  "name": "文胜镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   105.02924,
+   32.01485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078170",
+  "name": "武都镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.77849,
+   31.88182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078171",
+  "name": "新兴乡",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.94933,
+   31.84508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078172",
+  "name": "新安镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.88513,
+   31.79182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078173",
+  "name": "西屏镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.6208,
+   31.71379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078174",
+  "name": "雁门镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   105.19822,
+   32.21722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078175",
+  "name": "义新镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.88959,
+   31.73391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078176",
+  "name": "永胜镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.88513,
+   31.92663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078177",
+  "name": "云集乡",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   105.20291,
+   32.04266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078178",
+  "name": "彰明镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.72431,
+   31.71184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078179",
+  "name": "战旗镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.94762,
+   31.77534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078180",
+  "name": "中坝街道",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.7421,
+   31.77599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078181",
+  "name": "重华镇",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.98241,
+   31.95513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078182",
+  "name": "重兴乡",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   105.16451,
+   31.96212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078183",
+  "name": "香泉",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   104.5831,
+   31.735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51078184",
+  "name": "华坪街道",
+  "parentDistrictAdcode": "510781",
+  "center": [
+   105.00493,
+   32.04729
+  ],
+  "radiusMeters": 3000
+ }
+]

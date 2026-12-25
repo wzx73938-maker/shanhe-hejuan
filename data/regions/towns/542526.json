@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "54252650",
+  "name": "洞措乡",
+  "parentDistrictAdcode": "542526",
+  "center": [
+   84.88041,
+   32.09618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252651",
+  "name": "先遣乡",
+  "parentDistrictAdcode": "542526",
+  "center": [
+   83.29909,
+   33.1178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252652",
+  "name": "麻米乡",
+  "parentDistrictAdcode": "542526",
+  "center": [
+   83.67087,
+   32.03734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252653",
+  "name": "物玛乡",
+  "parentDistrictAdcode": "542526",
+  "center": [
+   83.57897,
+   32.35706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252654",
+  "name": "察布乡",
+  "parentDistrictAdcode": "542526",
+  "center": [
+   84.26948,
+   33.31101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252655",
+  "name": "古姆乡རྒོད་མོ",
+  "parentDistrictAdcode": "542526",
+  "center": [
+   85.55545,
+   32.99869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252656",
+  "name": "改则镇",
+  "parentDistrictAdcode": "542526",
+  "center": [
+   84.05846,
+   32.30272
+  ],
+  "radiusMeters": 3000
+ }
+]

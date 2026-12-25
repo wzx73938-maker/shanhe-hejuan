@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "54052250",
+  "name": "江塘镇",
+  "parentDistrictAdcode": "540522",
+  "center": [
+   90.69075,
+   29.29613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052251",
+  "name": "杰德秀镇",
+  "parentDistrictAdcode": "540522",
+  "center": [
+   91.10017,
+   29.27395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052252",
+  "name": "东拉乡",
+  "parentDistrictAdcode": "540522",
+  "center": [
+   90.86861,
+   29.01252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052253",
+  "name": "朗杰学乡",
+  "parentDistrictAdcode": "540522",
+  "center": [
+   91.09925,
+   29.1557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052254",
+  "name": "甲竹林镇",
+  "parentDistrictAdcode": "540522",
+  "center": [
+   90.89474,
+   29.28312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052255",
+  "name": "岗堆镇",
+  "parentDistrictAdcode": "540522",
+  "center": [
+   90.81072,
+   29.26837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052256",
+  "name": "昌果乡",
+  "parentDistrictAdcode": "540522",
+  "center": [
+   91.13878,
+   29.35445
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052257",
+  "name": "克西乡",
+  "parentDistrictAdcode": "540522",
+  "center": [
+   91.1162,
+   29.24378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052258",
+  "name": "吉雄镇",
+  "parentDistrictAdcode": "540522",
+  "center": [
+   90.98749,
+   29.28945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54052259",
+  "name": "德康镇",
+  "parentDistrictAdcode": "540522",
+  "center": [
+   90.83856,
+   29.32159
+  ],
+  "radiusMeters": 3000
+ }
+]

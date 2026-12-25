@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "31011450",
+  "name": "徐行镇",
+  "parentDistrictAdcode": "310114",
+  "center": [
+   121.2803,
+   31.41621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011451",
+  "name": "安亭镇",
+  "parentDistrictAdcode": "310114",
+  "center": [
+   121.16139,
+   31.29639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011452",
+  "name": "南翔镇",
+  "parentDistrictAdcode": "310114",
+  "center": [
+   121.32077,
+   31.29388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011453",
+  "name": "马陆镇",
+  "parentDistrictAdcode": "310114",
+  "center": [
+   121.2836,
+   31.33296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011454",
+  "name": "嘉定镇街道",
+  "parentDistrictAdcode": "310114",
+  "center": [
+   121.25071,
+   31.38426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011455",
+  "name": "新成路街道",
+  "parentDistrictAdcode": "310114",
+  "center": [
+   121.26979,
+   31.38641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011456",
+  "name": "真新街道",
+  "parentDistrictAdcode": "310114",
+  "center": [
+   121.36026,
+   31.2444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011457",
+  "name": "江桥镇",
+  "parentDistrictAdcode": "310114",
+  "center": [
+   121.33159,
+   31.23899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011458",
+  "name": "外冈镇",
+  "parentDistrictAdcode": "310114",
+  "center": [
+   121.1629,
+   31.36344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011459",
+  "name": "华亭镇",
+  "parentDistrictAdcode": "310114",
+  "center": [
+   121.24231,
+   31.46887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011460",
+  "name": "菊园街道",
+  "parentDistrictAdcode": "310114",
+  "center": [
+   121.25249,
+   31.40296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011461",
+  "name": "嘉定工业区",
+  "parentDistrictAdcode": "310114",
+  "center": [
+   121.24534,
+   31.3583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011462",
+  "name": "娄塘镇",
+  "parentDistrictAdcode": "310114",
+  "center": [
+   121.20607,
+   31.41799
+  ],
+  "radiusMeters": 3000
+ }
+]

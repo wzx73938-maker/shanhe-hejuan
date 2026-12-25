@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "42052550",
+  "name": "嫘祖镇",
+  "parentDistrictAdcode": "420525",
+  "center": [
+   111.41632,
+   31.18812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052551",
+  "name": "河口乡",
+  "parentDistrictAdcode": "420525",
+  "center": [
+   111.64309,
+   31.26823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052552",
+  "name": "洋坪镇",
+  "parentDistrictAdcode": "420525",
+  "center": [
+   111.55984,
+   31.22076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052553",
+  "name": "旧县镇",
+  "parentDistrictAdcode": "420525",
+  "center": [
+   111.61394,
+   31.12355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052554",
+  "name": "茅坪场镇",
+  "parentDistrictAdcode": "420525",
+  "center": [
+   111.68292,
+   31.14417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052555",
+  "name": "花林寺镇",
+  "parentDistrictAdcode": "420525",
+  "center": [
+   111.63519,
+   30.91293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42052556",
+  "name": "鸣凤镇",
+  "parentDistrictAdcode": "420525",
+  "center": [
+   111.64898,
+   31.0554
+  ],
+  "radiusMeters": 3000
+ }
+]

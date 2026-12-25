@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "13032150",
+  "name": "三星口乡",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.46153,
+   40.43278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032151",
+  "name": "木头凳镇",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.3932,
+   40.46903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032152",
+  "name": "凤凰山乡",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.40649,
+   40.3326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032153",
+  "name": "干沟乡",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.51051,
+   40.49686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032154",
+  "name": "草碾乡",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   118.97086,
+   40.20218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032155",
+  "name": "茨榆山镇",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.15321,
+   40.30635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032156",
+  "name": "双山子镇",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.16679,
+   40.33635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032157",
+  "name": "隔河头镇",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.22747,
+   40.23155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032158",
+  "name": "土门子镇",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.193,
+   40.47856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032159",
+  "name": "马圈子镇",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.04985,
+   40.46927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032160",
+  "name": "大巫岚镇",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.21419,
+   40.41243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032161",
+  "name": "大石岭乡",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.16813,
+   40.52288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032162",
+  "name": "青龙镇",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   118.95507,
+   40.40439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032163",
+  "name": "安子岭乡",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.3336,
+   40.2968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032164",
+  "name": "八道河镇",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   118.78578,
+   40.39912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032165",
+  "name": "官场乡",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.15129,
+   40.17778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032166",
+  "name": "凉水河镇",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   118.67679,
+   40.28147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032167",
+  "name": "龙王庙镇",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.48126,
+   40.32952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032168",
+  "name": "娄杖子镇",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   118.77394,
+   40.33852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032169",
+  "name": "平方子乡",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.22704,
+   40.31437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032170",
+  "name": "三拨子乡",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   118.72576,
+   40.23742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032171",
+  "name": "肖营子镇",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   118.84726,
+   40.26924
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032172",
+  "name": "朱杖子乡",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.05987,
+   40.36084
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13032173",
+  "name": "祖山镇",
+  "parentDistrictAdcode": "130321",
+  "center": [
+   119.44097,
+   40.22506
+  ],
+  "radiusMeters": 3000
+ }
+]

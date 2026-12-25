@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "13080450",
+  "name": "鹰手营子镇",
+  "parentDistrictAdcode": "130804",
+  "center": [
+   117.66327,
+   40.54723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080451",
+  "name": "北马圈子镇",
+  "parentDistrictAdcode": "130804",
+  "center": [
+   117.62458,
+   40.52409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080452",
+  "name": "寿王坟镇",
+  "parentDistrictAdcode": "130804",
+  "center": [
+   117.79801,
+   40.58236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080453",
+  "name": "汪家庄镇",
+  "parentDistrictAdcode": "130804",
+  "center": [
+   117.72656,
+   40.54807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13080454",
+  "name": "铁北路街道",
+  "parentDistrictAdcode": "130804",
+  "center": [
+   117.6688,
+   40.55161
+  ],
+  "radiusMeters": 3000
+ }
+]

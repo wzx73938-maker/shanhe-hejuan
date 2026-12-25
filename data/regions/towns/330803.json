@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "33080350",
+  "name": "杜泽镇",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   118.95539,
+   29.12236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080351",
+  "name": "高家镇",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   119.03436,
+   29.00114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080352",
+  "name": "莲花镇",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   119.01375,
+   29.07182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080353",
+  "name": "湖南镇",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   118.83595,
+   28.70929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080354",
+  "name": "后溪镇",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   118.75327,
+   28.83264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080355",
+  "name": "上方镇",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   118.92103,
+   29.26927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080356",
+  "name": "峡川镇",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   118.99691,
+   29.1419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080357",
+  "name": "太真乡",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   118.84187,
+   29.17823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080358",
+  "name": "双桥乡",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   118.88793,
+   29.12977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080359",
+  "name": "周家乡",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   118.90761,
+   29.08306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080360",
+  "name": "云溪镇",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   118.96129,
+   29.02158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080361",
+  "name": "大洲镇",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   118.98578,
+   28.87044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080362",
+  "name": "廿里镇",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   118.8356,
+   28.87261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080363",
+  "name": "黄坛口乡",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   118.90706,
+   28.82851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080364",
+  "name": "樟潭街道",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   118.94658,
+   28.97748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080365",
+  "name": "浮石街道",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   118.9132,
+   29.00204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080366",
+  "name": "全旺镇",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   119.05551,
+   28.92558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080367",
+  "name": "路港街道",
+  "parentDistrictAdcode": "330803",
+  "center": [
+   118.96682,
+   28.94436
+  ],
+  "radiusMeters": 3000
+ }
+]

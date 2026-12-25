@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "33110250",
+  "name": "大港头镇",
+  "parentDistrictAdcode": "331102",
+  "center": [
+   119.74233,
+   28.29583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33110251",
+  "name": "碧湖镇",
+  "parentDistrictAdcode": "331102",
+  "center": [
+   119.78915,
+   28.3396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33110252",
+  "name": "黄村乡",
+  "parentDistrictAdcode": "331102",
+  "center": [
+   120.05441,
+   28.50801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33110253",
+  "name": "丽新乡",
+  "parentDistrictAdcode": "331102",
+  "center": [
+   119.69672,
+   28.48041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33110254",
+  "name": "万象街道",
+  "parentDistrictAdcode": "331102",
+  "center": [
+   119.91253,
+   28.44914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33110255",
+  "name": "老竹镇",
+  "parentDistrictAdcode": "331102",
+  "center": [
+   119.74311,
+   28.50921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33110256",
+  "name": "太平乡",
+  "parentDistrictAdcode": "331102",
+  "center": [
+   119.86426,
+   28.52734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33110257",
+  "name": "仙渡乡",
+  "parentDistrictAdcode": "331102",
+  "center": [
+   119.92203,
+   28.58416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33110258",
+  "name": "雅溪镇",
+  "parentDistrictAdcode": "331102",
+  "center": [
+   119.87689,
+   28.58637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33110259",
+  "name": "峰源乡",
+  "parentDistrictAdcode": "331102",
+  "center": [
+   119.79683,
+   28.19734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33110260",
+  "name": "南明山街道",
+  "parentDistrictAdcode": "331102",
+  "center": [
+   119.86458,
+   28.42578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33110261",
+  "name": "联城街道",
+  "parentDistrictAdcode": "331102",
+  "center": [
+   119.85677,
+   28.46259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33110262",
+  "name": "白云街道",
+  "parentDistrictAdcode": "331102",
+  "center": [
+   119.9056,
+   28.4565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33110263",
+  "name": "岩泉街道",
+  "parentDistrictAdcode": "331102",
+  "center": [
+   119.94174,
+   28.46754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33110264",
+  "name": "紫金街道",
+  "parentDistrictAdcode": "331102",
+  "center": [
+   119.92165,
+   28.44604
+  ],
+  "radiusMeters": 3000
+ }
+]

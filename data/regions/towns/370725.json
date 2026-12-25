@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "37072550",
+  "name": "红河镇",
+  "parentDistrictAdcode": "370725",
+  "center": [
+   118.92326,
+   36.40406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072551",
+  "name": "高崖水库库区",
+  "parentDistrictAdcode": "370725",
+  "center": [
+   118.76805,
+   36.33849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072552",
+  "name": "营丘镇",
+  "parentDistrictAdcode": "370725",
+  "center": [
+   118.99165,
+   36.52588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072553",
+  "name": "乔官镇",
+  "parentDistrictAdcode": "370725",
+  "center": [
+   118.88848,
+   36.56576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072554",
+  "name": "五图街道",
+  "parentDistrictAdcode": "370725",
+  "center": [
+   118.82658,
+   36.65154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072555",
+  "name": "宝都街道",
+  "parentDistrictAdcode": "370725",
+  "center": [
+   118.83187,
+   36.70611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072556",
+  "name": "宝城街道",
+  "parentDistrictAdcode": "370725",
+  "center": [
+   118.76358,
+   36.70811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072557",
+  "name": "朱刘街道",
+  "parentDistrictAdcode": "370725",
+  "center": [
+   118.93539,
+   36.72354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37072558",
+  "name": "鄌郚镇",
+  "parentDistrictAdcode": "370725",
+  "center": [
+   118.86834,
+   36.44396
+  ],
+  "radiusMeters": 3000
+ }
+]

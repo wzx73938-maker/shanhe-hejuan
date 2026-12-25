@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "53012601",
+  "name": "鹿阜街道",
+  "parentDistrictAdcode": "530126",
+  "center": [
+   103.2667,
+   24.7667
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "53012602",
+  "name": "石林街道",
+  "parentDistrictAdcode": "530126",
+  "center": [
+   103.3333,
+   24.8167
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "53012603",
+  "name": "长湖镇",
+  "parentDistrictAdcode": "530126",
+  "center": [
+   103.3667,
+   24.75
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "53012650",
+  "name": "圭山镇",
+  "parentDistrictAdcode": "530126",
+  "center": [
+   103.55642,
+   24.64229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012651",
+  "name": "板桥街道",
+  "parentDistrictAdcode": "530126",
+  "center": [
+   103.26003,
+   24.67876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012652",
+  "name": "大可乡",
+  "parentDistrictAdcode": "530126",
+  "center": [
+   103.24408,
+   24.60764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53012653",
+  "name": "西街口镇",
+  "parentDistrictAdcode": "530126",
+  "center": [
+   103.51303,
+   24.8231
+  ],
+  "radiusMeters": 3000
+ }
+]

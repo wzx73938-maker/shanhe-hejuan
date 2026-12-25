@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "42058150",
+  "name": "高坝洲镇",
+  "parentDistrictAdcode": "420581",
+  "center": [
+   111.42413,
+   30.43546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058151",
+  "name": "红花套镇",
+  "parentDistrictAdcode": "420581",
+  "center": [
+   111.4093,
+   30.51218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058152",
+  "name": "姚家店镇",
+  "parentDistrictAdcode": "420581",
+  "center": [
+   111.45085,
+   30.36736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058153",
+  "name": "枝城镇",
+  "parentDistrictAdcode": "420581",
+  "center": [
+   111.51015,
+   30.29309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058154",
+  "name": "聂家河镇",
+  "parentDistrictAdcode": "420581",
+  "center": [
+   111.30404,
+   30.2993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058155",
+  "name": "潘家湾乡",
+  "parentDistrictAdcode": "420581",
+  "center": [
+   111.20477,
+   30.21855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058156",
+  "name": "松木坪镇",
+  "parentDistrictAdcode": "420581",
+  "center": [
+   111.48478,
+   30.13071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058157",
+  "name": "王家畈镇",
+  "parentDistrictAdcode": "420581",
+  "center": [
+   111.36432,
+   30.18102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058158",
+  "name": "五眼泉镇",
+  "parentDistrictAdcode": "420581",
+  "center": [
+   111.3278,
+   30.35244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058159",
+  "name": "陆城街道",
+  "parentDistrictAdcode": "420581",
+  "center": [
+   111.45771,
+   30.38487
+  ],
+  "radiusMeters": 3000
+ }
+]

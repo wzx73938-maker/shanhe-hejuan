@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "37050550",
+  "name": "永安镇",
+  "parentDistrictAdcode": "370505",
+  "center": [
+   118.74128,
+   37.56021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050551",
+  "name": "黄河口镇",
+  "parentDistrictAdcode": "370505",
+  "center": [
+   118.85304,
+   37.69374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050552",
+  "name": "胜坨镇",
+  "parentDistrictAdcode": "370505",
+  "center": [
+   118.44713,
+   37.5502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050553",
+  "name": "董集镇",
+  "parentDistrictAdcode": "370505",
+  "center": [
+   118.39356,
+   37.48482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050554",
+  "name": "郝家镇",
+  "parentDistrictAdcode": "370505",
+  "center": [
+   118.39135,
+   37.44229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050555",
+  "name": "垦利区经济开发区",
+  "parentDistrictAdcode": "370505",
+  "center": [
+   118.62696,
+   37.56191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050556",
+  "name": "垦利街道",
+  "parentDistrictAdcode": "370505",
+  "center": [
+   118.54782,
+   37.58818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37050557",
+  "name": "兴隆街道",
+  "parentDistrictAdcode": "370505",
+  "center": [
+   118.63702,
+   37.5583
+  ],
+  "radiusMeters": 3000
+ }
+]

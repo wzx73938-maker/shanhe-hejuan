@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "13092650",
+  "name": "尚村镇",
+  "parentDistrictAdcode": "130926",
+  "center": [
+   115.81236,
+   38.49072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092651",
+  "name": "河北留善寺镇",
+  "parentDistrictAdcode": "130926",
+  "center": [
+   116.00718,
+   38.38713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092652",
+  "name": "师素镇",
+  "parentDistrictAdcode": "130926",
+  "center": [
+   115.77487,
+   38.39497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092653",
+  "name": "窝北镇",
+  "parentDistrictAdcode": "130926",
+  "center": [
+   115.93619,
+   38.36861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092654",
+  "name": "梁家村镇",
+  "parentDistrictAdcode": "130926",
+  "center": [
+   115.97739,
+   38.4234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092655",
+  "name": "万里镇",
+  "parentDistrictAdcode": "130926",
+  "center": [
+   115.87664,
+   38.32113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092656",
+  "name": "邵庄乡",
+  "parentDistrictAdcode": "130926",
+  "center": [
+   115.8866,
+   38.50714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092657",
+  "name": "付家佐镇",
+  "parentDistrictAdcode": "130926",
+  "center": [
+   115.75648,
+   38.44285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092658",
+  "name": "肃宁镇",
+  "parentDistrictAdcode": "130926",
+  "center": [
+   115.85638,
+   38.42921
+  ],
+  "radiusMeters": 3000
+ }
+]

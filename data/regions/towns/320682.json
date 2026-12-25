@@ -1,0 +1,572 @@
+[
+ {
+  "adcode": "32068250",
+  "name": "白蒲镇",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.76661,
+   32.24799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068251",
+  "name": "搬经镇",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.40506,
+   32.29938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068252",
+  "name": "高明",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.39048,
+   32.25755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068253",
+  "name": "九华镇",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.69471,
+   32.14352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068254",
+  "name": "长江镇",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.60383,
+   32.10344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068255",
+  "name": "石庄镇",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.5179,
+   32.14079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068256",
+  "name": "江安镇",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.41582,
+   32.16784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068257",
+  "name": "吴窑镇",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.54947,
+   32.2008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068258",
+  "name": "磨头镇",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.57115,
+   32.27885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068259",
+  "name": "下原镇",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.63834,
+   32.22358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068260",
+  "name": "丁堰镇",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.70744,
+   32.35314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068261",
+  "name": "东陈镇",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.64622,
+   32.40107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068262",
+  "name": "营房",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.65723,
+   32.11464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068263",
+  "name": "长青沙",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.5991,
+   32.05338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068264",
+  "name": "江防",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.60243,
+   32.11283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068265",
+  "name": "建设",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.63574,
+   32.36145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068266",
+  "name": "龙舌",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.71206,
+   32.17464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068267",
+  "name": "花园",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.65481,
+   32.26193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068268",
+  "name": "桃园",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.59369,
+   32.29763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068269",
+  "name": "石北",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.49441,
+   32.16202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068270",
+  "name": "胜利",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.41315,
+   32.20788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068271",
+  "name": "加力",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.44475,
+   32.3328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068272",
+  "name": "南凌",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.6148,
+   32.44127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068273",
+  "name": "马塘",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.6548,
+   32.31734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068274",
+  "name": "戴庄",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.50992,
+   32.43968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068275",
+  "name": "袁桥",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.46419,
+   32.41766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068276",
+  "name": "郭园",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.5957,
+   32.1724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068277",
+  "name": "场南",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.52807,
+   32.24213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068278",
+  "name": "大明",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.56846,
+   32.33566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068279",
+  "name": "常青",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.45757,
+   32.25621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068280",
+  "name": "车马湖",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.61794,
+   32.1864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068281",
+  "name": "高井",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.47976,
+   32.19636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068282",
+  "name": "场北",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.50809,
+   32.30122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068283",
+  "name": "柴湾",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.53763,
+   32.45256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068284",
+  "name": "长庄",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.58257,
+   32.23012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068285",
+  "name": "城西",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.52044,
+   32.38094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068286",
+  "name": "如城街道",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.5608,
+   32.37582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068287",
+  "name": "城北街道",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.55571,
+   32.42311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068288",
+  "name": "城南街道",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.59905,
+   32.35401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068289",
+  "name": "夏堡",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.39417,
+   32.33992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068290",
+  "name": "新姚",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.7987,
+   32.26502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068291",
+  "name": "奚斜",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.69757,
+   32.27571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068292",
+  "name": "新民",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.58583,
+   32.404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068293",
+  "name": "勇敢",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.76115,
+   32.22141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068294",
+  "name": "雪岸",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.68623,
+   32.45628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068295",
+  "name": "丁北",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.69981,
+   32.40832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068296",
+  "name": "林梓",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.74868,
+   32.29491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068297",
+  "name": "邓园",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.53616,
+   32.39784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068298",
+  "name": "二案",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.56826,
+   32.0996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32068299",
+  "name": "薛窑",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.63697,
+   32.13304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "320682100",
+  "name": "如皋高新技术产业开发区",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.58354,
+   32.37649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "320682101",
+  "name": "何庄",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.47707,
+   32.36444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "320682102",
+  "name": "如皋港经济开发区",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.54669,
+   32.07153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "320682103",
+  "name": "如皋经济技术开发区",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.5467,
+   32.39978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "320682104",
+  "name": "张黄港",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.49138,
+   32.10535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "320682105",
+  "name": "丁西",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.70183,
+   32.33276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "320682106",
+  "name": "丁堰",
+  "parentDistrictAdcode": "320682",
+  "center": [
+   120.73736,
+   32.35722
+  ],
+  "radiusMeters": 3000
+ }
+]

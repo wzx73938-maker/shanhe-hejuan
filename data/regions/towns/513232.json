@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51323250",
+  "name": "达扎寺镇",
+  "parentDistrictAdcode": "513232",
+  "center": [
+   102.96352,
+   33.57494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323251",
+  "name": "阿西镇",
+  "parentDistrictAdcode": "513232",
+  "center": [
+   103.02956,
+   33.76395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323252",
+  "name": "麦溪乡",
+  "parentDistrictAdcode": "513232",
+  "center": [
+   102.46146,
+   34.01836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323253",
+  "name": "求吉乡",
+  "parentDistrictAdcode": "513232",
+  "center": [
+   103.35789,
+   33.67409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323254",
+  "name": "辖曼镇",
+  "parentDistrictAdcode": "513232",
+  "center": [
+   102.44701,
+   33.72296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323255",
+  "name": "唐克镇",
+  "parentDistrictAdcode": "513232",
+  "center": [
+   102.46933,
+   33.40951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323256",
+  "name": "红星镇",
+  "parentDistrictAdcode": "513232",
+  "center": [
+   102.73719,
+   34.09972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323257",
+  "name": "嫩哇乡",
+  "parentDistrictAdcode": "513232",
+  "center": [
+   102.62618,
+   33.84751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323258",
+  "name": "铁布镇",
+  "parentDistrictAdcode": "513232",
+  "center": [
+   103.10831,
+   34.09627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323259",
+  "name": "包座乡",
+  "parentDistrictAdcode": "513232",
+  "center": [
+   103.36983,
+   33.46842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323260",
+  "name": "巴西镇",
+  "parentDistrictAdcode": "513232",
+  "center": [
+   103.2361,
+   33.60526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323261",
+  "name": "降扎乡",
+  "parentDistrictAdcode": "513232",
+  "center": [
+   102.80783,
+   34.15818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323262",
+  "name": "占哇乡",
+  "parentDistrictAdcode": "513232",
+  "center": [
+   102.89522,
+   34.23815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323263",
+  "name": "白河牧场",
+  "parentDistrictAdcode": "513232",
+  "center": [
+   102.45778,
+   33.40675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51323264",
+  "name": "辖曼种羊场",
+  "parentDistrictAdcode": "513232",
+  "center": [
+   102.47244,
+   33.57203
+  ],
+  "radiusMeters": 3000
+ }
+]

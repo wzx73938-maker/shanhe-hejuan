@@ -1,0 +1,252 @@
+[
+ {
+  "adcode": "44200050",
+  "name": "南朗街道",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.53074,
+   22.49842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200051",
+  "name": "小榄镇",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.25089,
+   22.67198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200052",
+  "name": "古镇镇",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.18791,
+   22.6165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200053",
+  "name": "横栏镇",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.24863,
+   22.53491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200054",
+  "name": "阜沙镇",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.35053,
+   22.66612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200055",
+  "name": "港口镇",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.3802,
+   22.58702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200056",
+  "name": "黄圃镇",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.33904,
+   22.71117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200057",
+  "name": "民众街道",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.49381,
+   22.62185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200058",
+  "name": "南头镇",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.29168,
+   22.71773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200059",
+  "name": "三角镇",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.43298,
+   22.68232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200060",
+  "name": "沙溪镇",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.32138,
+   22.5086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200061",
+  "name": "神湾镇",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.36358,
+   22.29882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200062",
+  "name": "坦洲镇",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.47121,
+   22.26676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200063",
+  "name": "东区街道",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.41603,
+   22.51623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200064",
+  "name": "南区街道",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.35507,
+   22.47556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200065",
+  "name": "石岐街道",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.38153,
+   22.53011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200066",
+  "name": "西区街道",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.35574,
+   22.52518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200067",
+  "name": "大涌镇",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.30029,
+   22.46534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200068",
+  "name": "五桂山街道",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.4025,
+   22.44619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200069",
+  "name": "板芙镇",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.3352,
+   22.39699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200070",
+  "name": "中山港街道",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.46105,
+   22.54533
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200071",
+  "name": "三乡镇",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.44169,
+   22.35787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200072",
+  "name": "中山火炬高技术产业开发区",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.49571,
+   22.55658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200073",
+  "name": "东凤镇",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.25477,
+   22.7022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44200074",
+  "name": "南朗工业区",
+  "parentDistrictAdcode": "442000",
+  "center": [
+   113.55103,
+   22.48033
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,252 @@
+[
+ {
+  "adcode": "33038250",
+  "name": "淡溪镇",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   120.99467,
+   28.22849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038251",
+  "name": "芙蓉镇",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   121.03597,
+   28.29562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038252",
+  "name": "虹桥镇",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   121.03838,
+   28.21953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038253",
+  "name": "岭底乡",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   120.95229,
+   28.28252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038254",
+  "name": "南塘镇",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   121.11272,
+   28.24341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038255",
+  "name": "南岳镇",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   121.08417,
+   28.18313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038256",
+  "name": "蒲岐镇",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   121.05646,
+   28.16346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038257",
+  "name": "石帆街道",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   121.02573,
+   28.19027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038258",
+  "name": "天成街道",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   121.03528,
+   28.16827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038259",
+  "name": "雁荡镇",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   121.14352,
+   28.35397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038260",
+  "name": "大荆镇",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   121.15796,
+   28.40629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038261",
+  "name": "仙溪镇",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   121.07066,
+   28.41447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038262",
+  "name": "清江镇",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   121.10714,
+   28.27301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038263",
+  "name": "磐石镇",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   120.82863,
+   27.99461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038264",
+  "name": "盐盆街道",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   120.99003,
+   28.06621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038265",
+  "name": "翁垟街道",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   120.97692,
+   28.0228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038266",
+  "name": "乐成街道",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   120.96569,
+   28.11068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038267",
+  "name": "城南街道",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   120.97765,
+   28.10472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038268",
+  "name": "城东街道",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   120.97886,
+   28.12063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038269",
+  "name": "北白象镇",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   120.85915,
+   28.03722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038270",
+  "name": "白石街道",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   120.86275,
+   28.08672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038271",
+  "name": "龙西乡",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   121.04689,
+   28.39251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038272",
+  "name": "智仁乡",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   121.12343,
+   28.48954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038273",
+  "name": "湖雾镇",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   121.20673,
+   28.39413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33038274",
+  "name": "柳市镇",
+  "parentDistrictAdcode": "330382",
+  "center": [
+   120.9007,
+   28.0403
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "41032350",
+  "name": "北冶镇",
+  "parentDistrictAdcode": "410323",
+  "center": [
+   112.114,
+   34.89087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032351",
+  "name": "石寺镇",
+  "parentDistrictAdcode": "410323",
+  "center": [
+   112.10444,
+   34.82993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032352",
+  "name": "南李村镇",
+  "parentDistrictAdcode": "410323",
+  "center": [
+   112.13495,
+   34.67155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032353",
+  "name": "石井镇",
+  "parentDistrictAdcode": "410323",
+  "center": [
+   112.08929,
+   34.97141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032354",
+  "name": "五头镇",
+  "parentDistrictAdcode": "410323",
+  "center": [
+   112.23994,
+   34.76242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032355",
+  "name": "仓头镇",
+  "parentDistrictAdcode": "410323",
+  "center": [
+   112.28315,
+   34.83887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032356",
+  "name": "汉关街道",
+  "parentDistrictAdcode": "410323",
+  "center": [
+   112.1438,
+   34.72756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032357",
+  "name": "磁涧镇",
+  "parentDistrictAdcode": "410323",
+  "center": [
+   112.27336,
+   34.68152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032358",
+  "name": "青要山镇",
+  "parentDistrictAdcode": "410323",
+  "center": [
+   112.01722,
+   34.87583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032359",
+  "name": "铁门镇",
+  "parentDistrictAdcode": "410323",
+  "center": [
+   112.02122,
+   34.73699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032360",
+  "name": "正村镇",
+  "parentDistrictAdcode": "410323",
+  "center": [
+   112.17028,
+   34.81644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41032361",
+  "name": "新安经济技术开发区",
+  "parentDistrictAdcode": "410323",
+  "center": [
+   112.30562,
+   34.68592
+  ],
+  "radiusMeters": 3000
+ }
+]

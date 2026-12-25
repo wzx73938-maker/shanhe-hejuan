@@ -1,0 +1,252 @@
+[
+ {
+  "adcode": "45098150",
+  "name": "新圩镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.23746,
+   22.73828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098151",
+  "name": "西埌镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.28417,
+   22.75335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098152",
+  "name": "大里镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.15516,
+   22.73088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098153",
+  "name": "民乐镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.3592,
+   22.78579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098154",
+  "name": "山围镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.42775,
+   22.81968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098155",
+  "name": "白马镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.68103,
+   22.33236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098156",
+  "name": "城南街道",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.3444,
+   22.70257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098157",
+  "name": "大伦镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.71337,
+   22.298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098158",
+  "name": "大坡外镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.48245,
+   22.57429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098159",
+  "name": "扶新镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.67441,
+   22.39602
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098160",
+  "name": "六靖镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.53506,
+   22.25499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098161",
+  "name": "六麻镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.43186,
+   22.44397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098162",
+  "name": "隆盛镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.45758,
+   22.52938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098163",
+  "name": "民安镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.43485,
+   22.73428
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098164",
+  "name": "平政镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.53212,
+   22.37887
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098165",
+  "name": "清水口镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.38957,
+   22.59257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098166",
+  "name": "清湾镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.6092,
+   22.22497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098167",
+  "name": "沙垌镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.59574,
+   22.41219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098168",
+  "name": "石窝镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.45696,
+   22.25144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098169",
+  "name": "塘岸镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.26919,
+   22.59419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098170",
+  "name": "新丰镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.52598,
+   22.46915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098171",
+  "name": "新荣镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.45618,
+   22.68666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098172",
+  "name": "城北街道",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.34363,
+   22.70519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098173",
+  "name": "陵城街道",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.35265,
+   22.70777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45098174",
+  "name": "北流镇",
+  "parentDistrictAdcode": "450981",
+  "center": [
+   110.35338,
+   22.68545
+  ],
+  "radiusMeters": 3000
+ }
+]

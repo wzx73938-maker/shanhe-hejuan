@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "33018250",
+  "name": "乾潭镇",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.54388,
+   29.61725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018251",
+  "name": "大同镇",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.1122,
+   29.30843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018252",
+  "name": "李家镇",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.03778,
+   29.32609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018253",
+  "name": "大慈岩镇",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.29733,
+   29.28828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018254",
+  "name": "大洋镇",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.51378,
+   29.43988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018255",
+  "name": "钦堂乡",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.56863,
+   29.71217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018256",
+  "name": "马目",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.39501,
+   29.49825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018257",
+  "name": "梅城镇",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.50406,
+   29.54035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018258",
+  "name": "莲花镇",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.30914,
+   29.56679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018259",
+  "name": "寿昌镇",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.22115,
+   29.35872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018260",
+  "name": "三都镇",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.57374,
+   29.53725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018261",
+  "name": "更楼街道",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.26269,
+   29.42759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018262",
+  "name": "航头镇",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.18369,
+   29.33239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018263",
+  "name": "下涯镇",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.37529,
+   29.53528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018264",
+  "name": "杨村桥镇",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.43608,
+   29.5658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018265",
+  "name": "洋溪街道",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.34004,
+   29.51636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33018266",
+  "name": "新安江街道",
+  "parentDistrictAdcode": "330182",
+  "center": [
+   119.28454,
+   29.4782
+  ],
+  "radiusMeters": 3000
+ }
+]

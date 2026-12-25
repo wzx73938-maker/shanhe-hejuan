@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "23108650",
+  "name": "绥阳镇",
+  "parentDistrictAdcode": "231086",
+  "center": [
+   130.89199,
+   44.42475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108651",
+  "name": "三岔口镇",
+  "parentDistrictAdcode": "231086",
+  "center": [
+   131.24773,
+   44.0205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108652",
+  "name": "老黑山镇",
+  "parentDistrictAdcode": "231086",
+  "center": [
+   130.87158,
+   43.74258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108653",
+  "name": "大肚川镇",
+  "parentDistrictAdcode": "231086",
+  "center": [
+   131.07552,
+   43.94882
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23108654",
+  "name": "道河镇",
+  "parentDistrictAdcode": "231086",
+  "center": [
+   130.83701,
+   44.0359
+  ],
+  "radiusMeters": 3000
+ }
+]

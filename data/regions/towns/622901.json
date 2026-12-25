@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "62290150",
+  "name": "枹罕镇",
+  "parentDistrictAdcode": "622901",
+  "center": [
+   103.14216,
+   35.55309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62290151",
+  "name": "城郊镇",
+  "parentDistrictAdcode": "622901",
+  "center": [
+   103.19134,
+   35.58867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62290152",
+  "name": "新集镇",
+  "parentDistrictAdcode": "622901",
+  "center": [
+   103.08729,
+   35.51136
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62290153",
+  "name": "南龙镇",
+  "parentDistrictAdcode": "622901",
+  "center": [
+   103.22758,
+   35.57906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62290154",
+  "name": "折桥镇",
+  "parentDistrictAdcode": "622901",
+  "center": [
+   103.23906,
+   35.61944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62290155",
+  "name": "城南街道",
+  "parentDistrictAdcode": "622901",
+  "center": [
+   103.21395,
+   35.59607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62290156",
+  "name": "东区街道",
+  "parentDistrictAdcode": "622901",
+  "center": [
+   103.25007,
+   35.61492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62290157",
+  "name": "东关街道",
+  "parentDistrictAdcode": "622901",
+  "center": [
+   103.2169,
+   35.5897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62290158",
+  "name": "八坊街道",
+  "parentDistrictAdcode": "622901",
+  "center": [
+   103.20803,
+   35.58793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62290159",
+  "name": "西关街道",
+  "parentDistrictAdcode": "622901",
+  "center": [
+   103.19997,
+   35.5913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62290160",
+  "name": "红园街道",
+  "parentDistrictAdcode": "622901",
+  "center": [
+   103.20203,
+   35.60233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62290161",
+  "name": "城北街道",
+  "parentDistrictAdcode": "622901",
+  "center": [
+   103.21051,
+   35.60561
+  ],
+  "radiusMeters": 3000
+ }
+]

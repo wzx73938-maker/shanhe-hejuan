@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "53092750",
+  "name": "班洪乡",
+  "parentDistrictAdcode": "530927",
+  "center": [
+   99.10003,
+   23.29183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092751",
+  "name": "勐来乡",
+  "parentDistrictAdcode": "530927",
+  "center": [
+   99.29081,
+   23.26306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092752",
+  "name": "芒卡镇",
+  "parentDistrictAdcode": "530927",
+  "center": [
+   98.90891,
+   23.48539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092753",
+  "name": "单甲乡",
+  "parentDistrictAdcode": "530927",
+  "center": [
+   99.40997,
+   23.19584
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092754",
+  "name": "勐角傣族彝族拉祜族乡",
+  "parentDistrictAdcode": "530927",
+  "center": [
+   99.2376,
+   23.22709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092755",
+  "name": "糯良镇",
+  "parentDistrictAdcode": "530927",
+  "center": [
+   99.3316,
+   23.23472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092756",
+  "name": "勐省镇",
+  "parentDistrictAdcode": "530927",
+  "center": [
+   99.42323,
+   23.34336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092757",
+  "name": "班老乡",
+  "parentDistrictAdcode": "530927",
+  "center": [
+   98.93349,
+   23.24889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092758",
+  "name": "勐董镇",
+  "parentDistrictAdcode": "530927",
+  "center": [
+   99.24533,
+   23.14754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092759",
+  "name": "岩帅镇",
+  "parentDistrictAdcode": "530927",
+  "center": [
+   99.593,
+   23.22747
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "42050350",
+  "name": "伍家乡",
+  "parentDistrictAdcode": "420503",
+  "center": [
+   111.35337,
+   30.64678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050351",
+  "name": "大公桥街道",
+  "parentDistrictAdcode": "420503",
+  "center": [
+   111.2939,
+   30.69013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050352",
+  "name": "万寿桥街道",
+  "parentDistrictAdcode": "420503",
+  "center": [
+   111.30876,
+   30.68395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050353",
+  "name": "宝塔河街道",
+  "parentDistrictAdcode": "420503",
+  "center": [
+   111.33101,
+   30.67322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42050354",
+  "name": "伍家岗街道",
+  "parentDistrictAdcode": "420503",
+  "center": [
+   111.36177,
+   30.65247
+  ],
+  "radiusMeters": 3000
+ }
+]

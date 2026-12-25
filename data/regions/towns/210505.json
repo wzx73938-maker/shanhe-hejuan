@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "21050550",
+  "name": "思山岭街道",
+  "parentDistrictAdcode": "210505",
+  "center": [
+   123.8095,
+   41.19322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050551",
+  "name": "下马塘街道",
+  "parentDistrictAdcode": "210505",
+  "center": [
+   123.74225,
+   41.03129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050552",
+  "name": "郭家街道",
+  "parentDistrictAdcode": "210505",
+  "center": [
+   123.75169,
+   41.11261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050553",
+  "name": "南芬街道",
+  "parentDistrictAdcode": "210505",
+  "center": [
+   123.7518,
+   41.10729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21050554",
+  "name": "铁山街道",
+  "parentDistrictAdcode": "210505",
+  "center": [
+   123.78613,
+   41.11535
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "41152850",
+  "name": "谯楼街道",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.74746,
+   32.34754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152851",
+  "name": "包信镇",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.99739,
+   32.55764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152852",
+  "name": "夏庄镇",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   115.00782,
+   32.39321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152853",
+  "name": "小茴店镇",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   115.01026,
+   32.46963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152854",
+  "name": "岗李店乡",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.99249,
+   32.62642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152855",
+  "name": "陈棚乡",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   115.02777,
+   32.34574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152856",
+  "name": "八里岔乡",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.78039,
+   32.22426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152857",
+  "name": "曹黄林镇",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.80475,
+   32.18378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152858",
+  "name": "项店镇",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.87432,
+   32.37768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152859",
+  "name": "白土店乡",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.83731,
+   32.53339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152860",
+  "name": "地矿局",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.74551,
+   32.30137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152861",
+  "name": "长陵乡",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   115.11168,
+   32.37995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152862",
+  "name": "东岳镇",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.91123,
+   32.57592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152863",
+  "name": "关店乡",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.87522,
+   32.2821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152864",
+  "name": "淮河街道",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.7405,
+   32.35666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152865",
+  "name": "临河乡",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.98135,
+   32.3077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152866",
+  "name": "龙湖街道",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.76301,
+   32.35331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152867",
+  "name": "路口乡",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.68633,
+   32.44999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152868",
+  "name": "彭店乡",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.6673,
+   32.49556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152869",
+  "name": "孙庙乡",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.65927,
+   32.36263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152870",
+  "name": "杨店乡",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.81535,
+   32.43051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41152871",
+  "name": "张陶乡",
+  "parentDistrictAdcode": "411528",
+  "center": [
+   114.87924,
+   32.47871
+  ],
+  "radiusMeters": 3000
+ }
+]

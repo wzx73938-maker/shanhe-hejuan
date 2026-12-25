@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "65312750",
+  "name": "库木库萨尔乡 قۇمقىسار",
+  "parentDistrictAdcode": "653127",
+  "center": [
+   77.65613,
+   38.83505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312751",
+  "name": "克孜勒阿瓦提乡 قىزىلئاۋات",
+  "parentDistrictAdcode": "653127",
+  "center": [
+   77.63116,
+   38.64417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312752",
+  "name": "希依提墩乡 شىيىتدۆڭ",
+  "parentDistrictAdcode": "653127",
+  "center": [
+   77.54083,
+   38.93268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312753",
+  "name": "央塔克乡 يانتاق",
+  "parentDistrictAdcode": "653127",
+  "center": [
+   77.66647,
+   38.99308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312754",
+  "name": "昂格特勒克乡 ھاڭغىتلىق",
+  "parentDistrictAdcode": "653127",
+  "center": [
+   77.60749,
+   38.94632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312755",
+  "name": "巴扎结米镇 بازارجەمى",
+  "parentDistrictAdcode": "653127",
+  "center": [
+   77.65709,
+   38.89649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312756",
+  "name": "尕孜库勒乡 غازكۆل",
+  "parentDistrictAdcode": "653127",
+  "center": [
+   77.60677,
+   38.79966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312757",
+  "name": "库尔玛乡 قۇرما",
+  "parentDistrictAdcode": "653127",
+  "center": [
+   77.85771,
+   39.22529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312758",
+  "name": "吐曼塔勒乡 تۈمەنتال",
+  "parentDistrictAdcode": "653127",
+  "center": [
+   77.78973,
+   39.1497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312759",
+  "name": "胡杨林场",
+  "parentDistrictAdcode": "653127",
+  "center": [
+   78.19307,
+   39.37127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312760",
+  "name": "麦盖提县园艺场 مەكىت باغۋەنچىلىك مەيدانى",
+  "parentDistrictAdcode": "653127",
+  "center": [
+   77.61713,
+   38.8629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312761",
+  "name": "五一林场",
+  "parentDistrictAdcode": "653127",
+  "center": [
+   77.75637,
+   38.94527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312762",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "653127",
+  "center": [
+   77.67657,
+   38.75888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65312763",
+  "name": "前海镇",
+  "parentDistrictAdcode": "653127",
+  "center": [
+   77.95709,
+   39.12779
+  ],
+  "radiusMeters": 3000
+ }
+]

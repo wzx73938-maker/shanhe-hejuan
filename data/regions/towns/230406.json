@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "23040650",
+  "name": "新华镇",
+  "parentDistrictAdcode": "230406",
+  "center": [
+   130.30809,
+   47.11822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040651",
+  "name": "东方红乡",
+  "parentDistrictAdcode": "230406",
+  "center": [
+   130.34731,
+   47.32627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040652",
+  "name": "东山街道",
+  "parentDistrictAdcode": "230406",
+  "center": [
+   130.32003,
+   47.34549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040653",
+  "name": "工人村街道",
+  "parentDistrictAdcode": "230406",
+  "center": [
+   130.3383,
+   47.33881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040654",
+  "name": "鹤兴街道",
+  "parentDistrictAdcode": "230406",
+  "center": [
+   130.26593,
+   47.33568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040655",
+  "name": "三街街道",
+  "parentDistrictAdcode": "230406",
+  "center": [
+   130.3397,
+   47.35053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040656",
+  "name": "蔬园乡",
+  "parentDistrictAdcode": "230406",
+  "center": [
+   130.24903,
+   47.34109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040657",
+  "name": "新一街道",
+  "parentDistrictAdcode": "230406",
+  "center": [
+   130.3276,
+   47.32692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23040658",
+  "name": "新华农场",
+  "parentDistrictAdcode": "230406",
+  "center": [
+   130.31294,
+   47.11067
+  ],
+  "radiusMeters": 3000
+ }
+]

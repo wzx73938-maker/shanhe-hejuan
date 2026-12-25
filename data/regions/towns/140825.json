@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "14082550",
+  "name": "北张镇",
+  "parentDistrictAdcode": "140825",
+  "center": [
+   111.10927,
+   35.70244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082551",
+  "name": "横桥镇",
+  "parentDistrictAdcode": "140825",
+  "center": [
+   111.22977,
+   35.57733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082552",
+  "name": "三泉镇",
+  "parentDistrictAdcode": "140825",
+  "center": [
+   111.1642,
+   35.6752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082553",
+  "name": "万安镇",
+  "parentDistrictAdcode": "140825",
+  "center": [
+   111.13412,
+   35.54181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082554",
+  "name": "阳王镇",
+  "parentDistrictAdcode": "140825",
+  "center": [
+   111.12097,
+   35.50599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082555",
+  "name": "泽掌镇",
+  "parentDistrictAdcode": "140825",
+  "center": [
+   111.16168,
+   35.71567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082556",
+  "name": "古交镇",
+  "parentDistrictAdcode": "140825",
+  "center": [
+   111.14699,
+   35.6146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082557",
+  "name": "龙兴镇",
+  "parentDistrictAdcode": "140825",
+  "center": [
+   111.22738,
+   35.61321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082558",
+  "name": "泉掌镇",
+  "parentDistrictAdcode": "140825",
+  "center": [
+   111.11096,
+   35.6618
+  ],
+  "radiusMeters": 3000
+ }
+]

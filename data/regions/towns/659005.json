@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "65900550",
+  "name": "双渠镇",
+  "parentDistrictAdcode": "659005",
+  "center": [
+   88.09186,
+   47.26323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900551",
+  "name": "丰庆镇",
+  "parentDistrictAdcode": "659005",
+  "center": [
+   87.98596,
+   47.27514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900552",
+  "name": "海川镇",
+  "parentDistrictAdcode": "659005",
+  "center": [
+   87.72486,
+   47.27895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900553",
+  "name": "一九零团(旧)",
+  "parentDistrictAdcode": "659005",
+  "center": [
+   87.72777,
+   47.27481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900554",
+  "name": "得仁镇",
+  "parentDistrictAdcode": "659005",
+  "center": [
+   87.80033,
+   47.36327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900555",
+  "name": "青河农场(旧)",
+  "parentDistrictAdcode": "659005",
+  "center": [
+   88.33412,
+   47.22912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900556",
+  "name": "一八八团(旧)",
+  "parentDistrictAdcode": "659005",
+  "center": [
+   87.79951,
+   47.35807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900557",
+  "name": "一八九团(旧)",
+  "parentDistrictAdcode": "659005",
+  "center": [
+   87.80729,
+   47.36213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900558",
+  "name": "龙疆街道",
+  "parentDistrictAdcode": "659005",
+  "center": [
+   87.81569,
+   47.35199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900559",
+  "name": "军垦街道",
+  "parentDistrictAdcode": "659005",
+  "center": [
+   87.82018,
+   47.33156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900560",
+  "name": "天骄街道",
+  "parentDistrictAdcode": "659005",
+  "center": [
+   87.84041,
+   47.34977
+  ],
+  "radiusMeters": 3000
+ }
+]

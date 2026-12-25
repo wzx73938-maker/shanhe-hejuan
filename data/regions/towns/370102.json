@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "37010250",
+  "name": "泉城路街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.02332,
+   36.66708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010251",
+  "name": "大明湖街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.0327,
+   36.6704
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010252",
+  "name": "东关街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.03276,
+   36.67894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010253",
+  "name": "建新街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.0494,
+   36.67079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010254",
+  "name": "千佛山街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.04004,
+   36.64272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010255",
+  "name": "趵突泉街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.01767,
+   36.65938
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010256",
+  "name": "解放路街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.03682,
+   36.66503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010257",
+  "name": "文化东路街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.04916,
+   36.66034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010258",
+  "name": "燕山街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.06233,
+   36.65931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010259",
+  "name": "甸柳新村街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.06745,
+   36.65948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010260",
+  "name": "姚家街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.07749,
+   36.66632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010261",
+  "name": "智远街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.11882,
+   36.70438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010262",
+  "name": "龙洞街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.10128,
+   36.64071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010263",
+  "name": "舜耕街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.03665,
+   36.63093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010264",
+  "name": "舜华路街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.1153,
+   36.67244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37010265",
+  "name": "建筑新村街道",
+  "parentDistrictAdcode": "370102",
+  "center": [
+   117.0554,
+   36.67168
+  ],
+  "radiusMeters": 3000
+ }
+]

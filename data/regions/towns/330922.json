@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "33092250",
+  "name": "五龙乡",
+  "parentDistrictAdcode": "330922",
+  "center": [
+   122.52082,
+   30.70552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33092251",
+  "name": "菜园镇",
+  "parentDistrictAdcode": "330922",
+  "center": [
+   122.45784,
+   30.72241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33092252",
+  "name": "洋山镇",
+  "parentDistrictAdcode": "330922",
+  "center": [
+   122.07297,
+   30.59266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33092253",
+  "name": "嵊山镇",
+  "parentDistrictAdcode": "330922",
+  "center": [
+   122.81178,
+   30.71995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33092254",
+  "name": "花鸟乡",
+  "parentDistrictAdcode": "330922",
+  "center": [
+   122.69413,
+   30.84656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33092255",
+  "name": "枸杞乡",
+  "parentDistrictAdcode": "330922",
+  "center": [
+   122.77924,
+   30.71436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33092256",
+  "name": "黄龙乡",
+  "parentDistrictAdcode": "330922",
+  "center": [
+   122.56066,
+   30.65996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33092257",
+  "name": "绿华",
+  "parentDistrictAdcode": "330922",
+  "center": [
+   122.45881,
+   30.72463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33092258",
+  "name": "金平",
+  "parentDistrictAdcode": "330922",
+  "center": [
+   122.46004,
+   30.74391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33092259",
+  "name": "马关",
+  "parentDistrictAdcode": "330922",
+  "center": [
+   122.45062,
+   30.70015
+  ],
+  "radiusMeters": 3000
+ }
+]

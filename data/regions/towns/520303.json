@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "52030350",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "520303",
+  "center": [
+   106.91173,
+   27.97345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030351",
+  "name": "泗渡镇",
+  "parentDistrictAdcode": "520303",
+  "center": [
+   106.93737,
+   27.91333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030352",
+  "name": "高桥街道",
+  "parentDistrictAdcode": "520303",
+  "center": [
+   106.90889,
+   27.70181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030353",
+  "name": "董公寺街道",
+  "parentDistrictAdcode": "520303",
+  "center": [
+   106.92454,
+   27.76493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030354",
+  "name": "团泽镇",
+  "parentDistrictAdcode": "520303",
+  "center": [
+   107.08743,
+   27.80775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030355",
+  "name": "高坪街道",
+  "parentDistrictAdcode": "520303",
+  "center": [
+   106.90572,
+   27.81749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030356",
+  "name": "山盆镇",
+  "parentDistrictAdcode": "520303",
+  "center": [
+   106.67073,
+   27.9316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030357",
+  "name": "芝麻镇",
+  "parentDistrictAdcode": "520303",
+  "center": [
+   106.65936,
+   27.88343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030358",
+  "name": "沙湾镇",
+  "parentDistrictAdcode": "520303",
+  "center": [
+   106.81545,
+   27.86501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030359",
+  "name": "毛石镇",
+  "parentDistrictAdcode": "520303",
+  "center": [
+   106.73102,
+   27.81205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030360",
+  "name": "松林镇",
+  "parentDistrictAdcode": "520303",
+  "center": [
+   106.71583,
+   27.72091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030361",
+  "name": "大连路街道",
+  "parentDistrictAdcode": "520303",
+  "center": [
+   106.95075,
+   27.71636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030362",
+  "name": "洗马路街道",
+  "parentDistrictAdcode": "520303",
+  "center": [
+   106.91044,
+   27.70013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52030363",
+  "name": "上海路街道",
+  "parentDistrictAdcode": "520303",
+  "center": [
+   106.92255,
+   27.7209
+  ],
+  "radiusMeters": 3000
+ }
+]

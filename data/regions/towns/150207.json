@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "15020750",
+  "name": "包头职教园区",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   110.00565,
+   40.64422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020751",
+  "name": "稀土路街道",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.86643,
+   40.63633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020752",
+  "name": "阿嘎如泰苏木",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.60295,
+   40.66148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020753",
+  "name": "白音席勒街道",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.98095,
+   40.62039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020754",
+  "name": "哈林格尔镇",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.75237,
+   40.60122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020755",
+  "name": "哈业胡同镇",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.49311,
+   40.63391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020756",
+  "name": "麻池镇",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.8301,
+   40.58
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020757",
+  "name": "赛汗街道",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.92581,
+   40.61672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020758",
+  "name": "萨如拉街道",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.82159,
+   40.55625
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020759",
+  "name": "沙河街道",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.96988,
+   40.6004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020760",
+  "name": "滨河",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.921,
+   40.56847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020761",
+  "name": "稀土高新区",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.86631,
+   40.62739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020762",
+  "name": "民馨路街道",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.90714,
+   40.58331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020763",
+  "name": "万水泉镇",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.92352,
+   40.58813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020764",
+  "name": "万水泉工业园",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.89089,
+   40.55476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020765",
+  "name": "九原工业园区",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.68399,
+   40.60975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020766",
+  "name": "南壕",
+  "parentDistrictAdcode": "150207",
+  "center": [
+   109.85049,
+   40.63409
+  ],
+  "radiusMeters": 3000
+ }
+]

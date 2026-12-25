@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "15020450",
+  "name": "富强路街道",
+  "parentDistrictAdcode": "150204",
+  "center": [
+   109.87412,
+   40.67974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020451",
+  "name": "科学路街道",
+  "parentDistrictAdcode": "150204",
+  "center": [
+   109.86289,
+   40.66627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020452",
+  "name": "青福镇",
+  "parentDistrictAdcode": "150204",
+  "center": [
+   109.91737,
+   40.64894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020453",
+  "name": "青山路街道",
+  "parentDistrictAdcode": "150204",
+  "center": [
+   109.90633,
+   40.66278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020454",
+  "name": "万青路街道",
+  "parentDistrictAdcode": "150204",
+  "center": [
+   109.86734,
+   40.64808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020455",
+  "name": "先锋道街道",
+  "parentDistrictAdcode": "150204",
+  "center": [
+   109.88681,
+   40.67327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020456",
+  "name": "幸福路街道",
+  "parentDistrictAdcode": "150204",
+  "center": [
+   109.87845,
+   40.66523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020457",
+  "name": "兴胜镇",
+  "parentDistrictAdcode": "150204",
+  "center": [
+   109.93008,
+   40.67167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020458",
+  "name": "自由路街道",
+  "parentDistrictAdcode": "150204",
+  "center": [
+   109.89103,
+   40.65742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020459",
+  "name": "包头市装备制造园区",
+  "parentDistrictAdcode": "150204",
+  "center": [
+   110.00545,
+   40.67909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020460",
+  "name": "二〇二",
+  "parentDistrictAdcode": "150204",
+  "center": [
+   109.95391,
+   40.65577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020461",
+  "name": "青东",
+  "parentDistrictAdcode": "150204",
+  "center": [
+   109.90705,
+   40.65425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020462",
+  "name": "一宫",
+  "parentDistrictAdcode": "150204",
+  "center": [
+   109.87792,
+   40.65617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020463",
+  "name": "奥体公园",
+  "parentDistrictAdcode": "150204",
+  "center": [
+   109.93482,
+   40.63565
+  ],
+  "radiusMeters": 3000
+ }
+]

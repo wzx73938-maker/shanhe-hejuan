@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "62012150",
+  "name": "坪城乡",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   103.3557,
+   36.96442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012151",
+  "name": "中川镇",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   103.66436,
+   36.51363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012152",
+  "name": "上川镇",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   103.62964,
+   36.72181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012153",
+  "name": "苦水镇",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   103.43376,
+   36.27225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012154",
+  "name": "河桥镇",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   102.88628,
+   36.50001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012155",
+  "name": "秦川镇",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   103.64758,
+   36.65915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012156",
+  "name": "柳树镇",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   103.30452,
+   36.66963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012157",
+  "name": "民乐乡",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   102.97214,
+   36.74829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012158",
+  "name": "通远镇",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   103.03205,
+   36.64791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012159",
+  "name": "武胜驿镇",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   103.17148,
+   36.88235
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012160",
+  "name": "龙泉寺镇",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   103.39016,
+   36.48721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012161",
+  "name": "红城镇",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   103.39413,
+   36.45626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012162",
+  "name": "连城镇",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   102.84234,
+   36.58782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012163",
+  "name": "七山乡",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   103.04705,
+   36.51355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012164",
+  "name": "中堡镇",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   103.21644,
+   36.80512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012165",
+  "name": "大同镇",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   103.35296,
+   36.61397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62012166",
+  "name": "树屏镇",
+  "parentDistrictAdcode": "620121",
+  "center": [
+   103.59442,
+   36.31508
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "51030350",
+  "name": "五宝镇",
+  "parentDistrictAdcode": "510303",
+  "center": [
+   104.49174,
+   29.22225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030351",
+  "name": "龙潭镇",
+  "parentDistrictAdcode": "510303",
+  "center": [
+   104.5789,
+   29.30061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030352",
+  "name": "桥头镇",
+  "parentDistrictAdcode": "510303",
+  "center": [
+   104.63893,
+   29.30232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030353",
+  "name": "莲花镇",
+  "parentDistrictAdcode": "510303",
+  "center": [
+   104.57227,
+   29.21065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030354",
+  "name": "成佳镇",
+  "parentDistrictAdcode": "510303",
+  "center": [
+   104.61329,
+   29.39147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030355",
+  "name": "长土街道",
+  "parentDistrictAdcode": "510303",
+  "center": [
+   104.69883,
+   29.33119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030356",
+  "name": "筱溪街道",
+  "parentDistrictAdcode": "510303",
+  "center": [
+   104.71298,
+   29.34281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030357",
+  "name": "贡井街道",
+  "parentDistrictAdcode": "510303",
+  "center": [
+   104.70871,
+   29.3479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030358",
+  "name": "艾叶镇",
+  "parentDistrictAdcode": "510303",
+  "center": [
+   104.67972,
+   29.35596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51030359",
+  "name": "建设镇",
+  "parentDistrictAdcode": "510303",
+  "center": [
+   104.65421,
+   29.34379
+  ],
+  "radiusMeters": 3000
+ }
+]

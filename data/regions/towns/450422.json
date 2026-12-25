@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "45042250",
+  "name": "藤州镇",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   110.92381,
+   23.39637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042251",
+  "name": "同心镇",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   111.00487,
+   23.20103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042252",
+  "name": "天平镇",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   110.71953,
+   23.37982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042253",
+  "name": "岭景镇",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   110.64847,
+   23.14266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042254",
+  "name": "新庆镇",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   110.74764,
+   23.26596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042255",
+  "name": "金鸡镇",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   110.82189,
+   23.22767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042256",
+  "name": "太平镇",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   110.69512,
+   23.65593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042257",
+  "name": "大黎镇",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   110.55279,
+   23.89055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042258",
+  "name": "东荣镇",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   110.65024,
+   23.76041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042259",
+  "name": "古龙镇",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   110.89265,
+   23.65572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042260",
+  "name": "平福乡",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   110.75433,
+   23.78324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042261",
+  "name": "濛江镇",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   110.74466,
+   23.46657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042262",
+  "name": "和平镇",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   110.65627,
+   23.53614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042263",
+  "name": "埌南镇",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   111.10094,
+   23.26194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042264",
+  "name": "塘步镇",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   111.04551,
+   23.35199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042265",
+  "name": "象棋镇",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   110.73813,
+   23.16782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45042266",
+  "name": "宁康乡",
+  "parentDistrictAdcode": "450422",
+  "center": [
+   110.40734,
+   23.88496
+  ],
+  "radiusMeters": 3000
+ }
+]

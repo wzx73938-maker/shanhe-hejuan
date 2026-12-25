@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "51082250",
+  "name": "木鱼镇",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.40911,
+   32.63168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082251",
+  "name": "茶坝乡",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.35137,
+   32.44103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082252",
+  "name": "关庄镇",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.1518,
+   32.38691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082253",
+  "name": "乐安镇",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.08609,
+   32.49635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082254",
+  "name": "凉水镇",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.22441,
+   32.38109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082255",
+  "name": "乔庄镇",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.23902,
+   32.58189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082256",
+  "name": "曲河乡",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.02018,
+   32.42362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082257",
+  "name": "三锅镇",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.01393,
+   32.52273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082258",
+  "name": "青溪镇",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   104.83806,
+   32.45834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082259",
+  "name": "板桥乡",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.37633,
+   32.62548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082260",
+  "name": "大院乡",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.24341,
+   32.4223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082261",
+  "name": "房石镇",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   104.95499,
+   32.36658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082262",
+  "name": "观音店乡",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.47156,
+   32.52363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082263",
+  "name": "蒿溪乡",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.08148,
+   32.54472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082264",
+  "name": "建峰镇",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.39447,
+   32.29237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082265",
+  "name": "孔溪",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.27494,
+   32.59668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082266",
+  "name": "七佛乡",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.28575,
+   32.33
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082267",
+  "name": "骑马乡",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.40913,
+   32.59884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082268",
+  "name": "沙州镇",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.48462,
+   32.67354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082269",
+  "name": "石坝乡",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.06974,
+   32.34495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082270",
+  "name": "姚渡镇",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.43162,
+   32.77801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082271",
+  "name": "营盘乡",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.51193,
+   32.6788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51082272",
+  "name": "竹园镇",
+  "parentDistrictAdcode": "510822",
+  "center": [
+   105.33659,
+   32.22902
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "14021350",
+  "name": "水泊寺街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.35734,
+   40.06884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021351",
+  "name": "新旺街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.2945,
+   40.0604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021352",
+  "name": "新华街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.29607,
+   40.12297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021353",
+  "name": "马军营街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.25093,
+   40.08278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021354",
+  "name": "大庆路街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.26358,
+   40.06378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021355",
+  "name": "开源街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.27994,
+   40.05226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021356",
+  "name": "新建北路街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.28115,
+   40.09443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021357",
+  "name": "御河街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.30895,
+   40.03764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021358",
+  "name": "小南头街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.35163,
+   40.02452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021359",
+  "name": "文瀛湖街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.35593,
+   40.09852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021360",
+  "name": "白登山街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.3522,
+   40.13375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021361",
+  "name": "永泰街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.30263,
+   40.07765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021362",
+  "name": "迎宾街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.27302,
+   40.07912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021363",
+  "name": "清远街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.27715,
+   40.10001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021364",
+  "name": "振华街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.27395,
+   40.09127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021365",
+  "name": "古城街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.30018,
+   40.09779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021366",
+  "name": "武定街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.30129,
+   40.11027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021367",
+  "name": "鹿苑街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.31095,
+   40.12788
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14021368",
+  "name": "卧虎湾街道",
+  "parentDistrictAdcode": "140213",
+  "center": [
+   113.2826,
+   40.12285
+  ],
+  "radiusMeters": 3000
+ }
+]

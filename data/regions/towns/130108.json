@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "13010850",
+  "name": "方村镇",
+  "parentDistrictAdcode": "130108",
+  "center": [
+   114.55897,
+   37.97995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010851",
+  "name": "东苑街道",
+  "parentDistrictAdcode": "130108",
+  "center": [
+   114.53756,
+   38.02988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010852",
+  "name": "槐底街道",
+  "parentDistrictAdcode": "130108",
+  "center": [
+   114.53805,
+   38.02237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010853",
+  "name": "建华南街道",
+  "parentDistrictAdcode": "130108",
+  "center": [
+   114.5432,
+   37.99578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010854",
+  "name": "建通街道",
+  "parentDistrictAdcode": "130108",
+  "center": [
+   114.50973,
+   38.00639
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010855",
+  "name": "裕东街道",
+  "parentDistrictAdcode": "130108",
+  "center": [
+   114.57806,
+   38.0273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010856",
+  "name": "裕华路街道",
+  "parentDistrictAdcode": "130108",
+  "center": [
+   114.51701,
+   38.02661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010857",
+  "name": "裕强街道",
+  "parentDistrictAdcode": "130108",
+  "center": [
+   114.57026,
+   38.00391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010858",
+  "name": "裕翔街道",
+  "parentDistrictAdcode": "130108",
+  "center": [
+   114.51265,
+   37.98386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010859",
+  "name": "裕兴街道",
+  "parentDistrictAdcode": "130108",
+  "center": [
+   114.54244,
+   38.0089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010860",
+  "name": "长江街道",
+  "parentDistrictAdcode": "130108",
+  "center": [
+   114.62488,
+   38.04187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010861",
+  "name": "太行街道",
+  "parentDistrictAdcode": "130108",
+  "center": [
+   114.65674,
+   38.02686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13010862",
+  "name": "宋营镇",
+  "parentDistrictAdcode": "130108",
+  "center": [
+   114.63745,
+   38.01345
+  ],
+  "radiusMeters": 3000
+ }
+]

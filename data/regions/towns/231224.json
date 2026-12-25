@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "23122450",
+  "name": "平安镇",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.64755,
+   46.94249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122451",
+  "name": "丰收乡",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.5815,
+   46.87363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122452",
+  "name": "欢胜乡",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.32578,
+   46.81454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122453",
+  "name": "建民乡",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.56174,
+   46.77225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122454",
+  "name": "久胜镇",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.39197,
+   46.88008
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122455",
+  "name": "巨宝山乡",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.51168,
+   46.64859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122456",
+  "name": "柳河镇",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.71269,
+   46.76152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122457",
+  "name": "同乐镇",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.40201,
+   47.05917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122458",
+  "name": "大罗镇",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.57746,
+   46.62403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122459",
+  "name": "发展乡",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.63931,
+   47.08759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122460",
+  "name": "柳河农场",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.80675,
+   46.72842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122461",
+  "name": "民乐镇",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.42709,
+   46.73306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122462",
+  "name": "勤劳镇",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.56057,
+   47.03624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122463",
+  "name": "致富乡",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.41201,
+   46.99274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122464",
+  "name": "安泰街道",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.51686,
+   46.87261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122465",
+  "name": "吉康街道",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.51451,
+   46.88146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122466",
+  "name": "庆瑞街道",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.51583,
+   46.88296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23122467",
+  "name": "庆安镇",
+  "parentDistrictAdcode": "231224",
+  "center": [
+   127.46801,
+   46.85292
+  ],
+  "radiusMeters": 3000
+ }
+]

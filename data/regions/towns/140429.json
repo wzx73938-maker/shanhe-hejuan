@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "14042950",
+  "name": "洪水镇",
+  "parentDistrictAdcode": "140429",
+  "center": [
+   113.22663,
+   36.8676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042951",
+  "name": "故城镇",
+  "parentDistrictAdcode": "140429",
+  "center": [
+   112.66523,
+   36.94195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042952",
+  "name": "涌泉乡",
+  "parentDistrictAdcode": "140429",
+  "center": [
+   112.76262,
+   36.91366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042953",
+  "name": "石北乡",
+  "parentDistrictAdcode": "140429",
+  "center": [
+   112.85681,
+   36.94159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042954",
+  "name": "上司乡",
+  "parentDistrictAdcode": "140429",
+  "center": [
+   112.93861,
+   36.76061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042955",
+  "name": "监漳镇",
+  "parentDistrictAdcode": "140429",
+  "center": [
+   113.0535,
+   36.75599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042956",
+  "name": "蟠龙镇",
+  "parentDistrictAdcode": "140429",
+  "center": [
+   113.13872,
+   36.79223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042957",
+  "name": "韩北镇",
+  "parentDistrictAdcode": "140429",
+  "center": [
+   113.16842,
+   36.7522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042958",
+  "name": "贾豁乡",
+  "parentDistrictAdcode": "140429",
+  "center": [
+   113.00347,
+   36.88162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042959",
+  "name": "大有乡",
+  "parentDistrictAdcode": "140429",
+  "center": [
+   113.07171,
+   36.85197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042960",
+  "name": "丰州镇",
+  "parentDistrictAdcode": "140429",
+  "center": [
+   112.86864,
+   36.83262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14042961",
+  "name": "分水岭乡",
+  "parentDistrictAdcode": "140429",
+  "center": [
+   112.53638,
+   37.03212
+  ],
+  "radiusMeters": 3000
+ }
+]

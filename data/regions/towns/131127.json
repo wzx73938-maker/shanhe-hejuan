@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "13112750",
+  "name": "杜桥镇",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   116.17834,
+   37.6751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112751",
+  "name": "青兰镇",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   116.09831,
+   37.58488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112752",
+  "name": "广川镇",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   115.93237,
+   37.56441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112753",
+  "name": "龙华镇",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   116.02308,
+   37.60575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112754",
+  "name": "连镇乡",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   116.46699,
+   37.80017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112755",
+  "name": "刘集乡",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   116.35243,
+   37.78356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112756",
+  "name": "梁集镇",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   116.28297,
+   37.80353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112757",
+  "name": "洚河流镇",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   116.22378,
+   37.75399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112758",
+  "name": "后留名府乡",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   116.04453,
+   37.71668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112759",
+  "name": "温城镇",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   116.11598,
+   37.71429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112760",
+  "name": "王谦寺镇",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   116.11778,
+   37.66474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112761",
+  "name": "北留智镇",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   116.28038,
+   37.60355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112762",
+  "name": "安陵镇",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   116.38596,
+   37.70083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112763",
+  "name": "景州镇",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   116.27704,
+   37.69079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112764",
+  "name": "王瞳镇",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   116.16912,
+   37.54479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112765",
+  "name": "留智庙镇",
+  "parentDistrictAdcode": "131127",
+  "center": [
+   116.26993,
+   37.53748
+  ],
+  "radiusMeters": 3000
+ }
+]

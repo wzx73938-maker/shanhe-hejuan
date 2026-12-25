@@ -1,0 +1,262 @@
+[
+ {
+  "adcode": "32058550",
+  "name": "浏河镇",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.27663,
+   31.51462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058551",
+  "name": "浮桥镇",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.21114,
+   31.60066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058552",
+  "name": "璜泾镇",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.10603,
+   31.64988
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058553",
+  "name": "沙溪镇",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.07081,
+   31.55762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058554",
+  "name": "娄东街道",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.11737,
+   31.4567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058555",
+  "name": "科教新城",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.13199,
+   31.41734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058556",
+  "name": "经济开发区",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.12561,
+   31.4524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058557",
+  "name": "双凤镇",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.03626,
+   31.51911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058558",
+  "name": "城厢镇",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.10473,
+   31.45026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058559",
+  "name": "南郊",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.12064,
+   31.42941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058560",
+  "name": "新湖",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.04601,
+   31.46964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058561",
+  "name": "新毛",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.08565,
+   31.50447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058562",
+  "name": "板桥",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.13416,
+   31.49234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058563",
+  "name": "陆渡",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.19035,
+   31.47075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058564",
+  "name": "新塘",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.2062,
+   31.52498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058565",
+  "name": "茜泾",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.26015,
+   31.55806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058566",
+  "name": "牌楼",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.19628,
+   31.55762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058567",
+  "name": "岳王",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.15248,
+   31.54164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058568",
+  "name": "时思",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.15675,
+   31.63994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058569",
+  "name": "九曲",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.15315,
+   31.61263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058570",
+  "name": "老闸",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.1188,
+   31.59137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058571",
+  "name": "沙溪",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.04304,
+   31.55863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058572",
+  "name": "直塘",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.0132,
+   31.54675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058573",
+  "name": "归庄",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.06596,
+   31.6099
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058574",
+  "name": "王秀",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.05794,
+   31.642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058575",
+  "name": "鹿河",
+  "parentDistrictAdcode": "320585",
+  "center": [
+   121.07611,
+   31.69575
+  ],
+  "radiusMeters": 3000
+ }
+]

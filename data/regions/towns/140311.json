@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "14031150",
+  "name": "旧街乡",
+  "parentDistrictAdcode": "140311",
+  "center": [
+   113.38693,
+   37.86473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14031151",
+  "name": "李家庄乡",
+  "parentDistrictAdcode": "140311",
+  "center": [
+   113.5691,
+   37.91137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14031152",
+  "name": "平坦镇",
+  "parentDistrictAdcode": "140311",
+  "center": [
+   113.47766,
+   37.86894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14031153",
+  "name": "杨家庄乡",
+  "parentDistrictAdcode": "140311",
+  "center": [
+   113.65343,
+   37.89404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14031154",
+  "name": "西南舁乡",
+  "parentDistrictAdcode": "140311",
+  "center": [
+   113.62649,
+   38.02833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14031155",
+  "name": "河底镇",
+  "parentDistrictAdcode": "140311",
+  "center": [
+   113.56384,
+   37.99681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14031156",
+  "name": "荫营镇",
+  "parentDistrictAdcode": "140311",
+  "center": [
+   113.5719,
+   37.9396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14031157",
+  "name": "高新区",
+  "parentDistrictAdcode": "140311",
+  "center": [
+   113.59862,
+   37.86695
+  ],
+  "radiusMeters": 3000
+ }
+]

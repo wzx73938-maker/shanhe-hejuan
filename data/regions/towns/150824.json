@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "15082450",
+  "name": "海流图镇 ᠬᠠᠯᠢᠭᠤᠲᠤ",
+  "parentDistrictAdcode": "150824",
+  "center": [
+   108.5181,
+   41.56777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082451",
+  "name": "德岭山镇 ᠳᠡᠯ ᠠᠭᠤᠯᠠ",
+  "parentDistrictAdcode": "150824",
+  "center": [
+   108.6271,
+   41.24202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082452",
+  "name": "甘其毛都镇 ᠭᠠᠭᠴᠠᠮᠣᠳᠣ",
+  "parentDistrictAdcode": "150824",
+  "center": [
+   107.57874,
+   42.40201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082453",
+  "name": "温更镇 ᠣᠩᠭᠣᠨ",
+  "parentDistrictAdcode": "150824",
+  "center": [
+   108.23439,
+   41.53394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082454",
+  "name": "川井苏木 ᠴᠣᠩᠵᠢ",
+  "parentDistrictAdcode": "150824",
+  "center": [
+   108.23143,
+   41.88845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082455",
+  "name": "巴音乌兰苏木",
+  "parentDistrictAdcode": "150824",
+  "center": [
+   108.79992,
+   41.95449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082456",
+  "name": "新忽热苏木",
+  "parentDistrictAdcode": "150824",
+  "center": [
+   109.20633,
+   41.58391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082457",
+  "name": "石哈河镇 ᠰᠢᠬ᠎ᠠ ᠭᠣᠣᠯ",
+  "parentDistrictAdcode": "150824",
+  "center": [
+   109.41449,
+   41.41843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082458",
+  "name": "乌加河镇 ᠦᠵᠦᠭᠦᠷ ᠭᠣᠣᠯ",
+  "parentDistrictAdcode": "150824",
+  "center": [
+   108.07498,
+   41.28983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082459",
+  "name": "呼勒斯太苏木 ᠬᠤᠯᠤᠰᠤᠲᠠᠢ",
+  "parentDistrictAdcode": "150824",
+  "center": [
+   107.79959,
+   41.28448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082460",
+  "name": "同和太种畜场 ᠲᠤᠭᠤᠯᠲᠠᠢ",
+  "parentDistrictAdcode": "150824",
+  "center": [
+   108.53169,
+   41.43471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082461",
+  "name": "牧羊海牧场 ᠮᠤ ᠶᠠᠩ ᠬᠠᠢ",
+  "parentDistrictAdcode": "150824",
+  "center": [
+   108.36485,
+   41.26006
+  ],
+  "radiusMeters": 3000
+ }
+]

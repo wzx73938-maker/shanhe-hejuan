@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "53292550",
+  "name": "密祉镇",
+  "parentDistrictAdcode": "532925",
+  "center": [
+   100.52511,
+   25.17409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292551",
+  "name": "苴力镇",
+  "parentDistrictAdcode": "532925",
+  "center": [
+   100.58165,
+   25.20292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292552",
+  "name": "德苴乡",
+  "parentDistrictAdcode": "532925",
+  "center": [
+   100.65503,
+   25.11612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292553",
+  "name": "寅街镇",
+  "parentDistrictAdcode": "532925",
+  "center": [
+   100.53093,
+   25.26963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292554",
+  "name": "牛街彝族乡",
+  "parentDistrictAdcode": "532925",
+  "center": [
+   100.69885,
+   24.94969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292555",
+  "name": "红岩镇",
+  "parentDistrictAdcode": "532925",
+  "center": [
+   100.4173,
+   25.4247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292556",
+  "name": "弥城镇",
+  "parentDistrictAdcode": "532925",
+  "center": [
+   100.4938,
+   25.33544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53292557",
+  "name": "新街镇",
+  "parentDistrictAdcode": "532925",
+  "center": [
+   100.45824,
+   25.37345
+  ],
+  "radiusMeters": 3000
+ }
+]

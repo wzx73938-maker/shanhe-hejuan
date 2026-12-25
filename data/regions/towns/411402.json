@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "41140250",
+  "name": "双八镇",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.69503,
+   34.51093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140251",
+  "name": "刘口镇",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.7297,
+   34.54817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140252",
+  "name": "李庄乡",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.59367,
+   34.52081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140253",
+  "name": "孙福集乡",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.47244,
+   34.5917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140254",
+  "name": "八八街道",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.6542,
+   34.45378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140255",
+  "name": "长征街道",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.64128,
+   34.4398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140256",
+  "name": "东风街道",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.66452,
+   34.45025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140257",
+  "name": "观堂镇",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.42391,
+   34.42254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140258",
+  "name": "建设街道",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.64156,
+   34.46986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140259",
+  "name": "平安街道",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.69397,
+   34.40798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140260",
+  "name": "平台街道",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.6988,
+   34.38662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140261",
+  "name": "平原街道",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.60423,
+   34.44153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140262",
+  "name": "前进街道",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.65254,
+   34.43554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140263",
+  "name": "水池铺镇",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.52163,
+   34.407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140264",
+  "name": "王楼镇",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.50669,
+   34.45488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140265",
+  "name": "谢集镇",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.48079,
+   34.5187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140266",
+  "name": "张阁镇",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.76662,
+   34.40855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140267",
+  "name": "中州街道",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.68568,
+   34.46671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140268",
+  "name": "周集乡",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.7786,
+   34.36722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140269",
+  "name": "君台街道",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.59258,
+   34.4447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41140270",
+  "name": "白云街道",
+  "parentDistrictAdcode": "411402",
+  "center": [
+   115.66565,
+   34.43607
+  ],
+  "radiusMeters": 3000
+ }
+]

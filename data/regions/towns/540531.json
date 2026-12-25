@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "54053150",
+  "name": "浪卡子镇",
+  "parentDistrictAdcode": "540531",
+  "center": [
+   90.40126,
+   28.9696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54053151",
+  "name": "打隆镇",
+  "parentDistrictAdcode": "540531",
+  "center": [
+   90.4429,
+   28.80326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54053152",
+  "name": "普玛江塘乡",
+  "parentDistrictAdcode": "540531",
+  "center": [
+   90.1985,
+   28.60437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54053153",
+  "name": "张达乡",
+  "parentDistrictAdcode": "540531",
+  "center": [
+   91.05764,
+   28.94335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54053154",
+  "name": "阿扎乡",
+  "parentDistrictAdcode": "540531",
+  "center": [
+   90.59529,
+   28.96838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54053155",
+  "name": "白地乡",
+  "parentDistrictAdcode": "540531",
+  "center": [
+   90.35587,
+   29.11308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54053156",
+  "name": "多却乡",
+  "parentDistrictAdcode": "540531",
+  "center": [
+   90.70253,
+   28.78643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54053157",
+  "name": "卡热乡",
+  "parentDistrictAdcode": "540531",
+  "center": [
+   90.41088,
+   29.25351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54053158",
+  "name": "卡龙乡",
+  "parentDistrictAdcode": "540531",
+  "center": [
+   90.48608,
+   29.0327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54053159",
+  "name": "伦布雪乡",
+  "parentDistrictAdcode": "540531",
+  "center": [
+   91.01476,
+   28.84208
+  ],
+  "radiusMeters": 3000
+ }
+]

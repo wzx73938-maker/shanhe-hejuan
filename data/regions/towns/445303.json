@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "44530350",
+  "name": "高村镇",
+  "parentDistrictAdcode": "445303",
+  "center": [
+   111.89647,
+   22.93638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44530351",
+  "name": "都杨镇",
+  "parentDistrictAdcode": "445303",
+  "center": [
+   112.16274,
+   23.01554
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44530352",
+  "name": "富林镇",
+  "parentDistrictAdcode": "445303",
+  "center": [
+   111.90671,
+   22.65476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44530353",
+  "name": "六都镇",
+  "parentDistrictAdcode": "445303",
+  "center": [
+   112.00769,
+   23.0755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44530354",
+  "name": "白石镇",
+  "parentDistrictAdcode": "445303",
+  "center": [
+   111.79232,
+   22.81318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44530355",
+  "name": "镇安镇",
+  "parentDistrictAdcode": "445303",
+  "center": [
+   111.85303,
+   22.77172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44530356",
+  "name": "石城镇",
+  "parentDistrictAdcode": "445303",
+  "center": [
+   111.94678,
+   22.74237
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44530357",
+  "name": "云浮新区",
+  "parentDistrictAdcode": "445303",
+  "center": [
+   112.16813,
+   23.03854
+  ],
+  "radiusMeters": 3000
+ }
+]

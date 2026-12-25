@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "15092150",
+  "name": "梨花镇",
+  "parentDistrictAdcode": "150921",
+  "center": [
+   112.35047,
+   40.9875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092151",
+  "name": "旗下营镇",
+  "parentDistrictAdcode": "150921",
+  "center": [
+   112.18543,
+   40.97503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092152",
+  "name": "卓资山镇",
+  "parentDistrictAdcode": "150921",
+  "center": [
+   112.55069,
+   40.88379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092153",
+  "name": "巴音锡勒镇",
+  "parentDistrictAdcode": "150921",
+  "center": [
+   112.60404,
+   41.02389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092154",
+  "name": "红召乡",
+  "parentDistrictAdcode": "150921",
+  "center": [
+   112.13139,
+   41.17396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092155",
+  "name": "大榆树乡",
+  "parentDistrictAdcode": "150921",
+  "center": [
+   112.55882,
+   40.76171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092156",
+  "name": "复兴乡",
+  "parentDistrictAdcode": "150921",
+  "center": [
+   112.25644,
+   41.05626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092157",
+  "name": "十八台镇",
+  "parentDistrictAdcode": "150921",
+  "center": [
+   112.81638,
+   40.90264
+  ],
+  "radiusMeters": 3000
+ }
+]

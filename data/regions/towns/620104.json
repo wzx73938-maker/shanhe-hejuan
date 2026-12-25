@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "62010450",
+  "name": "新城镇",
+  "parentDistrictAdcode": "620104",
+  "center": [
+   103.45849,
+   36.16725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010451",
+  "name": "柳泉镇",
+  "parentDistrictAdcode": "620104",
+  "center": [
+   103.58332,
+   36.10052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010452",
+  "name": "河口镇",
+  "parentDistrictAdcode": "620104",
+  "center": [
+   103.4385,
+   36.17239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010453",
+  "name": "金沟乡",
+  "parentDistrictAdcode": "620104",
+  "center": [
+   103.67187,
+   36.03366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010454",
+  "name": "达川镇",
+  "parentDistrictAdcode": "620104",
+  "center": [
+   103.36015,
+   36.12932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010455",
+  "name": "东川镇",
+  "parentDistrictAdcode": "620104",
+  "center": [
+   103.49729,
+   36.14355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010456",
+  "name": "临洮街街道",
+  "parentDistrictAdcode": "620104",
+  "center": [
+   103.60589,
+   36.10194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010457",
+  "name": "西柳沟街道",
+  "parentDistrictAdcode": "620104",
+  "center": [
+   103.61056,
+   36.11001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010458",
+  "name": "西固城街道",
+  "parentDistrictAdcode": "620104",
+  "center": [
+   103.62996,
+   36.09934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62010459",
+  "name": "先锋路街道",
+  "parentDistrictAdcode": "620104",
+  "center": [
+   103.63853,
+   36.0885
+  ],
+  "radiusMeters": 3000
+ }
+]

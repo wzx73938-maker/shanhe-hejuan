@@ -1,0 +1,282 @@
+[
+ {
+  "adcode": "50015150",
+  "name": "少云镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   105.98525,
+   29.98641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015151",
+  "name": "安居镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.02955,
+   29.98894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015152",
+  "name": "安溪镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.04584,
+   29.56147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015153",
+  "name": "维新镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   105.89496,
+   30.04396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015154",
+  "name": "大庙镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.07348,
+   29.64177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015155",
+  "name": "福果镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.05108,
+   29.69692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015156",
+  "name": "虎峰镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.11484,
+   29.713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015157",
+  "name": "旧县街道",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.2067,
+   29.85941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015158",
+  "name": "侣俸镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   105.9767,
+   29.8556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015159",
+  "name": "平滩镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   105.88132,
+   29.8431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015160",
+  "name": "蒲吕街道",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.16316,
+   29.81542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015161",
+  "name": "庆隆镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.14074,
+   29.77523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015162",
+  "name": "石鱼镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.09737,
+   29.76912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015163",
+  "name": "双山镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   105.83236,
+   29.81844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015164",
+  "name": "土桥镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.01306,
+   29.76904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015165",
+  "name": "小林镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   105.85549,
+   29.78489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015166",
+  "name": "白羊镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.08564,
+   29.96085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015167",
+  "name": "高楼镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   105.98339,
+   30.04103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015168",
+  "name": "水口镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.11593,
+   29.92711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015169",
+  "name": "太平镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.04262,
+   29.90106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015170",
+  "name": "二坪镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.16062,
+   29.89593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015171",
+  "name": "巴川街道",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.0561,
+   29.83642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015172",
+  "name": "东城街道",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.07756,
+   29.8309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015173",
+  "name": "华兴镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.07327,
+   29.59711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015174",
+  "name": "南城街道",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.04772,
+   29.82705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015175",
+  "name": "围龙镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.01208,
+   29.62005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015176",
+  "name": "西河镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   105.92616,
+   29.57134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50015177",
+  "name": "永嘉镇",
+  "parentDistrictAdcode": "500151",
+  "center": [
+   106.00472,
+   29.56899
+  ],
+  "radiusMeters": 3000
+ }
+]

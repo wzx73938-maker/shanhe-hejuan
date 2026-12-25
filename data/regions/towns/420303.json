@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "42030350",
+  "name": "柏林镇",
+  "parentDistrictAdcode": "420303",
+  "center": [
+   110.61564,
+   32.66074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030351",
+  "name": "黄龙镇",
+  "parentDistrictAdcode": "420303",
+  "center": [
+   110.57636,
+   32.67946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030352",
+  "name": "西沟乡",
+  "parentDistrictAdcode": "420303",
+  "center": [
+   110.62868,
+   32.61344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030353",
+  "name": "车城路街道",
+  "parentDistrictAdcode": "420303",
+  "center": [
+   110.7675,
+   32.64191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030354",
+  "name": "汉江路街道",
+  "parentDistrictAdcode": "420303",
+  "center": [
+   110.79694,
+   32.67914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030355",
+  "name": "红卫街道",
+  "parentDistrictAdcode": "420303",
+  "center": [
+   110.73908,
+   32.64665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030356",
+  "name": "花果街道",
+  "parentDistrictAdcode": "420303",
+  "center": [
+   110.68918,
+   32.63877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42030357",
+  "name": "方滩乡",
+  "parentDistrictAdcode": "420303",
+  "center": [
+   110.61077,
+   32.73552
+  ],
+  "radiusMeters": 3000
+ }
+]

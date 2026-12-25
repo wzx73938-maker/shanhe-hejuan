@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "42092250",
+  "name": "城关镇",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.12134,
+   31.55993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092251",
+  "name": "芳畈镇",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.11048,
+   31.38575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092252",
+  "name": "高店乡",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.23608,
+   31.58775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092253",
+  "name": "黄站镇",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.5039,
+   31.57611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092254",
+  "name": "河口镇",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.43914,
+   31.31561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092255",
+  "name": "夏店镇",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.30775,
+   31.41418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092256",
+  "name": "新城镇",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.27809,
+   31.4845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092257",
+  "name": "吕王镇",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.48347,
+   31.50108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092258",
+  "name": "宣化店镇",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.49924,
+   31.69188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092259",
+  "name": "彭店乡",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.36953,
+   31.53213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092260",
+  "name": "丰店镇",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.38763,
+   31.6234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092261",
+  "name": "三里镇",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.21222,
+   31.79528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092262",
+  "name": "阳平镇",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.11543,
+   31.49309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092263",
+  "name": "刘集镇",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.37854,
+   31.36519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092264",
+  "name": "四姑镇",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.41066,
+   31.41719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092265",
+  "name": "大新镇",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.15934,
+   31.71926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42092266",
+  "name": "东新乡",
+  "parentDistrictAdcode": "420922",
+  "center": [
+   114.2113,
+   31.70026
+  ],
+  "radiusMeters": 3000
+ }
+]

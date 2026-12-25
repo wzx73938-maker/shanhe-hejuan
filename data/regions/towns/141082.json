@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "14108250",
+  "name": "辛置镇",
+  "parentDistrictAdcode": "141082",
+  "center": [
+   111.70763,
+   36.50353
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108251",
+  "name": "大张镇",
+  "parentDistrictAdcode": "141082",
+  "center": [
+   111.76422,
+   36.58018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108252",
+  "name": "白龙镇",
+  "parentDistrictAdcode": "141082",
+  "center": [
+   111.70396,
+   36.5712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108253",
+  "name": "陶唐峪乡",
+  "parentDistrictAdcode": "141082",
+  "center": [
+   111.79506,
+   36.4837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108254",
+  "name": "师庄乡",
+  "parentDistrictAdcode": "141082",
+  "center": [
+   111.73872,
+   36.66409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108255",
+  "name": "退沙街道",
+  "parentDistrictAdcode": "141082",
+  "center": [
+   111.69086,
+   36.63394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108256",
+  "name": "三教乡",
+  "parentDistrictAdcode": "141082",
+  "center": [
+   111.82153,
+   36.6301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108257",
+  "name": "李曹镇",
+  "parentDistrictAdcode": "141082",
+  "center": [
+   111.83474,
+   36.57046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108258",
+  "name": "北环路街道",
+  "parentDistrictAdcode": "141082",
+  "center": [
+   111.73226,
+   36.57502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108259",
+  "name": "鼓楼街道",
+  "parentDistrictAdcode": "141082",
+  "center": [
+   111.72385,
+   36.57005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108260",
+  "name": "开元街道",
+  "parentDistrictAdcode": "141082",
+  "center": [
+   111.74778,
+   36.5684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14108261",
+  "name": "南环路街道",
+  "parentDistrictAdcode": "141082",
+  "center": [
+   111.72344,
+   36.5602
+  ],
+  "radiusMeters": 3000
+ }
+]

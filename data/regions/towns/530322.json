@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "53032250",
+  "name": "活水乡",
+  "parentDistrictAdcode": "530322",
+  "center": [
+   103.95494,
+   25.12274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032251",
+  "name": "三岔河镇",
+  "parentDistrictAdcode": "530322",
+  "center": [
+   103.77298,
+   25.05055
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032252",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "530322",
+  "center": [
+   103.74755,
+   25.12365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032253",
+  "name": "芳华镇",
+  "parentDistrictAdcode": "530322",
+  "center": [
+   103.68094,
+   25.16109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032254",
+  "name": "马街镇",
+  "parentDistrictAdcode": "530322",
+  "center": [
+   103.76104,
+   24.95635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032255",
+  "name": "大莫古镇",
+  "parentDistrictAdcode": "530322",
+  "center": [
+   103.51544,
+   24.90315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032256",
+  "name": "龙海乡",
+  "parentDistrictAdcode": "530322",
+  "center": [
+   103.83596,
+   24.94707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032257",
+  "name": "同乐街道",
+  "parentDistrictAdcode": "530322",
+  "center": [
+   103.65093,
+   25.03429
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032258",
+  "name": "小百户镇",
+  "parentDistrictAdcode": "530322",
+  "center": [
+   103.57275,
+   25.04162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032259",
+  "name": "召夸镇",
+  "parentDistrictAdcode": "530322",
+  "center": [
+   103.68811,
+   24.84054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032260",
+  "name": "中枢街道",
+  "parentDistrictAdcode": "530322",
+  "center": [
+   103.66685,
+   25.02216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032261",
+  "name": "陆良华侨管理区",
+  "parentDistrictAdcode": "530322",
+  "center": [
+   103.70461,
+   25.01907
+  ],
+  "radiusMeters": 3000
+ }
+]

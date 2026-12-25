@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "61082550",
+  "name": "安边镇",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   108.05985,
+   37.51792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082551",
+  "name": "姬塬镇",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   107.40214,
+   37.13296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082552",
+  "name": "盐场堡镇",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   107.52064,
+   37.66912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082553",
+  "name": "红柳沟镇",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   107.32094,
+   37.44963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082554",
+  "name": "砖井镇",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   107.80501,
+   37.5127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082555",
+  "name": "贺圈镇",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   107.60978,
+   37.55229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082556",
+  "name": "杨井镇",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   107.91032,
+   37.34223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082557",
+  "name": "白湾子镇",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   107.58353,
+   37.33048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082558",
+  "name": "石洞沟镇",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   108.11563,
+   37.49983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082559",
+  "name": "新安边镇",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   108.04348,
+   37.16289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082560",
+  "name": "油房庄乡",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   107.71086,
+   37.36761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082561",
+  "name": "学庄乡",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   108.22219,
+   37.30498
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082562",
+  "name": "白泥井镇",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   107.87072,
+   37.72541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082563",
+  "name": "冯地坑镇",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   107.35125,
+   37.29651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082564",
+  "name": "张崾崄镇",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   107.59348,
+   36.96961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082565",
+  "name": "樊学镇",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   107.60176,
+   37.06346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082566",
+  "name": "定边街道",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   107.59691,
+   37.58049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61082567",
+  "name": "堆子梁镇",
+  "parentDistrictAdcode": "610825",
+  "center": [
+   108.18766,
+   37.58841
+  ],
+  "radiusMeters": 3000
+ }
+]

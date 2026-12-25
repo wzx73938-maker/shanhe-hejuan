@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "36072650",
+  "name": "车头镇",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.33724,
+   25.19123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072651",
+  "name": "凤山乡",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.38264,
+   25.05276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072652",
+  "name": "高云山乡",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.52675,
+   25.16614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072653",
+  "name": "孔田镇",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.31029,
+   24.92167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072654",
+  "name": "三百山镇",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.37697,
+   24.94811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072655",
+  "name": "新龙乡",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.33146,
+   25.14159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072656",
+  "name": "镇岗乡",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.32019,
+   24.99768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072657",
+  "name": "版石镇",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.36051,
+   25.30399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072658",
+  "name": "蔡坊乡",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.45226,
+   25.30012
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072659",
+  "name": "长沙乡",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.52621,
+   25.47234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072660",
+  "name": "浮槎乡",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.44091,
+   25.53845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072661",
+  "name": "龙布镇",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.38138,
+   25.47431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072662",
+  "name": "双芫乡",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.30642,
+   25.48961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072663",
+  "name": "塘村乡",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.34797,
+   25.53856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072664",
+  "name": "天心镇",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.51073,
+   25.39884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072665",
+  "name": "重石乡",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.42191,
+   25.38481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072666",
+  "name": "欣山镇",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.39396,
+   25.1383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36072667",
+  "name": "鹤子镇",
+  "parentDistrictAdcode": "360726",
+  "center": [
+   115.21925,
+   24.90751
+  ],
+  "radiusMeters": 3000
+ }
+]

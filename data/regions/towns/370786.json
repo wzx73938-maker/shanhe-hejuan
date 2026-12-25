@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "37078650",
+  "name": "柳疃镇",
+  "parentDistrictAdcode": "370786",
+  "center": [
+   119.39507,
+   36.94241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078651",
+  "name": "下营镇",
+  "parentDistrictAdcode": "370786",
+  "center": [
+   119.48307,
+   37.06693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078652",
+  "name": "龙池镇",
+  "parentDistrictAdcode": "370786",
+  "center": [
+   119.32508,
+   36.94582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078653",
+  "name": "卜庄镇",
+  "parentDistrictAdcode": "370786",
+  "center": [
+   119.556,
+   36.91302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078654",
+  "name": "围子街道",
+  "parentDistrictAdcode": "370786",
+  "center": [
+   119.46063,
+   36.84942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078655",
+  "name": "奎聚街道",
+  "parentDistrictAdcode": "370786",
+  "center": [
+   119.4096,
+   36.84622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078656",
+  "name": "都昌街道",
+  "parentDistrictAdcode": "370786",
+  "center": [
+   119.38924,
+   36.84314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078657",
+  "name": "饮马镇",
+  "parentDistrictAdcode": "370786",
+  "center": [
+   119.47292,
+   36.65569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078658",
+  "name": "北孟镇",
+  "parentDistrictAdcode": "370786",
+  "center": [
+   119.50854,
+   36.60126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37078659",
+  "name": "石埠经济发展区",
+  "parentDistrictAdcode": "370786",
+  "center": [
+   119.4651,
+   36.73721
+  ],
+  "radiusMeters": 3000
+ }
+]

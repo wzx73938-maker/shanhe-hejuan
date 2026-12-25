@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "33072650",
+  "name": "花桥乡",
+  "parentDistrictAdcode": "330726",
+  "center": [
+   119.78382,
+   29.43184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072651",
+  "name": "前吴乡",
+  "parentDistrictAdcode": "330726",
+  "center": [
+   119.81503,
+   29.43941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072652",
+  "name": "岩头镇",
+  "parentDistrictAdcode": "330726",
+  "center": [
+   119.96142,
+   29.48629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072653",
+  "name": "郑宅镇",
+  "parentDistrictAdcode": "330726",
+  "center": [
+   120.00989,
+   29.48626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072654",
+  "name": "黄宅镇",
+  "parentDistrictAdcode": "330726",
+  "center": [
+   120.00278,
+   29.44528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072655",
+  "name": "杭坪镇",
+  "parentDistrictAdcode": "330726",
+  "center": [
+   119.84891,
+   29.51759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072656",
+  "name": "虞宅乡",
+  "parentDistrictAdcode": "330726",
+  "center": [
+   119.86823,
+   29.55868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072657",
+  "name": "大畈乡",
+  "parentDistrictAdcode": "330726",
+  "center": [
+   119.89934,
+   29.59665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072658",
+  "name": "檀溪镇",
+  "parentDistrictAdcode": "330726",
+  "center": [
+   119.94667,
+   29.62548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072659",
+  "name": "中余乡",
+  "parentDistrictAdcode": "330726",
+  "center": [
+   119.99476,
+   29.6114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072660",
+  "name": "郑家坞镇",
+  "parentDistrictAdcode": "330726",
+  "center": [
+   120.08814,
+   29.49552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072661",
+  "name": "白马镇",
+  "parentDistrictAdcode": "330726",
+  "center": [
+   120.05396,
+   29.50222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072662",
+  "name": "浦阳街道",
+  "parentDistrictAdcode": "330726",
+  "center": [
+   119.89623,
+   29.4471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072663",
+  "name": "浦南街道",
+  "parentDistrictAdcode": "330726",
+  "center": [
+   119.92365,
+   29.43106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33072664",
+  "name": "仙华街道",
+  "parentDistrictAdcode": "330726",
+  "center": [
+   119.91082,
+   29.45995
+  ],
+  "radiusMeters": 3000
+ }
+]

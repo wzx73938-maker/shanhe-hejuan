@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "13108150",
+  "name": "王庄子镇",
+  "parentDistrictAdcode": "131081",
+  "center": [
+   116.59543,
+   39.08598
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108151",
+  "name": "信安镇",
+  "parentDistrictAdcode": "131081",
+  "center": [
+   116.65228,
+   39.14153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108152",
+  "name": "东杨庄乡",
+  "parentDistrictAdcode": "131081",
+  "center": [
+   116.49528,
+   39.04413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108153",
+  "name": "霸州镇",
+  "parentDistrictAdcode": "131081",
+  "center": [
+   116.38967,
+   39.11266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108154",
+  "name": "胜芳镇",
+  "parentDistrictAdcode": "131081",
+  "center": [
+   116.71896,
+   39.0829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108155",
+  "name": "岔河集乡",
+  "parentDistrictAdcode": "131081",
+  "center": [
+   116.33508,
+   39.1203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108156",
+  "name": "东段乡",
+  "parentDistrictAdcode": "131081",
+  "center": [
+   116.74442,
+   39.11869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108157",
+  "name": "康仙庄镇",
+  "parentDistrictAdcode": "131081",
+  "center": [
+   116.45405,
+   39.09416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108158",
+  "name": "南孟镇",
+  "parentDistrictAdcode": "131081",
+  "center": [
+   116.38165,
+   39.1798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108159",
+  "name": "煎茶铺镇",
+  "parentDistrictAdcode": "131081",
+  "center": [
+   116.519,
+   39.11079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108160",
+  "name": "堂二里镇",
+  "parentDistrictAdcode": "131081",
+  "center": [
+   116.71965,
+   39.14443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13108161",
+  "name": "杨芬港镇",
+  "parentDistrictAdcode": "131081",
+  "center": [
+   116.88047,
+   39.12067
+  ],
+  "radiusMeters": 3000
+ }
+]

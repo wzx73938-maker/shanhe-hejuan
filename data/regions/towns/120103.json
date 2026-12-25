@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "12010350",
+  "name": "友谊路街道",
+  "parentDistrictAdcode": "120103",
+  "center": [
+   117.2039,
+   39.07779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010351",
+  "name": "天塔街道",
+  "parentDistrictAdcode": "120103",
+  "center": [
+   117.18517,
+   39.08196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010352",
+  "name": "马场街道",
+  "parentDistrictAdcode": "120103",
+  "center": [
+   117.18888,
+   39.09548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010353",
+  "name": "越秀路街道",
+  "parentDistrictAdcode": "120103",
+  "center": [
+   117.21521,
+   39.09605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010354",
+  "name": "下瓦房街道",
+  "parentDistrictAdcode": "120103",
+  "center": [
+   117.2254,
+   39.10406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010355",
+  "name": "挂甲寺街道",
+  "parentDistrictAdcode": "120103",
+  "center": [
+   117.23591,
+   39.08787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010356",
+  "name": "梅江街道",
+  "parentDistrictAdcode": "120103",
+  "center": [
+   117.21401,
+   39.06401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010357",
+  "name": "太湖路街道",
+  "parentDistrictAdcode": "120103",
+  "center": [
+   117.24597,
+   39.04197
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010358",
+  "name": "尖山街道",
+  "parentDistrictAdcode": "120103",
+  "center": [
+   117.23268,
+   39.07182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010359",
+  "name": "东海街道",
+  "parentDistrictAdcode": "120103",
+  "center": [
+   117.2575,
+   39.05365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010360",
+  "name": "陈塘庄街道",
+  "parentDistrictAdcode": "120103",
+  "center": [
+   117.24735,
+   39.07931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010361",
+  "name": "柳林街道",
+  "parentDistrictAdcode": "120103",
+  "center": [
+   117.2768,
+   39.07066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010362",
+  "name": "大营门街道",
+  "parentDistrictAdcode": "120103",
+  "center": [
+   117.21768,
+   39.11367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010363",
+  "name": "桃园街道",
+  "parentDistrictAdcode": "120103",
+  "center": [
+   117.21369,
+   39.10164
+  ],
+  "radiusMeters": 3000
+ }
+]

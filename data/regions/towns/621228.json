@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "62122850",
+  "name": "西坡镇",
+  "parentDistrictAdcode": "621228",
+  "center": [
+   106.42837,
+   33.84514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122851",
+  "name": "杨店镇",
+  "parentDistrictAdcode": "621228",
+  "center": [
+   106.42417,
+   33.92965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122852",
+  "name": "金洞乡",
+  "parentDistrictAdcode": "621228",
+  "center": [
+   106.31169,
+   33.90763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122853",
+  "name": "城关镇",
+  "parentDistrictAdcode": "621228",
+  "center": [
+   106.30747,
+   33.91298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122854",
+  "name": "云屏镇",
+  "parentDistrictAdcode": "621228",
+  "center": [
+   106.41719,
+   33.69544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122855",
+  "name": "泰山乡",
+  "parentDistrictAdcode": "621228",
+  "center": [
+   106.45384,
+   33.77131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122856",
+  "name": "兴化乡",
+  "parentDistrictAdcode": "621228",
+  "center": [
+   106.33267,
+   33.84468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122857",
+  "name": "显龙镇",
+  "parentDistrictAdcode": "621228",
+  "center": [
+   106.25186,
+   33.81214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122858",
+  "name": "鱼池乡",
+  "parentDistrictAdcode": "621228",
+  "center": [
+   106.27951,
+   33.83582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122859",
+  "name": "左家乡",
+  "parentDistrictAdcode": "621228",
+  "center": [
+   106.41081,
+   33.96594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122860",
+  "name": "站儿巷镇",
+  "parentDistrictAdcode": "621228",
+  "center": [
+   106.3072,
+   33.77351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122861",
+  "name": "张家乡",
+  "parentDistrictAdcode": "621228",
+  "center": [
+   106.54218,
+   34.12719
+  ],
+  "radiusMeters": 3000
+ }
+]

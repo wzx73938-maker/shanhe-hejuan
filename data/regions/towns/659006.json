@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "65900650",
+  "name": "29团",
+  "parentDistrictAdcode": "659006",
+  "center": [
+   85.66185,
+   41.82047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900651",
+  "name": "双丰镇",
+  "parentDistrictAdcode": "659006",
+  "center": [
+   85.50199,
+   41.8279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900652",
+  "name": "博古其镇",
+  "parentDistrictAdcode": "659006",
+  "center": [
+   86.03065,
+   41.79878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900653",
+  "name": "迎宾街道",
+  "parentDistrictAdcode": "659006",
+  "center": [
+   85.69096,
+   41.86167
+  ],
+  "radiusMeters": 3000
+ }
+]

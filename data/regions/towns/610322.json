@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "61032250",
+  "name": "横水镇",
+  "parentDistrictAdcode": "610322",
+  "center": [
+   107.52874,
+   34.46877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032251",
+  "name": "南指挥镇",
+  "parentDistrictAdcode": "610322",
+  "center": [
+   107.36716,
+   34.47345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032252",
+  "name": "彪角镇",
+  "parentDistrictAdcode": "610322",
+  "center": [
+   107.50164,
+   34.43468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032253",
+  "name": "虢王镇",
+  "parentDistrictAdcode": "610322",
+  "center": [
+   107.53308,
+   34.38363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032254",
+  "name": "柳林镇",
+  "parentDistrictAdcode": "610322",
+  "center": [
+   107.31259,
+   34.54951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032255",
+  "name": "陈村镇",
+  "parentDistrictAdcode": "610322",
+  "center": [
+   107.26454,
+   34.48203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032256",
+  "name": "长青镇",
+  "parentDistrictAdcode": "610322",
+  "center": [
+   107.2356,
+   34.4889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032257",
+  "name": "姚家沟镇",
+  "parentDistrictAdcode": "610322",
+  "center": [
+   107.52621,
+   34.56507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032258",
+  "name": "糜杆桥镇",
+  "parentDistrictAdcode": "610322",
+  "center": [
+   107.45807,
+   34.54159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032259",
+  "name": "范家寨镇",
+  "parentDistrictAdcode": "610322",
+  "center": [
+   107.40273,
+   34.59816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032260",
+  "name": "田家庄镇",
+  "parentDistrictAdcode": "610322",
+  "center": [
+   107.48083,
+   34.5139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61032261",
+  "name": "城关镇",
+  "parentDistrictAdcode": "610322",
+  "center": [
+   107.39953,
+   34.51931
+  ],
+  "radiusMeters": 3000
+ }
+]

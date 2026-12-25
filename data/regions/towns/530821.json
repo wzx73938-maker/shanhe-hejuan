@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53082150",
+  "name": "普义乡",
+  "parentDistrictAdcode": "530821",
+  "center": [
+   101.34238,
+   23.01936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082151",
+  "name": "德安乡",
+  "parentDistrictAdcode": "530821",
+  "center": [
+   101.19386,
+   23.42107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082152",
+  "name": "德化镇",
+  "parentDistrictAdcode": "530821",
+  "center": [
+   100.88305,
+   23.0041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082153",
+  "name": "黎明乡",
+  "parentDistrictAdcode": "530821",
+  "center": [
+   101.4646,
+   22.7784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082154",
+  "name": "梅子镇",
+  "parentDistrictAdcode": "530821",
+  "center": [
+   101.16736,
+   23.52035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082155",
+  "name": "勐先镇",
+  "parentDistrictAdcode": "530821",
+  "center": [
+   101.21045,
+   23.04473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082156",
+  "name": "磨黑镇",
+  "parentDistrictAdcode": "530821",
+  "center": [
+   101.16252,
+   23.15355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082157",
+  "name": "宁洱镇",
+  "parentDistrictAdcode": "530821",
+  "center": [
+   101.04617,
+   23.05976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082158",
+  "name": "同心镇",
+  "parentDistrictAdcode": "530821",
+  "center": [
+   101.06551,
+   22.96472
+  ],
+  "radiusMeters": 3000
+ }
+]

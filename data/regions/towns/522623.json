@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "52262350",
+  "name": "白垛乡",
+  "parentDistrictAdcode": "522623",
+  "center": [
+   108.15573,
+   27.14645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262351",
+  "name": "马溪乡",
+  "parentDistrictAdcode": "522623",
+  "center": [
+   108.04618,
+   27.28516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262352",
+  "name": "牛大场镇",
+  "parentDistrictAdcode": "522623",
+  "center": [
+   107.92518,
+   27.14037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262353",
+  "name": "马号镇",
+  "parentDistrictAdcode": "522623",
+  "center": [
+   108.33037,
+   26.86223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262354",
+  "name": "杨柳塘镇",
+  "parentDistrictAdcode": "522623",
+  "center": [
+   108.14292,
+   26.92048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262355",
+  "name": "双井镇",
+  "parentDistrictAdcode": "522623",
+  "center": [
+   108.22316,
+   26.86995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262356",
+  "name": "甘溪乡",
+  "parentDistrictAdcode": "522623",
+  "center": [
+   108.25015,
+   27.06298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52262357",
+  "name": "城关镇",
+  "parentDistrictAdcode": "522623",
+  "center": [
+   108.12881,
+   27.04147
+  ],
+  "radiusMeters": 3000
+ }
+]

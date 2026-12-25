@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "34172350",
+  "name": "蓉城镇",
+  "parentDistrictAdcode": "341723",
+  "center": [
+   117.87846,
+   30.64143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172351",
+  "name": "丁桥镇",
+  "parentDistrictAdcode": "341723",
+  "center": [
+   117.9145,
+   30.75898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172352",
+  "name": "木镇",
+  "parentDistrictAdcode": "341723",
+  "center": [
+   117.95216,
+   30.71606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172353",
+  "name": "乔木乡",
+  "parentDistrictAdcode": "341723",
+  "center": [
+   118.08273,
+   30.70149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172354",
+  "name": "新河镇",
+  "parentDistrictAdcode": "341723",
+  "center": [
+   117.90567,
+   30.67389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172355",
+  "name": "酉华镇",
+  "parentDistrictAdcode": "341723",
+  "center": [
+   118.01672,
+   30.67529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172356",
+  "name": "陵阳镇",
+  "parentDistrictAdcode": "341723",
+  "center": [
+   117.90344,
+   30.4159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172357",
+  "name": "九华乡",
+  "parentDistrictAdcode": "341723",
+  "center": [
+   117.79053,
+   30.54495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172358",
+  "name": "庙前镇",
+  "parentDistrictAdcode": "341723",
+  "center": [
+   117.77337,
+   30.56785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172359",
+  "name": "杜村乡",
+  "parentDistrictAdcode": "341723",
+  "center": [
+   117.73978,
+   30.51831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172360",
+  "name": "杨田镇",
+  "parentDistrictAdcode": "341723",
+  "center": [
+   117.92422,
+   30.59061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172361",
+  "name": "朱备镇",
+  "parentDistrictAdcode": "341723",
+  "center": [
+   117.87571,
+   30.54797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34172362",
+  "name": "九华镇",
+  "parentDistrictAdcode": "341723",
+  "center": [
+   117.80134,
+   30.47831
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "65282850",
+  "name": "特吾里克镇 تېۋىلغا",
+  "parentDistrictAdcode": "652828",
+  "center": [
+   86.86719,
+   42.27254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282851",
+  "name": "乌什塔拉回族乡 ئۇششاقتال",
+  "parentDistrictAdcode": "652828",
+  "center": [
+   87.28039,
+   42.22925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282852",
+  "name": "兵团二十六团",
+  "parentDistrictAdcode": "652828",
+  "center": [
+   87.06515,
+   42.18471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282853",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "652828",
+  "center": [
+   86.73427,
+   42.27453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282854",
+  "name": "乃仁克尔乡 نەرىنكىر",
+  "parentDistrictAdcode": "652828",
+  "center": [
+   87.3062,
+   42.39439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282855",
+  "name": "曲惠镇 چۇقۇ",
+  "parentDistrictAdcode": "652828",
+  "center": [
+   87.10788,
+   42.27171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282856",
+  "name": "苏哈特乡 سوخاتۇ يېزىسى",
+  "parentDistrictAdcode": "652828",
+  "center": [
+   86.8998,
+   42.2491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282857",
+  "name": "塔哈其镇 تاغارچى",
+  "parentDistrictAdcode": "652828",
+  "center": [
+   86.97645,
+   42.26856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282858",
+  "name": "新塔热乡 شىنتارا",
+  "parentDistrictAdcode": "652828",
+  "center": [
+   86.96418,
+   42.19402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282859",
+  "name": "和硕县马兰公安管区",
+  "parentDistrictAdcode": "652828",
+  "center": [
+   87.20211,
+   42.18935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282860",
+  "name": "清水河农场 چىڭسىخوزا",
+  "parentDistrictAdcode": "652828",
+  "center": [
+   86.85984,
+   42.2348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282861",
+  "name": "乌什塔拉",
+  "parentDistrictAdcode": "652828",
+  "center": [
+   87.30478,
+   42.22427
+  ],
+  "radiusMeters": 3000
+ }
+]

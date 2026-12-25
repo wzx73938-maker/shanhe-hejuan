@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "45032550",
+  "name": "兴安镇",
+  "parentDistrictAdcode": "450325",
+  "center": [
+   110.67104,
+   25.60004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032551",
+  "name": "白石乡",
+  "parentDistrictAdcode": "450325",
+  "center": [
+   110.7137,
+   25.44376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032552",
+  "name": "高尚镇",
+  "parentDistrictAdcode": "450325",
+  "center": [
+   110.59273,
+   25.41526
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032553",
+  "name": "溶江镇",
+  "parentDistrictAdcode": "450325",
+  "center": [
+   110.47755,
+   25.56118
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032554",
+  "name": "严关镇",
+  "parentDistrictAdcode": "450325",
+  "center": [
+   110.57937,
+   25.62398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032555",
+  "name": "崔家乡",
+  "parentDistrictAdcode": "450325",
+  "center": [
+   110.69386,
+   25.5442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032556",
+  "name": "华江乡",
+  "parentDistrictAdcode": "450325",
+  "center": [
+   110.47502,
+   25.77098
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032557",
+  "name": "界首镇",
+  "parentDistrictAdcode": "450325",
+  "center": [
+   110.76714,
+   25.72169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032558",
+  "name": "湘漓镇",
+  "parentDistrictAdcode": "450325",
+  "center": [
+   110.68238,
+   25.61182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45032559",
+  "name": "漠川乡",
+  "parentDistrictAdcode": "450325",
+  "center": [
+   110.80508,
+   25.45346
+  ],
+  "radiusMeters": 3000
+ }
+]

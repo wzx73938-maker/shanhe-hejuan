@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "63272650",
+  "name": "曲麻河乡",
+  "parentDistrictAdcode": "632726",
+  "center": [
+   94.9455,
+   34.84804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272651",
+  "name": "巴干乡",
+  "parentDistrictAdcode": "632726",
+  "center": [
+   96.52172,
+   33.89603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272652",
+  "name": "秋智乡",
+  "parentDistrictAdcode": "632726",
+  "center": [
+   95.66057,
+   34.56616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272653",
+  "name": "叶格乡",
+  "parentDistrictAdcode": "632726",
+  "center": [
+   95.34407,
+   34.57335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272654",
+  "name": "麻多乡",
+  "parentDistrictAdcode": "632726",
+  "center": [
+   96.37409,
+   35.02414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272655",
+  "name": "约改镇",
+  "parentDistrictAdcode": "632726",
+  "center": [
+   95.80184,
+   34.12792
+  ],
+  "radiusMeters": 3000
+ }
+]

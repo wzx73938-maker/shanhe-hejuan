@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "21128150",
+  "name": "大明镇",
+  "parentDistrictAdcode": "211281",
+  "center": [
+   123.63858,
+   42.5381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128151",
+  "name": "晓明镇",
+  "parentDistrictAdcode": "211281",
+  "center": [
+   123.67209,
+   42.41243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128152",
+  "name": "调兵山街道",
+  "parentDistrictAdcode": "211281",
+  "center": [
+   123.56984,
+   42.46764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128153",
+  "name": "兀术街街道",
+  "parentDistrictAdcode": "211281",
+  "center": [
+   123.54552,
+   42.44796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21128154",
+  "name": "晓南镇",
+  "parentDistrictAdcode": "211281",
+  "center": [
+   123.60103,
+   42.36054
+  ],
+  "radiusMeters": 3000
+ }
+]

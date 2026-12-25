@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "65900750",
+  "name": "双桥镇",
+  "parentDistrictAdcode": "659007",
+  "center": [
+   82.48551,
+   44.7724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900751",
+  "name": "博河镇",
+  "parentDistrictAdcode": "659007",
+  "center": [
+   82.15105,
+   44.89157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900752",
+  "name": "石峪镇",
+  "parentDistrictAdcode": "659007",
+  "center": [
+   82.06409,
+   44.99365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900753",
+  "name": "双乐镇",
+  "parentDistrictAdcode": "659007",
+  "center": [
+   82.5953,
+   44.82222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900754",
+  "name": "明珠街道",
+  "parentDistrictAdcode": "659007",
+  "center": [
+   82.3535,
+   44.84158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65900755",
+  "name": "友谊镇",
+  "parentDistrictAdcode": "659007",
+  "center": [
+   82.34796,
+   44.84531
+  ],
+  "radiusMeters": 3000
+ }
+]

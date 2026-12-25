@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "36070350",
+  "name": "龙回镇",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.79259,
+   25.53245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070351",
+  "name": "坪市乡",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.56114,
+   26.12287
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070352",
+  "name": "大坪乡",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.67143,
+   26.12107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070353",
+  "name": "隆木乡",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.55671,
+   26.17684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070354",
+  "name": "横市镇",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.66695,
+   26.04389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070355",
+  "name": "麻双乡",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.69795,
+   25.972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070356",
+  "name": "十八塘乡",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.70508,
+   25.91053
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070357",
+  "name": "龙华镇",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.68593,
+   25.82539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070358",
+  "name": "唐江镇",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.74161,
+   25.78803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070359",
+  "name": "朱坊镇",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.67368,
+   25.7259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070360",
+  "name": "三江乡",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.80439,
+   25.80925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070361",
+  "name": "太窝镇",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.73029,
+   25.75609
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070362",
+  "name": "东山街道",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.76789,
+   25.67476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070363",
+  "name": "龙岭镇",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.81921,
+   25.72285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070364",
+  "name": "蓉江街道",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.7545,
+   25.655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070365",
+  "name": "横寨乡",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.6999,
+   25.65063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070366",
+  "name": "赤土乡",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.65695,
+   25.63719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070367",
+  "name": "凤岗镇",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.80739,
+   25.8143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070368",
+  "name": "镜坝镇",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.74559,
+   25.7034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070369",
+  "name": "高铁新区",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.81108,
+   25.82116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070370",
+  "name": "浮石乡",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.70838,
+   25.58004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36070371",
+  "name": "南水街道",
+  "parentDistrictAdcode": "360703",
+  "center": [
+   114.76449,
+   25.65114
+  ],
+  "radiusMeters": 3000
+ }
+]

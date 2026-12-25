@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "43110350",
+  "name": "普利桥镇",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.58837,
+   26.66
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110351",
+  "name": "花桥街镇",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.48032,
+   26.73691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110352",
+  "name": "杨村甸乡",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.57408,
+   26.73133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110353",
+  "name": "牛角坝镇",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.6044,
+   26.61089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110354",
+  "name": "蔡市镇",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.5997,
+   26.33867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110355",
+  "name": "岚角山街道",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.63326,
+   26.32896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110356",
+  "name": "伊塘镇",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.72309,
+   26.37254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110357",
+  "name": "仁湾街道",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.59004,
+   26.41319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110358",
+  "name": "上岭桥镇",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.65057,
+   26.42298
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110359",
+  "name": "高溪市镇",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.6547,
+   26.51705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110360",
+  "name": "黄阳司镇",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.70821,
+   26.59545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110361",
+  "name": "曲河街道",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.61681,
+   26.4208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110362",
+  "name": "菱角山街道",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.59772,
+   26.44493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110363",
+  "name": "肖家园街道",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.59663,
+   26.44515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110364",
+  "name": "珊瑚街道",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.59252,
+   26.45345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110365",
+  "name": "梧桐街道",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.59664,
+   26.4536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110366",
+  "name": "梅湾街道",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.60246,
+   26.43703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110367",
+  "name": "杨家桥街道",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.58823,
+   26.44393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43110368",
+  "name": "凤凰街道",
+  "parentDistrictAdcode": "431103",
+  "center": [
+   111.59526,
+   26.4768
+  ],
+  "radiusMeters": 3000
+ }
+]

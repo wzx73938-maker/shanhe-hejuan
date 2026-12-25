@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "14052250",
+  "name": "凤城镇",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.42222,
+   35.48357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052251",
+  "name": "润城镇",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.52911,
+   35.49395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052252",
+  "name": "北留镇",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.5715,
+   35.47874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052253",
+  "name": "町店镇",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.4344,
+   35.55173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052254",
+  "name": "芹池镇",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.33131,
+   35.60327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052255",
+  "name": "寺头乡",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.39543,
+   35.62318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052256",
+  "name": "西河乡",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.37139,
+   35.5299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052257",
+  "name": "演礼镇",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.34635,
+   35.50552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052258",
+  "name": "董封乡",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.22822,
+   35.47431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052259",
+  "name": "横河镇",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.15797,
+   35.36076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052260",
+  "name": "次营镇",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.24686,
+   35.4979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052261",
+  "name": "白桑镇",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.45264,
+   35.43566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052262",
+  "name": "河北镇",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.3612,
+   35.41524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052263",
+  "name": "蟒河镇",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.44302,
+   35.38122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052264",
+  "name": "东冶镇",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.4992,
+   35.36464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14052265",
+  "name": "东城街道",
+  "parentDistrictAdcode": "140522",
+  "center": [
+   112.48623,
+   35.50368
+  ],
+  "radiusMeters": 3000
+ }
+]

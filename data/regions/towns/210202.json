@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "21020201",
+  "name": "老虎滩街道",
+  "parentDistrictAdcode": "210202",
+  "center": [
+   121.68,
+   38.87
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21020202",
+  "name": "桃源街道",
+  "parentDistrictAdcode": "210202",
+  "center": [
+   121.66,
+   38.88
+  ],
+  "radiusMeters": 2500
+ },
+ {
+  "adcode": "21020203",
+  "name": "葵英街道",
+  "parentDistrictAdcode": "210202",
+  "center": [
+   121.65,
+   38.89
+  ],
+  "radiusMeters": 2500
+ },
+ {
+  "adcode": "21020250",
+  "name": "青泥洼桥街道",
+  "parentDistrictAdcode": "210202",
+  "center": [
+   121.6533,
+   38.9142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21020251",
+  "name": "海军广场街道",
+  "parentDistrictAdcode": "210202",
+  "center": [
+   121.6905,
+   38.91702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21020252",
+  "name": "人民路街道",
+  "parentDistrictAdcode": "210202",
+  "center": [
+   121.6528,
+   38.92688
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "12010450",
+  "name": "鼓楼街道",
+  "parentDistrictAdcode": "120104",
+  "center": [
+   117.17544,
+   39.14275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010451",
+  "name": "兴南街道",
+  "parentDistrictAdcode": "120104",
+  "center": [
+   117.17345,
+   39.13562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010452",
+  "name": "广开街道",
+  "parentDistrictAdcode": "120104",
+  "center": [
+   117.16664,
+   39.13558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010453",
+  "name": "长虹街道",
+  "parentDistrictAdcode": "120104",
+  "center": [
+   117.15262,
+   39.14104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010454",
+  "name": "向阳路街道",
+  "parentDistrictAdcode": "120104",
+  "center": [
+   117.13132,
+   39.13864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010455",
+  "name": "嘉陵道街道",
+  "parentDistrictAdcode": "120104",
+  "center": [
+   117.14117,
+   39.12686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010456",
+  "name": "万兴街道",
+  "parentDistrictAdcode": "120104",
+  "center": [
+   117.16085,
+   39.11656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010457",
+  "name": "学府街道",
+  "parentDistrictAdcode": "120104",
+  "center": [
+   117.16524,
+   39.1121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010458",
+  "name": "水上公园街道",
+  "parentDistrictAdcode": "120104",
+  "center": [
+   117.15373,
+   39.09547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010459",
+  "name": "华苑街道",
+  "parentDistrictAdcode": "120104",
+  "center": [
+   117.13773,
+   39.08232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010460",
+  "name": "王顶堤街道",
+  "parentDistrictAdcode": "120104",
+  "center": [
+   117.14516,
+   39.10273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "12010461",
+  "name": "体育中心街道",
+  "parentDistrictAdcode": "120104",
+  "center": [
+   117.17146,
+   39.07176
+  ],
+  "radiusMeters": 3000
+ }
+]

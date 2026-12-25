@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "15042550",
+  "name": "芝瑞镇",
+  "parentDistrictAdcode": "150425",
+  "center": [
+   117.79989,
+   42.84139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042551",
+  "name": "达来诺日镇",
+  "parentDistrictAdcode": "150425",
+  "center": [
+   116.95735,
+   43.37681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042552",
+  "name": "万合永镇",
+  "parentDistrictAdcode": "150425",
+  "center": [
+   117.88228,
+   43.32705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042553",
+  "name": "红山子乡",
+  "parentDistrictAdcode": "150425",
+  "center": [
+   117.43179,
+   42.88969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042554",
+  "name": "乌兰布统苏木",
+  "parentDistrictAdcode": "150425",
+  "center": [
+   117.23534,
+   42.53337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042555",
+  "name": "达日罕乌拉苏木",
+  "parentDistrictAdcode": "150425",
+  "center": [
+   116.74441,
+   43.2397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042556",
+  "name": "热水塘街道",
+  "parentDistrictAdcode": "150425",
+  "center": [
+   117.73332,
+   43.46022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042557",
+  "name": "浩来呼热苏木",
+  "parentDistrictAdcode": "150425",
+  "center": [
+   116.76237,
+   42.95373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042558",
+  "name": "宇宙地镇",
+  "parentDistrictAdcode": "150425",
+  "center": [
+   117.86484,
+   43.5484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042559",
+  "name": "同兴镇",
+  "parentDistrictAdcode": "150425",
+  "center": [
+   117.67407,
+   43.73731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042560",
+  "name": "土城子镇",
+  "parentDistrictAdcode": "150425",
+  "center": [
+   118.36084,
+   43.0947
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042561",
+  "name": "经棚镇",
+  "parentDistrictAdcode": "150425",
+  "center": [
+   117.54187,
+   43.25869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042562",
+  "name": "新开地乡",
+  "parentDistrictAdcode": "150425",
+  "center": [
+   118.13841,
+   42.88037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15042563",
+  "name": "巴彦查干苏木",
+  "parentDistrictAdcode": "150425",
+  "center": [
+   117.18469,
+   43.92164
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "32058301",
+  "name": "周庄镇",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   120.85,
+   31.1167
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "32058302",
+  "name": "锦溪镇",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   120.9,
+   31.1
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "32058303",
+  "name": "千灯镇",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   121.0167,
+   31.2667
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "32058350",
+  "name": "陆家镇",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   121.04799,
+   31.31492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058351",
+  "name": "巴城镇",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   120.87901,
+   31.45604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058352",
+  "name": "周市镇",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   120.99449,
+   31.45467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058353",
+  "name": "淀山湖镇",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   121.03139,
+   31.18279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058354",
+  "name": "张浦镇",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   120.94787,
+   31.28701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058355",
+  "name": "高新区",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   120.90772,
+   31.37992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058356",
+  "name": "花桥镇",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   121.089,
+   31.30202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058357",
+  "name": "玉山镇",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   120.9521,
+   31.40867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058358",
+  "name": "昆山经济技术开发区",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   121.03974,
+   31.38332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058359",
+  "name": "淀西",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   120.89089,
+   31.17754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058360",
+  "name": "陈墓",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   120.90836,
+   31.18104
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058361",
+  "name": "石浦",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   121.05237,
+   31.25523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058362",
+  "name": "淀东",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   121.02344,
+   31.18381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058363",
+  "name": "南港",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   120.88571,
+   31.26976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058364",
+  "name": "正仪",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   120.85662,
+   31.37385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058365",
+  "name": "城南",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   120.96048,
+   31.37414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058366",
+  "name": "城北",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   120.95168,
+   31.39763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058367",
+  "name": "蓬朗",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   121.09262,
+   31.38009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058368",
+  "name": "兵希",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   121.04877,
+   31.38539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058369",
+  "name": "石牌",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   120.9092,
+   31.50377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32058370",
+  "name": "陆杨",
+  "parentDistrictAdcode": "320583",
+  "center": [
+   120.94776,
+   31.462
+  ],
+  "radiusMeters": 3000
+ }
+]

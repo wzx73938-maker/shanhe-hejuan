@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "54062850",
+  "name": "拉西镇",
+  "parentDistrictAdcode": "540628",
+  "center": [
+   94.05669,
+   31.91814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062851",
+  "name": "雅安镇",
+  "parentDistrictAdcode": "540628",
+  "center": [
+   94.43673,
+   31.83836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062852",
+  "name": "杂色镇",
+  "parentDistrictAdcode": "540628",
+  "center": [
+   93.58066,
+   32.02442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062853",
+  "name": "巴青乡",
+  "parentDistrictAdcode": "540628",
+  "center": [
+   93.4493,
+   32.20168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062854",
+  "name": "贡日乡",
+  "parentDistrictAdcode": "540628",
+  "center": [
+   94.48588,
+   32.44167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062855",
+  "name": "江绵乡",
+  "parentDistrictAdcode": "540628",
+  "center": [
+   94.20064,
+   32.07358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062856",
+  "name": "岗切乡",
+  "parentDistrictAdcode": "540628",
+  "center": [
+   93.72039,
+   32.46914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062857",
+  "name": "阿秀乡",
+  "parentDistrictAdcode": "540628",
+  "center": [
+   93.42121,
+   32.08358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062858",
+  "name": "本塔乡",
+  "parentDistrictAdcode": "540628",
+  "center": [
+   93.26374,
+   32.07876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54062859",
+  "name": "玛如乡",
+  "parentDistrictAdcode": "540628",
+  "center": [
+   93.7622,
+   32.29671
+  ],
+  "radiusMeters": 3000
+ }
+]

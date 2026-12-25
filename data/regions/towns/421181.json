@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "42118150",
+  "name": "三河口镇",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   115.22325,
+   31.31982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118151",
+  "name": "福田河镇",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   115.10002,
+   31.47217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118152",
+  "name": "盐田河镇",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   115.16131,
+   30.96688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118153",
+  "name": "歧亭镇",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   114.75366,
+   31.01754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118154",
+  "name": "黄土岗镇",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   115.07722,
+   31.37283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118155",
+  "name": "张家畈镇",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   115.31906,
+   31.04715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118156",
+  "name": "乘马岗镇",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   114.98274,
+   31.35427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118157",
+  "name": "铁门岗乡",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   114.85472,
+   31.03809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118158",
+  "name": "中馆驿镇",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   114.8941,
+   31.12348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118159",
+  "name": "龙池桥街道",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   115.02625,
+   31.18468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118160",
+  "name": "夫子河镇",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   115.02606,
+   30.9662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118161",
+  "name": "鼓楼街道",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   115.0457,
+   31.16799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118162",
+  "name": "南湖街道",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   115.0001,
+   31.16645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118163",
+  "name": "阎家河镇",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   115.11089,
+   31.20541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118164",
+  "name": "狮子峰林场",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   115.317,
+   31.34798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118165",
+  "name": "白果镇",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   115.01571,
+   31.0391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118166",
+  "name": "木子店镇",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   115.36733,
+   31.18873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118167",
+  "name": "顺河镇",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   114.83641,
+   31.30014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118168",
+  "name": "宋埠镇",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   114.80824,
+   31.07171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118169",
+  "name": "五脑山林场",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   114.99626,
+   31.22611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42118170",
+  "name": "龟山镇",
+  "parentDistrictAdcode": "421181",
+  "center": [
+   115.18806,
+   31.07315
+  ],
+  "radiusMeters": 3000
+ }
+]

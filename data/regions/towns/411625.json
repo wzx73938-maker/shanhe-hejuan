@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "41162550",
+  "name": "白马镇",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.52012,
+   33.57666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162551",
+  "name": "秋渠乡",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.33698,
+   33.5326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162552",
+  "name": "石槽镇",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.25925,
+   33.54552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162553",
+  "name": "宁平镇",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.3533,
+   33.66046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162554",
+  "name": "南丰镇",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.50485,
+   33.63632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162555",
+  "name": "双楼乡",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.31255,
+   33.60003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162556",
+  "name": "吴台镇",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.25078,
+   33.76449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162557",
+  "name": "宜路镇",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.25497,
+   33.47914
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162558",
+  "name": "东风乡",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.19979,
+   33.48548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162559",
+  "name": "巴集镇",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.1158,
+   33.59137
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162560",
+  "name": "丹阳街道",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.20626,
+   33.66656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162561",
+  "name": "丁村乡",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.41264,
+   33.61804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162562",
+  "name": "胡集乡",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.17373,
+   33.71623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162563",
+  "name": "虎头岗乡",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.3167,
+   33.72009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162564",
+  "name": "汲水镇",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.41885,
+   33.72682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162565",
+  "name": "汲冢镇",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.0858,
+   33.6907
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162566",
+  "name": "李楼乡",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.12181,
+   33.75422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162567",
+  "name": "洺北街道",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.20371,
+   33.65245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162568",
+  "name": "洺南街道",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.19602,
+   33.63441
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162569",
+  "name": "钱店镇",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.13978,
+   33.55953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162570",
+  "name": "新城街道",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.1619,
+   33.63569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41162571",
+  "name": "张完集乡",
+  "parentDistrictAdcode": "411625",
+  "center": [
+   115.5096,
+   33.69252
+  ],
+  "radiusMeters": 3000
+ }
+]

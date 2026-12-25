@@ -1,0 +1,882 @@
+[
+ {
+  "adcode": "51062350",
+  "name": "黄鹿镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.70547,
+   31.25057
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062351",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.77935,
+   30.75717
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062352",
+  "name": "元兴",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.99872,
+   30.55637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062353",
+  "name": "冯店镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.88699,
+   30.64356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062354",
+  "name": "太安镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.95901,
+   30.6242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062355",
+  "name": "回龙镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.76697,
+   31.02163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062356",
+  "name": "凯江镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.68025,
+   31.03733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062357",
+  "name": "南山",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.66939,
+   30.98803
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062358",
+  "name": "通济镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.75792,
+   31.07326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062359",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.58975,
+   30.86778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062360",
+  "name": "玉兴镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.73578,
+   30.93088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062361",
+  "name": "龙台镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.78454,
+   30.88413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062362",
+  "name": "仓山镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   105.05456,
+   30.62909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062363",
+  "name": "双龙",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.79116,
+   30.83166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062364",
+  "name": "悦来镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.78814,
+   30.97454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062365",
+  "name": "永太镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.67408,
+   31.14004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062366",
+  "name": "辑庆镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.62567,
+   30.91706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062367",
+  "name": "杰兴",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.65931,
+   31.0952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062368",
+  "name": "广福镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.93555,
+   30.75621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062369",
+  "name": "石龙",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   105.00135,
+   30.77218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062370",
+  "name": "通山乡",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.95651,
+   30.82819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062371",
+  "name": "会龙镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.98635,
+   30.68599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062372",
+  "name": "继光镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.86604,
+   30.82324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062373",
+  "name": "积金镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.89391,
+   30.70101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062374",
+  "name": "柏树乡",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.91678,
+   30.90732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062375",
+  "name": "永丰乡",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   105.08003,
+   30.55316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062376",
+  "name": "永安镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.85385,
+   30.90786
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062377",
+  "name": "富兴镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.58777,
+   31.08839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062378",
+  "name": "普兴镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   105.13147,
+   30.68951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062379",
+  "name": "万福镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   105.08382,
+   30.72768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062380",
+  "name": "骑龙",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   105.11981,
+   30.62365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062381",
+  "name": "瓦店",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.58802,
+   31.16656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062382",
+  "name": "青市",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.61726,
+   31.20975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062383",
+  "name": "东北镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.68252,
+   31.06251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062384",
+  "name": "高店",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.84368,
+   30.86461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062385",
+  "name": "民主",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.86674,
+   30.7683
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062386",
+  "name": "联合镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   105.02296,
+   30.72075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062387",
+  "name": "白果乡",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.8595,
+   30.71732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062388",
+  "name": "石笋",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.71971,
+   30.78155
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062389",
+  "name": "合兴",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.6048,
+   30.9483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062390",
+  "name": "清河",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.70318,
+   30.88588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062391",
+  "name": "太平",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.71771,
+   30.84917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062392",
+  "name": "南华镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.6698,
+   30.98815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062393",
+  "name": "集凤镇",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.56206,
+   31.01583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062394",
+  "name": "石泉",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.5287,
+   30.95983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062395",
+  "name": "古店",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.49963,
+   30.9943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062396",
+  "name": "中江高新区",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.65446,
+   31.05898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062397",
+  "name": "凯州新城",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.62356,
+   30.89189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062398",
+  "name": "会棚",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.56505,
+   31.07133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51062399",
+  "name": "中兴",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.66107,
+   30.93524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623100",
+  "name": "石庙",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.81344,
+   31.0005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623101",
+  "name": "左会",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.93647,
+   30.87825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623102",
+  "name": "柏林",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.79987,
+   30.9172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623103",
+  "name": "群星",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   105.05085,
+   30.74424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623104",
+  "name": "谭受",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   105.03423,
+   30.57637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623105",
+  "name": "李都",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.83291,
+   30.60821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623106",
+  "name": "华实",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   105.00599,
+   30.6196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623107",
+  "name": "宝塔",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   105.04975,
+   30.66448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623108",
+  "name": "子金",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.63394,
+   31.15585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623109",
+  "name": "双凤",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.69032,
+   31.19019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623110",
+  "name": "妙丰",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.83715,
+   30.67495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623111",
+  "name": "长胜",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.95629,
+   30.73631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623112",
+  "name": "兴安",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.65539,
+   30.87735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623113",
+  "name": "文明",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   105.12685,
+   30.73377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623114",
+  "name": "马祖",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   105.0939,
+   30.68869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623115",
+  "name": "石垭",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.59428,
+   31.00398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623116",
+  "name": "隆兴",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.59097,
+   31.03351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623117",
+  "name": "新丰",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.48525,
+   31.0181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623118",
+  "name": "甘柏",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.81216,
+   30.73342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623119",
+  "name": "清凉",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   105.11446,
+   30.6597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623120",
+  "name": "黄金",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.90961,
+   30.70433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623121",
+  "name": "柴山",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.81405,
+   30.81844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623122",
+  "name": "临津",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.77257,
+   31.00546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623123",
+  "name": "朝中",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.80041,
+   31.03293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623124",
+  "name": "三洞",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.76546,
+   30.79218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623125",
+  "name": "梨园",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.6619,
+   31.21544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623126",
+  "name": "石马",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.90859,
+   30.83474
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623127",
+  "name": "梓潼",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.95462,
+   30.69579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623128",
+  "name": "阳平",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.62407,
+   31.12246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623129",
+  "name": "捲洞",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.7208,
+   30.95733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623130",
+  "name": "六松",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.75296,
+   31.13092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623131",
+  "name": "璧山",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.82301,
+   30.97212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623132",
+  "name": "龙怀",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   105.06456,
+   30.59516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623133",
+  "name": "马安",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.96722,
+   30.78874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623134",
+  "name": "太和",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.72167,
+   30.98993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623135",
+  "name": "集新",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.62117,
+   31.0174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623136",
+  "name": "坭金",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.72685,
+   31.09662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "510623137",
+  "name": "龙安",
+  "parentDistrictAdcode": "510623",
+  "center": [
+   104.74463,
+   30.88417
+  ],
+  "radiusMeters": 3000
+ }
+]

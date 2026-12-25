@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "15020250",
+  "name": "沙尔沁镇",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   110.32345,
+   40.57093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020251",
+  "name": "河东镇",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   110.07452,
+   40.57228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020252",
+  "name": "财神庙街道",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   110.02459,
+   40.5956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020253",
+  "name": "东兴街道",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   110.14695,
+   40.56778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020254",
+  "name": "东站街道",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   110.01797,
+   40.57863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020255",
+  "name": "河东街道",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   110.05463,
+   40.57202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020256",
+  "name": "和平路街道",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   110.02479,
+   40.58698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020257",
+  "name": "南圪洞街道",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   110.03814,
+   40.59052
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020258",
+  "name": "南门外街道",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   110.03279,
+   40.58194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020259",
+  "name": "铁西街道",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   109.98799,
+   40.59382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020260",
+  "name": "西脑包街道",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   110.00968,
+   40.58956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020261",
+  "name": "杨圪塄街道",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   110.0673,
+   40.5801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020262",
+  "name": "北梁",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   110.02271,
+   40.60352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020263",
+  "name": "二里半",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   110.02845,
+   40.56006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020264",
+  "name": "南海村",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   110.01263,
+   40.56597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15020265",
+  "name": "包头铝业产业园区",
+  "parentDistrictAdcode": "150202",
+  "center": [
+   110.12105,
+   40.56216
+  ],
+  "radiusMeters": 3000
+ }
+]

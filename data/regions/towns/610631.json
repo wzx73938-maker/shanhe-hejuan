@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "61063150",
+  "name": "瓦子街镇",
+  "parentDistrictAdcode": "610631",
+  "center": [
+   110.01316,
+   35.9612
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063151",
+  "name": "圪台乡",
+  "parentDistrictAdcode": "610631",
+  "center": [
+   110.09149,
+   35.81645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063152",
+  "name": "崾崄乡",
+  "parentDistrictAdcode": "610631",
+  "center": [
+   109.82879,
+   35.75333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063153",
+  "name": "白马滩镇",
+  "parentDistrictAdcode": "610631",
+  "center": [
+   110.17272,
+   35.54606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063154",
+  "name": "三岔镇",
+  "parentDistrictAdcode": "610631",
+  "center": [
+   109.72408,
+   35.60333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063155",
+  "name": "界头庙镇",
+  "parentDistrictAdcode": "610631",
+  "center": [
+   109.804,
+   35.48483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61063156",
+  "name": "石堡镇",
+  "parentDistrictAdcode": "610631",
+  "center": [
+   109.8385,
+   35.58473
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "44060550",
+  "name": "平洲",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   113.19637,
+   23.03461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060551",
+  "name": "九江镇",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   112.99345,
+   22.83144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060552",
+  "name": "西樵镇",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   112.9869,
+   22.93834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060553",
+  "name": "小塘",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   112.98263,
+   23.09166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060554",
+  "name": "丹灶镇",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   112.91931,
+   23.05091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060555",
+  "name": "金沙",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   112.96243,
+   23.06409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060556",
+  "name": "狮山镇",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   113.00734,
+   23.12206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060557",
+  "name": "里水镇",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   113.16439,
+   23.19858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060558",
+  "name": "和顺",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   113.13317,
+   23.25637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060559",
+  "name": "罗村",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   113.05306,
+   23.06087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060560",
+  "name": "大沥镇",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   113.11039,
+   23.1096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060561",
+  "name": "松岗",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   113.10867,
+   23.14922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060562",
+  "name": "盐步",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   113.17623,
+   23.08772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060563",
+  "name": "黄岐",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   113.18115,
+   23.11635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060564",
+  "name": "官窑",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   113.07977,
+   23.22984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060565",
+  "name": "沙头",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   113.02608,
+   22.91565
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060566",
+  "name": "桂城街道",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   113.15542,
+   23.03852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44060567",
+  "name": "三山",
+  "parentDistrictAdcode": "440605",
+  "center": [
+   113.23497,
+   23.01773
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "43050350",
+  "name": "雨溪街道",
+  "parentDistrictAdcode": "430503",
+  "center": [
+   111.41781,
+   27.18152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050351",
+  "name": "罗市镇",
+  "parentDistrictAdcode": "430503",
+  "center": [
+   111.47579,
+   27.14122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050352",
+  "name": "板桥乡",
+  "parentDistrictAdcode": "430503",
+  "center": [
+   111.56512,
+   27.17962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050353",
+  "name": "蔡锷乡",
+  "parentDistrictAdcode": "430503",
+  "center": [
+   111.55434,
+   27.14551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050354",
+  "name": "檀江街道",
+  "parentDistrictAdcode": "430503",
+  "center": [
+   111.48852,
+   27.1656
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050355",
+  "name": "火车南站街道",
+  "parentDistrictAdcode": "430503",
+  "center": [
+   111.46767,
+   27.21495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050356",
+  "name": "城西街道",
+  "parentDistrictAdcode": "430503",
+  "center": [
+   111.45436,
+   27.23341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050357",
+  "name": "城北路街道",
+  "parentDistrictAdcode": "430503",
+  "center": [
+   111.462,
+   27.23722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050358",
+  "name": "红旗路街道",
+  "parentDistrictAdcode": "430503",
+  "center": [
+   111.45844,
+   27.23589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050359",
+  "name": "中心路街道",
+  "parentDistrictAdcode": "430503",
+  "center": [
+   111.47084,
+   27.23579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050360",
+  "name": "翠园街道",
+  "parentDistrictAdcode": "430503",
+  "center": [
+   111.47105,
+   27.22651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050361",
+  "name": "百春园街道",
+  "parentDistrictAdcode": "430503",
+  "center": [
+   111.4548,
+   27.2304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050362",
+  "name": "学院路街道",
+  "parentDistrictAdcode": "430503",
+  "center": [
+   111.44456,
+   27.20193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43050363",
+  "name": "城南街道",
+  "parentDistrictAdcode": "430503",
+  "center": [
+   111.45375,
+   27.22338
+  ],
+  "radiusMeters": 3000
+ }
+]

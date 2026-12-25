@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "53052450",
+  "name": "耈街彝族苗族乡",
+  "parentDistrictAdcode": "530524",
+  "center": [
+   99.82593,
+   25.024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052451",
+  "name": "更戛乡",
+  "parentDistrictAdcode": "530524",
+  "center": [
+   99.51503,
+   24.4758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052452",
+  "name": "鸡飞镇",
+  "parentDistrictAdcode": "530524",
+  "center": [
+   99.47067,
+   24.7338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052453",
+  "name": "卡斯镇",
+  "parentDistrictAdcode": "530524",
+  "center": [
+   99.39386,
+   24.78643
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052454",
+  "name": "柯街镇",
+  "parentDistrictAdcode": "530524",
+  "center": [
+   99.43998,
+   24.88088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052455",
+  "name": "湾甸傣族乡",
+  "parentDistrictAdcode": "530524",
+  "center": [
+   99.34595,
+   24.53782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052456",
+  "name": "漭水镇",
+  "parentDistrictAdcode": "530524",
+  "center": [
+   99.70152,
+   24.90527
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052457",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "530524",
+  "center": [
+   99.69731,
+   24.69547
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052458",
+  "name": "勐统镇",
+  "parentDistrictAdcode": "530524",
+  "center": [
+   99.63557,
+   24.51975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052459",
+  "name": "大田坝镇",
+  "parentDistrictAdcode": "530524",
+  "center": [
+   99.48658,
+   25.04564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052460",
+  "name": "田园镇",
+  "parentDistrictAdcode": "530524",
+  "center": [
+   99.6125,
+   24.82587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052461",
+  "name": "翁堵镇",
+  "parentDistrictAdcode": "530524",
+  "center": [
+   99.57637,
+   24.67734
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53052462",
+  "name": "珠街彝族乡",
+  "parentDistrictAdcode": "530524",
+  "center": [
+   99.89961,
+   25.09024
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "45050250",
+  "name": "驿马街道",
+  "parentDistrictAdcode": "450502",
+  "center": [
+   109.16566,
+   21.45399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45050251",
+  "name": "高德街道",
+  "parentDistrictAdcode": "450502",
+  "center": [
+   109.15147,
+   21.49649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45050252",
+  "name": "涠洲镇",
+  "parentDistrictAdcode": "450502",
+  "center": [
+   109.12142,
+   21.03923
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45050253",
+  "name": "地角街道",
+  "parentDistrictAdcode": "450502",
+  "center": [
+   109.0767,
+   21.4641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45050254",
+  "name": "西街街道",
+  "parentDistrictAdcode": "450502",
+  "center": [
+   109.10497,
+   21.46435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45050255",
+  "name": "海角街道",
+  "parentDistrictAdcode": "450502",
+  "center": [
+   109.10085,
+   21.47489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45050256",
+  "name": "中街街道",
+  "parentDistrictAdcode": "450502",
+  "center": [
+   109.12016,
+   21.47728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45050257",
+  "name": "东街街道",
+  "parentDistrictAdcode": "450502",
+  "center": [
+   109.13552,
+   21.48525
+  ],
+  "radiusMeters": 3000
+ }
+]

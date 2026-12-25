@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "14102450",
+  "name": "大槐树镇",
+  "parentDistrictAdcode": "141024",
+  "center": [
+   111.68146,
+   36.27044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102451",
+  "name": "赵城镇",
+  "parentDistrictAdcode": "141024",
+  "center": [
+   111.69363,
+   36.38225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102452",
+  "name": "辛村镇",
+  "parentDistrictAdcode": "141024",
+  "center": [
+   111.61772,
+   36.26416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102453",
+  "name": "龙马乡",
+  "parentDistrictAdcode": "141024",
+  "center": [
+   111.56737,
+   36.2549
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102454",
+  "name": "广胜寺镇",
+  "parentDistrictAdcode": "141024",
+  "center": [
+   111.7991,
+   36.29949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102455",
+  "name": "明姜镇",
+  "parentDistrictAdcode": "141024",
+  "center": [
+   111.74536,
+   36.33614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102456",
+  "name": "苏堡镇",
+  "parentDistrictAdcode": "141024",
+  "center": [
+   111.79978,
+   36.23342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102457",
+  "name": "淹底乡",
+  "parentDistrictAdcode": "141024",
+  "center": [
+   111.69666,
+   36.11773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102458",
+  "name": "曲亭镇",
+  "parentDistrictAdcode": "141024",
+  "center": [
+   111.71584,
+   36.1653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102459",
+  "name": "甘亭镇",
+  "parentDistrictAdcode": "141024",
+  "center": [
+   111.61078,
+   36.18001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102460",
+  "name": "万安镇",
+  "parentDistrictAdcode": "141024",
+  "center": [
+   111.58241,
+   36.30973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102461",
+  "name": "兴唐寺乡",
+  "parentDistrictAdcode": "141024",
+  "center": [
+   111.77397,
+   36.41879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102462",
+  "name": "堤村乡",
+  "parentDistrictAdcode": "141024",
+  "center": [
+   111.65892,
+   36.40258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102463",
+  "name": "刘家垣镇",
+  "parentDistrictAdcode": "141024",
+  "center": [
+   111.5414,
+   36.41563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14102464",
+  "name": "山目乡",
+  "parentDistrictAdcode": "141024",
+  "center": [
+   111.42236,
+   36.38747
+  ],
+  "radiusMeters": 3000
+ }
+]

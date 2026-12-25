@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "44011850",
+  "name": "新塘镇",
+  "parentDistrictAdcode": "440118",
+  "center": [
+   113.62013,
+   23.11936
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011851",
+  "name": "派潭镇",
+  "parentDistrictAdcode": "440118",
+  "center": [
+   113.78055,
+   23.48811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011852",
+  "name": "宁西街道",
+  "parentDistrictAdcode": "440118",
+  "center": [
+   113.66038,
+   23.21633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011853",
+  "name": "中新镇",
+  "parentDistrictAdcode": "440118",
+  "center": [
+   113.62099,
+   23.28878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011854",
+  "name": "朱村街道",
+  "parentDistrictAdcode": "440118",
+  "center": [
+   113.7,
+   23.2731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011855",
+  "name": "石滩镇",
+  "parentDistrictAdcode": "440118",
+  "center": [
+   113.79426,
+   23.16802
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011856",
+  "name": "增江街道",
+  "parentDistrictAdcode": "440118",
+  "center": [
+   113.84246,
+   23.28638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011857",
+  "name": "仙村镇",
+  "parentDistrictAdcode": "440118",
+  "center": [
+   113.71513,
+   23.18185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011858",
+  "name": "正果镇",
+  "parentDistrictAdcode": "440118",
+  "center": [
+   113.89334,
+   23.4168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011859",
+  "name": "荔城街道",
+  "parentDistrictAdcode": "440118",
+  "center": [
+   113.82368,
+   23.29447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011860",
+  "name": "永宁街道",
+  "parentDistrictAdcode": "440118",
+  "center": [
+   113.59399,
+   23.17782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011861",
+  "name": "荔湖街道",
+  "parentDistrictAdcode": "440118",
+  "center": [
+   113.82782,
+   23.24579
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011862",
+  "name": "小楼镇",
+  "parentDistrictAdcode": "440118",
+  "center": [
+   113.83253,
+   23.37883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011863",
+  "name": "增城经济技术开发区",
+  "parentDistrictAdcode": "440118",
+  "center": [
+   113.62936,
+   23.1543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44011864",
+  "name": "广州科教城",
+  "parentDistrictAdcode": "440118",
+  "center": [
+   113.66925,
+   23.28662
+  ],
+  "radiusMeters": 3000
+ }
+]

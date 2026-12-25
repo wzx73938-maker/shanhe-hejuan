@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "65402250",
+  "name": "爱新色里镇 ئايشىن سىرى ᠠᡞᠰᡞᠨ ᡧᡝᠷᡞ",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   80.80176,
+   43.80082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402251",
+  "name": "琼博拉镇 چوڭ بۇغرا ᠠᠮᠪᠠ ᠪᠣᠷᠣ",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   80.99744,
+   43.5448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402252",
+  "name": "哈海镇",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   81.38267,
+   43.7998
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402253",
+  "name": "绰霍尔镇 چوقۇر ᠴᠣᡥᠣᠷ",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   81.14679,
+   43.87234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402254",
+  "name": "堆齐牛录乡 دۇيچىنىرۇ ᡩᡡᡞᠴᡞ ᠨᡞᠷᡠ",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   80.85764,
+   43.83405
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402255",
+  "name": "海努克乡 قاينۇق ᡥᠠᡞᠨᡠᡣ",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   81.31711,
+   43.72679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402256",
+  "name": "扎库齐牛录乡 جاقۇچىنىرۇ ᡪᠠᡣᡡᠴᡞ ᠨᡞᠷᡠ",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   81.25708,
+   43.80636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402257",
+  "name": "加尕斯台镇 جاغىستاي ᡪᠠᡥᡡᠰᡨᠠᡞ",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   81.23991,
+   43.58511
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402258",
+  "name": "坎乡 كان ᠺᠠᠨ",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   81.54435,
+   43.68721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402259",
+  "name": "阔洪奇乡 قوغۇنچى ᡤᠣᡥᡡᠨᠴᡞ",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   81.41639,
+   43.75674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402260",
+  "name": "米粮泉回族乡 مىلياڭچۈەن ᠮᡞ ᠯᡞᠶᠠᡢ ᠴᡞᠣᠸᠠᠨ",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   81.35476,
+   43.83172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402261",
+  "name": "纳达齐牛录乡 ناداچىنىرۇ ᠨᠠᡩᠠᠴᡞ ᠨᡞᠷᡠ",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   81.18491,
+   43.83001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402262",
+  "name": "孙扎齐牛录镇 سۇنجاچىنىرۇ ᠰᡠᠨᡪᠠᠴᡞ ᠨᡞᠷᡠ",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   81.0715,
+   43.83481
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402263",
+  "name": "察布查尔镇",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   81.1492,
+   43.8404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402264",
+  "name": "安班巴格良繁场 ئامبانباغ ᠠᠮᠪᠠᠨ ᠪᠠᡤᡝ",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   81.2136,
+   43.83045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402265",
+  "name": "伊犁州平原林场 تۈزلەڭلىك ئورمانچىلىق مەيدانى",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   81.23569,
+   43.86655
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402266",
+  "name": "山区林场 تاغ رايونى ئورمانچىلىق مەيدانى",
+  "parentDistrictAdcode": "654022",
+  "center": [
+   81.31176,
+   43.47103
+  ],
+  "radiusMeters": 3000
+ }
+]

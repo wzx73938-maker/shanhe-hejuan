@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "52062150",
+  "name": "德旺乡",
+  "parentDistrictAdcode": "520621",
+  "center": [
+   108.56231,
+   27.78363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062151",
+  "name": "官和乡",
+  "parentDistrictAdcode": "520621",
+  "center": [
+   108.66165,
+   27.52518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062152",
+  "name": "民和镇",
+  "parentDistrictAdcode": "520621",
+  "center": [
+   108.78759,
+   27.53813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062153",
+  "name": "桃映镇",
+  "parentDistrictAdcode": "520621",
+  "center": [
+   108.99194,
+   27.84065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062154",
+  "name": "怒溪镇",
+  "parentDistrictAdcode": "520621",
+  "center": [
+   108.9171,
+   27.86826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062155",
+  "name": "坝盘镇",
+  "parentDistrictAdcode": "520621",
+  "center": [
+   108.93717,
+   27.71269
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062156",
+  "name": "太平镇",
+  "parentDistrictAdcode": "520621",
+  "center": [
+   108.79546,
+   27.76815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062157",
+  "name": "闵孝镇",
+  "parentDistrictAdcode": "520621",
+  "center": [
+   108.69544,
+   27.64927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062158",
+  "name": "双江街道",
+  "parentDistrictAdcode": "520621",
+  "center": [
+   108.83664,
+   27.69858
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52062159",
+  "name": "凯德街道",
+  "parentDistrictAdcode": "520621",
+  "center": [
+   108.81955,
+   27.66638
+  ],
+  "radiusMeters": 3000
+ }
+]

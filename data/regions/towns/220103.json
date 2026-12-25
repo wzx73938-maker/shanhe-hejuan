@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "22010350",
+  "name": "合隆镇",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.18058,
+   44.06059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010351",
+  "name": "奋进乡",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.41204,
+   44.00968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010352",
+  "name": "凯旋街道",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.3225,
+   43.93698
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010353",
+  "name": "兰家镇",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.24298,
+   44.00423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010354",
+  "name": "柳影街道",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.30538,
+   43.94439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010355",
+  "name": "米沙子镇",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.47293,
+   44.14236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010356",
+  "name": "群英街道",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.33326,
+   43.9154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010357",
+  "name": "团山街道",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.34936,
+   43.95477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010358",
+  "name": "万宝镇",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.35421,
+   44.14468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010359",
+  "name": "新广街道",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.32629,
+   43.90106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010360",
+  "name": "兴隆山镇",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.47323,
+   43.96112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010361",
+  "name": "兴业街道",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.33932,
+   43.93404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010362",
+  "name": "欣园街道",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.30954,
+   43.9499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010363",
+  "name": "站前街道",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.31643,
+   43.90407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010364",
+  "name": "北湖街道",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.42591,
+   43.97047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010365",
+  "name": "米沙子工业园区",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.48086,
+   44.12089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010366",
+  "name": "长德街道",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.51664,
+   44.13466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010367",
+  "name": "新隆街道",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.28601,
+   43.9368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010368",
+  "name": "长新街道",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.33241,
+   43.92351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010369",
+  "name": "长春北湖科技开发区",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.38291,
+   43.97056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010370",
+  "name": "长春农安经济开发区",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.19774,
+   44.03894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010371",
+  "name": "长春宽城经济开发区",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.25712,
+   44.01996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010372",
+  "name": "长春装备制造产业开发区",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.20002,
+   43.97291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22010373",
+  "name": "合隆街",
+  "parentDistrictAdcode": "220103",
+  "center": [
+   125.18413,
+   44.05953
+  ],
+  "radiusMeters": 3000
+ }
+]

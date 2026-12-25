@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "53082650",
+  "name": "嘉禾乡",
+  "parentDistrictAdcode": "530826",
+  "center": [
+   101.88343,
+   22.76108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082651",
+  "name": "曲水镇",
+  "parentDistrictAdcode": "530826",
+  "center": [
+   102.16604,
+   22.51342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082652",
+  "name": "康平镇",
+  "parentDistrictAdcode": "530826",
+  "center": [
+   101.4563,
+   22.59815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082653",
+  "name": "宝藏镇",
+  "parentDistrictAdcode": "530826",
+  "center": [
+   101.6491,
+   22.68253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082654",
+  "name": "国庆乡",
+  "parentDistrictAdcode": "530826",
+  "center": [
+   101.86901,
+   22.63386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082655",
+  "name": "勐烈镇",
+  "parentDistrictAdcode": "530826",
+  "center": [
+   101.86056,
+   22.58437
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53082656",
+  "name": "整董镇",
+  "parentDistrictAdcode": "530826",
+  "center": [
+   101.50967,
+   22.4843
+  ],
+  "radiusMeters": 3000
+ }
+]

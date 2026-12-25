@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "15082550",
+  "name": "巴音宝力格镇 ᠪᠠᠶᠠᠨᠪᠤᠯᠠᠭ",
+  "parentDistrictAdcode": "150825",
+  "center": [
+   107.07828,
+   41.0807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082551",
+  "name": "呼和温都尔镇 ᠬᠥᠬᠡᠥ᠋ᠨᠳᠥᠷ",
+  "parentDistrictAdcode": "150825",
+  "center": [
+   106.81294,
+   40.9509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082552",
+  "name": "巴音前达门苏木 ᠪᠠᠶᠠᠨᠴᠢᠨᠳᠠᠮᠤᠨᠢ",
+  "parentDistrictAdcode": "150825",
+  "center": [
+   107.52856,
+   41.81209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082553",
+  "name": "潮格温都尔镇 ᠴᠣᠭᠥ᠌ᠨᠳᠥᠷ",
+  "parentDistrictAdcode": "150825",
+  "center": [
+   106.99714,
+   41.43208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082554",
+  "name": "获各琦苏木",
+  "parentDistrictAdcode": "150825",
+  "center": [
+   106.40632,
+   41.40456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082555",
+  "name": "乌盖苏木 ᠤᠤ ᠶᠢᠨ ᠭᠣᠣᠯ",
+  "parentDistrictAdcode": "150825",
+  "center": [
+   107.21706,
+   41.20402
+  ],
+  "radiusMeters": 3000
+ }
+]

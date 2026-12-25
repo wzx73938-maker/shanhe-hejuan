@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "41088350",
+  "name": "城伯镇",
+  "parentDistrictAdcode": "410883",
+  "center": [
+   112.84607,
+   34.95618
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088351",
+  "name": "大定街道",
+  "parentDistrictAdcode": "410883",
+  "center": [
+   112.81025,
+   34.89922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088352",
+  "name": "谷旦镇",
+  "parentDistrictAdcode": "410883",
+  "center": [
+   112.80715,
+   34.96866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088353",
+  "name": "河阳街道",
+  "parentDistrictAdcode": "410883",
+  "center": [
+   112.81613,
+   34.93001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088354",
+  "name": "河雍街道",
+  "parentDistrictAdcode": "410883",
+  "center": [
+   112.76969,
+   34.92477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088355",
+  "name": "化工镇",
+  "parentDistrictAdcode": "410883",
+  "center": [
+   112.85904,
+   34.88007
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088356",
+  "name": "槐树乡",
+  "parentDistrictAdcode": "410883",
+  "center": [
+   112.68707,
+   34.9446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088357",
+  "name": "会昌街道",
+  "parentDistrictAdcode": "410883",
+  "center": [
+   112.77507,
+   34.89966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088358",
+  "name": "南庄镇",
+  "parentDistrictAdcode": "410883",
+  "center": [
+   112.8805,
+   34.91095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088359",
+  "name": "西虢镇",
+  "parentDistrictAdcode": "410883",
+  "center": [
+   112.69709,
+   34.89757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41088360",
+  "name": "赵和镇",
+  "parentDistrictAdcode": "410883",
+  "center": [
+   112.72015,
+   34.9811
+  ],
+  "radiusMeters": 3000
+ }
+]

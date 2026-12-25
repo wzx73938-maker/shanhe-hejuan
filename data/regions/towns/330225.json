@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "33022550",
+  "name": "石浦镇",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.93113,
+   29.20334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022551",
+  "name": "西周镇",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.67537,
+   29.48088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022552",
+  "name": "爵溪街道",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.94833,
+   29.47138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022553",
+  "name": "墙头镇",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.78209,
+   29.46271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022554",
+  "name": "贤庠镇",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.84612,
+   29.58935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022555",
+  "name": "东陈乡",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.88847,
+   29.39336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022556",
+  "name": "茅洋乡",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.83051,
+   29.393
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022557",
+  "name": "泗洲头镇",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.77253,
+   29.37177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022558",
+  "name": "新桥镇",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.86822,
+   29.31451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022559",
+  "name": "定塘镇",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.84452,
+   29.22956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022560",
+  "name": "晓塘乡",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.85905,
+   29.20599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022561",
+  "name": "高塘岛乡",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.83869,
+   29.11517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022562",
+  "name": "鹤浦镇",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.8978,
+   29.14996
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022563",
+  "name": "大徐镇",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.88318,
+   29.52386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022564",
+  "name": "黄避岙乡",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.79618,
+   29.57354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022565",
+  "name": "涂茨镇",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.93907,
+   29.56077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022566",
+  "name": "丹东街道",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.90162,
+   29.46457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33022567",
+  "name": "丹西街道",
+  "parentDistrictAdcode": "330225",
+  "center": [
+   121.87236,
+   29.4482
+  ],
+  "radiusMeters": 3000
+ }
+]

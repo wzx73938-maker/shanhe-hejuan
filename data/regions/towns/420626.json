@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "42062650",
+  "name": "城关镇",
+  "parentDistrictAdcode": "420626",
+  "center": [
+   111.26462,
+   31.87529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062651",
+  "name": "店垭镇",
+  "parentDistrictAdcode": "420626",
+  "center": [
+   111.34081,
+   31.39482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062652",
+  "name": "过渡湾镇",
+  "parentDistrictAdcode": "420626",
+  "center": [
+   111.26331,
+   31.99179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062653",
+  "name": "黄堡镇",
+  "parentDistrictAdcode": "420626",
+  "center": [
+   111.3457,
+   31.82538
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062654",
+  "name": "龙坪镇",
+  "parentDistrictAdcode": "420626",
+  "center": [
+   111.5023,
+   31.65537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062655",
+  "name": "马良镇",
+  "parentDistrictAdcode": "420626",
+  "center": [
+   111.32407,
+   31.53661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062656",
+  "name": "马桥镇",
+  "parentDistrictAdcode": "420626",
+  "center": [
+   110.93736,
+   31.75148
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062657",
+  "name": "寺坪镇",
+  "parentDistrictAdcode": "420626",
+  "center": [
+   111.13768,
+   31.98493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062658",
+  "name": "歇马镇",
+  "parentDistrictAdcode": "420626",
+  "center": [
+   111.17755,
+   31.61615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062659",
+  "name": "后坪镇",
+  "parentDistrictAdcode": "420626",
+  "center": [
+   111.22558,
+   31.74442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42062660",
+  "name": "两峪乡",
+  "parentDistrictAdcode": "420626",
+  "center": [
+   111.38888,
+   31.55377
+  ],
+  "radiusMeters": 3000
+ }
+]

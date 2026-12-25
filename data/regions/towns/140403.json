@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "14040350",
+  "name": "堠北庄街道",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.07072,
+   36.18465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040351",
+  "name": "老顶山街道",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.1586,
+   36.21827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040352",
+  "name": "大辛庄街道",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.10767,
+   36.22999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040353",
+  "name": "黄碾镇",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.05917,
+   36.34818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040354",
+  "name": "西白兔镇",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.07993,
+   36.40705
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040355",
+  "name": "马厂镇",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.12206,
+   36.3172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040356",
+  "name": "常青街道",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.10109,
+   36.20086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040357",
+  "name": "东街街道",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.12513,
+   36.17722
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040358",
+  "name": "太行东街街道",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.13651,
+   36.2015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040359",
+  "name": "太行西街街道",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.10556,
+   36.20842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040360",
+  "name": "五马街道",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.1332,
+   36.15095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040361",
+  "name": "西街街道",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.09349,
+   36.1886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040362",
+  "name": "延安南路街道",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.11358,
+   36.16259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040363",
+  "name": "英雄南路街道",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.10433,
+   36.17654
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040364",
+  "name": "英雄中路街道",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.1127,
+   36.19149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14040365",
+  "name": "紫金街街道",
+  "parentDistrictAdcode": "140403",
+  "center": [
+   113.11687,
+   36.19588
+  ],
+  "radiusMeters": 3000
+ }
+]

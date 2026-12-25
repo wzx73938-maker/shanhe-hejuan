@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "33082550",
+  "name": "横山镇",
+  "parentDistrictAdcode": "330825",
+  "center": [
+   119.21105,
+   29.1745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082551",
+  "name": "石佛乡",
+  "parentDistrictAdcode": "330825",
+  "center": [
+   119.11276,
+   29.16506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082552",
+  "name": "塔石镇",
+  "parentDistrictAdcode": "330825",
+  "center": [
+   119.15962,
+   29.13091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082553",
+  "name": "詹家镇",
+  "parentDistrictAdcode": "330825",
+  "center": [
+   119.13278,
+   29.01966
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082554",
+  "name": "溪口镇",
+  "parentDistrictAdcode": "330825",
+  "center": [
+   119.17916,
+   28.84225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082555",
+  "name": "沐尘乡",
+  "parentDistrictAdcode": "330825",
+  "center": [
+   119.17742,
+   28.82418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082556",
+  "name": "湖镇",
+  "parentDistrictAdcode": "330825",
+  "center": [
+   119.29735,
+   29.06259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082557",
+  "name": "龙洲街道",
+  "parentDistrictAdcode": "330825",
+  "center": [
+   119.17949,
+   29.03078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082558",
+  "name": "小南海镇",
+  "parentDistrictAdcode": "330825",
+  "center": [
+   119.16929,
+   29.05323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082559",
+  "name": "东华街道",
+  "parentDistrictAdcode": "330825",
+  "center": [
+   119.20327,
+   29.01987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082560",
+  "name": "模环乡",
+  "parentDistrictAdcode": "330825",
+  "center": [
+   119.20452,
+   29.1409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082561",
+  "name": "罗家乡",
+  "parentDistrictAdcode": "330825",
+  "center": [
+   119.2388,
+   28.93649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082562",
+  "name": "社阳乡",
+  "parentDistrictAdcode": "330825",
+  "center": [
+   119.28981,
+   28.96135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082563",
+  "name": "庙下乡",
+  "parentDistrictAdcode": "330825",
+  "center": [
+   119.157,
+   28.83311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33082564",
+  "name": "大街乡",
+  "parentDistrictAdcode": "330825",
+  "center": [
+   119.25896,
+   28.83781
+  ],
+  "radiusMeters": 3000
+ }
+]

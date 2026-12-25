@@ -1,0 +1,32 @@
+[
+ {
+  "adcode": "33010850",
+  "name": "浦沿街道",
+  "parentDistrictAdcode": "330108",
+  "center": [
+   120.16183,
+   30.16487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010851",
+  "name": "长河街道",
+  "parentDistrictAdcode": "330108",
+  "center": [
+   120.18982,
+   30.17771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33010852",
+  "name": "西兴街道",
+  "parentDistrictAdcode": "330108",
+  "center": [
+   120.23273,
+   30.18726
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "15030450",
+  "name": "滨海街道",
+  "parentDistrictAdcode": "150304",
+  "center": [
+   106.73528,
+   39.51732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030451",
+  "name": "梁家沟街道",
+  "parentDistrictAdcode": "150304",
+  "center": [
+   106.69896,
+   39.52164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030452",
+  "name": "三道坎街道",
+  "parentDistrictAdcode": "150304",
+  "center": [
+   106.7423,
+   39.45348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030453",
+  "name": "苏海图街道",
+  "parentDistrictAdcode": "150304",
+  "center": [
+   106.6793,
+   39.54416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030454",
+  "name": "五虎山街道",
+  "parentDistrictAdcode": "150304",
+  "center": [
+   106.70831,
+   39.49586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030455",
+  "name": "乌兰淖尔镇",
+  "parentDistrictAdcode": "150304",
+  "center": [
+   106.74177,
+   39.59989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030456",
+  "name": "新达街道",
+  "parentDistrictAdcode": "150304",
+  "center": [
+   106.71525,
+   39.51859
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15030457",
+  "name": "巴音赛街道",
+  "parentDistrictAdcode": "150304",
+  "center": [
+   106.73368,
+   39.49616
+  ],
+  "radiusMeters": 3000
+ }
+]

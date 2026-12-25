@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "33011350",
+  "name": "运河街道",
+  "parentDistrictAdcode": "330113",
+  "center": [
+   120.29668,
+   30.47561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011351",
+  "name": "塘栖镇",
+  "parentDistrictAdcode": "330113",
+  "center": [
+   120.18821,
+   30.47395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011352",
+  "name": "东湖街道",
+  "parentDistrictAdcode": "330113",
+  "center": [
+   120.30643,
+   30.43752
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011353",
+  "name": "星桥街道",
+  "parentDistrictAdcode": "330113",
+  "center": [
+   120.25725,
+   30.39982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011354",
+  "name": "崇贤街道",
+  "parentDistrictAdcode": "330113",
+  "center": [
+   120.17475,
+   30.38762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011355",
+  "name": "临平街道",
+  "parentDistrictAdcode": "330113",
+  "center": [
+   120.2751,
+   30.43534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011356",
+  "name": "乔司街道",
+  "parentDistrictAdcode": "330113",
+  "center": [
+   120.28641,
+   30.3494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011357",
+  "name": "南苑街道",
+  "parentDistrictAdcode": "330113",
+  "center": [
+   120.31785,
+   30.41781
+  ],
+  "radiusMeters": 3000
+ }
+]

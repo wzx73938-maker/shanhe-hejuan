@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "41061150",
+  "name": "上峪乡",
+  "parentDistrictAdcode": "410611",
+  "center": [
+   114.17183,
+   35.85395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41061151",
+  "name": "大河涧乡",
+  "parentDistrictAdcode": "410611",
+  "center": [
+   114.11367,
+   35.88619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41061152",
+  "name": "钜桥镇",
+  "parentDistrictAdcode": "410611",
+  "center": [
+   114.31312,
+   35.69867
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41061153",
+  "name": "渤海路街道",
+  "parentDistrictAdcode": "410611",
+  "center": [
+   114.25329,
+   35.77358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41061154",
+  "name": "长江路街道",
+  "parentDistrictAdcode": "410611",
+  "center": [
+   114.29261,
+   35.71117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41061155",
+  "name": "大赉店镇",
+  "parentDistrictAdcode": "410611",
+  "center": [
+   114.31264,
+   35.75812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41061156",
+  "name": "东杨街道",
+  "parentDistrictAdcode": "410611",
+  "center": [
+   114.3289,
+   35.75583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41061157",
+  "name": "海河路街道",
+  "parentDistrictAdcode": "410611",
+  "center": [
+   114.30747,
+   35.77306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41061158",
+  "name": "金山街道",
+  "parentDistrictAdcode": "410611",
+  "center": [
+   114.24753,
+   35.77305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41061159",
+  "name": "九州路街道",
+  "parentDistrictAdcode": "410611",
+  "center": [
+   114.28482,
+   35.72459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41061160",
+  "name": "黎阳路街道",
+  "parentDistrictAdcode": "410611",
+  "center": [
+   114.29607,
+   35.75823
+  ],
+  "radiusMeters": 3000
+ }
+]

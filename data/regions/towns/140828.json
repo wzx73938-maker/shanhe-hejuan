@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "14082850",
+  "name": "庙前镇",
+  "parentDistrictAdcode": "140828",
+  "center": [
+   111.18284,
+   35.07709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082851",
+  "name": "裴介镇",
+  "parentDistrictAdcode": "140828",
+  "center": [
+   111.13042,
+   35.11339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082852",
+  "name": "胡张乡",
+  "parentDistrictAdcode": "140828",
+  "center": [
+   111.24003,
+   35.25354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082853",
+  "name": "祁家河乡",
+  "parentDistrictAdcode": "140828",
+  "center": [
+   111.5894,
+   34.96963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082854",
+  "name": "瑶峰镇",
+  "parentDistrictAdcode": "140828",
+  "center": [
+   111.22208,
+   35.13897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082855",
+  "name": "水头镇",
+  "parentDistrictAdcode": "140828",
+  "center": [
+   111.11781,
+   35.23948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082856",
+  "name": "禹王镇",
+  "parentDistrictAdcode": "140828",
+  "center": [
+   111.16496,
+   35.17866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082857",
+  "name": "泗交镇",
+  "parentDistrictAdcode": "140828",
+  "center": [
+   111.40688,
+   35.08542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082858",
+  "name": "埝掌镇",
+  "parentDistrictAdcode": "140828",
+  "center": [
+   111.2985,
+   35.26369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082859",
+  "name": "南大里乡",
+  "parentDistrictAdcode": "140828",
+  "center": [
+   111.29519,
+   35.22701
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14082860",
+  "name": "尉郭乡",
+  "parentDistrictAdcode": "140828",
+  "center": [
+   111.23287,
+   35.19116
+  ],
+  "radiusMeters": 3000
+ }
+]

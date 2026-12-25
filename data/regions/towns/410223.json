@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "41022350",
+  "name": "张市镇",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   114.29115,
+   34.34868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022351",
+  "name": "洧川镇",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   113.98987,
+   34.28828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022352",
+  "name": "南曹乡",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   114.21078,
+   34.29062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022353",
+  "name": "小陈乡",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   114.26075,
+   34.31507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022354",
+  "name": "邢庄乡",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   114.17332,
+   34.44074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022355",
+  "name": "岗李乡",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   113.92221,
+   34.3685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022356",
+  "name": "门楼任乡",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   114.10382,
+   34.36616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022357",
+  "name": "朱曲镇",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   114.06633,
+   34.29049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022358",
+  "name": "水坡镇",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   114.26737,
+   34.49386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022359",
+  "name": "庄头镇",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   114.17494,
+   34.51721
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022360",
+  "name": "大马乡",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   114.00848,
+   34.36869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022361",
+  "name": "大桥乡",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   114.15584,
+   34.39844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022362",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   114.35141,
+   34.29179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022363",
+  "name": "大营镇",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   114.045,
+   34.42303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022364",
+  "name": "十八里镇",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   114.28909,
+   34.43165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022365",
+  "name": "蔡庄镇",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   114.14844,
+   34.27125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41022366",
+  "name": "两湖街道",
+  "parentDistrictAdcode": "410223",
+  "center": [
+   114.20319,
+   34.41056
+  ],
+  "radiusMeters": 3000
+ }
+]

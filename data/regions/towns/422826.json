@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "42282650",
+  "name": "朝阳寺镇",
+  "parentDistrictAdcode": "422826",
+  "center": [
+   108.91548,
+   29.58897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282651",
+  "name": "清坪镇",
+  "parentDistrictAdcode": "422826",
+  "center": [
+   109.07703,
+   29.79735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282652",
+  "name": "小村乡",
+  "parentDistrictAdcode": "422826",
+  "center": [
+   108.96276,
+   29.90835
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282653",
+  "name": "活龙坪乡",
+  "parentDistrictAdcode": "422826",
+  "center": [
+   108.73045,
+   29.83323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282654",
+  "name": "唐崖镇",
+  "parentDistrictAdcode": "422826",
+  "center": [
+   109.00451,
+   29.70129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282655",
+  "name": "曲江镇",
+  "parentDistrictAdcode": "422826",
+  "center": [
+   109.0547,
+   29.59747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282656",
+  "name": "黄金洞乡",
+  "parentDistrictAdcode": "422826",
+  "center": [
+   109.08457,
+   29.9504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282657",
+  "name": "高乐山镇",
+  "parentDistrictAdcode": "422826",
+  "center": [
+   109.14965,
+   29.67815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282658",
+  "name": "坪坝营镇",
+  "parentDistrictAdcode": "422826",
+  "center": [
+   108.97981,
+   29.5062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282659",
+  "name": "忠堡镇",
+  "parentDistrictAdcode": "422826",
+  "center": [
+   109.27768,
+   29.67311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42282660",
+  "name": "大路坝区",
+  "parentDistrictAdcode": "422826",
+  "center": [
+   108.77169,
+   29.65818
+  ],
+  "radiusMeters": 3000
+ }
+]

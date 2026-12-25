@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "63272250",
+  "name": "昂赛乡",
+  "parentDistrictAdcode": "632722",
+  "center": [
+   95.61555,
+   32.78303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272251",
+  "name": "苏鲁乡",
+  "parentDistrictAdcode": "632722",
+  "center": [
+   95.29498,
+   32.50221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272252",
+  "name": "莫云乡",
+  "parentDistrictAdcode": "632722",
+  "center": [
+   94.2698,
+   33.16642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272253",
+  "name": "永曲乡 གཡུ་མཆོག།",
+  "parentDistrictAdcode": "632722",
+  "center": [
+   93.14944,
+   32.9265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272254",
+  "name": "查旦乡",
+  "parentDistrictAdcode": "632722",
+  "center": [
+   94.17902,
+   32.95885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272255",
+  "name": "扎青乡",
+  "parentDistrictAdcode": "632722",
+  "center": [
+   95.1702,
+   33.06595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272256",
+  "name": "查当乡",
+  "parentDistrictAdcode": "632722",
+  "center": [
+   93.34386,
+   32.69703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272257",
+  "name": "结多乡",
+  "parentDistrictAdcode": "632722",
+  "center": [
+   95.30497,
+   32.59836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272258",
+  "name": "阿多乡",
+  "parentDistrictAdcode": "632722",
+  "center": [
+   94.99127,
+   32.85188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63272259",
+  "name": "萨呼腾镇",
+  "parentDistrictAdcode": "632722",
+  "center": [
+   95.29907,
+   32.89385
+  ],
+  "radiusMeters": 3000
+ }
+]

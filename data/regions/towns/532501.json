@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "53250150",
+  "name": "鸡街镇",
+  "parentDistrictAdcode": "532501",
+  "center": [
+   103.22077,
+   23.51305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250151",
+  "name": "蔓耗镇",
+  "parentDistrictAdcode": "532501",
+  "center": [
+   103.34935,
+   23.0175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250152",
+  "name": "大屯街道",
+  "parentDistrictAdcode": "532501",
+  "center": [
+   103.28152,
+   23.4027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250153",
+  "name": "卡房镇",
+  "parentDistrictAdcode": "532501",
+  "center": [
+   103.15983,
+   23.24651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250154",
+  "name": "老厂镇",
+  "parentDistrictAdcode": "532501",
+  "center": [
+   103.20889,
+   23.29922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250155",
+  "name": "锡城街道",
+  "parentDistrictAdcode": "532501",
+  "center": [
+   103.15221,
+   23.35204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250156",
+  "name": "沙甸街道",
+  "parentDistrictAdcode": "532501",
+  "center": [
+   103.2409,
+   23.52601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250157",
+  "name": "贾沙乡",
+  "parentDistrictAdcode": "532501",
+  "center": [
+   103.05478,
+   23.34115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250158",
+  "name": "保和乡",
+  "parentDistrictAdcode": "532501",
+  "center": [
+   103.04662,
+   23.24226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250159",
+  "name": "金湖街道",
+  "parentDistrictAdcode": "532501",
+  "center": [
+   103.15416,
+   23.37191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53250160",
+  "name": "宝华街道",
+  "parentDistrictAdcode": "532501",
+  "center": [
+   103.15739,
+   23.35136
+  ],
+  "radiusMeters": 3000
+ }
+]

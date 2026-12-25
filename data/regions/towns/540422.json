@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "54042250",
+  "name": "派镇",
+  "parentDistrictAdcode": "540422",
+  "center": [
+   94.851,
+   29.50402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042251",
+  "name": "羌纳镇",
+  "parentDistrictAdcode": "540422",
+  "center": [
+   94.49996,
+   29.42504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042252",
+  "name": "丹娘乡",
+  "parentDistrictAdcode": "540422",
+  "center": [
+   94.71174,
+   29.4385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042253",
+  "name": "扎西绕登镇",
+  "parentDistrictAdcode": "540422",
+  "center": [
+   94.06634,
+   29.22713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042254",
+  "name": "卧龙镇",
+  "parentDistrictAdcode": "540422",
+  "center": [
+   93.70327,
+   29.13304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042255",
+  "name": "里龙乡",
+  "parentDistrictAdcode": "540422",
+  "center": [
+   93.86691,
+   29.11458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042256",
+  "name": "南伊乡 གནས་ཡུལ།",
+  "parentDistrictAdcode": "540422",
+  "center": [
+   94.20385,
+   29.16794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042257",
+  "name": "米林镇",
+  "parentDistrictAdcode": "540422",
+  "center": [
+   94.21522,
+   29.21664
+  ],
+  "radiusMeters": 3000
+ }
+]

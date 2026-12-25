@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "37170250",
+  "name": "沙土镇",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.74168,
+   35.2793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170251",
+  "name": "安兴镇",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.68938,
+   35.34571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170252",
+  "name": "都司镇",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.61595,
+   35.36422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170253",
+  "name": "李村镇",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.24552,
+   35.39238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170254",
+  "name": "小留镇",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.43531,
+   35.35856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170255",
+  "name": "高庄镇",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.3,
+   35.36265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170256",
+  "name": "佃户屯街道",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.4936,
+   35.1776
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170257",
+  "name": "何楼街道",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.42807,
+   35.18652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170258",
+  "name": "南城街道",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.45095,
+   35.2302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170259",
+  "name": "东城街道",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.46904,
+   35.2415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170260",
+  "name": "丹阳街道",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.49317,
+   35.23261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170261",
+  "name": "西城街道",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.43963,
+   35.24945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170262",
+  "name": "北城街道",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.45756,
+   35.25978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170263",
+  "name": "万福街道",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.37245,
+   35.27853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170264",
+  "name": "牡丹街道",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.49548,
+   35.28283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170265",
+  "name": "岳程街道",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.529,
+   35.25959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170266",
+  "name": "皇镇街道",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.65036,
+   35.27919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170267",
+  "name": "黄堽镇",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.49725,
+   35.34162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170268",
+  "name": "吴店镇",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.39634,
+   35.32389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170269",
+  "name": "吕陵镇",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.28704,
+   35.26667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170270",
+  "name": "大黄集镇",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.26814,
+   35.07664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170271",
+  "name": "王浩屯镇",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.30824,
+   35.12962
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170272",
+  "name": "马岭岗镇",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.33593,
+   35.18315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37170273",
+  "name": "胡集镇",
+  "parentDistrictAdcode": "371702",
+  "center": [
+   115.67218,
+   35.40201
+  ],
+  "radiusMeters": 3000
+ }
+]

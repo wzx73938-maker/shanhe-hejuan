@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "54012450",
+  "name": "聂当镇",
+  "parentDistrictAdcode": "540124",
+  "center": [
+   90.96379,
+   29.54837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012451",
+  "name": "达嘎镇",
+  "parentDistrictAdcode": "540124",
+  "center": [
+   90.68226,
+   29.33035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012452",
+  "name": "茶巴拉乡",
+  "parentDistrictAdcode": "540124",
+  "center": [
+   90.53163,
+   29.25783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012453",
+  "name": "才纳镇",
+  "parentDistrictAdcode": "540124",
+  "center": [
+   90.95252,
+   29.43039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012454",
+  "name": "南木乡",
+  "parentDistrictAdcode": "540124",
+  "center": [
+   90.91405,
+   29.4208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54012455",
+  "name": "曲水镇",
+  "parentDistrictAdcode": "540124",
+  "center": [
+   90.74224,
+   29.34935
+  ],
+  "radiusMeters": 3000
+ }
+]

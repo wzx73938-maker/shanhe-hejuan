@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "32011650",
+  "name": "冶山街道",
+  "parentDistrictAdcode": "320116",
+  "center": [
+   118.9175,
+   32.51181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011651",
+  "name": "大厂街道",
+  "parentDistrictAdcode": "320116",
+  "center": [
+   118.74455,
+   32.21645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011652",
+  "name": "长芦街道",
+  "parentDistrictAdcode": "320116",
+  "center": [
+   118.77736,
+   32.27627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011653",
+  "name": "葛塘街道",
+  "parentDistrictAdcode": "320116",
+  "center": [
+   118.74824,
+   32.24184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011654",
+  "name": "雄州街道",
+  "parentDistrictAdcode": "320116",
+  "center": [
+   118.83681,
+   32.33486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011655",
+  "name": "程桥街道",
+  "parentDistrictAdcode": "320116",
+  "center": [
+   118.72883,
+   32.38306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011656",
+  "name": "横梁街道",
+  "parentDistrictAdcode": "320116",
+  "center": [
+   118.93011,
+   32.31853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011657",
+  "name": "金牛湖街道",
+  "parentDistrictAdcode": "320116",
+  "center": [
+   118.93136,
+   32.41897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011658",
+  "name": "龙池街道",
+  "parentDistrictAdcode": "320116",
+  "center": [
+   118.72329,
+   32.30591
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011659",
+  "name": "龙袍街道",
+  "parentDistrictAdcode": "320116",
+  "center": [
+   118.95413,
+   32.20263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011660",
+  "name": "马鞍街道",
+  "parentDistrictAdcode": "320116",
+  "center": [
+   118.81276,
+   32.53253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32011661",
+  "name": "竹镇镇",
+  "parentDistrictAdcode": "320116",
+  "center": [
+   118.68083,
+   32.50017
+  ],
+  "radiusMeters": 3000
+ }
+]

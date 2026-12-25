@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "45070350",
+  "name": "贵台镇",
+  "parentDistrictAdcode": "450703",
+  "center": [
+   108.3263,
+   22.17438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070351",
+  "name": "大垌镇",
+  "parentDistrictAdcode": "450703",
+  "center": [
+   108.63492,
+   22.10399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070352",
+  "name": "平吉镇",
+  "parentDistrictAdcode": "450703",
+  "center": [
+   108.76406,
+   22.15957
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070353",
+  "name": "青塘镇",
+  "parentDistrictAdcode": "450703",
+  "center": [
+   108.82599,
+   22.2649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070354",
+  "name": "大直镇",
+  "parentDistrictAdcode": "450703",
+  "center": [
+   108.372,
+   21.99088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070355",
+  "name": "新棠镇",
+  "parentDistrictAdcode": "450703",
+  "center": [
+   108.59803,
+   22.40548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070356",
+  "name": "板城镇",
+  "parentDistrictAdcode": "450703",
+  "center": [
+   108.70388,
+   22.29707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070357",
+  "name": "长滩镇",
+  "parentDistrictAdcode": "450703",
+  "center": [
+   108.60574,
+   22.30332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070358",
+  "name": "小董镇",
+  "parentDistrictAdcode": "450703",
+  "center": [
+   108.62932,
+   22.22221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070359",
+  "name": "子材街道",
+  "parentDistrictAdcode": "450703",
+  "center": [
+   108.63065,
+   21.97937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070360",
+  "name": "长田街道",
+  "parentDistrictAdcode": "450703",
+  "center": [
+   108.6403,
+   22.00021
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070361",
+  "name": "鸿亭街道",
+  "parentDistrictAdcode": "450703",
+  "center": [
+   108.65042,
+   21.98283
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070362",
+  "name": "那蒙镇",
+  "parentDistrictAdcode": "450703",
+  "center": [
+   108.5563,
+   22.16619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45070363",
+  "name": "大寺镇",
+  "parentDistrictAdcode": "450703",
+  "center": [
+   108.44968,
+   22.13004
+  ],
+  "radiusMeters": 3000
+ }
+]

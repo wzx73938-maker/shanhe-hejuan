@@ -1,0 +1,292 @@
+[
+ {
+  "adcode": "52022150",
+  "name": "老鹰山街道",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   105.03382,
+   26.54174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022151",
+  "name": "比德镇",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   105.17178,
+   26.56035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022152",
+  "name": "董地街道",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   105.04212,
+   26.5886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022153",
+  "name": "陡箐镇",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   105.12849,
+   26.47558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022154",
+  "name": "猴场乡",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   105.12894,
+   26.22837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022155",
+  "name": "化乐镇",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   105.21684,
+   26.47762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022156",
+  "name": "阿戛镇",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   105.04582,
+   26.39433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022157",
+  "name": "蟠龙镇",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   105.11716,
+   26.34103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022158",
+  "name": "米箩镇",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   105.00462,
+   26.37671
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022159",
+  "name": "勺米镇",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.81654,
+   26.47222
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022160",
+  "name": "双水街道",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.95978,
+   26.53757
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022161",
+  "name": "玉舍镇",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.77534,
+   26.49029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022162",
+  "name": "坪寨乡",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.66234,
+   26.46869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022163",
+  "name": "都格镇",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.70024,
+   26.3631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022164",
+  "name": "鸡场镇",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.66566,
+   26.26402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022165",
+  "name": "发耳镇",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.75955,
+   26.29777
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022166",
+  "name": "新街乡",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.76101,
+   26.22465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022167",
+  "name": "营盘乡",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.7302,
+   26.16678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022168",
+  "name": "龙场乡",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.76193,
+   26.15975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022169",
+  "name": "顺场乡",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.83521,
+   26.15855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022170",
+  "name": "花戛乡",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.91563,
+   26.07974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022171",
+  "name": "野钟乡",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.93605,
+   26.26532
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022172",
+  "name": "果布戛乡",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.98931,
+   26.26613
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022173",
+  "name": "杨梅乡",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.83222,
+   26.29599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022174",
+  "name": "红桥街道",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.9256,
+   26.53745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022175",
+  "name": "以朵街道",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.98776,
+   26.52692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022176",
+  "name": "新桥街道",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   105.02472,
+   26.56329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022177",
+  "name": "海坪街道",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   104.7908,
+   26.45285
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52022178",
+  "name": "尖山街道",
+  "parentDistrictAdcode": "520221",
+  "center": [
+   105.0478,
+   26.5264
+  ],
+  "radiusMeters": 3000
+ }
+]

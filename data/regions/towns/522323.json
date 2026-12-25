@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "52232350",
+  "name": "盘水街道",
+  "parentDistrictAdcode": "522323",
+  "center": [
+   104.95384,
+   25.78221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232351",
+  "name": "龙吟镇",
+  "parentDistrictAdcode": "522323",
+  "center": [
+   105.00639,
+   26.03508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232352",
+  "name": "白沙乡",
+  "parentDistrictAdcode": "522323",
+  "center": [
+   105.04971,
+   25.91873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232353",
+  "name": "兴中镇",
+  "parentDistrictAdcode": "522323",
+  "center": [
+   104.98733,
+   25.88194
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232354",
+  "name": "南湖街道",
+  "parentDistrictAdcode": "522323",
+  "center": [
+   104.88295,
+   25.77072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232355",
+  "name": "地瓜镇",
+  "parentDistrictAdcode": "522323",
+  "center": [
+   104.96312,
+   25.69537
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232356",
+  "name": "江西坡镇",
+  "parentDistrictAdcode": "522323",
+  "center": [
+   105.07002,
+   25.79436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232357",
+  "name": "高棉乡",
+  "parentDistrictAdcode": "522323",
+  "center": [
+   105.08351,
+   25.84774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232358",
+  "name": "楼下镇",
+  "parentDistrictAdcode": "522323",
+  "center": [
+   104.88787,
+   25.3785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232359",
+  "name": "青山镇",
+  "parentDistrictAdcode": "522323",
+  "center": [
+   105.0038,
+   25.51184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232360",
+  "name": "新店镇",
+  "parentDistrictAdcode": "522323",
+  "center": [
+   104.99758,
+   25.58432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232361",
+  "name": "罗汉镇",
+  "parentDistrictAdcode": "522323",
+  "center": [
+   104.91825,
+   25.6122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232362",
+  "name": "九峰街道",
+  "parentDistrictAdcode": "522323",
+  "center": [
+   104.91243,
+   25.74728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52232363",
+  "name": "茶源街道",
+  "parentDistrictAdcode": "522323",
+  "center": [
+   105.08514,
+   25.74166
+  ],
+  "radiusMeters": 3000
+ }
+]

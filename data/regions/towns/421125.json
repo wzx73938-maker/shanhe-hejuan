@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "42112550",
+  "name": "团陂镇",
+  "parentDistrictAdcode": "421125",
+  "center": [
+   115.23303,
+   30.72631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112551",
+  "name": "散花镇",
+  "parentDistrictAdcode": "421125",
+  "center": [
+   115.10256,
+   30.24713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112552",
+  "name": "白莲镇",
+  "parentDistrictAdcode": "421125",
+  "center": [
+   115.44745,
+   30.59281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112553",
+  "name": "蔡河镇",
+  "parentDistrictAdcode": "421125",
+  "center": [
+   115.41234,
+   30.56215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112554",
+  "name": "关口镇",
+  "parentDistrictAdcode": "421125",
+  "center": [
+   115.33879,
+   30.54764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112555",
+  "name": "绿杨乡",
+  "parentDistrictAdcode": "421125",
+  "center": [
+   115.53914,
+   30.52577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112556",
+  "name": "竹瓦镇",
+  "parentDistrictAdcode": "421125",
+  "center": [
+   115.12569,
+   30.5934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112557",
+  "name": "清泉镇",
+  "parentDistrictAdcode": "421125",
+  "center": [
+   115.26549,
+   30.45468
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112558",
+  "name": "洗马镇",
+  "parentDistrictAdcode": "421125",
+  "center": [
+   115.48579,
+   30.47058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112559",
+  "name": "兰溪镇",
+  "parentDistrictAdcode": "421125",
+  "center": [
+   115.15311,
+   30.34986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112560",
+  "name": "巴河镇",
+  "parentDistrictAdcode": "421125",
+  "center": [
+   115.02885,
+   30.42669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112561",
+  "name": "汪岗镇",
+  "parentDistrictAdcode": "421125",
+  "center": [
+   115.17837,
+   30.62044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112562",
+  "name": "丁司垱镇",
+  "parentDistrictAdcode": "421125",
+  "center": [
+   115.27088,
+   30.383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42112563",
+  "name": "浠水经济开发区",
+  "parentDistrictAdcode": "421125",
+  "center": [
+   115.26396,
+   30.42682
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "53032450",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "530324",
+  "center": [
+   104.49493,
+   24.96303
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032451",
+  "name": "长底布依族乡",
+  "parentDistrictAdcode": "530324",
+  "center": [
+   104.50524,
+   25.02816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032452",
+  "name": "富乐镇",
+  "parentDistrictAdcode": "530324",
+  "center": [
+   104.38281,
+   25.3564
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032453",
+  "name": "大水井乡",
+  "parentDistrictAdcode": "530324",
+  "center": [
+   104.42848,
+   24.74143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032454",
+  "name": "旧屋基彝族乡",
+  "parentDistrictAdcode": "530324",
+  "center": [
+   104.53322,
+   24.85094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032455",
+  "name": "阿岗镇",
+  "parentDistrictAdcode": "530324",
+  "center": [
+   104.13129,
+   25.07203
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032456",
+  "name": "钟山乡",
+  "parentDistrictAdcode": "530324",
+  "center": [
+   104.62654,
+   24.97873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032457",
+  "name": "老厂乡",
+  "parentDistrictAdcode": "530324",
+  "center": [
+   104.3592,
+   25.18638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032458",
+  "name": "鲁布革布依族苗族乡",
+  "parentDistrictAdcode": "530324",
+  "center": [
+   104.53962,
+   24.77846
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032459",
+  "name": "九龙街道",
+  "parentDistrictAdcode": "530324",
+  "center": [
+   104.3059,
+   24.89228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032460",
+  "name": "罗雄街道",
+  "parentDistrictAdcode": "530324",
+  "center": [
+   104.30907,
+   24.88169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032461",
+  "name": "腊山街道",
+  "parentDistrictAdcode": "530324",
+  "center": [
+   104.31124,
+   24.8733
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53032462",
+  "name": "马街镇",
+  "parentDistrictAdcode": "530324",
+  "center": [
+   104.24162,
+   25.1512
+  ],
+  "radiusMeters": 3000
+ }
+]

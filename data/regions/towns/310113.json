@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "31011350",
+  "name": "罗泾镇",
+  "parentDistrictAdcode": "310113",
+  "center": [
+   121.32751,
+   31.4728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011351",
+  "name": "大场镇",
+  "parentDistrictAdcode": "310113",
+  "center": [
+   121.41695,
+   31.28686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011352",
+  "name": "宝山工业园区",
+  "parentDistrictAdcode": "310113",
+  "center": [
+   121.35005,
+   31.31049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011353",
+  "name": "顾村镇",
+  "parentDistrictAdcode": "310113",
+  "center": [
+   121.4068,
+   31.34953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011354",
+  "name": "罗店镇",
+  "parentDistrictAdcode": "310113",
+  "center": [
+   121.35578,
+   31.39507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011355",
+  "name": "高境镇",
+  "parentDistrictAdcode": "310113",
+  "center": [
+   121.48262,
+   31.32115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011356",
+  "name": "庙行镇",
+  "parentDistrictAdcode": "310113",
+  "center": [
+   121.4281,
+   31.32879
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011357",
+  "name": "张庙街道",
+  "parentDistrictAdcode": "310113",
+  "center": [
+   121.44187,
+   31.33672
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011358",
+  "name": "淞南镇",
+  "parentDistrictAdcode": "310113",
+  "center": [
+   121.48954,
+   31.34796
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011359",
+  "name": "月浦镇",
+  "parentDistrictAdcode": "310113",
+  "center": [
+   121.42177,
+   31.42031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011360",
+  "name": "杨行镇",
+  "parentDistrictAdcode": "310113",
+  "center": [
+   121.43841,
+   31.36467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011361",
+  "name": "友谊路街道",
+  "parentDistrictAdcode": "310113",
+  "center": [
+   121.48711,
+   31.39735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31011362",
+  "name": "吴淞街道",
+  "parentDistrictAdcode": "310113",
+  "center": [
+   121.49399,
+   31.37264
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "32128250",
+  "name": "孤山镇",
+  "parentDistrictAdcode": "321282",
+  "center": [
+   120.30359,
+   32.06509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128251",
+  "name": "斜桥镇",
+  "parentDistrictAdcode": "321282",
+  "center": [
+   120.38469,
+   32.05066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128252",
+  "name": "新桥镇",
+  "parentDistrictAdcode": "321282",
+  "center": [
+   120.07988,
+   31.9975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128253",
+  "name": "生祠镇",
+  "parentDistrictAdcode": "321282",
+  "center": [
+   120.16871,
+   32.03421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128254",
+  "name": "西来镇",
+  "parentDistrictAdcode": "321282",
+  "center": [
+   120.44265,
+   32.11608
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128255",
+  "name": "靖城街道",
+  "parentDistrictAdcode": "321282",
+  "center": [
+   120.26712,
+   32.01217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128256",
+  "name": "马桥镇",
+  "parentDistrictAdcode": "321282",
+  "center": [
+   120.22134,
+   32.03412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128257",
+  "name": "季市镇",
+  "parentDistrictAdcode": "321282",
+  "center": [
+   120.3086,
+   32.12587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128258",
+  "name": "东兴镇",
+  "parentDistrictAdcode": "321282",
+  "center": [
+   120.1601,
+   31.98006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128259",
+  "name": "八圩",
+  "parentDistrictAdcode": "321282",
+  "center": [
+   120.23876,
+   31.95368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128260",
+  "name": "滨江新城",
+  "parentDistrictAdcode": "321282",
+  "center": [
+   120.29995,
+   31.98457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128261",
+  "name": "城北园区",
+  "parentDistrictAdcode": "321282",
+  "center": [
+   120.28741,
+   32.0496
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32128262",
+  "name": "长里",
+  "parentDistrictAdcode": "321282",
+  "center": [
+   120.24691,
+   32.02927
+  ],
+  "radiusMeters": 3000
+ }
+]

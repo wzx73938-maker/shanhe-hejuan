@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "13060250",
+  "name": "韩村乡",
+  "parentDistrictAdcode": "130602",
+  "center": [
+   115.47346,
+   38.89143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060251",
+  "name": "富昌乡",
+  "parentDistrictAdcode": "130602",
+  "center": [
+   115.44923,
+   38.86444
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060252",
+  "name": "大激店镇",
+  "parentDistrictAdcode": "130602",
+  "center": [
+   115.37244,
+   38.86381
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060253",
+  "name": "颉庄乡",
+  "parentDistrictAdcode": "130602",
+  "center": [
+   115.44717,
+   38.87282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060254",
+  "name": "一亩泉镇",
+  "parentDistrictAdcode": "130602",
+  "center": [
+   115.40716,
+   38.91637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060255",
+  "name": "大马坊乡",
+  "parentDistrictAdcode": "130602",
+  "center": [
+   115.42275,
+   38.92709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060256",
+  "name": "东风路街道",
+  "parentDistrictAdcode": "130602",
+  "center": [
+   115.47682,
+   38.8688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060257",
+  "name": "韩村北路街道",
+  "parentDistrictAdcode": "130602",
+  "center": [
+   115.48085,
+   38.88508
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060258",
+  "name": "建南街道",
+  "parentDistrictAdcode": "130602",
+  "center": [
+   115.45402,
+   38.85627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060259",
+  "name": "先锋街道",
+  "parentDistrictAdcode": "130602",
+  "center": [
+   115.45491,
+   38.86939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060260",
+  "name": "新市场街道",
+  "parentDistrictAdcode": "130602",
+  "center": [
+   115.4561,
+   38.88318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13060261",
+  "name": "贤台乡",
+  "parentDistrictAdcode": "130602",
+  "center": [
+   115.44117,
+   38.97213
+  ],
+  "radiusMeters": 3000
+ }
+]

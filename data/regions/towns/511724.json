@@ -1,0 +1,332 @@
+[
+ {
+  "adcode": "51172450",
+  "name": "观音镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.45176,
+   30.67534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172451",
+  "name": "乌木镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.26822,
+   30.70751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172452",
+  "name": "竹阳街道",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.21122,
+   30.73741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172453",
+  "name": "杨家镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.23214,
+   30.85171
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172454",
+  "name": "清河镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.23907,
+   30.90666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172455",
+  "name": "柏林镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.25143,
+   30.95756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172456",
+  "name": "高明镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.35071,
+   30.5453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172457",
+  "name": "八渡乡",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.404,
+   30.57982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172458",
+  "name": "周家镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.36265,
+   30.60834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172459",
+  "name": "白坝子社区",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.43012,
+   30.6344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172460",
+  "name": "石子镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.30116,
+   30.43735
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172461",
+  "name": "四合镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.2522,
+   30.40338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172462",
+  "name": "杨通乡",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.29637,
+   30.46658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172463",
+  "name": "高穴镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.18773,
+   30.60028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172464",
+  "name": "川主乡",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.19199,
+   30.66293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172465",
+  "name": "文星镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.25071,
+   30.50236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172466",
+  "name": "童家镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.29807,
+   30.53635
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172467",
+  "name": "天城镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.34245,
+   30.50064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172468",
+  "name": "庙坝镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.10436,
+   30.60233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172469",
+  "name": "妈妈镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.14807,
+   30.56442
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172470",
+  "name": "石桥铺镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.44054,
+   30.7706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172471",
+  "name": "安吉乡",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.50146,
+   30.90834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172472",
+  "name": "太和镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.10228,
+   30.50082
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172473",
+  "name": "中华镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.19299,
+   30.81727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172474",
+  "name": "白塔街道",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.21578,
+   30.73785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172475",
+  "name": "朝阳乡",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.30848,
+   30.75897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172476",
+  "name": "东柳街道",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.24479,
+   30.74141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172477",
+  "name": "欧家镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.06402,
+   30.51702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172478",
+  "name": "清水镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.13011,
+   30.6751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172479",
+  "name": "石河镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.3313,
+   30.87014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172480",
+  "name": "团坝镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.26327,
+   30.66165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172481",
+  "name": "永胜镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.45751,
+   30.82307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51172482",
+  "name": "月华镇",
+  "parentDistrictAdcode": "511724",
+  "center": [
+   107.30181,
+   30.80989
+  ],
+  "radiusMeters": 3000
+ }
+]

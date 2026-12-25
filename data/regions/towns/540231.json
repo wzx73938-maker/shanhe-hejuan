@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "54023150",
+  "name": "陈塘镇 འདྲེན་ཐང་",
+  "parentDistrictAdcode": "540231",
+  "center": [
+   87.41709,
+   27.86433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023151",
+  "name": "日屋镇",
+  "parentDistrictAdcode": "540231",
+  "center": [
+   87.68403,
+   28.00824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023152",
+  "name": "萨尔乡",
+  "parentDistrictAdcode": "540231",
+  "center": [
+   87.74469,
+   28.18959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023153",
+  "name": "江嘎镇",
+  "parentDistrictAdcode": "540231",
+  "center": [
+   87.77044,
+   28.36322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023154",
+  "name": "多布扎乡",
+  "parentDistrictAdcode": "540231",
+  "center": [
+   88.22161,
+   28.46388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023155",
+  "name": "定结乡",
+  "parentDistrictAdcode": "540231",
+  "center": [
+   88.08798,
+   28.31881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023156",
+  "name": "琼孜乡",
+  "parentDistrictAdcode": "540231",
+  "center": [
+   88.00951,
+   28.21077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023157",
+  "name": "确布乡",
+  "parentDistrictAdcode": "540231",
+  "center": [
+   87.97853,
+   28.49646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023158",
+  "name": "郭加乡",
+  "parentDistrictAdcode": "540231",
+  "center": [
+   87.59533,
+   28.36505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023159",
+  "name": "扎西岗乡",
+  "parentDistrictAdcode": "540231",
+  "center": [
+   88.05953,
+   28.52294
+  ],
+  "radiusMeters": 3000
+ }
+]

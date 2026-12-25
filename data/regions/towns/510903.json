@@ -1,0 +1,282 @@
+[
+ {
+  "adcode": "51090350",
+  "name": "船山区",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.58583,
+   30.5001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090351",
+  "name": "永兴镇",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.60665,
+   30.57001
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090352",
+  "name": "新桥镇",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.52688,
+   30.56139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090353",
+  "name": "复桥镇",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.62119,
+   30.41033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090354",
+  "name": "河沙镇",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.69643,
+   30.58461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090355",
+  "name": "老池镇",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.6979,
+   30.39724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090356",
+  "name": "保升镇",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.55643,
+   30.43732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090357",
+  "name": "北固镇",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.52871,
+   30.5338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090358",
+  "name": "慈音街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.59873,
+   30.53569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090359",
+  "name": "富源路街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.60248,
+   30.48774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090360",
+  "name": "高升街街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.57672,
+   30.50226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090361",
+  "name": "广德街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.5706,
+   30.49356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090362",
+  "name": "桂花镇",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.46104,
+   30.60601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090363",
+  "name": "嘉禾街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.56311,
+   30.53313
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090364",
+  "name": "介福路街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.56954,
+   30.52308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090365",
+  "name": "九莲街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.56705,
+   30.53866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090366",
+  "name": "凯旋路街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.58852,
+   30.50002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090367",
+  "name": "灵泉街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.61857,
+   30.51574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090368",
+  "name": "龙凤镇",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.63746,
+   30.43881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090369",
+  "name": "龙坪街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.62943,
+   30.45636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090370",
+  "name": "南津路街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.59431,
+   30.49647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090371",
+  "name": "南强街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.59377,
+   30.46941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090372",
+  "name": "仁里镇",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.61857,
+   30.5102
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090373",
+  "name": "唐家乡",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.50581,
+   30.62555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090374",
+  "name": "西宁街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.56994,
+   30.48898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090375",
+  "name": "育才路街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.57508,
+   30.5073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090376",
+  "name": "镇江寺街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.58339,
+   30.50576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51090377",
+  "name": "杨渡街道",
+  "parentDistrictAdcode": "510903",
+  "center": [
+   105.60204,
+   30.5503
+  ],
+  "radiusMeters": 3000
+ }
+]

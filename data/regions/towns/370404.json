@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "37040450",
+  "name": "吴林街道",
+  "parentDistrictAdcode": "370404",
+  "center": [
+   117.61239,
+   34.76221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040451",
+  "name": "坛山街道",
+  "parentDistrictAdcode": "370404",
+  "center": [
+   117.59359,
+   34.76225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040452",
+  "name": "榴园镇",
+  "parentDistrictAdcode": "370404",
+  "center": [
+   117.49154,
+   34.75536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040453",
+  "name": "阴平镇",
+  "parentDistrictAdcode": "370404",
+  "center": [
+   117.4785,
+   34.66394
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040454",
+  "name": "古邵镇",
+  "parentDistrictAdcode": "370404",
+  "center": [
+   117.55123,
+   34.6358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040455",
+  "name": "底阁镇",
+  "parentDistrictAdcode": "370404",
+  "center": [
+   117.80144,
+   34.69694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37040456",
+  "name": "峨山镇",
+  "parentDistrictAdcode": "370404",
+  "center": [
+   117.7532,
+   34.77
+  ],
+  "radiusMeters": 3000
+ }
+]

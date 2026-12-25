@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "44051450",
+  "name": "成田镇",
+  "parentDistrictAdcode": "440514",
+  "center": [
+   116.48069,
+   23.18272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051451",
+  "name": "司马浦镇",
+  "parentDistrictAdcode": "440514",
+  "center": [
+   116.37001,
+   23.25472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051452",
+  "name": "陇田镇",
+  "parentDistrictAdcode": "440514",
+  "center": [
+   116.50204,
+   23.17737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051453",
+  "name": "红场镇",
+  "parentDistrictAdcode": "440514",
+  "center": [
+   116.32449,
+   23.1143
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051454",
+  "name": "峡山街道",
+  "parentDistrictAdcode": "440514",
+  "center": [
+   116.43263,
+   23.25093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051455",
+  "name": "陈店镇",
+  "parentDistrictAdcode": "440514",
+  "center": [
+   116.31521,
+   23.26849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051456",
+  "name": "仙城镇",
+  "parentDistrictAdcode": "440514",
+  "center": [
+   116.31645,
+   23.23649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051457",
+  "name": "两英镇",
+  "parentDistrictAdcode": "440514",
+  "center": [
+   116.36092,
+   23.21624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051458",
+  "name": "雷岭镇",
+  "parentDistrictAdcode": "440514",
+  "center": [
+   116.37252,
+   23.08196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051459",
+  "name": "胪岗镇",
+  "parentDistrictAdcode": "440514",
+  "center": [
+   116.46226,
+   23.21594
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44051460",
+  "name": "井都镇",
+  "parentDistrictAdcode": "440514",
+  "center": [
+   116.5549,
+   23.18774
+  ],
+  "radiusMeters": 3000
+ }
+]

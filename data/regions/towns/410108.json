@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "41010850",
+  "name": "长兴路街道",
+  "parentDistrictAdcode": "410108",
+  "center": [
+   113.61881,
+   34.82483
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010851",
+  "name": "古荥镇",
+  "parentDistrictAdcode": "410108",
+  "center": [
+   113.54018,
+   34.87813
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010852",
+  "name": "大河路街道",
+  "parentDistrictAdcode": "410108",
+  "center": [
+   113.57908,
+   34.88926
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010853",
+  "name": "刘寨街道",
+  "parentDistrictAdcode": "410108",
+  "center": [
+   113.62273,
+   34.80512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010854",
+  "name": "新城街道",
+  "parentDistrictAdcode": "410108",
+  "center": [
+   113.62405,
+   34.86744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010855",
+  "name": "迎宾路街道",
+  "parentDistrictAdcode": "410108",
+  "center": [
+   113.65933,
+   34.86794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010856",
+  "name": "花园口镇",
+  "parentDistrictAdcode": "410108",
+  "center": [
+   113.6723,
+   34.87507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41010857",
+  "name": "江山路街道",
+  "parentDistrictAdcode": "410108",
+  "center": [
+   113.59334,
+   34.85776
+  ],
+  "radiusMeters": 3000
+ }
+]

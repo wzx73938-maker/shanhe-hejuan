@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "44522250",
+  "name": "河婆街道",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   115.83512,
+   23.43669
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522251",
+  "name": "灰寨镇",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   116.00746,
+   23.48142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522252",
+  "name": "大溪镇",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   115.95779,
+   23.43039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522253",
+  "name": "坪上镇",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   115.88864,
+   23.39515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522254",
+  "name": "钱坑镇",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   115.99985,
+   23.38922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522255",
+  "name": "棉湖镇",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   116.13358,
+   23.43973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522256",
+  "name": "凤江镇",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   116.12402,
+   23.44126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522257",
+  "name": "上砂镇",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   115.69695,
+   23.47647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522258",
+  "name": "东园镇",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   116.13112,
+   23.50039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522259",
+  "name": "五经富镇",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   116.07333,
+   23.56432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522260",
+  "name": "京溪园镇",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   116.061,
+   23.52475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522261",
+  "name": "塔头镇",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   116.06838,
+   23.4857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522262",
+  "name": "南山镇",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   115.96594,
+   23.50173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522263",
+  "name": "龙潭镇",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   115.87229,
+   23.45556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522264",
+  "name": "良田乡",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   115.84794,
+   23.54933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522265",
+  "name": "金和镇",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   116.0527,
+   23.42517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44522266",
+  "name": "五云镇",
+  "parentDistrictAdcode": "445222",
+  "center": [
+   115.77969,
+   23.40343
+  ],
+  "radiusMeters": 3000
+ }
+]

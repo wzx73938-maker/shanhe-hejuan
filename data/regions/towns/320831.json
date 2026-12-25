@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "32083150",
+  "name": "银涂镇",
+  "parentDistrictAdcode": "320831",
+  "center": [
+   119.19195,
+   33.03542
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083151",
+  "name": "涂沟",
+  "parentDistrictAdcode": "320831",
+  "center": [
+   119.2292,
+   33.0614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083152",
+  "name": "闵桥",
+  "parentDistrictAdcode": "320831",
+  "center": [
+   119.17236,
+   32.90081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083153",
+  "name": "塔集镇",
+  "parentDistrictAdcode": "320831",
+  "center": [
+   119.165,
+   32.94693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083154",
+  "name": "金南镇",
+  "parentDistrictAdcode": "320831",
+  "center": [
+   119.04142,
+   32.95694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32083155",
+  "name": "黎城街道",
+  "parentDistrictAdcode": "320831",
+  "center": [
+   119.01529,
+   33.01518
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "13040850",
+  "name": "广府镇",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.71715,
+   36.70257
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040851",
+  "name": "西阳城乡",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.4467,
+   36.83214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040852",
+  "name": "东杨庄镇",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.71075,
+   36.76778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040853",
+  "name": "辛庄堡乡",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.78417,
+   36.77351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040854",
+  "name": "西河庄乡",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.80413,
+   36.72154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040855",
+  "name": "张西堡镇",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.79551,
+   36.74035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040856",
+  "name": "西苏镇",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.56289,
+   36.75877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040857",
+  "name": "小龙马镇",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.63793,
+   36.742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040858",
+  "name": "讲武镇",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.62736,
+   36.78101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040859",
+  "name": "刘营镇",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.58156,
+   36.81447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040860",
+  "name": "刘汉镇",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.58063,
+   36.83848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040861",
+  "name": "曲陌乡",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.69477,
+   36.83904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040862",
+  "name": "大北汪镇",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.65062,
+   36.84097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040863",
+  "name": "临洺关镇",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.50038,
+   36.77064
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040864",
+  "name": "正西乡",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.73953,
+   36.89294
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040865",
+  "name": "界河店镇",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.49311,
+   36.72463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040866",
+  "name": "永合会镇",
+  "parentDistrictAdcode": "130408",
+  "center": [
+   114.4327,
+   36.75998
+  ],
+  "radiusMeters": 3000
+ }
+]

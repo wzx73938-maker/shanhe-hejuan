@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "35021250",
+  "name": "洪塘镇",
+  "parentDistrictAdcode": "350212",
+  "center": [
+   118.20018,
+   24.71156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021251",
+  "name": "五显镇",
+  "parentDistrictAdcode": "350212",
+  "center": [
+   118.16713,
+   24.74324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021252",
+  "name": "莲花镇",
+  "parentDistrictAdcode": "350212",
+  "center": [
+   118.07187,
+   24.74263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021253",
+  "name": "汀溪镇",
+  "parentDistrictAdcode": "350212",
+  "center": [
+   118.12984,
+   24.78869
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021254",
+  "name": "西柯街道",
+  "parentDistrictAdcode": "350212",
+  "center": [
+   118.14873,
+   24.66004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021255",
+  "name": "大同街道",
+  "parentDistrictAdcode": "350212",
+  "center": [
+   118.1483,
+   24.74383
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021256",
+  "name": "新民街道",
+  "parentDistrictAdcode": "350212",
+  "center": [
+   118.13546,
+   24.71241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021257",
+  "name": "祥平街道",
+  "parentDistrictAdcode": "350212",
+  "center": [
+   118.14009,
+   24.72567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021258",
+  "name": "新美街道",
+  "parentDistrictAdcode": "350212",
+  "center": [
+   118.11581,
+   24.68784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021259",
+  "name": "美林街道",
+  "parentDistrictAdcode": "350212",
+  "center": [
+   118.13962,
+   24.6172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021260",
+  "name": "祥和街道",
+  "parentDistrictAdcode": "350212",
+  "center": [
+   118.1582,
+   24.69855
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35021261",
+  "name": "同安滨海新城",
+  "parentDistrictAdcode": "350212",
+  "center": [
+   118.17759,
+   24.6624
+  ],
+  "radiusMeters": 3000
+ }
+]

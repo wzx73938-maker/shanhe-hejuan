@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "22040350",
+  "name": "安家街道",
+  "parentDistrictAdcode": "220403",
+  "center": [
+   125.1555,
+   42.94476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22040351",
+  "name": "东山街道",
+  "parentDistrictAdcode": "220403",
+  "center": [
+   125.15953,
+   42.93845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22040352",
+  "name": "富国街道",
+  "parentDistrictAdcode": "220403",
+  "center": [
+   125.1309,
+   42.95866
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22040353",
+  "name": "仙城街道",
+  "parentDistrictAdcode": "220403",
+  "center": [
+   125.14697,
+   42.91464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22040354",
+  "name": "先锋街道",
+  "parentDistrictAdcode": "220403",
+  "center": [
+   125.14037,
+   42.95352
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22040355",
+  "name": "太安街道",
+  "parentDistrictAdcode": "220403",
+  "center": [
+   125.15542,
+   42.91791
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "54023050",
+  "name": "嘎拉乡",
+  "parentDistrictAdcode": "540230",
+  "center": [
+   89.38687,
+   28.25946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023051",
+  "name": "康马镇",
+  "parentDistrictAdcode": "540230",
+  "center": [
+   89.68024,
+   28.55694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023052",
+  "name": "康如乡",
+  "parentDistrictAdcode": "540230",
+  "center": [
+   89.49301,
+   28.62074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023053",
+  "name": "涅如堆乡",
+  "parentDistrictAdcode": "540230",
+  "center": [
+   89.85244,
+   28.52267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023054",
+  "name": "涅如麦乡",
+  "parentDistrictAdcode": "540230",
+  "center": [
+   89.94274,
+   28.71108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023055",
+  "name": "少岗乡",
+  "parentDistrictAdcode": "540230",
+  "center": [
+   89.64033,
+   28.69525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023056",
+  "name": "南尼乡",
+  "parentDistrictAdcode": "540230",
+  "center": [
+   89.65395,
+   28.81912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023057",
+  "name": "雄章乡",
+  "parentDistrictAdcode": "540230",
+  "center": [
+   89.36439,
+   28.614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54023058",
+  "name": "萨玛达乡",
+  "parentDistrictAdcode": "540230",
+  "center": [
+   89.55748,
+   28.40161
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "13112850",
+  "name": "古城镇",
+  "parentDistrictAdcode": "131128",
+  "center": [
+   116.27808,
+   37.8851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112851",
+  "name": "漫河镇",
+  "parentDistrictAdcode": "131128",
+  "center": [
+   116.19424,
+   37.79736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112852",
+  "name": "蒋坊乡",
+  "parentDistrictAdcode": "131128",
+  "center": [
+   116.19963,
+   37.93913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112853",
+  "name": "建桥乡",
+  "parentDistrictAdcode": "131128",
+  "center": [
+   116.28229,
+   37.94541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112854",
+  "name": "大白乡",
+  "parentDistrictAdcode": "131128",
+  "center": [
+   116.36684,
+   37.97455
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112855",
+  "name": "王集乡",
+  "parentDistrictAdcode": "131128",
+  "center": [
+   116.42332,
+   37.96299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112856",
+  "name": "霞口镇",
+  "parentDistrictAdcode": "131128",
+  "center": [
+   116.55273,
+   37.97501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112857",
+  "name": "码头镇",
+  "parentDistrictAdcode": "131128",
+  "center": [
+   116.50522,
+   37.89603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13112858",
+  "name": "崔家庙镇",
+  "parentDistrictAdcode": "131128",
+  "center": [
+   116.41911,
+   37.91942
+  ],
+  "radiusMeters": 3000
+ }
+]

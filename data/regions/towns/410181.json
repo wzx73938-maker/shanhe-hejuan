@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "41018150",
+  "name": "西村镇",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   112.96249,
+   34.64417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018151",
+  "name": "回郭镇",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   112.86501,
+   34.67746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018152",
+  "name": "芝田镇",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   112.94481,
+   34.69488
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018153",
+  "name": "永安路街道",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   112.96542,
+   34.70413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018154",
+  "name": "青龙山街道",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   113.00022,
+   34.72854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018155",
+  "name": "大峪沟镇",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   113.0965,
+   34.71373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018156",
+  "name": "杜甫路街道",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   112.98025,
+   34.73648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018157",
+  "name": "河洛镇",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   113.12451,
+   34.81823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018158",
+  "name": "夹津口镇",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   113.02732,
+   34.62042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018159",
+  "name": "康店镇",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   112.94805,
+   34.76424
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018160",
+  "name": "鲁庄镇",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   112.87499,
+   34.61709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018161",
+  "name": "涉村镇",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   113.06143,
+   34.6138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018162",
+  "name": "小关镇",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   113.17115,
+   34.70627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018163",
+  "name": "孝义街道",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   112.99336,
+   34.77272
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018164",
+  "name": "新华路街道",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   112.98913,
+   34.75574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018165",
+  "name": "站街镇",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   113.06122,
+   34.78742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018166",
+  "name": "竹林镇",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   113.12849,
+   34.6982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018167",
+  "name": "紫荆路街道",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   113.02881,
+   34.75894
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018168",
+  "name": "米河镇",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   113.23921,
+   34.72361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018169",
+  "name": "新中镇",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   113.21053,
+   34.6876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41018170",
+  "name": "矿山街道",
+  "parentDistrictAdcode": "410181",
+  "center": [
+   113.17036,
+   34.70375
+  ],
+  "radiusMeters": 3000
+ }
+]

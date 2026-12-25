@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "36102150",
+  "name": "建昌镇",
+  "parentDistrictAdcode": "361021",
+  "center": [
+   116.63911,
+   27.57253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102151",
+  "name": "里塔镇",
+  "parentDistrictAdcode": "361021",
+  "center": [
+   116.54148,
+   27.35336
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102152",
+  "name": "上唐镇",
+  "parentDistrictAdcode": "361021",
+  "center": [
+   116.65845,
+   27.37637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102153",
+  "name": "新丰街镇",
+  "parentDistrictAdcode": "361021",
+  "center": [
+   116.5902,
+   27.42551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102154",
+  "name": "洪门镇",
+  "parentDistrictAdcode": "361021",
+  "center": [
+   116.71607,
+   27.48851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102155",
+  "name": "天井源乡",
+  "parentDistrictAdcode": "361021",
+  "center": [
+   116.65253,
+   27.52261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102156",
+  "name": "万坊镇",
+  "parentDistrictAdcode": "361021",
+  "center": [
+   116.62064,
+   27.61251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102157",
+  "name": "徐家镇",
+  "parentDistrictAdcode": "361021",
+  "center": [
+   116.69525,
+   27.64675
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102158",
+  "name": "株良镇",
+  "parentDistrictAdcode": "361021",
+  "center": [
+   116.6055,
+   27.46495
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102159",
+  "name": "浔溪乡",
+  "parentDistrictAdcode": "361021",
+  "center": [
+   116.79076,
+   27.60575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102160",
+  "name": "沙洲镇",
+  "parentDistrictAdcode": "361021",
+  "center": [
+   116.82935,
+   27.72587
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102161",
+  "name": "严和",
+  "parentDistrictAdcode": "361021",
+  "center": [
+   116.90698,
+   27.4094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102162",
+  "name": "龙湖镇",
+  "parentDistrictAdcode": "361021",
+  "center": [
+   116.88741,
+   27.50219
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102163",
+  "name": "南城县工业园区",
+  "parentDistrictAdcode": "361021",
+  "center": [
+   116.64353,
+   27.50494
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36102164",
+  "name": "建昌",
+  "parentDistrictAdcode": "361021",
+  "center": [
+   116.64323,
+   27.55483
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,282 @@
+[
+ {
+  "adcode": "21148150",
+  "name": "东辛庄镇",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.44357,
+   40.36382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148151",
+  "name": "白塔乡",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.62074,
+   40.67764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148152",
+  "name": "元台子乡",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.71978,
+   40.69987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148153",
+  "name": "红崖子镇",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.51718,
+   40.62202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148154",
+  "name": "碱厂乡",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.35668,
+   40.60214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148155",
+  "name": "旧门乡",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.49943,
+   40.72346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148156",
+  "name": "三道沟乡",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.19114,
+   40.62774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148157",
+  "name": "药王乡",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.37382,
+   40.76742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148158",
+  "name": "郭家镇",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.4128,
+   40.72662
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148159",
+  "name": "大寨乡",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.34901,
+   40.38246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148160",
+  "name": "高家岭镇",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.27502,
+   40.49741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148161",
+  "name": "围屏乡",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.34524,
+   40.52548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148162",
+  "name": "南大乡",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.43427,
+   40.53586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148163",
+  "name": "沙后所镇",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.57606,
+   40.47979
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148164",
+  "name": "羊安乡",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.65428,
+   40.62827
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148165",
+  "name": "刘台子乡",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.494,
+   40.34582
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148166",
+  "name": "望海乡",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.51811,
+   40.43335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148167",
+  "name": "曹庄镇",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.66709,
+   40.58212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148168",
+  "name": "华山街道",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.54676,
+   40.73956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148169",
+  "name": "城郊乡",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.36786,
+   40.34749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148170",
+  "name": "城东街道",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.74553,
+   40.63678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148171",
+  "name": "钓鱼台街道",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.78144,
+   40.60713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148172",
+  "name": "古城街道",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.73708,
+   40.64838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148173",
+  "name": "菊花街道",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.81955,
+   40.51606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148174",
+  "name": "宁远街道",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.70107,
+   40.61775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148175",
+  "name": "四家屯街道",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.79376,
+   40.64515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148176",
+  "name": "温泉街道",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.74974,
+   40.61997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21148177",
+  "name": "徐大堡镇",
+  "parentDistrictAdcode": "211481",
+  "center": [
+   120.5743,
+   40.41949
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "adcode": "51322501",
+  "name": "漳扎镇",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   103.9,
+   33.2667
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "51322502",
+  "name": "南坪镇",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.2333,
+   33.2667
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "51322503",
+  "name": "双河镇",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.0667,
+   33.2
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "51322550",
+  "name": "白河乡",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.10846,
+   33.33004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322551",
+  "name": "保华乡",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.23783,
+   33.21218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322552",
+  "name": "草地乡",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.3752,
+   33.0156
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322553",
+  "name": "大录乡 སག་ལྲོ་",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   103.67184,
+   33.56178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322554",
+  "name": "郭元乡",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.32512,
+   33.11838
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322555",
+  "name": "黑河镇",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.0093,
+   33.50684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322556",
+  "name": "罗依乡",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.19864,
+   33.14458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322557",
+  "name": "勿角镇",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.20937,
+   33.02949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322558",
+  "name": "永和乡",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.39239,
+   33.32173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322559",
+  "name": "玉瓦乡",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   103.89652,
+   33.57502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322560",
+  "name": "菜园",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.24813,
+   33.25569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322561",
+  "name": "下寨",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.25399,
+   33.24138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322562",
+  "name": "清平二",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.23425,
+   33.26755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322563",
+  "name": "梨花",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.23275,
+   33.26484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322564",
+  "name": "和平一",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.23874,
+   33.25959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322565",
+  "name": "中寨",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.25668,
+   33.23875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322566",
+  "name": "上寨",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.26404,
+   33.23576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322567",
+  "name": "顺河",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.19758,
+   33.1462
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51322568",
+  "name": "河坝",
+  "parentDistrictAdcode": "513225",
+  "center": [
+   104.19991,
+   33.14359
+  ],
+  "radiusMeters": 3000
+ }
+]

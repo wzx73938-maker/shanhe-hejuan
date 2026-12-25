@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "53290150",
+  "name": "大理镇",
+  "parentDistrictAdcode": "532901",
+  "center": [
+   100.16147,
+   25.6928
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53290151",
+  "name": "双廊镇",
+  "parentDistrictAdcode": "532901",
+  "center": [
+   100.19391,
+   25.91187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53290152",
+  "name": "喜洲镇",
+  "parentDistrictAdcode": "532901",
+  "center": [
+   100.13172,
+   25.85062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53290153",
+  "name": "挖色镇",
+  "parentDistrictAdcode": "532901",
+  "center": [
+   100.22411,
+   25.82775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53290154",
+  "name": "海东镇",
+  "parentDistrictAdcode": "532901",
+  "center": [
+   100.25564,
+   25.71399
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53290155",
+  "name": "湾桥镇",
+  "parentDistrictAdcode": "532901",
+  "center": [
+   100.12338,
+   25.79622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53290156",
+  "name": "银桥镇",
+  "parentDistrictAdcode": "532901",
+  "center": [
+   100.12293,
+   25.75693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53290157",
+  "name": "凤仪镇",
+  "parentDistrictAdcode": "532901",
+  "center": [
+   100.31175,
+   25.58452
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53290158",
+  "name": "上关镇",
+  "parentDistrictAdcode": "532901",
+  "center": [
+   100.12801,
+   25.95697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53290159",
+  "name": "太邑彝族乡",
+  "parentDistrictAdcode": "532901",
+  "center": [
+   100.10754,
+   25.55557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53290160",
+  "name": "下关街道",
+  "parentDistrictAdcode": "532901",
+  "center": [
+   100.22563,
+   25.58249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53290161",
+  "name": "太和街道",
+  "parentDistrictAdcode": "532901",
+  "center": [
+   100.20741,
+   25.62726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53290162",
+  "name": "满江街道",
+  "parentDistrictAdcode": "532901",
+  "center": [
+   100.27952,
+   25.61408
+  ],
+  "radiusMeters": 3000
+ }
+]

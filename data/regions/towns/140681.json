@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "14068150",
+  "name": "海北头乡",
+  "parentDistrictAdcode": "140681",
+  "center": [
+   113.19383,
+   39.8043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14068151",
+  "name": "何家堡乡",
+  "parentDistrictAdcode": "140681",
+  "center": [
+   113.05621,
+   39.81402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14068152",
+  "name": "河头乡",
+  "parentDistrictAdcode": "140681",
+  "center": [
+   113.28535,
+   39.74297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14068153",
+  "name": "毛家皂镇",
+  "parentDistrictAdcode": "140681",
+  "center": [
+   113.27824,
+   39.91535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14068154",
+  "name": "吴家窑镇",
+  "parentDistrictAdcode": "140681",
+  "center": [
+   112.86446,
+   39.78024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14068155",
+  "name": "新家园乡",
+  "parentDistrictAdcode": "140681",
+  "center": [
+   112.98914,
+   39.75443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14068156",
+  "name": "金沙滩镇",
+  "parentDistrictAdcode": "140681",
+  "center": [
+   112.85504,
+   39.66149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14068157",
+  "name": "亲和乡",
+  "parentDistrictAdcode": "140681",
+  "center": [
+   113.11371,
+   39.72151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14068158",
+  "name": "云中街道",
+  "parentDistrictAdcode": "140681",
+  "center": [
+   113.09443,
+   39.81733
+  ],
+  "radiusMeters": 3000
+ }
+]

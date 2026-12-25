@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "61042650",
+  "name": "永平镇",
+  "parentDistrictAdcode": "610426",
+  "center": [
+   108.04976,
+   34.80932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042651",
+  "name": "店头镇",
+  "parentDistrictAdcode": "610426",
+  "center": [
+   108.01465,
+   34.5367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042652",
+  "name": "监军街道",
+  "parentDistrictAdcode": "610426",
+  "center": [
+   108.14769,
+   34.68818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042653",
+  "name": "渠子镇",
+  "parentDistrictAdcode": "610426",
+  "center": [
+   108.19354,
+   34.86583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042654",
+  "name": "常宁镇",
+  "parentDistrictAdcode": "610426",
+  "center": [
+   108.23552,
+   34.81965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042655",
+  "name": "马坊镇",
+  "parentDistrictAdcode": "610426",
+  "center": [
+   108.16761,
+   34.78606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042656",
+  "name": "甘井镇",
+  "parentDistrictAdcode": "610426",
+  "center": [
+   108.06999,
+   34.72093
+  ],
+  "radiusMeters": 3000
+ }
+]

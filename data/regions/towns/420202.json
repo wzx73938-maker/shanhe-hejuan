@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "42020250",
+  "name": "花湖街道",
+  "parentDistrictAdcode": "420202",
+  "center": [
+   115.05298,
+   30.24363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42020251",
+  "name": "胜阳港街道",
+  "parentDistrictAdcode": "420202",
+  "center": [
+   115.09076,
+   30.21484
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42020252",
+  "name": "黄石港街道",
+  "parentDistrictAdcode": "420202",
+  "center": [
+   115.0683,
+   30.23911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42020253",
+  "name": "红旗桥街道",
+  "parentDistrictAdcode": "420202",
+  "center": [
+   115.08273,
+   30.21927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42020254",
+  "name": "沈家营街道",
+  "parentDistrictAdcode": "420202",
+  "center": [
+   115.06157,
+   30.21994
+  ],
+  "radiusMeters": 3000
+ }
+]

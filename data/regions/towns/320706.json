@@ -1,0 +1,272 @@
+[
+ {
+  "adcode": "32070650",
+  "name": "新浦街道",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.18309,
+   34.62337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070651",
+  "name": "新坝镇",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.13881,
+   34.44133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070652",
+  "name": "洪门街道",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.14753,
+   34.58843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070653",
+  "name": "朐阳街道",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.15323,
+   34.56745
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070654",
+  "name": "幸福路街道",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.14088,
+   34.5785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070655",
+  "name": "宁海街道",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.25004,
+   34.5333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070656",
+  "name": "浦南镇",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.11443,
+   34.64245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070657",
+  "name": "岗埠农场",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.03756,
+   34.58863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070658",
+  "name": "板浦镇",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.24686,
+   34.48649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070659",
+  "name": "锦屏镇",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.12877,
+   34.52528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070660",
+  "name": "海州街道",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.13642,
+   34.57173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070661",
+  "name": "路南街道",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.19074,
+   34.58991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070662",
+  "name": "新南街道",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.19179,
+   34.57182
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070663",
+  "name": "郁洲街道",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.22841,
+   34.58264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070664",
+  "name": "新东街道",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.19192,
+   34.60142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070665",
+  "name": "浦西街道",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.16602,
+   34.60151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070666",
+  "name": "新海街道",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.16013,
+   34.58502
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070667",
+  "name": "花果山街道",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.24784,
+   34.64356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070668",
+  "name": "南城街道",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.23292,
+   34.56931
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070669",
+  "name": "连云港高新区(海州工业园)",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.20528,
+   34.56522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070670",
+  "name": "连云港高新区(新浦工业园)",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.10684,
+   34.60478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070671",
+  "name": "连云港高新区(宋跳工业园)",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.20985,
+   34.63377
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070672",
+  "name": "连云港高新技术产业开发区",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.20603,
+   34.54466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070673",
+  "name": "连云港高新区(科教创业园)",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.23142,
+   34.60513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070674",
+  "name": "云台街道",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.30324,
+   34.597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070675",
+  "name": "云台农场",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.27792,
+   34.58073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070676",
+  "name": "南云台林场",
+  "parentDistrictAdcode": "320706",
+  "center": [
+   119.24719,
+   34.57667
+  ],
+  "radiusMeters": 3000
+ }
+]

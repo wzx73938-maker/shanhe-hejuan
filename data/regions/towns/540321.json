@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "54032150",
+  "name": "江达镇",
+  "parentDistrictAdcode": "540321",
+  "center": [
+   98.21064,
+   31.4941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032151",
+  "name": "岗托镇",
+  "parentDistrictAdcode": "540321",
+  "center": [
+   98.55465,
+   31.56186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032152",
+  "name": "同普乡",
+  "parentDistrictAdcode": "540321",
+  "center": [
+   98.38797,
+   31.59083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032153",
+  "name": "德登乡",
+  "parentDistrictAdcode": "540321",
+  "center": [
+   98.04815,
+   31.8797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032154",
+  "name": "汪布顶乡",
+  "parentDistrictAdcode": "540321",
+  "center": [
+   98.42599,
+   31.93003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032155",
+  "name": "邓柯乡",
+  "parentDistrictAdcode": "540321",
+  "center": [
+   97.98398,
+   32.46212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032156",
+  "name": "生达乡",
+  "parentDistrictAdcode": "540321",
+  "center": [
+   97.56746,
+   32.00154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032157",
+  "name": "字呷乡",
+  "parentDistrictAdcode": "540321",
+  "center": [
+   97.98662,
+   31.6074
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032158",
+  "name": "卡贡乡",
+  "parentDistrictAdcode": "540321",
+  "center": [
+   98.13672,
+   31.43306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032159",
+  "name": "青泥洞乡",
+  "parentDistrictAdcode": "540321",
+  "center": [
+   97.99304,
+   31.29264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032160",
+  "name": "岩比乡",
+  "parentDistrictAdcode": "540321",
+  "center": [
+   98.79785,
+   31.45555
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032161",
+  "name": "波罗乡",
+  "parentDistrictAdcode": "540321",
+  "center": [
+   98.59736,
+   31.1913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032162",
+  "name": "娘西乡",
+  "parentDistrictAdcode": "540321",
+  "center": [
+   98.37491,
+   31.17186
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54032163",
+  "name": "西邓柯",
+  "parentDistrictAdcode": "540321",
+  "center": [
+   97.98084,
+   32.46261
+  ],
+  "radiusMeters": 3000
+ }
+]

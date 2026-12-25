@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "22240650",
+  "name": "南坪镇 남평진",
+  "parentDistrictAdcode": "222406",
+  "center": [
+   129.21228,
+   42.2659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240651",
+  "name": "西城镇 서성진",
+  "parentDistrictAdcode": "222406",
+  "center": [
+   129.10035,
+   42.69903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240652",
+  "name": "八家子镇 팔가자진",
+  "parentDistrictAdcode": "222406",
+  "center": [
+   129.11568,
+   42.67228
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240653",
+  "name": "头道镇 투도진",
+  "parentDistrictAdcode": "222406",
+  "center": [
+   129.21045,
+   42.7517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240654",
+  "name": "东城镇 동성진",
+  "parentDistrictAdcode": "222406",
+  "center": [
+   129.32547,
+   42.74665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240655",
+  "name": "崇善镇 숭선진",
+  "parentDistrictAdcode": "222406",
+  "center": [
+   129.00424,
+   42.09559
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240656",
+  "name": "福洞镇 복동진",
+  "parentDistrictAdcode": "222406",
+  "center": [
+   129.14161,
+   42.57043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240657",
+  "name": "光明街道 광명가두",
+  "parentDistrictAdcode": "222406",
+  "center": [
+   129.00411,
+   42.53934
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240658",
+  "name": "民惠街道 민혜가두",
+  "parentDistrictAdcode": "222406",
+  "center": [
+   129.00725,
+   42.53806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240659",
+  "name": "文化街道 문화가두",
+  "parentDistrictAdcode": "222406",
+  "center": [
+   129.00972,
+   42.54525
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240660",
+  "name": "和龙边境经济合作区 화룡변경경제합작구",
+  "parentDistrictAdcode": "222406",
+  "center": [
+   129.2008,
+   42.28113
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240661",
+  "name": "西山",
+  "parentDistrictAdcode": "222406",
+  "center": [
+   128.99018,
+   42.54278
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "53092550",
+  "name": "勐勐镇",
+  "parentDistrictAdcode": "530925",
+  "center": [
+   99.82745,
+   23.47572
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092551",
+  "name": "沙河镇",
+  "parentDistrictAdcode": "530925",
+  "center": [
+   99.81654,
+   23.48621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092552",
+  "name": "邦丙乡",
+  "parentDistrictAdcode": "530925",
+  "center": [
+   99.85684,
+   23.25991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092553",
+  "name": "大文乡",
+  "parentDistrictAdcode": "530925",
+  "center": [
+   99.99608,
+   23.34122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092554",
+  "name": "忙糯乡",
+  "parentDistrictAdcode": "530925",
+  "center": [
+   100.02204,
+   23.41942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092555",
+  "name": "勐库镇",
+  "parentDistrictAdcode": "530925",
+  "center": [
+   99.88236,
+   23.61732
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53092556",
+  "name": "贺六",
+  "parentDistrictAdcode": "530925",
+  "center": [
+   99.89329,
+   23.53963
+  ],
+  "radiusMeters": 3000
+ }
+]

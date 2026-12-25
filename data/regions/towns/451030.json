@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "45103050",
+  "name": "那劳镇",
+  "parentDistrictAdcode": "451030",
+  "center": [
+   105.45021,
+   24.35134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103051",
+  "name": "那佐乡",
+  "parentDistrictAdcode": "451030",
+  "center": [
+   105.35385,
+   24.15216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103052",
+  "name": "普合乡",
+  "parentDistrictAdcode": "451030",
+  "center": [
+   105.19435,
+   24.43744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103053",
+  "name": "西平乡",
+  "parentDistrictAdcode": "451030",
+  "center": [
+   105.28992,
+   24.32252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103054",
+  "name": "足别乡",
+  "parentDistrictAdcode": "451030",
+  "center": [
+   105.44771,
+   24.26631
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103055",
+  "name": "古障镇",
+  "parentDistrictAdcode": "451030",
+  "center": [
+   104.71141,
+   24.49535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103056",
+  "name": "马蚌镇",
+  "parentDistrictAdcode": "451030",
+  "center": [
+   104.47952,
+   24.65003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45103057",
+  "name": "八达镇",
+  "parentDistrictAdcode": "451030",
+  "center": [
+   105.09686,
+   24.4891
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "36082350",
+  "name": "马埠镇",
+  "parentDistrictAdcode": "360823",
+  "center": [
+   115.39901,
+   27.55753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082351",
+  "name": "沂溪",
+  "parentDistrictAdcode": "360823",
+  "center": [
+   115.3348,
+   27.6042
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082352",
+  "name": "水边镇",
+  "parentDistrictAdcode": "360823",
+  "center": [
+   115.33102,
+   27.60431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082353",
+  "name": "巴邱镇",
+  "parentDistrictAdcode": "360823",
+  "center": [
+   115.16116,
+   27.55917
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082354",
+  "name": "仁和镇",
+  "parentDistrictAdcode": "360823",
+  "center": [
+   115.26747,
+   27.65454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082355",
+  "name": "砚溪镇",
+  "parentDistrictAdcode": "360823",
+  "center": [
+   115.04446,
+   27.63863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082356",
+  "name": "罗田镇",
+  "parentDistrictAdcode": "360823",
+  "center": [
+   115.056,
+   27.53853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082357",
+  "name": "桐林乡",
+  "parentDistrictAdcode": "360823",
+  "center": [
+   115.42282,
+   27.50984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082358",
+  "name": "金江乡",
+  "parentDistrictAdcode": "360823",
+  "center": [
+   114.9933,
+   27.57952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082359",
+  "name": "戈坪乡",
+  "parentDistrictAdcode": "360823",
+  "center": [
+   115.12592,
+   27.65161
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082360",
+  "name": "福民乡",
+  "parentDistrictAdcode": "360823",
+  "center": [
+   115.22114,
+   27.57017
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082361",
+  "name": "金坪乡",
+  "parentDistrictAdcode": "360823",
+  "center": [
+   115.29915,
+   27.5045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082362",
+  "name": "峡江县工业园区",
+  "parentDistrictAdcode": "360823",
+  "center": [
+   115.31305,
+   27.56432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082363",
+  "name": "百花",
+  "parentDistrictAdcode": "360823",
+  "center": [
+   115.31474,
+   27.58103
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36082364",
+  "name": "石阳",
+  "parentDistrictAdcode": "360823",
+  "center": [
+   115.32627,
+   27.60372
+  ],
+  "radiusMeters": 3000
+ }
+]

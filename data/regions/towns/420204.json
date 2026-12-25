@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "42020450",
+  "name": "老下陆街道",
+  "parentDistrictAdcode": "420204",
+  "center": [
+   114.99051,
+   30.18815
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42020451",
+  "name": "新下陆街道",
+  "parentDistrictAdcode": "420204",
+  "center": [
+   114.94709,
+   30.17697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42020452",
+  "name": "东方山街道",
+  "parentDistrictAdcode": "420204",
+  "center": [
+   114.93291,
+   30.18819
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42020453",
+  "name": "团城山街道",
+  "parentDistrictAdcode": "420204",
+  "center": [
+   115.01153,
+   30.19736
+  ],
+  "radiusMeters": 3000
+ }
+]

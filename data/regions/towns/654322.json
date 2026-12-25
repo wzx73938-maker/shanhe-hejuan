@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "65432250",
+  "name": "恰库尔图镇 شاكۇرتى",
+  "parentDistrictAdcode": "654322",
+  "center": [
+   89.54404,
+   46.33145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432251",
+  "name": "杜热镇 دۇرە",
+  "parentDistrictAdcode": "654322",
+  "center": [
+   88.53492,
+   46.51116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432252",
+  "name": "可可托海镇 كوكتوعاي قالاشىعى",
+  "parentDistrictAdcode": "654322",
+  "center": [
+   89.81167,
+   47.22173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432253",
+  "name": "喀拉通克镇 قارا توڭكە",
+  "parentDistrictAdcode": "654322",
+  "center": [
+   89.70029,
+   46.85686
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432254",
+  "name": "铁买克乡 تەمەكى",
+  "parentDistrictAdcode": "654322",
+  "center": [
+   89.74548,
+   47.22362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432255",
+  "name": "吐尔洪乡 تۇرعىن",
+  "parentDistrictAdcode": "654322",
+  "center": [
+   89.83477,
+   47.01326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432256",
+  "name": "库尔特乡 كۇرتى",
+  "parentDistrictAdcode": "654322",
+  "center": [
+   89.30837,
+   47.20124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432257",
+  "name": "喀拉布勒根乡 قارابۇلعىن",
+  "parentDistrictAdcode": "654322",
+  "center": [
+   88.69348,
+   46.40974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432258",
+  "name": "克孜勒希力克乡 قىزىل شىلىك",
+  "parentDistrictAdcode": "654322",
+  "center": [
+   89.93043,
+   46.16939
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65432259",
+  "name": "库额尔齐斯镇 قۋەرتىس",
+  "parentDistrictAdcode": "654322",
+  "center": [
+   89.52711,
+   46.99088
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "43102150",
+  "name": "敖泉镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.58029,
+   25.92614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102151",
+  "name": "舂陵江镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.45154,
+   25.80417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102152",
+  "name": "和平镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.65126,
+   25.95551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102153",
+  "name": "银河",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.66481,
+   25.86545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102154",
+  "name": "樟市镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.76987,
+   25.83543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102155",
+  "name": "洋市镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.80018,
+   25.95095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102156",
+  "name": "流峰镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.4863,
+   25.96817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102157",
+  "name": "莲塘镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.47329,
+   26.0774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102158",
+  "name": "四里镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.34347,
+   25.93789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102159",
+  "name": "塘市镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.38708,
+   25.97856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102160",
+  "name": "白水乡",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.34148,
+   26.12506
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102161",
+  "name": "方元镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.66221,
+   25.65603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102162",
+  "name": "清和",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.75372,
+   25.60739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102163",
+  "name": "太和镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.72868,
+   25.61453
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102164",
+  "name": "浩塘镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.57016,
+   25.75414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102165",
+  "name": "黄沙坪街道",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.7025,
+   25.67306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102166",
+  "name": "龙潭街道",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.73083,
+   25.75375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102167",
+  "name": "鹿峰街道",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.72294,
+   25.72407
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102168",
+  "name": "仁义镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.66543,
+   25.79006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102169",
+  "name": "正和镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.79735,
+   25.66952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102170",
+  "name": "荷叶镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.70772,
+   25.50516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102171",
+  "name": "雷坪镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.75257,
+   25.97534
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102172",
+  "name": "欧阳海镇",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.53227,
+   26.02504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102173",
+  "name": "桥市乡",
+  "parentDistrictAdcode": "431021",
+  "center": [
+   112.64845,
+   26.04853
+  ],
+  "radiusMeters": 3000
+ }
+]

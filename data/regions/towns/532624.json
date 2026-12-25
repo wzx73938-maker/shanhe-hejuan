@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "53262450",
+  "name": "董干镇",
+  "parentDistrictAdcode": "532624",
+  "center": [
+   105.16159,
+   23.35935
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262451",
+  "name": "铁厂乡",
+  "parentDistrictAdcode": "532624",
+  "center": [
+   105.04123,
+   23.36922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262452",
+  "name": "八布乡",
+  "parentDistrictAdcode": "532624",
+  "center": [
+   104.8959,
+   23.22374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262453",
+  "name": "六河乡",
+  "parentDistrictAdcode": "532624",
+  "center": [
+   104.89739,
+   23.31603
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262454",
+  "name": "大坪镇",
+  "parentDistrictAdcode": "532624",
+  "center": [
+   104.59018,
+   23.10571
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262455",
+  "name": "马街乡",
+  "parentDistrictAdcode": "532624",
+  "center": [
+   105.06076,
+   23.46069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262456",
+  "name": "麻栗镇",
+  "parentDistrictAdcode": "532624",
+  "center": [
+   104.70421,
+   23.12356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262457",
+  "name": "猛硐瑶族乡",
+  "parentDistrictAdcode": "532624",
+  "center": [
+   104.71836,
+   22.87583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262458",
+  "name": "天保镇",
+  "parentDistrictAdcode": "532624",
+  "center": [
+   104.84458,
+   22.93691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262459",
+  "name": "下金厂乡",
+  "parentDistrictAdcode": "532624",
+  "center": [
+   104.80243,
+   23.17913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53262460",
+  "name": "杨万乡",
+  "parentDistrictAdcode": "532624",
+  "center": [
+   105.00572,
+   23.27301
+  ],
+  "radiusMeters": 3000
+ }
+]

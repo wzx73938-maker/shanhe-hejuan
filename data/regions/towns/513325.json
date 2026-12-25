@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "51332550",
+  "name": "河口镇",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   101.01916,
+   30.02973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332551",
+  "name": "波斯河镇",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   101.07953,
+   29.39357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332552",
+  "name": "呷拉镇",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   101.01082,
+   30.10476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332553",
+  "name": "八角楼乡",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   101.13751,
+   30.07324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332554",
+  "name": "西俄洛镇",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   100.71804,
+   30.01944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332555",
+  "name": "德差乡",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   100.7517,
+   29.67638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332556",
+  "name": "八衣绒乡",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   101.11177,
+   29.58415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332557",
+  "name": "麻郎措镇",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   101.09396,
+   29.76459
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332558",
+  "name": "米龙乡",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   101.0999,
+   29.84347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332559",
+  "name": "牙衣河乡",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   101.04416,
+   29.2771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332560",
+  "name": "祝桑乡",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   101.3266,
+   29.87509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332561",
+  "name": "普巴绒乡",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   100.77202,
+   30.2307
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332562",
+  "name": "红龙镇",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   100.51942,
+   30.11293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332563",
+  "name": "柯拉乡",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   100.42667,
+   30.08536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332564",
+  "name": "瓦多乡",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   101.00042,
+   30.36175
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51332565",
+  "name": "木绒乡",
+  "parentDistrictAdcode": "513325",
+  "center": [
+   101.12645,
+   30.37829
+  ],
+  "radiusMeters": 3000
+ }
+]

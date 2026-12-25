@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "22030350",
+  "name": "石岭镇",
+  "parentDistrictAdcode": "220303",
+  "center": [
+   124.70984,
+   43.0967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030351",
+  "name": "山门镇",
+  "parentDistrictAdcode": "220303",
+  "center": [
+   124.43394,
+   43.07891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030352",
+  "name": "北门街道",
+  "parentDistrictAdcode": "220303",
+  "center": [
+   124.39923,
+   43.1785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030353",
+  "name": "北市场街道",
+  "parentDistrictAdcode": "220303",
+  "center": [
+   124.37668,
+   43.1644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030354",
+  "name": "城东乡",
+  "parentDistrictAdcode": "220303",
+  "center": [
+   124.38411,
+   43.13058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030355",
+  "name": "黄土坑街道",
+  "parentDistrictAdcode": "220303",
+  "center": [
+   124.37746,
+   43.15211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030356",
+  "name": "解放街道",
+  "parentDistrictAdcode": "220303",
+  "center": [
+   124.38963,
+   43.1871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030357",
+  "name": "平东街道",
+  "parentDistrictAdcode": "220303",
+  "center": [
+   124.39737,
+   43.15306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030358",
+  "name": "平南街道",
+  "parentDistrictAdcode": "220303",
+  "center": [
+   124.39822,
+   43.14071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030359",
+  "name": "七马路街道",
+  "parentDistrictAdcode": "220303",
+  "center": [
+   124.39462,
+   43.16406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030360",
+  "name": "四马路街道",
+  "parentDistrictAdcode": "220303",
+  "center": [
+   124.3959,
+   43.16857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22030361",
+  "name": "叶赫镇",
+  "parentDistrictAdcode": "220303",
+  "center": [
+   124.53572,
+   42.94558
+  ],
+  "radiusMeters": 3000
+ }
+]

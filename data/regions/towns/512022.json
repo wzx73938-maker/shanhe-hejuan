@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "51202250",
+  "name": "大佛镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   104.90372,
+   30.43049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202251",
+  "name": "良安镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   104.93703,
+   30.50227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202252",
+  "name": "石湍镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   105.04189,
+   30.14737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202253",
+  "name": "双河场乡",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   105.16352,
+   30.06504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202254",
+  "name": "通旅镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   105.08287,
+   30.08522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202255",
+  "name": "童家镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   104.92181,
+   30.28086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202256",
+  "name": "中天镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   104.8446,
+   30.2378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202257",
+  "name": "高寺镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   104.8779,
+   30.27478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202258",
+  "name": "天池街道",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   105.02659,
+   30.27852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202259",
+  "name": "佛星镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   104.95549,
+   30.21232
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202260",
+  "name": "蟠龙镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   105.22081,
+   30.27164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202261",
+  "name": "盛池镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   105.05835,
+   30.45487
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202262",
+  "name": "回澜镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   105.16522,
+   30.17258
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202263",
+  "name": "中和场镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   105.03612,
+   30.50239
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202264",
+  "name": "宝林镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   105.0408,
+   30.39557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202265",
+  "name": "龙门镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   105.1145,
+   30.34199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202266",
+  "name": "石佛镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   105.11439,
+   30.28951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202267",
+  "name": "东山镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   105.11413,
+   30.19989
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202268",
+  "name": "南塔街道",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   105.03234,
+   30.27503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202269",
+  "name": "劳动镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   104.97288,
+   30.37604
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51202270",
+  "name": "金顺镇",
+  "parentDistrictAdcode": "512022",
+  "center": [
+   104.89992,
+   30.57184
+  ],
+  "radiusMeters": 3000
+ }
+]

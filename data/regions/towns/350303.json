@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "35030350",
+  "name": "国欢镇",
+  "parentDistrictAdcode": "350303",
+  "center": [
+   119.1206,
+   25.47633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030351",
+  "name": "江口镇",
+  "parentDistrictAdcode": "350303",
+  "center": [
+   119.20311,
+   25.48417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030352",
+  "name": "白沙镇",
+  "parentDistrictAdcode": "350303",
+  "center": [
+   119.01177,
+   25.5918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030353",
+  "name": "白塘镇",
+  "parentDistrictAdcode": "350303",
+  "center": [
+   119.09985,
+   25.44785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030354",
+  "name": "大洋乡",
+  "parentDistrictAdcode": "350303",
+  "center": [
+   119.08241,
+   25.71814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030355",
+  "name": "三江口镇",
+  "parentDistrictAdcode": "350303",
+  "center": [
+   119.12059,
+   25.44033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030356",
+  "name": "梧塘镇",
+  "parentDistrictAdcode": "350303",
+  "center": [
+   119.08324,
+   25.49169
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030357",
+  "name": "新县镇",
+  "parentDistrictAdcode": "350303",
+  "center": [
+   119.05806,
+   25.65371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030358",
+  "name": "庄边镇",
+  "parentDistrictAdcode": "350303",
+  "center": [
+   118.98024,
+   25.63314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030359",
+  "name": "涵西街道",
+  "parentDistrictAdcode": "350303",
+  "center": [
+   119.10376,
+   25.45832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030360",
+  "name": "涵东街道",
+  "parentDistrictAdcode": "350303",
+  "center": [
+   119.11753,
+   25.45447
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35030361",
+  "name": "萩芦镇",
+  "parentDistrictAdcode": "350303",
+  "center": [
+   119.09721,
+   25.52414
+  ],
+  "radiusMeters": 3000
+ }
+]

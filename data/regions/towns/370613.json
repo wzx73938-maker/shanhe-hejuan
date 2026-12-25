@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "37061350",
+  "name": "院格庄街道",
+  "parentDistrictAdcode": "370613",
+  "center": [
+   121.37818,
+   37.30657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061351",
+  "name": "莱山街道",
+  "parentDistrictAdcode": "370613",
+  "center": [
+   121.38255,
+   37.39271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061352",
+  "name": "初家街道",
+  "parentDistrictAdcode": "370613",
+  "center": [
+   121.43239,
+   37.46446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061353",
+  "name": "滨海路街道",
+  "parentDistrictAdcode": "370613",
+  "center": [
+   121.46166,
+   37.45359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061354",
+  "name": "马山街道",
+  "parentDistrictAdcode": "370613",
+  "center": [
+   121.53248,
+   37.4211
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061355",
+  "name": "黄海路街道",
+  "parentDistrictAdcode": "370613",
+  "center": [
+   121.44675,
+   37.49519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061356",
+  "name": "烟台高新区",
+  "parentDistrictAdcode": "370613",
+  "center": [
+   121.48338,
+   37.44965
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37061357",
+  "name": "解甲庄街道",
+  "parentDistrictAdcode": "370613",
+  "center": [
+   121.49127,
+   37.39535
+  ],
+  "radiusMeters": 3000
+ }
+]

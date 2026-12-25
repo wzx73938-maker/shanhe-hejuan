@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "36078150",
+  "name": "大柏地乡",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   116.04649,
+   26.09891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078151",
+  "name": "冈面乡",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   115.86859,
+   26.08448
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078152",
+  "name": "黄柏乡",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   116.01291,
+   25.95439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078153",
+  "name": "九堡镇",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   115.91047,
+   25.93374
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078154",
+  "name": "壬田镇",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   116.11831,
+   25.98362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078155",
+  "name": "日东乡",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   116.26865,
+   25.98406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078156",
+  "name": "瑞林镇",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   115.8465,
+   26.16417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078157",
+  "name": "沙洲坝镇",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   115.99815,
+   25.8817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078158",
+  "name": "万田乡",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   115.72596,
+   25.94011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078159",
+  "name": "叶坪镇",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   116.07465,
+   25.90278
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078160",
+  "name": "云石山乡",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   115.90425,
+   25.84516
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078161",
+  "name": "泽覃乡",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   116.02029,
+   25.84059
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078162",
+  "name": "拔英乡",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   115.97546,
+   25.64524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078163",
+  "name": "武阳镇",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   115.9234,
+   25.76749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078164",
+  "name": "谢坊镇",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   115.87029,
+   25.70344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078165",
+  "name": "象湖街道",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   116.03359,
+   25.8726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36078166",
+  "name": "丁陂乡",
+  "parentDistrictAdcode": "360781",
+  "center": [
+   115.85615,
+   26.25519
+  ],
+  "radiusMeters": 3000
+ }
+]

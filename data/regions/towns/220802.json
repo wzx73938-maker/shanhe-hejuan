@@ -1,0 +1,252 @@
+[
+ {
+  "adcode": "22080250",
+  "name": "洮北区",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.95454,
+   45.60217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080251",
+  "name": "到保镇",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   123.17309,
+   45.60149
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080252",
+  "name": "平安镇",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.55589,
+   45.75185
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080253",
+  "name": "岭下镇",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.40893,
+   45.84586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080254",
+  "name": "青山镇",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.86715,
+   45.71366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080255",
+  "name": "林海镇",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.74345,
+   45.52812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080256",
+  "name": "保平街道",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.80069,
+   45.61799
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080257",
+  "name": "长庆街道",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.83729,
+   45.61729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080258",
+  "name": "城南街道",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.86108,
+   45.60676
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080259",
+  "name": "德顺乡",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.89662,
+   45.40707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080260",
+  "name": "东风乡",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.84825,
+   45.6413
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080261",
+  "name": "东胜乡",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.56606,
+   45.56811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080262",
+  "name": "海明街道",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.85721,
+   45.62507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080263",
+  "name": "金祥乡",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.68063,
+   45.49963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080264",
+  "name": "明仁街道",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.84115,
+   45.62973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080265",
+  "name": "平台镇",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.66048,
+   45.71657
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080266",
+  "name": "瑞光街道",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.82855,
+   45.61691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080267",
+  "name": "三合乡",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.70032,
+   45.61411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080268",
+  "name": "洮河镇",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   123.02558,
+   45.48081
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080269",
+  "name": "铁东街道",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.87364,
+   45.62088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080270",
+  "name": "西郊街道",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.81782,
+   45.562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080271",
+  "name": "幸福街道",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.80795,
+   45.63507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080272",
+  "name": "新华街道",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.85328,
+   45.61117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080273",
+  "name": "新立街道",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.86046,
+   45.63491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22080274",
+  "name": "官银号街道",
+  "parentDistrictAdcode": "220802",
+  "center": [
+   122.84748,
+   45.58778
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "53310350",
+  "name": "遮放镇",
+  "parentDistrictAdcode": "533103",
+  "center": [
+   98.27778,
+   24.25363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310351",
+  "name": "西山乡",
+  "parentDistrictAdcode": "533103",
+  "center": [
+   98.20694,
+   24.29743
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310352",
+  "name": "风平镇",
+  "parentDistrictAdcode": "533103",
+  "center": [
+   98.51677,
+   24.39557
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310353",
+  "name": "江东乡",
+  "parentDistrictAdcode": "533103",
+  "center": [
+   98.39899,
+   24.50568
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310354",
+  "name": "芒海镇",
+  "parentDistrictAdcode": "533103",
+  "center": [
+   98.30924,
+   24.11385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310355",
+  "name": "芒市镇",
+  "parentDistrictAdcode": "533103",
+  "center": [
+   98.60222,
+   24.43597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310356",
+  "name": "勐焕街道",
+  "parentDistrictAdcode": "533103",
+  "center": [
+   98.59089,
+   24.43825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310357",
+  "name": "勐戛镇",
+  "parentDistrictAdcode": "533103",
+  "center": [
+   98.45693,
+   24.27028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310358",
+  "name": "三台山德昂族乡",
+  "parentDistrictAdcode": "533103",
+  "center": [
+   98.39424,
+   24.33043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310359",
+  "name": "五岔路乡",
+  "parentDistrictAdcode": "533103",
+  "center": [
+   98.29672,
+   24.43035
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310360",
+  "name": "轩岗乡",
+  "parentDistrictAdcode": "533103",
+  "center": [
+   98.43643,
+   24.44243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53310361",
+  "name": "中山乡",
+  "parentDistrictAdcode": "533103",
+  "center": [
+   98.57305,
+   24.13029
+  ],
+  "radiusMeters": 3000
+ }
+]

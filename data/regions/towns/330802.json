@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "33080250",
+  "name": "石梁镇",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.78783,
+   29.01739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080251",
+  "name": "万田乡",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.86669,
+   29.01131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080252",
+  "name": "石室乡",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.90635,
+   28.86385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080253",
+  "name": "花园街道",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.91058,
+   28.90682
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080254",
+  "name": "姜家山乡",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.82476,
+   28.96985
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080255",
+  "name": "沟溪乡",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.73474,
+   28.95218
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080256",
+  "name": "航埠镇",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.7794,
+   28.92994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080257",
+  "name": "七里乡",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.76188,
+   29.1467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080258",
+  "name": "九华乡",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.84903,
+   29.0463
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080259",
+  "name": "华墅乡",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.73236,
+   28.87905
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080260",
+  "name": "黄家街道",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.85179,
+   28.90089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080261",
+  "name": "衢化街道",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.90687,
+   28.89433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080262",
+  "name": "双港街道",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.85948,
+   28.93943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080263",
+  "name": "白云街道",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.85053,
+   28.96944
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080264",
+  "name": "荷花街道",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.87482,
+   28.94044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080265",
+  "name": "府山街道",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.87134,
+   28.95798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080266",
+  "name": "信安街道",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.87971,
+   28.97067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33080267",
+  "name": "新新街道",
+  "parentDistrictAdcode": "330802",
+  "center": [
+   118.89569,
+   28.94049
+  ],
+  "radiusMeters": 3000
+ }
+]

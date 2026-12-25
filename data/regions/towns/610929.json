@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "61092950",
+  "name": "仓上镇",
+  "parentDistrictAdcode": "610929",
+  "center": [
+   109.76105,
+   32.80372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092951",
+  "name": "冷水镇",
+  "parentDistrictAdcode": "610929",
+  "center": [
+   109.8813,
+   32.8982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092952",
+  "name": "西营镇",
+  "parentDistrictAdcode": "610929",
+  "center": [
+   109.76289,
+   32.74475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092953",
+  "name": "中厂镇",
+  "parentDistrictAdcode": "610929",
+  "center": [
+   110.1032,
+   32.78396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092954",
+  "name": "麻虎镇",
+  "parentDistrictAdcode": "610929",
+  "center": [
+   110.01421,
+   32.86198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092955",
+  "name": "双丰镇",
+  "parentDistrictAdcode": "610929",
+  "center": [
+   109.75762,
+   32.69083
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092956",
+  "name": "构朳镇",
+  "parentDistrictAdcode": "610929",
+  "center": [
+   110.04498,
+   32.7362
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092957",
+  "name": "茅坪镇",
+  "parentDistrictAdcode": "610929",
+  "center": [
+   109.9289,
+   32.70489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092958",
+  "name": "卡子镇",
+  "parentDistrictAdcode": "610929",
+  "center": [
+   110.01592,
+   32.62346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092959",
+  "name": "宋家镇",
+  "parentDistrictAdcode": "610929",
+  "center": [
+   109.83007,
+   32.66515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61092960",
+  "name": "城关镇",
+  "parentDistrictAdcode": "610929",
+  "center": [
+   110.11535,
+   32.80106
+  ],
+  "radiusMeters": 3000
+ }
+]

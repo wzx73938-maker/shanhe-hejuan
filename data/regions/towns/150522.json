@@ -1,0 +1,232 @@
+[
+ {
+  "adcode": "15052250",
+  "name": "甘旗卡镇 ᠭᠠᠨᠵᠤᠭ᠎ᠠ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   122.36844,
+   42.95043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052251",
+  "name": "查日苏镇 ᠴᠠᠷᠠᠰᠤ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   123.49884,
+   43.1281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052252",
+  "name": "金宝屯镇 ᠵᠢᠨ ᠪᠣᠣ ᠲᠦᠨ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   123.56615,
+   43.38
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052253",
+  "name": "常胜镇 ᠴᠠᠩ ᠱᠧᠩ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   122.74016,
+   42.85022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052254",
+  "name": "乌兰敖道渔场 ᠤᠯᠠᠭᠠᠨ᠌ᠣ᠋ᠳᠤ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   122.71553,
+   43.61692
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052255",
+  "name": "茂道吐苏木 ᠮᠣᠳᠣᠲᠤ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   122.97147,
+   43.63372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052256",
+  "name": "巴嘎塔拉苏木 ᠪᠠᠭᠠᠲᠠᠯ᠎ᠠ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   122.24615,
+   43.2359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052257",
+  "name": "双胜镇 ᠱᠤᠸᠠᠩ ᠱᠧᠩ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   123.62004,
+   43.18154
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052258",
+  "name": "努古斯台镇 ᠨᠤᠭᠤᠰᠤᠲᠠᠢ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   122.23915,
+   43.35391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052259",
+  "name": "巴彦毛都苏木 ᠪᠠᠶᠠᠨᠮᠣᠳᠣ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   121.81986,
+   43.24306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052260",
+  "name": "朝鲁吐镇 ᠴᠢᠯᠠᠭᠤᠲᠤ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   121.86607,
+   43.1503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052261",
+  "name": "阿古拉镇 ᠠᠭᠤᠯᠠ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   122.63468,
+   43.30725
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052262",
+  "name": "阿都沁苏木 ᠠᠳᠤᠭᠤᠴᠢᠨ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   123.0731,
+   43.37449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052263",
+  "name": "散都苏木 ᠰᠤᠨᠳᠤᠤ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   122.98904,
+   42.8086
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052264",
+  "name": "海鲁吐镇 ᠬᠠᠯᠢᠭᠤᠲᠤ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   123.21925,
+   43.18373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052265",
+  "name": "吉尔嘎朗镇 ᠵᠢᠷᠭᠠᠯᠠᠩ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   122.91828,
+   43.10289
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052266",
+  "name": "孟根达坝牧场 ᠮᠥᠩᠭᠥᠨ ᠳᠠᠪᠠᠭ᠎ᠠ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   122.51466,
+   42.91578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052267",
+  "name": "查金台牧场 ᠱᠠᠵᠠᠩᠲᠠᠢ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   122.15406,
+   43.3741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052268",
+  "name": "哈日乌苏种畜场 ᠬᠠᠷᠠᠤ᠋ᠰᠤ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   122.58683,
+   43.14101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052269",
+  "name": "金宝屯林场 ᠵᠢᠨ ᠪᠣᠣ ᠲᠦᠨ ᠣᠢ ᠲᠠᠯᠠᠪᠠᠢ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   123.55456,
+   43.37666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052270",
+  "name": "朝鲁吐林场 ᠴᠢᠯᠠᠭᠤᠲᠤ ᠣᠢ ᠶᠢᠨ ᠲᠠᠯᠠᠪᠠᠢ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   121.66516,
+   43.3726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052271",
+  "name": "伊胡塔林场 ᠶᠡᠬᠡᠲᠠᠯ᠎ᠠ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   122.24658,
+   43.12681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15052272",
+  "name": "乌旦塔拉林场 ᠤᠳᠠᠨᠲᠠᠯ᠎ᠠ",
+  "parentDistrictAdcode": "150522",
+  "center": [
+   122.7699,
+   43.0007
+  ],
+  "radiusMeters": 3000
+ }
+]

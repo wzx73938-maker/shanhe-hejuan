@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "36110250",
+  "name": "沙溪镇",
+  "parentDistrictAdcode": "361102",
+  "center": [
+   118.10487,
+   28.57523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110251",
+  "name": "秦峰镇",
+  "parentDistrictAdcode": "361102",
+  "center": [
+   118.11693,
+   28.53107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110252",
+  "name": "灵溪街道",
+  "parentDistrictAdcode": "361102",
+  "center": [
+   118.04744,
+   28.49388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110253",
+  "name": "水南街道",
+  "parentDistrictAdcode": "361102",
+  "center": [
+   117.97657,
+   28.43246
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110254",
+  "name": "东市街道",
+  "parentDistrictAdcode": "361102",
+  "center": [
+   117.98079,
+   28.45629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110255",
+  "name": "西市街道",
+  "parentDistrictAdcode": "361102",
+  "center": [
+   117.96031,
+   28.45702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110256",
+  "name": "茅家岭街道",
+  "parentDistrictAdcode": "361102",
+  "center": [
+   117.9618,
+   28.42276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110257",
+  "name": "北门街道",
+  "parentDistrictAdcode": "361102",
+  "center": [
+   117.97198,
+   28.4536
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36110258",
+  "name": "朝阳镇",
+  "parentDistrictAdcode": "361102",
+  "center": [
+   118.01543,
+   28.41315
+  ],
+  "radiusMeters": 3000
+ }
+]

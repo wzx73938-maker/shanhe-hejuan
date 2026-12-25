@@ -1,0 +1,42 @@
+[
+ {
+  "adcode": "15062350",
+  "name": "上海庙镇 ᠱᠠᠩᠬᠠᠢ ᠶ᠋ᠢᠨ ᠰᠦᠮ᠎ᠡ",
+  "parentDistrictAdcode": "150623",
+  "center": [
+   106.66838,
+   38.35694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062351",
+  "name": "城川镇 ᠪᠣᠷᠤᠪᠠᠯᠠᠭᠠᠰᠤ",
+  "parentDistrictAdcode": "150623",
+  "center": [
+   108.3069,
+   37.70034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062352",
+  "name": "昂素镇 ᠨᠠᠩᠰᠤ",
+  "parentDistrictAdcode": "150623",
+  "center": [
+   108.06878,
+   38.23467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15062353",
+  "name": "敖勒召其镇 ᠣᠯᠵᠠᠴᠢ",
+  "parentDistrictAdcode": "150623",
+  "center": [
+   107.48715,
+   38.18349
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "41092650",
+  "name": "城关镇",
+  "parentDistrictAdcode": "410926",
+  "center": [
+   115.49661,
+   35.90375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092651",
+  "name": "濮城镇",
+  "parentDistrictAdcode": "410926",
+  "center": [
+   115.38216,
+   35.7202
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092652",
+  "name": "张庄镇",
+  "parentDistrictAdcode": "410926",
+  "center": [
+   115.67659,
+   35.83955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092653",
+  "name": "白衣阁镇",
+  "parentDistrictAdcode": "410926",
+  "center": [
+   115.49073,
+   35.82225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092654",
+  "name": "王楼镇",
+  "parentDistrictAdcode": "410926",
+  "center": [
+   115.40673,
+   35.78243
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092655",
+  "name": "颜村铺乡",
+  "parentDistrictAdcode": "410926",
+  "center": [
+   115.57357,
+   35.8865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092656",
+  "name": "陆集乡",
+  "parentDistrictAdcode": "410926",
+  "center": [
+   115.63052,
+   35.78358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092657",
+  "name": "陈庄镇",
+  "parentDistrictAdcode": "410926",
+  "center": [
+   115.55077,
+   35.77699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092658",
+  "name": "高码头镇",
+  "parentDistrictAdcode": "410926",
+  "center": [
+   115.6781,
+   35.87335
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092659",
+  "name": "杨集乡",
+  "parentDistrictAdcode": "410926",
+  "center": [
+   115.50442,
+   35.75588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092660",
+  "name": "龙王庄镇",
+  "parentDistrictAdcode": "410926",
+  "center": [
+   115.59413,
+   35.82434
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41092661",
+  "name": "辛庄镇",
+  "parentDistrictAdcode": "410926",
+  "center": [
+   115.43347,
+   35.6875
+  ],
+  "radiusMeters": 3000
+ }
+]

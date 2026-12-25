@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "22240150",
+  "name": "朝阳川镇 조양천진",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.37058,
+   42.88215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240151",
+  "name": "三道湾镇 삼도만진",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.17674,
+   43.16095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240152",
+  "name": "依兰镇 의란진",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.49254,
+   42.95864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240153",
+  "name": "北山街道 북산가두",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.51925,
+   42.92681
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240154",
+  "name": "公园街道 공원가두",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.4854,
+   42.90702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240155",
+  "name": "河南街道 하남가두",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.48306,
+   42.89513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240156",
+  "name": "建工街道 건공가두",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.5211,
+   42.89114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240157",
+  "name": "进学街道 진학가두",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.52199,
+   42.90153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240158",
+  "name": "新兴街道 신흥가두",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.50294,
+   42.93304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240159",
+  "name": "延吉高新技术产业开发区 연길고신기술산업개발구",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.5596,
+   42.89912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240160",
+  "name": "空港区 공항구",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.37708,
+   42.9163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240161",
+  "name": "铁南 철남",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.50905,
+   42.88372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240162",
+  "name": "兴安 흥안",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.50251,
+   42.94152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240163",
+  "name": "公园 공원",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.50076,
+   42.90773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240164",
+  "name": "河南 하남",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.50915,
+   42.89378
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240165",
+  "name": "西部新城",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.42532,
+   42.89751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240166",
+  "name": "北大 북대",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.51602,
+   42.9265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240167",
+  "name": "延西 연서",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.47079,
+   42.903
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240168",
+  "name": "公新 공신",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.48829,
+   42.90299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240169",
+  "name": "发展 발전",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.49599,
+   42.92418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240170",
+  "name": "中心 중심",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.50936,
+   42.90688
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240171",
+  "name": "延东 연동",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.53417,
+   42.90864
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240172",
+  "name": "金达莱",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.46353,
+   42.89401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22240173",
+  "name": "延大 연대",
+  "parentDistrictAdcode": "222401",
+  "center": [
+   129.48816,
+   42.90787
+  ],
+  "radiusMeters": 3000
+ }
+]

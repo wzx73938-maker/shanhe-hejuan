@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "33020550",
+  "name": "庄桥街道",
+  "parentDistrictAdcode": "330205",
+  "center": [
+   121.54723,
+   29.9236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020551",
+  "name": "孔浦街道",
+  "parentDistrictAdcode": "330205",
+  "center": [
+   121.5879,
+   29.90189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020552",
+  "name": "文教街道",
+  "parentDistrictAdcode": "330205",
+  "center": [
+   121.54153,
+   29.89941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020553",
+  "name": "外滩街道",
+  "parentDistrictAdcode": "330205",
+  "center": [
+   121.56723,
+   29.88782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020554",
+  "name": "甬江街道",
+  "parentDistrictAdcode": "330205",
+  "center": [
+   121.57808,
+   29.90097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020555",
+  "name": "慈城镇",
+  "parentDistrictAdcode": "330205",
+  "center": [
+   121.44966,
+   29.97825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020556",
+  "name": "洪塘街道",
+  "parentDistrictAdcode": "330205",
+  "center": [
+   121.50867,
+   29.94416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33020557",
+  "name": "前江街道",
+  "parentDistrictAdcode": "330205",
+  "center": [
+   121.47113,
+   29.94479
+  ],
+  "radiusMeters": 3000
+ }
+]

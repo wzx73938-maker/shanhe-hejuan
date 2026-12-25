@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "51333150",
+  "name": "阿察镇",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   99.57778,
+   31.04044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333151",
+  "name": "安孜乡",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   99.36632,
+   31.12366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333152",
+  "name": "登龙乡",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   99.13883,
+   31.54836
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333153",
+  "name": "盖玉镇",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   99.03858,
+   30.77275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333154",
+  "name": "河坡镇",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   98.95466,
+   31.37759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333155",
+  "name": "建设镇",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   98.82391,
+   31.21174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333156",
+  "name": "金沙乡",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   98.77767,
+   31.24689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333157",
+  "name": "辽西乡",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   99.59169,
+   31.28775
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333158",
+  "name": "麻邛乡",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   99.5836,
+   31.14461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333159",
+  "name": "麻绒乡",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   99.27394,
+   31.04193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333160",
+  "name": "纳塔乡",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   99.63027,
+   30.89853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333161",
+  "name": "热加乡",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   99.09448,
+   31.38391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333162",
+  "name": "绒盖乡",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   98.88716,
+   31.12019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333163",
+  "name": "沙马乡",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   99.18557,
+   30.58829
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333164",
+  "name": "赠科乡",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   99.29659,
+   31.48068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51333165",
+  "name": "章都乡",
+  "parentDistrictAdcode": "513331",
+  "center": [
+   99.01673,
+   31.12029
+  ],
+  "radiusMeters": 3000
+ }
+]

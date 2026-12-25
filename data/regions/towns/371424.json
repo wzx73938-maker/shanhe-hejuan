@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "37142450",
+  "name": "临南镇",
+  "parentDistrictAdcode": "371424",
+  "center": [
+   116.88045,
+   37.07446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142451",
+  "name": "林子镇",
+  "parentDistrictAdcode": "371424",
+  "center": [
+   116.88184,
+   37.3063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142452",
+  "name": "孟寺镇",
+  "parentDistrictAdcode": "371424",
+  "center": [
+   117.00699,
+   37.20515
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142453",
+  "name": "宿安乡",
+  "parentDistrictAdcode": "371424",
+  "center": [
+   116.9594,
+   37.27814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142454",
+  "name": "理合务镇",
+  "parentDistrictAdcode": "371424",
+  "center": [
+   116.96421,
+   37.36286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142455",
+  "name": "翟家镇",
+  "parentDistrictAdcode": "371424",
+  "center": [
+   116.91264,
+   37.38759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142456",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "371424",
+  "center": [
+   116.769,
+   37.07605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142457",
+  "name": "德平镇",
+  "parentDistrictAdcode": "371424",
+  "center": [
+   116.96219,
+   37.46507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142458",
+  "name": "临邑镇",
+  "parentDistrictAdcode": "371424",
+  "center": [
+   116.8708,
+   37.21338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142459",
+  "name": "临盘街道",
+  "parentDistrictAdcode": "371424",
+  "center": [
+   116.77863,
+   37.19789
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142460",
+  "name": "恒源街道",
+  "parentDistrictAdcode": "371424",
+  "center": [
+   116.83726,
+   37.19344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37142461",
+  "name": "邢侗街道",
+  "parentDistrictAdcode": "371424",
+  "center": [
+   116.87763,
+   37.18551
+  ],
+  "radiusMeters": 3000
+ }
+]

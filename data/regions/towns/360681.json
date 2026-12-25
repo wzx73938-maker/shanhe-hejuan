@@ -1,0 +1,372 @@
+[
+ {
+  "adcode": "36068150",
+  "name": "白田乡",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.25834,
+   28.50854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068151",
+  "name": "耳口乡",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.15239,
+   27.95408
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068152",
+  "name": "河潭镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.30131,
+   28.36493
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068153",
+  "name": "鸿塘镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.02173,
+   28.35491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068154",
+  "name": "金屯镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.22745,
+   28.12005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068155",
+  "name": "冷水镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.18616,
+   27.90728
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068156",
+  "name": "龙虎山镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   116.98086,
+   28.12009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068157",
+  "name": "彭湾乡",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.12883,
+   28.09251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068158",
+  "name": "上清镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.03949,
+   28.04293
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068159",
+  "name": "泗沥镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.20924,
+   28.3807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068160",
+  "name": "塘湾镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.22755,
+   28.07304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068161",
+  "name": "文坊镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.34592,
+   28.03679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068162",
+  "name": "天禄镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.00827,
+   28.16438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068163",
+  "name": "樟坪乡",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.42945,
+   27.99043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068164",
+  "name": "志光镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.08061,
+   28.35898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068165",
+  "name": "周坊镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.14602,
+   28.49606
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068166",
+  "name": "罗河镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.16883,
+   28.21762
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068167",
+  "name": "西窑",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.40445,
+   28.06685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068168",
+  "name": "雷溪镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.20963,
+   28.20157
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068169",
+  "name": "江北街道",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.04946,
+   28.29737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068170",
+  "name": "花园街道",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.24283,
+   28.29027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068171",
+  "name": "雄石街道",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.21033,
+   28.28044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068172",
+  "name": "东门街道",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.2168,
+   28.28415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068173",
+  "name": "滨江镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.1823,
+   28.28308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068174",
+  "name": "流口镇",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.25136,
+   28.27406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068175",
+  "name": "贵溪市工业园区",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.17444,
+   28.2687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068176",
+  "name": "上清林场",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.09001,
+   28.06592
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068177",
+  "name": "三县岭林场",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.25498,
+   28.60174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068178",
+  "name": "冷水林场",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.25467,
+   27.91062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068179",
+  "name": "耳口林场",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.09877,
+   27.94666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068180",
+  "name": "双圳林场",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.35707,
+   27.90921
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068181",
+  "name": "西窑林场",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.45196,
+   28.0599
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068182",
+  "name": "河潭埠垦殖场",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.30413,
+   28.43022
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068183",
+  "name": "高公",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.25875,
+   28.10286
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068184",
+  "name": "盛源",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.24263,
+   28.19051
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068185",
+  "name": "罗河",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.18009,
+   28.20621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "36068186",
+  "name": "双圳",
+  "parentDistrictAdcode": "360681",
+  "center": [
+   117.41414,
+   27.94416
+  ],
+  "radiusMeters": 3000
+ }
+]

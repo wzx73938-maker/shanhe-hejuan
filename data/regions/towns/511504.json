@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "51150450",
+  "name": "安边镇",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.4343,
+   28.63461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150451",
+  "name": "柏溪街道",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.53565,
+   28.69238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150452",
+  "name": "凤仪乡",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.34133,
+   28.35326
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150453",
+  "name": "复龙",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.39753,
+   28.51456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150454",
+  "name": "高场镇",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.40234,
+   28.79507
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150455",
+  "name": "观音镇",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.39712,
+   29.0937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150456",
+  "name": "横江镇",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.35547,
+   28.55296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150457",
+  "name": "合什镇",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.3357,
+   29.21184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150458",
+  "name": "蕨溪镇",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.26385,
+   28.92094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150459",
+  "name": "樟海镇",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.43573,
+   28.88018
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150460",
+  "name": "柳嘉镇",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.28577,
+   29.17123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150461",
+  "name": "龙池乡",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.14378,
+   28.96977
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150462",
+  "name": "泥溪镇",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.24168,
+   29.01968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150463",
+  "name": "普安",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.52403,
+   28.68096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150464",
+  "name": "商州镇",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.06734,
+   28.85588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150465",
+  "name": "双龙镇",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.34738,
+   28.44877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150466",
+  "name": "喜捷",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.50619,
+   28.77315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150467",
+  "name": "南广镇",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.69565,
+   28.71177
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150468",
+  "name": "赵场街道",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.59127,
+   28.68708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51150469",
+  "name": "南岸街道",
+  "parentDistrictAdcode": "511504",
+  "center": [
+   104.63542,
+   28.76024
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "42130350",
+  "name": "何店镇",
+  "parentDistrictAdcode": "421303",
+  "center": [
+   113.33174,
+   31.58834
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42130351",
+  "name": "洛阳镇",
+  "parentDistrictAdcode": "421303",
+  "center": [
+   113.43428,
+   31.46814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42130352",
+  "name": "万店镇",
+  "parentDistrictAdcode": "421303",
+  "center": [
+   113.50229,
+   31.83318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42130353",
+  "name": "府河镇",
+  "parentDistrictAdcode": "421303",
+  "center": [
+   113.57451,
+   31.51371
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42130354",
+  "name": "淅河镇",
+  "parentDistrictAdcode": "421303",
+  "center": [
+   113.47636,
+   31.68372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42130355",
+  "name": "涢水街道",
+  "parentDistrictAdcode": "421303",
+  "center": [
+   113.38243,
+   31.6767
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42130356",
+  "name": "南郊街道",
+  "parentDistrictAdcode": "421303",
+  "center": [
+   113.35562,
+   31.71193
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42130357",
+  "name": "东城街道",
+  "parentDistrictAdcode": "421303",
+  "center": [
+   113.38738,
+   31.72165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42130358",
+  "name": "北郊街道",
+  "parentDistrictAdcode": "421303",
+  "center": [
+   113.38113,
+   31.73092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42130359",
+  "name": "西城街道",
+  "parentDistrictAdcode": "421303",
+  "center": [
+   113.36303,
+   31.72413
+  ],
+  "radiusMeters": 3000
+ }
+]

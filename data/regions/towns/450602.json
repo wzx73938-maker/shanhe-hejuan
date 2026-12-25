@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "45060250",
+  "name": "公车新城",
+  "parentDistrictAdcode": "450602",
+  "center": [
+   108.39643,
+   21.69093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060251",
+  "name": "光坡镇",
+  "parentDistrictAdcode": "450602",
+  "center": [
+   108.49176,
+   21.65224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060252",
+  "name": "大西南临港工业园",
+  "parentDistrictAdcode": "450602",
+  "center": [
+   108.43654,
+   21.67919
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060253",
+  "name": "企沙镇",
+  "parentDistrictAdcode": "450602",
+  "center": [
+   108.47247,
+   21.57897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060254",
+  "name": "沙潭江街道",
+  "parentDistrictAdcode": "450602",
+  "center": [
+   108.37549,
+   21.69003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060255",
+  "name": "王府街道",
+  "parentDistrictAdcode": "450602",
+  "center": [
+   108.45181,
+   21.69134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060256",
+  "name": "渔洲坪街道",
+  "parentDistrictAdcode": "450602",
+  "center": [
+   108.37629,
+   21.65216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060257",
+  "name": "白沙𬇕街道",
+  "parentDistrictAdcode": "450602",
+  "center": [
+   108.34407,
+   21.61207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "45060258",
+  "name": "行政中心区",
+  "parentDistrictAdcode": "450602",
+  "center": [
+   108.36303,
+   21.69985
+  ],
+  "radiusMeters": 3000
+ }
+]

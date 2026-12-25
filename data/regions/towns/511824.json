@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51182450",
+  "name": "回隆镇",
+  "parentDistrictAdcode": "511824",
+  "center": [
+   102.41299,
+   29.16158
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182451",
+  "name": "永和乡",
+  "parentDistrictAdcode": "511824",
+  "center": [
+   102.43634,
+   29.24715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182452",
+  "name": "王岗坪彝族藏族乡",
+  "parentDistrictAdcode": "511824",
+  "center": [
+   102.23678,
+   29.42908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182453",
+  "name": "迎政乡",
+  "parentDistrictAdcode": "511824",
+  "center": [
+   102.44543,
+   29.26107
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182454",
+  "name": "擦罗彝族乡",
+  "parentDistrictAdcode": "511824",
+  "center": [
+   102.34287,
+   29.13245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182455",
+  "name": "先锋",
+  "parentDistrictAdcode": "511824",
+  "center": [
+   102.27676,
+   29.27784
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182456",
+  "name": "安顺场镇",
+  "parentDistrictAdcode": "511824",
+  "center": [
+   102.28425,
+   29.27216
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182457",
+  "name": "宰羊",
+  "parentDistrictAdcode": "511824",
+  "center": [
+   102.45581,
+   29.27517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182458",
+  "name": "美罗镇",
+  "parentDistrictAdcode": "511824",
+  "center": [
+   102.44668,
+   29.29715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182459",
+  "name": "蟹螺藏族乡",
+  "parentDistrictAdcode": "511824",
+  "center": [
+   102.23705,
+   29.2386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182460",
+  "name": "丰乐乡",
+  "parentDistrictAdcode": "511824",
+  "center": [
+   102.53779,
+   29.31505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182461",
+  "name": "草科藏族乡",
+  "parentDistrictAdcode": "511824",
+  "center": [
+   102.12103,
+   29.3968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182462",
+  "name": "新民藏族彝族乡",
+  "parentDistrictAdcode": "511824",
+  "center": [
+   102.23909,
+   29.36047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182463",
+  "name": "栗子坪彝族乡",
+  "parentDistrictAdcode": "511824",
+  "center": [
+   102.30127,
+   28.9954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51182464",
+  "name": "新棉街道",
+  "parentDistrictAdcode": "511824",
+  "center": [
+   102.36012,
+   29.22829
+  ],
+  "radiusMeters": 3000
+ }
+]

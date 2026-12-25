@@ -1,0 +1,322 @@
+[
+ {
+  "adcode": "32041250",
+  "name": "湟里镇",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.7166,
+   31.63758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041251",
+  "name": "嘉泽镇",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.78762,
+   31.68528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041252",
+  "name": "遥观镇",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   120.03396,
+   31.70014
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041253",
+  "name": "前黄镇",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.95708,
+   31.59024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041254",
+  "name": "洛阳镇",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   120.07653,
+   31.64561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041255",
+  "name": "常州科教城",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.96054,
+   31.68316
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041256",
+  "name": "湖塘镇",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.94804,
+   31.72691
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041257",
+  "name": "横山桥镇",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   120.11326,
+   31.76297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041258",
+  "name": "牛塘镇",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.90026,
+   31.73192
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041259",
+  "name": "南夏墅街道",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.94011,
+   31.63005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041260",
+  "name": "礼嘉镇",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   120.00987,
+   31.63184
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041261",
+  "name": "戚墅堰街道",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   120.06115,
+   31.71955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041262",
+  "name": "丁堰街道",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   120.02903,
+   31.74066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041263",
+  "name": "潞城街道",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   120.0494,
+   31.76852
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041264",
+  "name": "武进国家高新技术产业开发区",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.96276,
+   31.65709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041265",
+  "name": "武进综合保税区",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.92301,
+   31.6432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041266",
+  "name": "横林镇",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   120.10077,
+   31.69798
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041267",
+  "name": "西湖街道",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.84897,
+   31.70544
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041268",
+  "name": "江苏武进经济开发区",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.85844,
+   31.70414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041269",
+  "name": "雪堰镇",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   120.10267,
+   31.51038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041270",
+  "name": "常州太湖湾旅游度假区",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   120.06081,
+   31.49147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041271",
+  "name": "武进水产养殖场",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.86455,
+   31.58124
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041272",
+  "name": "常州经济开发区",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   120.0484,
+   31.75659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041273",
+  "name": "漕桥",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.97865,
+   31.51854
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041274",
+  "name": "夏溪",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.75456,
+   31.70851
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041275",
+  "name": "东安",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.73425,
+   31.59354
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041276",
+  "name": "寨桥",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.8969,
+   31.57818
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041277",
+  "name": "鸣凰",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.93048,
+   31.67446
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041278",
+  "name": "马杭",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.98602,
+   31.7126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041279",
+  "name": "潘家",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   120.05267,
+   31.52297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041280",
+  "name": "芙蓉",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   120.15788,
+   31.77263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32041281",
+  "name": "夏溪良种繁育场",
+  "parentDistrictAdcode": "320412",
+  "center": [
+   119.76304,
+   31.72864
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "32080450",
+  "name": "徐溜镇",
+  "parentDistrictAdcode": "320804",
+  "center": [
+   118.92376,
+   33.83832
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32080451",
+  "name": "丁集镇",
+  "parentDistrictAdcode": "320804",
+  "center": [
+   118.95644,
+   33.75333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32080452",
+  "name": "三树镇",
+  "parentDistrictAdcode": "320804",
+  "center": [
+   118.86048,
+   33.64295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32080453",
+  "name": "渔沟镇",
+  "parentDistrictAdcode": "320804",
+  "center": [
+   118.89906,
+   33.70005
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32080454",
+  "name": "高家堰镇",
+  "parentDistrictAdcode": "320804",
+  "center": [
+   118.8811,
+   33.42369
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32080455",
+  "name": "王家营街道",
+  "parentDistrictAdcode": "320804",
+  "center": [
+   118.99864,
+   33.62457
+  ],
+  "radiusMeters": 3000
+ }
+]

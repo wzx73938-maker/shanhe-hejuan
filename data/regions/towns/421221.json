@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "42122150",
+  "name": "簰洲湾镇",
+  "parentDistrictAdcode": "421221",
+  "center": [
+   113.93317,
+   30.20673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122151",
+  "name": "高铁岭镇",
+  "parentDistrictAdcode": "421221",
+  "center": [
+   113.80079,
+   29.85968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122152",
+  "name": "陆溪镇",
+  "parentDistrictAdcode": "421221",
+  "center": [
+   113.68877,
+   29.91319
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122153",
+  "name": "潘家湾镇",
+  "parentDistrictAdcode": "421221",
+  "center": [
+   114.09195,
+   30.08146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122154",
+  "name": "新街镇",
+  "parentDistrictAdcode": "421221",
+  "center": [
+   113.99934,
+   30.01172
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122155",
+  "name": "渡普镇",
+  "parentDistrictAdcode": "421221",
+  "center": [
+   114.12458,
+   30.05379
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122156",
+  "name": "鱼岳镇",
+  "parentDistrictAdcode": "421221",
+  "center": [
+   113.90443,
+   29.97382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122157",
+  "name": "官桥镇",
+  "parentDistrictAdcode": "421221",
+  "center": [
+   113.95142,
+   29.91805
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42122158",
+  "name": "头墩农场",
+  "parentDistrictAdcode": "421221",
+  "center": [
+   114.09178,
+   30.07493
+  ],
+  "radiusMeters": 3000
+ }
+]

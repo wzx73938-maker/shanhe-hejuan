@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "44070350",
+  "name": "棠下镇",
+  "parentDistrictAdcode": "440703",
+  "center": [
+   113.03088,
+   22.68128
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070351",
+  "name": "荷塘镇",
+  "parentDistrictAdcode": "440703",
+  "center": [
+   113.1366,
+   22.65305
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070352",
+  "name": "潮连街道",
+  "parentDistrictAdcode": "440703",
+  "center": [
+   113.12201,
+   22.62363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070353",
+  "name": "白沙街道",
+  "parentDistrictAdcode": "440703",
+  "center": [
+   113.07739,
+   22.57163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070354",
+  "name": "环市街道",
+  "parentDistrictAdcode": "440703",
+  "center": [
+   113.0695,
+   22.62091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "44070355",
+  "name": "杜阮镇",
+  "parentDistrictAdcode": "440703",
+  "center": [
+   113.0126,
+   22.60423
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "15092950",
+  "name": "查干补力格苏木",
+  "parentDistrictAdcode": "150929",
+  "center": [
+   111.7785,
+   41.68746
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092951",
+  "name": "红格尔苏木",
+  "parentDistrictAdcode": "150929",
+  "center": [
+   111.53799,
+   42.0427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092952",
+  "name": "吉生太镇",
+  "parentDistrictAdcode": "150929",
+  "center": [
+   111.50438,
+   41.74004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092953",
+  "name": "乌兰花镇",
+  "parentDistrictAdcode": "150929",
+  "center": [
+   111.69099,
+   41.53095
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092954",
+  "name": "库伦图镇",
+  "parentDistrictAdcode": "150929",
+  "center": [
+   111.98487,
+   41.61344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092955",
+  "name": "大黑河乡",
+  "parentDistrictAdcode": "150929",
+  "center": [
+   111.53816,
+   41.49217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092956",
+  "name": "供济堂镇",
+  "parentDistrictAdcode": "150929",
+  "center": [
+   112.31401,
+   41.82324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092957",
+  "name": "忽鸡图乡",
+  "parentDistrictAdcode": "150929",
+  "center": [
+   111.87333,
+   41.56015
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092958",
+  "name": "江岸苏木",
+  "parentDistrictAdcode": "150929",
+  "center": [
+   111.12155,
+   42.57696
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092959",
+  "name": "白音朝克图镇",
+  "parentDistrictAdcode": "150929",
+  "center": [
+   112.515,
+   42.20804
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092960",
+  "name": "巴音敖包苏木",
+  "parentDistrictAdcode": "150929",
+  "center": [
+   111.04927,
+   42.4259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092961",
+  "name": "东八号乡",
+  "parentDistrictAdcode": "150929",
+  "center": [
+   111.70692,
+   41.33512
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15092962",
+  "name": "脑木更苏木",
+  "parentDistrictAdcode": "150929",
+  "center": [
+   111.43912,
+   42.72914
+  ],
+  "radiusMeters": 3000
+ }
+]

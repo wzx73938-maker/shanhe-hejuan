@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "62100250",
+  "name": "肖金镇",
+  "parentDistrictAdcode": "621002",
+  "center": [
+   107.65095,
+   35.58479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62100251",
+  "name": "彭原镇",
+  "parentDistrictAdcode": "621002",
+  "center": [
+   107.61507,
+   35.80933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62100252",
+  "name": "显胜乡",
+  "parentDistrictAdcode": "621002",
+  "center": [
+   107.66613,
+   35.49785
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62100253",
+  "name": "解放路街道",
+  "parentDistrictAdcode": "621002",
+  "center": [
+   107.64417,
+   35.748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62100254",
+  "name": "董志镇",
+  "parentDistrictAdcode": "621002",
+  "center": [
+   107.65037,
+   35.66288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62100255",
+  "name": "后官寨镇",
+  "parentDistrictAdcode": "621002",
+  "center": [
+   107.62077,
+   35.72969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62100256",
+  "name": "兰州路街道",
+  "parentDistrictAdcode": "621002",
+  "center": [
+   107.64222,
+   35.71372
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62100257",
+  "name": "什社乡",
+  "parentDistrictAdcode": "621002",
+  "center": [
+   107.82427,
+   35.65703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62100258",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "621002",
+  "center": [
+   107.6731,
+   35.72509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62100259",
+  "name": "安定路街道",
+  "parentDistrictAdcode": "621002",
+  "center": [
+   107.63431,
+   35.72955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62100260",
+  "name": "朔州路街道",
+  "parentDistrictAdcode": "621002",
+  "center": [
+   107.64726,
+   35.70956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62100261",
+  "name": "石油路街道",
+  "parentDistrictAdcode": "621002",
+  "center": [
+   107.64935,
+   35.6951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62100262",
+  "name": "学院路街道",
+  "parentDistrictAdcode": "621002",
+  "center": [
+   107.68052,
+   35.7314
+  ],
+  "radiusMeters": 3000
+ }
+]

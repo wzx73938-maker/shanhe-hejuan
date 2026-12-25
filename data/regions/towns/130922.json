@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13092250",
+  "name": "金牛镇",
+  "parentDistrictAdcode": "130922",
+  "center": [
+   117.03351,
+   38.58773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092251",
+  "name": "马厂镇",
+  "parentDistrictAdcode": "130922",
+  "center": [
+   116.88125,
+   38.65828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092252",
+  "name": "流河镇",
+  "parentDistrictAdcode": "130922",
+  "center": [
+   116.85576,
+   38.69168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092253",
+  "name": "曹寺镇",
+  "parentDistrictAdcode": "130922",
+  "center": [
+   116.70999,
+   38.53332
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092254",
+  "name": "上伍乡",
+  "parentDistrictAdcode": "130922",
+  "center": [
+   116.91944,
+   38.51715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092255",
+  "name": "陈嘴乡",
+  "parentDistrictAdcode": "130922",
+  "center": [
+   116.88143,
+   38.46215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092256",
+  "name": "新兴镇",
+  "parentDistrictAdcode": "130922",
+  "center": [
+   116.78145,
+   38.43719
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092257",
+  "name": "木门店镇",
+  "parentDistrictAdcode": "130922",
+  "center": [
+   116.74698,
+   38.47123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092258",
+  "name": "盘古镇",
+  "parentDistrictAdcode": "130922",
+  "center": [
+   116.7961,
+   38.52642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13092259",
+  "name": "清州镇",
+  "parentDistrictAdcode": "130922",
+  "center": [
+   116.83189,
+   38.57527
+  ],
+  "radiusMeters": 3000
+ }
+]

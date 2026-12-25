@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "65402350",
+  "name": "清水河镇 چىڭسىخوزا",
+  "parentDistrictAdcode": "654023",
+  "center": [
+   80.75792,
+   44.1883
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402351",
+  "name": "惠远镇 كۈرە",
+  "parentDistrictAdcode": "654023",
+  "center": [
+   80.90825,
+   43.99341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402352",
+  "name": "大西沟乡 داشىگۇ",
+  "parentDistrictAdcode": "654023",
+  "center": [
+   80.77543,
+   44.31925
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402353",
+  "name": "芦草沟镇 لۇسىگۇڭ",
+  "parentDistrictAdcode": "654023",
+  "center": [
+   80.85522,
+   44.23697
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402354",
+  "name": "三宫回族乡 سەنگۇڭ",
+  "parentDistrictAdcode": "654023",
+  "center": [
+   80.82542,
+   44.14114
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402355",
+  "name": "萨尔布拉克镇 ساربۇلاق",
+  "parentDistrictAdcode": "654023",
+  "center": [
+   81.04497,
+   44.21281
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402356",
+  "name": "后三宫镇",
+  "parentDistrictAdcode": "654023",
+  "center": [
+   80.7763,
+   44.14514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402357",
+  "name": "兰干镇 لەڭگەر",
+  "parentDistrictAdcode": "654023",
+  "center": [
+   80.85748,
+   44.04482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402358",
+  "name": "三道河乡 سەندوخوزا",
+  "parentDistrictAdcode": "654023",
+  "center": [
+   80.79833,
+   44.04472
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402359",
+  "name": "水定镇 سۈيدۈڭ",
+  "parentDistrictAdcode": "654023",
+  "center": [
+   80.87773,
+   44.05265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402360",
+  "name": "良种繁育中心 ئۇرۇقچىلىق يېتىشتۈرۈش مەركىزى",
+  "parentDistrictAdcode": "654023",
+  "center": [
+   80.78859,
+   44.0748
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402361",
+  "name": "果子沟牧场",
+  "parentDistrictAdcode": "654023",
+  "center": [
+   80.94077,
+   44.31856
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65402362",
+  "name": "霍城经济开发区",
+  "parentDistrictAdcode": "654023",
+  "center": [
+   80.75205,
+   44.17775
+  ],
+  "radiusMeters": 3000
+ }
+]

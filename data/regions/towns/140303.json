@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "14030350",
+  "name": "蔡洼街道",
+  "parentDistrictAdcode": "140303",
+  "center": [
+   113.5392,
+   37.87117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14030351",
+  "name": "平潭街街道",
+  "parentDistrictAdcode": "140303",
+  "center": [
+   113.56315,
+   37.86651
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14030352",
+  "name": "桥头街道",
+  "parentDistrictAdcode": "140303",
+  "center": [
+   113.54491,
+   37.87501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14030353",
+  "name": "赛鱼街道",
+  "parentDistrictAdcode": "140303",
+  "center": [
+   113.51386,
+   37.87875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14030354",
+  "name": "沙坪街道",
+  "parentDistrictAdcode": "140303",
+  "center": [
+   113.51581,
+   37.89539
+  ],
+  "radiusMeters": 3000
+ }
+]

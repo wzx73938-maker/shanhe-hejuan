@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "61070250",
+  "name": "河东店镇",
+  "parentDistrictAdcode": "610702",
+  "center": [
+   106.96615,
+   33.19764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070251",
+  "name": "老君镇",
+  "parentDistrictAdcode": "610702",
+  "center": [
+   107.0482,
+   33.12019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070252",
+  "name": "龙江街道",
+  "parentDistrictAdcode": "610702",
+  "center": [
+   106.96367,
+   33.11952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070253",
+  "name": "铺镇",
+  "parentDistrictAdcode": "610702",
+  "center": [
+   107.1267,
+   33.09049
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070254",
+  "name": "七里街道",
+  "parentDistrictAdcode": "610702",
+  "center": [
+   107.06305,
+   33.07687
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070255",
+  "name": "武乡镇",
+  "parentDistrictAdcode": "610702",
+  "center": [
+   107.05351,
+   33.18465
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070256",
+  "name": "徐望镇",
+  "parentDistrictAdcode": "610702",
+  "center": [
+   107.1163,
+   33.17955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070257",
+  "name": "宗营镇",
+  "parentDistrictAdcode": "610702",
+  "center": [
+   106.98834,
+   33.1595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070258",
+  "name": "汉王镇",
+  "parentDistrictAdcode": "610702",
+  "center": [
+   107.11244,
+   33.20628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070259",
+  "name": "北关街道",
+  "parentDistrictAdcode": "610702",
+  "center": [
+   107.02833,
+   33.08473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070260",
+  "name": "东大街街道",
+  "parentDistrictAdcode": "610702",
+  "center": [
+   107.03387,
+   33.07768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070261",
+  "name": "东关街道",
+  "parentDistrictAdcode": "610702",
+  "center": [
+   107.04765,
+   33.07707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070262",
+  "name": "汉中路街道",
+  "parentDistrictAdcode": "610702",
+  "center": [
+   107.02219,
+   33.06624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070263",
+  "name": "中山街道",
+  "parentDistrictAdcode": "610702",
+  "center": [
+   107.03938,
+   33.06346
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61070264",
+  "name": "鑫源街道",
+  "parentDistrictAdcode": "610702",
+  "center": [
+   107.00473,
+   33.11765
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "43010350",
+  "name": "暮云街道",
+  "parentDistrictAdcode": "430103",
+  "center": [
+   113.00282,
+   28.01339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010351",
+  "name": "大托铺街道",
+  "parentDistrictAdcode": "430103",
+  "center": [
+   112.95399,
+   28.05569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010352",
+  "name": "桂花坪街道",
+  "parentDistrictAdcode": "430103",
+  "center": [
+   112.9806,
+   28.10252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010353",
+  "name": "坡子街街道",
+  "parentDistrictAdcode": "430103",
+  "center": [
+   112.97097,
+   28.18523
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010354",
+  "name": "城南路街道",
+  "parentDistrictAdcode": "430103",
+  "center": [
+   112.98089,
+   28.181
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010355",
+  "name": "南托街道",
+  "parentDistrictAdcode": "430103",
+  "center": [
+   112.98161,
+   28.02133
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010356",
+  "name": "金盆岭街道",
+  "parentDistrictAdcode": "430103",
+  "center": [
+   112.98329,
+   28.16236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010357",
+  "name": "裕南街街道",
+  "parentDistrictAdcode": "430103",
+  "center": [
+   112.97003,
+   28.16361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010358",
+  "name": "赤岭路街道",
+  "parentDistrictAdcode": "430103",
+  "center": [
+   112.97218,
+   28.1456
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010359",
+  "name": "文源街道",
+  "parentDistrictAdcode": "430103",
+  "center": [
+   112.99259,
+   28.13567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010360",
+  "name": "新开铺街道",
+  "parentDistrictAdcode": "430103",
+  "center": [
+   112.96994,
+   28.13122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010361",
+  "name": "青园街道",
+  "parentDistrictAdcode": "430103",
+  "center": [
+   112.9888,
+   28.11901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010362",
+  "name": "黑石铺街道",
+  "parentDistrictAdcode": "430103",
+  "center": [
+   112.96598,
+   28.09896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43010363",
+  "name": "先锋街道",
+  "parentDistrictAdcode": "430103",
+  "center": [
+   113.00156,
+   28.06458
+  ],
+  "radiusMeters": 3000
+ }
+]

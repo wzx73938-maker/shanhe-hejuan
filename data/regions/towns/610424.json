@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "61042450",
+  "name": "灵源镇",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.35773,
+   34.50241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042451",
+  "name": "漠西乡",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.19466,
+   34.51329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042452",
+  "name": "临平镇",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.09926,
+   34.46343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042453",
+  "name": "新阳镇",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.14461,
+   34.48121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042454",
+  "name": "周城镇",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.12291,
+   34.4356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042455",
+  "name": "王村镇",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.18625,
+   34.37573
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042456",
+  "name": "薛录镇",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.34491,
+   34.4077
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042457",
+  "name": "马连镇",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.34884,
+   34.36765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042458",
+  "name": "阳洪镇",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.31783,
+   34.51066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042459",
+  "name": "梁村镇",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.21666,
+   34.42673
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042460",
+  "name": "峰阳镇",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.28125,
+   34.67843
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042461",
+  "name": "注泔镇",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.31371,
+   34.62248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042462",
+  "name": "城关街道",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.23954,
+   34.52658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042463",
+  "name": "姜村镇",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.25969,
+   34.39249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042464",
+  "name": "梁山镇",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.19879,
+   34.61694
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042465",
+  "name": "大杨镇",
+  "parentDistrictAdcode": "610424",
+  "center": [
+   108.31933,
+   34.47206
+  ],
+  "radiusMeters": 3000
+ }
+]

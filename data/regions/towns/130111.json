@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "13011150",
+  "name": "冶河镇",
+  "parentDistrictAdcode": "130111",
+  "center": [
+   114.59863,
+   37.94213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011151",
+  "name": "栾城镇",
+  "parentDistrictAdcode": "130111",
+  "center": [
+   114.65779,
+   37.88509
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011152",
+  "name": "西营乡",
+  "parentDistrictAdcode": "130111",
+  "center": [
+   114.5842,
+   37.83248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011153",
+  "name": "楼底镇",
+  "parentDistrictAdcode": "130111",
+  "center": [
+   114.58031,
+   37.95647
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011154",
+  "name": "南高乡",
+  "parentDistrictAdcode": "130111",
+  "center": [
+   114.73835,
+   37.85299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011155",
+  "name": "柳林屯乡",
+  "parentDistrictAdcode": "130111",
+  "center": [
+   114.73171,
+   37.88709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011156",
+  "name": "窦妪镇",
+  "parentDistrictAdcode": "130111",
+  "center": [
+   114.51128,
+   37.89978
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13011157",
+  "name": "郄马镇",
+  "parentDistrictAdcode": "130111",
+  "center": [
+   114.62732,
+   37.97858
+  ],
+  "radiusMeters": 3000
+ }
+]

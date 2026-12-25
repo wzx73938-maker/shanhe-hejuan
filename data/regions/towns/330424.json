@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "33042450",
+  "name": "澉浦镇",
+  "parentDistrictAdcode": "330424",
+  "center": [
+   120.89381,
+   30.39089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042451",
+  "name": "秦山",
+  "parentDistrictAdcode": "330424",
+  "center": [
+   120.92716,
+   30.43198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042452",
+  "name": "石泉",
+  "parentDistrictAdcode": "330424",
+  "center": [
+   120.80693,
+   30.47922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042453",
+  "name": "通元镇",
+  "parentDistrictAdcode": "330424",
+  "center": [
+   120.8453,
+   30.45262
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042454",
+  "name": "于城镇",
+  "parentDistrictAdcode": "330424",
+  "center": [
+   120.85493,
+   30.53132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042455",
+  "name": "百步镇",
+  "parentDistrictAdcode": "330424",
+  "center": [
+   120.77911,
+   30.5388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042456",
+  "name": "沈荡镇",
+  "parentDistrictAdcode": "330424",
+  "center": [
+   120.82821,
+   30.57575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042457",
+  "name": "武原街道",
+  "parentDistrictAdcode": "330424",
+  "center": [
+   120.94486,
+   30.51629
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042458",
+  "name": "西塘桥街道",
+  "parentDistrictAdcode": "330424",
+  "center": [
+   121.00636,
+   30.58975
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042459",
+  "name": "望海街道",
+  "parentDistrictAdcode": "330424",
+  "center": [
+   120.93652,
+   30.58833
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33042460",
+  "name": "秦山街道",
+  "parentDistrictAdcode": "330424",
+  "center": [
+   120.92716,
+   30.43198
+  ],
+  "radiusMeters": 3000
+ }
+]

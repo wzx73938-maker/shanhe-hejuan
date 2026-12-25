@@ -1,0 +1,376 @@
+[
+  {
+    "adcode": "110000",
+    "name": "北京市",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      116.405285,
+      39.904989
+    ],
+    "childCount": 16
+  },
+  {
+    "adcode": "120000",
+    "name": "天津市",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      117.190182,
+      39.125596
+    ],
+    "childCount": 16
+  },
+  {
+    "adcode": "130000",
+    "name": "河北省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      114.502461,
+      38.045474
+    ],
+    "childCount": 11
+  },
+  {
+    "adcode": "140000",
+    "name": "山西省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      112.549248,
+      37.857014
+    ],
+    "childCount": 11
+  },
+  {
+    "adcode": "150000",
+    "name": "内蒙古自治区",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      111.670801,
+      40.818311
+    ],
+    "childCount": 12
+  },
+  {
+    "adcode": "210000",
+    "name": "辽宁省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      123.429096,
+      41.796767
+    ],
+    "childCount": 14
+  },
+  {
+    "adcode": "220000",
+    "name": "吉林省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      125.3245,
+      43.886841
+    ],
+    "childCount": 9
+  },
+  {
+    "adcode": "230000",
+    "name": "黑龙江省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      126.642464,
+      45.756967
+    ],
+    "childCount": 13
+  },
+  {
+    "adcode": "310000",
+    "name": "上海市",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      121.472644,
+      31.231706
+    ],
+    "childCount": 16
+  },
+  {
+    "adcode": "320000",
+    "name": "江苏省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      118.767413,
+      32.041544
+    ],
+    "childCount": 13
+  },
+  {
+    "adcode": "330000",
+    "name": "浙江省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      120.153576,
+      30.287459
+    ],
+    "childCount": 11
+  },
+  {
+    "adcode": "340000",
+    "name": "安徽省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      117.283042,
+      31.86119
+    ],
+    "childCount": 16
+  },
+  {
+    "adcode": "350000",
+    "name": "福建省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      119.306239,
+      26.075302
+    ],
+    "childCount": 9
+  },
+  {
+    "adcode": "360000",
+    "name": "江西省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      115.892151,
+      28.676493
+    ],
+    "childCount": 11
+  },
+  {
+    "adcode": "370000",
+    "name": "山东省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      117.000923,
+      36.675807
+    ],
+    "childCount": 16
+  },
+  {
+    "adcode": "410000",
+    "name": "河南省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      113.665412,
+      34.757975
+    ],
+    "childCount": 18
+  },
+  {
+    "adcode": "420000",
+    "name": "湖北省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      114.298572,
+      30.584355
+    ],
+    "childCount": 17
+  },
+  {
+    "adcode": "430000",
+    "name": "湖南省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      112.982279,
+      28.19409
+    ],
+    "childCount": 14
+  },
+  {
+    "adcode": "440000",
+    "name": "广东省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      113.280637,
+      23.125178
+    ],
+    "childCount": 21
+  },
+  {
+    "adcode": "450000",
+    "name": "广西壮族自治区",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      108.320004,
+      22.82402
+    ],
+    "childCount": 14
+  },
+  {
+    "adcode": "460000",
+    "name": "海南省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      110.33119,
+      20.031971
+    ],
+    "childCount": 19
+  },
+  {
+    "adcode": "500000",
+    "name": "重庆市",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      106.504962,
+      29.533155
+    ],
+    "childCount": 38
+  },
+  {
+    "adcode": "510000",
+    "name": "四川省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      104.065735,
+      30.659462
+    ],
+    "childCount": 21
+  },
+  {
+    "adcode": "520000",
+    "name": "贵州省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      106.713478,
+      26.578343
+    ],
+    "childCount": 9
+  },
+  {
+    "adcode": "530000",
+    "name": "云南省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      102.712251,
+      25.040609
+    ],
+    "childCount": 16
+  },
+  {
+    "adcode": "540000",
+    "name": "西藏自治区",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      91.132212,
+      29.660361
+    ],
+    "childCount": 7
+  },
+  {
+    "adcode": "610000",
+    "name": "陕西省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      108.948024,
+      34.263161
+    ],
+    "childCount": 10
+  },
+  {
+    "adcode": "620000",
+    "name": "甘肃省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      103.823557,
+      36.058039
+    ],
+    "childCount": 14
+  },
+  {
+    "adcode": "630000",
+    "name": "青海省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      101.778916,
+      36.623178
+    ],
+    "childCount": 8
+  },
+  {
+    "adcode": "640000",
+    "name": "宁夏回族自治区",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      106.278179,
+      38.46637
+    ],
+    "childCount": 5
+  },
+  {
+    "adcode": "650000",
+    "name": "新疆维吾尔自治区",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      87.617733,
+      43.792818
+    ],
+    "childCount": 24
+  },
+  {
+    "adcode": "710000",
+    "name": "台湾省",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      121.509062,
+      25.044332
+    ],
+    "childCount": 0
+  },
+  {
+    "adcode": "810000",
+    "name": "香港特别行政区",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      114.173355,
+      22.320048
+    ],
+    "childCount": 18
+  },
+  {
+    "adcode": "820000",
+    "name": "澳门特别行政区",
+    "level": "province",
+    "parentAdcode": "100000",
+    "center": [
+      113.54909,
+      22.198951
+    ],
+    "childCount": 8
+  }
+]

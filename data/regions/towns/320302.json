@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "32030250",
+  "name": "黄楼街道",
+  "parentDistrictAdcode": "320302",
+  "center": [
+   117.18894,
+   34.2666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030251",
+  "name": "环城街道",
+  "parentDistrictAdcode": "320302",
+  "center": [
+   117.19366,
+   34.28339
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030252",
+  "name": "牌楼街道",
+  "parentDistrictAdcode": "320302",
+  "center": [
+   117.18889,
+   34.29724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030253",
+  "name": "三河尖街道",
+  "parentDistrictAdcode": "320302",
+  "center": [
+   117.15885,
+   34.29755
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030254",
+  "name": "铜沛街道",
+  "parentDistrictAdcode": "320302",
+  "center": [
+   117.14251,
+   34.27973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030255",
+  "name": "苏山街道",
+  "parentDistrictAdcode": "320302",
+  "center": [
+   117.1221,
+   34.30417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030256",
+  "name": "丰财街道",
+  "parentDistrictAdcode": "320302",
+  "center": [
+   117.22616,
+   34.28251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030257",
+  "name": "金山桥街道",
+  "parentDistrictAdcode": "320302",
+  "center": [
+   117.24454,
+   34.29196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030258",
+  "name": "东环街道",
+  "parentDistrictAdcode": "320302",
+  "center": [
+   117.26389,
+   34.28958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030259",
+  "name": "琵琶街道",
+  "parentDistrictAdcode": "320302",
+  "center": [
+   117.20088,
+   34.30811
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030260",
+  "name": "九里街道",
+  "parentDistrictAdcode": "320302",
+  "center": [
+   117.13577,
+   34.30249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32030261",
+  "name": "拾屯街道",
+  "parentDistrictAdcode": "320302",
+  "center": [
+   117.15005,
+   34.3234
+  ],
+  "radiusMeters": 3000
+ }
+]

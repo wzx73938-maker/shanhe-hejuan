@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53062450",
+  "name": "木杆镇",
+  "parentDistrictAdcode": "530624",
+  "center": [
+   103.97319,
+   28.14443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062451",
+  "name": "高桥镇",
+  "parentDistrictAdcode": "530624",
+  "center": [
+   103.85974,
+   28.03553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062452",
+  "name": "吉利镇",
+  "parentDistrictAdcode": "530624",
+  "center": [
+   104.00862,
+   28.0046
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062453",
+  "name": "寿山镇",
+  "parentDistrictAdcode": "530624",
+  "center": [
+   103.90938,
+   27.90337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062454",
+  "name": "天星镇",
+  "parentDistrictAdcode": "530624",
+  "center": [
+   103.97491,
+   27.83881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062455",
+  "name": "玉碗镇",
+  "parentDistrictAdcode": "530624",
+  "center": [
+   103.8762,
+   27.67027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062456",
+  "name": "上高桥乡",
+  "parentDistrictAdcode": "530624",
+  "center": [
+   103.77564,
+   27.64404
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062457",
+  "name": "悦乐镇",
+  "parentDistrictAdcode": "530624",
+  "center": [
+   103.77819,
+   27.81937
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53062458",
+  "name": "翠华镇",
+  "parentDistrictAdcode": "530624",
+  "center": [
+   103.88958,
+   27.74936
+  ],
+  "radiusMeters": 3000
+ }
+]

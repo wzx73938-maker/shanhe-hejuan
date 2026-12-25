@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "34162250",
+  "name": "乐土镇",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.55015,
+   33.14009
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162251",
+  "name": "岳坊镇",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.42478,
+   33.34411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162252",
+  "name": "马集镇",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.32281,
+   33.32529
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162253",
+  "name": "板桥集镇",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.70166,
+   33.33071
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162254",
+  "name": "楚村镇",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.57708,
+   33.03771
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162255",
+  "name": "篱笆镇",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.42647,
+   33.03566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162256",
+  "name": "柳林",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.64312,
+   33.10358
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162257",
+  "name": "吕望",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.48535,
+   33.17264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162258",
+  "name": "三义镇",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.47537,
+   33.09941
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162259",
+  "name": "双涧镇",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.68623,
+   33.18191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162260",
+  "name": "坛城镇",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.55939,
+   33.44195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162261",
+  "name": "王集乡",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.73062,
+   33.24583
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162262",
+  "name": "许疃镇",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.69833,
+   33.42079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162263",
+  "name": "城关镇",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.56056,
+   33.26513
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162264",
+  "name": "漆园街道",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.56575,
+   33.28345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162265",
+  "name": "庄周街道",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.56694,
+   33.23664
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162266",
+  "name": "小涧镇",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.4834,
+   33.36223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162267",
+  "name": "范集",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.64168,
+   33.45214
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162268",
+  "name": "立仓镇",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.71311,
+   33.03125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34162269",
+  "name": "小辛集乡",
+  "parentDistrictAdcode": "341622",
+  "center": [
+   116.45871,
+   33.23153
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "62112150",
+  "name": "马营镇",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.02352,
+   35.30497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112151",
+  "name": "碧玉镇",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.36359,
+   35.14756
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112152",
+  "name": "北城铺镇",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.23562,
+   35.34414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112153",
+  "name": "常河镇",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.15103,
+   34.99131
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112154",
+  "name": "李家店乡",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.1727,
+   35.06461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112155",
+  "name": "鸡川镇",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.47075,
+   35.15045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112156",
+  "name": "陇山镇",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.41497,
+   35.26356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112157",
+  "name": "陇阳镇",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.33121,
+   35.28317
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112158",
+  "name": "陇川镇",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.45164,
+   35.34241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112159",
+  "name": "新景乡",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.5748,
+   35.19596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112160",
+  "name": "第三铺乡",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.06749,
+   35.18983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112161",
+  "name": "华家岭镇",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.01368,
+   35.37904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112162",
+  "name": "什川镇",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   104.90325,
+   35.16541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112163",
+  "name": "榜罗镇",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   104.9415,
+   35.03486
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112164",
+  "name": "襄南镇",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.2478,
+   35.06341
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112165",
+  "name": "寺子川乡",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.31298,
+   35.38543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112166",
+  "name": "义岗川镇",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.27134,
+   35.42824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62112167",
+  "name": "平襄镇",
+  "parentDistrictAdcode": "621121",
+  "center": [
+   105.25354,
+   35.20443
+  ],
+  "radiusMeters": 3000
+ }
+]

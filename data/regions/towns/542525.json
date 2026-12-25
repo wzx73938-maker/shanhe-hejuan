@@ -1,0 +1,52 @@
+[
+ {
+  "adcode": "54252550",
+  "name": "盐湖乡",
+  "parentDistrictAdcode": "542525",
+  "center": [
+   82.46122,
+   32.52637
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252551",
+  "name": "亚热乡",
+  "parentDistrictAdcode": "542525",
+  "center": [
+   82.3369,
+   31.49395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252552",
+  "name": "革吉镇",
+  "parentDistrictAdcode": "542525",
+  "center": [
+   81.14536,
+   32.38713
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252553",
+  "name": "文布当桑乡",
+  "parentDistrictAdcode": "542525",
+  "center": [
+   82.89528,
+   32.36956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54252554",
+  "name": "雄巴乡",
+  "parentDistrictAdcode": "542525",
+  "center": [
+   81.92462,
+   32.03959
+  ],
+  "radiusMeters": 3000
+ }
+]

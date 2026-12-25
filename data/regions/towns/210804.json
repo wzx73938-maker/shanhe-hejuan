@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "21080450",
+  "name": "熊岳镇",
+  "parentDistrictAdcode": "210804",
+  "center": [
+   122.14069,
+   40.17585
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080451",
+  "name": "红旗镇",
+  "parentDistrictAdcode": "210804",
+  "center": [
+   122.15681,
+   40.22284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080452",
+  "name": "芦屯镇",
+  "parentDistrictAdcode": "210804",
+  "center": [
+   122.18882,
+   40.25738
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080453",
+  "name": "果园乡",
+  "parentDistrictAdcode": "210804",
+  "center": [
+   122.22754,
+   40.19616
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080454",
+  "name": "海东街道",
+  "parentDistrictAdcode": "210804",
+  "center": [
+   122.16266,
+   40.25783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080455",
+  "name": "海星街道",
+  "parentDistrictAdcode": "210804",
+  "center": [
+   122.13638,
+   40.27256
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080456",
+  "name": "红海街道",
+  "parentDistrictAdcode": "210804",
+  "center": [
+   122.11912,
+   40.23348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21080457",
+  "name": "望海街道",
+  "parentDistrictAdcode": "210804",
+  "center": [
+   122.18557,
+   40.33543
+  ],
+  "radiusMeters": 3000
+ }
+]

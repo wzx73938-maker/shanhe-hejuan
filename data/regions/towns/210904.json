@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "21090450",
+  "name": "水泉镇",
+  "parentDistrictAdcode": "210904",
+  "center": [
+   121.7689,
+   42.02395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090451",
+  "name": "城南街道",
+  "parentDistrictAdcode": "210904",
+  "center": [
+   121.7288,
+   42.03241
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090452",
+  "name": "高德街道",
+  "parentDistrictAdcode": "210904",
+  "center": [
+   121.70109,
+   42.0116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090453",
+  "name": "红树街道",
+  "parentDistrictAdcode": "210904",
+  "center": [
+   121.67385,
+   42.00912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090454",
+  "name": "煤海街道",
+  "parentDistrictAdcode": "210904",
+  "center": [
+   121.6781,
+   42.00115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21090455",
+  "name": "孙家湾街道",
+  "parentDistrictAdcode": "210904",
+  "center": [
+   121.69109,
+   41.98227
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "32072450",
+  "name": "汤沟镇",
+  "parentDistrictAdcode": "320724",
+  "center": [
+   119.15478,
+   34.14758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072451",
+  "name": "李集镇",
+  "parentDistrictAdcode": "320724",
+  "center": [
+   119.26246,
+   34.10597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072452",
+  "name": "小窑",
+  "parentDistrictAdcode": "320724",
+  "center": [
+   119.47924,
+   34.12038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072453",
+  "name": "百禄镇",
+  "parentDistrictAdcode": "320724",
+  "center": [
+   119.52967,
+   34.05754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072454",
+  "name": "新安镇",
+  "parentDistrictAdcode": "320724",
+  "center": [
+   119.35191,
+   34.09385
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072455",
+  "name": "三口镇",
+  "parentDistrictAdcode": "320724",
+  "center": [
+   119.49572,
+   34.1791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072456",
+  "name": "张店镇",
+  "parentDistrictAdcode": "320724",
+  "center": [
+   119.30374,
+   34.19417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072457",
+  "name": "堆沟港镇",
+  "parentDistrictAdcode": "320724",
+  "center": [
+   119.71833,
+   34.3266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32072458",
+  "name": "田楼镇",
+  "parentDistrictAdcode": "320724",
+  "center": [
+   119.56791,
+   34.22421
+  ],
+  "radiusMeters": 3000
+ }
+]

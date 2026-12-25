@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "15222150",
+  "name": "额尔格图镇",
+  "parentDistrictAdcode": "152221",
+  "center": [
+   122.39451,
+   46.3457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222151",
+  "name": "察尔森镇",
+  "parentDistrictAdcode": "152221",
+  "center": [
+   121.92663,
+   46.31043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222152",
+  "name": "大石寨镇",
+  "parentDistrictAdcode": "152221",
+  "center": [
+   121.38275,
+   46.30933
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222153",
+  "name": "归流河镇",
+  "parentDistrictAdcode": "152221",
+  "center": [
+   121.7368,
+   46.20132
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222154",
+  "name": "德伯斯镇",
+  "parentDistrictAdcode": "152221",
+  "center": [
+   121.36988,
+   46.49663
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222155",
+  "name": "巴日嘎斯台乡",
+  "parentDistrictAdcode": "152221",
+  "center": [
+   121.66854,
+   46.12889
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222156",
+  "name": "索伦镇",
+  "parentDistrictAdcode": "152221",
+  "center": [
+   121.25139,
+   46.6205
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222157",
+  "name": "阿力得尔苏木",
+  "parentDistrictAdcode": "152221",
+  "center": [
+   121.03926,
+   46.26839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222158",
+  "name": "俄体镇",
+  "parentDistrictAdcode": "152221",
+  "center": [
+   121.71258,
+   45.91765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222159",
+  "name": "居力很镇",
+  "parentDistrictAdcode": "152221",
+  "center": [
+   122.01095,
+   46.04974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222160",
+  "name": "科尔沁镇",
+  "parentDistrictAdcode": "152221",
+  "center": [
+   121.94444,
+   46.07324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222161",
+  "name": "满族屯满族乡",
+  "parentDistrictAdcode": "152221",
+  "center": [
+   121.01921,
+   46.47382
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222162",
+  "name": "桃合木苏木",
+  "parentDistrictAdcode": "152221",
+  "center": [
+   120.48022,
+   45.97183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15222163",
+  "name": "乌兰毛都苏木",
+  "parentDistrictAdcode": "152221",
+  "center": [
+   120.72307,
+   46.31946
+  ],
+  "radiusMeters": 3000
+ }
+]

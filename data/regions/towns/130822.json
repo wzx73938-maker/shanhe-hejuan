@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "13082250",
+  "name": "雾灵山镇",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.5037,
+   40.45874
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082251",
+  "name": "蘑菇峪镇",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   118.12301,
+   40.47946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082252",
+  "name": "陡子峪乡",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.32502,
+   40.30342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082253",
+  "name": "南天门乡",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.71082,
+   40.37491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082254",
+  "name": "青松岭镇",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.43942,
+   40.29932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082255",
+  "name": "半壁山镇",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.92879,
+   40.37006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082256",
+  "name": "大杖子镇",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   118.10771,
+   40.6254
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082257",
+  "name": "孤山子镇",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.93469,
+   40.30773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082258",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.49258,
+   40.41817
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082259",
+  "name": "三道河镇",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   118.0842,
+   40.40561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082260",
+  "name": "大水泉镇",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.75105,
+   40.47322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082261",
+  "name": "李家营镇",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.74242,
+   40.60292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082262",
+  "name": "平安堡镇",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.60355,
+   40.49127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082263",
+  "name": "挂兰峪镇",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.71952,
+   40.28173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082264",
+  "name": "上石洞乡",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.4551,
+   40.45093
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082265",
+  "name": "蓝旗营镇",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   118.02034,
+   40.38423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082266",
+  "name": "六道河镇",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.32662,
+   40.39823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082267",
+  "name": "八卦岭乡",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.73481,
+   40.25178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082268",
+  "name": "北营房镇",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.67497,
+   40.57702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13082269",
+  "name": "安子岭乡",
+  "parentDistrictAdcode": "130822",
+  "center": [
+   117.90736,
+   40.42467
+  ],
+  "radiusMeters": 3000
+ }
+]

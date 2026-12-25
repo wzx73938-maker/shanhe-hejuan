@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "21078150",
+  "name": "石山镇",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.51218,
+   41.26548
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078151",
+  "name": "双羊镇",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.27395,
+   41.11553
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078152",
+  "name": "羊圈子镇",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.63286,
+   41.27906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078153",
+  "name": "三台子镇",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.58899,
+   41.34744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078154",
+  "name": "安屯镇",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.62866,
+   41.06058
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078155",
+  "name": "锦采街道",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.49639,
+   41.00359
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078156",
+  "name": "金城街道",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.41114,
+   41.19314
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078157",
+  "name": "右卫镇",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.53176,
+   41.11439
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078158",
+  "name": "八千街道",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.55597,
+   40.99774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078159",
+  "name": "阎家镇",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.44333,
+   40.997
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078160",
+  "name": "大有农场",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.47877,
+   40.98248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078161",
+  "name": "余积镇",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.28826,
+   41.29945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078162",
+  "name": "大业镇",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.28477,
+   41.23201
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078163",
+  "name": "温滴楼镇",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.13983,
+   41.21627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078164",
+  "name": "板石沟乡",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   120.94674,
+   41.13808
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078165",
+  "name": "沈家台镇",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   120.85534,
+   41.3248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078166",
+  "name": "翠岩镇",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   120.95735,
+   41.21348
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078167",
+  "name": "白台子镇",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.42487,
+   41.25425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078168",
+  "name": "小凌河街道",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   120.77617,
+   41.21644
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078169",
+  "name": "班吉塔镇",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   120.8729,
+   41.19397
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078170",
+  "name": "大凌河街道",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.35938,
+   41.17623
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078171",
+  "name": "谢屯乡",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.53444,
+   41.22861
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078172",
+  "name": "新庄子镇",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.38585,
+   41.07645
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21078173",
+  "name": "辽宁省金城原种场",
+  "parentDistrictAdcode": "210781",
+  "center": [
+   121.38729,
+   41.21361
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "15082650",
+  "name": "三道桥镇",
+  "parentDistrictAdcode": "150826",
+  "center": [
+   106.96629,
+   40.86106
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082651",
+  "name": "头道桥镇",
+  "parentDistrictAdcode": "150826",
+  "center": [
+   107.08669,
+   40.66402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082652",
+  "name": "二道桥镇",
+  "parentDistrictAdcode": "150826",
+  "center": [
+   107.00557,
+   40.75885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082653",
+  "name": "陕坝镇",
+  "parentDistrictAdcode": "150826",
+  "center": [
+   107.14643,
+   40.87982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082654",
+  "name": "蛮会镇",
+  "parentDistrictAdcode": "150826",
+  "center": [
+   107.19036,
+   41.05068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082655",
+  "name": "蒙海镇",
+  "parentDistrictAdcode": "150826",
+  "center": [
+   106.88082,
+   40.85215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082656",
+  "name": "沙海镇",
+  "parentDistrictAdcode": "150826",
+  "center": [
+   106.99506,
+   40.9621
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082657",
+  "name": "双庙镇",
+  "parentDistrictAdcode": "150826",
+  "center": [
+   106.87576,
+   40.77261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082658",
+  "name": "团结镇",
+  "parentDistrictAdcode": "150826",
+  "center": [
+   107.30942,
+   41.14274
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082659",
+  "name": "太阳庙农场",
+  "parentDistrictAdcode": "150826",
+  "center": [
+   106.67307,
+   40.8078
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "15040250",
+  "name": "永巨街道",
+  "parentDistrictAdcode": "150402",
+  "center": [
+   118.96927,
+   42.28153
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040251",
+  "name": "站前街道",
+  "parentDistrictAdcode": "150402",
+  "center": [
+   118.9535,
+   42.25823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040252",
+  "name": "文钟镇",
+  "parentDistrictAdcode": "150402",
+  "center": [
+   118.94099,
+   42.21366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040253",
+  "name": "桥北街道",
+  "parentDistrictAdcode": "150402",
+  "center": [
+   118.94266,
+   42.31409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040254",
+  "name": "南新街街道",
+  "parentDistrictAdcode": "150402",
+  "center": [
+   118.96744,
+   42.26742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040255",
+  "name": "红庙子镇",
+  "parentDistrictAdcode": "150402",
+  "center": [
+   119.08606,
+   42.30942
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040256",
+  "name": "哈达街道",
+  "parentDistrictAdcode": "150402",
+  "center": [
+   118.95723,
+   42.26927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040257",
+  "name": "西屯街道",
+  "parentDistrictAdcode": "150402",
+  "center": [
+   118.95508,
+   42.27386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040258",
+  "name": "西城街道",
+  "parentDistrictAdcode": "150402",
+  "center": [
+   118.95192,
+   42.26464
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040259",
+  "name": "东城街道",
+  "parentDistrictAdcode": "150402",
+  "center": [
+   118.99083,
+   42.28315
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040260",
+  "name": "铁南街道",
+  "parentDistrictAdcode": "150402",
+  "center": [
+   118.97515,
+   42.25853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040261",
+  "name": "三中街街道",
+  "parentDistrictAdcode": "150402",
+  "center": [
+   118.96143,
+   42.27863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15040262",
+  "name": "长青街道",
+  "parentDistrictAdcode": "150402",
+  "center": [
+   118.9724,
+   42.27297
+  ],
+  "radiusMeters": 3000
+ }
+]

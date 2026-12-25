@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "35020650",
+  "name": "象屿保税区",
+  "parentDistrictAdcode": "350206",
+  "center": [
+   118.0905,
+   24.52479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35020651",
+  "name": "金山街道",
+  "parentDistrictAdcode": "350206",
+  "center": [
+   118.18147,
+   24.50967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35020652",
+  "name": "江头街道",
+  "parentDistrictAdcode": "350206",
+  "center": [
+   118.13597,
+   24.49726
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35020653",
+  "name": "禾山街道",
+  "parentDistrictAdcode": "350206",
+  "center": [
+   118.15736,
+   24.52646
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35020654",
+  "name": "殿前街道",
+  "parentDistrictAdcode": "350206",
+  "center": [
+   118.12927,
+   24.54461
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35020655",
+  "name": "湖里街道",
+  "parentDistrictAdcode": "350206",
+  "center": [
+   118.09716,
+   24.50252
+  ],
+  "radiusMeters": 3000
+ }
+]

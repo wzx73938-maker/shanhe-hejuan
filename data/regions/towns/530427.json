@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "53042750",
+  "name": "扬武镇",
+  "parentDistrictAdcode": "530427",
+  "center": [
+   102.14706,
+   23.92268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042751",
+  "name": "戛洒镇",
+  "parentDistrictAdcode": "530427",
+  "center": [
+   101.57547,
+   24.05387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042752",
+  "name": "漠沙镇",
+  "parentDistrictAdcode": "530427",
+  "center": [
+   101.72667,
+   23.84034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042753",
+  "name": "新化乡",
+  "parentDistrictAdcode": "530427",
+  "center": [
+   101.86831,
+   24.11478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042754",
+  "name": "建兴乡",
+  "parentDistrictAdcode": "530427",
+  "center": [
+   101.57513,
+   23.71632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042755",
+  "name": "古城街道",
+  "parentDistrictAdcode": "530427",
+  "center": [
+   101.97606,
+   24.05478
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042756",
+  "name": "桂山街道",
+  "parentDistrictAdcode": "530427",
+  "center": [
+   101.98797,
+   24.06992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042757",
+  "name": "老厂乡",
+  "parentDistrictAdcode": "530427",
+  "center": [
+   101.68453,
+   24.17227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042758",
+  "name": "平甸乡",
+  "parentDistrictAdcode": "530427",
+  "center": [
+   101.9528,
+   24.12075
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042759",
+  "name": "平掌乡",
+  "parentDistrictAdcode": "530427",
+  "center": [
+   101.55138,
+   23.81993
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042760",
+  "name": "水塘镇",
+  "parentDistrictAdcode": "530427",
+  "center": [
+   101.5115,
+   24.1425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53042761",
+  "name": "者竜乡",
+  "parentDistrictAdcode": "530427",
+  "center": [
+   101.36368,
+   24.31022
+  ],
+  "radiusMeters": 3000
+ }
+]

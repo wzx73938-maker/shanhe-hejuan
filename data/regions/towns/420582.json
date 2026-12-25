@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "42058250",
+  "name": "半月镇",
+  "parentDistrictAdcode": "420582",
+  "center": [
+   111.83597,
+   30.61347
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058251",
+  "name": "河溶镇",
+  "parentDistrictAdcode": "420582",
+  "center": [
+   111.9844,
+   30.70344
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058252",
+  "name": "两河镇",
+  "parentDistrictAdcode": "420582",
+  "center": [
+   111.93081,
+   30.69744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058253",
+  "name": "王店镇",
+  "parentDistrictAdcode": "420582",
+  "center": [
+   111.67529,
+   30.70363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058254",
+  "name": "玉阳街道",
+  "parentDistrictAdcode": "420582",
+  "center": [
+   111.79715,
+   30.82863
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058255",
+  "name": "玉泉街道",
+  "parentDistrictAdcode": "420582",
+  "center": [
+   111.77899,
+   30.82782
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058256",
+  "name": "坝陵街道",
+  "parentDistrictAdcode": "420582",
+  "center": [
+   111.79954,
+   30.84025
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058257",
+  "name": "庙前镇",
+  "parentDistrictAdcode": "420582",
+  "center": [
+   111.87582,
+   30.89061
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058258",
+  "name": "淯溪镇",
+  "parentDistrictAdcode": "420582",
+  "center": [
+   111.9335,
+   30.91578
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42058259",
+  "name": "草埠湖镇",
+  "parentDistrictAdcode": "420582",
+  "center": [
+   111.97429,
+   30.56856
+  ],
+  "radiusMeters": 3000
+ }
+]

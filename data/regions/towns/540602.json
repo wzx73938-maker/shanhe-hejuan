@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "54060250",
+  "name": "色雄乡",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   92.83639,
+   31.39873
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060251",
+  "name": "罗玛镇",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   91.87561,
+   31.31793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060252",
+  "name": "古露镇",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   91.62193,
+   30.82703
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060253",
+  "name": "油恰乡",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   91.88203,
+   30.59029
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060254",
+  "name": "尼玛乡",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   92.73219,
+   31.53878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060255",
+  "name": "达萨乡",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   92.28965,
+   31.27038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060256",
+  "name": "那么切乡",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   91.41695,
+   31.52825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060257",
+  "name": "达前乡",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   92.74697,
+   31.74497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060258",
+  "name": "孔玛乡",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   92.42697,
+   31.69614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060259",
+  "name": "劳麦乡",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   92.63842,
+   31.2499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060260",
+  "name": "香茂乡",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   91.6784,
+   31.02039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060261",
+  "name": "红旗街道",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   91.99952,
+   31.44126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060262",
+  "name": "黑河街道",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   92.04717,
+   31.47221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060263",
+  "name": "那曲镇",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   92.07355,
+   31.46831
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060264",
+  "name": "团结街道",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   92.06969,
+   31.47449
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060265",
+  "name": "羌塘街道",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   92.06665,
+   31.48665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54060266",
+  "name": "幸福街道",
+  "parentDistrictAdcode": "540602",
+  "center": [
+   92.07485,
+   31.47329
+  ],
+  "radiusMeters": 3000
+ }
+]

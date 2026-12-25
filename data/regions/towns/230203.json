@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "23020350",
+  "name": "卜奎街道",
+  "parentDistrictAdcode": "230203",
+  "center": [
+   123.95534,
+   47.35261
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020351",
+  "name": "建设街道",
+  "parentDistrictAdcode": "230203",
+  "center": [
+   123.98848,
+   47.36227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020352",
+  "name": "文化街道",
+  "parentDistrictAdcode": "230203",
+  "center": [
+   123.92916,
+   47.36034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020353",
+  "name": "西大桥街道",
+  "parentDistrictAdcode": "230203",
+  "center": [
+   123.96363,
+   47.36207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020354",
+  "name": "中华街道",
+  "parentDistrictAdcode": "230203",
+  "center": [
+   123.97183,
+   47.34955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020355",
+  "name": "溪畔街道",
+  "parentDistrictAdcode": "230203",
+  "center": [
+   123.93482,
+   47.37236
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020356",
+  "name": "北华街道",
+  "parentDistrictAdcode": "230203",
+  "center": [
+   123.95806,
+   47.37538
+  ],
+  "radiusMeters": 3000
+ }
+]

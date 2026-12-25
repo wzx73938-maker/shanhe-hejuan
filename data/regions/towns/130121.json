@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "13012150",
+  "name": "南峪镇",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   113.93924,
+   37.99427
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012151",
+  "name": "南障城镇",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.08082,
+   37.91164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012152",
+  "name": "秀林镇",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.09409,
+   37.99871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012153",
+  "name": "上安镇",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.20867,
+   38.06337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012154",
+  "name": "测鱼镇",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.09353,
+   37.79665
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012155",
+  "name": "苍岩山镇",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.13721,
+   37.84561
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012156",
+  "name": "小作镇",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.02813,
+   38.12037
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012157",
+  "name": "南王庄乡",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.16707,
+   37.93398
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012158",
+  "name": "辛庄乡",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   113.9092,
+   38.09324
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012159",
+  "name": "南陉乡",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.06176,
+   38.18176
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012160",
+  "name": "孙庄乡",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.14439,
+   38.15045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012161",
+  "name": "于家乡",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.03815,
+   37.94189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012162",
+  "name": "北正乡",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.08448,
+   38.06178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012163",
+  "name": "吴家窑乡",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.26642,
+   37.96265
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012164",
+  "name": "威州镇",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.15761,
+   38.11079
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012165",
+  "name": "天长镇",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.02554,
+   37.99328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012166",
+  "name": "四微街道",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.15368,
+   38.01708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13012167",
+  "name": "微水镇",
+  "parentDistrictAdcode": "130121",
+  "center": [
+   114.14904,
+   38.02824
+  ],
+  "radiusMeters": 3000
+ }
+]

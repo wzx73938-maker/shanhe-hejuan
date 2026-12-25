@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "50011550",
+  "name": "洪湖镇",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   106.95803,
+   30.00033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011551",
+  "name": "双龙镇",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.20936,
+   29.95763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011552",
+  "name": "渡舟街道",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.0826,
+   29.87517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011553",
+  "name": "凤城街道",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.07144,
+   29.82301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011554",
+  "name": "龙河镇",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.18509,
+   30.01275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011555",
+  "name": "新市街道",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.10306,
+   29.95328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011556",
+  "name": "长寿湖镇",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.24098,
+   29.90292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011557",
+  "name": "但渡镇",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.15215,
+   29.83421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011558",
+  "name": "邻封镇",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.21727,
+   29.88871
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011559",
+  "name": "葛兰镇",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.12242,
+   30.03338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011560",
+  "name": "晏家街道",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.0156,
+   29.82898
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011561",
+  "name": "海棠镇",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.2351,
+   30.16964
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011562",
+  "name": "云台镇",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.20788,
+   30.13636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011563",
+  "name": "石堰镇",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.17762,
+   30.08147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011564",
+  "name": "江南街道",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.06741,
+   29.80807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011565",
+  "name": "菩提街道",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.06674,
+   29.85263
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011566",
+  "name": "万顺镇",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   106.97488,
+   30.03614
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011567",
+  "name": "云集镇",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.347,
+   29.91524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50011568",
+  "name": "八颗街道",
+  "parentDistrictAdcode": "500115",
+  "center": [
+   107.02793,
+   29.89828
+  ],
+  "radiusMeters": 3000
+ }
+]

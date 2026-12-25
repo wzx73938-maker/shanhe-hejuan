@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "32070750",
+  "name": "沙河镇",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   118.94543,
+   34.72366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070751",
+  "name": "城西镇",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   119.01867,
+   34.8297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070752",
+  "name": "沙河子园艺场",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   119.06258,
+   34.86497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070753",
+  "name": "厉庄镇",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   119.03187,
+   34.96659
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070754",
+  "name": "城头镇",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   118.93917,
+   34.88145
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070755",
+  "name": "班庄镇",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   118.85467,
+   34.85031
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070756",
+  "name": "青口镇",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   119.13794,
+   34.82251
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070757",
+  "name": "塔山镇",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   119.00905,
+   34.92787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070758",
+  "name": "柘汪镇",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   119.22359,
+   35.05238
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070759",
+  "name": "赣马镇",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   119.09354,
+   34.88783
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070760",
+  "name": "墩尚镇",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   119.10589,
+   34.71826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070761",
+  "name": "海头镇",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   119.19378,
+   34.94797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070762",
+  "name": "金山镇",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   119.06819,
+   35.01884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070763",
+  "name": "黑林镇",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   118.90786,
+   35.00574
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070764",
+  "name": "宋庄镇",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   119.1159,
+   34.80252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070765",
+  "name": "石桥镇",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   119.17109,
+   35.04749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32070766",
+  "name": "青口盐场",
+  "parentDistrictAdcode": "320707",
+  "center": [
+   119.1854,
+   34.7965
+  ],
+  "radiusMeters": 3000
+ }
+]

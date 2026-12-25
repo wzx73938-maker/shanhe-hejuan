@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "23020850",
+  "name": "共和镇",
+  "parentDistrictAdcode": "230208",
+  "center": [
+   123.68925,
+   47.44823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020851",
+  "name": "哈拉海农场",
+  "parentDistrictAdcode": "230208",
+  "center": [
+   123.60721,
+   47.62888
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020852",
+  "name": "卧牛吐达斡尔族镇",
+  "parentDistrictAdcode": "230208",
+  "center": [
+   124.0008,
+   47.57094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020853",
+  "name": "达呼店镇",
+  "parentDistrictAdcode": "230208",
+  "center": [
+   123.81918,
+   47.5308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020854",
+  "name": "莽格吐达斡尔族乡",
+  "parentDistrictAdcode": "230208",
+  "center": [
+   124.14206,
+   47.78469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020855",
+  "name": "梅里斯街道",
+  "parentDistrictAdcode": "230208",
+  "center": [
+   123.75578,
+   47.31187
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020856",
+  "name": "梅里斯镇",
+  "parentDistrictAdcode": "230208",
+  "center": [
+   123.76686,
+   47.31569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23020857",
+  "name": "雅尔塞镇",
+  "parentDistrictAdcode": "230208",
+  "center": [
+   123.90256,
+   47.44936
+  ],
+  "radiusMeters": 3000
+ }
+]

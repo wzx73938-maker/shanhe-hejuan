@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "13040350",
+  "name": "苏曹乡",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.51161,
+   36.6282
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040351",
+  "name": "南吕固乡",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.5354,
+   36.71123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040352",
+  "name": "黄粱梦镇",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.48943,
+   36.68822
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040353",
+  "name": "丛台东街道",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.50694,
+   36.6159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040354",
+  "name": "光明桥街道",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.50447,
+   36.6321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040355",
+  "name": "和平街道",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.48011,
+   36.60773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040356",
+  "name": "联纺东街道",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.49384,
+   36.63047
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040357",
+  "name": "联纺西街道",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.48353,
+   36.63826
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040358",
+  "name": "柳林桥街道",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.51811,
+   36.60503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040359",
+  "name": "人民路街道",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.50079,
+   36.60628
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040360",
+  "name": "中华街道",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.48886,
+   36.60751
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040361",
+  "name": "南沿村镇",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.68418,
+   36.67112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040362",
+  "name": "小西堡乡",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.75862,
+   36.67213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040363",
+  "name": "姚寨乡",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.66496,
+   36.60562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040364",
+  "name": "尚璧镇",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.60316,
+   36.6668
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040365",
+  "name": "三陵乡",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.43309,
+   36.68482
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13040366",
+  "name": "兼庄乡",
+  "parentDistrictAdcode": "130403",
+  "center": [
+   114.55133,
+   36.6103
+  ],
+  "radiusMeters": 3000
+ }
+]

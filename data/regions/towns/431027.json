@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "43102750",
+  "name": "沙田镇",
+  "parentDistrictAdcode": "431027",
+  "center": [
+   113.82252,
+   25.83904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102751",
+  "name": "清泉镇",
+  "parentDistrictAdcode": "431027",
+  "center": [
+   114.18097,
+   26.15773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102752",
+  "name": "大塘镇",
+  "parentDistrictAdcode": "431027",
+  "center": [
+   113.87953,
+   25.9304
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102753",
+  "name": "四都镇",
+  "parentDistrictAdcode": "431027",
+  "center": [
+   113.78237,
+   25.96386
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102754",
+  "name": "新坊乡",
+  "parentDistrictAdcode": "431027",
+  "center": [
+   113.9423,
+   25.94002
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102755",
+  "name": "寨前镇",
+  "parentDistrictAdcode": "431027",
+  "center": [
+   113.92313,
+   25.98419
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102756",
+  "name": "东洛乡",
+  "parentDistrictAdcode": "431027",
+  "center": [
+   113.84919,
+   25.81575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102757",
+  "name": "普乐镇",
+  "parentDistrictAdcode": "431027",
+  "center": [
+   113.88013,
+   25.87247
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102758",
+  "name": "青山乡",
+  "parentDistrictAdcode": "431027",
+  "center": [
+   113.70237,
+   25.91146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102759",
+  "name": "桥头乡",
+  "parentDistrictAdcode": "431027",
+  "center": [
+   114.13275,
+   26.1457
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43102760",
+  "name": "沤江镇",
+  "parentDistrictAdcode": "431027",
+  "center": [
+   113.9542,
+   26.07796
+  ],
+  "radiusMeters": 3000
+ }
+]

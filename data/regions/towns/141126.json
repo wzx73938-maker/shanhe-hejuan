@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "14112650",
+  "name": "义牒镇",
+  "parentDistrictAdcode": "141126",
+  "center": [
+   110.56744,
+   36.99954
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112651",
+  "name": "辛关镇",
+  "parentDistrictAdcode": "141126",
+  "center": [
+   110.47136,
+   36.97952
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112652",
+  "name": "小蒜镇",
+  "parentDistrictAdcode": "141126",
+  "center": [
+   110.7118,
+   37.1244
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112653",
+  "name": "裴沟乡",
+  "parentDistrictAdcode": "141126",
+  "center": [
+   110.7613,
+   37.19101
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112654",
+  "name": "曹家垣乡",
+  "parentDistrictAdcode": "141126",
+  "center": [
+   110.6883,
+   37.20388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112655",
+  "name": "龙交乡",
+  "parentDistrictAdcode": "141126",
+  "center": [
+   110.91427,
+   37.08814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112656",
+  "name": "罗村镇",
+  "parentDistrictAdcode": "141126",
+  "center": [
+   110.97484,
+   36.96706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112657",
+  "name": "和合乡",
+  "parentDistrictAdcode": "141126",
+  "center": [
+   110.52909,
+   36.92908
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14112658",
+  "name": "灵泉镇",
+  "parentDistrictAdcode": "141126",
+  "center": [
+   110.83863,
+   37
+  ],
+  "radiusMeters": 3000
+ }
+]

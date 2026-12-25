@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "53253150",
+  "name": "大黑山镇",
+  "parentDistrictAdcode": "532531",
+  "center": [
+   101.96806,
+   22.85323
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253151",
+  "name": "半坡乡",
+  "parentDistrictAdcode": "532531",
+  "center": [
+   102.19963,
+   22.67807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253152",
+  "name": "骑马坝乡",
+  "parentDistrictAdcode": "532531",
+  "center": [
+   102.24177,
+   22.80473
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253153",
+  "name": "戈奎乡",
+  "parentDistrictAdcode": "532531",
+  "center": [
+   102.47758,
+   23.09207
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253154",
+  "name": "大水沟乡",
+  "parentDistrictAdcode": "532531",
+  "center": [
+   101.97344,
+   22.95769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253155",
+  "name": "牛孔镇",
+  "parentDistrictAdcode": "532531",
+  "center": [
+   102.15252,
+   23.03183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253156",
+  "name": "三猛乡",
+  "parentDistrictAdcode": "532531",
+  "center": [
+   102.4121,
+   22.8885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253157",
+  "name": "平河镇",
+  "parentDistrictAdcode": "532531",
+  "center": [
+   102.51317,
+   22.81885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "53253158",
+  "name": "大兴镇",
+  "parentDistrictAdcode": "532531",
+  "center": [
+   102.39701,
+   22.99488
+  ],
+  "radiusMeters": 3000
+ }
+]

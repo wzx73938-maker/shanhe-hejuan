@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "64042350",
+  "name": "神林乡",
+  "parentDistrictAdcode": "640423",
+  "center": [
+   105.92954,
+   35.57932
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042351",
+  "name": "联财镇",
+  "parentDistrictAdcode": "640423",
+  "center": [
+   105.8649,
+   35.56067
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042352",
+  "name": "沙塘镇",
+  "parentDistrictAdcode": "640423",
+  "center": [
+   105.99349,
+   35.58514
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042353",
+  "name": "凤岭乡",
+  "parentDistrictAdcode": "640423",
+  "center": [
+   106.01542,
+   35.54253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042354",
+  "name": "陈靳乡",
+  "parentDistrictAdcode": "640423",
+  "center": [
+   106.16308,
+   35.57268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042355",
+  "name": "温堡乡",
+  "parentDistrictAdcode": "640423",
+  "center": [
+   105.97815,
+   35.46318
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042356",
+  "name": "奠安乡",
+  "parentDistrictAdcode": "640423",
+  "center": [
+   106.13049,
+   35.45019
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042357",
+  "name": "好水乡",
+  "parentDistrictAdcode": "640423",
+  "center": [
+   106.10842,
+   35.6607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042358",
+  "name": "张程乡",
+  "parentDistrictAdcode": "640423",
+  "center": [
+   105.90663,
+   35.6357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042359",
+  "name": "山河乡",
+  "parentDistrictAdcode": "640423",
+  "center": [
+   106.15192,
+   35.5116
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042360",
+  "name": "城关镇",
+  "parentDistrictAdcode": "640423",
+  "center": [
+   106.12221,
+   35.61226
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042361",
+  "name": "杨河乡",
+  "parentDistrictAdcode": "640423",
+  "center": [
+   105.99459,
+   35.67648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "64042362",
+  "name": "观庄乡",
+  "parentDistrictAdcode": "640423",
+  "center": [
+   106.10842,
+   35.75114
+  ],
+  "radiusMeters": 3000
+ }
+]

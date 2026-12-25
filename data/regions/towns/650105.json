@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "65010550",
+  "name": "八道湾街道",
+  "parentDistrictAdcode": "650105",
+  "center": [
+   87.67193,
+   43.87747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010551",
+  "name": "六道湾街道",
+  "parentDistrictAdcode": "650105",
+  "center": [
+   87.63248,
+   43.82976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010552",
+  "name": "南湖北路街道",
+  "parentDistrictAdcode": "650105",
+  "center": [
+   87.60408,
+   43.86376
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010553",
+  "name": "南湖南路街道",
+  "parentDistrictAdcode": "650105",
+  "center": [
+   87.60742,
+   43.82904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010554",
+  "name": "七道湾街道",
+  "parentDistrictAdcode": "650105",
+  "center": [
+   87.626,
+   43.87595
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010555",
+  "name": "水磨沟街道",
+  "parentDistrictAdcode": "650105",
+  "center": [
+   87.6568,
+   43.83519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010556",
+  "name": "苇湖梁街道",
+  "parentDistrictAdcode": "650105",
+  "center": [
+   87.64785,
+   43.85741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010557",
+  "name": "新民路街道",
+  "parentDistrictAdcode": "650105",
+  "center": [
+   87.617,
+   43.8109
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010558",
+  "name": "榆树沟街道",
+  "parentDistrictAdcode": "650105",
+  "center": [
+   87.71974,
+   43.80392
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010559",
+  "name": "石人子沟街道",
+  "parentDistrictAdcode": "650105",
+  "center": [
+   87.79994,
+   43.85586
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010560",
+  "name": "水塔山街道",
+  "parentDistrictAdcode": "650105",
+  "center": [
+   87.65606,
+   43.83539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010561",
+  "name": "华光街街道",
+  "parentDistrictAdcode": "650105",
+  "center": [
+   87.6364,
+   43.8423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010562",
+  "name": "龙盛街街道",
+  "parentDistrictAdcode": "650105",
+  "center": [
+   87.61454,
+   43.87458
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010563",
+  "name": "振安街街道",
+  "parentDistrictAdcode": "650105",
+  "center": [
+   87.65065,
+   43.87969
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65010564",
+  "name": "七道湾",
+  "parentDistrictAdcode": "650105",
+  "center": [
+   87.64293,
+   43.88024
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "21032150",
+  "name": "新开河镇",
+  "parentDistrictAdcode": "210321",
+  "center": [
+   122.49251,
+   41.32264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032151",
+  "name": "西佛镇",
+  "parentDistrictAdcode": "210321",
+  "center": [
+   122.54804,
+   41.43296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032152",
+  "name": "新台镇",
+  "parentDistrictAdcode": "210321",
+  "center": [
+   122.3628,
+   41.32519
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032153",
+  "name": "新华农场",
+  "parentDistrictAdcode": "210321",
+  "center": [
+   122.27757,
+   41.22892
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032154",
+  "name": "富家镇",
+  "parentDistrictAdcode": "210321",
+  "center": [
+   122.34403,
+   41.2543
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032155",
+  "name": "黄沙坨镇",
+  "parentDistrictAdcode": "210321",
+  "center": [
+   122.52048,
+   41.2097
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032156",
+  "name": "高力房镇",
+  "parentDistrictAdcode": "210321",
+  "center": [
+   122.46812,
+   41.16364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032157",
+  "name": "达牛镇",
+  "parentDistrictAdcode": "210321",
+  "center": [
+   122.61985,
+   41.38737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032158",
+  "name": "桓洞镇",
+  "parentDistrictAdcode": "210321",
+  "center": [
+   122.47448,
+   41.50824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032159",
+  "name": "桑林镇",
+  "parentDistrictAdcode": "210321",
+  "center": [
+   122.30315,
+   41.46183
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032160",
+  "name": "韭菜台镇",
+  "parentDistrictAdcode": "210321",
+  "center": [
+   122.42266,
+   41.07764
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032161",
+  "name": "八角台街道",
+  "parentDistrictAdcode": "210321",
+  "center": [
+   122.42705,
+   41.38739
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032162",
+  "name": "台东街道",
+  "parentDistrictAdcode": "210321",
+  "center": [
+   122.43442,
+   41.387
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "21032163",
+  "name": "西平林场",
+  "parentDistrictAdcode": "210321",
+  "center": [
+   122.33035,
+   41.49742
+  ],
+  "radiusMeters": 3000
+ }
+]

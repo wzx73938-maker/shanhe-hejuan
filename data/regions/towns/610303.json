@@ -1,0 +1,112 @@
+[
+ {
+  "adcode": "61030350",
+  "name": "蟠龙镇",
+  "parentDistrictAdcode": "610303",
+  "center": [
+   107.20448,
+   34.41661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030351",
+  "name": "陈仓镇",
+  "parentDistrictAdcode": "610303",
+  "center": [
+   107.19867,
+   34.36401
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030352",
+  "name": "金河镇",
+  "parentDistrictAdcode": "610303",
+  "center": [
+   107.13659,
+   34.44024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030353",
+  "name": "东风路街道",
+  "parentDistrictAdcode": "610303",
+  "center": [
+   107.17822,
+   34.3627
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030354",
+  "name": "西关街道",
+  "parentDistrictAdcode": "610303",
+  "center": [
+   107.12389,
+   34.37881
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030355",
+  "name": "中山东路街道",
+  "parentDistrictAdcode": "610303",
+  "center": [
+   107.15917,
+   34.37539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030356",
+  "name": "中山西路街道",
+  "parentDistrictAdcode": "610303",
+  "center": [
+   107.14245,
+   34.37624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030357",
+  "name": "硖石镇",
+  "parentDistrictAdcode": "610303",
+  "center": [
+   107.07294,
+   34.37885
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030358",
+  "name": "群众路街道",
+  "parentDistrictAdcode": "610303",
+  "center": [
+   107.15612,
+   34.38033
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030359",
+  "name": "十里铺街道",
+  "parentDistrictAdcode": "610303",
+  "center": [
+   107.19627,
+   34.36741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61030360",
+  "name": "卧龙寺街道",
+  "parentDistrictAdcode": "610303",
+  "center": [
+   107.24215,
+   34.36361
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "22242450",
+  "name": "大兴沟镇 대흥구진",
+  "parentDistrictAdcode": "222424",
+  "center": [
+   129.65856,
+   43.41878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242451",
+  "name": "汪清镇 왕청진",
+  "parentDistrictAdcode": "222424",
+  "center": [
+   129.76423,
+   43.31535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242452",
+  "name": "百草沟镇 배초구진",
+  "parentDistrictAdcode": "222424",
+  "center": [
+   129.61065,
+   43.26426
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242453",
+  "name": "天桥岭镇 천교령진",
+  "parentDistrictAdcode": "222424",
+  "center": [
+   129.64195,
+   43.58946
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242454",
+  "name": "东光镇 동광진",
+  "parentDistrictAdcode": "222424",
+  "center": [
+   129.81475,
+   43.29356
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242455",
+  "name": "鸡冠乡 계관향",
+  "parentDistrictAdcode": "222424",
+  "center": [
+   129.86747,
+   43.47517
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242456",
+  "name": "复兴镇 복흥진",
+  "parentDistrictAdcode": "222424",
+  "center": [
+   130.49837,
+   43.36302
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242457",
+  "name": "春阳镇 춘양진",
+  "parentDistrictAdcode": "222424",
+  "center": [
+   129.45017,
+   43.71038
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242458",
+  "name": "罗子沟镇 라자구진",
+  "parentDistrictAdcode": "222424",
+  "center": [
+   130.3485,
+   43.72951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242459",
+  "name": "大川街道 대천가두",
+  "parentDistrictAdcode": "222424",
+  "center": [
+   129.77619,
+   43.31309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242460",
+  "name": "新民街道 신민가두",
+  "parentDistrictAdcode": "222424",
+  "center": [
+   129.76127,
+   43.3166
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242461",
+  "name": "汪清经济开发区 왕청경제개발구",
+  "parentDistrictAdcode": "222424",
+  "center": [
+   129.8184,
+   43.30147
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "22242462",
+  "name": "长荣街道 장영가두",
+  "parentDistrictAdcode": "222424",
+  "center": [
+   129.77123,
+   43.31985
+  ],
+  "radiusMeters": 3000
+ }
+]

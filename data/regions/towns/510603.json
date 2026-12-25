@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "51060350",
+  "name": "孝泉镇",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.28091,
+   31.24026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060351",
+  "name": "德新镇",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.35876,
+   31.24842
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060352",
+  "name": "柏隆镇",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.32637,
+   31.30163
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060353",
+  "name": "新中镇",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.53613,
+   31.12291
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060354",
+  "name": "黄许镇",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.41919,
+   31.23963
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060355",
+  "name": "扬嘉",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.3227,
+   31.18006
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060356",
+  "name": "景福",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.28448,
+   31.16929
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060357",
+  "name": "通江",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.53653,
+   31.17994
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060358",
+  "name": "寿丰场",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.44736,
+   31.10809
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060359",
+  "name": "双东镇",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.48817,
+   31.17087
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060360",
+  "name": "城南街道",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.38701,
+   31.12138
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060361",
+  "name": "天元街道",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.33551,
+   31.12878
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060362",
+  "name": "旌阳街道",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.39279,
+   31.13422
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060363",
+  "name": "黄河路",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.42087,
+   31.14847
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060364",
+  "name": "东湖街道",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.411,
+   31.13679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060365",
+  "name": "和新镇",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.47111,
+   31.04886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060366",
+  "name": "八角井街道",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.39594,
+   31.06159
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060367",
+  "name": "工农街道",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.37517,
+   31.09693
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060368",
+  "name": "旌东街道",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.41143,
+   31.11062
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060369",
+  "name": "城北",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.39975,
+   31.16707
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51060370",
+  "name": "孝感街道",
+  "parentDistrictAdcode": "510603",
+  "center": [
+   104.38517,
+   31.17367
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "51112950",
+  "name": "利店镇",
+  "parentDistrictAdcode": "511129",
+  "center": [
+   103.71267,
+   28.95421
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112951",
+  "name": "武圣乡",
+  "parentDistrictAdcode": "511129",
+  "center": [
+   103.75202,
+   28.97411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112952",
+  "name": "凤村",
+  "parentDistrictAdcode": "511129",
+  "center": [
+   103.70408,
+   29.00126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112953",
+  "name": "舟坝镇",
+  "parentDistrictAdcode": "511129",
+  "center": [
+   103.70905,
+   29.07389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112954",
+  "name": "幸福",
+  "parentDistrictAdcode": "511129",
+  "center": [
+   103.89761,
+   28.93814
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112955",
+  "name": "高笋乡",
+  "parentDistrictAdcode": "511129",
+  "center": [
+   103.75926,
+   29.10841
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112956",
+  "name": "箭板镇",
+  "parentDistrictAdcode": "511129",
+  "center": [
+   104.1206,
+   29.00321
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112957",
+  "name": "底堡乡",
+  "parentDistrictAdcode": "511129",
+  "center": [
+   104.01006,
+   28.90806
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112958",
+  "name": "大楠镇",
+  "parentDistrictAdcode": "511129",
+  "center": [
+   104.00654,
+   28.96505
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112959",
+  "name": "茨竹乡",
+  "parentDistrictAdcode": "511129",
+  "center": [
+   103.64428,
+   29.15641
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112960",
+  "name": "杨村乡",
+  "parentDistrictAdcode": "511129",
+  "center": [
+   103.64653,
+   29.08636
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112961",
+  "name": "沐溪镇",
+  "parentDistrictAdcode": "511129",
+  "center": [
+   103.90365,
+   28.96615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112962",
+  "name": "永福镇",
+  "parentDistrictAdcode": "511129",
+  "center": [
+   103.95064,
+   28.84292
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112963",
+  "name": "黄丹镇",
+  "parentDistrictAdcode": "511129",
+  "center": [
+   103.72602,
+   29.17224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51112964",
+  "name": "富新镇",
+  "parentDistrictAdcode": "511129",
+  "center": [
+   103.84918,
+   29.04005
+  ],
+  "radiusMeters": 3000
+ }
+]

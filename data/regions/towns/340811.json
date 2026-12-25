@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "34081150",
+  "name": "大龙山镇",
+  "parentDistrictAdcode": "340811",
+  "center": [
+   117.00744,
+   30.59773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34081151",
+  "name": "罗岭镇",
+  "parentDistrictAdcode": "340811",
+  "center": [
+   117.03694,
+   30.71355
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34081152",
+  "name": "杨桥镇",
+  "parentDistrictAdcode": "340811",
+  "center": [
+   117.09034,
+   30.65013
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34081153",
+  "name": "菱北街道",
+  "parentDistrictAdcode": "340811",
+  "center": [
+   117.06632,
+   30.53528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34081154",
+  "name": "大桥街道",
+  "parentDistrictAdcode": "340811",
+  "center": [
+   117.08481,
+   30.54477
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34081155",
+  "name": "白泽湖乡",
+  "parentDistrictAdcode": "340811",
+  "center": [
+   117.12465,
+   30.60539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34081156",
+  "name": "五横乡",
+  "parentDistrictAdcode": "340811",
+  "center": [
+   116.98724,
+   30.67749
+  ],
+  "radiusMeters": 3000
+ }
+]

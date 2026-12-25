@@ -1,0 +1,162 @@
+[
+ {
+  "adcode": "37132750",
+  "name": "坊前镇",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   118.99534,
+   35.16027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132751",
+  "name": "道口镇",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   118.71038,
+   35.27045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132752",
+  "name": "筵宾镇",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   118.78317,
+   35.26066
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132753",
+  "name": "文疃镇",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   119.04273,
+   35.33678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132754",
+  "name": "相沟镇",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   118.75982,
+   35.0761
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132755",
+  "name": "岭泉镇",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   118.7279,
+   35.22615
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132756",
+  "name": "涝坡镇",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   118.93527,
+   35.28632
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132757",
+  "name": "十字路街道",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   118.84193,
+   35.18056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132758",
+  "name": "洙边镇",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   118.86676,
+   35.08973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132759",
+  "name": "板泉镇",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   118.69301,
+   35.12391
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132760",
+  "name": "大店镇",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   118.77106,
+   35.33922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132761",
+  "name": "坪上镇",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   119.07699,
+   35.17853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132762",
+  "name": "朱芦镇",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   119.14799,
+   35.2638
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132763",
+  "name": "团林镇",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   119.13278,
+   35.1224
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132764",
+  "name": "壮岗镇",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   119.04768,
+   35.08475
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37132765",
+  "name": "临沂临港经济开发区",
+  "parentDistrictAdcode": "371327",
+  "center": [
+   119.10206,
+   35.2393
+  ],
+  "radiusMeters": 3000
+ }
+]

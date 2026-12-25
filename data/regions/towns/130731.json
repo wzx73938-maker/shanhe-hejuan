@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "13073150",
+  "name": "矾山镇",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.43958,
+   40.22772
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073151",
+  "name": "河东镇",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.31405,
+   39.8791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073152",
+  "name": "大河南镇",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.15265,
+   39.72412
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073153",
+  "name": "五堡镇",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.27184,
+   40.33759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073154",
+  "name": "温泉屯镇",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.37634,
+   40.34781
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073155",
+  "name": "栾庄乡",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.22503,
+   40.30034
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073156",
+  "name": "卧佛寺镇",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.31679,
+   40.14607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073157",
+  "name": "张家堡镇",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.25805,
+   40.44198
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073158",
+  "name": "东小庄镇",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.33889,
+   40.37607
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073159",
+  "name": "大堡镇",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.10681,
+   40.11223
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073160",
+  "name": "保岱镇",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.14083,
+   40.28953
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073161",
+  "name": "黑山寺乡",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.33771,
+   40.21188
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073162",
+  "name": "辉耀镇",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.15414,
+   40.24702
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073163",
+  "name": "蟒石口镇",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.22594,
+   39.78901
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073164",
+  "name": "武家沟镇",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.06342,
+   40.34825
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073165",
+  "name": "谢家堡乡",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.36679,
+   39.94069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13073166",
+  "name": "涿鹿镇",
+  "parentDistrictAdcode": "130731",
+  "center": [
+   115.20778,
+   40.37869
+  ],
+  "radiusMeters": 3000
+ }
+]

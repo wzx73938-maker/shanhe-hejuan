@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "34102301",
+  "name": "宏村镇",
+  "parentDistrictAdcode": "341023",
+  "center": [
+   117.9833,
+   29.9167
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "34102302",
+  "name": "西递镇",
+  "parentDistrictAdcode": "341023",
+  "center": [
+   117.9833,
+   29.9
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "34102303",
+  "name": "碧阳镇",
+  "parentDistrictAdcode": "341023",
+  "center": [
+   117.9333,
+   29.9167
+  ],
+  "radiusMeters": 3500
+ },
+ {
+  "adcode": "34102350",
+  "name": "渔亭镇",
+  "parentDistrictAdcode": "341023",
+  "center": [
+   117.97483,
+   29.83779
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102351",
+  "name": "美溪乡",
+  "parentDistrictAdcode": "341023",
+  "center": [
+   117.80091,
+   30.07709
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102352",
+  "name": "柯村镇",
+  "parentDistrictAdcode": "341023",
+  "center": [
+   117.74994,
+   30.11043
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102353",
+  "name": "洪星乡",
+  "parentDistrictAdcode": "341023",
+  "center": [
+   117.81899,
+   30.01396
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102354",
+  "name": "宏潭乡",
+  "parentDistrictAdcode": "341023",
+  "center": [
+   117.86215,
+   30.08886
+  ],
+  "radiusMeters": 3000
+ }
+]

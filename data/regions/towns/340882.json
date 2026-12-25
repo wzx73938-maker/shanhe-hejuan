@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "34088250",
+  "name": "梅城镇",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.57863,
+   30.63366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088251",
+  "name": "槎水镇",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.5674,
+   30.8503
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088252",
+  "name": "黄柏镇",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.61313,
+   30.92178
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088253",
+  "name": "黄铺镇",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.49216,
+   30.57004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088254",
+  "name": "天柱山镇",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.4956,
+   30.68094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088255",
+  "name": "王河镇",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.57663,
+   30.50872
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088256",
+  "name": "源潭镇",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.68332,
+   30.81685
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088257",
+  "name": "余井镇",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.60875,
+   30.72189
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088258",
+  "name": "官庄镇",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.61387,
+   31.01454
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088259",
+  "name": "黄泥镇",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.49149,
+   30.47521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088260",
+  "name": "龙潭乡",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.55094,
+   30.76741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088261",
+  "name": "痘姆乡",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.49514,
+   30.61958
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088262",
+  "name": "塔畈乡",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.56491,
+   30.93069
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088263",
+  "name": "水吼镇",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.39627,
+   30.69039
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088264",
+  "name": "五庙乡",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.30612,
+   30.66774
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088265",
+  "name": "油坝乡",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.63989,
+   30.53769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34088266",
+  "name": "野寨",
+  "parentDistrictAdcode": "340882",
+  "center": [
+   116.50306,
+   30.66212
+  ],
+  "radiusMeters": 3000
+ }
+]

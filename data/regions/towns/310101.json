@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "31010150",
+  "name": "外滩街道",
+  "parentDistrictAdcode": "310101",
+  "center": [
+   121.48144,
+   31.23948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010151",
+  "name": "半淞园路街道",
+  "parentDistrictAdcode": "310101",
+  "center": [
+   121.48719,
+   31.20712
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010152",
+  "name": "老西门街道",
+  "parentDistrictAdcode": "310101",
+  "center": [
+   121.4861,
+   31.21518
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010153",
+  "name": "豫园街道",
+  "parentDistrictAdcode": "310101",
+  "center": [
+   121.48755,
+   31.22539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010154",
+  "name": "小东门街道",
+  "parentDistrictAdcode": "310101",
+  "center": [
+   121.50102,
+   31.21992
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010155",
+  "name": "五里桥街道",
+  "parentDistrictAdcode": "310101",
+  "center": [
+   121.48153,
+   31.20092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010156",
+  "name": "打浦桥街道",
+  "parentDistrictAdcode": "310101",
+  "center": [
+   121.47325,
+   31.20368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010157",
+  "name": "南京东路街道",
+  "parentDistrictAdcode": "310101",
+  "center": [
+   121.46882,
+   31.22922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010158",
+  "name": "瑞金二路街道",
+  "parentDistrictAdcode": "310101",
+  "center": [
+   121.46709,
+   31.21737
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "31010159",
+  "name": "淮海中路街道",
+  "parentDistrictAdcode": "310101",
+  "center": [
+   121.47576,
+   31.21498
+  ],
+  "radiusMeters": 3000
+ }
+]

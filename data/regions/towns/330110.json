@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "33011001",
+  "name": "良渚街道",
+  "parentDistrictAdcode": "330110",
+  "center": [
+   120.0315,
+   30.401
+  ],
+  "radiusMeters": 5000
+ },
+ {
+  "adcode": "33011002",
+  "name": "瓶窑镇",
+  "parentDistrictAdcode": "330110",
+  "center": [
+   119.973,
+   30.4161
+  ],
+  "radiusMeters": 4500
+ },
+ {
+  "adcode": "33011050",
+  "name": "鸬鸟镇",
+  "parentDistrictAdcode": "330110",
+  "center": [
+   119.76112,
+   30.45152
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011051",
+  "name": "百丈镇",
+  "parentDistrictAdcode": "330110",
+  "center": [
+   119.73089,
+   30.51982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011052",
+  "name": "黄湖镇",
+  "parentDistrictAdcode": "330110",
+  "center": [
+   119.80783,
+   30.44792
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011053",
+  "name": "径山镇",
+  "parentDistrictAdcode": "330110",
+  "center": [
+   119.86522,
+   30.37489
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011054",
+  "name": "仓前街道",
+  "parentDistrictAdcode": "330110",
+  "center": [
+   120.00969,
+   30.2828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011055",
+  "name": "余杭街道",
+  "parentDistrictAdcode": "330110",
+  "center": [
+   119.95285,
+   30.25731
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011056",
+  "name": "中泰街道",
+  "parentDistrictAdcode": "330110",
+  "center": [
+   119.92782,
+   30.23797
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011057",
+  "name": "闲林街道",
+  "parentDistrictAdcode": "330110",
+  "center": [
+   119.98313,
+   30.23164
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011058",
+  "name": "仁和街道",
+  "parentDistrictAdcode": "330110",
+  "center": [
+   120.09149,
+   30.44417
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33011059",
+  "name": "五常街道",
+  "parentDistrictAdcode": "330110",
+  "center": [
+   120.03635,
+   30.24912
+  ],
+  "radiusMeters": 3000
+ }
+]

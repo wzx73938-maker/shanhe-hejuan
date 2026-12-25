@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "42010250",
+  "name": "花桥街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.28593,
+   30.61807
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010251",
+  "name": "新村街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.32308,
+   30.63173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010252",
+  "name": "二七街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.31719,
+   30.62342
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010253",
+  "name": "丹水池街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.33032,
+   30.64418
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010254",
+  "name": "后湖街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.30414,
+   30.6501
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010255",
+  "name": "百步亭花园",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.31526,
+   30.64389
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010256",
+  "name": "谌家矶街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.37224,
+   30.68345
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010257",
+  "name": "车站街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.2973,
+   30.59395
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010258",
+  "name": "一元街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.30396,
+   30.59259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010259",
+  "name": "台北街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.28,
+   30.59729
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010260",
+  "name": "西马街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.28583,
+   30.59245
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010261",
+  "name": "大智街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.29044,
+   30.58597
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010262",
+  "name": "四唯街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.30612,
+   30.60044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010263",
+  "name": "永清街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.31118,
+   30.60684
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010264",
+  "name": "球场街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.29373,
+   30.5927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010265",
+  "name": "劳动街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.29939,
+   30.60415
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "42010266",
+  "name": "塔子湖街道",
+  "parentDistrictAdcode": "420102",
+  "center": [
+   114.27984,
+   30.64597
+  ],
+  "radiusMeters": 3000
+ }
+]

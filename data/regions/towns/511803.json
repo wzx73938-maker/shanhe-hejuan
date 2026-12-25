@@ -1,0 +1,212 @@
+[
+ {
+  "adcode": "51180350",
+  "name": "合江",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.18249,
+   29.98096
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180351",
+  "name": "永兴街道",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.15761,
+   30.02902
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180352",
+  "name": "车岭镇",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.23644,
+   30.07848
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180353",
+  "name": "红星镇",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.28537,
+   30.1497
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180354",
+  "name": "联江乡",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.35255,
+   30.15959
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180355",
+  "name": "马岭镇",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.34505,
+   30.12306
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180356",
+  "name": "双河乡",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.28139,
+   30.09653
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180357",
+  "name": "城东乡",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.11505,
+   30.09297
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180358",
+  "name": "解放乡",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.24639,
+   30.14558
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180359",
+  "name": "蒙阳街道",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.11412,
+   30.0844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180360",
+  "name": "新店镇",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.19048,
+   30.1406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180361",
+  "name": "建山乡",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.11288,
+   30.15329
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180362",
+  "name": "蒙顶山镇",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.09681,
+   30.06333
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180363",
+  "name": "万古镇",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.14146,
+   30.16129
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180364",
+  "name": "廖场乡",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.29311,
+   30.26271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180365",
+  "name": "中峰乡",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.17527,
+   30.18575
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180366",
+  "name": "红岩",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.17828,
+   29.98945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180367",
+  "name": "前进镇",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.19639,
+   30.04357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180368",
+  "name": "茅河镇",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.34558,
+   30.22271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180369",
+  "name": "黑竹镇",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.30276,
+   30.21296
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "51180370",
+  "name": "百丈镇",
+  "parentDistrictAdcode": "511803",
+  "center": [
+   103.23369,
+   30.18136
+  ],
+  "radiusMeters": 3000
+ }
+]

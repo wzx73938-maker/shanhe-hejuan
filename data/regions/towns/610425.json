@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "61042550",
+  "name": "赵镇",
+  "parentDistrictAdcode": "610425",
+  "center": [
+   108.5043,
+   34.55723
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042551",
+  "name": "西张堡镇",
+  "parentDistrictAdcode": "610425",
+  "center": [
+   108.56877,
+   34.50268
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042552",
+  "name": "阡东镇",
+  "parentDistrictAdcode": "610425",
+  "center": [
+   108.64153,
+   34.5179
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042553",
+  "name": "烽火镇",
+  "parentDistrictAdcode": "610425",
+  "center": [
+   108.63289,
+   34.55225
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042554",
+  "name": "烟霞镇",
+  "parentDistrictAdcode": "610425",
+  "center": [
+   108.54442,
+   34.57551
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042555",
+  "name": "史德镇",
+  "parentDistrictAdcode": "610425",
+  "center": [
+   108.43288,
+   34.39003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042556",
+  "name": "骏马镇",
+  "parentDistrictAdcode": "610425",
+  "center": [
+   108.55273,
+   34.46117
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042557",
+  "name": "叱干镇",
+  "parentDistrictAdcode": "610425",
+  "center": [
+   108.43618,
+   34.70541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042558",
+  "name": "南坊镇",
+  "parentDistrictAdcode": "610425",
+  "center": [
+   108.33422,
+   34.70199
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042559",
+  "name": "石潭镇",
+  "parentDistrictAdcode": "610425",
+  "center": [
+   108.36275,
+   34.57373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042560",
+  "name": "城关街道",
+  "parentDistrictAdcode": "610425",
+  "center": [
+   108.42559,
+   34.48168
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "61042561",
+  "name": "昭陵镇",
+  "parentDistrictAdcode": "610425",
+  "center": [
+   108.42134,
+   34.63926
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "adcode": "65282950",
+  "name": "西海镇",
+  "parentDistrictAdcode": "652829",
+  "center": [
+   86.66998,
+   41.98229
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282951",
+  "name": "本布图镇 بۈمبۈت ᠪᠤᠮᠪᠠᠲᠤ",
+  "parentDistrictAdcode": "652829",
+  "center": [
+   86.67243,
+   42.027
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282952",
+  "name": "塔温觉肯乡 تابانجۆكىن ᠲᠠᠪᠤᠨᠵᠥ᠋ᠬᠥᠨ",
+  "parentDistrictAdcode": "652829",
+  "center": [
+   86.67323,
+   42.06837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282953",
+  "name": "乌兰再格森镇",
+  "parentDistrictAdcode": "652829",
+  "center": [
+   86.68588,
+   41.93677
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282954",
+  "name": "博斯腾湖乡 باغراش يېزىسى ᠪᠣᠰᠲᠣᠨᠠᠭᠤᠷ ᠰᠤᠮᠤᠨ",
+  "parentDistrictAdcode": "652829",
+  "center": [
+   86.78054,
+   41.74759
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282955",
+  "name": "查干诺尔乡 چاغاننۇر ᠴᠠᠭᠠᠨᠨᠠᠭᠤᠷ",
+  "parentDistrictAdcode": "652829",
+  "center": [
+   86.60222,
+   41.96204
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282956",
+  "name": "才坎诺尔乡 چېكىننۇر ᠴᠡᠭᠡᠨᠨᠠᠭᠤᠷ",
+  "parentDistrictAdcode": "652829",
+  "center": [
+   86.62637,
+   41.92327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "65282957",
+  "name": "博湖镇 باغراش ᠪᠣᠰᠲᠣᠨᠠᠭᠤᠷ",
+  "parentDistrictAdcode": "652829",
+  "center": [
+   86.63348,
+   41.98026
+  ],
+  "radiusMeters": 3000
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "adcode": "14022650",
+  "name": "云兴镇",
+  "parentDistrictAdcode": "140226",
+  "center": [
+   112.72384,
+   40.024
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022651",
+  "name": "店湾镇",
+  "parentDistrictAdcode": "140226",
+  "center": [
+   112.87339,
+   39.97987
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022652",
+  "name": "管家堡乡",
+  "parentDistrictAdcode": "140226",
+  "center": [
+   112.89189,
+   40.17981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022653",
+  "name": "马道头乡",
+  "parentDistrictAdcode": "140226",
+  "center": [
+   112.77308,
+   39.88123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022654",
+  "name": "鹊儿山镇",
+  "parentDistrictAdcode": "140226",
+  "center": [
+   112.95022,
+   40.12331
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022655",
+  "name": "三屯乡",
+  "parentDistrictAdcode": "140226",
+  "center": [
+   112.72665,
+   40.10026
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022656",
+  "name": "小京庄乡",
+  "parentDistrictAdcode": "140226",
+  "center": [
+   112.65746,
+   39.88727
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022657",
+  "name": "张家场乡",
+  "parentDistrictAdcode": "140226",
+  "center": [
+   112.83334,
+   40.08432
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "14022658",
+  "name": "云燕街道",
+  "parentDistrictAdcode": "140226",
+  "center": [
+   112.92758,
+   40.08692
+  ],
+  "radiusMeters": 3000
+ }
+]

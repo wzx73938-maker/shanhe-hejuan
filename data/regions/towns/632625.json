@@ -1,0 +1,62 @@
+[
+ {
+  "adcode": "63262550",
+  "name": "白玉乡",
+  "parentDistrictAdcode": "632625",
+  "center": [
+   100.65734,
+   33.26967
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262551",
+  "name": "门堂乡",
+  "parentDistrictAdcode": "632625",
+  "center": [
+   101.04341,
+   33.77986
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262552",
+  "name": "索乎日麻乡",
+  "parentDistrictAdcode": "632625",
+  "center": [
+   100.93526,
+   33.52972
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262553",
+  "name": "哇赛乡",
+  "parentDistrictAdcode": "632625",
+  "center": [
+   100.62426,
+   33.72801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262554",
+  "name": "哇尔依乡",
+  "parentDistrictAdcode": "632625",
+  "center": [
+   100.54689,
+   33.32431
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "63262555",
+  "name": "智青松多镇",
+  "parentDistrictAdcode": "632625",
+  "center": [
+   101.48659,
+   33.43269
+  ],
+  "radiusMeters": 3000
+ }
+]

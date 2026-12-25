@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "37068550",
+  "name": "毕郭镇",
+  "parentDistrictAdcode": "370685",
+  "center": [
+   120.55994,
+   37.22388
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068551",
+  "name": "齐山镇",
+  "parentDistrictAdcode": "370685",
+  "center": [
+   120.37256,
+   37.23981
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068552",
+  "name": "玲珑镇",
+  "parentDistrictAdcode": "370685",
+  "center": [
+   120.4736,
+   37.41094
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068553",
+  "name": "辛庄镇",
+  "parentDistrictAdcode": "370685",
+  "center": [
+   120.23095,
+   37.49961
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068554",
+  "name": "张星镇",
+  "parentDistrictAdcode": "370685",
+  "center": [
+   120.34964,
+   37.46127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068555",
+  "name": "金岭镇",
+  "parentDistrictAdcode": "370685",
+  "center": [
+   120.30296,
+   37.39927
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068556",
+  "name": "蚕庄镇",
+  "parentDistrictAdcode": "370685",
+  "center": [
+   120.22125,
+   37.39973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068557",
+  "name": "夏甸镇",
+  "parentDistrictAdcode": "370685",
+  "center": [
+   120.38221,
+   37.18741
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068558",
+  "name": "阜山镇",
+  "parentDistrictAdcode": "370685",
+  "center": [
+   120.56324,
+   37.40041
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068559",
+  "name": "大秦家街道",
+  "parentDistrictAdcode": "370685",
+  "center": [
+   120.45636,
+   37.36121
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068560",
+  "name": "温泉街道",
+  "parentDistrictAdcode": "370685",
+  "center": [
+   120.4348,
+   37.36279
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068561",
+  "name": "泉山街道",
+  "parentDistrictAdcode": "370685",
+  "center": [
+   120.41264,
+   37.35435
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068562",
+  "name": "罗峰街道",
+  "parentDistrictAdcode": "370685",
+  "center": [
+   120.39936,
+   37.36724
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068563",
+  "name": "梦芝街道",
+  "parentDistrictAdcode": "370685",
+  "center": [
+   120.39705,
+   37.38375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068564",
+  "name": "罗山黄金生态旅游区",
+  "parentDistrictAdcode": "370685",
+  "center": [
+   120.48205,
+   37.43573
+  ],
+  "radiusMeters": 3000
+ }
+]

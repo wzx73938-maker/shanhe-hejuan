@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "35040350",
+  "name": "城东",
+  "parentDistrictAdcode": "350403",
+  "center": [
+   117.62362,
+   26.24295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35040351",
+  "name": "莘口镇",
+  "parentDistrictAdcode": "350403",
+  "center": [
+   117.54368,
+   26.16142
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35040352",
+  "name": "岩前镇",
+  "parentDistrictAdcode": "350403",
+  "center": [
+   117.45685,
+   26.25945
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35040353",
+  "name": "中村乡",
+  "parentDistrictAdcode": "350403",
+  "center": [
+   117.66626,
+   26.17139
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35040354",
+  "name": "陈大镇",
+  "parentDistrictAdcode": "350403",
+  "center": [
+   117.65268,
+   26.31108
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35040355",
+  "name": "洋溪镇",
+  "parentDistrictAdcode": "350403",
+  "center": [
+   117.73216,
+   26.30791
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35040356",
+  "name": "徐碧街道",
+  "parentDistrictAdcode": "350403",
+  "center": [
+   117.64456,
+   26.27601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35040357",
+  "name": "白沙街道",
+  "parentDistrictAdcode": "350403",
+  "center": [
+   117.61154,
+   26.24217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35040358",
+  "name": "富兴堡街道",
+  "parentDistrictAdcode": "350403",
+  "center": [
+   117.60939,
+   26.21593
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35040359",
+  "name": "城关街道",
+  "parentDistrictAdcode": "350403",
+  "center": [
+   117.61275,
+   26.23364
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35040360",
+  "name": "荆西街道",
+  "parentDistrictAdcode": "350403",
+  "center": [
+   117.5516,
+   26.19275
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35040361",
+  "name": "列东街道",
+  "parentDistrictAdcode": "350403",
+  "center": [
+   117.63686,
+   26.27174
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "35040362",
+  "name": "列西街道",
+  "parentDistrictAdcode": "350403",
+  "center": [
+   117.62957,
+   26.26488
+  ],
+  "radiusMeters": 3000
+ }
+]

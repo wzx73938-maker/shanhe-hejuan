@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "62122250",
+  "name": "石鸡坝镇",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.44962,
+   33.06288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122251",
+  "name": "堡子坝镇",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.6219,
+   33.06151
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122252",
+  "name": "尖山乡",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.86369,
+   33.0334
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122253",
+  "name": "临江镇",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.93428,
+   33.06601
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122254",
+  "name": "梨坪镇",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.89096,
+   33.18115
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122255",
+  "name": "桥头镇",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.80903,
+   33.10999
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122256",
+  "name": "舍书乡",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.95111,
+   33.20127
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122257",
+  "name": "天池镇",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.78019,
+   33.16576
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122258",
+  "name": "碧口镇",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   105.24607,
+   32.74742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122259",
+  "name": "中寨镇",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.42082,
+   33.18754
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122260",
+  "name": "铁楼藏族乡",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.46703,
+   32.90943
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122261",
+  "name": "刘家坪乡",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.822,
+   32.7909
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122262",
+  "name": "丹堡镇",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.77629,
+   32.85948
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122263",
+  "name": "尚德镇",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.76155,
+   32.90233
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122264",
+  "name": "石坊镇",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.57393,
+   33.00054
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122265",
+  "name": "玉垒乡",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   105.02849,
+   32.8284
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122266",
+  "name": "范坝镇",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   105.11117,
+   32.73212
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122267",
+  "name": "口头坝乡",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.92771,
+   32.94343
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122268",
+  "name": "中庙镇",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   105.35381,
+   32.76658
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62122269",
+  "name": "城关镇",
+  "parentDistrictAdcode": "621222",
+  "center": [
+   104.69269,
+   32.93552
+  ],
+  "radiusMeters": 3000
+ }
+]

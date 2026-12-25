@@ -1,0 +1,242 @@
+[
+ {
+  "adcode": "41170250",
+  "name": "古城街道",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.05259,
+   32.88078
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170251",
+  "name": "蚁蜂镇",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   113.80591,
+   32.92252
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170252",
+  "name": "水屯镇",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.13691,
+   32.97276
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170253",
+  "name": "板桥镇",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   113.62687,
+   32.99563
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170254",
+  "name": "东风街道",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.06085,
+   32.99044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170255",
+  "name": "关王庙乡",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.01185,
+   33.06338
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170256",
+  "name": "胡庙乡",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   113.90767,
+   32.93699
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170257",
+  "name": "金桥街道",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.0676,
+   32.93801
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170258",
+  "name": "金河街道",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.01465,
+   33.00443
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170259",
+  "name": "金山街道",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.02107,
+   33.02983
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170260",
+  "name": "老河乡",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   113.72099,
+   32.91753
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170261",
+  "name": "老街街道",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.0359,
+   32.96368
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170262",
+  "name": "刘阁街道",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   113.96122,
+   32.98718
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170263",
+  "name": "南海街道",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.04974,
+   32.96361
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170264",
+  "name": "人民街道",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.0352,
+   32.97056
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170265",
+  "name": "沙河店镇",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   113.73101,
+   32.9949
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170266",
+  "name": "顺河街道",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.08397,
+   33.00119
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170267",
+  "name": "橡林街道",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.01585,
+   32.97423
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170268",
+  "name": "香山街道",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   113.98877,
+   32.93112
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170269",
+  "name": "西园街道",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.02553,
+   32.98122
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170270",
+  "name": "雪松街道",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.0354,
+   32.99266
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170271",
+  "name": "新华街道",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.03735,
+   32.98208
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170272",
+  "name": "朱古洞乡",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   114.00083,
+   32.87085
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41170273",
+  "name": "诸市镇",
+  "parentDistrictAdcode": "411702",
+  "center": [
+   113.8947,
+   33.05977
+  ],
+  "radiusMeters": 3000
+ }
+]

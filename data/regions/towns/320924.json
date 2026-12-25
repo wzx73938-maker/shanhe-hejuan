@@ -1,0 +1,122 @@
+[
+ {
+  "adcode": "32092450",
+  "name": "千秋镇",
+  "parentDistrictAdcode": "320924",
+  "center": [
+   120.23413,
+   33.87787
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092451",
+  "name": "海通镇",
+  "parentDistrictAdcode": "320924",
+  "center": [
+   120.34246,
+   33.80528
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092452",
+  "name": "临海镇",
+  "parentDistrictAdcode": "320924",
+  "center": [
+   120.23742,
+   33.98995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092453",
+  "name": "黄沙港镇",
+  "parentDistrictAdcode": "320924",
+  "center": [
+   120.39409,
+   33.72766
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092454",
+  "name": "兴桥镇",
+  "parentDistrictAdcode": "320924",
+  "center": [
+   120.23425,
+   33.66828
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092455",
+  "name": "海河镇",
+  "parentDistrictAdcode": "320924",
+  "center": [
+   120.03803,
+   33.72044
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092456",
+  "name": "四明镇",
+  "parentDistrictAdcode": "320924",
+  "center": [
+   120.06581,
+   33.88823
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092457",
+  "name": "洋马镇",
+  "parentDistrictAdcode": "320924",
+  "center": [
+   120.34985,
+   33.5812
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092458",
+  "name": "合德镇",
+  "parentDistrictAdcode": "320924",
+  "center": [
+   120.23007,
+   33.75865
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092459",
+  "name": "淮海农场",
+  "parentDistrictAdcode": "320924",
+  "center": [
+   120.24604,
+   34.08072
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092460",
+  "name": "新坍镇",
+  "parentDistrictAdcode": "320924",
+  "center": [
+   120.0958,
+   33.65749
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "32092461",
+  "name": "特庸镇",
+  "parentDistrictAdcode": "320924",
+  "center": [
+   120.27194,
+   33.50552
+  ],
+  "radiusMeters": 3000
+ }
+]

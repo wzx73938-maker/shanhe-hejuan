@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "50010750",
+  "name": "西彭镇",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.32691,
+   29.30295
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010751",
+  "name": "巴福镇",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.33082,
+   29.40911
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010752",
+  "name": "白市驿镇",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.36697,
+   29.48891
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010753",
+  "name": "含谷镇",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.37098,
+   29.51973
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010754",
+  "name": "黄桷坪街道",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.54403,
+   29.48794
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010755",
+  "name": "华岩镇",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.43786,
+   29.42904
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010756",
+  "name": "金凤镇",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.31184,
+   29.51853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010757",
+  "name": "九龙街道",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.51059,
+   29.51259
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010758",
+  "name": "石板镇",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.36299,
+   29.41922
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010759",
+  "name": "石坪桥街道",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.50257,
+   29.51622
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010760",
+  "name": "石桥铺街道",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.47037,
+   29.51793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010761",
+  "name": "陶家镇",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.34677,
+   29.36089
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010762",
+  "name": "铜罐驿镇",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.38599,
+   29.29562
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010763",
+  "name": "谢家湾街道",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.51971,
+   29.52146
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010764",
+  "name": "杨家坪街道",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.52395,
+   29.50758
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010765",
+  "name": "渝州路街道",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.48915,
+   29.53569
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010766",
+  "name": "中梁山街道",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.44318,
+   29.46173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010767",
+  "name": "走马镇",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.2968,
+   29.45968
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "50010768",
+  "name": "二郎街道",
+  "parentDistrictAdcode": "500107",
+  "center": [
+   106.4497,
+   29.50386
+  ],
+  "radiusMeters": 3000
+ }
+]

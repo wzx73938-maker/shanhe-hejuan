@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "33050301",
+  "name": "南浔镇",
+  "parentDistrictAdcode": "330503",
+  "center": [
+   120.4236,
+   30.875
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "33050302",
+  "name": "练市镇",
+  "parentDistrictAdcode": "330503",
+  "center": [
+   120.3893,
+   30.7133
+  ],
+  "radiusMeters": 4000
+ },
+ {
+  "adcode": "33050350",
+  "name": "善琏镇",
+  "parentDistrictAdcode": "330503",
+  "center": [
+   120.31286,
+   30.69617
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050351",
+  "name": "菱湖镇",
+  "parentDistrictAdcode": "330503",
+  "center": [
+   120.18229,
+   30.71253
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050352",
+  "name": "旧馆街道",
+  "parentDistrictAdcode": "330503",
+  "center": [
+   120.28305,
+   30.83469
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050353",
+  "name": "双林镇",
+  "parentDistrictAdcode": "330503",
+  "center": [
+   120.3248,
+   30.78173
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050354",
+  "name": "和孚镇",
+  "parentDistrictAdcode": "330503",
+  "center": [
+   120.15924,
+   30.77853
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050355",
+  "name": "千金镇",
+  "parentDistrictAdcode": "330503",
+  "center": [
+   120.24198,
+   30.6763
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050356",
+  "name": "东迁街道",
+  "parentDistrictAdcode": "330503",
+  "center": [
+   120.41399,
+   30.85995
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33050357",
+  "name": "石淙镇",
+  "parentDistrictAdcode": "330503",
+  "center": [
+   120.26752,
+   30.7206
+  ],
+  "radiusMeters": 3000
+ }
+]

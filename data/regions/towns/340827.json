@@ -1,0 +1,132 @@
+[
+ {
+  "adcode": "34082750",
+  "name": "华阳镇",
+  "parentDistrictAdcode": "340827",
+  "center": [
+   116.75522,
+   30.092
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082751",
+  "name": "漳湖镇",
+  "parentDistrictAdcode": "340827",
+  "center": [
+   116.89394,
+   30.34596
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082752",
+  "name": "长岭镇",
+  "parentDistrictAdcode": "340827",
+  "center": [
+   116.55587,
+   30.22976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082753",
+  "name": "鸦滩镇",
+  "parentDistrictAdcode": "340827",
+  "center": [
+   116.56087,
+   30.31535
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082754",
+  "name": "杨湾镇",
+  "parentDistrictAdcode": "340827",
+  "center": [
+   116.61938,
+   30.09649
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082755",
+  "name": "凉泉乡",
+  "parentDistrictAdcode": "340827",
+  "center": [
+   116.60684,
+   30.19824
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082756",
+  "name": "高士镇",
+  "parentDistrictAdcode": "340827",
+  "center": [
+   116.73293,
+   30.31028
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082757",
+  "name": "雷池镇",
+  "parentDistrictAdcode": "340827",
+  "center": [
+   116.81489,
+   30.14577
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082758",
+  "name": "赛口镇",
+  "parentDistrictAdcode": "340827",
+  "center": [
+   116.80107,
+   30.33337
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082759",
+  "name": "太慈镇",
+  "parentDistrictAdcode": "340827",
+  "center": [
+   116.70656,
+   30.20769
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082760",
+  "name": "吉水",
+  "parentDistrictAdcode": "340827",
+  "center": [
+   116.68523,
+   30.10048
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082761",
+  "name": "雷阳街道",
+  "parentDistrictAdcode": "340827",
+  "center": [
+   116.67678,
+   30.14504
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34082762",
+  "name": "回龙街道",
+  "parentDistrictAdcode": "340827",
+  "center": [
+   116.71359,
+   30.13146
+  ],
+  "radiusMeters": 3000
+ }
+]

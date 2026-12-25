@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "34102450",
+  "name": "柏溪乡",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.80669,
+   29.89652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102451",
+  "name": "大坦乡",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.75753,
+   29.94273
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102452",
+  "name": "凫峰镇",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.83854,
+   29.74545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102453",
+  "name": "金字牌镇",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.81303,
+   29.84375
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102454",
+  "name": "渚口乡",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.49012,
+   29.85165
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102455",
+  "name": "历口镇",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.51323,
+   29.89736
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102456",
+  "name": "闪里镇",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.36134,
+   29.85123
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102457",
+  "name": "新安镇",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.28702,
+   29.88367
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102458",
+  "name": "小路口镇",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.61586,
+   29.85956
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102459",
+  "name": "平里镇",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.61263,
+   29.73264
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102460",
+  "name": "祁红乡",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.67723,
+   29.6906
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102461",
+  "name": "芦溪乡",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.51388,
+   29.706
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102462",
+  "name": "溶口乡",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.54682,
+   29.7416
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102463",
+  "name": "箬坑乡",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.38793,
+   29.94406
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102464",
+  "name": "安凌镇",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.62583,
+   30.04016
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102465",
+  "name": "古溪乡",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.58208,
+   29.94466
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102466",
+  "name": "祁山镇",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.71845,
+   29.8524
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34102467",
+  "name": "塔坊镇",
+  "parentDistrictAdcode": "341024",
+  "center": [
+   117.66562,
+   29.78284
+  ],
+  "radiusMeters": 3000
+ }
+]

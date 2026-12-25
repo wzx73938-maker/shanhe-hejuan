@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "13102250",
+  "name": "柳泉镇",
+  "parentDistrictAdcode": "131022",
+  "center": [
+   116.31384,
+   39.36648
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102251",
+  "name": "宫村镇",
+  "parentDistrictAdcode": "131022",
+  "center": [
+   116.19001,
+   39.4679
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102252",
+  "name": "固安镇",
+  "parentDistrictAdcode": "131022",
+  "center": [
+   116.3039,
+   39.44191
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102253",
+  "name": "东湾镇",
+  "parentDistrictAdcode": "131022",
+  "center": [
+   116.18703,
+   39.40773
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102254",
+  "name": "马庄镇",
+  "parentDistrictAdcode": "131022",
+  "center": [
+   116.26259,
+   39.19249
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102255",
+  "name": "渠沟镇",
+  "parentDistrictAdcode": "131022",
+  "center": [
+   116.25984,
+   39.28747
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102256",
+  "name": "彭村乡",
+  "parentDistrictAdcode": "131022",
+  "center": [
+   116.25242,
+   39.35217
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102257",
+  "name": "礼让店乡",
+  "parentDistrictAdcode": "131022",
+  "center": [
+   116.23219,
+   39.24076
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102258",
+  "name": "固安温泉休闲商务产业园区",
+  "parentDistrictAdcode": "131022",
+  "center": [
+   116.30434,
+   39.23414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "13102259",
+  "name": "牛驼镇",
+  "parentDistrictAdcode": "131022",
+  "center": [
+   116.3426,
+   39.26827
+  ],
+  "radiusMeters": 3000
+ }
+]

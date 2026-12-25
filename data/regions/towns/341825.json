@@ -1,0 +1,102 @@
+[
+ {
+  "adcode": "34182550",
+  "name": "兴隆镇",
+  "parentDistrictAdcode": "341825",
+  "center": [
+   118.3476,
+   30.3546
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182551",
+  "name": "旌阳镇",
+  "parentDistrictAdcode": "341825",
+  "center": [
+   118.54049,
+   30.28642
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182552",
+  "name": "俞村镇",
+  "parentDistrictAdcode": "341825",
+  "center": [
+   118.63494,
+   30.34522
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182553",
+  "name": "云乐镇",
+  "parentDistrictAdcode": "341825",
+  "center": [
+   118.63899,
+   30.44539
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182554",
+  "name": "蔡家桥镇",
+  "parentDistrictAdcode": "341825",
+  "center": [
+   118.47754,
+   30.3402
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182555",
+  "name": "孙村镇",
+  "parentDistrictAdcode": "341825",
+  "center": [
+   118.41956,
+   30.31312
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182556",
+  "name": "庙首镇",
+  "parentDistrictAdcode": "341825",
+  "center": [
+   118.40063,
+   30.26403
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182557",
+  "name": "白地镇",
+  "parentDistrictAdcode": "341825",
+  "center": [
+   118.37742,
+   30.20004
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182558",
+  "name": "版书镇",
+  "parentDistrictAdcode": "341825",
+  "center": [
+   118.5105,
+   30.22521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "34182559",
+  "name": "三溪镇",
+  "parentDistrictAdcode": "341825",
+  "center": [
+   118.43328,
+   30.37461
+  ],
+  "radiusMeters": 3000
+ }
+]

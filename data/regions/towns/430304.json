@@ -1,0 +1,172 @@
+[
+ {
+  "adcode": "43030450",
+  "name": "易家湾",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   113.01412,
+   27.91499
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030451",
+  "name": "岳塘街道",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   112.91399,
+   27.82715
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030452",
+  "name": "东坪街道",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   112.90811,
+   27.84351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030453",
+  "name": "中洲路",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   112.93264,
+   27.80955
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030454",
+  "name": "下摄司街道",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   112.92867,
+   27.80311
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030455",
+  "name": "建设路街道",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   112.92067,
+   27.83365
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030456",
+  "name": "滴水埠",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   112.96452,
+   27.86778
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030457",
+  "name": "社建村",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   112.96015,
+   27.86195
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030458",
+  "name": "五里堆街道",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   112.95718,
+   27.85588
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030459",
+  "name": "宝塔街道",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   112.95165,
+   27.84624
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030460",
+  "name": "板塘街道",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   112.99553,
+   27.84545
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030461",
+  "name": "双马街道",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   112.99471,
+   27.83451
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030462",
+  "name": "红旗",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   112.93578,
+   27.83915
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030463",
+  "name": "霞城街道",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   112.93003,
+   27.82322
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030464",
+  "name": "昭山镇",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   113.01872,
+   27.96363
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030465",
+  "name": "荷塘街道",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   112.98411,
+   27.88479
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "43030466",
+  "name": "书院路街道",
+  "parentDistrictAdcode": "430304",
+  "center": [
+   112.9481,
+   27.81062
+  ],
+  "radiusMeters": 3000
+ }
+]

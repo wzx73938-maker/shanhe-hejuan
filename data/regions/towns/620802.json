@@ -1,0 +1,202 @@
+[
+ {
+  "adcode": "62080250",
+  "name": "峡门回族乡",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.67655,
+   35.46309
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080251",
+  "name": "四十里铺镇",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.86122,
+   35.47267
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080252",
+  "name": "白水镇",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.99491,
+   35.43288
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080253",
+  "name": "安国镇",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.51926,
+   35.64065
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080254",
+  "name": "草峰镇",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.90011,
+   35.56982
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080255",
+  "name": "花所镇",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   107.09004,
+   35.40476
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080256",
+  "name": "崆峒镇",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.59948,
+   35.54633
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080257",
+  "name": "柳湖镇",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.6842,
+   35.54436
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080258",
+  "name": "麻武乡",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.56686,
+   35.4492
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080259",
+  "name": "索罗乡",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   107.14667,
+   35.4471
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080260",
+  "name": "香莲乡",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.82844,
+   35.56425
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080261",
+  "name": "白庙回族乡",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.71345,
+   35.58438
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080262",
+  "name": "大秦回族乡",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.62114,
+   35.61567
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080263",
+  "name": "大寨回族乡",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.82263,
+   35.38991
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080264",
+  "name": "上杨回族乡",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.76205,
+   35.46144
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080265",
+  "name": "西阳回族乡",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.58112,
+   35.6844
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080266",
+  "name": "寨河回族乡",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.69998,
+   35.65556
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080267",
+  "name": "东关街道",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.6965,
+   35.53661
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080268",
+  "name": "西郊街道",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.66219,
+   35.5485
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "62080269",
+  "name": "中街街道",
+  "parentDistrictAdcode": "620802",
+  "center": [
+   106.68634,
+   35.53846
+  ],
+  "radiusMeters": 3000
+ }
+]

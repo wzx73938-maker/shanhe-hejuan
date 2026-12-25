@@ -1,0 +1,292 @@
+[
+ {
+  "adcode": "54042350",
+  "name": "Gelling",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   94.97857,
+   29.13134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042351",
+  "name": "Kaying",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   94.67964,
+   28.40976
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042352",
+  "name": "Mechuka",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   94.13483,
+   28.59541
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042353",
+  "name": "Dambuk",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.61649,
+   28.2652
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042354",
+  "name": "Mebo",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.42462,
+   28.16411
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042355",
+  "name": "背崩乡",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.17568,
+   29.24213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042356",
+  "name": "格当乡",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.66941,
+   29.43974
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042357",
+  "name": "达木乡",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.46464,
+   29.49206
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042358",
+  "name": "加热萨乡",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.75756,
+   29.467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042359",
+  "name": "墨脱镇",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.33011,
+   29.32213
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042360",
+  "name": "德兴乡",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.30371,
+   29.32328
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042361",
+  "name": "Along",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   94.79942,
+   28.16619
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042362",
+  "name": "Yingkiong",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.02872,
+   28.63768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042363",
+  "name": "Bilat",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.18199,
+   27.94215
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042364",
+  "name": "Basar",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   94.68878,
+   27.97951
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042365",
+  "name": "Baririjo",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   94.45068,
+   27.9409
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042366",
+  "name": "Liromoba",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   94.49765,
+   28.0678
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042367",
+  "name": "Gensi",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   94.62603,
+   27.83913
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042368",
+  "name": "Pasighat",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.33357,
+   28.05552
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042369",
+  "name": "Dumporijo",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   94.28003,
+   27.97742
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042370",
+  "name": "Boleng",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   94.95504,
+   28.31875
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042371",
+  "name": "Kamba",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   94.67718,
+   28.26433
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042372",
+  "name": "Katan",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.16034,
+   28.31125
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042373",
+  "name": "Tuting",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   94.89322,
+   28.98886
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042374",
+  "name": "Mipi",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.81512,
+   28.94711
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042375",
+  "name": "Mipi HQ",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.80883,
+   28.96088
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042376",
+  "name": "Singa",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.18443,
+   28.81714
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042377",
+  "name": "帮辛乡",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.24833,
+   29.227
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "54042378",
+  "name": "甘登乡",
+  "parentDistrictAdcode": "540423",
+  "center": [
+   95.14902,
+   29.16634
+  ],
+  "radiusMeters": 3000
+ }
+]

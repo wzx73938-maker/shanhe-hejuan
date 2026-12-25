@@ -1,0 +1,182 @@
+[
+ {
+  "adcode": "41042250",
+  "name": "邓李乡",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.50818,
+   33.67068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042251",
+  "name": "洪庄杨镇",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.52313,
+   33.72895
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042252",
+  "name": "廉村镇",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.48273,
+   33.60984
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042253",
+  "name": "龙泉镇",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.43139,
+   33.48689
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042254",
+  "name": "仙台镇",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.45689,
+   33.52884
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042255",
+  "name": "水寨乡",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.54903,
+   33.62045
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042256",
+  "name": "保安镇",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.24312,
+   33.3816
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042257",
+  "name": "辛店镇",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.37838,
+   33.41234
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042258",
+  "name": "任店镇",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.23473,
+   33.62912
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042259",
+  "name": "遵化店镇",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.40765,
+   33.70373
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042260",
+  "name": "叶邑镇",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.31309,
+   33.49605
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042261",
+  "name": "田庄乡",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.36301,
+   33.56611
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042262",
+  "name": "龚店镇",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.4414,
+   33.66134
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042263",
+  "name": "夏李乡",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.22386,
+   33.52899
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042264",
+  "name": "常村镇",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.13044,
+   33.53068
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042265",
+  "name": "九龙街道",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.35579,
+   33.61242
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042266",
+  "name": "昆阳街道",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.3514,
+   33.61868
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "41042267",
+  "name": "马庄乡",
+  "parentDistrictAdcode": "410422",
+  "center": [
+   113.3518,
+   33.58859
+  ],
+  "radiusMeters": 3000
+ }
+]

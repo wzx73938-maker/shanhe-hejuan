@@ -1,0 +1,72 @@
+[
+ {
+  "adcode": "33092150",
+  "name": "岱东镇",
+  "parentDistrictAdcode": "330921",
+  "center": [
+   122.20332,
+   30.29351
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33092151",
+  "name": "高亭镇",
+  "parentDistrictAdcode": "330921",
+  "center": [
+   122.20165,
+   30.24357
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33092152",
+  "name": "衢山镇",
+  "parentDistrictAdcode": "330921",
+  "center": [
+   122.29511,
+   30.4491
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33092153",
+  "name": "长涂镇",
+  "parentDistrictAdcode": "330921",
+  "center": [
+   122.30909,
+   30.25167
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33092154",
+  "name": "秀山乡",
+  "parentDistrictAdcode": "330921",
+  "center": [
+   122.17088,
+   30.18589
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33092155",
+  "name": "岱西镇",
+  "parentDistrictAdcode": "330921",
+  "center": [
+   122.12259,
+   30.29011
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "33092156",
+  "name": "东沙镇",
+  "parentDistrictAdcode": "330921",
+  "center": [
+   122.1612,
+   30.30056
+  ],
+  "radiusMeters": 3000
+ }
+]

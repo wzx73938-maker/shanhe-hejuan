@@ -1,0 +1,22 @@
+[
+ {
+  "adcode": "23072350",
+  "name": "乌伊岭镇",
+  "parentDistrictAdcode": "230723",
+  "center": [
+   129.43565,
+   48.59674
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "23072351",
+  "name": "汤旺河镇",
+  "parentDistrictAdcode": "230723",
+  "center": [
+   129.57299,
+   48.45348
+  ],
+  "radiusMeters": 3000
+ }
+]

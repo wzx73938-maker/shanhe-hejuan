@@ -1,0 +1,152 @@
+[
+ {
+  "adcode": "52032350",
+  "name": "坪乐镇",
+  "parentDistrictAdcode": "520323",
+  "center": [
+   107.46619,
+   28.20896
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032351",
+  "name": "蒲场镇",
+  "parentDistrictAdcode": "520323",
+  "center": [
+   107.08842,
+   27.89768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032352",
+  "name": "郑场镇",
+  "parentDistrictAdcode": "520323",
+  "center": [
+   107.25726,
+   27.88521
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032353",
+  "name": "旺草镇",
+  "parentDistrictAdcode": "520323",
+  "center": [
+   107.26886,
+   28.11793
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032354",
+  "name": "黄杨镇",
+  "parentDistrictAdcode": "520323",
+  "center": [
+   107.07899,
+   28.29301
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032355",
+  "name": "太白镇",
+  "parentDistrictAdcode": "520323",
+  "center": [
+   107.09224,
+   28.40467
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032356",
+  "name": "青杠塘镇",
+  "parentDistrictAdcode": "520323",
+  "center": [
+   107.15644,
+   28.32248
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032357",
+  "name": "小关乡",
+  "parentDistrictAdcode": "520323",
+  "center": [
+   107.39065,
+   27.93299
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032358",
+  "name": "风华镇",
+  "parentDistrictAdcode": "520323",
+  "center": [
+   107.10924,
+   27.93566
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032359",
+  "name": "茅垭镇",
+  "parentDistrictAdcode": "520323",
+  "center": [
+   107.16908,
+   28.09091
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032360",
+  "name": "枧坝镇",
+  "parentDistrictAdcode": "520323",
+  "center": [
+   107.04521,
+   28.07666
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032361",
+  "name": "宽阔镇",
+  "parentDistrictAdcode": "520323",
+  "center": [
+   107.01515,
+   28.24141
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032362",
+  "name": "大路槽乡",
+  "parentDistrictAdcode": "520323",
+  "center": [
+   107.30443,
+   28.01327
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032363",
+  "name": "温泉镇",
+  "parentDistrictAdcode": "520323",
+  "center": [
+   107.34887,
+   28.19162
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "52032364",
+  "name": "洋川街道",
+  "parentDistrictAdcode": "520323",
+  "center": [
+   107.18951,
+   27.95154
+  ],
+  "radiusMeters": 3000
+ }
+]

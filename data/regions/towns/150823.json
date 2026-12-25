@@ -1,0 +1,192 @@
+[
+ {
+  "adcode": "15082350",
+  "name": "大佘太镇 ᠶᠡᠬᠡ ᠰᠢᠭᠡᠲᠡᠢ",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   109.14709,
+   41.02135
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082351",
+  "name": "白彦花镇 ᠪᠠᠶᠠᠨᠬᠤᠸᠠ",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   109.21446,
+   40.64126
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082352",
+  "name": "额尔登布拉格苏木 ᠡᠷᠳᠡᠨᠢᠪᠤᠯᠠᠭ",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   108.84427,
+   40.85366
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082353",
+  "name": "先锋镇 ᠰᠢᠶᠠᠨ ᠹᠧᠩ",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   109.20919,
+   40.60839
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082354",
+  "name": "小佘太镇 ᠪᠠᠭ᠎ᠠ ᠰᠢᠭᠡᠲᠡᠢ",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   109.53275,
+   41.1667
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082355",
+  "name": "明安镇 ᠮᠢᠩᠭᠠᠨ",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   109.61476,
+   40.91857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082356",
+  "name": "沙德格工业园",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   109.66635,
+   40.86063
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082357",
+  "name": "沙德格苏木 ᠰᠠᠭᠠᠳᠠᠭ",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   109.63343,
+   40.80837
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082358",
+  "name": "明安镇",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   108.64667,
+   40.86221
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082359",
+  "name": "新安镇 ᠰᠢᠨ ᠠᠨ",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   108.6461,
+   40.85744
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082360",
+  "name": "苏独仑镇 ᠰᠤᠳᠠᠯ ᠤᠨ ᠬᠤᠳᠳᠤᠭ",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   108.72133,
+   41.1414
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082361",
+  "name": "西小召镇 ᠰᠢ ᠰᠢᠶᠣᠤ ᠵᠤᠤ",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   108.3635,
+   40.87849
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082362",
+  "name": "中滩农场 ᠵᠦᠩ ᠲᠠᠨ",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   109.32316,
+   40.6073
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082363",
+  "name": "苏独仑农场 ᠰᠤᠳᠠᠯ ᠤᠨ ᠬᠤᠳᠳᠤᠭ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   108.67002,
+   41.1209
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082364",
+  "name": "西山咀农场 ᠰᠢ ᠱᠠᠨ ᠽᠦᠢ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   108.67123,
+   40.7695
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082365",
+  "name": "乌拉山镇 ᠮᠤᠨᠠ ᠠᠭᠤᠯᠠ",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   108.63673,
+   40.73768
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082366",
+  "name": "乌梁素海渔场 ᠤᠯᠢᠶᠠᠰᠤᠲᠠᠢ ᠨᠠᠭᠤᠷ",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   108.85329,
+   40.85918
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082367",
+  "name": "新安",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   108.63853,
+   40.94857
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "15082368",
+  "name": "西山咀",
+  "parentDistrictAdcode": "150823",
+  "center": [
+   108.68423,
+   40.71129
+  ],
+  "radiusMeters": 3000
+ }
+]

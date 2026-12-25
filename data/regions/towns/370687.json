@@ -1,0 +1,142 @@
+[
+ {
+  "adcode": "37068750",
+  "name": "小纪镇",
+  "parentDistrictAdcode": "370687",
+  "center": [
+   120.99286,
+   36.78308
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068751",
+  "name": "行村镇",
+  "parentDistrictAdcode": "370687",
+  "center": [
+   120.9177,
+   36.68196
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068752",
+  "name": "朱吴镇",
+  "parentDistrictAdcode": "370687",
+  "center": [
+   121.10495,
+   36.89897
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068753",
+  "name": "盘石店镇",
+  "parentDistrictAdcode": "370687",
+  "center": [
+   121.28521,
+   36.88003
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068754",
+  "name": "发城镇",
+  "parentDistrictAdcode": "370687",
+  "center": [
+   120.99159,
+   36.99765
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068755",
+  "name": "二十里店镇",
+  "parentDistrictAdcode": "370687",
+  "center": [
+   121.11524,
+   36.74271
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068756",
+  "name": "留格庄镇",
+  "parentDistrictAdcode": "370687",
+  "center": [
+   121.31541,
+   36.7845
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068757",
+  "name": "方圆街道",
+  "parentDistrictAdcode": "370687",
+  "center": [
+   121.17277,
+   36.78626
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068758",
+  "name": "东村街道",
+  "parentDistrictAdcode": "370687",
+  "center": [
+   121.155,
+   36.77876
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068759",
+  "name": "凤城街道",
+  "parentDistrictAdcode": "370687",
+  "center": [
+   121.24495,
+   36.70893
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068760",
+  "name": "龙山街道",
+  "parentDistrictAdcode": "370687",
+  "center": [
+   121.12342,
+   36.68708
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068761",
+  "name": "辛安镇",
+  "parentDistrictAdcode": "370687",
+  "center": [
+   120.99265,
+   36.65877
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068762",
+  "name": "徐家店镇",
+  "parentDistrictAdcode": "370687",
+  "center": [
+   120.99442,
+   37.0821
+  ],
+  "radiusMeters": 3000
+ },
+ {
+  "adcode": "37068763",
+  "name": "郭城镇",
+  "parentDistrictAdcode": "370687",
+  "center": [
+   121.11947,
+   37.05935
+  ],
+  "radiusMeters": 3000
+ }
+]
