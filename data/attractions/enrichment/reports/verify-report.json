@@ -1,0 +1,212 @@
+{
+ "generatedAt": "2026-11-12T05:07:14.737Z",
+ "stats": {
+  "attractions": 813,
+  "withDetail": 813,
+  "imageCounts": {
+   "1": 2,
+   "2": 2,
+   "3": 801,
+   "5": 1,
+   "7": 3,
+   "9": 2,
+   "10": 2
+  },
+  "totalImages": 2473,
+  "imagesChecked": 120,
+  "imagesMissing": 0,
+  "imagesTooSmall": 2,
+  "duplicateUrls": 0,
+  "withPractical": 581,
+  "practicalLabels": {
+   "开放时间": 502,
+   "门票": 432,
+   "景区级别": 332,
+   "气候": 327,
+   "代表景点": 383,
+   "位置": 552,
+   "建议游玩": 110
+  },
+  "withPracticalSection": 581,
+  "wikiItem": 702,
+  "wikiSearch": 111,
+  "sectionsMissing": 0,
+  "typeLevelMismatch": [
+   {
+    "id": "zj-tonglu-yanziyan",
+    "name": "桐庐瑶琳仙境景区",
+    "type": "5A",
+    "baike": "国家4A级旅游景区"
+   },
+   {
+    "id": "zj-shaoxing-xinchang",
+    "name": "新昌大佛寺文化旅游区",
+    "type": "5A",
+    "baike": "国家4A级旅游景区"
+   },
+   {
+    "id": "zj-nanxun-guzhen",
+    "name": "南浔古镇",
+    "type": "4A",
+    "baike": "国家5A级旅游景区"
+   },
+   {
+    "id": "zj-hangzhou-hupao",
+    "name": "虎跑梦泉景区",
+    "type": "3A",
+    "baike": "国家5A级旅游景区"
+   },
+   {
+    "id": "sc-chengdu-panda",
+    "name": "成都大熊猫繁育研究基地",
+    "type": "5A",
+    "baike": "国家4A级旅游景区"
+   },
+   {
+    "id": "hn-sanya-yalong",
+    "name": "三亚亚龙湾国家旅游度假区",
+    "type": "5A",
+    "baike": "国家4A级旅游景区"
+   },
+   {
+    "id": "cd-kuanzhai",
+    "name": "成都宽窄巷子",
+    "type": "4A",
+    "baike": "国家2A级旅游景区"
+   },
+   {
+    "id": "jx-wuyuan",
+    "name": "婺源篁岭景区",
+    "type": "4A",
+    "baike": "国家5A级旅游景区"
+   },
+   {
+    "id": "jx-tengwangge",
+    "name": "南昌滕王阁",
+    "type": "4A",
+    "baike": "国家5A级旅游景区"
+   },
+   {
+    "id": "nat-140000-033",
+    "name": "乔家大院",
+    "type": "4A",
+    "baike": "国家5A级旅游景区"
+   },
+   {
+    "id": "nat-140000-035",
+    "name": "晋祠博物馆",
+    "type": "4A",
+    "baike": "国家5A级旅游景区"
+   },
+   {
+    "id": "nat-340000-113",
+    "name": "采石矶",
+    "type": "4A",
+    "baike": "国家5A级旅游景区"
+   },
+   {
+    "id": "nat-420000-165",
+    "name": "明显陵",
+    "type": "4A",
+    "baike": "国家5A级旅游景区"
+   },
+   {
+    "id": "nat-450000-195",
+    "name": "程阳八寨",
+    "type": "4A",
+    "baike": "国家5A级旅游景区"
+   },
+   {
+    "id": "nat-460000-197",
+    "name": "天涯海角",
+    "type": "4A",
+    "baike": "国家5A级旅游景区"
+   },
+   {
+    "id": "nat-620000-272",
+    "name": "嘉峪关关城",
+    "type": "5A",
+    "baike": "国家3A级旅游景区"
+   },
+   {
+    "id": "nat-120000-009",
+    "name": "静园",
+    "type": "4A",
+    "baike": "国家3A级旅游景区"
+   },
+   {
+    "id": "nat-130000-014",
+    "name": "开滦国家矿山公园",
+    "type": "4A",
+    "baike": "国家5A级旅游景区"
+   },
+   {
+    "id": "nat-310000-042",
+    "name": "新场古镇",
+    "type": "4A",
+    "baike": "国家3A级旅游景区"
+   },
+   {
+    "id": "nat-370000-073",
+    "name": "昆嵛山",
+    "type": "4A",
+    "baike": "国家3A级旅游景区"
+   },
+   {
+    "id": "nat-540000-128",
+    "name": "卡若拉冰川",
+    "type": "4A",
+    "baike": "国家3A级旅游景区"
+   },
+   {
+    "id": "nat-810000-161",
+    "name": "大澳渔村",
+    "type": "3A",
+    "baike": "国家4A级旅游景区"
+   },
+   {
+    "id": "nat-340000-034",
+    "name": "罍街",
+    "type": "4A",
+    "baike": "国家3A级旅游景区"
+   },
+   {
+    "id": "nat-520000-078",
+    "name": "甲秀楼",
+    "type": "4A",
+    "baike": "国家3A级旅游景区"
+   },
+   {
+    "id": "nat-540000-083",
+    "name": "八廓街",
+    "type": "4A",
+    "baike": "国家5A级旅游景区"
+   },
+   {
+    "id": "nat-610000-085",
+    "name": "永兴坊",
+    "type": "4A",
+    "baike": "国家3A级旅游景区"
+   },
+   {
+    "id": "nat-420000-044",
+    "name": "随州曾侯乙墓遗址",
+    "type": "4A",
+    "baike": "国家2A级旅游景区"
+   },
+   {
+    "id": "nat-500000-052",
+    "name": "武陵山大裂谷",
+    "type": "4A",
+    "baike": "国家5A级旅游景区"
+   }
+  ],
+  "duplicateHashesInSample": 0,
+  "bytesTotal": 365424555
+ },
+ "problems": [
+  "图片过小：/media/attractions/zj-wenzhou-yandang/zj-wenzhou-yandang-6.jpg 514x768",
+  "图片过小：/media/attractions/nat-620000-140-1.jpg 500x3040"
+ ],
+ "problemCount": 2
+}

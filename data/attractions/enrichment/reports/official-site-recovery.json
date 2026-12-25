@@ -1,0 +1,37 @@
+{
+ "recoveredAt": "2026-11-12T04:49:02.772Z",
+ "count": 0,
+ "note": "自动找回的 5 条经人工复核质量不合格（本地宝、区县政府首页），已全部回退",
+ "rejected": [
+  {
+   "id": "zj-jiaxing-wuzhen",
+   "name": "乌镇景区",
+   "url": "http://www.wuzhen.com.cn/web/introduction?id=2",
+   "title": "乌镇简介-乌镇旅游官方网站 - Wuzhen"
+  },
+  {
+   "id": "zj-jiaxing-nanhu",
+   "name": "南湖旅游区",
+   "url": "https://www.nanhu.gov.cn/",
+   "title": "南湖区人民政府"
+  },
+  {
+   "id": "zj-nanxun-guzhen",
+   "name": "南浔古镇",
+   "url": "https://www.nanxun.gov.cn/col/col1229211049/art/2025/art_5bc15565b233b0a39e4bbbbedcabba84.html",
+   "title": "南浔古镇"
+  },
+  {
+   "id": "js-suzhou-zhuozhengyuan",
+   "name": "苏州拙政园",
+   "url": "https://suzhou.bendibao.com/tour/2023412/ly112073.shtm",
+   "title": "拙政园预约官网途径（附入口）- 苏州本地宝"
+  },
+  {
+   "id": "yn-lijiang-gucheng",
+   "name": "丽江古城",
+   "url": "https://www.lijiang.gov.cn/",
+   "title": "Lijiang - 丽江市人民政府"
+  }
+ ]
+}

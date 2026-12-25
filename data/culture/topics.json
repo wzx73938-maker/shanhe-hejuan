@@ -1,0 +1,1928 @@
+[
+ {
+  "seq": 1,
+  "id": "c001",
+  "name": "汉传佛教东渐",
+  "category": "宗教与思想",
+  "tagline": "从西域到中原，教义与造像的千年本土化",
+  "keyPlaces": [
+   "犍陀罗",
+   "敦煌",
+   "洛阳",
+   "大同"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 2,
+  "id": "c002",
+  "name": "禅宗的南北分宗与流布",
+  "category": "宗教与思想",
+  "tagline": "一花开五叶，佛教彻底走进中国士人精神",
+  "keyPlaces": [
+   "嵩山",
+   "韶关",
+   "黄梅",
+   "杭州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 3,
+  "id": "c003",
+  "name": "藏传佛教与内地互动",
+  "category": "宗教与思想",
+  "tagline": "高原法脉与中央政权的制度性联结",
+  "keyPlaces": [
+   "拉萨",
+   "西宁",
+   "包头",
+   "北京"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 4,
+  "id": "c004",
+  "name": "南传佛教与傣族",
+  "category": "宗教与思想",
+  "tagline": "贝叶经与泼水节里的边疆文化交融",
+  "keyPlaces": [
+   "西双版纳",
+   "德宏",
+   "普洱"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 5,
+  "id": "c005",
+  "name": "石窟造像的中国化",
+  "category": "宗教与思想",
+  "tagline": "从希腊脸到东方微笑的空间迁移",
+  "keyPlaces": [
+   "敦煌",
+   "大同",
+   "洛阳",
+   "大足"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 6,
+  "id": "c006",
+  "name": "道教洞天与名山",
+  "category": "宗教与思想",
+  "tagline": "本土信仰如何把山河纳入神圣秩序",
+  "keyPlaces": [
+   "武当山",
+   "青城山",
+   "龙虎山",
+   "罗浮山"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 7,
+  "id": "c007",
+  "name": "全真与正一",
+  "category": "宗教与思想",
+  "tagline": "道教两大制度传统的分流与合流",
+  "keyPlaces": [
+   "终南山",
+   "龙虎山",
+   "北京",
+   "苏州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 8,
+  "id": "c008",
+  "name": "孔庙与祭孔礼制",
+  "category": "宗教与思想",
+  "tagline": "一套建筑与礼乐如何塑造国家文教",
+  "keyPlaces": [
+   "曲阜",
+   "南京",
+   "北京",
+   "台北"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 9,
+  "id": "c009",
+  "name": "伊斯兰教入华与清真寺",
+  "category": "宗教与思想",
+  "tagline": "从蕃坊到中国式礼拜建筑",
+  "keyPlaces": [
+   "泉州",
+   "广州",
+   "西安",
+   "北京"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 10,
+  "id": "c010",
+  "name": "妈祖信俗与海峡",
+  "category": "宗教与思想",
+  "tagline": "一位湄洲女子如何成为两岸共同的海上守护",
+  "keyPlaces": [
+   "莆田",
+   "澳门",
+   "台中",
+   "天津"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 11,
+  "id": "c011",
+  "name": "关公信仰与忠义",
+  "category": "宗教与思想",
+  "tagline": "由武将到财神，一个符号的层层叠加",
+  "keyPlaces": [
+   "运城",
+   "洛阳",
+   "荆州",
+   "香港"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 12,
+  "id": "c012",
+  "name": "城隍土地与民间神系",
+  "category": "宗教与思想",
+  "tagline": "基层社会的祭祀秩序与共同体想象",
+  "keyPlaces": [
+   "上海",
+   "平遥",
+   "苏州",
+   "潮州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 13,
+  "id": "c013",
+  "name": "祖先祭祀与宗祠",
+  "category": "宗教与思想",
+  "tagline": "宗族组织如何把移民凝聚成村落",
+  "keyPlaces": [
+   "徽州",
+   "潮汕",
+   "佛山",
+   "南靖"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 14,
+  "id": "c014",
+  "name": "三教合流",
+  "category": "宗教与思想",
+  "tagline": "儒释道在同一屋檐下的中国式共存",
+  "keyPlaces": [
+   "嵩山",
+   "大同",
+   "泉州",
+   "青城山"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 15,
+  "id": "c015",
+  "name": "岭南文化",
+  "category": "地域文化圈",
+  "tagline": "五岭之南，中原衣冠与百越底色的混合",
+  "keyPlaces": [
+   "广州",
+   "佛山",
+   "潮州",
+   "韶关"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 16,
+  "id": "c016",
+  "name": "江南与吴越",
+  "category": "地域文化圈",
+  "tagline": "从断发文身到人文渊薮的千年转身",
+  "keyPlaces": [
+   "苏州",
+   "杭州",
+   "绍兴",
+   "湖州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 17,
+  "id": "c017",
+  "name": "齐鲁文化",
+  "category": "地域文化圈",
+  "tagline": "礼乐之邦与儒家道统的地理原点",
+  "keyPlaces": [
+   "曲阜",
+   "济南",
+   "临淄",
+   "青州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 18,
+  "id": "c018",
+  "name": "中原文化",
+  "category": "地域文化圈",
+  "tagline": "天下之中，王朝更迭与文明连续性",
+  "keyPlaces": [
+   "洛阳",
+   "开封",
+   "郑州",
+   "安阳"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 19,
+  "id": "c019",
+  "name": "荆楚文化",
+  "category": "地域文化圈",
+  "tagline": "楚辞、漆器与浪漫主义想象",
+  "keyPlaces": [
+   "荆州",
+   "武汉",
+   "襄阳",
+   "随州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 20,
+  "id": "c020",
+  "name": "巴蜀文化",
+  "category": "地域文化圈",
+  "tagline": "盆地与栈道之间的自成一体",
+  "keyPlaces": [
+   "成都",
+   "都江堰",
+   "重庆",
+   "广元"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 21,
+  "id": "c021",
+  "name": "燕赵文化",
+  "category": "地域文化圈",
+  "tagline": "慷慨悲歌与农耕游牧交界带",
+  "keyPlaces": [
+   "邯郸",
+   "保定",
+   "承德",
+   "北京"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 22,
+  "id": "c022",
+  "name": "关中文化",
+  "category": "地域文化圈",
+  "tagline": "八百里秦川与周秦汉唐的制度遗产",
+  "keyPlaces": [
+   "西安",
+   "咸阳",
+   "宝鸡",
+   "华山"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 23,
+  "id": "c023",
+  "name": "三晋文化",
+  "category": "地域文化圈",
+  "tagline": "表里山河与晋商的制度创新",
+  "keyPlaces": [
+   "太原",
+   "平遥",
+   "大同",
+   "晋城"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 24,
+  "id": "c024",
+  "name": "闽南文化",
+  "category": "地域文化圈",
+  "tagline": "山海之间向海洋迁徙的族群",
+  "keyPlaces": [
+   "泉州",
+   "漳州",
+   "厦门",
+   "澎湖"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 25,
+  "id": "c025",
+  "name": "徽州文化",
+  "category": "地域文化圈",
+  "tagline": "宗族、理学与商帮互相塑造",
+  "keyPlaces": [
+   "黄山",
+   "歙县",
+   "黟县",
+   "婺源"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 26,
+  "id": "c026",
+  "name": "海派文化",
+  "category": "地域文化圈",
+  "tagline": "开埠之后中西日常的层叠",
+  "keyPlaces": [
+   "上海",
+   "外滩",
+   "石库门",
+   "徐家汇"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 27,
+  "id": "c027",
+  "name": "草原文化",
+  "category": "地域文化圈",
+  "tagline": "移动的家与游牧礼俗",
+  "keyPlaces": [
+   "锡林郭勒",
+   "呼伦贝尔",
+   "鄂尔多斯"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 28,
+  "id": "c028",
+  "name": "西域文化",
+  "category": "地域文化圈",
+  "tagline": "绿洲城邦与多元宗教的走廊",
+  "keyPlaces": [
+   "喀什",
+   "吐鲁番",
+   "库车",
+   "和田"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 29,
+  "id": "c029",
+  "name": "壮族歌圩与铜鼓",
+  "category": "民族与族群",
+  "tagline": "稻作节庆与青铜礼器的活态传承",
+  "keyPlaces": [
+   "南宁",
+   "桂林",
+   "河池",
+   "靖西"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 30,
+  "id": "c030",
+  "name": "苗族迁徙与银饰",
+  "category": "民族与族群",
+  "tagline": "把迁徙史穿在身上的民族",
+  "keyPlaces": [
+   "黔东南",
+   "湘西",
+   "雷山",
+   "凤凰"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 31,
+  "id": "c031",
+  "name": "彝族火把与毕摩",
+  "category": "民族与族群",
+  "tagline": "十月太阳历与口传典籍",
+  "keyPlaces": [
+   "凉山",
+   "楚雄",
+   "红河",
+   "毕节"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 32,
+  "id": "c032",
+  "name": "藏族与高原文明",
+  "category": "民族与族群",
+  "tagline": "高地生存智慧与信仰共同体",
+  "keyPlaces": [
+   "拉萨",
+   "日喀则",
+   "山南",
+   "玉树"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 33,
+  "id": "c033",
+  "name": "蒙古族与游牧礼俗",
+  "category": "民族与族群",
+  "tagline": "那达慕、长调与草原秩序",
+  "keyPlaces": [
+   "锡林郭勒",
+   "呼伦贝尔",
+   "鄂尔多斯"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 34,
+  "id": "c034",
+  "name": "维吾尔族与绿洲文明",
+  "category": "民族与族群",
+  "tagline": "坎儿井、木卡姆与丝路商镇",
+  "keyPlaces": [
+   "喀什",
+   "吐鲁番",
+   "库车",
+   "莎车"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 35,
+  "id": "c035",
+  "name": "回族与清真社区",
+  "category": "民族与族群",
+  "tagline": "大散小聚格局下的饮食与礼俗",
+  "keyPlaces": [
+   "银川",
+   "临夏",
+   "泉州",
+   "西安"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 36,
+  "id": "c036",
+  "name": "朝鲜族与稻作",
+  "category": "民族与族群",
+  "tagline": "边疆水田与跨境迁徙记忆",
+  "keyPlaces": [
+   "延吉",
+   "珲春",
+   "图们",
+   "长白"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 37,
+  "id": "c037",
+  "name": "傣族与南传佛教",
+  "category": "民族与族群",
+  "tagline": "贝叶文化、泼水节与村寨佛寺",
+  "keyPlaces": [
+   "西双版纳",
+   "德宏",
+   "孟连"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 38,
+  "id": "c038",
+  "name": "白族与大理",
+  "category": "民族与族群",
+  "tagline": "南诏大理国与三坊一照壁",
+  "keyPlaces": [
+   "大理",
+   "喜洲",
+   "剑川",
+   "巍山"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 39,
+  "id": "c039",
+  "name": "纳西东巴文化",
+  "category": "民族与族群",
+  "tagline": "象形文字与雪山下的仪式",
+  "keyPlaces": [
+   "丽江",
+   "束河",
+   "泸沽湖"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 40,
+  "id": "c040",
+  "name": "侗族大歌与鼓楼",
+  "category": "民族与族群",
+  "tagline": "无字史诗与村寨公共空间",
+  "keyPlaces": [
+   "黎平",
+   "从江",
+   "三江",
+   "通道"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 41,
+  "id": "c041",
+  "name": "瑶族盘王与千家峒",
+  "category": "民族与族群",
+  "tagline": "迁徙传说与山地耕作",
+  "keyPlaces": [
+   "连南",
+   "乳源",
+   "恭城",
+   "江华"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 42,
+  "id": "c042",
+  "name": "土家族与武陵",
+  "category": "民族与族群",
+  "tagline": "摆手舞、吊脚楼与改土归流",
+  "keyPlaces": [
+   "张家界",
+   "恩施",
+   "酉阳",
+   "凤凰"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 43,
+  "id": "c043",
+  "name": "客家五次大迁徙",
+  "category": "迁徙与融合",
+  "tagline": "从中原到闽粤赣再向海外的千年脚步",
+  "keyPlaces": [
+   "洛阳",
+   "宁化",
+   "龙岩",
+   "梅州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 44,
+  "id": "c044",
+  "name": "闯关东",
+  "category": "迁徙与融合",
+  "tagline": "华北农民重塑东北的人口地理",
+  "keyPlaces": [
+   "烟台",
+   "山海关",
+   "沈阳",
+   "哈尔滨"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 45,
+  "id": "c045",
+  "name": "走西口",
+  "category": "迁徙与融合",
+  "tagline": "晋陕商民与草原的双向塑造",
+  "keyPlaces": [
+   "忻州",
+   "杀虎口",
+   "包头",
+   "呼和浩特"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 46,
+  "id": "c046",
+  "name": "下南洋与侨批",
+  "category": "迁徙与融合",
+  "tagline": "一纸家书连起的海上移民网络",
+  "keyPlaces": [
+   "汕头",
+   "厦门",
+   "江门",
+   "新加坡"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 47,
+  "id": "c047",
+  "name": "湖广填四川",
+  "category": "迁徙与融合",
+  "tagline": "战后重建与方言岛的形成",
+  "keyPlaces": [
+   "麻城",
+   "孝感",
+   "重庆",
+   "成都"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 48,
+  "id": "c048",
+  "name": "衣冠南渡",
+  "category": "迁徙与融合",
+  "tagline": "三次北人南迁与江南的兴起",
+  "keyPlaces": [
+   "洛阳",
+   "建康",
+   "会稽",
+   "临安"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 49,
+  "id": "c049",
+  "name": "移民实边与屯垦",
+  "category": "迁徙与融合",
+  "tagline": "国家力量主导的边疆开发",
+  "keyPlaces": [
+   "河西",
+   "西域",
+   "云南",
+   "黑龙江"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 50,
+  "id": "c050",
+  "name": "侨乡与华侨文化",
+  "category": "迁徙与融合",
+  "tagline": "侨汇、碉楼与返乡建屋",
+  "keyPlaces": [
+   "江门",
+   "台山",
+   "开平",
+   "中山"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 51,
+  "id": "c051",
+  "name": "两岸同源",
+  "category": "迁徙与融合",
+  "tagline": "闽粤渡海与共同的宗族、信仰、方言",
+  "keyPlaces": [
+   "漳州",
+   "泉州",
+   "台南",
+   "鹿港"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 52,
+  "id": "c052",
+  "name": "大运河人口流动",
+  "category": "迁徙与融合",
+  "tagline": "沿河城镇的商帮与会馆",
+  "keyPlaces": [
+   "扬州",
+   "淮安",
+   "济宁",
+   "临清"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 53,
+  "id": "c053",
+  "name": "卫所军屯与地名",
+  "category": "迁徙与融合",
+  "tagline": "明代军事移民留下的聚落印记",
+  "keyPlaces": [
+   "威海",
+   "贵州",
+   "云南",
+   "河西"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 54,
+  "id": "c054",
+  "name": "广府珠玑巷",
+  "category": "迁徙与融合",
+  "tagline": "南迁氏族共同的祖居想象",
+  "keyPlaces": [
+   "南雄",
+   "广州",
+   "佛山",
+   "港澳"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 55,
+  "id": "c055",
+  "name": "疍民与水上人家",
+  "category": "迁徙与融合",
+  "tagline": "江河海之间的船居社群",
+  "keyPlaces": [
+   "广州",
+   "福州",
+   "北海",
+   "香港"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 56,
+  "id": "c056",
+  "name": "当代返乡与乡建",
+  "category": "迁徙与融合",
+  "tagline": "从外出打工到返乡再造乡村",
+  "keyPlaces": [
+   "松阳",
+   "屏南",
+   "婺源",
+   "丽水"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 57,
+  "id": "c057",
+  "name": "大运河与漕运",
+  "category": "交通与经济网络",
+  "tagline": "从邗沟到京杭，一条河如何维系大一统",
+  "keyPlaces": [
+   "扬州",
+   "淮安",
+   "洛阳",
+   "北京"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 58,
+  "id": "c058",
+  "name": "陆上丝绸之路",
+  "category": "交通与经济网络",
+  "tagline": "绿洲串成的东西文明动脉",
+  "keyPlaces": [
+   "长安",
+   "河西",
+   "龟兹",
+   "喀什"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 59,
+  "id": "c059",
+  "name": "海上丝绸之路",
+  "category": "交通与经济网络",
+  "tagline": "季风、港口与市舶制度",
+  "keyPlaces": [
+   "泉州",
+   "广州",
+   "宁波",
+   "扬州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 60,
+  "id": "c060",
+  "name": "茶马古道",
+  "category": "交通与经济网络",
+  "tagline": "以茶易马的横断山纵向通道",
+  "keyPlaces": [
+   "普洱",
+   "大理",
+   "丽江",
+   "拉萨"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 61,
+  "id": "c061",
+  "name": "蜀道与栈道",
+  "category": "交通与经济网络",
+  "tagline": "秦岭巴山间的国家通道",
+  "keyPlaces": [
+   "汉中",
+   "广元",
+   "剑门",
+   "成都"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 62,
+  "id": "c062",
+  "name": "秦直道与驿传",
+  "category": "交通与经济网络",
+  "tagline": "帝国信息传递的基础设施",
+  "keyPlaces": [
+   "咸阳",
+   "延安",
+   "榆林",
+   "包头"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 63,
+  "id": "c063",
+  "name": "万里茶道",
+  "category": "交通与经济网络",
+  "tagline": "从武夷山到恰克图的商贸链",
+  "keyPlaces": [
+   "武夷山",
+   "汉口",
+   "晋中",
+   "库伦"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 64,
+  "id": "c064",
+  "name": "郑和下西洋",
+  "category": "交通与经济网络",
+  "tagline": "官方远航与海洋秩序",
+  "keyPlaces": [
+   "南京",
+   "太仓",
+   "泉州",
+   "长乐"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 65,
+  "id": "c065",
+  "name": "晋商票号与驼道",
+  "category": "交通与经济网络",
+  "tagline": "汇通天下的金融制度创新",
+  "keyPlaces": [
+   "平遥",
+   "祁县",
+   "太谷",
+   "包头"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 66,
+  "id": "c066",
+  "name": "徽商与徽杭古道",
+  "category": "交通与经济网络",
+  "tagline": "盐、茶、木与宗族资本",
+  "keyPlaces": [
+   "徽州",
+   "杭州",
+   "扬州",
+   "景德镇"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 67,
+  "id": "c067",
+  "name": "粤商十三行",
+  "category": "交通与经济网络",
+  "tagline": "一口通商与外销艺术",
+  "keyPlaces": [
+   "广州",
+   "佛山",
+   "澳门",
+   "香港"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 68,
+  "id": "c068",
+  "name": "闽商与海商网络",
+  "category": "交通与经济网络",
+  "tagline": "宗族、妈祖与跨海贸易",
+  "keyPlaces": [
+   "泉州",
+   "漳州",
+   "厦门",
+   "台南"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 69,
+  "id": "c069",
+  "name": "盐运与盐业市镇",
+  "category": "交通与经济网络",
+  "tagline": "专卖制度塑造的城市",
+  "keyPlaces": [
+   "扬州",
+   "自贡",
+   "运城",
+   "天津"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 70,
+  "id": "c070",
+  "name": "长城关隘与边贸互市",
+  "category": "交通与经济网络",
+  "tagline": "防御体系如何变成交易界面",
+  "keyPlaces": [
+   "山海关",
+   "张家口",
+   "杀虎口",
+   "嘉峪关"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 71,
+  "id": "c071",
+  "name": "书法与碑刻",
+  "category": "艺术与技艺",
+  "tagline": "从甲骨到法帖，文字成为艺术",
+  "keyPlaces": [
+   "西安",
+   "洛阳",
+   "曲阜",
+   "绍兴"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 72,
+  "id": "c072",
+  "name": "山水画与文人传统",
+  "category": "艺术与技艺",
+  "tagline": "可游可居的精神山水",
+  "keyPlaces": [
+   "杭州",
+   "苏州",
+   "黄山",
+   "富阳"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 73,
+  "id": "c073",
+  "name": "寺观壁画",
+  "category": "艺术与技艺",
+  "tagline": "宗教叙事的墙面长卷",
+  "keyPlaces": [
+   "敦煌",
+   "永乐宫",
+   "法海寺",
+   "拉萨"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 74,
+  "id": "c074",
+  "name": "宫殿建筑与礼制",
+  "category": "艺术与技艺",
+  "tagline": "中轴线上的国家秩序",
+  "keyPlaces": [
+   "北京",
+   "沈阳",
+   "南京",
+   "西安"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 75,
+  "id": "c075",
+  "name": "古典园林",
+  "category": "艺术与技艺",
+  "tagline": "江南、北方与岭南三种造园观",
+  "keyPlaces": [
+   "苏州",
+   "扬州",
+   "北京",
+   "顺德"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 76,
+  "id": "c076",
+  "name": "传统民居",
+  "category": "艺术与技艺",
+  "tagline": "徽派、闽南、客家、干栏的地域应答",
+  "keyPlaces": [
+   "黟县",
+   "南靖",
+   "泉州",
+   "湘西"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 77,
+  "id": "c077",
+  "name": "塔与桥的营造",
+  "category": "艺术与技艺",
+  "tagline": "佛教形制与中国工程传统",
+  "keyPlaces": [
+   "泉州",
+   "正定",
+   "潮州",
+   "赵县"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 78,
+  "id": "c078",
+  "name": "陶瓷与窑口",
+  "category": "艺术与技艺",
+  "tagline": "从青瓷到青花的技术与审美传播",
+  "keyPlaces": [
+   "景德镇",
+   "龙泉",
+   "宜兴",
+   "佛山"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 79,
+  "id": "c079",
+  "name": "丝绸与织造",
+  "category": "艺术与技艺",
+  "tagline": "一根丝串起的礼制与外贸",
+  "keyPlaces": [
+   "苏州",
+   "杭州",
+   "成都",
+   "南京"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 80,
+  "id": "c080",
+  "name": "刺绣与染织",
+  "category": "艺术与技艺",
+  "tagline": "四大名绣与民族纹样",
+  "keyPlaces": [
+   "苏州",
+   "长沙",
+   "成都",
+   "广州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 81,
+  "id": "c081",
+  "name": "青铜礼器",
+  "category": "艺术与技艺",
+  "tagline": "器以藏礼的商周秩序",
+  "keyPlaces": [
+   "安阳",
+   "洛阳",
+   "宝鸡",
+   "随州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 82,
+  "id": "c082",
+  "name": "玉文化",
+  "category": "艺术与技艺",
+  "tagline": "从祭器到君子之德的八千年",
+  "keyPlaces": [
+   "良渚",
+   "红山",
+   "和田",
+   "扬州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 83,
+  "id": "c083",
+  "name": "戏曲流布",
+  "category": "艺术与技艺",
+  "tagline": "昆曲、京剧、粤剧的地域生成",
+  "keyPlaces": [
+   "苏州",
+   "北京",
+   "广州",
+   "泉州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 84,
+  "id": "c084",
+  "name": "非遗技艺与民歌",
+  "category": "艺术与技艺",
+  "tagline": "口传心授的地方性知识",
+  "keyPlaces": [
+   "各地"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 85,
+  "id": "c085",
+  "name": "书院与讲学",
+  "category": "思想教育与近现代转型",
+  "tagline": "理学传播的制度空间",
+  "keyPlaces": [
+   "长沙",
+   "庐山",
+   "登封",
+   "无锡"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 86,
+  "id": "c086",
+  "name": "科举与文教空间",
+  "category": "思想教育与近现代转型",
+  "tagline": "考试制度塑造的城市与建筑",
+  "keyPlaces": [
+   "南京",
+   "北京",
+   "曲阜",
+   "阆中"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 87,
+  "id": "c087",
+  "name": "藏书楼与典籍",
+  "category": "思想教育与近现代转型",
+  "tagline": "私家藏书与文脉保存",
+  "keyPlaces": [
+   "宁波",
+   "杭州",
+   "常熟",
+   "聊城"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 88,
+  "id": "c088",
+  "name": "名人故居与文人行迹",
+  "category": "思想教育与近现代转型",
+  "tagline": "把文学史落到地理上",
+  "keyPlaces": [
+   "绍兴",
+   "成都",
+   "济南",
+   "眉山"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 89,
+  "id": "c089",
+  "name": "西学东渐与学堂",
+  "category": "思想教育与近现代转型",
+  "tagline": "从教会学校到新式大学",
+  "keyPlaces": [
+   "上海",
+   "天津",
+   "北京",
+   "广州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 90,
+  "id": "c090",
+  "name": "留学潮与归国建设",
+  "category": "思想教育与近现代转型",
+  "tagline": "一代人的知识回流",
+  "keyPlaces": [
+   "上海",
+   "天津",
+   "北京",
+   "广州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 91,
+  "id": "c091",
+  "name": "洋务与工业遗产",
+  "category": "思想教育与近现代转型",
+  "tagline": "机器进入中国的第一批现场",
+  "keyPlaces": [
+   "上海",
+   "福州",
+   "武汉",
+   "天津"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 92,
+  "id": "c092",
+  "name": "红色文化",
+  "category": "思想教育与近现代转型",
+  "tagline": "革命道路的地理链条",
+  "keyPlaces": [
+   "井冈山",
+   "遵义",
+   "延安",
+   "西柏坡"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 93,
+  "id": "c093",
+  "name": "抗战记忆",
+  "category": "思想教育与近现代转型",
+  "tagline": "战时内迁与西南联大",
+  "keyPlaces": [
+   "昆明",
+   "重庆",
+   "长沙",
+   "腾冲"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 94,
+  "id": "c094",
+  "name": "改革开放与特区",
+  "category": "思想教育与近现代转型",
+  "tagline": "从边陲小镇到现代城市",
+  "keyPlaces": [
+   "深圳",
+   "珠海",
+   "厦门",
+   "汕头"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 95,
+  "id": "c095",
+  "name": "粤港澳大湾区同源",
+  "category": "思想教育与近现代转型",
+  "tagline": "同一片岭南水土上的制度与文化互动",
+  "keyPlaces": [
+   "广州",
+   "香港",
+   "澳门",
+   "深圳"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 96,
+  "id": "c096",
+  "name": "孙中山与近代记忆",
+  "category": "思想教育与近现代转型",
+  "tagline": "跨越海峡与海外的共同近代叙事",
+  "keyPlaces": [
+   "中山",
+   "南京",
+   "广州",
+   "香港"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 97,
+  "id": "c097",
+  "name": "近代铁路与城市",
+  "category": "思想教育与近现代转型",
+  "tagline": "铁轨改写城市格局",
+  "keyPlaces": [
+   "北京",
+   "武汉",
+   "郑州",
+   "哈尔滨"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 98,
+  "id": "c098",
+  "name": "博物馆与公共文化",
+  "category": "思想教育与近现代转型",
+  "tagline": "从皇家收藏到国民教育",
+  "keyPlaces": [
+   "北京",
+   "南京",
+   "上海",
+   "西安"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 99,
+  "id": "c099",
+  "name": "茶文化与茶路",
+  "category": "生活民俗",
+  "tagline": "从药饮到国民饮料的千年演变",
+  "keyPlaces": [
+   "杭州",
+   "武夷山",
+   "安溪",
+   "普洱"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 100,
+  "id": "c100",
+  "name": "酒文化",
+  "category": "生活民俗",
+  "tagline": "酿造、礼俗与文人传统",
+  "keyPlaces": [
+   "绍兴",
+   "宜宾",
+   "汾阳",
+   "茅台"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 101,
+  "id": "c101",
+  "name": "饮食与八大菜系",
+  "category": "生活民俗",
+  "tagline": "物产、移民与口味地图",
+  "keyPlaces": [
+   "成都",
+   "广州",
+   "扬州",
+   "济南"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 102,
+  "id": "c102",
+  "name": "岁时节庆",
+  "category": "生活民俗",
+  "tagline": "同一历法下的地方差异",
+  "keyPlaces": [
+   "春节",
+   "清明",
+   "端午",
+   "中秋"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 103,
+  "id": "c103",
+  "name": "庙会与市集",
+  "category": "生活民俗",
+  "tagline": "信仰、贸易与娱乐的复合空间",
+  "keyPlaces": [
+   "北京",
+   "开封",
+   "成都",
+   "泉州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 104,
+  "id": "c104",
+  "name": "龙舟竞渡",
+  "category": "生活民俗",
+  "tagline": "从荆楚祭俗到跨地域共同体",
+  "keyPlaces": [
+   "汨罗",
+   "广州",
+   "佛山",
+   "台南"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 105,
+  "id": "c105",
+  "name": "社火与灯会",
+  "category": "生活民俗",
+  "tagline": "北方与南方的年节狂欢",
+  "keyPlaces": [
+   "自贡",
+   "南京",
+   "西安",
+   "陇县"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 106,
+  "id": "c106",
+  "name": "婚俗与人生礼",
+  "category": "生活民俗",
+  "tagline": "仪礼如何标记个体与家族",
+  "keyPlaces": [
+   "各地"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 107,
+  "id": "c107",
+  "name": "传统服饰",
+  "category": "生活民俗",
+  "tagline": "衣冠制度与民族标识",
+  "keyPlaces": [
+   "各地"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 108,
+  "id": "c108",
+  "name": "中医药与药市",
+  "category": "生活民俗",
+  "tagline": "本草知识与地方市镇",
+  "keyPlaces": [
+   "亳州",
+   "安国",
+   "樟树",
+   "成都"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 109,
+  "id": "c109",
+  "name": "武术与拳种流布",
+  "category": "生活民俗",
+  "tagline": "少林、武当、咏春的地理谱系",
+  "keyPlaces": [
+   "登封",
+   "武当山",
+   "佛山",
+   "沧州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 110,
+  "id": "c110",
+  "name": "生肖与纪年",
+  "category": "生活民俗",
+  "tagline": "时间观念的民俗化",
+  "keyPlaces": [
+   "各地"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 111,
+  "id": "c111",
+  "name": "老字号与市井",
+  "category": "生活民俗",
+  "tagline": "商业伦理与城市记忆",
+  "keyPlaces": [
+   "北京",
+   "上海",
+   "广州",
+   "苏州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 112,
+  "id": "c112",
+  "name": "海洋民俗与渔家",
+  "category": "生活民俗",
+  "tagline": "开洋、谢洋与海神信仰",
+  "keyPlaces": [
+   "象山",
+   "湄洲",
+   "北海",
+   "澳门"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 113,
+  "id": "c113",
+  "name": "大一统与郡县",
+  "category": "国家与共同体",
+  "tagline": "从封建到郡县的制度定型",
+  "keyPlaces": [
+   "咸阳",
+   "洛阳",
+   "北京"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 114,
+  "id": "c114",
+  "name": "书同文与典籍统一",
+  "category": "国家与共同体",
+  "tagline": "文字统一如何塑造文明连续性",
+  "keyPlaces": [
+   "咸阳",
+   "西安",
+   "北京"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 115,
+  "id": "c115",
+  "name": "长城与农牧交融",
+  "category": "国家与共同体",
+  "tagline": "防御线同时也是交互带",
+  "keyPlaces": [
+   "山海关",
+   "大同",
+   "榆林",
+   "嘉峪关"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 116,
+  "id": "c116",
+  "name": "海防与海疆治理",
+  "category": "国家与共同体",
+  "tagline": "从卫所到近代海军的沿海秩序",
+  "keyPlaces": [
+   "蓬莱",
+   "厦门",
+   "虎门",
+   "旅顺"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 117,
+  "id": "c117",
+  "name": "民族大交融",
+  "category": "国家与共同体",
+  "tagline": "北魏、元、清三次制度性整合",
+  "keyPlaces": [
+   "大同",
+   "洛阳",
+   "北京",
+   "承德"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 118,
+  "id": "c118",
+  "name": "改土归流",
+  "category": "国家与共同体",
+  "tagline": "西南治理与内地一体化",
+  "keyPlaces": [
+   "遵义",
+   "恩施",
+   "丽江",
+   "湘西"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 119,
+  "id": "c119",
+  "name": "屯田实边",
+  "category": "国家与共同体",
+  "tagline": "军民合一开发边疆",
+  "keyPlaces": [
+   "河西",
+   "新疆",
+   "云南",
+   "黑龙江"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 120,
+  "id": "c120",
+  "name": "港澳与内地同源",
+  "category": "国家与共同体",
+  "tagline": "一脉相承的语言、宗族与信仰",
+  "keyPlaces": [
+   "广州",
+   "香港",
+   "澳门",
+   "中山"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 121,
+  "id": "c121",
+  "name": "台湾与大陆同源",
+  "category": "国家与共同体",
+  "tagline": "渡海移民带去的妈祖、宗祠与方言",
+  "keyPlaces": [
+   "泉州",
+   "漳州",
+   "台南",
+   "鹿港"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 122,
+  "id": "c122",
+  "name": "中华文化圈与东亚",
+  "category": "国家与共同体",
+  "tagline": "汉字、律令、儒学的外溢",
+  "keyPlaces": [
+   "长安",
+   "洛阳",
+   "扬州",
+   "宁波"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 123,
+  "id": "c123",
+  "name": "朝贡册封",
+  "category": "国家与共同体",
+  "tagline": "古代东亚的交往制度",
+  "keyPlaces": [
+   "北京",
+   "泉州",
+   "宁波",
+   "广州"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 124,
+  "id": "c124",
+  "name": "印刷与知识传播",
+  "category": "国家与共同体",
+  "tagline": "从雕版到活字的复制革命",
+  "keyPlaces": [
+   "成都",
+   "杭州",
+   "建阳",
+   "北京"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 125,
+  "id": "c125",
+  "name": "科举与国家治理",
+  "category": "国家与共同体",
+  "tagline": "选官制度与地方社会",
+  "keyPlaces": [
+   "北京",
+   "南京",
+   "苏州",
+   "阆中"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 126,
+  "id": "c126",
+  "name": "共同体的当代叙事",
+  "category": "国家与共同体",
+  "tagline": "从多元到一体的当代表达",
+  "keyPlaces": [
+   "全国"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 127,
+  "id": "c127",
+  "name": "五岳与封禅",
+  "category": "山海与生态文化",
+  "tagline": "山岳如何成为国家祭祀的坐标",
+  "keyPlaces": [
+   "泰山",
+   "华山",
+   "嵩山",
+   "衡山"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 128,
+  "id": "c128",
+  "name": "名山与宗教地理",
+  "category": "山海与生态文化",
+  "tagline": "佛道两教对山岳的重新编码",
+  "keyPlaces": [
+   "峨眉",
+   "五台",
+   "普陀",
+   "九华"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 129,
+  "id": "c129",
+  "name": "江河祭祀与水神",
+  "category": "山海与生态文化",
+  "tagline": "大河信仰与国家水治理",
+  "keyPlaces": [
+   "黄河",
+   "长江",
+   "都江堰",
+   "淮安"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 130,
+  "id": "c130",
+  "name": "治水与大禹",
+  "category": "山海与生态文化",
+  "tagline": "治水传说与早期国家形成",
+  "keyPlaces": [
+   "绍兴",
+   "龙门",
+   "都江堰",
+   "开封"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 131,
+  "id": "c131",
+  "name": "都江堰与水利",
+  "category": "山海与生态文化",
+  "tagline": "无坝引水的两千年活态工程",
+  "keyPlaces": [
+   "都江堰",
+   "成都平原"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 132,
+  "id": "c132",
+  "name": "二十四节气",
+  "category": "山海与生态文化",
+  "tagline": "农耕时间观与物候知识",
+  "keyPlaces": [
+   "黄河中下游",
+   "江南"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 133,
+  "id": "c133",
+  "name": "游牧农耕交界带",
+  "category": "山海与生态文化",
+  "tagline": "长城沿线的生态与生计过渡",
+  "keyPlaces": [
+   "张家口",
+   "榆林",
+   "鄂尔多斯"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 134,
+  "id": "c134",
+  "name": "茶马互市",
+  "category": "山海与生态文化",
+  "tagline": "物产互补驱动的制度性交换",
+  "keyPlaces": [
+   "雅安",
+   "康定",
+   "丽江",
+   "拉萨"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 135,
+  "id": "c135",
+  "name": "园林山水观",
+  "category": "山海与生态文化",
+  "tagline": "缩天地于一园的宇宙观",
+  "keyPlaces": [
+   "苏州",
+   "扬州",
+   "北京",
+   "顺德"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 136,
+  "id": "c136",
+  "name": "风水与聚落",
+  "category": "山海与生态文化",
+  "tagline": "选址、朝向与宗族空间",
+  "keyPlaces": [
+   "徽州",
+   "赣州",
+   "潮州",
+   "闽西"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 137,
+  "id": "c137",
+  "name": "本草与物候",
+  "category": "山海与生态文化",
+  "tagline": "观察自然的知识体系",
+  "keyPlaces": [
+   "各地"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 138,
+  "id": "c138",
+  "name": "盐湖矿冶",
+  "category": "山海与生态文化",
+  "tagline": "资源开发塑造的聚落",
+  "keyPlaces": [
+   "运城",
+   "自贡",
+   "个旧",
+   "白银"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 139,
+  "id": "c139",
+  "name": "森林生态智慧",
+  "category": "山海与生态文化",
+  "tagline": "神山、神林与乡规民约",
+  "keyPlaces": [
+   "西双版纳",
+   "黔东南",
+   "长白山"
+  ],
+  "detailStatus": "精做"
+ },
+ {
+  "seq": 140,
+  "id": "c140",
+  "name": "自然遗产与国家公园",
+  "category": "山海与生态文化",
+  "tagline": "从名山胜迹到现代保护体系",
+  "keyPlaces": [
+   "全国"
+  ],
+  "detailStatus": "精做"
+ }
+]

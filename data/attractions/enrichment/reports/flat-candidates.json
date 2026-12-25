@@ -1,0 +1,368 @@
+[
+ {
+  "p": "data/media/attractions/nat-810000-162/nat-810000-162-3.jpeg",
+  "n": "赤柱",
+  "l": 0.91,
+  "s": 0.03
+ },
+ {
+  "p": "data/media/attractions/nat-410000-078/nat-410000-078-3.jpeg",
+  "n": "函谷关",
+  "l": 0.69,
+  "s": 0.05
+ },
+ {
+  "p": "data/media/attractions/nat-620000-272/nat-620000-272-3.jpeg",
+  "n": "嘉峪关关城",
+  "l": 0.59,
+  "s": 0.14
+ },
+ {
+  "p": "data/media/attractions/nat-140000-036/nat-140000-036-2.jpeg",
+  "n": "应县木塔（佛宫寺释迦塔）",
+  "l": 0.56,
+  "s": 0.1
+ },
+ {
+  "p": "data/media/attractions/gs-dunhuang-mogao/gs-dunhuang-mogao-2.jpeg",
+  "n": "敦煌莫高窟",
+  "l": 0.53,
+  "s": 0.13
+ },
+ {
+  "p": "data/media/attractions/nat-420000-166/nat-420000-166-2.jpeg",
+  "n": "黄鹤楼公园·蛇山",
+  "l": 0.52,
+  "s": 0.14
+ },
+ {
+  "p": "data/media/attractions/zj-jinhua-aiqing/zj-jinhua-aiqing-2.jpeg",
+  "n": "义乌陈望道故居",
+  "l": 0.51,
+  "s": 0.08
+ },
+ {
+  "p": "data/media/attractions/zj-jinhua-aiqing/zj-jinhua-aiqing-3.jpeg",
+  "n": "义乌陈望道故居",
+  "l": 0.51,
+  "s": 0.08
+ },
+ {
+  "p": "data/media/attractions/nat-630000-283/nat-630000-283-3.jpeg",
+  "n": "可可西里国家级自然保护区",
+  "l": 0.51,
+  "s": 0.18
+ },
+ {
+  "p": "data/media/attractions/nat-140000-019/nat-140000-019-2.jpeg",
+  "n": "广胜寺",
+  "l": 0.5,
+  "s": 0.13
+ },
+ {
+  "p": "data/media/attractions/nat-330000-105/nat-330000-105-2.jpeg",
+  "n": "普陀山",
+  "l": 0.48,
+  "s": 0.12
+ },
+ {
+  "p": "data/media/attractions/zj-jiaxing-nanhu/zj-jiaxing-nanhu-3.jpeg",
+  "n": "南湖旅游区",
+  "l": 0.47,
+  "s": 0.12
+ },
+ {
+  "p": "data/media/attractions/nat-320000-099/nat-320000-099-3.jpeg",
+  "n": "中华恐龙园",
+  "l": 0.47,
+  "s": 0.14
+ },
+ {
+  "p": "data/media/attractions/nat-820000-338/nat-820000-338-2.jpeg",
+  "n": "黑沙海滩",
+  "l": 0.47,
+  "s": 0.09
+ },
+ {
+  "p": "data/media/attractions/nat-510000-115/nat-510000-115-3.jpeg",
+  "n": "达古冰川",
+  "l": 0.46,
+  "s": 0.12
+ },
+ {
+  "p": "data/media/attractions/nat-350000-036/nat-350000-036-3.jpeg",
+  "n": "沙坡尾",
+  "l": 0.46,
+  "s": 0.14
+ },
+ {
+  "p": "data/media/attractions/nat-520000-078/nat-520000-078-2.jpeg",
+  "n": "甲秀楼",
+  "l": 0.46,
+  "s": 0.13
+ },
+ {
+  "p": "data/media/attractions/nat-500000-070/nat-500000-070-2.jpeg",
+  "n": "长江索道",
+  "l": 0.45,
+  "s": 0.15
+ },
+ {
+  "p": "data/media/attractions/nat-120000-017/nat-120000-017-3.jpeg",
+  "n": "黄崖关长城",
+  "l": 0.43,
+  "s": 0.18
+ },
+ {
+  "p": "data/media/attractions/nat-510000-072/nat-510000-072-2.jpeg",
+  "n": "太古里（春熙路）",
+  "l": 0.43,
+  "s": 0.12
+ },
+ {
+  "p": "data/media/attractions/nat-120000-017/nat-120000-017-4.jpeg",
+  "n": "黄崖关长城",
+  "l": 0.43,
+  "s": 0.18
+ },
+ {
+  "p": "data/media/attractions/nat-610000-265/nat-610000-265-2.jpeg",
+  "n": "法门寺",
+  "l": 0.42,
+  "s": 0.17
+ },
+ {
+  "p": "data/media/attractions/nat-510000-055/nat-510000-055-3.jpeg",
+  "n": "彭州白鹿镇",
+  "l": 0.42,
+  "s": 0.12
+ },
+ {
+  "p": "data/media/attractions/sh-wukang-mansion/sh-wukang-mansion-2.jpeg",
+  "n": "上海武康大楼",
+  "l": 0.4,
+  "s": 0.15
+ },
+ {
+  "p": "data/media/attractions/nat-340000-056/nat-340000-056-2.jpeg",
+  "n": "查济古镇",
+  "l": 0.4,
+  "s": 0.19
+ },
+ {
+  "p": "data/media/attractions/nat-330000-008/nat-330000-008-2.jpeg",
+  "n": "宁波中心大厦",
+  "l": 0.4,
+  "s": 0.12
+ },
+ {
+  "p": "data/media/attractions/nat-420000-044/nat-420000-044-2.jpeg",
+  "n": "随州曾侯乙墓遗址",
+  "l": 0.4,
+  "s": 0.16
+ },
+ {
+  "p": "data/media/attractions/sh-yuyuan/sh-yuyuan-3.jpeg",
+  "n": "豫园",
+  "l": 0.39,
+  "s": 0.13
+ },
+ {
+  "p": "data/media/attractions/jx-jinggangshan/jx-jinggangshan-2.jpeg",
+  "n": "井冈山风景名胜区",
+  "l": 0.39,
+  "s": 0.2
+ },
+ {
+  "p": "data/media/attractions/nat-340000-113/nat-340000-113-2.jpeg",
+  "n": "采石矶",
+  "l": 0.39,
+  "s": 0.18
+ },
+ {
+  "p": "data/media/attractions/nat-370000-138/nat-370000-138-3.jpeg",
+  "n": "曲阜三孔（孔庙·孔府·孔林）",
+  "l": 0.39,
+  "s": 0.16
+ },
+ {
+  "p": "data/media/attractions/nat-410000-077/nat-410000-077-3.jpeg",
+  "n": "神垕古镇",
+  "l": 0.39,
+  "s": 0.1
+ },
+ {
+  "p": "data/media/attractions/nat-370000-042/nat-370000-042-2.jpeg",
+  "n": "小麦岛",
+  "l": 0.39,
+  "s": 0.16
+ },
+ {
+  "p": "data/media/attractions/sh-yuyuan/sh-yuyuan-4.jpeg",
+  "n": "豫园",
+  "l": 0.39,
+  "s": 0.13
+ },
+ {
+  "p": "data/media/attractions/nat-120000-018/nat-120000-018-3.jpeg",
+  "n": "杨柳青古镇",
+  "l": 0.38,
+  "s": 0.11
+ },
+ {
+  "p": "data/media/attractions/nat-320000-027/nat-320000-027-2.jpeg",
+  "n": "山塘街",
+  "l": 0.38,
+  "s": 0.2
+ },
+ {
+  "p": "data/media/attractions/nat-360000-038/nat-360000-038-2.jpeg",
+  "n": "抚州大觉山",
+  "l": 0.38,
+  "s": 0.19
+ },
+ {
+  "p": "data/media/attractions/nat-310000-082/nat-310000-082-2.jpeg",
+  "n": "上海迪士尼度假区",
+  "l": 0.37,
+  "s": 0.2
+ },
+ {
+  "p": "data/media/attractions/nat-450000-096/nat-450000-096-3.jpeg",
+  "n": "大圩古镇",
+  "l": 0.37,
+  "s": 0.09
+ },
+ {
+  "p": "data/media/attractions/nat-500000-069/nat-500000-069-3.jpeg",
+  "n": "李子坝轻轨穿楼",
+  "l": 0.37,
+  "s": 0.18
+ },
+ {
+  "p": "data/media/attractions/nat-500000-070/nat-500000-070-3.jpeg",
+  "n": "长江索道",
+  "l": 0.36,
+  "s": 0.16
+ },
+ {
+  "p": "data/media/attractions/gd-guangzhou-tower/gd-guangzhou-tower-3.jpeg",
+  "n": "广州塔（小蛮腰）",
+  "l": 0.35,
+  "s": 0.17
+ },
+ {
+  "p": "data/media/attractions/sh-center-tower/sh-center-tower-3.jpeg",
+  "n": "上海中心大厦",
+  "l": 0.35,
+  "s": 0.21
+ },
+ {
+  "p": "data/media/attractions/nat-540000-255/nat-540000-255-3.jpeg",
+  "n": "扎什伦布寺",
+  "l": 0.35,
+  "s": 0.16
+ },
+ {
+  "p": "data/media/attractions/nat-140000-016/nat-140000-016-3.jpeg",
+  "n": "永乐宫",
+  "l": 0.35,
+  "s": 0.12
+ },
+ {
+  "p": "data/media/attractions/nat-220000-034/nat-220000-034-2.jpeg",
+  "n": "嫩江湾国家湿地公园",
+  "l": 0.35,
+  "s": 0.15
+ },
+ {
+  "p": "data/media/attractions/nat-310000-044/nat-310000-044-2.jpeg",
+  "n": "上海邮政博物馆",
+  "l": 0.35,
+  "s": 0.09
+ },
+ {
+  "p": "data/media/attractions/nat-120000-004/nat-120000-004-3.jpeg",
+  "n": "天津周大福金融中心",
+  "l": 0.35,
+  "s": 0.15
+ },
+ {
+  "p": "data/media/attractions/nat-130000-025/nat-130000-025-2.jpeg",
+  "n": "西柏坡纪念馆",
+  "l": 0.34,
+  "s": 0.14
+ },
+ {
+  "p": "data/media/attractions/nat-360000-131/nat-360000-131-3.jpeg",
+  "n": "明月山",
+  "l": 0.34,
+  "s": 0.17
+ },
+ {
+  "p": "data/media/attractions/nat-420000-081/nat-420000-081-2.jpeg",
+  "n": "木兰天池",
+  "l": 0.34,
+  "s": 0.11
+ },
+ {
+  "p": "data/media/attractions/nat-430000-055/nat-430000-055-3.jpeg",
+  "n": "渔人码头",
+  "l": 0.34,
+  "s": 0.15
+ },
+ {
+  "p": "data/media/attractions/nat-810000-015/nat-810000-015-2.jpeg",
+  "n": "香港环球贸易广场",
+  "l": 0.34,
+  "s": 0.11
+ },
+ {
+  "p": "data/media/attractions/nat-430000-045/nat-430000-045-2.jpeg",
+  "n": "郴州高椅岭",
+  "l": 0.34,
+  "s": 0.15
+ },
+ {
+  "p": "data/media/attractions/zj-taizhou-shenxianju/zj-taizhou-shenxianju-2.jpeg",
+  "n": "神仙居景区",
+  "l": 0.33,
+  "s": 0.15
+ },
+ {
+  "p": "data/media/attractions/nat-320000-099/nat-320000-099-2.jpeg",
+  "n": "中华恐龙园",
+  "l": 0.33,
+  "s": 0.2
+ },
+ {
+  "p": "data/media/attractions/nat-330000-053/nat-330000-053-2.jpeg",
+  "n": "前童古镇",
+  "l": 0.33,
+  "s": 0.12
+ },
+ {
+  "p": "data/media/attractions/nat-130000-024/nat-130000-024-3.jpeg",
+  "n": "赵州桥",
+  "l": 0.32,
+  "s": 0.17
+ },
+ {
+  "p": "data/media/attractions/nat-350000-120/nat-350000-120-3.jpeg",
+  "n": "清源山",
+  "l": 0.32,
+  "s": 0.16
+ },
+ {
+  "p": "data/media/attractions/nat-510000-226/nat-510000-226-2.jpeg",
+  "n": "剑门关",
+  "l": 0.32,
+  "s": 0.12
+ },
+ {
+  "p": "data/media/attractions/nat-820000-334/nat-820000-334-3.jpeg",
+  "n": "澳门渔人码头",
+  "l": 0.32,
+  "s": 0.13
+ }
+]
