@@ -37,7 +37,7 @@
 ### 方式一：命令行安装与运行（Windows / macOS / Linux）
 
 ```bash
-git clone https://github.com/wzx20060910/shanhe-hejuan.git
+git clone https://github.com/WZX73938-maker/shanhe-hejuan.git
 cd shanhe-hejuan
 
 # 1. 安装依赖
@@ -126,5 +126,5 @@ shanhe-hejuan/
 
 - 本项目包含的景点图片来源于政府、文旅部门、景区官网与港澳机构及明确注明的媒体供图，**仅用于学术研究、竞赛展示与非商业学习，不代表取得商业授权**；具体来源记录见 `data/attractions/official-images-20261112.manifest.json`。
 - 本仓库不包含任何个人签署文件（如版权协议 PDF、报名表等）或便携版 `node.exe`。
-- 作者：**wzx20060910**（<wzx73938@gmail.com>）
+- 作者：**WZX73938-maker**（<wzx73938@gmail.com>）
 - 代码许可证：[MIT License](LICENSE)
